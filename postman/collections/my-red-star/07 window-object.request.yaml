@@ -1,0 +1,6 @@
+$kind: http-request
+name: 07 window-object
+description: Načte pouze description a reference (type, name). Body lze zkopírovat do POSTu pro přidání nebo PATCH pro změnu. Bez zápisu a bez OpenAI.
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/object/daniel"
+method: GET
+order: 7000

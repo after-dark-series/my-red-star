@@ -1,0 +1,19 @@
+# Nůžky — shrnuté zadání, pohled na nůžky
+
+Dvě celé dospělé postavy na zeleném pozadí, černobílá úsporná perokresba. Zdravotnice14 sedí vlevo na schválené pevné dřevěné židli. Hlavu i oči sklání dolů k nůžkám a místu střihu, nesleduje Danielovu tvář. Levou rukavicí nadzvedává poškozenou látku na jeho pravém boku, pravou stříhá. Daniel podle původníhoP3W5 stojí vpravo převážně z boku v mírném předklonu; pravou ruku drží nízko u pasu lehce od těla, levou se opírá o dřevěné lehátko. Bílé slipy zůstávají neprůhledné a v pase, suché pravostranné odřeniny. Židle i lehátko podle vlastních nábytkových podkladů. Bez třetí osoby, textu nebo použití na stránce. Nové generování jen z kanonických postav a prázdných nábytkových referencí; žádná předchozí varianta jako vstup.
+
+## Přesný zkrácený prompt
+
+```text
+Use case: illustration-story. Create a NEW square full-body black-and-white pen illustration on a plain vivid GREEN background. Generate afresh from these FOUR canonical reference images only; no previous scene/candidate is an input. Exactly TWO ADULTS, each EXACTLY18.
+
+References: 1 = ONE nurse14: own native head crop plus SAME whole canonical avatar; preserve her aquiline profile, smooth low dark bun, short-sleeve belted two-pocket cross shirtdress, socks and canvas shoes. 2 = ONE Daniel: small ORIGINAL P3W5 head is SOLE face/head/hair authority; approved08 HEADLESS body is body/WHITE BRIEFS/dry RIGHT-scuff authority only. 3 = approved fixed WOOD chair: one horizontal top backboard/open rectangular gap below, four splayed square legs, stretchers, plank seat, pegs. 4 = empty existing WOOD cot family: broad timber rails, thick square wood legs, short timber diagonal braces, visible grain, thin mattress/white sheet/one pillow. Furniture references are PROP CONSTRUCTION ONLY; ignore their backdrop/floor. No folding chair or tubular metal cot.
+
+PRIORITY: THE NURSE LOOKS AT THE SCISSOR BLADES AND THE CLOTH BEING CUT. Seated IMAGE-LEFT, she tilts her HEAD AND CHIN DOWN toward her working hands. Her visibly lowered EYES/PUPILS aim DOWN-RIGHT along the same sightline, directly to the shears' cutting point at Daniel's outer right hip. Attentive practical expression; she does NOT look up at Daniel's face or make eye contact with him. Keep this downward gaze unmistakable while preserving her canonical profile.
+
+Her own LEFT gloved hand lifts a small frayed WHITE loose side flap away from skin at Daniel's anatomicalRIGHT OUTER HIP; her own RIGHT gloved hand operates ONE recognizable pair of medical dressing shears through that cloth. Both blades and glove/cloth contact readable. Intact white brief front/back panels remain fully OPAQUE and normally at waist; no lowering/removal or exposure, no cutting skin/blood.
+
+Daniel STANDS IMAGE-RIGHT in a predominantly SIDE-ON three-quarter view facing RIGHT, gently leaning forward at hips, never seated. RIGHT upper arm stays LOW, elbow only slightly away from flank, below ribs; relaxed RIGHT hand around waist/navel height, forward of torso and clear of the cloth. No hand by shoulder/face. LEFT palm rests naturally on the WOOD cot at RIGHT. Head/gaze gently downward. Ordinary slim adult build and small natural head, dry abrasions on RIGHT shoulder/arm/flank/thigh/knee/shin, LEFT side clean. Bare feet.
+
+Medium/wide eye-level framing with BOTH whole heads, every own hand, tool contact, whole bare feet/shoes, complete chair inside generous margins. Nurse on the canonical wood chair LEFT; wooden cot extends behind Daniel toward RIGHT edge. White opaque skin/cloth/wood with black lively contours, selected black shadows and sparse directional hatching. GREEN only in empty background and furniture/limb gaps, not within solid subjects. No tent/floor/room, third person, text, balloons, frame, head/limb collage. UNPLACED proposal only.
+```

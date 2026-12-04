@@ -1,0 +1,9 @@
+$kind: http-request
+name: 49 preview-window-render-source
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/render-source/preview'
+method: POST
+order: 49000
+description: Lokální náhled uložené skladby vrstev bez zápisu XML nebo tisku. revision převezmi z GET render-source.
+body:
+  type: json
+  content: '{"revision":"{{revision}}","mode":"layers"}'

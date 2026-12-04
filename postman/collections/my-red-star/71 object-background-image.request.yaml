@@ -1,0 +1,8 @@
+$kind: http-request
+name: 71 object-background-image
+url: '{{baseUrl}}/objects/library/background/image'
+method: GET
+order: 71000
+queryParams:
+- key: preview
+  value: '{{preview}}'

@@ -1,0 +1,33 @@
+schema_version: 1
+style: corbusier
+version: corbusier-20261116-v2
+approval_scope: Optional preset inherited from graphic-novel; project artwork and
+  character identities have not been approved.
+references:
+- source: prompts/references/corbusier/v2/linen-graphite.png
+  sha256: e6442cc51687da42540e260ae5c81c76100ca4ca33eb58f5376eaf8275295a31
+  role: style-primary
+  instruction: Neutrální vzorek přijatého grafitu a otevřených tahů na látce a železném
+    rámu, bez postav. Pouze rukopis, nikdy jeho obsah. U postavy má vlastní hlavní
+    Corbusier avatar přednost pro identitu a kresbu postavy.
+  derived_from: exports/pilots/corbusier-objects-v1-20261115/P12W1-bedroom-study-01.png
+  parent_sha256: 1313f33b7e210560b70504b7ecc806f09f01376a56624906ca6541c7ec50884f
+  source_box:
+  - 100
+  - 480
+  - 1000
+  - 900
+  operation: native crop only; no resampling
+- source: prompts/references/corbusier/v2/wood-graphite.png
+  sha256: 9b43308e9f1871f9a91149dbe811131fd6ee955f404668c12ee6abbeff8b2efb
+  role: style-interior
+  instruction: Neutrální doplňkový vzorek lidského tahu na dřevě a látce, bez postav.
+    Pouze kreslířská technika, žádné nové předměty.
+  derived_from: exports/pilots/corbusier-objects-v1-20261115/P12W1-bedroom-study-01.png
+  parent_sha256: 1313f33b7e210560b70504b7ecc806f09f01376a56624906ca6541c7ec50884f
+  source_box:
+  - 925
+  - 520
+  - 1448
+  - 1070
+  operation: native crop only; no resampling

@@ -1,0 +1,34 @@
+version: 1
+subject: daniel
+styles:
+  foglar:
+    P4W2-daniel-29B-face-mask:
+      image: 05_masks/daniel/foglar/P4W2-daniel-29B-face-mask.png
+      generated: false
+      fill: '#FFFFFF'
+      source_image: 04_objects/daniel/foglar/P4W2-daniel-29B.png
+      source_sha256: b514b595c06c682d189e5399d8b7ad3c7f1935b02f1dbef6eb5e9919c369e656
+      native_size:
+      - 1024
+      - 1024
+      sha256: be396df59f1de8990d2a5aacf5c0362e80fd946d907b3b08e314208fcd78b949
+      alpha_bounds:
+      - 455
+      - 60
+      - 539
+      - 166
+      region: face skin from hairline to jaw/chin, excludes hair/ear/neck
+      recipe_record: 00_draft/storyplot/P4W2-daniel-face-mask-38/contour.json
+      method: manual cubic Bezier face contour, supersampled coverage and source-alpha intersection
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-daniel-face-mask-29B
+        role: disabled-history-layer
+      approval:
+        date: '2026-11-24'
+        instruction: Pouzi
+        scope: Enable the exact prepared white face overlay in P4W2; no new face drawing or print certification
+        sha256: be396df59f1de8990d2a5aacf5c0362e80fd946d907b3b08e314208fcd78b949
+        active: false
+      current_use: 'Disabled history: author selects original29B face without white mask or facial-feature overlay.'

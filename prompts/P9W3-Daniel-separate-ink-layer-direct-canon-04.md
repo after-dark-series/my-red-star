@@ -1,0 +1,27 @@
+# P9W3 — samostatný Daniel, nová ink vrstva
+
+Vestavěný ImageGen, transparentní samostatná celá postava přímo z kánonu; skutečná tent_ink jen technika, původníP3W5hlava a08HEADLESStělo odděleně. Žádná předchozí scéna ani nový základ13 jako vstup. Nový neaktivovaný návrh.
+
+Samostatný celý18letý dospělý Daniel zády tříčtvrtečně doprava, pravou rukou podává1malý kousek, levá drží talíř se2dalšími. Světlé neprůhledné slipové plavky, pravé suché oděrky VPRAVO v zadním pohledu, dvě vlastní ruce/nohy/celá bosá chodidla. Úsporná skutečná tent_ink technika, průhledné pozadí a bílé neprůhledné vnitřní plochy. Přímo z původníP3W5hlavy a08HEADLESStěla, žádná předchozí scéna nebo základ13 jako vstup.
+
+## Přesný prompt
+
+Use case: illustration-story. Generate ONE isolated whole fictional character, DANIEL, EXACTLY18 YEARS OLD, an ADULT. Transparent background, full body from all hair to both bare feet with comfortable margins, portrait roughly1024x1536. He is seen FROM BEHIND in a mild rear three-quarter view, facing/leaning gently RIGHT, offering one small watermelon slice to someone outside this image. No other person, extra receiving hand, background or scenery. This is a newly drawn independent character directly from his own canonical identity sources, not extracted from a previous scene.
+
+INPUT ROLES:
+1 Actual tent_ink is the SOLE PEN TECHNIQUE authority: lively irregular hand-pulled contours, varied thickness, a few angular solid black shadows under chin/arm/at overlaps, LARGE quiet WHITE skin/cloth planes and only a FEW sparse directional hatch marks. No dense fine engraving, smooth gray volume or stipple texture. Do not copy its people, scene, outfits, furniture, paper color or layout.
+2 Native crop of the actual ORIGINAL P3W5 Daniel head is the SOLE face/head/hair identity authority. Keep that head shape, own eyes/nose/mouth geometry and irregular loose dark fringe in the new rear three-quarter angle, only a little of his right profile visible. Distinguish his looser hair from Spike's tight curls. Smooth youthful adult features, no added age lines.
+3 Native crop of his approved canonical08 body with the ENTIRE HEAD REMOVED: proportions of a slim ordinary young adult and right-sided dry scrape distribution ONLY. It supplies no face/head/hair. The source is a FRONT view; correctly rotate into a coherent REAR view in the new drawing. Do not copy its front stance, old garment tears or fine rendering technique.
+
+POSE AND PROPORTIONS:
+Full-size slim young adult, moderate/small adult head and long enough legs, natural proportions around7.5heads tall, not a large-headed small child. Both own feet planted comfortably about hip-width apart, weight balanced, a slight gentle forward/right lean for a handoff. Coherent back/shoulders/hips, nape visible, head turns a little right and down toward the person receiving his offered slice. His arms/hands are his OWN, continuously connected to own shoulders; exactly two arms and two legs. Shirtless, ordinary intact LIGHT OPAQUE CLASSIC SWIMMING BRIEFS with curved high leg openings and FULL coverage, no material down either thigh, no square-leg shorts. Both whole bare feet/toes entirely inside the image.
+
+RIGHT HANDOFF ARM: From his own right shoulder a relaxed elbow opens toward IMAGE RIGHT and slightly down. The right hand offers ONE small triangular watermelon wedge, showing natural fingers supporting the rind. The offered wedge is roughly at his waist/low ribs height, around halfway down his whole figure. Give the right hand enough reach to the right for a seated receiver, without a stiff straight arm or long distorted forearm. In a1024x1536 portrait, a useful approximate layout is head centered near450,160; body/hips around450,800; feet centered around450,1440; right hand and small offered wedge near850,790. All strokes stay safely inside the canvas. These are layout suggestions, not diagram markings. The wedge rind should form a clear underside for the external receiver's palm to meet later. Do NOT draw the receiver's fingers or second hand attached to the fruit.
+
+LEFT ARM: Own left elbow relaxed near his left side, left hand supports one small shallow plate out to IMAGE LEFT at relaxed waist height, holding exactly TWO additional small watermelon wedges. Exactly3pieces carried total, one offered plus two on the plate. No giant half melon or bowl. His own left hand/arm continuous and fully readable, not a floating plate.
+
+DRY SCRAPES: Small sparse non-bleeding scuffs on anatomical RIGHT shoulder/upper arm, right lateral side above the waistband, and right lateral thigh. In this rear view they appear IMAGE RIGHT; left side and most back are clear. Do not spread injuries over whole back or add a mesh of marks.
+
+Style must be the same economical bold actual tent_ink language from image1, not the detailed avatar shading. OPAQUE WHITE interiors inside his own body/briefs/fruit/plate; solid black ink contours/shadows. All external space has TRUE ALPHA TRANSPARENCY, including holes between own limbs, with no gray/black/cream/white matte, halo, paper texture, ground plane, water, cast shadow or surrounding objects. No logos, text, border, labels or reference panels. No other body part/person. One coherent full Daniel as an independent transparent layer.
+
+Přesné skutečné3vstupy/role/SHA: `00_draft/storyplot/P9W3-trio-and-separate-Daniel-canon-2026-11-26-88/Daniel-request.json`; nativní recept `Daniel-canonical-preprocessing.json`.

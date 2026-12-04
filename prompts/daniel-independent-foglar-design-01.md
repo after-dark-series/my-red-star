@@ -1,0 +1,13 @@
+Use case: illustration-story
+Asset type: ONE completely independent new character-design proposal, not a canon replacement.
+Primary request: Invent a fresh visual design for the fictional young man Daniel in the same black-and-white vintage Czech adventure-comic pen-and-ink drawing family. The author explicitly wants an independent design; do not preserve or reconstruct any earlier face, avatar, scene, pose or body. The only reference image is a NONCHARACTER pen-technique sample.
+
+Sole input image: NONCHARACTER lantern/tent-detail crop, DRAWING TECHNIQUE ONLY. Take the irregular hand-ink line weight, economical contours, selective black shadow shapes, white areas and sparse purposeful hatch marks. Do not draw the lantern, tent, rope, hardware, background or paper tint.
+
+New character: exactly18-year-old ADULT young man, smooth fresh face with naturally clear adult facial and bodily structure. Quietly self-assured and approachable, ordinary lean adult build with balanced shoulders and neck; neither childlike nor a huge muscular hero. Natural adult head-to-body proportion around7.5 heads tall. New distinctive face with a moderately elongated oval, clear mandibular angles and a firm but unexaggerated chin, natural-size eyes, straight nose and relaxed closed lips. Short dark mostly straight hair, a simple loose side-swept fringe with an irregular hand-drawn silhouette, no round cloud of curls. No stubble, beard, wrinkles, aging or severe expression.
+
+Full-body standing character, easy relaxed upright posture, slight three-quarter turn, both own arms/hands visible at his sides, both feet fully visible. Simple intact light short-sleeved camp shirt with open collar and one chest pocket, ordinary dark straight shorts above knees, plain belt and low canvas shoes. Clean uninjured clothing/skin. No dramatic costume, no equipment, no extra person.
+
+Style: black ink and solid white on genuine external transparency, hand-drawn vintage adventure comic. A few confident varied contours, black hair and restrained connected shadow shapes, broad quiet white skin/shirt planes, sparse directional hatching where structurally useful. Avoid dense fine crosshatching, pencil shading, gray gradients, soft focus, photorealism, manga/anime eyes, 3D rendering, modern vector uniformity, sepia and paper grain. The person must look like an illustration, not a photograph.
+
+Framing: one complete coherent person on a portrait2:3 canvas, crown/hands/elbows/shoes all inside with clear empty margin. No close crop, no vignette, no cast backdrop, no fake checkerboard, no letters, labels, border or watermark. Opaque white skin and cloth with black ink, background transparent only.

@@ -1,0 +1,14 @@
+$kind: http-request
+name: 47 remove-composition-reference
+description: Odebere pouze obrázkový odkaz z XML objektů tohoto okna. PNG, hotová kompozice,
+  renderové vrstvy, text scény a katalog zůstanou zachované. Z GET composition?format=json
+  zkopíruj key reference a revision. U sdíleného PNG odebere všechny jeho source odkazy
+  v tomto okně. Prázdná revision záměrně neprojde validací.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/references'
+method: DELETE
+order: 47000
+queryParams:
+  - key: key
+    value: scene:eli
+  - key: revision
+    value: ''

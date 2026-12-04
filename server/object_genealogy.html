@@ -1,0 +1,47 @@
+<main class="genealogy-workspace" data-genealogy>
+  <header class="genealogy-header">
+    <h1 id="genealogy-title">Genealogie objektů</h1>
+    <p id="genealogy-intro">Kresby Foglar a jejich prompty. Kliknutí otevře podrobnosti; dvojklik na obrázek ukáže jeho předky.</p>
+    <div class="toolbar">
+      <label>Zobrazení <select id="view" aria-label="Zobrazení genealogie">
+        <option value="all">Celá genealogie Foglar</option>
+        <option value="ancestors">Předci vybraného obrázku</option>
+      </select></label>
+      <label>Použití <select id="usage" aria-label="Filtr použití">
+        <option value="all">Všechny kresby Foglar</option>
+        <option value="used">Použité v komiksu</option>
+        <option value="unused">Zatím nepoužité</option>
+      </select></label>
+      <label><span id="focus-label">Obrázek</span> <select id="focus" aria-label="Výsledný obrázek"></select></label>
+      <div id="construction-controls" class="construction-controls" hidden>
+        <label>Zoom kresby <select id="drawing-zoom" aria-label="Zoom kresby"><option value="all">Všechny úrovně</option><option value="1">Zoom 1</option><option value="2">Zoom 2</option><option value="3">Zoom 3</option><option value="4">Zoom 4</option></select></label>
+        <label>Tvář <select id="drawing-face" aria-label="Stav tváře"><option value="all">Všechny varianty</option><option value="facial-features">S obličejem</option><option value="faceless">Faceless</option></select></label>
+        <label class="check"><input type="checkbox" id="details-toggle">Detaily a reference</label>
+      </div>
+      <label class="check"><input id="prompts" type="checkbox" checked>Prompty</label>
+      <label class="check"><input id="proposals" type="checkbox" checked>Odhady a rekonstrukce</label>
+      <div class="genealogy-zoom" role="group" aria-label="Měřítko grafu">
+        <button id="smaller" type="button" aria-label="Zmenšit graf">−</button>
+        <span id="zoom">65 %</span>
+        <button id="bigger" type="button" aria-label="Zvětšit graf">+</button>
+        <button id="fit" type="button">Přizpůsobit</button>
+      </div>
+    </div>
+    <div class="legend" id="genealogy-legend">
+      <span><i></i>Doložená vazba</span>
+      <span><i class="inferred"></i>Odhad historické vazby</span>
+      <span><i class="proposed"></i>Navržená rekonstrukce</span>
+      <span>Žlutý uzel: dochovaný prompt · fialový: domyšlený prompt</span>
+    </div>
+    <p id="summary"></p>
+    <p id="genealogy-status" role="status" aria-live="polite">Načítám genealogii…</p>
+  </header>
+  <div class="genealogy-layout">
+    <section id="viewport" aria-label="Graf genealogie" tabindex="0">
+      <div id="stage"><div id="graph"><svg id="wires" aria-hidden="true"></svg></div></div>
+    </section>
+    <aside id="detail" aria-label="Detail uzlu" aria-live="polite">
+      <p>Vyber obrázek nebo prompt v grafu.</p>
+    </aside>
+  </div>
+</main>

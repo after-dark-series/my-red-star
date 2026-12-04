@@ -1,0 +1,10 @@
+$kind: http-request
+name: 36 git-diff
+url: '{{baseUrl}}/git/diff'
+method: GET
+order: 36000
+queryParams:
+- key: path
+  value: README.md
+- key: revision
+  value: '{{gitRevision}}'

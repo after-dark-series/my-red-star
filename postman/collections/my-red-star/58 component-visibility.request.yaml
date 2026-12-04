@@ -1,0 +1,10 @@
+$kind: http-request
+name: 58 component-visibility
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/components'
+method: PATCH
+order: 58000
+description: Pro lazuru použij component lazura-ai nebo lazura-python, washType soft nebo splattered a případně sourceMode layers. Přepnutí daného typu neovlivní druhý typ.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"component\": \"foglar\",\n\
+    \  \"enabled\": true\n}"

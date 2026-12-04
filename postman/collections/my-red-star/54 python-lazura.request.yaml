@@ -1,0 +1,14 @@
+$kind: http-request
+name: 54 python-lazura
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/lazura/python'
+method: POST
+order: 54000
+description: Bez AI volání vykreslí existující XML plán uložený AI návrhem. Revision, job a plan_sha256 načti z GET lazura.
+body:
+  type: json
+  content: |-
+    {
+      "revision": "{{revision}}",
+      "job": "{{job}}",
+      "plan_sha256": "{{planSha256}}"
+    }

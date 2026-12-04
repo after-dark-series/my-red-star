@@ -1,0 +1,14 @@
+$kind: http-request
+name: 52 create-lazura (paid)
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/lazura'
+method: POST
+order: 52000
+description: Vygeneruje AI a Python lazuru z uložených Layers P12W1, uloží PNG přímo do 03_composition/lazura a automaticky přidá obě vrstvy do XML. washType soft je jemná lazura, splattered rozprskaná podle P12W2 přizpůsobená záhybům kresby. Typy se ukládají nezávisle. Stav úlohy je v orchestrator/lazura_jobs.xml. Revision načti z GET lazura nebo composition?format=json.
+body:
+  type: json
+  content: |-
+    {
+      "revision": "{{revision}}",
+      "sourceMode": "layers",
+      "washType": "soft"
+    }

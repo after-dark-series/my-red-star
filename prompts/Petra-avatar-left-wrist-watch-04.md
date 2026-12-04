@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Asset type: local wristwatch detail for the existing approved fictional adult Petra avatar.
+Image 1 is the EXACT native left lower-forearm/wrist/hand crop of the current approved Petra03 avatar, the EDIT TARGET. Image 2 is the WHOLE SAME CURRENT APPROVED Petra03, context/identity/body/style authority only.
+Return ONLY the same crop view as image1, with its same framing and crop bounds, wrist angle, forearm and hand outlines, finger pose, skirt/background alpha and sparse black-and-white ink technique. Do not draw a full figure or a face.
+Add ONE small, period-appropriate analog wristwatch on her OWN LEFT wrist, near the narrow wrist just above her hand. It has a simple dark narrow leather strap encircling the wrist and a small round white dial facing the viewer, black rim and two readable hands. Ordinary practical watch, no brand, numbers need not be legible. Place it naturally on the existing wrist; keep the hand/forearm and nearby skirt unchanged. Do not add a bracelet, anklet, second watch, glove, jewelry or different clothes.
+Sparse handmade black-and-white ink matching the source. No gray airbrushing, decorative shading or added scenery.
+Preserve genuine transparency. Same 2:3 crop aspect ratio, uniform view, no new camera or pose. The crop will be registered back into the approved whole avatar at its exact original position; the entire face/head/hair/body outside this local wrist area will remain the original source pixels.

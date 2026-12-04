@@ -1,0 +1,17 @@
+$kind: http-request
+name: 75 layer-visibility
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/visibility'
+method: PATCH
+order: 75000
+description: Revize pochází z GET preview-stack?source_mode=layers. Checkbox ukládá pouze viditelnost; skupinu pošli jako více klíčů v jedné mapě. Zapnutí starší lazury zaznamená přijatý aktuální podklad a zachová původní otisk generování.
+body:
+  type: json
+  content: |-
+    {
+      "revision": "{{revision}}",
+      "source_mode": "layers",
+      "visibility": {
+        "P12W3-backgrounds-quick": false,
+        "P12W3-backgrounds": true
+      }
+    }

@@ -1,0 +1,12 @@
+$kind: http-request
+name: 29 delete-layer-image
+description: Trvalé smazání vrstvy i PNG. Revision zkopíruj z GET layers. Bez Body.
+  Sdílený obrázek vrátí 409.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers/image'
+method: DELETE
+order: 29000
+queryParams:
+- key: key
+  value: P12W3-composition
+- key: revision
+  value: '{{revision}}'

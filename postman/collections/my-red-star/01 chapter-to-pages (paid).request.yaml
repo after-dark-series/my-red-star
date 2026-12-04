@@ -1,0 +1,15 @@
+# Generated from postman/specs/my-red-star.yaml; edit the OpenAPI source.
+$kind: http-request
+description: chapter-to-pages
+url: "{{baseUrl}}/chapter/{{chapter}}/pages"
+method: POST
+order: 1000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "page_count": {{pageCount}},
+      "dry_run": {{dryRun}}
+    }

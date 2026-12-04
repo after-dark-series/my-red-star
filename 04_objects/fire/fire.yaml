@@ -1,0 +1,56 @@
+version: 2
+name: Oheň
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P7W1-fire-simple-ink-study-01:
+      image: 04_objects/fire/foglar/P7W1-fire-simple-ink-study-01.png
+      sha256: 233dedc8afcc52eaf8e4a2ccd224ae3162b8d337f000e56b0fe4838e6e8038c6
+      native_size:
+      - 1448
+      - 1086
+      mode: RGB
+      status: author-approved-active-four-campfire-views
+      content: three broad white flame shapes, sparse log/stone white edges on opaque black
+      referenced_in:
+      - page: 02_pages/page8.xml
+        window: P8W4
+        object: P8W4-fire-simple-ink-approved-01
+        role: active-uniform-registered-local-fire-view
+        native_grid_ppi: 707.5757575757576
+      - page: 02_pages/page9.xml
+        window: P9W1
+        object: P9W1-fire-simple-ink-approved-01
+        role: active-uniform-registered-local-fire-view
+        native_grid_ppi: 707.9545454545454
+      - page: 02_pages/page9.xml
+        window: P9W2
+        object: P9W2-fire-simple-ink-approved-01
+        role: active-uniform-registered-local-fire-view
+        native_grid_ppi: 568.6015831134564
+      - page: 02_pages/page9.xml
+        window: P9W3
+        object: P9W3-fire-simple-ink-approved-01
+        role: active-uniform-registered-local-fire-view
+        native_grid_ppi: 1345.646437994723
+      provenance:
+        mode: builtin-imagegen-one-NONCHARACTER-pen-reference
+        request: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/fire-request01.json
+        prompt: prompts/P7W1-fire-simple-ink-study-01.md
+        native_bytes_unchanged: true
+        no_old_fire_or_people_image_input: true
+      review:
+        author_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        placement_ppi:
+          P6W4: 707.5757575757576
+          P7W1: 707.9545454545454
+          P7W2: 568.6015831134564
+          P7W3: 1345.646437994723
+        scope: Approved source study and local use in P6W4/P7W1/P7W2/P7W3; original people and close contact edges
+          retained; no global identity or print approval
+        approval_date: '2026-11-27'
+        approval_quote: Schvaluji
+        activation_record: 00_draft/storyplot/P7-waiting-fire-approved-2026-11-27-03/activation.json

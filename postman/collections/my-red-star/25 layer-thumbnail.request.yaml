@@ -1,0 +1,8 @@
+$kind: http-request
+name: 25 layer-thumbnail
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers/image'
+method: GET
+order: 25000
+queryParams:
+  - key: key
+    value: P12W2-eli

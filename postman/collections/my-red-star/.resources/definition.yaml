@@ -1,0 +1,10 @@
+$kind: collection
+description: Kolekci upravuj v Postmanovi, ulož a verzuj v Gitu. Start serveru ji
+  nemění. GET čte, POST vytváří chybějící zdroj. Výchozí dryRun=true.
+variables:
+  baseUrl: http://127.0.0.1:8770
+  chapter: '1'
+  pageCount: '1'
+  dryRun: 'true'
+  page: '1'
+  window: '1'

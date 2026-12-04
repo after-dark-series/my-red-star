@@ -1,0 +1,6 @@
+$kind: http-request
+name: 48 window-render-source
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/render-source'
+method: GET
+order: 48000
+description: Skutečný zdroj okna, existující kompozice a dostupnost uložené skladby Layers. Lokální operace bez OpenAI.

@@ -1,0 +1,11 @@
+$kind: http-request
+name: 53 lazura-image
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/lazura/image'
+method: GET
+order: 53000
+queryParams:
+- key: job
+  value: '{{job}}'
+- key: kind
+  value: wash
+description: Samostatná RGBA lazura; kind=preview vrací pracovní náhled s původní kresbou.

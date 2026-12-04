@@ -1,0 +1,224 @@
+version: 2
+name: Lehátko ošetřovny
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P8W5-lehatko-02:
+      image: 04_objects/lehatko/foglar/P8W5-lehatko-02.png
+      sha256: d3a9addd1e5b64703cb8787f2d08446f1b76e5dd646cbc83b46bdac85ffa96cd
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: approved
+      content: front-close-furniture-layer
+      members:
+      - lehatko
+      - sheet
+      - pillow
+      description: Čelní detail stejného nízkého lehátka od hlavy. Široká bílá matrace/prostěradlo pod oběma předloktími/velkými
+        dlaněmi/knihou; jeden polštář za horní částí těla. Části konstrukce/nohy jsou záměrně mimo nový těsný výřez,
+        žádný stůl. Nativní transparentní prop bez lidí/knihy.
+      native_bytes_alpha_unchanged: true
+      referenced_in:
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: P10W1-lehatko-02
+        role: active-front-close-render-layer
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: lehatko
+        role: scene-reference
+      - page: 02_pages/page10.xml
+        window: P10W2
+        object: lehatko
+        role: scene-reference
+      - page: 02_pages/page10.xml
+        window: P10W2
+        object: P10W2-lehatko-02
+        role: active-render-layer
+      - page: 02_pages/page10.xml
+        window: P10W3
+        role: own-canonical-parent-or-empty-environment-reference
+      provenance:
+        type: builtin-imagegen-new-frontal-close-angle-independent-layer
+        date: '2026-11-25'
+        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-f9380781-9d0d-4e13-a1a1-999ff934e626.png
+        exact_request: 00_draft/storyplot/P8W5-front-close-2026-11-25-09/cot-request.json
+        actual_input_hashes:
+        - path: 04_objects/daniel/foglar/P8W5-daniel-book-05.png
+          sha256: 1fd6558e9fb83a64b7c8a46bea9ffdce4cce198d49d9c5128cfd974edf8f01db
+        - path: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/current-cot-family-native.png
+          sha256: 79b364870d7f92a23d9433d5e8315dd2d4debe0f0d56a155bee3ff154fb0cc7f
+        - path: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+        prompt: prompts/P8W5-front-close-reading-05.md
+        creation_record: 00_draft/storyplot/P8W5-front-close-2026-11-25-09/creation.json
+        native_raster_alpha_exact: true
+        no_production_pixel_edit_resampling_or_body_montage: true
+        placement:
+          key: P8W5-lehatko-02
+          id: P8W5-lehatko-02
+          window: P8W5
+          image: 04_objects/lehatko/foglar/P8W5-lehatko-02.png
+          x: '867'
+          y: '1556'
+          scale: '0.67'
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Lehátko — čelní detail matrace
+          notes: Úplně nový čelní detail na výslovný pokyn autora kvůli nepřirozeně malé ruce v předchozím záběru.
+            Samostatná nativní vrstva, PNG/alpha beze změny, pouze uniformní XML umístění. U postavy záměrně viditelná
+            jen horní část těla s oběma celými předloktími/rukama a celou knihou; spodní tělo a části nábytku jsou
+            mimo tento nový detail. Žádná lokální záplata kloubu, žádné staré chybnéP8W5paže jako vstup. První pracovní
+            kresby, ne předem schválený nový kánon/tisk.
+          anchor: top_left
+      review:
+        author_requested_new_angle: true
+        author_approved_this_new_drawing: true
+        active_in_pages: true
+        effective_ppi: 447.76119402985074
+        production_target_ppi: 600
+        production_print_approved: false
+        author_approved_for: P8W5 exact shown view only
+      alpha_extrema:
+      - 0
+      - 255
+      alpha_bounds:
+      - 0
+      - 39
+      - 1254
+      - 1254
+      approval:
+        date: '2026-11-25'
+        instruction: Tenhle je lepsi, pouzij ho pro P8W5
+        sha256: d3a9addd1e5b64703cb8787f2d08446f1b76e5dd646cbc83b46bdac85ffa96cd
+        scope: Exact shown P8W5 front-close layer/view and unchanged reviewed placement; no global identity/front-master,
+          descendant or print approval
+        record: 00_draft/storyplot/P8W5-approve-P9W1-roll-lookback-2026-11-25-10/P8W5-approval.json
+        production_print_approved: false
+      scene_approvals:
+      - date: '2026-11-25'
+        page: 02_pages/page9.xml
+        window: P9W1
+        record: 00_draft/storyplot/P9W1-elbow-cover-P9W2-melon-reflow-2026-11-25-13/approval.json
+        scope: same exact displayed09 view, existing native layer reused unchanged
+        placement:
+          key: P9W1-lehatko-02
+          id: P9W1-lehatko-02
+          window: P9W1
+          image: 04_objects/lehatko/foglar/P8W5-lehatko-02.png
+          x: '14'
+          y: '-90'
+          scale: '0.72'
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: P9W1 — lehátko s polštářem
+          notes: '2026-11-25: autor výslovně vybírá přesný náhled09 a používá jakoP9W1. Původní nativníPNG/alpha,
+            scale a vzájemné pozice beze změny; celý záběr pouze přeložen(-826,-1560) z review do nové levé horní
+            buňky. Konkrétní kresba/umístění schválené, nikoli nový kánon nebo tisk.'
+          anchor: top_left
+        production_print_approved: false
+      current_page8_assignment:
+        windows:
+        - P8W6
+        record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
+        historical_creation_names_preserved: true
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P8-fill-P9-free-window-reflow-2026-11-26-82/reflow.json
+        moves:
+        - from_page: 02_pages/page8.xml
+          from_window: P8W6
+          to_page: 02_pages/page8.xml
+          to_window: P8W5
+          whole_layer_translation:
+          - -826
+          - 0
+        - from_page: 02_pages/page9.xml
+          from_window: P9W1
+          to_page: 02_pages/page8.xml
+          to_window: P8W6
+          whole_layer_translation:
+          - 826
+          - 1560
+        source_approval_records_and_generation_names_historical_unchanged: true
+    P8W5-lehatko-01:
+      image: 04_objects/lehatko/foglar/P8W5-lehatko-01.png
+      sha256: 77ce7fa7e9e1da417b4b1051df798fb5bf04ecb8e42bd356c1625190b1857057
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: retired-side-view-working-history
+      content: furniture-layer
+      members:
+      - lehatko
+      - sheet
+      - pillow
+      description: Jedno kompletní samostatné nízké dřevěné lehátko se slabou matrací, bílým prostěradlem a jedním
+        polštářem vpravo u hlavy; původní konstrukční rodinaP8W3. Průhledné okolí a mezery mezi nohami/vzpěrami.
+      native_bytes_alpha_unchanged: true
+      referenced_in:
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: P10W1-lehatko-01
+        role: retired-side-view-source-history
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: lehatko
+        role: retired-side-view-source-history
+      provenance:
+        type: builtin-imagegen-new-independent-layer
+        date: '2026-11-25'
+        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-cfcebe6f-45ba-47ff-bd70-a6f3c1ab69b4.png
+        exact_request: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/cot-request.json
+        actual_input_hashes:
+        - path: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/current-cot-family-native.png
+          sha256: 79b364870d7f92a23d9433d5e8315dd2d4debe0f0d56a155bee3ff154fb0cc7f
+        - path: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/cot-registration-guide.png
+          sha256: 4a0a003e06e16b72d9c909ea8b1bf242b7158cf0163f147d6783458f6d674c4b
+        - path: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+        prompt: prompts/P8W5-prone-reading-layers-01.md
+        creation_record: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/creation.json
+        native_raster_unmodified: true
+        no_production_pixel_edit_resampling_or_paste: true
+        placement:
+          key: P8W5-lehatko-01
+          id: P8W5-lehatko-01
+          window: P8W5
+          image: 04_objects/lehatko/foglar/P8W5-lehatko-01.png
+          x: '912'
+          y: '1610'
+          scale: '0.6'
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Lehátko — prostěradlo a polštář
+          notes: První samostatná pracovní kresba z výslovně schváleného návrhu. Nativní PNG/alpha beze změny, pouze
+            uniformní XML registrace. Žádné předem odvozené schválení nové kresby či tisku.
+          anchor: top_left
+      review:
+        author_approved_plan: true
+        author_requested_generation: true
+        author_approved_this_new_drawing: false
+        active_in_pages: false
+        status: first-working-proposal
+        effective_ppi: 500.0
+        production_target_ppi: 600
+        production_print_approved: false
+        superseded_by: P8W5-lehatko-02
+        retired_reason: author requests completely new front close angle due unnatural small hand
+        no_render_card_retained: true
+      alpha_extrema:
+      - 0
+      - 255
+      alpha_bounds:
+      - 0
+      - 45
+      - 1223
+      - 1254

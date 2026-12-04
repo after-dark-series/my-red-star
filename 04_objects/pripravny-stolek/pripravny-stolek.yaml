@@ -1,0 +1,1147 @@
+version: 2
+name: Přípravný stolek s vybavením
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P5W1-original-foreground-table-preserved-view02:
+      image: 04_objects/pripravny-stolek/foglar/P5W1-original-foreground-table-preserved-view02.png
+      sha256: 83ad6967575f372f8a3bb7c682963d1cdce5dad0e7e430841c096f3d8bbfa14b
+      native_size:
+      - 1870
+      - 841
+      mode: RGBA
+      status: author-approved-active-P5W1-only
+      canonical: false
+      current_identity_authority: false
+      content: LOCAL-XML-visible-view-NOT-model-native-new-person
+      members:
+      - table
+      - basin
+      - jug
+      - bandage
+      - cloth
+      - medical-case
+      description: Zachovaný viditelný výřez původní kresby na nativní mřížce. Nevytváří skryté části těl ani nový
+        kánon; původní přední překrytí musí zůstat.
+      provenance:
+        type: honest-LOCAL-XML-compositor-registered-visible-view
+        actual_model_calls: 0
+        source: 03_composition/foglar/004_005/P5W1-existing-cast-native-local-reference02.png
+        source_sha256: 8a10dcbd87d34ca543361e208b21a9d744100fc667367ee23af484494f84099d
+        recipe: 00_draft/storyplot/P5W1-Spike-whole-background-2026-12-01-02/preserved-foreground-table-XML-recipe02.xml
+        component_record: 00_draft/storyplot/P5W1-Spike-whole-background-2026-12-01-02/preserved-components02.json
+        actual_upstream_reference: 00_draft/storyplot/P5W1-Spike-whole-background-2026-12-01-02/preserved-native-reference.json
+        native_grid_uniform_scale: 1
+        source_original_PNGs_unchanged: true
+        hidden_body_not_reconstructed: true
+        not_a_new_character_redraw: true
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: P5W1-original-foreground-table-preserved02
+        role: author-approved-active-scene-layer
+      review:
+        author_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        preview: exports/P5W1-Spike-whole-background-2026-12-01-02/P5W1-whole-background-Spike02-proposal.png
+        status: exact-lastshown-current-cast03-approved-active
+      review_history:
+      - author_approved: false
+        active_in_pages: false
+        production_print_approved: false
+        preview: exports/P5W1-Spike-whole-background-2026-12-01-02/P5W1-whole-background-Spike02-proposal.png
+      approval:
+        date: '2026-12-01'
+        author_instruction: Aktivuje poďme dál.
+        scope: Exact lastshown current-cast03 P5W1 visible native uses/transforms and reviewed lettering only.
+          Not global/unused hidden-pixel/printapproval.
+        preview: exports/P5W1-current-Daniel14-cast-2026-12-01-03/P5W1-current-Daniel14-cast-proposal03.png
+        sha256: 7be1d8c096afa12c32a6f1a2c8600bcad92d5cca0e5bd5d84ed7d14fc1b85ba6
+        record: 00_draft/storyplot/P5W1-activation-P5W2-Spike03-2026-12-01-04/activation.json
+      activation:
+        record: 00_draft/storyplot/P5W1-activation-P5W2-Spike03-2026-12-01-04/activation.json
+        native_and_reviewed_uniform_transform_unchanged: true
+        page: 02_pages/page5.xml
+        window: P5W1
+      scene_reference_render:
+        source: 03_composition/foglar/004_005/P5W1-approved-current-cast-local-reference04.png
+        type: HONEST LOCAL XML render reference NOT MODEL-native and NEVER flat primary
+        primary_active_flat_layer: false
+    P2W5-foreground-ink-01:
+      image: 04_objects/pripravny-stolek/foglar/P2W5-foreground-ink-01.png
+      name: P2W5 — nová samostatná pripravny-stolek
+      sha256: f77009a66fcab6726495234fca37e3f96b760854216aa9e24b4cbb16f46c39c0
+      native_size:
+      - 1870
+      - 841
+      alpha_extrema:
+      - 0
+      - 255
+      content: whole-joined-foreground-table-and-supplies
+      members:
+      - pripravny-stolek
+      status: author-approved-active
+      description: 'New separate native layer for author-requested sharp P2W5 rebuild. Whole character/own hands/feet
+        or whole prop retained; current own avatar identity used directly, original scene supplies only geometry/wardrobe/pose
+        through headless crops. No blurred vignette; returned PNG/alpha unchanged. No production body/head paste,
+        pixel editing/resampling or new global identity approval. '
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: P4W5-independent-pripravny-stolek-review
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: pripravny-stolek
+        role: scene-reference
+      provenance:
+        type: builtin-imagegen-independent-layer-generation
+        date: '2026-11-26'
+        actual_references:
+        - image: 03_composition/foglar/002_003/P2W5-03.png
+          sha256: cc56f948bc91ed7b376034ddc9a7b2c5c56b94967c19048dff5c21c19fa338ef
+          role: EXACT prior interior/camera/fixed furniture registration ONLY, old people/soft edge style MUST NOT
+            transfer
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: ACTUAL PEN TECHNIQUE ONLY, not layout or cast
+        prompt: prompts/P2W5-independent-cast-layers-01.md
+        request_record: 00_draft/storyplot/P2W5-independent-cast-2026-11-26-01/pripravny-stolek-request.json
+        native_record: 00_draft/storyplot/P2W5-independent-cast-2026-11-26-01/pripravny-stolek-native.json
+        builtin_original: /Users/landrisek/.codex/generated_images/01a202f6-6886-7891-934b-0c1754c6568b/exec-9f0e0432-e392-4ae9-b654-ec9fdccf4887.png
+        native_bytes_alpha_unchanged: true
+        production_pixel_edits_or_resampling: false
+      review:
+        active_in_pages: true
+        author_drawing_approved: true
+        author_review_pending: false
+        production_print_approved: false
+        target_ppi: 600
+        placement_record: 00_draft/storyplot/P2W5-independent-cast-2026-11-26-01/placements.json
+        activation_record: 00_draft/storyplot/P2W5-independent-cast-2026-11-26-01/activation.json
+      approval:
+        date: '2026-11-26'
+        instruction: Schvaluji, použij celou verzi
+        scope: Exact complete six-layer P2W5 drawing/registered placement shown in review; no new global identity
+          or production print approval
+        record: 00_draft/storyplot/P2W5-independent-cast-2026-11-26-01/activation.json
+        print_approved: false
+    P5W4-pripravny-stolek-08:
+      image: 04_objects/pripravny-stolek/foglar/P5W4-pripravny-stolek-08.png
+      sha256: b2181634c3869009d488ae10199cbbb3b1a6be731297e2e461f808d2a8964b40
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 33
+      - 19
+      - 1294
+      - 1216
+      visible_alpha_bounds:
+      - 899
+      - 985
+      - 1294
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: scenery-layer
+      description: Přípravný stolek — bez misky a pinzety
+      native_bytes_alpha_unchanged: true
+      owned_contact_props: []
+      referenced_in:
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: P8W1-extracted-pripravny-stolek
+        role: active-render-layer
+      - page: 02_pages/page8.xml
+        window: P8W2
+        object: pripravny-stolek
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-author-requested-independent-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203a9-9f3b-7c73-a014-5a0777a0cc56/exec-2547f954-c39e-4b41-88b8-38841276e9e4.png
+        parent_image: 03_composition/foglar/004_005/P5W4-07.png
+        parent_sha256: a4aa08be4da6fe80709e791ff041fe5e4698bd7094a863344265788e386d1474
+        prompt: prompts/P5W4-decomposition-08.md
+        prompt_section: pripravny-stolek
+        prompt_sha256: 08c4aface3fe48c4bd15446a6e9c85dd62ec3b0ee29cdb8d914bddd9b492b82a
+        creation_record: 00_draft/storyplot/P5W4-decomposition-08/creation.json
+        author_subdivision: 00_draft/storyplot/P5W4-decomposition-08/author-subdivision.json
+        page_registration:
+          key: P5W4-extracted-pripravny-stolek
+          id: P5W4-extracted-pripravny-stolek
+          window: P5W4
+          image: 04_objects/pripravny-stolek/foglar/P5W4-pripravny-stolek-08.png
+          x: '-42.49523026315785'
+          y: '1534.2800000000002'
+          anchor: top_left
+          scale: '0.6839802631578947'
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Přípravný stolek — bez misky a pinzety
+        limits: Native bytes and alpha preserved; minor generative contour changes, hidden parts reconstructed;
+          no pixel-identity claim.
+        clip:
+          x0: '80'
+          y0: '1649'
+          x1: '842'
+          y1: '2366'
+        placement_revision: 00_draft/storyplot/P5W4-nurse-scale-11/working-use.json
+      approval:
+        status: author-requested-working-use
+        instruction: dekompozice na vrstvy myslím že může být každá postava samostane
+        source_composition_07_author_approved: true
+        new_visual_approval_inferred: false
+        production_print_approved: false
+      review:
+        active_working_use: true
+        effective_source_bound_ppi: 438.6091473091906
+        target_ppi: 600
+        production_print_approved: false
+        placement_instruction: to same pro P5W4
+    P4W6-pripravny-stolek-03:
+      image: 04_objects/pripravny-stolek/foglar/P4W6-pripravny-stolek-03.png
+      sha256: 8a550fb58d4ebad0b5a6812a8e76cbf2e28cf4804b4ed53fe04780294c3d4b4f
+      native_size:
+      - 1254
+      - 1254
+      alpha_bounds:
+      - 0
+      - 53
+      - 1254
+      - 1254
+      visible_alpha_bounds:
+      - 225
+      - 951
+      - 1254
+      - 1254
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: scenery-layer
+      description: Samostatný stolek s původními zásobami
+      native_bytes_alpha_unchanged: true
+      owned_contact_props: []
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-extracted-pripravny-stolek
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203a9-9f3b-7c73-a014-5a0777a0cc56/exec-c5325ad7-0481-42ec-b6b9-538f2799ce50.png
+        parent_image: 03_composition/foglar/004_005/P4W6-05.png
+        parent_sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        prompt: prompts/P4W6-decomposition-06.md
+        prompt_section: pripravny-stolek
+        prompt_sha256: 1ebe8a6ef3e6154b114591f973db7a227790248af8067571530c6fc093ebf2bb
+        references:
+        - image: 03_composition/foglar/004_005/P4W6-05.png
+          sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        creation_record: 00_draft/storyplot/P4W6-decomposition-06/creation.json
+        registration: Page-level uniform scale/translation; approximate generative registration, not pixel identity.
+      approval:
+        status: author-requested-working-use
+        instruction: Rozpadni je pak na samostane vrstvy, Daniel ať zůstane v jedné s nurse a nurse rucnik překládá
+          přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
+        new_visual_approval_inferred: false
+        production_print_approved: false
+    P4W2-pripravny-stolek-02:
+      image: 04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png
+      description: Přípravný stolek samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení;
+        vlastní poloha a kontakty obnovené jen v XML.
+      status: generated
+      content: object-layer
+      sha256: a095ac51dc391b6312402652cc51e8964d4c83b17c11c6e2be778e3a09f380cb
+      native_size:
+      - 1409
+      - 1116
+      alpha_bounds:
+      - 87
+      - 85
+      - 1409
+      - 1116
+      alpha_extrema:
+      - 0
+      - 255
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-extracted-pripravny-stolek
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-explicit-independent-decomposition
+        generated_at: '2026-11-21'
+        source_composition: 03_composition/foglar/004_005/P4W2-03.png
+        source_composition_sha256: 73e31b79a306670835408cd772999125d0a84084ac3aadb97c9a17d68c47a5f5
+        source_canvas:
+        - 1293
+        - 1216
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1ffc7-0198-7d22-a8d1-6a713975a526/exec-525ed672-fbaa-4105-85b4-0f8caf551da2.png
+        returned_canvas:
+        - 1409
+        - 1116
+        prompt: prompts/P4W2-decomposition-03.md
+        prompt_sha256: 03316e136d921591a97cea421e53c1441ba38aac1172a6dca9b2404a20baffd5
+        prompt_section: pripravny-stolek
+        generation_prompt_sha256: 5697bab7cde65cb3be6da8554400e23df76cfe12d9fd58a664d736efe67f24e9
+        original_snapshot_member: pripravny-stolek
+        author_split: Every figure independently, furniture and tent separately; author explicitly requested for
+          P4W2 only.
+        registration:
+          scale: 0.982
+          tx: -13
+          ty: 131
+          match_score: 2652
+          source_roi:
+          - 225
+          - 1000
+          - 600
+          - 1216
+        sampling: Native returned bytes and alpha preserved; no crop, resampling, interpolation or pixel editing.
+          Actual return canvas recorded; page-level projection only.
+        print_role: Working extraction; 600 effective PPI target and print approval remain pending.
+      review:
+        status: working-layers-visual-check-complete
+        active_in_pages: true
+        comparison: 00_draft/storyplot/P4W2-decomposition-03/comparison-first.jpg
+        frame_check: passed
+        scope: Original poses, contact props and camera retained; minor redrawn contours and hatching differ. Original
+          composition preserved.
+    P2W1-pripravny-stolek-02:
+      image: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-02.png
+      description: Převod přípravného stolku podle tent_ink a schváleného stanu; s lavorem a džbánem. Řidší šrafura,
+        bílé plochy a černé kontaktní stíny. První varianta s posunutou registrací, zachovaná jako neaktivní historie.
+      status: generated
+      content: object-layer-style-transition-history
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: af46fb075ec7bb342fe0c55f34bfb855e1cd6ce002bbeb8dea6bf52c308cce81
+      alpha_bounds:
+      - 0
+      - 39
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in: []
+      inventory:
+        basin: true
+        jug: true
+        rolled_bandages: 2
+        folded_cloth: same stack as original
+        small_capped_bottle: 1
+        closed_medical_case: 1
+        table_and_props: One ordinary joined object; no figures.
+      provenance:
+        type: built-in-imagegen-style-transfer
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-4f92857a-6ba5-444c-9073-0356484980ca.png
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+          sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+          input_order: 1
+          role: geometry-inventory-and-registration-edit-target
+        - source: 04_objects/tent/foglar/P2W1-tent-02.png
+          sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+          input_order: 2
+          role: author-approved-converted-environment-style
+        - source: 04_objects/tent/source/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          input_order: 3
+          role: primary-pen-technique-only
+        prompt: prompts/pripravny-stolek-ink-style-02.md
+        prompt_sha256: e4183f3d04696ebbb9fcc2ddaa7b5bf573b8c5b4f9929678aee583b554f6cdb5
+        prompt_section: P2W1-pripravny-stolek-02 — S lavorem a džbánem
+        generation_prompt_sha256: db1204e6f44eb2cf6ea764a54b0fae979770f6f9269f1f3b77b4ade69accca3a
+        requested_native_size:
+        - 3072
+        - 2048
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive candidate/history. Approx. 428.3 effective PPI at unchanged test placement; 600 PPI
+          remains the production target, author print approval pending.
+      review:
+        status: superseded-after-registration-review
+        active_in_pages: false
+        test_window: P2W1
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: false
+        main_alpha_bounds_threshold_128:
+        - 436
+        - 583
+        - 1536
+        - 1024
+        original_main_alpha_bounds_threshold_128:
+        - 479
+        - 616
+        - 1536
+        - 1024
+        sampling_ppi_at_test_placement: 428.2527881040892
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+        registration_failure: Whole group shifted left/up and lower basin completed; replaced for review by P2W1-pripravny-stolek-03.
+    P2W3-pripravny-stolek-02:
+      image: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png
+      description: Převod přípravného stolku podle tent_ink a schváleného stanu; bez lavoru. Řidší šrafura, bílé
+        plochy a černé kontaktní stíny. Neaktivní kandidát ke schválení.
+      status: approved
+      content: object-layer-style-transition-candidate
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 4e730da6d0901437d3875057ce5e53b1470297f8407a2356518fcf9779323752
+      alpha_bounds:
+      - 0
+      - 247
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-table-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-table-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: pripravny-stolek
+        role: scene-reference
+      inventory:
+        basin: false
+        jug: true
+        rolled_bandages: 2
+        folded_cloth: same stack as original
+        small_capped_bottle: 1
+        closed_medical_case: 1
+        table_and_props: One ordinary joined object; no figures.
+      provenance:
+        type: built-in-imagegen-style-transfer
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-af8ba6eb-abeb-4f94-9a9e-16559e09d540.png
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek.png
+          sha256: 3c02d547dd48780b5dacf44a9da49a3261a5dce714518b7da0fe4582b082b7ad
+          input_order: 1
+          role: geometry-inventory-and-registration-edit-target
+        - source: 04_objects/tent/foglar/P2W1-tent-02.png
+          sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+          input_order: 2
+          role: author-approved-converted-environment-style
+        - source: 04_objects/tent/source/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          input_order: 3
+          role: primary-pen-technique-only
+        prompt: prompts/pripravny-stolek-ink-style-02.md
+        prompt_sha256: e4183f3d04696ebbb9fcc2ddaa7b5bf573b8c5b4f9929678aee583b554f6cdb5
+        prompt_section: P2W3-pripravny-stolek-02 — Bez lavoru
+        generation_prompt_sha256: 31d4217e9d74b31249dfd279ea64ad03d495824d4a05ac7ca8d9a9bf5c1c4cce
+        requested_native_size:
+        - 3072
+        - 2048
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive candidate/history. Approx. 612.0 effective PPI at unchanged test placement; 600 PPI
+          remains the production target, author print approval pending.
+      review:
+        status: approved
+        active_in_pages: true
+        test_window: P2W3
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: true
+        main_alpha_bounds_threshold_128:
+        - 11
+        - 270
+        - 1529
+        - 965
+        original_main_alpha_bounds_threshold_128:
+        - 9
+        - 269
+        - 1529
+        - 966
+        sampling_ppi_at_test_placement: 611.9521912350598
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+        scope: Exact presented native table family and five P2W1–P2W4/P3W2 placements. No future conversion or production
+          print approval.
+      current_review:
+        date: '2026-11-23'
+        status: approved
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: true
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+      review_history:
+      - status: awaiting-author
+        active_in_pages: false
+        test_window: P2W3
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: false
+        main_alpha_bounds_threshold_128:
+        - 11
+        - 270
+        - 1529
+        - 965
+        original_main_alpha_bounds_threshold_128:
+        - 9
+        - 269
+        - 1529
+        - 966
+        sampling_ppi_at_test_placement: 611.9521912350598
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+      current_review_history:
+      - date: '2026-11-23'
+        status: awaiting-author
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: false
+    P3W2-pripravny-stolek-04:
+      image: 04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-04.png
+      description: Převod přípravného stolku podle tent_ink a schváleného stanu; bez lavoru a džbánu. Řidší šrafura,
+        bílé plochy a černé kontaktní stíny. Neaktivní kandidát ke schválení.
+      status: approved
+      content: object-layer-style-transition-candidate
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 527e0c44f2d63621763be3e0fe8ccabc31ab2c611a110775c3e87d9ba0023468
+      alpha_bounds:
+      - 0
+      - 33
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: P5W2-table-ink-04
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: pripravny-stolek
+        role: scene-reference
+      inventory:
+        basin: false
+        jug: false
+        rolled_bandages: 2
+        folded_cloth: same stack as original
+        small_capped_bottle: 1
+        closed_medical_case: 1
+        table_and_props: One ordinary joined object; no figures.
+      provenance:
+        type: built-in-imagegen-style-transfer
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-0f2c8fe6-55a4-4b2f-96f2-45f7bbb09206.png
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png
+          sha256: 89df0adee8db1a3481e3a1799442ffe89145259d71920af0115feaff2d6e5284
+          input_order: 1
+          role: geometry-inventory-and-registration-edit-target
+        - source: 04_objects/tent/foglar/P2W1-tent-02.png
+          sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+          input_order: 2
+          role: author-approved-converted-environment-style
+        - source: 04_objects/tent/source/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          input_order: 3
+          role: primary-pen-technique-only
+        prompt: prompts/pripravny-stolek-ink-style-02.md
+        prompt_sha256: e4183f3d04696ebbb9fcc2ddaa7b5bf573b8c5b4f9929678aee583b554f6cdb5
+        prompt_section: P3W2-pripravny-stolek-04 — Bez lavoru a džbánu
+        generation_prompt_sha256: 1fe6d5dd578e1dd742e75b8931eb56c2d7170c3189143a6748e54ecdae0e03ed
+        requested_native_size:
+        - 3072
+        - 2048
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive candidate/history. Approx. 612.0 effective PPI at unchanged test placement; 600 PPI
+          remains the production target, author print approval pending.
+      review:
+        status: approved
+        active_in_pages: true
+        test_window: P3W2
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: true
+        main_alpha_bounds_threshold_128:
+        - 7
+        - 271
+        - 1528
+        - 963
+        original_main_alpha_bounds_threshold_128:
+        - 10
+        - 269
+        - 1528
+        - 965
+        sampling_ppi_at_test_placement: 611.9521912350598
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+        scope: Exact presented native table family and five P2W1–P2W4/P3W2 placements. No future conversion or production
+          print approval.
+      current_review:
+        date: '2026-11-23'
+        status: approved
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: true
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+      review_history:
+      - status: awaiting-author
+        active_in_pages: false
+        test_window: P3W2
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: false
+        main_alpha_bounds_threshold_128:
+        - 7
+        - 271
+        - 1528
+        - 963
+        original_main_alpha_bounds_threshold_128:
+        - 10
+        - 269
+        - 1528
+        - 965
+        sampling_ppi_at_test_placement: 611.9521912350598
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+      current_review_history:
+      - date: '2026-11-23'
+        status: awaiting-author
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: false
+    P2W1-pripravny-stolek-03:
+      image: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png
+      description: Převod přípravného stolku podle tent_ink a schváleného stanu; s lavorem a džbánem. Řidší šrafura,
+        bílé plochy a černé kontaktní stíny. Neaktivní kandidát ke schválení.
+      status: approved
+      content: object-layer-style-transition-candidate
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3
+      alpha_bounds:
+      - 49
+      - 23
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-table-ink-03
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-table-ink-03
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: pripravny-stolek
+        role: scene-reference
+      inventory:
+        basin: true
+        jug: true
+        rolled_bandages: 2
+        folded_cloth: same stack as original
+        small_capped_bottle: 1
+        closed_medical_case: 1
+        table_and_props: One ordinary joined object; no figures.
+      provenance:
+        type: built-in-imagegen-registration-correction
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-34c5db44-23b4-4baf-9f31-f186d1f870f0.png
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+          sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+          input_order: 1
+          role: sole-original-geometry-inventory-and-registration
+        - source: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-02.png
+          sha256: af46fb075ec7bb342fe0c55f34bfb855e1cd6ce002bbeb8dea6bf52c308cce81
+          input_order: 2
+          role: simplified-pen-style-only
+        - source: 04_objects/tent/source/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          input_order: 3
+          role: primary-pen-technique-only
+        prompt: prompts/pripravny-stolek-ink-style-02.md
+        prompt_sha256: e4183f3d04696ebbb9fcc2ddaa7b5bf573b8c5b4f9929678aee583b554f6cdb5
+        prompt_section: P2W1-pripravny-stolek-03 — oprava registrace
+        generation_prompt_sha256: 7ecdcbb44c64fda3b1679b425c8249a570ba641ebeb9dc7b1a9abdf25b80a47a
+        requested_native_size:
+        - 1536
+        - 1024
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive candidate/history. Approx. 428.3 effective PPI at unchanged test placement; 600 PPI
+          remains the production target, author print approval pending.
+      review:
+        status: approved
+        active_in_pages: true
+        test_window: P2W1
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: true
+        main_alpha_bounds_threshold_128:
+        - 480
+        - 615
+        - 1536
+        - 1024
+        original_main_alpha_bounds_threshold_128:
+        - 479
+        - 616
+        - 1536
+        - 1024
+        sampling_ppi_at_test_placement: 428.2527881040892
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+        scope: Exact presented native table family and five P2W1–P2W4/P3W2 placements. No future conversion or production
+          print approval.
+      current_review:
+        date: '2026-11-23'
+        status: approved
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: true
+        approved_at: '2026-11-23'
+        author_instruction: Aktivuj
+        activation: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json
+      review_history:
+      - status: awaiting-author
+        active_in_pages: false
+        test_window: P2W1
+        comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+        scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+        geometry_approval: false
+        main_alpha_bounds_threshold_128:
+        - 480
+        - 615
+        - 1536
+        - 1024
+        original_main_alpha_bounds_threshold_128:
+        - 479
+        - 616
+        - 1536
+        - 1024
+        sampling_ppi_at_test_placement: 428.2527881040892
+        frame_check: Passed for staged full page; no frame gaps.
+        visual_findings: Correct per-state inventory; sparse hatching and larger white fields, preserved native
+          full-canvas registration in selected variants. Minor redraw differences require author review.
+      current_review_history:
+      - date: '2026-11-23'
+        status: awaiting-author
+        context: Reinspected unchanged existing candidate after P3W5 completion, current pages2–3 at original placements.
+          No new generation.
+        preview: exports/ink-style-table-review-2026-11-23/comparison.png
+        record: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json
+        active_in_pages: false
+    P2W1-pripravny-stolek:
+      image: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+      description: Přípravný stolek s vybavením — boční kamera. Registrované celé plátno stejné projekce; průhledné
+        okolí, zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+      alpha_bounds:
+      - 445
+      - 224
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: pripravny-stolek
+        role: historical-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: pripravny-stolek
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-c1f26b5b-e9a4-4eee-807b-7ad419ac0f4b.png
+        source_at_creation: 04_objects/tent/corbusier/tent-interior-03.png
+        source: 04_objects/tent/foglar/tent-interior-03.png
+        source_sha256: 8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf
+        target: interior-table
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: interior-table
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: a836e1b52567ad771d955d8a3085be6da3d386575a170c33f9e6e28e10cc7b10
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
+          interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
+          XML.
+        image_at_creation: 04_objects/pripravny-stolek/corbusier/P2W1-pripravny-stolek.png
+      contents: Visible table and the supplies resting on it are one group; exterior projection also retains the
+        bucket below.
+      path_history:
+      - image: 04_objects/pripravny-stolek/corbusier/P2W1-pripravny-stolek.png
+        sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+        moved_to: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar; image bytes unchanged.
+    P1W1-pripravny-stolek:
+      image: 04_objects/pripravny-stolek/foglar/P1W1-pripravny-stolek.png
+      description: Přípravný stolek s vybavením — pohled zvenku. Registrované celé plátno stejné projekce; průhledné
+        okolí, zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: exterior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 86e9002552761d4637177b17291c8e5a536335ba0716522061f3101162780e2d
+      alpha_bounds:
+      - 0
+      - 95
+      - 1452
+      - 936
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page3.xml
+        object: P3W1-pripravny-stolek
+        role: inactive-render-history
+        window: P3W1
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-7cd3b9f4-d2af-4ba1-bc86-411ca0dbaef4.png
+        source_at_creation: 04_objects/tent/corbusier/tent-exterior-03.png
+        source: 04_objects/tent/foglar/tent-exterior-03.png
+        source_sha256: 992d04f4072775f9153558f2930c65b8005bcc6f9d8475d98261d4e0518dc504
+        target: exterior-table
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: exterior-table
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: edd699635e2e5abdcc6ae060ec9fbbe3835d2a44e78f977e622a3e1c90c962e3
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
+          interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
+          XML.
+        image_at_creation: 04_objects/pripravny-stolek/corbusier/P1W1-pripravny-stolek.png
+      contents: Visible table and the supplies resting on it are one group; exterior projection also retains the
+        bucket below.
+      path_history:
+      - image: 04_objects/pripravny-stolek/corbusier/P1W1-pripravny-stolek.png
+        sha256: 86e9002552761d4637177b17291c8e5a536335ba0716522061f3101162780e2d
+        moved_to: 04_objects/pripravny-stolek/foglar/P1W1-pripravny-stolek.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar; image bytes unchanged.
+    P2W3-pripravny-stolek:
+      image: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek.png
+      description: 'Přípravný stolek bez lavoru: souvislá dřevěná deska, džbán, svinuté a složené látky, lahvička
+        a kufřík. Stejná šikmá kamera, těsnější nativní výřez pracovního fragmentu. Průhledné okolí, bílé vnitřní
+        plochy.'
+      status: generated
+      content: object-layer
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 3c02d547dd48780b5dacf44a9da49a3261a5dce714518b7da0fe4582b082b7ad
+      alpha_bounds:
+      - 0
+      - 76
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: pripravny-stolek
+        role: previous-scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: pripravny-stolek
+        role: previous-scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page5.xml
+        window: P5W3
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: pripravny-stolek
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: pripravny-stolek
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-clean-table-without-basin
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-a9bc03f4-3814-474f-a908-196ac20711a1.png
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+          sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+          input_order: 1
+        - source: 00_draft/storyplot/P2W3-nurse-basin-context-04.png
+          sha256: 3c2b42a2ea1c54d160821a617d93828c3a97a458bfa0d72fc5a59810e2557549
+          input_order: 2
+        prompt_file: prompts/P2W3-nurse-basin-04.md
+        prompt_file_sha256: 29d75013018bdcf7a53275e64a21ca24d90e1ebecd510889bf4e4b7ea9021c3f
+        generation_prompt_sha256: 47b96ce0f11677e348013e0d05d2e120cf10d8304207991ee12e4e451ba819d3
+        creation_page_sha256: d2cd06fdcfb3880ed6a9c11bf6884cae47af918988d438797c8ef56534074974
+        native_returned_px:
+        - 1536
+        - 1024
+        sampling: Native built-in output copied byte-for-byte. No resizing, interpolation or procedural artwork
+          editing.
+        print_role: Generated working artwork; prior pose acceptance is not approval of this new PNG or production
+          printing.
+      contents: Table wood, jug, cloth rolls, folded cloths, bottle and supply case. No basin; the P2W3 basin belongs
+        to nurse.
+    P3W2-pripravny-stolek-03:
+      image: 04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png
+      description: Původní přípravný stolek z P2W4 v přesné registraci, bez velkého lavoru a bez džbánu, který právě
+        používá Petra. Kufřík, malá lahvička a látky zůstávají.
+      status: generated
+      content: object-layer
+      native_size:
+      - 1536
+      - 1024
+      sha256: 89df0adee8db1a3481e3a1799442ffe89145259d71920af0115feaff2d6e5284
+      alpha_bounds:
+      - 0
+      - 21
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: pripravny-stolek
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        object: P5W2-pripravny-stolek
+        role: inactive-render-history
+        window: P5W2
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: pripravny-stolek
+        role: previous-scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-pripravny-stolek
+        role: prepared-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: pripravny-stolek
+        role: previous-scene-reference
+      provenance:
+        type: built-in-imagegen-object-layer
+        generated_at: '2026-11-21'
+        prompt_file: prompts/P3W2-p2w4-camera-layers-03.md
+        prompt_file_sha256: 741d0955a2b63968db15c3e7a5c6d026e0475ec2b68033e0922cffd28f122c5c
+        sampling: Native ImageGen PNG copied byte-for-byte; no resizing or interpolation. Placement belongs to page
+          XML.
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-0f6e65f1-796a-4f16-9493-16dacf5ebd60.png
+        generation_prompt_sha256: 54aa7a8beccec0da82305c422aa1a22111f24244f18eb89b587b2ac939402d62
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek.png
+          sha256: 3c02d547dd48780b5dacf44a9da49a3261a5dce714518b7da0fe4582b082b7ad
+    P5W2-pripravny-stolek-06:
+      image: 04_objects/pripravny-stolek/foglar/P5W2-pripravny-stolek-06.png
+      sha256: 8f026b811ffbd02cea4a7b561ad5734c3685d1d9f920dca255561d1e58afc730
+      native_size:
+      - 1293
+      - 1216
+      alpha_bounds:
+      - 0
+      - 83
+      - 1293
+      - 1216
+      visible_alpha_bounds:
+      - 868
+      - 870
+      - 1293
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: object-layer
+      description: Původní stolek s kelímkem a stočenou látkou
+      members:
+      - pripravny-stolek
+      native_bytes_alpha_unchanged: true
+      owned_contact_props:
+      - původní stolek, malý kelímek a stočená látka; bez kontaktní misky/pinzety
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-extracted-pripravny-stolek
+        role: historical-render-layer
+      provenance:
+        type: built-in-imagegen-author-requested-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203af-66c4-7110-8fb2-59a5393272b2/exec-7ab568d4-7829-498d-be81-9c5a80b081ca.png
+        parent_image: 03_composition/foglar/004_005/P5W2-06.png
+        parent_sha256: f6cf9cdca97b27eff88abed6288800f4a69dc2bb63b44378ac9cc9078cc4ebb3
+        prompt_section: pripravny-stolek
+        prompt_sha256: 517e5f367dcbae1cec3bd00e2cf893e383248e9d7f1359594c789a4309078029
+        references:
+        - image: 03_composition/foglar/004_005/P5W2-06.png
+          sha256: f6cf9cdca97b27eff88abed6288800f4a69dc2bb63b44378ac9cc9078cc4ebb3
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+        creation_record: 00_draft/storyplot/P5W2-decomposition-07/creation.json
+        registration: Uniform page scale/translation; native canvas/alpha unchanged; approximate generative registration.
+      approval:
+        status: author-requested-working-decomposition
+        instruction: Pouzi a pak nech rozpadnout na vrstvy, spike Petra a Daniel Tvoří jednu vrstvu ve složce Daniel
+        scope: Approved source 06 and requested layer use; no print/future drawing approval.
+      review:
+        active_in_pages: false
+        effective_ppi: 508.78661087866107
+        target_effective_ppi: 600
+        print_approved: false
+      joined_into:
+        image: 04_objects/nurse/foglar/P5W2-nurse-02.png
+        subject: nurse
+        window: P5W2
+        record: 00_draft/storyplot/P5W2-nurse-table-join-09/working-use.json
+style_transition:
+  target: 04_objects/tent/source/tent_ink.png
+  target_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+  candidate_status: awaiting-author-review
+  selected_variants:
+  - original: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+    candidate: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png
+    sha256: bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3
+    state: S lavorem a džbánem
+  - original: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek.png
+    candidate: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png
+    sha256: 4e730da6d0901437d3875057ce5e53b1470297f8407a2356518fcf9779323752
+    state: Bez lavoru
+  - original: 04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png
+    candidate: 04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-04.png
+    sha256: 527e0c44f2d63621763be3e0fe8ccabc31ab2c611a110775c3e87d9ba0023468
+    state: Bez lavoru a džbánu
+  comparison: 00_draft/storyplot/ink-style-table-02/comparison-02.jpg
+  scene_comparison: 00_draft/storyplot/ink-style-table-02/context-02.jpg
+  policy: Preserve per-state inventories and registered canvases. No live activation until author approval.

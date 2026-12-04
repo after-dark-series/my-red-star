@@ -1,0 +1,6 @@
+$kind: http-request
+name: 09 delete-window-object
+description: Odstraní objekt z XML okna včetně strukturovaných vazeb a členství v dekompozici. ID určuje URL a musí přesně odpovídat XML včetně velikosti písmen; složka v 04_objects není nutná, Body se neposílá. Katalog, PNG a render vrstvy zachová. Bez OpenAI.
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/object/Towel"
+method: DELETE
+order: 9000

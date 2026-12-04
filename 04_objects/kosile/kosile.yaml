@@ -1,0 +1,58 @@
+version: 2
+name: Půjčená košile
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P5W4-kosile-only-01:
+      image: 04_objects/kosile/foglar/P5W4-kosile-only-01.png
+      sha256: 3d8c61332baaf79ba0409f9d971410df29fb8917b2a0e9739fef321d08ea6e6c
+      native_size:
+      - 1206
+      - 1305
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 255
+      alpha_bounds:
+      - 0
+      - 0
+      - 1160
+      - 1289
+      visible_alpha_bounds:
+      - 112
+      - 3
+      - 1043
+      - 1286
+      name: Samostatná dlouhá dvoukapsová košile — póza10
+      status: generated-unplaced-clothing-reference
+      content: garment-only-layer
+      description: Pouze prázdná světlá dlouhá košile se dvěma dolními kapsami, oběma dlouhými pokrčenými rukávy/manžetami
+        a otevřeným předkem. Bez osoby, těla, rukou, obličeje a slipů. Nativní1206x1305RGBA/alpha beze změny; samostatný oděvní
+        podklad pro autora vybranou04.
+      contains_person: false
+      native_bytes_alpha_unchanged: true
+      referenced_in: []
+      provenance:
+        type: builtin-imagegen-explicit-shirt-only-extraction
+        date: '2026-11-25'
+        native_source: /Users/landrisek/.codex/generated_images/01a203af-66c4-7110-8fb2-59a5393272b2/exec-b1db89ad-4390-4f5a-9fbd-d8197d7f8482.png
+        direct_references:
+        - image: 00_draft/storyplot/P5W4-daniel-Canon04-shirt-first-2026-11-25-70/inputs/shirt-area-no-old-head-native.png
+          sha256: a299fc8e740e5d65c13b778a8dad45ff59f63b87a6c69b0ccb35044cd3867a7f
+          native_size:
+          - 610
+          - 660
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_size:
+          - 1536
+          - 1024
+        prompt: prompts/P5W4-daniel-Canon04-shirt-first-12.md
+        exact_prompt: 00_draft/storyplot/P5W4-daniel-Canon04-shirt-first-2026-11-25-70/shirt/prompt.txt
+        creation_record: 00_draft/storyplot/P5W4-daniel-Canon04-shirt-first-2026-11-25-70/creation.json
+        native_record: 00_draft/storyplot/P5W4-daniel-Canon04-shirt-first-2026-11-25-70/shirt/native.json
+      review:
+        author_drawing_approved: false
+        active_in_pages: false
+        production_print_approved: false

@@ -1,0 +1,6 @@
+$kind: http-request
+name: 51 lazura-state
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/lazura'
+method: GET
+order: 51000
+description: Stav běžící úlohy a uložené AI lazury okna. Bez volání OpenAI.

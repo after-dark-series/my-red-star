@@ -1,0 +1,5 @@
+$kind: http-request
+name: 60 layer-foglar-state
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers/foglar'
+method: GET
+order: 60000

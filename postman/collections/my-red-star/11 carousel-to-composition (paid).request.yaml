@@ -1,0 +1,20 @@
+$kind: http-request
+name: 11 carousel-to-composition (paid)
+description: Jediné generovací volání kompozice, stejné jako tlačítko v Composition.
+  Nejprve GET stejné adresy s ?format=json; z odpovědi zkopíruj revision a vybrané
+  key/image z references do carousel.layers. Příklad obsahuje jen Daniel; pro celou scénu
+  přidej všechny požadované podklady. Prázdná revision záměrně neprojde validací.
+  dry_run true připraví audit bez placeného API; false vytvoří novou vypnutou variantu.
+  Žádné automatické přílohy ze scény. Při async true a dry_run false vrací 202 s ID
+  úlohy; stav i návrh přečti přes GET ?format=json v jobs, také po přerušení spojení.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition'
+method: POST
+order: 11000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"async\": true,\n  \"dry_run\": true,\n  \"style\": \"storyboard\"\
+    ,\n  \"carousel\": {\n    \"revision\": \"\",\n    \"layers\": [\n      {\n  \
+    \      \"key\": \"scene:eli\",\n        \"image\": \"04_objects/eli/storyboard/P12W3-eli.png\"\
+    \n      }\n    ]\n  }\n}"

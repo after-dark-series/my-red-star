@@ -1,0 +1,16 @@
+$kind: http-request
+name: 08 update-window-object
+description: 'PATCH uloží pouze poslané atributy objektu do XML. {"disabled": true} vypne objekt, false
+  ho zapne. Neuvedené atributy zůstanou zachované. Aktuální hodnoty načti samostatným GET requestem. ID
+  v URL musí přesně odpovídat objektu v XML, včetně velikosti písmen; složka v 04_objects není nutná;
+  případné id v Body musí být stejné. Hotové PNG se nemění. Bez OpenAI.'
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/object/daniel'
+method: PATCH
+order: 8000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"description\": \"Daniel podle jeho vlastní vybrané reference; pózu a dění určuje textový\
+    \ návrh okna.\",\n  \"reference\": {\n    \"type\": \"realistic\",\n    \"name\": \"daniel.png\"\n\
+    \  }\n}\n"

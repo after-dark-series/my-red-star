@@ -1,0 +1,17 @@
+# P7W4 — škádlení u stanu
+
+Vestavěný ImageGen, první pracovní kresba.
+
+```text
+Vytvoř JEDNU novou komiksovou kresbu P7W4, navazující na přiložené P7W3. Use case: illustration-story. Téměř čtvercový poměr758:713, ideálně nativně1516×1426 nebo větší skutečný detail. Samostatný celý panel bez rámu a bez textu.
+
+ROLE PŘÍLOH:
+1. P7W3.png: návazné identity Petry a Spikea, běžné mladé proporce a exteriér obytných táborových podsadových stanů. Ostatní lidé a ohniště jsou v této nové scéně mimo výřez.
+2. P7W2.png: SCHVÁLENÉ tváře a účesy Petry (světlý nízký vlnitý culík) a Spikea (husté těsné kudrny, vyšší). Žádná nová identita.
+3. tent_ink.png: pouze proměnlivá technika pera, nepravidelný tah, úsporné směrové šrafy, černé stíny a tiché bílé plochy. Nepřenášej jeho interiér, nábytek, lidi ani sépiový podklad.
+
+SCÉNA: Po krátké večerní elipse po rozchodu od ohně jsou Petra a Spike SAMI u vstupu do Danielova a Spikeova společného obytného podsadového stanu. Všichni ostatní mimo výřez. Čistý blízký dvojzáběr od hlav přibližně ke kolenům, čitelné vlastní ruce a vstup mezi plátěnými cípy. Nad oběma hlavami ponech velkou klidnou bílou rezervu pro budoucí dvě krátké bubliny, ale nic teď nepiš ani nekresli bubliny.
+PETRA je vlevo. Vlastní mladá hladká osmnáctiletá tvář, světlé vlnité vlasy s nízkým culíkem a několika volnými pramínky, stejné jednoduché táborové kraťasy, pásek a běžné vlastní boty pokud viditelné. NOVÝ VEČERNÍ ODĚV: místo předchozí knoflíkové táborové košile má JEDNODUCHÉ NEPRŮSVITNÉ SVĚTLÉ TRIČKO s krátkými rukávy, bez knoflíků a límce, běžný volný střih s kulatým výstřihem. Převlékla se během časové elipsy mimo obraz. Tričko je úplně oblečené, sahá do pasu, kraťasy zapnuté. S pobaveně zdviženým obočím a úsměvem pohlédne Spikeovi do očí a škádlí ho kvůli stanové domluvě. Svou vlastní PRAVOU rukou ho sama vezme za jeho volnou vlastní PRAVOU ruku, druhou paži má volně při těle. Jeden přirozený jednoduchý úchop, jednotlivé vlastní paže vedou souvisle k vlastním ramenům. Sama se mírně natočí ke vstupu a udělá krok dovnitř, sebejistě a hravě.
+SPIKE je vpravo, pořád vyšší, vlastní husté těsné tmavé kudrny, holý trup, světlé kraťasy, vlastní boty pokud viditelné. Vlastní LEVOU rukou přidržuje odhrnutý cíp vchodu stranou. Pravou ruku nechává Petře v jejím úchopu. Dívá se jí s přátelským mírně pobaveným úsměvem do očí a odpovídá. Vzájemná náklonnost a lehké škádlení, uvolněná ramena, žádná póza pro diváka. OBA JSOU PŘESNĚ18LETÍ dospělí, mladé hladké tváře a obyčejné mladé postavy.
+Stan je táborový obytný stan s plátěnou sedlovou střechou nad NÍZKOU DŘEVĚNOU PODSADOU, stejného typu jako za nimi v P7W3. Jeho čelní vstup je volný až k podlaze a oba vlastní kontakty s plátnem jsou srozumitelné. Jasně vidíme část trojúhelníkového čela a jednu souvislou ŠIROKOU BOČNICI směrem doprava dozadu, jednoduché přední švy, napínací šňůru a nízká vodorovná prkna podsady. Tuto konkrétní geometrii musí být snadné zopakovat v příštím záběru zvenčí na tutéž bočnici. Uvnitř jen klidná světlá plocha, žádné zdravotnické vybavení. Kytara je už odložená mimo obraz. Pozdní večer u lesa, pouze několik černých stromových siluet při okraji, stan a postavy převážně bílé. Celá kresba jen černý inkoust na ČISTÉ BÍLÉ, žádná sépie nebo barevné světlo. V příštím okně bude svítit vnitřní lucerna, zde zatím hlavní motiv oba lidé a vchod. Žádný text, žádné bubliny, písmena, podpis, rám nebo koláž. Dvě postavy přesně, žádné další siluety. Mladé tváře z referencí zachovat jako jejich vlastní.
+```

@@ -1,0 +1,8 @@
+$kind: http-request
+name: 61 object-library-image
+url: '{{baseUrl}}/objects/library/image'
+method: GET
+order: 61000
+queryParams:
+- key: image
+  value: 04_objects/eli/foglar/P12W1-eli.png

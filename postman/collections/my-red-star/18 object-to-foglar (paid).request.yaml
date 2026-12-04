@@ -1,0 +1,22 @@
+$kind: http-request
+name: 18 object-to-foglar (paid)
+description: >-
+  Převede Maxův konkrétní PNG ze zadaného stylu do nové varianty Foglar.
+  width_mm je tisková šířka celého plátna, zde 60 mm pro Page 1; služba spočítá alespoň 600 PPI.
+  dry_run true pouze uloží prompt a audit. Pro placené generování nastav dry_run false.
+  Zdroj i aktivní stránka zůstanou zachované; nový PNG a YAML záznam budou ve foglar.
+  Existující cílová varianta se nepřepisuje (409). Výsledek vyžaduje vizuální kontrolu.
+url: "{{baseUrl}}/object/max/foglar"
+method: POST
+order: 18000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "type": "watercolor",
+      "name": "P1W1-max.png",
+      "width_mm": 60,
+      "dry_run": true
+    }

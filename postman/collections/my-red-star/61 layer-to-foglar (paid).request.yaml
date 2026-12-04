@@ -1,0 +1,10 @@
+$kind: http-request
+name: 61 layer-to-foglar (paid)
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers/foglar'
+method: POST
+order: 61000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"key\": \"{{layerKey}}\"\n}"

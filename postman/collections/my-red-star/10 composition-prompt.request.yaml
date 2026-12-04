@@ -1,0 +1,6 @@
+$kind: http-request
+name: 10 composition-prompt
+description: "Vrací prostý text promptu pro copy-paste do ChatGPT, s odkazy na názvy obrázků. Reference zkopíruje do ~/Downloads/PnWn (existující složku použije znovu a aktualizuje reference); cestu vrací hlavička X-Reference-Directory. Bez OpenAI. Parametr style: storyboard, watercolor nebo foglar."
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/composition/prompt"
+method: GET
+order: 10000

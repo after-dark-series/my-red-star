@@ -1,0 +1,27 @@
+# Generated pages, exports and disposable caches
+/06_print/
+/exports/
+/cache/
+
+# Local configuration and environments
+/.env
+/.env.*
+!/.env.example
+/.venv/
+/venv/
+/node_modules/
+/server/tests/browser/node_modules/
+
+# Local pipeline history, sandbox workspaces and process files
+/artifacts/
+/.sandbox/
+/sandbox-page*.zip
+/tmp/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS metadata
+.DS_Store

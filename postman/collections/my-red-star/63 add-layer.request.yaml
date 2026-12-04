@@ -1,0 +1,9 @@
+$kind: http-request
+name: 63 add-layer
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers'
+method: POST
+order: 63000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"image\": \"04_objects/eli/foglar/P12W1-eli.png\"\
+    \n}"

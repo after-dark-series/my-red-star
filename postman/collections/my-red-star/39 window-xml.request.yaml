@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/xml"
+method: GET
+order: 39000
+description: Pouze XML okna, žádné generování ani mazání PNG. page a window nastav v proměnných kolekce. GET vrací xml a revision; PUT nahrazuje celé okno. Před PUT/DELETE načti GET a zkopíruj revision do proměnné revision. Pro POST vyber dosud neexistující číslo okna na existující stránce.

@@ -1,0 +1,310 @@
+version: 2
+name: Táborová umývárka
+kind: environment
+path_base: repository
+styles:
+  foglar:
+    P1W2-layered-clean-background-15:
+      image: 04_objects/umyvarka/foglar/P1W2-layered-clean-background-15.png
+      name: P1W2 — Pozadí + žlab + prověšená sukně
+      sha256: be6979da6e6e6f24dc13a0e92ac4a940a196581ce2344725ecc113e95e479e2d
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      status: author-selected-active-independent-scene-layer
+      canonical: false
+      content: environment-with-contact-skirt
+      members:
+      - umyvarka
+      do_not_use_as_global_identity_or_body_master: true
+      description: Pozadí + žlab + prověšená sukně. Samostatná uložená vrstva rozdělené scény, nikoli nový avatar.
+      provenance:
+        type: builtin-imagegen-explicit-scene-decomposition
+        actual_request: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W2-background-request.json
+        actual_inputs:
+        - path: 03_composition/foglar/001/P1W2-current-avatars-Adela-crouching-18.png
+          sha256: 282e4078bcb5a9eaf825ca3664f4d796ac92fed85617860ab0897299fac0dd2b
+          native_size:
+          - 1293
+          - 1216
+          mode: RGB
+          role: Exact existing scene EDIT TARGET for decomposition, NOT identity/pose-redraw master
+          resampled: false
+        - path: 04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png
+          sha256: 7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df
+          native_size:
+          - 1293
+          - 1217
+          mode: RGB
+          role: EMPTY NONCHARACTER hidden-construction reference ONLY; no duplicate folded shirt
+          resampled: false
+        actual_prompt: prompts/P1W2-independent-background-21.md
+        actual_builtin_calls: 1
+        native_original: /Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-0a2fc0f7-f13a-4a0c-81b6-90dbcd0302e5.png
+        native_byteexact_copy: true
+        source_retouch_resize_alpha_repair: false
+        parent_scene_edit_target: 03_composition/foglar/001/P1W2-current-avatars-Adela-crouching-18.png
+        canonical_avatars_directly_attached_to_this_call: false
+      review:
+        author_approved: true
+        active_in_pages: true
+        approval: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/approval.json
+        global_identity_or_body_master_changed: false
+        production_print_approved: false
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: umyvarka
+        key: P3W2-independent-background21
+        role: active-independent-native-scene-layer
+      reuse:
+        imagegen_on_render: false
+        standalone_source: 04_objects/umyvarka/foglar/P1W2-layered-clean-background-15.png
+        recipe: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W2-layer-manifest.json
+    P1W3-layered-clean-background-01:
+      image: 04_objects/umyvarka/foglar/P1W3-layered-clean-background-01.png
+      name: P1W3 — Pozadí + žlab + prověšená sukně
+      sha256: 6b7cf08a237219510b06fd5412982a3c77525cff27f89240e23cc87e3eec3b9d
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      status: author-selected-active-independent-scene-layer
+      canonical: false
+      content: environment-with-contact-skirt
+      members:
+      - umyvarka
+      do_not_use_as_global_identity_or_body_master: true
+      description: Pozadí + žlab + prověšená sukně. Samostatná uložená vrstva rozdělené scény, nikoli nový avatar.
+      provenance:
+        type: builtin-imagegen-explicit-scene-decomposition
+        actual_request: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-request.json
+        actual_inputs:
+        - path: 03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-08.png
+          sha256: 6b1de2fed76fe5644f03240ada55b7aab54e7f9e29ef157648ac63b2158d6e13
+          native_size:
+          - 1293
+          - 1216
+          mode: RGB
+          role: Exact existing scene EDIT TARGET for decomposition, NOT identity/pose-redraw master
+          resampled: false
+        - path: 04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png
+          sha256: 7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df
+          native_size:
+          - 1293
+          - 1217
+          mode: RGB
+          role: EMPTY NONCHARACTER hidden-construction reference ONLY; no duplicate folded shirt
+          resampled: false
+        actual_prompt: prompts/P1W3-independent-background-21.md
+        actual_builtin_calls: 1
+        native_original: /Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-5ff7cf57-13ed-497a-bd86-e20b6fc51554.png
+        native_byteexact_copy: true
+        source_retouch_resize_alpha_repair: false
+        parent_scene_edit_target: 03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-08.png
+        canonical_avatars_directly_attached_to_this_call: false
+      review:
+        author_approved: true
+        active_in_pages: true
+        approval: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/approval.json
+        global_identity_or_body_master_changed: false
+        production_print_approved: false
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: umyvarka
+        key: P3W3-independent-background21
+        role: active-independent-native-scene-layer
+      reuse:
+        imagegen_on_render: false
+        standalone_source: 04_objects/umyvarka/foglar/P1W3-layered-clean-background-01.png
+        recipe: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-layer-manifest.json
+    P1W2-whole-background-draped-skirt-14:
+      image: 04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png
+      sha256: 7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df
+      native_size:
+      - 1293
+      - 1217
+      mode: RGB
+      status: historical-author-approved-P1W2-layer-retained-disabled
+      content: one-whole-environment-and-physically-draped-skirt-contact-object
+      canonical: false
+      description: 'Nové celé pozadí14 s umývárkou a krátkou tmavou sukní fyzicky prověšenou přes přední kovový
+        lem: pas a část látky uvnitř, přirozený ohyb přes hranu a volně visící spodní panel vysoko nad zemí. Jeden
+        společný kontaktní objekt, žádná nalepená samostatná sukně a žádné osoby.'
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: empty-washstand
+        role: actual-direct-input-of-unapproved-two-girls-proposal
+        via: 03_composition/foglar/001/P1W2-current-avatars-anklet-shirt-two-girls-17.png
+        request: 00_draft/storyplot/P1W2-P1W3-current-avatars-two-girls-2026-11-28-19/P1W2-request.json
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: empty-washstand
+        role: actual-direct-input-of-unapproved-two-girls-proposal
+        via: 03_composition/foglar/001/P1W3-current-avatars-both-girls-react-06.png
+        request: 00_draft/storyplot/P1W2-P1W3-current-avatars-two-girls-2026-11-28-19/P1W3-request.json
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: empty-washstand
+        role: actual-direct-input-of-unapproved-two-girls-proposal
+        via: 03_composition/foglar/001/P1W2-current-avatars-Adela-crouching-18.png
+        request: 00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W2-request.json
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: empty-washstand
+        role: actual-direct-input-of-unapproved-two-girls-proposal
+        via: 03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-08.png
+        request: 00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W3-request08.json
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: empty-washstand
+        role: actual-direct-input-of-internal-wide-composition07-QA
+        via: 03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-07.png
+        request: 00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W3-request.json
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: empty-washstand
+        role: actual-direct-noncharacter-input-of-background-restoration
+        via: 04_objects/umyvarka/foglar/P1W2-layered-clean-background-15.png
+        record: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W2-background-request.json
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: empty-washstand
+        role: actual-direct-noncharacter-input-of-background-restoration
+        via: 04_objects/umyvarka/foglar/P1W3-layered-clean-background-01.png
+        record: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-request.json
+      provenance:
+        type: builtin-imagegen-whole-background-and-skirt-together
+        actual_direct_inputs:
+        - path: /Users/landrisek/workspace/my-red-star/04_objects/umyvarka/foglar/P1W2-empty-washstand-edit-native-09.png
+          role: Whole EMPTY environment layout/camera/scale reference, regenerate whole background with integrated
+            drape
+          sha256: 6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723
+          native_size:
+          - 1293
+          - 1216
+          mode: RGB
+        - path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/P8W3-Adela-standing-mouth-2026-11-26-01/inputs/tent-ink-NONCHARACTER-pen-native.png
+          role: Actual NONCHARACTER pen technique ONLY
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          native_size:
+          - 270
+          - 245
+          mode: RGB
+        - path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/P1W2-readable-dark-skirt-2026-11-28-06/inputs/Petra03-GARMENT-ONLY-tight-waist-dark-skirt-native.png
+          role: Tight GARMENT ONLY black fabric/waist/hem construction; no character identity/body authority
+          sha256: 0017c51bf4e49bcfcabc6466ff2f6403e124643e9c6efac8ab62c383270b559d
+          native_size:
+          - 198
+          - 325
+          mode: RGBA
+        actual_request: 00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/request14.json
+        actual_prompt: /Users/landrisek/workspace/my-red-star/prompts/P1W2-whole-background-short-draped-skirt-14.md
+        native_original: /Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-02775937-562a-4bd5-bd63-d42490b7203a.png
+        native_bytes_unchanged: true
+        first13_internal_QA_not_input: true
+        people_or_standalone_garment_inputs: false
+      reuse:
+        imagegen_on_render: false
+        persistent_input_manifest: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json
+        keep_skirt_and_basin_contact_together: true
+        current_persistent_input_manifest: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json
+        prior15_manifest_retained: 00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers.json
+        prior_input_manifests:
+        - 00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers.json
+        - 00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers16.json
+        input_manifest: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json
+        active_input_manifest: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json
+      review:
+        author_approved: true
+        active_in_pages: false
+        global_canon_changed: false
+        production_print_approved: false
+        record: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/activation.json
+      status_history:
+      - status: stored-inactive-P1W2-proposal15-whole-background
+        before_approval: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/approval.json
+      historical_referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W2
+        object: P1W2-proposal15-whole-background-skirt14
+        role: disabled-proposal-and-reusable-whole-background-input
+      - page: 02_pages/page1.xml
+        window: P1W2
+        object: P1W2-whole-background-current04-proposal16
+        role: latest-disabled-proposal-with-current-author-approved-Adela04
+      - page: 02_pages/page1.xml
+        window: P1W2
+        object: P1W2-proposal15-whole-background-skirt14
+        role: author-approved-active-reusable-background-and-draped-skirt
+        via: 03_composition/foglar/001/P1W2-whole-background-current-Adela04-proposal-16.png
+      - page: 02_pages/page1.xml
+        window: P1W2
+        object: umyvarka
+        role: current-approved-background-input
+      approval:
+        date: '2026-11-28'
+        instruction: Pouzi
+        record: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/approval.json
+        scope: Exact displayed whole P1W2 scene16 and reviewed placement; not global canon or production print approval.
+      historical_use_states:
+      - status: author-approved-active-P1W2-whole-background14
+        review:
+          author_approved: true
+          active_in_pages: true
+          global_canon_changed: false
+          production_print_approved: false
+          record: 00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/activation.json
+        retired_from_current_use: '2026-11-29'
+        replacement: 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/activation.json
+    P1W2-empty-washstand-09:
+      image: 04_objects/umyvarka/foglar/P1W2-empty-washstand-edit-native-09.png
+      sha256: 6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: stored-inactive-P1W2-review-component
+      canonical: false
+      description: 'Trvale čistá táborová umývárka bez osob: dva kohoutky, jeden odtok, zástěny, levá polička s
+        Petřinou složenou košilí, ručník a mýdlo. Přímý nativní opaque podklad pro opakované skládání samostatných
+        postav.'
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: P3W2-proposal10-empty-washstand
+        role: disabled-proposal-and-persistent-reusable-input
+      review:
+        author_approved: false
+        active_in_pages: false
+        global_identity_changed: false
+        production_print_approved: false
+      reuse:
+        imagegen_on_render: false
+        input_manifest: 00_draft/storyplot/P1W2-reusable-layers-barefeet-pioneer-2026-11-28-04/persistent-input-layers.json
+      content: noncharacter-empty-environment
+      provenance:
+        type: builtin-imagegen
+        actual_request: 00_draft/storyplot/P1W2-reusable-layers-barefeet-pioneer-2026-11-28-04/background09-request.json
+        actual_direct_inputs:
+        - path: /Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P1W2-Petra-washstand-without-Adela-07.png
+          role: Background-only EDITTARGET remove embedded old Petra; no new people
+          sha256: dac758382405233593cad007b3b0581b1e2fbc03a043f133745fec09f6dae120
+          native_size:
+          - 1293
+          - 1217
+          mode: RGBA
+        - path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/P8W3-Adela-standing-mouth-2026-11-26-01/inputs/tent-ink-NONCHARACTER-pen-native.png
+          role: Actual NONCHARACTER pen ONLY
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          native_size:
+          - 270
+          - 245
+          mode: RGB
+        actual_prompt: /Users/landrisek/workspace/my-red-star/prompts/P1W2-remove-old-Petra-clean-background-09.md
+        native_original: /Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-39cad470-383b-4948-a144-41d494f88aa6.png
+        native_bytes_and_alpha_unchanged: true
+      generation_role: Environment ONLY; never a character identity or pose authority.

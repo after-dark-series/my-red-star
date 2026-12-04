@@ -1,0 +1,14 @@
+$kind: http-request
+name: 93 export-txt
+method: POST
+url: '{{baseUrl}}/export/txt/download'
+order: 9300
+headers:
+- key: Content-Type
+  value: application/json
+body:
+  mode: raw
+  content: '{"page_from": 1, "page_to": 3}'
+  options:
+    raw:
+      language: json

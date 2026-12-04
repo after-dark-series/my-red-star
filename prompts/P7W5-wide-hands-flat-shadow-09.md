@@ -1,0 +1,14 @@
+# P7W5 — široké úchopy a čistý stín trička09
+
+Černobílý komiksový obrázek stejného nočního stanu jako reference 1, formát 1293 × 1216. Na neprůhledném plátně vidíme jen dva šedé stíny osmnáctiletých dospělých: Spike sedí vlevo, Petra vpravo. Kluk jí oběma rukama sundává jedno tričko přes pokrčené lokty a hlavu. Petra má přirozeně zvednuté ohnuté paže a volnou hlavu. Spike má RUCE ZŘETELNĚ OD SEBE: jednou drží tričko u jejího bližšího lokte, druhou dosahuje k protějšímu vzdálenějšímu lokti. Každá jeho ruka drží opačný konec téhož trička, úchopy jsou od sebe na šířku jejích loktů. Tričko spojuje její paže jako JEDNOLITÝ ŠEDÝ STÍN: uvnitř vůbec žádné čáry záhybů, lemy, švy ani modelace látky. Stejná šedá jako stíny postav; textura plátna souvisle před všemi stíny. Přirozená klidná pomoc při převlékání, oba sedí nízko, právě čtyři vlastní ruce a dvě hlavy, bez tělesných detailů. Avatary 2 a 3 určují pouze vlastní identitu a proporce. Bez textu a bublin.
+
+Tři přímé vstupy: čistý nepostavový stan a vlastní kanonické avatary. Žádná předchozí varianta jako obrazový vstup.
+- 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png SHA256 d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d — NON-CHARACTER ENVIRONMENT ONLY; same native architecture/night/canvas bands, ALL former human/shirt shadows completely excluded
+- 04_objects/spike/foglar/spike-avatar-01.png SHA256 b255db8b6497eb4821791b7ed33d39dc58c7dbad8f5d25a2553d8694f1dd3e4d — DIRECT own canonical Spike identity/hair/ordinary adult build ONLY; no standing avatar pose or background
+- 04_objects/petra/foglar/petra-avatar-01.png SHA256 9776a3b12808e654eecdced5b183a035cb1341b8a7e90a5904d9103ac8bc21dd — DIRECT own canonical Petra head/hair and natural young-adult shoulder/torso/waist proportions ONLY; no standing avatar pose/clothing-line modeling/background
+
+## Druhý pokus10 — stejné tři kanonické/nepostavové vstupy
+
+Černobílý komiks, stejný noční stan jako reference 1, 1293 × 1216. Na neprůhledném plátně jen stíny Spikea vlevo a Petry vpravo, oba přesně 18letí dospělí sedící nízko. Spike jí sundává tričko přes zvednuté, lehce pokrčené lokty. Jeho dvě paže jsou ROZTAŽENÉ KOLEM JEJÍ HLAVY: jedna jeho dlaň je VLEVO od její hlavy u bližšího lokte, DRUHÁ VPRAVO od její hlavy u vzdálenějšího lokte. Každou rukou drží opačný konec téhož trička. Petra má dvě vlastní ruce NAD tričkem a CELÝ nezakrytý obrys hlavy POD tričkem, s mezerou mezi hlavou a látkou. Jediné tričko je malý shrnutý pás mezi lokty: naprosto JEDNOLITÝ ŠEDÝ STÍN stejné hustoty jako postavy, bez jakýchkoli čar záhybů, švů či lemu; pouze společná textura přijímacího plátna. Civilní přirozené gesto, čtyři vlastní ruce, dvě hlavy, bez tělesných detailů a textu. Avatary 2 a 3 jsou jen vlastní identita a přirozené proporce.
+
+09 není obrazový vstup; zachován jen jako lokální QA historie.

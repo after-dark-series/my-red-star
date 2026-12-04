@@ -1,0 +1,14 @@
+services:
+  print-layer-tool:
+    build:
+      context: .
+    container_name: my-red-star-frontend
+    ports:
+      - "4180:4180"
+    volumes:
+      - ..:/repo
+    environment:
+      HOST: 0.0.0.0
+      PORT: "4180"
+      REPO_ROOT: /repo
+    restart: unless-stopped

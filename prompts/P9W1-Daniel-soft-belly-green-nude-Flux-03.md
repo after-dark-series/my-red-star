@@ -1,0 +1,1 @@
+Daniel is an adult, exactly 18. Use flat chroma green (#00FF00). Remove only the swim briefs, revealing natural, anatomically realistic, non-erotic nudity. Preserve his soft, relaxed protruding belly and everything else exactly: face, pose, hands, watermelon, injuries, proportions, framing and black-and-white ink style.

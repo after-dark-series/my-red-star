@@ -1,0 +1,13 @@
+$kind: http-request
+name: 31 activate-composition
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition'
+method: PATCH
+order: 31000
+description: Po prohlédnutí návrhu použije konkrétní kompozici na stránce. revision a image zkopíruj z GET composition?format=json. Předchozí PNG zachová; negeneruje ani nemaže obrázky.
+body:
+  type: json
+  content: |-
+    {
+      "revision": "{{revision}}",
+      "image": "03_composition/storyboard/012_013/P12W3-04.png"
+    }

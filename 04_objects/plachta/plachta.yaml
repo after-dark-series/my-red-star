@@ -1,0 +1,440 @@
+version: 2
+name: Plachta v popředí
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P2W1-plachta-02:
+      image: 04_objects/plachta/foglar/P2W1-plachta-02.png
+      sha256: e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42
+      native_size:
+      - 1536
+      - 1024
+      alpha_bounds:
+      - 0
+      - 0
+      - 946
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      status: approved
+      content: object-layer-style-transition-candidate
+      description: Společná přední odhrnutá plachta02 s celým vlastním provazem, úsporné pero podle tent_ink; původní
+        registrované celé plátno, bez osob a jiné kulisy.
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-flap-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-flap-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-flap-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-flap-ink-02
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: P5W2-flap-ink-02
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: plachta
+        role: scene-reference
+      owned_contact_props:
+      - whole original wrapped rope tie
+      provenance:
+        type: built-in-imagegen-layer-style-redo
+        generated_at: '2026-11-23'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-f6e44280-cf4c-40f9-8139-6e1a23aad68f.png
+        inputs:
+        - index: 1
+          image: 04_objects/tent/ink/tent_ink.png
+          role: primary actual pen technique only; no copied scene geometry, paper tint or objects
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          frozen_input: cache/P2W1-plachta-ink-02/inputs/tent_ink.png
+        - index: 2
+          image: 04_objects/plachta/foglar/P2W1-plachta.png
+          role: binding registered full-canvas silhouette, left tied flap, rope and folded fabric geometry
+          sha256: 2a23a94870c5468fa5f1d6d182e79556660392de355afdf40772f108d390ff02
+          frozen_input: cache/P2W1-plachta-ink-02/inputs/P2W1-plachta.png
+        prompt: prompts/P2W1-plachta-ink-02.md
+        prompt_sha256: 2b7668334836bda81fea7238f76df9d64516ea0cb82c07e66a39a83451d33fa8
+        exact_submitted_prompt:
+          path: 00_draft/storyplot/P2W1-plachta-ink-02/submitted-prompt.txt
+          sha256: 079ca57725d25a8af1f91a19f638e2ca9ba5c366574cae0afefe65b26591b611
+        creation_record: 00_draft/storyplot/P2W1-plachta-ink-02/creation.json
+        native_bytes_alpha_preserved: true
+        scope: Only shared foreground flap and rope pen technique; all other assets unchanged. Native exterior gray
+          RGB at tested alpha0 does not paint; no background repair claim.
+      review:
+        status: approved
+        scope: Exact reviewed flap02 and five P2W1-P2W4/P3W2 placements; no future artwork or production print approval.
+        preview: exports/P2W1-plachta-ink-02/comparison.png
+        exterior_alpha_samples:
+        - point:
+          - 300
+          - 400
+          rgba:
+          - 25
+          - 25
+          - 25
+          - 0
+        - point:
+          - 500
+          - 100
+          rgba:
+          - 67
+          - 67
+          - 67
+          - 0
+        - point:
+          - 500
+          - 800
+          rgba:
+          - 1
+          - 0
+          - 0
+          - 0
+        - point:
+          - 700
+          - 500
+          rgba:
+          - 0
+          - 0
+          - 0
+          - 0
+        - point:
+          - 1400
+          - 900
+          rgba:
+          - 0
+          - 0
+          - 0
+          - 0
+        - point:
+          - 800
+          - 150
+          rgba:
+          - 1
+          - 0
+          - 0
+          - 0
+        - point:
+          - 200
+          - 550
+          rgba:
+          - 53
+          - 53
+          - 53
+          - 0
+        production_target_ppi: 600
+        print_approval: false
+        approved_at: '2026-11-23'
+        author_instruction: Pouzi
+        active_in_pages: true
+        activation: 00_draft/storyplot/P2W1-plachta-02-activation/activation.json
+      review_history:
+      - status: awaiting-author-review
+        scope: Inactive candidate in five P2W1-P2W4/P3W2 placements. Prior table approval does not activate this
+          layer or approve printing.
+        preview: exports/P2W1-plachta-ink-02/comparison.png
+        exterior_alpha_samples:
+        - point:
+          - 300
+          - 400
+          rgba:
+          - 25
+          - 25
+          - 25
+          - 0
+        - point:
+          - 500
+          - 100
+          rgba:
+          - 67
+          - 67
+          - 67
+          - 0
+        - point:
+          - 500
+          - 800
+          rgba:
+          - 1
+          - 0
+          - 0
+          - 0
+        - point:
+          - 700
+          - 500
+          rgba:
+          - 0
+          - 0
+          - 0
+          - 0
+        - point:
+          - 1400
+          - 900
+          rgba:
+          - 0
+          - 0
+          - 0
+          - 0
+        - point:
+          - 800
+          - 150
+          rgba:
+          - 1
+          - 0
+          - 0
+          - 0
+        - point:
+          - 200
+          - 550
+          rgba:
+          - 53
+          - 53
+          - 53
+          - 0
+        production_target_ppi: 600
+        print_approval: false
+    P4W6-plachta-03:
+      image: 04_objects/plachta/foglar/P4W6-plachta-03.png
+      sha256: 7a8f036a8f607ad6a3ce7fa4ae84420e9d0a77243e28c0aeecc37fde2b9e3c2d
+      native_size:
+      - 1254
+      - 1254
+      alpha_bounds:
+      - 0
+      - 73
+      - 1079
+      - 1254
+      visible_alpha_bounds:
+      - 0
+      - 937
+      - 146
+      - 1254
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: scenery-layer
+      description: Přední plachta
+      native_bytes_alpha_unchanged: true
+      owned_contact_props: []
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-extracted-plachta
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203a9-9f3b-7c73-a014-5a0777a0cc56/exec-812c1e42-12b0-411e-b319-7892e771bdf2.png
+        parent_image: 03_composition/foglar/004_005/P4W6-05.png
+        parent_sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        prompt: prompts/P4W6-decomposition-06.md
+        prompt_section: plachta
+        prompt_sha256: a2be8d30daf5c70b3fa7692e03a2effb8c5eb4e7acb7c579eb0fca9ff68f4651
+        references:
+        - image: 03_composition/foglar/004_005/P4W6-05.png
+          sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        creation_record: 00_draft/storyplot/P4W6-decomposition-06/creation.json
+        registration: Page-level uniform scale/translation; approximate generative registration, not pixel identity.
+      approval:
+        status: author-requested-working-use
+        instruction: Rozpadni je pak na samostane vrstvy, Daniel ať zůstane v jedné s nurse a nurse rucnik překládá
+          přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
+        new_visual_approval_inferred: false
+        production_print_approved: false
+    P4W2-plachta-02:
+      image: 04_objects/plachta/foglar/P4W2-plachta-02.png
+      description: Přední plachta samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení;
+        vlastní poloha a kontakty obnovené jen v XML.
+      status: generated
+      content: object-layer
+      sha256: c9aa4919a791dbab68b48438ba73d0b7071b6564c1e491b3dd1215bda55fb6c4
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 0
+      - 0
+      - 762
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-extracted-plachta
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-explicit-independent-decomposition
+        generated_at: '2026-11-21'
+        source_composition: 03_composition/foglar/004_005/P4W2-03.png
+        source_composition_sha256: 73e31b79a306670835408cd772999125d0a84084ac3aadb97c9a17d68c47a5f5
+        source_canvas:
+        - 1293
+        - 1216
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1ffc7-0198-7d22-a8d1-6a713975a526/exec-6aaed1b7-4bee-47d8-92f2-98f412567b37.png
+        returned_canvas:
+        - 1294
+        - 1216
+        prompt: prompts/P4W2-decomposition-03.md
+        prompt_sha256: 03316e136d921591a97cea421e53c1441ba38aac1172a6dca9b2404a20baffd5
+        prompt_section: plachta
+        generation_prompt_sha256: 38adf9b6ddd389de9bde73b55fe6f9ada01676cc038ef685073fd502c065120f
+        original_snapshot_member: plachta
+        author_split: Every figure independently, furniture and tent separately; author explicitly requested for
+          P4W2 only.
+        registration:
+          scale: 1
+          tx: 0
+          ty: 0
+          source_roi: null
+        sampling: Native returned bytes and alpha preserved; no crop, resampling, interpolation or pixel editing.
+          Actual return canvas recorded; page-level projection only.
+        print_role: Working extraction; 600 effective PPI target and print approval remain pending.
+      review:
+        status: working-layers-visual-check-complete
+        active_in_pages: true
+        comparison: 00_draft/storyplot/P4W2-decomposition-03/comparison-first.jpg
+        frame_check: passed
+        scope: Original poses, contact props and camera retained; minor redrawn contours and hatching differ. Original
+          composition preserved.
+    P2W1-plachta:
+      image: 04_objects/plachta/foglar/P2W1-plachta.png
+      description: Blízká odhrnutá plachta — přední plán. Registrované celé plátno stejné projekce; průhledné okolí,
+        zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 2a23a94870c5468fa5f1d6d182e79556660392de355afdf40772f108d390ff02
+      alpha_bounds:
+      - 0
+      - 0
+      - 1476
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-plachta
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-plachta
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-plachta
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-plachta
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: plachta
+        role: historical-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: plachta
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W3
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: plachta
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        object: P5W2-plachta
+        role: inactive-render-history
+        window: P5W2
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: plachta
+        role: previous-scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-plachta
+        role: prepared-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: plachta
+        role: previous-scene-reference
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-a02c541d-f89f-401e-95b2-9e658540bfbe.png
+        source_at_creation: 04_objects/tent/corbusier/tent-interior-03.png
+        source: 04_objects/tent/foglar/tent-interior-03.png
+        source_sha256: 8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf
+        target: interior-flap
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: interior-flap
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: 5cde6f655639d67e33d9827affd5e7f780d3be5d31cd31d0b70fd660410562a5
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
+          interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
+          XML.
+        image_at_creation: 04_objects/plachta/corbusier/P2W1-plachta.png
+      path_history:
+      - image: 04_objects/plachta/corbusier/P2W1-plachta.png
+        sha256: 2a23a94870c5468fa5f1d6d182e79556660392de355afdf40772f108d390ff02
+        moved_to: 04_objects/plachta/foglar/P2W1-plachta.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar; image bytes unchanged.

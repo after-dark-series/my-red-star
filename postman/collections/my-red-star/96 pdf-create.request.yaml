@@ -1,0 +1,14 @@
+$kind: http-request
+name: 96 pdf-create
+method: POST
+url: '{{baseUrl}}/export/pdf/jobs'
+order: 9600
+headers:
+- key: Content-Type
+  value: application/json
+body:
+  mode: raw
+  content: '{}'
+  options:
+    raw:
+      language: json

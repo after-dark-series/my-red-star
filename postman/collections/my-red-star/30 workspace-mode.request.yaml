@@ -1,0 +1,6 @@
+$kind: http-request
+name: 30 workspace-mode
+description: Samostatný HTML Composition nebo Layers; změň poslední část URL. V Composition checkboxy vybírají podklady, v Layers řídí viditelnost v návrhu renderu.
+url: "{{baseUrl}}/iphone/page/{{page}}/window/{{window}}/composition"
+method: GET
+order: 30000

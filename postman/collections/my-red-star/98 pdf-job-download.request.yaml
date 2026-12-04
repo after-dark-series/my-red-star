@@ -1,0 +1,5 @@
+$kind: http-request
+name: 98 pdf-job-download
+method: GET
+url: '{{baseUrl}}/export/pdf/jobs/{{jobId}}/download'
+order: 9800

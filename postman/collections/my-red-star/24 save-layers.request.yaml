@@ -1,0 +1,10 @@
+$kind: http-request
+name: 24 save-layers
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers'
+method: PATCH
+order: 24000
+description: revision a key převezmi z GET layers; souřadnice jsou pixely stránky. Pro změnu pořadí přidej order se všemi key okna od pozadí k popředí; samotné pořadí používá changes jako prázdné pole.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"changes\": [{\"key\": \"{{layerKey}}\"\
+    , \"x\": 100, \"y\": 100}]\n}"

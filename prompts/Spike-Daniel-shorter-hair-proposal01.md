@@ -1,0 +1,24 @@
+# Spike a Daniel — kratší účesy, návrh01
+
+Use case: illustration-story.
+Asset type: standalone hairstyle design comparison sheet, author review only.
+Primary request: Navrhni nový kratší účes Spike a Daniel.
+
+Generate ONE clean landscape character-design sheet with FOUR large head-and-shoulder portraits, in two columns and two rows. LEFT column is SPIKE; RIGHT column is DANIEL. Upper row: near-frontal three-quarter portraits; lower row: clear side profiles of those SAME proposed hairstyles. Keep generous white margins and the whole crown, ears, nape and shoulder tops visible. White background, black ink only. Small plain column headings exactly “SPIKE” and “DANIEL”; no other text or decorative elements. Each character has ONE proposed haircut, consistently rotated between his two views.
+
+ACTUAL INPUTS, in order:
+1. DIRECT WHOLE CURRENT approved Spike03: /Users/landrisek/workspace/my-red-star/04_objects/spike/foglar/spike-avatar-check-stubble-03.png — sole Spike face/head/body identity, youthful age, dotted stubble, checked shirt and current drawing authority; existing HAIR LENGTH is intentionally changed for this author-requested proposal.
+2. Lossless SAME CURRENT Spike03 native head detail: /Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Spike-current-native-head.png — detail of the exact SAME authority, not a second person.
+3. DIRECT WHOLE CURRENT approved Daniel15: /Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png — sole Daniel face/head/body identity, soft short round chin, small slightly upturned nose, exactly TWO short vertical philtrum strokes, clean-shaven cheeks and thick complete SQUARE black eyeglasses; existing HAIR LENGTH intentionally changed. Draw busts only, with a simple white open-collar shirt; do not reproduce the medical situation or injuries.
+4. Lossless SAME CURRENT Daniel15 native head detail: /Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png — exact SAME identity detail.
+5. Actual NONCHARACTER pen-only reference: /Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png — variable hand-drawn ink contour, sparse directional hatching and quiet white shapes only; no architecture, paper tint, props or other people.
+
+SPIKE haircut: a clearly SHORTER compact naturally CURLY scissor cut. Remove the large projecting halo of curls: short sides following the skull, completely exposed ears, close neat nape, top approximately 2–3 cm with just a few small irregular tight curls. Preserve natural curl type and dark hair. A compact low irregular silhouette with very little extra height. Show simple connected black masses with a few white openings. Preserve his OWN face, brows, nose, small confident closed-mouth smile, angular youthful jaw and visible short stubble as irregular dark dots on chin, jaw, lower cheeks and lightly above the lip. Same checked shirt collar. Exactly 18-year-old adult, fresh youthful facial planes.
+
+DANIEL haircut: a clearly SHORTER soft scissor-cut crop with STRAIGHT to gently WAVY dark hair, short close sides, visible ears, clean short nape, top approximately 3–4 cm. Reduce the current high swept volume substantially. Retain two or three loose uneven low locks, including ONE small diagonal forelock over the upper forehead, clear above the eyeglasses; soft slightly tousled shape. NO repeated tight curls or ringlets. Preserve his OWN soft face, short round chin, small nose, the two philtrum strokes, eyebrows and THICK SQUARE eyeglasses; small gentle closed-mouth expression, no stubble. Exactly 18-year-old adult. His haircut must remain visibly different from Spike's short curls.
+
+Style: vintage black-and-white adventure-comic pen drawing. Confident variable ink outlines, selective flat black hair and under-jaw shadows, sparse structural strokes, broad white facial planes. Match the current avatars' economy of marks while avoiding smooth gray modeling, dense engraving and photorealism. These are coherent freshly drawn portraits from the DIRECT current canonical inputs; do not paste or stretch heads. Ordinary head/neck/shoulder relationships, same head scale across all four views.
+
+Avoid: skin fades, shaved hard parts, undercuts, modern gel quiffs, huge hair, identical hairstyles, transferred stubble or glasses, new facial identities, older faces, extra characters, body scenes, props, speech balloons, texture background, gray gradients, watermark.
+
+Scope: standalone unapproved hairstyle proposal only. No page activation or global canon replacement is requested. No old scene, previous generated candidate, composite character board or chaining is an input. Native tool output must be retained byte-exact, with no retouch, alpha edits, resize, head paste or part stretching.

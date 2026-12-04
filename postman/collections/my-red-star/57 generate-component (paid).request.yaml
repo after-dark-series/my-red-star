@@ -1,0 +1,10 @@
+$kind: http-request
+name: 57 generate-component (paid)
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/components'
+method: POST
+order: 57000
+description: Pro lazuru změň component na lazura-ai a přidej washType soft nebo splattered. Jeden běh vytvoří OpenAI i Python variantu vybraného uměleckého typu. Pro foglar washType vynech.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"component\": \"foglar\"\n\
+    }"

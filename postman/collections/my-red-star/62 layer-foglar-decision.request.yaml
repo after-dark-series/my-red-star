@@ -1,0 +1,10 @@
+$kind: http-request
+name: 62 layer-foglar-decision
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/layers/foglar/{{job}}'
+method: PATCH
+order: 62000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"action\": \"use\"\n}"

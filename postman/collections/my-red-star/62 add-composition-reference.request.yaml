@@ -1,0 +1,9 @@
+$kind: http-request
+name: 62 add-composition-reference
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/references'
+method: POST
+order: 62000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"image\": \"04_objects/eli/foglar/P12W1-eli.png\"\
+    \n}"

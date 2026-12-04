@@ -1,0 +1,5 @@
+$kind: http-request
+name: 44 marker-read
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/annotations'
+method: GET
+order: 44000

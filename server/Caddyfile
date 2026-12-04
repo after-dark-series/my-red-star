@@ -1,0 +1,5 @@
+# Add this site to the shared local Caddyfile; keep other projects' sites.
+http://my-red-star.localhost {
+    bind 127.0.0.1 [::1]
+    reverse_proxy 127.0.0.1:8770
+}

@@ -1,0 +1,15 @@
+$kind: http-request
+description: Přepíše stejný PNG v 04_objects/<id>/<type>/<name>. Přesné RGB shody odstraní na průhlednost, ostatní pixely a rozměry zachová. Vrátí výsledný PNG; bez odstraněných pixelů chybu 422. Bez OpenAI. Změnu obrázku zkontroluj v Gitu.
+url: "{{baseUrl}}/object/daniel/remove-background"
+method: POST
+order: 14000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "type": "foglar",
+      "name": "P8W3-astrid-02.png",
+      "rgb": "#00FF00"
+    }

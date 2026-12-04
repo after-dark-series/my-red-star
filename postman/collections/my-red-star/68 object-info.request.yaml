@@ -1,0 +1,8 @@
+$kind: http-request
+name: 68 object-info
+url: '{{baseUrl}}/objects/library/info'
+method: GET
+order: 68000
+queryParams:
+- key: image
+  value: 04_objects/daniel/foglar/daniel-standing-hands-together.png

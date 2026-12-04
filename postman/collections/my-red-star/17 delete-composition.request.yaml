@@ -1,0 +1,9 @@
+$kind: http-request
+name: 17 delete-composition
+description: 'Odstraní aktivní PNG kompozice bez zálohy a vyčistí její rasterový stav v XML, aby šla znovu vytvořit přes POST. Funguje i při ručně chybějícím PNG, pokud XML stále kompozici eviduje. Bez Body a bez OpenAI.'
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/delete'
+method: DELETE
+order: 17000
+queryParams:
+- key: style
+  value: storyboard

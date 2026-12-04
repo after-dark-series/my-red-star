@@ -1,0 +1,6 @@
+$kind: http-request
+name: 15 page-print-quality
+description: Deterministická kontrola aktuálního XML a skutečných PNG. HTTP 200 znamená dokončenou kontrolu; status pass a print_quality_pass=true potvrzují minimum rozlišení a XML metadata. Status fail obsahuje vadné vrstvy. DPI každé vrstvy je v minimum_effective_ppi, rozměry v native_px. Bez OpenAI/Flux, bez změn obrázků či XML. Nejde o kompletní kontrolu barev a spadávky pro tiskárnu.
+url: "{{baseUrl}}/page/{{page}}/print-quality"
+method: GET
+order: 15000

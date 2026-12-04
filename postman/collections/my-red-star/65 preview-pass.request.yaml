@@ -1,0 +1,10 @@
+$kind: http-request
+name: 65 preview-pass
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/preview-stack/image'
+method: GET
+order: 65000
+queryParams:
+  - key: revision
+    value: '{{revision}}'
+  - key: source_mode
+    value: layers

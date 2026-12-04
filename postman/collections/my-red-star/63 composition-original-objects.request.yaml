@@ -1,0 +1,6 @@
+$kind: http-request
+name: 63 composition-original-objects
+description: Původní objekty konkrétní kompozice podle snapshotu z doby jejího vzniku. Živá scéna tento seznam nemění. Vrací ID pro POST decomposition a cílové knihovny 04_objects.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/decomposition'
+method: GET
+order: 63000

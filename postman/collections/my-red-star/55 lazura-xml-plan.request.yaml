@@ -1,0 +1,9 @@
+$kind: http-request
+name: 55 lazura-xml-plan
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/lazura/plan'
+method: GET
+order: 55000
+queryParams:
+- key: job
+  value: '{{job}}'
+description: Původní validovaný geometrický XML plán z AI volání. Bez generování a bez zápisu stránky.

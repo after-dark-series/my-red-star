@@ -1,0 +1,9 @@
+$kind: http-request
+name: 50 save-window-render-source
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/render-source'
+method: PATCH
+order: 50000
+description: Lokálně uložit volbu Layers. Pro Composition použij mode composition a image z GET render-source. Kontroluje revizi a DPI.
+body:
+  type: json
+  content: '{"revision":"{{revision}}","mode":"layers"}'

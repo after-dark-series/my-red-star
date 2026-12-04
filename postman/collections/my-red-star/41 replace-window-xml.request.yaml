@@ -1,0 +1,15 @@
+$kind: http-request
+name: 41 replace-window-xml
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/xml'
+method: PUT
+order: 41000
+description: Pouze XML okna, žádné generování ani mazání PNG. page a window nastav v proměnných kolekce. GET vrací
+  xml a revision; PUT nahrazuje celé okno. Před PUT/DELETE načti GET a zkopíruj revision do proměnné revision. Pro
+  POST vyber dosud neexistující číslo okna na existující stránce. V Body nahraď ukázkový xml celým upraveným XML
+  z GET; ukázka není částečný patch.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"xml\": \"<window id=\\\"P{{page}}W{{window}}\\\" version=\\\
+    \"1\\\">\\n  <geometry type=\\\"rectangle\\\" anchor=\\\"top_left\\\">\\n    <position x=\\\"85\\\" y=\\\"85\\\
+    \"/>\\n    <size width=\\\"767\\\" height=\\\"700\\\"/>\\n    <clip x0=\\\"85\\\" y0=\\\"85\\\" x1=\\\"852\\\
+    \" y1=\\\"785\\\"/>\\n  </geometry>\\n  <scene/>\\n  <notes>Nové okno bez PNG.</notes>\\n</window>\"\n}"

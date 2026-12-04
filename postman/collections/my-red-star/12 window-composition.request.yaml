@@ -1,0 +1,6 @@
+$kind: http-request
+name: 12 window-composition
+description: "Vybraná kompozice stylu (PNG); chybějící styl vrací 404. format=json vrací podklady a variants; image vybere konkrétní uloženou verzi. Parametr style: storyboard, watercolor nebo foglar."
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/composition"
+method: GET
+order: 12000

@@ -1,0 +1,6 @@
+$kind: http-request
+name: 04 missing-objects
+description: "Chybějící reference objektů v tomto okně: pouze id a description. Vypnuté objekty vynechává. Referenci doplň přes POST /object/{id}; katalogová složka musí existovat."
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}/missing-objects"
+method: GET
+order: 4000

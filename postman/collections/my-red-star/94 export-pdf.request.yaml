@@ -1,0 +1,16 @@
+$kind: http-request
+name: 94 export-pdf
+method: POST
+url: '{{baseUrl}}/export/pdf/download'
+order: 9400
+headers:
+- key: Content-Type
+  value: application/json
+- key: Accept
+  value: application/pdf
+body:
+  mode: raw
+  content: '{}'
+  options:
+    raw:
+      language: json

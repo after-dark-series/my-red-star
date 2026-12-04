@@ -1,0 +1,5 @@
+LOCAL sestava, NE NOVÉ MODELOVÉ GENEROVÁNÍ.
+Autorské zadání: „Opravme Danielovu hlavu, je příliš malá,napojení a směr pohledu na sestru“.
+Zachovej celé původní tělo17, jeho bok, ručník, ruce/nohy a kontakt zdravotnice s kolenem. Převzatý skutečný nativní PARTIAL12 vznikl přímo z aktuálního celého Daniela15 a jeho vlastního hlavového detailu. Jeho pohled vlevo vzhůru nyní odpovídá nové instrukci dívat se na zdravotnici. Nemění se skutečný původ12 ani globální kánon.
+Celý tento nativní hlavový/krční podklad registruj uniformně1.15× vůči minulému registračnímu měřítku386/1254. Ukotvi dolní krční bod native620,1180 na1325,495 původního plátna17. Neotáčej a nedeformuj jednotlivé rysy. Jediná maska odděluje celou hlavu/krk a malý přechod trapézu; celé tělo ody511 zůstává přesné. Recept, zdrojové hashe a polygon jsou vLOCAL15-recipe.json. Ostatní osoby, jejich transformy, Petřina dlaň a bublina, písmo, rám a všechny ostatní stránky se nemění.
+Skutečné původní modelové zadání12 zůstává beze změny vprompts/P7W2-original17-only-head-current15-PARTIAL11.md. Žádné nové volání ImageGen/API/CLI.

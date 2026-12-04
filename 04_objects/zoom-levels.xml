@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zoomLevels version="1" status="pilot">
+  <profile id="character" metric="head-height-mm">
+    <level id="1" minMm="20" label="Velký detail">Charakteristické rysy a výběrové vnitřní členění.</level>
+    <level id="2" minMm="8" maxMm="20" label="Střední kresba">Úsporné rysy, několik nosných záhybů a vlasových gest.</level>
+    <level id="3" minMm="3" maxMm="8" label="Malá figura">Silueta, gesto a několik akcentů obličeje.</level>
+    <level id="4" minMm="0" maxMm="3" label="Několik tahů">Velmi stručná značka postavy, charakteristický účes a postoj.</level>
+  </profile>
+  <profile id="object" metric="long-side-mm">
+    <level id="1" minMm="60" label="Velký objekt">Hlavní plochy a charakteristické podrobnosti.</level>
+    <level id="2" minMm="20" maxMm="60" label="Střední objekt">Nosné hrany, hmoty a výběrové členění.</level>
+    <level id="3" minMm="8" maxMm="20" label="Malý objekt">Silueta a několik určujících hran.</level>
+    <level id="4" minMm="0" maxMm="8" label="Několik tahů">Stručná značka hmoty a směru.</level>
+  </profile>
+</zoomLevels>

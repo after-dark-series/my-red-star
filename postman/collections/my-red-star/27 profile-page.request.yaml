@@ -1,0 +1,7 @@
+$kind: http-request
+name: 27 profile-page
+description: HTML profil zařízení; iphone lze v URL změnit na mac. XML a editační
+  API zůstávají společné.
+url: '{{baseUrl}}/iphone/page/{{page}}'
+method: GET
+order: 27000

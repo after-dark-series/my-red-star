@@ -1,0 +1,22 @@
+# P1W5 — současná Petra03 a Daniel02, úsporný ink07
+
+Zadání: „Podme na její výměnu na page 1“. Obě postavy, kolo a prostředí tvoří jeden čerstvý celek; předchozí scény ani návrh06 nejsou generační vstupy. Návrh vyžaduje vlastní posouzení.
+
+Use case: illustration-story. ONE FRESH COMPLETE wordless P1W5 panel, near-square landscape758:713, native ideally1516x1426 or larger. OPAQUE WHITE and sparse BLACK INK only. No text, balloons, frames, inset, sepia, paper tint or watermark.
+
+FOUR DIRECT INPUTS:
+1 actual NONCHARACTER pen crop: drawing technique ONLY.
+2 WHOLE CURRENT APPROVED Daniel thick-square02: sole own face/head/short mostly straight dark side-fringe/THICK BLACK SQUARE GLASSES AND ordinary lean adult body proportions.
+3 WHOLE CURRENT APPROVED Petra PIONEER03: sole own face/head/light wavy LOW ponytail AND adult body proportions, SIMPLE ink and current SHORT DARK A-LINE SKIRT/Pioneer shirt-and-scarf design. Keep this exact character identity qualitatively, not an older shorts avatar.
+4 EMPTY bicycle-front detail: construction only, full-size ordinary roadster wheel/fender/fork/curved handlebars. Reconstruct ONE whole coherent bicycle; no person or old scene/candidate supplied.
+Both exactly18-year-old ADULTS, fresh youthful faces, natural small heads, long connected limbs, clean fully clothed and uninjured.
+
+PRIMARY ACTION: dynamic instant after Petra's shove, BEFORE Daniel's anatomical RIGHT side and right palm hit gravel. Whole coupled rider+bicycle ALREADY TIPPED LOW SIDEWAYS toward near foreground, not an upright seated cyclist. FRONT/RIGHT THREE-QUARTER view shows Daniel's front shirt/chest. His own RIGHT shoulder/hip/thigh are the LOWER NEAR IMAGE-LEFT side, own LEFT shoulder/flank HIGHER FAR IMAGE-RIGHT. His OWN RIGHT ARM continuously reaches DOWN toward LOWER-LEFT FOREGROUND GRAVEL, open palm hovering just above it with visible gap. His OWN LEFT HAND grips the higher FAR IMAGE-RIGHT handlebar, attached to higher left shoulder. Do not swap arm ownership.
+Daniel's body is a LOW DIAGONAL, head around middle-height center. Wheel planes/frame lean markedly WITH him, not vertical wheels with detached sideways body. Pelvis remains over saddle/top tube; frame passes BETWEEN his thighs. Near RIGHT thigh in FRONT of frame, far LEFT thigh BEHIND it, one natural knee and shoe on each side. Keep normal adult thigh/shin lengths under flexion and foreshortening, coherent saddle/crank/chain/two pedals/two whole wheel contours. Right shoe may brace/start freeing; left shoe near far pedal. No flying free body or both thighs on same side. No body/palm impact yet, no injury. Whole heads/hands/shoes/wheel contours fit with3–4% margins.
+
+Petra stands LEFT/BEHIND by the tree, higher than already-low rider, her own two shoes planted. Her OWN LEFT arm extends IMAGE RIGHT after released shove, open hand with CLEAR AIR GAP from Daniel; OWN RIGHT hand near waist. Irritation turning to alarm, not malicious grin. Her normal head/body and arm lengths remain like approved master; no miniature woman, floating feet or arm stretched down to follow him.
+Petra wears her CURRENT WHITE buttoned collared TWO-POCKET shirt, sleeves rolled to elbows, dark belt, approved SHORT DARK NAVY A-LINE SKIRT with clear lower-thigh band above knees, triangular RED Pioneer scarf tied at chest (solid dark ink in monochrome), low white canvas lace-up shoes/no socks. Skirt hangs normally during stance, not blown up, no shorts substitution.
+Daniel wears intact buttoned LIGHT two-pocket rolled-sleeve shirt, DARK belted shorts and low dark canvas shoes/no socks; NO scarf/checks/underwear/bandage/torn garment. Glasses remain on own face.
+
+Tree trunk at LEFT and a few broad leaf clusters above, ordinary gravel path, few selected stones/grass clumps and distinct tight contact/cast-shadow shapes. Bright summer late-afternoon daylight, open white distance; no tents/buildings/third person.
+SAME SIMPLE INK throughout: lively variable contours, broad quiet WHITE face/skin/shirt/ground planes, few truthful eye/nose/mouth strokes, compact BLACK jaw/hair/overlap shadows, skirt/scarf flat black with few white fold breaks. Sparse bark/foliage/gravel/spokes, no engraved texture, gray wash, gradients, cosmetic modeling, hatch carpet, stippling, halftone or airbrush. This is ONE coherent two-person/bike/environment group, no independent pasted heads/limbs or nonuniform stretching. Judge bent/falling limbs by connected chains and depth rather than standing headcounts.

@@ -1,0 +1,86 @@
+version: 2
+name: Použitý ručník
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P4W5-rucnik:
+      image: 04_objects/rucnik/foglar/P4W5-rucnik.png
+      sha256: aec4053559c9b67794a90186263f79a9b013c206ad8cf98c05e2f6155d55649e
+      native_size:
+      - 1254
+      - 1254
+      status: generated
+      content: object-layer
+      description: Jeden celý použitý bílý ručník volně shrnutý na matraci vedle Daniela, bez rukou nebo kusů nábytku.
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-independent-rucnik
+        role: disabled-render-history
+      alpha_bounds:
+      - 33
+      - 96
+      - 1178
+      - 1166
+      alpha_extrema:
+      - 0
+      - 255
+      visible_alpha_bounds:
+      - 391
+      - 715
+      - 692
+      - 872
+      provenance:
+        type: built-in-imagegen-explicit-independent-P4W5-revision
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fdb9-eca0-7f23-b536-f62655a788be/exec-84fb8705-4c23-431c-817a-b5627c13197a.png
+        source_composition:
+          image: 03_composition/foglar/004_005/P4W5-09.png
+          sha256: 19ba2af240697fa8226ab5286bf1489239ba83fc0aae06d0583c5fa63439092f
+        prompt: prompts/P4W5-independent-layers-10.md
+        prompt_sha256: 8a998daf1815ba7d2ce40cd76c281a8bd973d39abcdca62acc3770cfbbae00a8
+        prompt_section: rucnik
+        generation_prompt_sha256: 5f8c0a58ea355b8cef51c00f19d0f34d3742254dca692c9cae5c33ab8344caf8
+        references:
+        - image: 00_draft/storyplot/P4W5-independent-layers-10/registration-guide.png
+          sha256: 33bf7a1e1279c29b64876b171c2ae4f5c761dc2f585db4068b41ce8953d2b600
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+        registration:
+          x: 181.60565260932458
+          y: 1759.0845665961945
+          scale: 0.42394569934349613
+          clip:
+          - 80
+          - 1649
+          - 842
+          - 2411
+        sampling: Native returned PNG bytes and alpha unchanged; placement only in page XML. Minor regenerated contours
+          differ.
+        record: 00_draft/storyplot/P4W5-independent-layers-10/creation.json
+      review:
+        status: superseded-loose-towel-history
+        active_in_pages: false
+        effective_ppi: 707.6377952755906
+        target_effective_ppi: 600
+        print_approved: false
+      working_use:
+        date: '2026-11-22'
+        scope: Explicit requested P4W5 independent figures and dish/tweezers/towel revision. No style conversion,
+          future replacements or print approval.
+        page: 02_pages/page4.xml
+        window: P4W5
+        mode: layers
+        record: 00_draft/storyplot/P4W5-independent-layers-10/working-use.json
+      previous_referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: rucnik
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: P4W5-independent-rucnik
+        role: active-render-layer
+      superseded_by: 04_objects/daniel/foglar/P4W5-daniel-12.png
+      supersession_record: 00_draft/storyplot/P4W5-daniel-towel-12/working-use.json

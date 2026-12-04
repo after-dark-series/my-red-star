@@ -1,0 +1,14 @@
+# Generated from postman/specs/my-red-star.yaml; edit the OpenAPI source.
+$kind: http-request
+description: Stránka → okna
+url: "{{baseUrl}}/page/{{page}}/windows"
+method: POST
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "dry_run": {{dryRun}}
+    }

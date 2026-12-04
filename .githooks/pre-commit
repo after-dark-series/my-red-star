@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+export PYTHONPYCACHEPREFIX="$PWD/cache/python"
+if [ ! -x .venv/bin/python ]; then
+  echo 'Commit zastaven: chybí .venv/bin/python pro tiskovou kontrolu.' >&2
+  exit 1
+fi
+exec .venv/bin/python -m scripts.print_gate

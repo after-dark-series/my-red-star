@@ -1,0 +1,8 @@
+$kind: http-request
+name: 46 marker-source
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/annotations/source'
+method: GET
+order: 46000
+queryParams:
+- key: revision
+  value: '{{revision}}'

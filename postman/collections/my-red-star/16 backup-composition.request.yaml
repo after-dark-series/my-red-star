@@ -1,0 +1,9 @@
+$kind: http-request
+name: 16 backup-composition
+description: 'Zazálohuje aktivní kompozici jako další PnWm_VNN.png + PnWm_VNN.xml a potom aktivní kompozici odstraní. První archiv je V02. Pokud XML kompozici eviduje, ale PNG chybí, vrátí 409. Bez Body a bez OpenAI.'
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/backup'
+method: DELETE
+order: 16000
+queryParams:
+- key: style
+  value: storyboard

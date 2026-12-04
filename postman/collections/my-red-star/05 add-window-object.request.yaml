@@ -1,0 +1,15 @@
+$kind: http-request
+description: 'Přidá jeden objekt do XML. ID v URL musí odpovídat existující složce 04_objects. Body vyžaduje
+  description a reference: type je složka stylu, name je přesný název PNG. Chybějící reference nezmění
+  XML. Objekt s platnou referencí vrací 409; objekt bez reference doplní a zachová jeho pozici a vazby.
+  Bez OpenAI.'
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/object/daniel'
+method: POST
+order: 5000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"description\": \"Daniel podle jeho vlastní vybrané reference; pózu a dění určuje textový\
+    \ návrh okna.\",\n  \"reference\": {\n    \"type\": \"realistic\",\n    \"name\": \"daniel.png\"\n\
+    \  }\n}\n"

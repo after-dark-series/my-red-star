@@ -1,0 +1,25 @@
+Use case: illustration-story. ONE complete opaque black-and-white INK comic panel, near-square landscape ratio758:713 (approx1.063:1), ideally1293x1217 or larger. No drawn text, speech balloon, frame, caption, watermark or paper tint; original lettering and paper will be composited afterward.
+
+FOUR DIRECT INPUTS, STRICT ROLES:
+1 Actual NONCHARACTER pen fragment: drawing technique ONLY.
+2 WHOLE CURRENT APPROVED Petra03: sole OWN Petra face/head/light WAVY LOW ponytail, slim adult BODY/proportions and shirt/skirt construction. No earlier Petra or scene identity.
+3 WHOLE CURRENT APPROVED Adela09: sole OWN Adela natural nongeneric face/head/dark LOW ponytail, fuller SMOOTH THIGHS AND CALVES, mildly broader shoulders, ordinary adult skeletal proportions and ink. No earlier Adela face/body candidate.
+4 EMPTY NONCHARACTER washstand/background14: set/camera/materials and physically draped dark skirt ONLY. No people. It contains a folded white shirt that must now be removed from the shelf because Petra is lifting/holding that SAME SINGLE garment.
+No old scene with people, previous generated panel, annotated people or other character input is attached. Each panel is freshly drawn from these same direct masters.
+
+Both women are exactly18-year-old ADULT camp leaders in an ordinary nonsexual camp changing/washing moment. Fully opaque ordinary garments, natural connected anatomy, four OWN hands total. Preserve distinct own identities and ordinary head/body proportions while bending/turning; do not enlarge heads, shorten limbs, paste heads or stretch legs.
+SCENE WARDROBE OVERRIDES avatar default outfit: Petra wears a plain opaque LIGHT BRA, her short DARK A-line belted skirt, low canvas lace-up shoes, small analog watch on OWN LEFT wrist. Her ONE WHITE TWO-POCKET camp shirt with her dark triangular scarf at its collar is in her OWN RIGHT hand, not worn yet. Her OWN LEFT palm rests on the near trough rim.
+Adela wears an OPEN WHITE TWO-POCKET shirt with sleeves rolled to elbows over an opaque LIGHT BRA, opaque DARK BRIEFS, loose UNTIED Pioneer scarf and BARE FEET. Her dark removed skirt stays physically draped over the near metal rim: bunched waist inside the basin, fabric bending over the rounded lip, short uneven hanging panel outside well above ground. It is a skirt, not a towel. On her OWN LEFT ankle is a FINE HAND-BRAIDED BLACK LEATHER THONG with a tiny knot and two short leather tails, no beads/pearls/buckle cuff.
+
+Same temporary outdoor galvanized trough on timber trestle as EMPTY reference: long back rail/rims slope UP TOWARD IMAGE RIGHT, two taps, one drain, soap dish toward left, hanging towel at far left, pale canvas privacy screens on posts and sparse ground/grass. The LEFT shelf is now empty of the shirt, not a duplicate garment. Keep same skirt drape and set direction in both panels.
+Camera is clearly HIGH and looking diagonally DOWN from Daniel's tree: visible head/shoulder top planes, trough interior and ground. Bright late-afternoon daylight, no horizon/eye-level glamour pose, no night lighting. A little foreground foliage only near the outer upper-left edge.
+Petra stays LEFT, Adela RIGHT. Both women and their essential hand/foot/clothing contacts remain clearly in frame. Adela's OWN LEFT bare foot rests on a LOW wooden crossbar of the washstand, left knee bent; her right bare foot supports her on the ground. She bends naturally at the hips/knee and uses BOTH OWN hands at her LEFT ankle to tighten the little leather knot. Connected leg/arm chains, ordinary reach; no extra foot, arm or helping hand.
+
+SPARSE VINTAGE CZECH ADVENTURE-COMIC / FOGLAR-FAMILY PEN: broad quiet WHITE face/skin/shirt/canvas/metal planes, few lively variable marks, grouped BLACK hair, selected flat BLACK overlap shadows and dark garments. Adela remains fuller-legged than Petra without muscle grooves. No gray skin or fabric fill, airbrushing, glamour-model face, dense hatching, stipple or material microtexture. One coherent two-person+environment drawing, no montage or separate pasted figures.
+
+P1W2 — INTERRUPTED ORDINARY MOMENT:
+A slightly wider high view, both figures from complete hair to their feet/ankle action. Petra at LEFT is lifting her one white shirt by its COLLAR from the left shelf, beginning to unfold it, her other LEFT hand still on the rim. She is casually conversing with Adela, not looking up or reacting yet. The whole shirt, collar grip and both sleeves are inside frame.
+Adela at RIGHT is caught mid-knot: left foot on low crossbar, two hands visibly at that left ankle, head turned toward PETRA with a small natural conversational smile. Preserve her strong smooth legs and normal head size in this bent pose. The skirt hanging over the basin is separate from her bare legs, with a readable gap.
+Everyday activity immediately before the branch cracks. Do not give the women synchronized alarm gestures.
+LETTERING CLEARANCE: leave upper-left x0–43%/y0–19% quiet pale canvas, free of faces/hair/hands/critical contacts, for the EXISTING separately typeset PRASK. Do not draw PRASK or any letters. No balloons.
+

@@ -1,0 +1,20 @@
+# P4W2 — natočený Daniel, volná ruka před neprůhlednými slipy
+
+2026-11-22. Autor potvrdil „ano“ na variantu se stejným natočením a zakrývajícím gestem v neprůhledných slipech. Editovaný vstup je již oblečený `P4W2-daniel-03.png`; původní neoblečený 03B se tohoto nového obrazového požadavku neúčastní a zůstává beze změny. Vestavěný ImageGen, transparentní samostatná vrstva. Volná pravá ruka visí před přední částí oděvu, levá paže zachovává kontaktní body pro zdravotnici. Nový kandidát se automaticky neaktivuje.
+
+```text
+Use case: precise-object-edit.
+Asset type: a single registered transparent character layer for a black-and-white adventure comic, in an ordinary medical-care scene.
+
+Edit IMAGE 1, the existing adult Daniel character wearing fully OPAQUE WHITE BRIEFS, carefully stepping into his original floor basin. Create a calm modest pose variant of this SAME CLOTHED character. Daniel is an ADULT EXACTLY 18 YEARS OLD, with his own fresh smooth young face, soft youthful features, short loose dark fringe and ordinary young build.
+
+Change only his slight torso orientation and his FREE RIGHT ARM gesture. Rotate the torso/pelvis subtly, about 15–20 degrees toward his OWN LEFT, toward the offscreen nurse on IMAGE RIGHT. Keep the same cautious small lean and downward gaze. Keep his healthy LEFT shoulder/upper arm/elbow/forearm/hand on IMAGE RIGHT in the same registered positions for the separate nurse's two support-glove contacts.
+
+The FREE anatomical RIGHT arm is the injured arm on IMAGE LEFT, currently hanging outward. Relax its elbow low near the side and bring the forearm gently diagonally inward. His OPEN RELAXED RIGHT HAND should hang naturally DOWN just in front of the CENTER FRONT OF HIS WHITE BRIEFS, gently shielding the front of the garment from view. Palm toward his body, fingers softly together and pointing downward. It is a quiet bashful covering gesture, without gripping, pressing, pulling the waistband or adjusting clothing. Exactly one connected right arm, wrist, open hand and five natural fingers. His left hand remains unchanged at the side. Keep the original white brief-shaped underwear fully ON at the waist, completely opaque and intact, with the same coverage and normal leg openings. No new exposed anatomy, no transparent fabric and no clothing removal. Do not replace briefs with longer shorts.
+
+Preserve his exact lower-body pose, both knees and feet, healthy LEFT foot planted in the original basin supporting his weight, bent RIGHT knee and raised right foot still crossing the same rim. Preserve the full original basin ellipse, water and ripples, its size and registered position. Do not move, rotate or recenter the basin or legs. Keep the existing superficial non-bleeding right-side scratches on the shoulder, arm, flank and right leg, adapting only their orientation on the gently moved arm/torso. Preserve his identity, hair, expression, ordinary young build and all other drawing.
+
+IMAGE 2 is the actual tent_ink pen-technique guide ONLY: lively variable handmade black contours, selective black shadow shapes, quiet white skin/clothing areas and sparse directional hatching. Keep image 1's identity and linework coherent with that guide; no gray airbrush volume, dense engraving, honeycomb patterns, polished vector/manga restyle, borrowed hair, paper tint, scenery or other people.
+
+Output ONE PNG with REAL ALPHA TRANSPARENCY on the SAME FULL 1293 x 1216 canvas as image 1. Preserve every original large transparent margin and the same character/basin position and scale. The small figure remains at the RIGHT of the full canvas. Do not crop, enlarge, center or reframe. If the actual native return dimensions differ slightly, preserve normalized full-canvas registration. White body, WHITE BRIEFS, hand, basin and water interiors remain opaque; surrounding space and real gaps are transparent. No nurse or glove, furniture, floor, background, gray halo, checkerboard, text, border or watermark. Native returned pixels only, no resampling or DPI-only enlargement. One small turn and relaxed covering gesture over intact opaque white briefs.
+```

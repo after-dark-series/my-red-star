@@ -1,0 +1,15 @@
+$kind: http-request
+name: 74 update-composition-proposal
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/proposal'
+method: PUT
+order: 74000
+headers:
+- key: Content-Type
+  value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "revision": "{{revision}}",
+      "text": "Daniel se zezadu vytahuje na nízký skalní plácek."
+    }

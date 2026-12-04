@@ -1,0 +1,6 @@
+$kind: http-request
+name: 21 workspace-asset
+description: Styly webové dílny. Stejná routa obsluhuje také workspace.js.
+url: "{{baseUrl}}/assets/workspace.css"
+method: GET
+order: 21000

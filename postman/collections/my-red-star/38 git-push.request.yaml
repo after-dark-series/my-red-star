@@ -1,0 +1,8 @@
+$kind: http-request
+name: 38 git-push
+url: '{{baseUrl}}/git/push'
+method: POST
+order: 38000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{gitRevision}}\"\n}"

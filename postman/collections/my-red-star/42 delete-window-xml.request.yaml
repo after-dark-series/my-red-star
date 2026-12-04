@@ -1,0 +1,12 @@
+$kind: http-request
+name: 42 delete-window-xml
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/xml'
+method: DELETE
+order: 42000
+description: Pouze XML okna, žádné generování ani mazání PNG. page a window nastav v proměnných kolekce. GET vrací
+  xml a revision; PUT nahrazuje celé okno. Před PUT/DELETE načti GET a zkopíruj revision do proměnné revision. Pro
+  POST vyber dosud neexistující číslo okna na existující stránce. DELETE odstraní i XML renderové vrstvy patřící
+  oknu; PNG soubory a katalogy zůstanou.
+queryParams:
+- key: revision
+  value: '{{revision}}'

@@ -1,0 +1,6 @@
+$kind: http-request
+name: 20 window-workspace
+description: Detail okna s podklady, sazbou, kompozicemi a ovládáním generování přes API.
+url: "{{baseUrl}}/page/{{page}}/window/{{window}}"
+method: GET
+order: 20000

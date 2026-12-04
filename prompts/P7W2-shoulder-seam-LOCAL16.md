@@ -1,0 +1,4 @@
+LOCAL registrace, nikoli nové modelové generování.
+Autor schvaluje aktuální velikost hlavy a pohled na zdravotnici vLOCAL15, žádá jen odstranění malého zlomu u ramene.
+Použij původní tělo17 a stejný nativní hlavový/krční PARTIAL12 z přímého kánonu15. Zachovej přesné uniformní měřítko0.353987240829346, rotaci0 a celou vlastní tvář/brýle/vlasy/pohled. Celý již registrovaný RGBA podklad posuň celopixelově o+12X na původním plátně1536x1024, tedy o3.48px stránky. Nedělej další interpolaci ani uměleckou pixelovou retuš. Zachovej původní masku hlavy/krku; celé tělo ody511 zůstává přesné původní17. Konec nové kontury ramene má na y510 navázat na původní y511 s rozdílem přibližně1pixel namísto13.
+Přesný recept a hashe jsou vLOCAL16-recipe.json. Ostatní osoby, kontakty, ručník, rám a všechny bubliny/písmo se nemění. Žádné nové ImageGen/API/CLI/modelové volání, žádný nový globální kánon.

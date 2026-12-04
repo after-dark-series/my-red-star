@@ -1,0 +1,23 @@
+.export-page{max-width:1100px}.export-page .heading{align-items:center}
+.export-page h1{font-size:clamp(27px,4vw,40px);margin:6px 0 12px}
+.export-page .heading button{width:auto;margin:0;white-space:nowrap}
+.export-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,330px);align-items:start;gap:24px;margin-top:24px}
+.export-page .card{min-width:0}.export-page h2{margin-top:0;font-size:19px}
+.export-page fieldset{border:0;margin:0;padding:0;min-width:0}
+.export-page label{display:block;font-size:14px;font-weight:600;margin-bottom:16px}
+.export-page select{display:block;width:100%;margin-top:8px;min-height:48px;padding:10px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:5px;background:white;color:var(--ink)}
+.export-range-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.export-page button{min-height:44px}.export-page #export-all{width:auto}
+#export-range-note{font-weight:600;margin:22px 0 12px}
+#export-feedback{white-space:pre-wrap;overflow-wrap:anywhere}#export-feedback:not(:empty){padding:12px;background:#e9eef8;border-left:3px solid var(--blue)}
+.export-page .error{color:#922f21}#export-feedback.error{background:#fff0eb;border-color:#922f21}
+#export-result{margin-top:24px;border-top:1px solid var(--line);padding-top:8px}
+.export-download-link{display:inline-block;min-height:44px;padding:12px 0;font-weight:600}
+.export-pdf-jobs{margin-top:24px}.export-job{border-top:1px solid var(--line);padding:16px 0}
+.export-job h3{margin:0;font-size:17px}.export-job p{overflow-wrap:anywhere}
+.export-job progress{display:block;width:100%;height:16px}.export-job .export-download-link{padding:12px 18px;border-radius:5px;background:var(--blue);color:white}
+#export-selection{list-style:none;padding:0;max-height:380px;overflow-y:auto;overflow-wrap:anywhere}
+#export-selection li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1000px){.export-layout{grid-template-columns:1fr}.export-page .heading{display:flex;flex-wrap:wrap;gap:12px}}
+@media(max-width:480px){.export-range-fields{grid-template-columns:1fr;gap:0}.project-links{gap:14px}.export-page .card{padding:18px}}

@@ -1,0 +1,14 @@
+Use case: identity-preserve
+Asset type: standalone character appearance study, not an activated canonical replacement.
+Primary request: Spike with short STUBBLE that is clearly more visible through DARKER BLACK DOTS. The requested difference from a very faint stubble idea is stronger, legible dot contrast, not a longer beard. Generate afresh from the direct current approved master; no previous candidate is an input.
+
+Input 1: actual NONCHARACTER pen-technique crop ONLY. No character, pose, identity, furniture or backdrop authority.
+Input 2: DIRECT WHOLE CURRENT APPROVED Spike02 avatar, sole own face/head/tight dark curls/expression/BODY/pose/wardrobe authority. No previous stubble/goatee proposal, older avatar or scene is supplied.
+
+One coherent full standing figure of the SAME fictional adult Spike, exactly 18 years old. Preserve input 2's relaxed slight three-quarter pose, small confident closed-mouth smile, dark curls, brows, eyes, nose, youthful jaw shape, neck, athletic body proportions and complete own arms/hands/legs/shoes. Same rolled-sleeve two-pocket shirt with large open checks, light shorts and canvas shoes. Whole crown and both shoes visible, similar framing and figure scale.
+
+ONLY requested appearance change: clearly visible very SHORT STUBBLE using a scattering of DISTINCT SMALL SOLID BLACK INK DOTS and a few tiny short black dashes on the chin, lower cheeks near the jaw, jawline and lightly above the upper lip. Dot color must be BLACK rather than pale gray, dark enough to read at ordinary portrait size. The marks can be a little larger/bolder than delicate stippling but remain individual irregular hair marks, separated by plenty of WHITE skin. Use modest uneven natural density, slightly denser toward chin/jaw, not an evenly spaced printed grid. Make the dark dot stubble unmistakably visible without filling the face with dark tone. Keep the mouth and jaw contour readable. This is freshly short unshaven hair, NOT long beard hairs. No defined moustache, concentrated chin tuft, goatee, pointed beard, solid beard mass, crosshatching or gray cheek wash. Existing black UNDER-JAW cast shadow remains a shadow, separate from facial stubble and not expanded over cheeks. Preserve his youthful face, no wrinkles or aged facial modeling.
+
+Style: current sparse black-and-white hand-ink direction, few variable structural lines, opaque WHITE face/clothing/leg planes, grouped BLACK curls and bold open check bands. The BLACK stubble dots are the deliberate new feature; no fine photorealistic hair/pore texture or polished facial rendering.
+
+Genuinely transparent background and gaps; opaque white figure interiors. No Petra, razor, shaving foam, extra hands/person, props, environment, lettering, caption, comparison sheet or watermark. Qualitative identity/proportion preservation, no exact pixel identity claim. Appearance study only; no canon or page change.

@@ -1,0 +1,14 @@
+# P4W5 — oprava podpůrného úchopu zdravotnice
+
+Cílené obnovení původně zadaného kontaktu se zdravým levým předloktím. Žádná změna děje, nového rukopisu nebo prostorových vztahů. Vestavěný ImageGen, neprůhledná celá scéna.
+
+```text
+Use case: precise-object-edit.
+Edit IMAGE 1 only, the complete new wide P4W5 comic scene. Make ONE LOCAL CONTACT CORRECTION. Preserve all other pixels/composition as closely as possible, especially its already approved-target pen character, faces, hair, furniture geometry, white areas, perspective, lighting and the exact 20:9 landscape canvas.
+
+The nurse's LOWER/FORWARD GLOVED HAND, near the viewer at Daniel's hip, currently rests against his waist/briefs edge and the sheet. That is the wrong contact. She is helping him lie down, not handling his clothing. Move only this supporting hand and the necessary connected forearm to the RIGHT in the picture, so her same complete glove gently cradles the underside of Daniel's HEALTHY LEFT FOREARM near its wrist, slightly above the sheet. This is his LOWER arm nearest the viewer, with his existing bare hand resting on the mattress at the lower-right of his torso. Her gloved palm should support the underside of that forearm just proximal to his wrist; thumb and fingers wrap naturally from below. Keep Daniel's left forearm and bare hand in their current places. The nurse's whole connected forearm must plausibly reach the corrected contact without an extra elbow, extra arm or detached hand. Leave the former contact at his hip clear, with the existing white briefs and mattress restored behind the moved glove. Do not touch, pull or alter his briefs. The other nurse hand behind his upper back/shoulder stays exactly as drawn.
+
+PRESERVE everything else: Daniel's head at the RIGHT end, feet pointing LEFT, healthy LEFT side on the mattress, injured RIGHT flank uppermost, original opaque white briefs safely at the waist, existing right-side scratch map, his short loose fringe, ordinary young body and calm expression; Petra and Spike seated chatting at left; the original closed entrance, empty chair, lamp, cot, chest, floor basin, foreground table and supplies. All four people are ADULTS EXACTLY 18 YEARS OLD with fresh smooth young faces. Exactly two nurse hands/gloves and her two complete arms.
+
+IMAGE 2 is the actual author-selected tent_ink PEN TECHNIQUE only: preserve image 1's current lively irregular handmade contour, selective solid-black shadows, quiet opaque white skin/canvas and economical directional hatching. Do not make a global clean/vector/manga restyle. No gray gradients, dense micro-hatching, new shading, sepia paper, text or borders. Same full 1870 x 841 canvas, same framing and every other object's position and scale. One local support-contact correction only, no crop, reframe or enlargement.
+```

@@ -1,0 +1,9 @@
+$kind: http-request
+name: 70 object-background-preview
+url: '{{baseUrl}}/objects/library/background'
+method: POST
+order: 70000
+body:
+  type: json
+  content: "{\n  \"image\": \"04_objects/daniel/foglar/daniel-standing-hands-together.png\",\n  \"revision\"\
+    : \"{{revision}}\"\n}"

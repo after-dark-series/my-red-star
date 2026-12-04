@@ -1,0 +1,814 @@
+version: 2
+name: Frames
+kind: frames
+path_base: repository
+styles:
+  storyboard:
+    P8W1-diagonal-01:
+      image: 04_objects/frames/storyboard/P8W1-diagonal-01.png
+      native_size:
+      - 1844
+      - 1490
+      sha256: 95ae2035be9793bb33e8578ffaf16c9c4c5d2d05c394e62d3800db1109b8d6dc
+      content: single-panel-frame
+      insets:
+      - 32
+      - 32
+      - 36
+      - 32
+      clip_polygon:
+      - - 32
+        - 32
+      - - 1808
+        - 32
+      - - 1448
+        - 1458
+      - - 32
+        - 1458
+      resizing: native
+      description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
+      referenced_in:
+      - page: 02_pages/page17.xml
+        window: P17W2
+        object: P17W2-frame
+        role: active-render-frame
+      provenance:
+        type: direct-geometric-native-600ppi
+        record: 00_draft/storyplot/P8-diagonal-separate-scenes-78/frames.json
+        outline_page:
+        - - 76
+          - 85
+        - - 978
+          - 85
+        - - 798
+          - 810
+        - - 76
+          - 810
+        no_existing_raster_edit_or_interpolation: true
+    P8W2-diagonal-01:
+      image: 04_objects/frames/storyboard/P8W2-diagonal-01.png
+      native_size:
+      - 1748
+      - 1490
+      sha256: 38b42ebe04ef10b2cd347a9c3934bc99e929b46d7967c42d9713255a0a570994
+      content: single-panel-frame
+      insets:
+      - 36
+      - 32
+      - 32
+      - 32
+      clip_polygon:
+      - - 396
+        - 32
+      - - 1716
+        - 32
+      - - 1716
+        - 1458
+      - - 36
+        - 1458
+      resizing: native
+      description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
+      referenced_in:
+      - page: 02_pages/page17.xml
+        window: P17W3
+        object: P17W3-frame
+        role: active-render-frame
+      provenance:
+        type: direct-geometric-native-600ppi
+        record: 00_draft/storyplot/P8-diagonal-separate-scenes-78/frames.json
+        outline_page:
+        - - 998
+          - 85
+        - - 1672
+          - 85
+        - - 1672
+          - 810
+        - - 818
+          - 810
+        no_existing_raster_edit_or_interpolation: true
+    rectangle-05:
+      image: 04_objects/frames/storyboard/rectangle-05.png
+      native_size:
+      - 1580
+      - 1580
+      sha256: 78af06f79ffb3b0f7eaddc689b61f8be56037ebddf1d804e96e2a1bda1c32ff5
+      content: single-panel-frame
+      insets:
+      - 32
+      - 32
+      - 32
+      - 32
+      resizing: nine-slice
+      description: Nativní čtvercový rám; čára 24 px a odsazení 8 px, při scale 0.5 obvyklá čára 12 px a 600 efektivních
+        PPI.
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-frame
+        role: active-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-frame
+        role: active-render-layer
+      provenance:
+        type: native-geometric-rasterization
+        created_at: '2026-11-22'
+        recipe:
+          canvas:
+          - 1580
+          - 1580
+          rectangle_inclusive:
+          - 8
+          - 8
+          - 1571
+          - 1571
+          outline_width: 24
+        sampling: Direct native pixels, no resizing or interpolation.
+    rectangle-04:
+      image: 04_objects/frames/storyboard/rectangle-04.png
+      native_size:
+      - 3232
+      - 1490
+      sha256: d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9
+      content: single-panel-frame
+      insets:
+      - 32
+      - 32
+      - 32
+      - 32
+      resizing: nine-slice
+      description: Stejný pravoúhlý černý rám jako rectangle-03, nativně geometricky vykreslený ve dvojnásobném
+        rozlišení pro širokou spodní řadu. Čára 24 px a vnější průhledné odsazení 8 px; při scale=0.5 odpovídá původní
+        čáře 12 px a odsazení 4 px.
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-wide-frame-history
+        role: historical-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W3
+        object: P7W3-frame
+        role: active-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-frame
+        role: active-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W5-frame
+        role: active-render-layer
+      - page: 02_pages/page8.xml
+        window: P8W2
+        object: P8W2-frame
+        role: active-render-layer
+      - page: 02_pages/page3.xml
+        object: P3W1-frame
+        role: active-render-layer
+        window: P3W1
+      - page: 02_pages/page17.xml
+        window: P17W4
+        object: P17W4-frame
+        role: active-render-layer
+      - page: 02_pages/page17.xml
+        window: P17W5
+        object: P17W5-frame
+        role: active-render-frame
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: P10W1-frame
+        role: active-standard-half-frame
+      - page: 02_pages/page10.xml
+        window: P10W5
+        object: P10W5-frame
+        role: active-render-frame
+      - page: 02_pages/page10.xml
+        window: P10W2
+        object: P10W2-frame
+        role: active-render-frame
+      - page: 02_pages/page10.xml
+        window: P10W3
+        object: P10W3-frame
+        role: active-render-frame
+      - page: 02_pages/page10.xml
+        window: P10W4
+        object: P10W4-frame
+        role: active-render-frame
+      - page: 02_pages/page11.xml
+        window: P11W3
+        object: P11W3-frame
+        role: active-render-frame
+      - page: 02_pages/page1.xml
+        window: P1W1
+        object: P1W1-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page2.xml
+        window: P2W5
+        object: P2W5-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page12.xml
+        window: P12W1
+        object: P12W1-frame
+        role: active-render-layer
+      - page: 02_pages/page12.xml
+        window: P12W2
+        object: P12W2-frame
+        role: active-render-layer
+      - page: 02_pages/page13.xml
+        window: P13W1
+        object: P13W1-frame
+        role: active-render-layer
+      - page: 02_pages/page13.xml
+        window: P13W2
+        object: P13W2-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: P14W1-frame
+        role: inactive-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: P14W2-frame
+        role: inactive-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W3
+        object: P14W3-frame
+        role: inactive-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W4
+        object: P14W4-frame
+        role: inactive-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: P14W1-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: P14W2-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W3
+        object: P14W3-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W4
+        object: P14W4-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W5
+        object: P14W5-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page17.xml
+        window: P17W1
+        object: P17W1-return93-frame
+        role: active-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W1
+        object: P15W1-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W2
+        object: P15W2-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W3
+        object: P15W3-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: P16W1-painting106-frame
+        role: active-render-layer
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: P16W2-painting106-frame
+        role: active-render-layer
+      - page: 02_pages/page12.xml
+        window: P12W3
+        object: P12W3-hat109-frame
+        role: active-render-layer
+      - page: 02_pages/page12.xml
+        window: P12W4
+        object: P12W4-hat109-frame
+        role: active-render-layer
+      provenance:
+        type: native-geometric-rasterization
+        created_at: '2026-11-21'
+        recipe:
+          canvas:
+          - 3232
+          - 1490
+          mode: RGBA
+          background:
+          - 0
+          - 0
+          - 0
+          - 0
+          rectangle_inclusive:
+          - 8
+          - 8
+          - 3223
+          - 1481
+          outline_rgba:
+          - 0
+          - 0
+          - 0
+          - 255
+          outline_width: 24
+        sampling: Drawn directly on native grid; no source-image resizing or generated detail. Reusable frame; 600
+          effective PPI at scale 0.5.
+        reason: Existing 1611 px frame would fall to 299.1 PPI if extended to the 1616 page-pixel outer width; preserve
+          full grid alignment and quality guard.
+      current_page8_assignment:
+        windows:
+        - P8W5
+        - P8W6
+        record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
+        historical_creation_names_preserved: true
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-frame
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-frame
+        native_source_approvals_and_frozen_history_exact: true
+      private_layout_uses:
+      - private_xml:
+        - 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page12.xml
+        - 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page13.xml
+        role: Original frame family, unchanged dimensions for newgrid and lossless originalD/Awindow translations
+        evidence: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/page-reflow109.json
+    cut-lower:
+      image: 04_objects/frames/storyboard/cut-lower.png
+      native_size:
+      - 775
+      - 374
+      sha256: a74d669cc59965908350e5b9c6cc756d1b9a2c5397fda46543d26119c37dedb7
+      content: single-panel-frame
+      insets:
+      - 22
+      - 6
+      - 22
+      - 22
+      clip_polygon: null
+      resizing: nine-slice
+      description: One rectangular panel with a thin top cut edge.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/cut-lower.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    cut-upper:
+      image: 04_objects/frames/storyboard/cut-upper.png
+      native_size:
+      - 775
+      - 373
+      sha256: 6bf1b647f69e373a454689ce50549fe0fefff52ccd14040bbb27d53e4ac71d9a
+      content: single-panel-frame
+      insets:
+      - 22
+      - 22
+      - 22
+      - 6
+      clip_polygon: null
+      resizing: nine-slice
+      description: One rectangular panel with a thin bottom cut edge.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/cut-upper.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    diagonal-left:
+      image: 04_objects/frames/storyboard/diagonal-left.png
+      native_size:
+      - 643
+      - 747
+      sha256: 9ce0b58fc6f866581696725f7f116037656ff2c6bfeef27099775e1498e2d905
+      content: single-panel-frame
+      insets:
+      - 22
+      - 22
+      - 50
+      - 30
+      clip_polygon:
+      - - 22
+        - 22
+      - - 593
+        - 22
+      - - 116
+        - 717
+      - - 22
+        - 717
+      resizing: native
+      description: One tall quadrilateral with a sloping right edge.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/diagonal-left.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    diagonal-lower-right:
+      image: 04_objects/frames/storyboard/diagonal-lower-right.png
+      native_size:
+      - 643
+      - 247
+      sha256: 0bcc79cc52fff3023be816de70d72b27e939502d04a020ba839219fba6aac070
+      content: single-panel-frame
+      insets:
+      - 59
+      - 16
+      - 22
+      - 30
+      clip_polygon:
+      - - 196.663309
+        - 16
+      - - 621
+        - 16
+      - - 621
+        - 217
+      - - 59
+        - 217
+      resizing: native
+      description: One low trapezoid with a sloping left edge.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/diagonal-lower-right.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    diagonal-upper-right:
+      image: 04_objects/frames/storyboard/diagonal-upper-right.png
+      native_size:
+      - 459
+      - 482
+      sha256: 19d56d81e8ae18ec426c78284f7221633bd8235258a1598a490ab5fea35360a4
+      content: single-panel-frame
+      insets:
+      - 46
+      - 22
+      - 22
+      - 16
+      clip_polygon:
+      - - 351
+        - 22
+      - - 437
+        - 22
+      - - 437
+        - 466
+      - - 46.907914
+        - 466
+      resizing: native
+      description: One triangular panel with a sloping left edge.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/diagonal-upper-right.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    rectangle:
+      image: 04_objects/frames/storyboard/rectangle.png
+      native_size:
+      - 775
+      - 747
+      sha256: 2c3242eff0249964b099b88f017e9a70b488ced8c665c5d72381eb0fdff22f7c
+      content: single-panel-frame
+      insets:
+      - 22
+      - 22
+      - 22
+      - 22
+      clip_polygon: null
+      resizing: nine-slice
+      description: Closed rectangular storyboard frame with 18 px ink and 4 px exterior padding; nine-slice resizing.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/rectangle.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    rectangle-02:
+      image: 04_objects/frames/storyboard/rectangle-02.png
+      native_size:
+      - 775
+      - 739
+      sha256: c1f8c08903c138c2638618642a54b82f820ae075f6b826866dd142874f8857bc
+      content: single-panel-frame
+      insets:
+      - 16
+      - 16
+      - 16
+      - 16
+      resizing: nine-slice
+      description: Closed rectangular storyboard frame with 12 px ink, extracted from the supplied Page 7 preview;
+        nine-slice resizing.
+      referenced_in: []
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/rectangle-02.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    rectangle-03:
+      image: 04_objects/frames/storyboard/rectangle-03.png
+      native_size:
+      - 1611
+      - 768
+      sha256: f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49
+      content: single-panel-frame
+      insets:
+      - 16
+      - 16
+      - 16
+      - 16
+      resizing: nine-slice
+      description: Pravoúhlý černý rám, čára 12 px a průhledné odsazení 4 px. Nativně vykreslená geometrie pro otvory
+        do 1611 × 768 px; devítidílné zmenšování zachovává čáru i rohy.
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-frame
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-frame
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-frame
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-frame
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: P4W5-frame
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        object: P5W1-frame
+        role: active-render-layer
+        window: P5W1
+      - page: 02_pages/page5.xml
+        object: P5W2-frame
+        role: active-render-layer
+        window: P5W2
+      - page: 02_pages/page5.xml
+        object: P5W3-frame
+        role: active-render-layer
+        window: P5W3
+      - page: 02_pages/page5.xml
+        object: P5W4-frame
+        role: active-render-layer
+        window: P5W4
+      - page: 02_pages/page5.xml
+        object: P5W5-frame
+        role: active-render-layer
+        window: P5W5
+      - page: 02_pages/page6.xml
+        window: P6W1
+        object: P6W1-frame
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-frame
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W3
+        object: P6W3-frame
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W2
+        object: P6W2-frame
+        role: active-render-layer
+      - page: 02_pages/page3.xml
+        object: P3W2-frame
+        role: active-render-layer
+        window: P3W2
+      - page: 02_pages/page3.xml
+        object: P3W3-frame
+        role: active-render-layer
+        window: P3W3
+      - page: 02_pages/page3.xml
+        object: P3W4-frame
+        role: active-render-layer
+        window: P3W4
+      - page: 02_pages/page3.xml
+        object: P3W5-frame
+        role: active-render-layer
+        window: P3W5
+      - page: 02_pages/page1.xml
+        window: P1W2
+        object: P1W2-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page1.xml
+        window: P1W3
+        object: P1W3-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page1.xml
+        window: P1W4
+        object: P1W4-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page1.xml
+        window: P1W5
+        object: P1W5-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page2.xml
+        window: P2W1
+        object: P2W1-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page2.xml
+        window: P2W2
+        object: P2W2-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page2.xml
+        window: P2W3
+        object: P2W3-frame
+        role: new train-prologue planned frame
+      - page: 02_pages/page2.xml
+        window: P2W4
+        object: P2W4-frame
+        role: new train-prologue planned frame
+      provenance:
+        type: imported
+        original_repository: graphic-novel
+        original_source_image: 04_objects/frames/storyboard/rectangle-03.png
+        notes: Reusable frame copied byte-for-byte; no page placements imported.
+    P2-six-window-tall-frame-native71:
+      image: 04_objects/frames/storyboard/P2-six-window-tall-frame-native71.png
+      sha256: e35e0abdcd6b913d01679ae28afe9f526845c8835831266810908980d83945de
+      native_size:
+      - 1580
+      - 1861
+      content: single-panel-frame
+      insets:
+      - 32
+      - 32
+      - 32
+      - 32
+      resizing: native
+      description: Native600PPI integercoordinate geometricoutline for authorrequested sixwindow page2 layout.
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W1
+        object: P2W1-frame
+        role: active-render-frame
+      - page: 02_pages/page2.xml
+        window: P2W2
+        object: P2W2-frame
+        role: active-render-frame
+      - page: 02_pages/page2.xml
+        window: P2W3
+        object: P2W3-frame
+        role: active-render-frame
+      - page: 02_pages/page2.xml
+        window: P2W4
+        object: P2W4-frame
+        role: active-render-frame
+      provenance:
+        type: direct-geometric-native-600ppi
+        record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/frame-creation71.json
+        no_existing_raster_edit_or_interpolation: true
+    P2-six-window-wide-frame-native71:
+      image: 04_objects/frames/storyboard/P2-six-window-wide-frame-native71.png
+      sha256: f80e5984d4879e57a1c8a2dd0e03c10df4f7d92c622a3cfeac6fcb666e8cb654
+      native_size:
+      - 1580
+      - 748
+      content: single-panel-frame
+      insets:
+      - 32
+      - 32
+      - 32
+      - 32
+      resizing: native
+      description: Native600PPI integercoordinate geometricoutline for authorrequested sixwindow page2 layout.
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W5
+        object: P2W5-frame
+        role: active-render-frame
+      - page: 02_pages/page2.xml
+        window: P2W6
+        object: P2W6-frame
+        role: active-render-frame
+      provenance:
+        type: direct-geometric-native-600ppi
+        record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/frame-creation71.json
+        no_existing_raster_edit_or_interpolation: true
+    P15W2-approved-pair-hop-background-LOCAL-reference01:
+      image: 03_composition/foglar/010_011/P15W2-approved-pair-hop-background-LOCAL-reference01.png
+      name: P15W2 — skutečný sestavený náhled schválené dvojice v chmelnici
+      sha256: e4a9bbd34d11bf0aa4d65641e9c3e69a07e955ce37ed0277a54ea13e84bd7cae
+      native_size:
+      - 1500
+      - 875
+      mode: RGB
+      status: historical-LOCAL5-selected-context-retained
+      canonical: false
+      candidate: false
+      content: HONEST LOCAL5 XML window view; selected context only, NOT MODEL-native and NOT flat primary render layer
+      members:
+      - backgrounds
+      - adela
+      - daniel
+      - frames
+      - paper
+      referenced_in:
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: selected-composition-context
+        role: historical-selected-LOCAL-context
+        active: false
+      provenance:
+        tool: LOCAL existing XML renderer/crop
+        actual_model_calls: 0
+        actual_creation: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/LOCAL5-assembly106.json
+        actual_ordered_raster_operations:
+        - window: P15W2
+          key: P15W2-hop-background-native01
+          source: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+          sha256: d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84
+          position:
+          - 124.0
+          - 1290.9238733252132
+          uniform_scale: 0.9135200974421437
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1642
+          - 958
+          current_grid_ppi: 328.40000000000003
+        - window: P15W2
+          key: P15W2-Adela-approved102
+          source: 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
+          sha256: 8bc764784c0fb13ef8a412c99f680c0e79e2ec6da2f22a5cc4a06ff69453ab60
+          position:
+          - 249.0
+          - 1357.6666666666667
+          uniform_scale: 0.8333333333333334
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1024
+          - 1536
+          current_grid_ppi: 360.0
+        - window: P15W2
+          key: P15W2-Daniel-approved105
+          source: 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+          sha256: 435e4b2c478ce18de3349c8ea15e47658d9d560fadb3742b4b5bbc1c7237c117
+          position:
+          - 501.4166666666667
+          - 1342.8333333333333
+          uniform_scale: 0.9166666666666667
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1024
+          - 1536
+          current_grid_ppi: 327.27272727272725
+        - window: P15W2
+          key: P15W2-painting106-frame
+          source: 04_objects/frames/storyboard/rectangle-04.png
+          sha256: d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9
+          position:
+          - 108
+          - 1275
+          uniform_scale: 0.5
+          rotation: 0
+          clip: null
+          native_size:
+          - 3232
+          - 1490
+          current_grid_ppi: 600.0
+        - key: page15-paper-tone106
+          source: 04_objects/backgrounds/foglar/paper-warm.png
+          sha256: e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169
+          position:
+          - 0
+          - 0
+          uniform_scale: 0.5
+          blendMode: multiply
+        source_native_art_bytes_unchanged: true
+      review:
+        exact_approved_art_operands:
+        - 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
+        - 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+        new_whole_page_author_pixel_approval: false
+        print_approved: false

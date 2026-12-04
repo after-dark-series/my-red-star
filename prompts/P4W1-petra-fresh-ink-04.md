@@ -1,0 +1,41 @@
+# P4W1 — nová Petra z původního avatara a skutečné perové předlohy
+
+2026-11-22. Autor odmítl směr pohledu i naleštěné AI modelování předchozí Petry 03 a výslovně požádal kompletní novou kresbu z avatara. Aktivace této stylové konverze vyžaduje schválení konkrétní nové kresby podle AGENTS.md; nová 05 je zatím neaktivní kandidát.
+
+První skutečné vstupy jsou POUZE actual `04_objects/tent/ink/tent_ink.png` jako hlavní technika pera a `04_objects/petra/foglar/petra-avatar-01.png` jako identita/oděv. Staré P4W1 Petry, polished nurse, jejich screenshot ani obrázek s jejich kresbou NEBYLY generačními vstupy. Umístění se registruje až ve stránkovém XML. Petra je přesně 18 let.
+
+## Přesný první prompt — nová kresba 04
+
+```text
+Use case: illustration-story. A FRESH DRAWING of one independent comic character with her held cloth, transparent background. This is NOT a polish pass or edit of any earlier panel figure.
+REFERENCE HIERARCHY: IMAGE 1, actual tent_ink, is the PRIMARY PEN-TECHNIQUE authority. Match its honest handmade ink: alive uneven pressure-sensitive contours, slightly dry/broken edges, selective blunt black shadow shapes, broad quiet white areas and only sparse short directional hatch groups. Faces, arms and shirt mostly white. No airbrush, gray wash, satin volume, dense hairline crosshatching, 3D beauty finish, glossy lips, decorative eyelashes or perfectly smooth vector curves. Do not copy its people's identities, hairstyles, poses, furniture or paper tint. IMAGE 2 is ONLY Petra's approved IDENTITY AND CLOTHES: her light wavy hair in a low ponytail, cheek strands, facial proportions, rolled-sleeve two-pocket shirt, belt, cuffed high shorts. Redraw these in image 1's pen language, not image 2's finish.
+Petra is an adult EXACTLY 18 YEARS OLD, a fresh smooth young adult face, soft youthful features and ordinary young build. Calm attentive, practical, no glamour posing or makeup.
+CRITICAL GAZE: she looks at the SAME CLOSE FOREGROUND TARGET AS A NURSE POINTING OUT OF THE PICTURE TOWARD THE READER'S RIGHT. Her head is NEAR-FRONTAL, nose only very slightly toward IMAGE RIGHT (about 5–10 degrees). BOTH EYES are clearly visible at near-equal size. Chin naturally level, not lifted, no upward glance. Eyes look nearly straight OUT TOWARD THE READER, just a little to image right, at a close target slightly below her eye height. This is a near-camera gaze, NOT a right-side profile or a gaze at the far-right edge of the picture. It should read at once as looking into the right foreground toward the reader. Keep face and iris direction consistent with that target.
+POSE/OWNERSHIP: normal standing young woman, torso in a quiet shallow three-quarter view, shoulders relaxed. Her OWN LEFT forearm bends across her waist and cradles ONE WHOLE CLEAN FOLDED WHITE CLOTH, hand naturally securing it; two soft folded layers, not a giant roll. Her OWN RIGHT bare arm hangs naturally down beside her shorts, with one complete relaxed bare hand. Exactly two own arms/hands; all complete shoulder/sleeve/elbow/wrist/finger connections coherent. No gloves. The cloth and all its hand contacts remain joined with Petra in the same cutout. No other person. She will stand behind an existing separate chair; do NOT draw a chair or hide her lower body behind an invented object.
+FRAMING: high-detail native portrait canvas, ideally 1536 x 2048. Show from full hair crown through her knees to mid/upper calves, feet naturally outside the bottom crop; normal body proportions, do not shrink the body or draw shoes. Keep modest empty margin around head and sides. This layer will be registered later with uniform page-level scale/translation, so no other scene or scenery is wanted. Output only this whole Petra plus whole folded cloth on REAL TRANSPARENT ALPHA, opaque white interiors in skin, clothes and cloth. Black ink and white only, no background or paper tone, text, bubble, border, watermark, extra object or nurse.
+```
+
+Nativní 04 (1086 × 1448 RGBA) ustanovuje novou kresbu a čelnější pohled, ale dolní výřez končí u kolen. Proto následuje samostatné pokračování nohou z tohoto nového zdroje. Původní 04 je zachovaná neaktivní historie.
+
+## Přesný následný prompt — pokračování nohou 05
+
+Skutečné vstupy: POUZE nová 04 a actual tent_ink. Nejde o návrat k odmítnuté figurální kresbě.
+
+```text
+Extend the framing of this NEW handmade-ink Petra drawing; preserve its drawing and gaze. IMAGE 1 is the fresh drawing to continue, NOT one of the earlier polished panel figures. IMAGE 2 is actual tent_ink for sparse pen technique only.
+Keep the existing upper figure in image 1 as unchanged as possible: same near-FRONTAL face, both eyes toward the reader a little to image right, naturally level chin, light wavy low ponytail, fresh young adult features, shirt, hands, folded cloth, waist and shorts. Petra is an adult EXACTLY 18 YEARS OLD, ordinary young build. Keep the same whole cloth and left bare-hand cradle, other own bare arm hanging down. Keep the actual handmade variable contours, selected solid black shapes and sparse directional hatching; no smooth gray shading, glossy polish, extra facial modeling or makeup.
+ONLY COMPLETE THE LOWER VIEW: smoothly continue BOTH original legs DOWN below the present knee crop to show the knees and complete upper/lower calves, ending near the ankles, with ordinary standing anatomy and the same gentle weight shift. No short stumps or disconnected knees, no new pose. Need enough lower leg for the body to continue beyond the later panel crop. Keep original upper-body proportions and scale relative to itself, do not shorten torso or stretch limbs. Use a TALLER PORTRAIT CANVAS, about 1086 x 1900 or a 2:3 portrait, with extra space BELOW the old image. Hair crown fully visible at top, arms and body stay intact, no shoes needed at the lower edge. Do not recrop at the knee. The later page registration uses one uniform scale and translation; output must contain the full continuous figure to near ankles.
+Output ONE Petra plus her entire folded cloth as an ordinary joined character cutout, genuine transparent alpha around her, opaque white skin/shirt/cloth interiors. No nurse, chair, scene, table, tint, text, speech bubble, border or watermark. Do not copy the people/identity/poses/props from image 2. This follow-up only solves the missing lower-leg extent of the new avatar-based ink drawing.
+```
+
+## Výstup 05 a registrační náhled
+
+`04_objects/petra/foglar/P4W1-petra-05.png`, nativní 1024 × 1536 RGBA, SHA-256 `262ae306066f9cdf4641be955eedfaabfccddc87c5f7d3390b4232abe32a38c2`. Nativní bajty, celý canvas a alpha jsou zachované. Alpha extrema jsou [0,254]; šedé RGB mimo objekt a v mezeře mezi nohami mají alpha=0, nejsou malovaným pozadím. Alpha není dodatečně prahovaná a produkční PNG nebyl ořezán ani převzorkován.
+
+Náhled používá jednotný page-level scale=0.47, x=-20, y=143, clip=(80,89,842,806). Výška temene a zadní hloubka u původní židle navazují na scénu; celé vlastní paže, levý úchop a jedna celá složená látka zůstávají jedním obyčejným objektem Petra. Spodní nohy pokračují pod skutečný výřez. Nová kresba není pixelová kopie staré pózy: sklady látky a drobné proporce se liší a jsou součástí autorské kontroly. Žádná cizí ruka, rukavice nebo nábytek v PNG.
+
+Petřina hlava je téměř čelní s bradou v přirozené výšce a oběma očima směrem k blízkému pravému popředí, k cíli ukazováku nurse 03. Proměnlivá živá kontura, černé stíny a řídké směrové šrafy vycházejí z actual tent_ink; starý hladký objem a jemná hustá šrafura nebyly další obrazovou předlohou.
+
+Náhled celé stránky splňuje publikační guard a pokrytí rámů. Tato Petra má asi 638 efektivních PPI při nativním vzorkování; samotné PPI není tiskové schválení a ostatní vrstvy tím nezískávají detail. Nurse 03, Daniel, židle, tent, všechna jiná okna a zmrazené inventáře zůstávají beze změny. Do XML je přidána pouze VYPNUTÁ karta kandidáta; aktivní 03 zůstává do schválení nového kandidáta.
+
+Přesné vstupy/hashes, oba nativní výstupy, celé revize stránky, registrace a kontrola neaktivního stavu: `00_draft/storyplot/P4W1-petra-fresh-ink-04/`. Review detail: `exports/P4W1/P4W1-petra-fresh-ink-05-detail.png`; celá připravená stránka: `exports/P4W1/page4-petra-fresh-ink-05-review.png`.

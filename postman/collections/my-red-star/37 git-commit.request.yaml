@@ -1,0 +1,9 @@
+$kind: http-request
+name: 37 git-commit
+url: '{{baseUrl}}/git/commit'
+method: POST
+order: 37000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{gitRevision}}\",\n  \"message\": \"Popiš změnu\
+    \ před commitem\"\n}"

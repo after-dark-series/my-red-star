@@ -1,0 +1,9 @@
+$kind: http-request
+name: 45 marker-save
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/annotations'
+method: POST
+order: 45000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"previous\": null,\n  \"strokes\"\
+    : [],\n  \"note\": \"\"\n}"

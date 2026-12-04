@@ -1,0 +1,12 @@
+$kind: http-request
+description: Vyjme původní objekty konkrétní kompozice podle snapshotu uloženého při jejím vzniku v XML a vrátí je do knihoven 04_objects. Existující výstup
+  vrací 409. Zachová původní kompozici a aktivní XML; nové vrstvy čekají na vizuální kontrolu. dry_run true ověří
+  snapshot bez placeného generování. Pozdější změny objektů scény se nepoužijí. ID k výběru objects poskytne GET stejné adresy.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/decomposition'
+method: POST
+order: 13000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\n  \"dry_run\": false,\n  \"style\": \"storyboard\"\n}"

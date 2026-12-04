@@ -1,0 +1,19 @@
+schema_version: 1
+style: foglar
+version: foglar-20261120-v1
+approval_scope: Author selected the project name and warm paper direction; this reference supplies drawing technique, not approval of newly generated artwork.
+references:
+- source: 04_objects/tent/unclassified/generated-image-1795163667633.png
+  sha256: ce0bc7d94f5cdd0056157d5b02c519ee686e2e9e3e0c9c2be968aa46c462b80e
+  role: style-primary
+  instruction: >-
+    Hlavní rukopis perokresby: živá nepravidelná linka, úsporné přirozené tváře,
+    volné šrafování a několik černých akcentů. Pouze technika kresby, nikdy postavy,
+    nahota, oděv, děj, vybavení ani kompozice z tohoto obrazu. Hotová stránka má
+    jemně zažloutlý papír; samostatné kresby zůstávají neutrální s průhledným okolím,
+    protože společný tón přidává stránková vrstva.
+paper:
+  color: '#F4E8D2'
+  blend_mode: multiply
+  scope: page
+  asset: 04_objects/backgrounds/foglar/paper-warm.png

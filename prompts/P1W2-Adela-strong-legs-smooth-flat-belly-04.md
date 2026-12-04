@@ -1,0 +1,23 @@
+# Adéla — silné hladké nohy, rovné břicho bez svalového rýsování, návrh04
+
+Zadání: „Zkus ještě verzi Adély kde má nohy spíš silné než svalnaté ale nech jí rovné ale taky ne svalnaté břicho“.
+
+Samostatný neschválený návrh pro P1W2. Celý vlastní původní avatar je přímým zdrojem identity a kosterních proporcí; stávající podoba P1W2 slouží pouze k porovnání. Žádný předchozí návrh těla nebo scéna není generační přílohou. Nový PNG bude uložený samostatně a při vykreslení se nebude znovu generovat.
+
+Use case: illustration-story. ONE standalone full-body version of the established fictional character Adela for the P1W2 outdoor washstand scene. Simple sparse BLACK-AND-WHITE adventure-comic INK, opaque white figure interiors, genuinely transparent outside silhouette. Portrait canvas, high native detail, whole head/hands/bare feet inside generous margins.
+
+TWO DIRECT INPUTS:
+1 actual NONCHARACTER pen crop: TECHNIQUE ONLY, lively variable outlines, broad quiet white planes and a few chosen solid black shadows; ignore its lantern/tent/paper.
+2 WHOLE ORIGINAL Adela.png: sole own facial identity, side-parted dark hair tied in a LOW PONYTAIL, adult skeleton and coherent limb-length proportions. Do not copy the original watercolor/graphite texture, eye-level camera or closed uniform. Generate this whole new pose afresh from her own canonical source. No previous scene, body candidate or generated pose guide is attached.
+
+MAIN AUTHOR CORRECTION — NATURALLY THICK STRONG LEGS, SMOOTH FLAT ABDOMEN:
+Adela is an exactly18-year-old ADULT woman with a substantial, sturdy lower body: full rounded hips, broad thighs and solid calves, ordinary young adult shoulders/waist and normal length legs. Keep the generous lower-body VOLUME rather than slimming her, but make the surface calm and smooth. Use continuous rounded thigh/calf silhouettes instead of sharply separate quadriceps bulges. NO drawn muscle bands, quad separations, thigh striations, tendon maps, bodybuilder definition, knee hatch fans or sharply incised calf muscles. A few small necessary kneecap/ankle/toe marks are enough; most leg interiors remain WHITE.
+Keep her abdomen STRAIGHT/FLAT in profile and front, naturally relaxed with a smooth continuous white plane between bra and waistband. One tiny navel mark only. NO six-pack, abdominal blocks, vertical ab groove, oblique/V lines, serratus ribs, ribcage hatching or sculpted sports-body shadows. Do not give her a protruding belly or change her into a very slim woman. The change is body fullness without carved muscle rendering, while maintaining natural adult skeletal proportions.
+
+CAMERA AND STANCE:
+High oblique BIRD'S-EYE view from well above, looking clearly DOWN onto top of her ponytailed head/shoulders, torso and thigh tops, and upper surfaces of both bare feet. Natural perspective foreshortening; not an eye-level fashion portrait or giant head. Three-quarter front body facing IMAGE LEFT, speaking to off-frame Petra. Head turns LEFT toward a friend at her own height, eyes LEFT/DOWN rather than lifted to high camera. Calm conversational serious expression, small relaxed mouth. One complete own RIGHT arm reaches diagonally toward IMAGE LEFT with a softly bent elbow, palm DOWN at waist height ready to rest on a washstand rim. Own LEFT arm hangs naturally beside hip, empty complete hand. Exactly two connected arms/hands, two legs and two complete bare feet, feet apart with relaxed knees. No furniture or scene.
+
+CLOTHING FROM THE CURRENT P1W2 PROPOSAL:
+WHITE collared TWO-POCKET shirt with sleeves rolled above elbows, fully OPEN collar-to-hem, hanging normally from both shoulders. Plain OPAQUE LIGHT COTTON BRA and OPAQUE DARK ordinary full-coverage briefs. A DARK triangular Pioneer scarf is UNTIED, loosely draped behind her neck with two separate ends hanging down each side over the open shirt. BARE FEET, no shoes or socks. No worn skirt or shorts, no belt, hat, medals or invented insignia. This is an ordinary camp changing moment, no nudity, lace, sheer material or sexualized pose.
+
+Same simple ink over face, hair, torso, legs and clothes: grouped dark hair with a few white breaks, a handful of honest eye/nose/mouth marks, variable hand-drawn contours, sparse clothing folds and compact overlap shadows. Broad quiet white skin and cloth. Do not substitute dense hatching or soft gray modeling for the forbidden muscle lines. No gradients, gray wash, photographic skin, cosmetics, glossy hair engraving, sepia, airbrush, halftone, paper, cast shadow, glow, halo or painted checkerboard. Transparent real gaps between limbs. Exactly ONE adult woman, no other people, washstand, props, text, border, extra views or duplicated limbs.
