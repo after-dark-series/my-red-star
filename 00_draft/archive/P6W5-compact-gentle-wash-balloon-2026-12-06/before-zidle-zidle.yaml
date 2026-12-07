@@ -1,0 +1,1251 @@
+version: 2
+name: Židle zdravotnice
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P6W5-gentle-wash-lie-down-dialogue-LOCAL11:
+      image: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+      sha256: 585951cba81d0646ca9f40fbd1b06d3527640e19ea7da656c56fef91703cf21d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-user-requested-lettering-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/assembly11.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        page: 02_pages/page6.xml
+        window: P6W5
+        current_wording: Lehce to umyjeme a pak si lehnete na lůžko.
+        lettering_record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+        source_art_approval_retained: true
+        nurse_separate: true
+        production_print_approved: false
+    P6W5-approved-raised-rear-nurse-independent-LOCAL10:
+      image: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+      sha256: e046c0a166a57996390a9640a997a4d287d6891dc394d3dea57e87fe0576cc3b
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-approved-raised-rear-nurse-LOCAL10
+        active: false
+        selected_context: false
+        role: retained-approved-prior-wording-context
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+        assembly_record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_approved_exact_last_shown07: true
+        native_layers_primary: true
+        nurse_separate_from_Daniel: true
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+        original_approval_retained: true
+        record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+    P6W5-profile-balanced-Daniel-nurse-LOCAL09:
+      image: 03_composition/foglar/006_007/P6W5-profile-balanced-Daniel-nurse-LOCAL09.png
+      sha256: b630de620603e7d854adbd8c0a37ba0c3c3886200ea488341eb936a25f8f39ea
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-prior-P6W5-working-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-prior-context
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_layout:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_requested_whole_scale_correction: true
+        native_pixels_alpha_unchanged: true
+        source_appearance_previously_author_approved: true
+        exact_new_layout_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+    P7W6-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-moved-from-P8-white-LOCAL01.png
+      sha256: 57a58746388288c71b9ec415faea757b16b83ce43786ee7d34f70b99b9dd1ca8
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W6-LOCAL-assembly01.json
+        record_sha256: fc6463483ad64e26affaef65a2560773db064359cfe014b3b02b313efc5ba3c7
+        actual_raster_views: 14
+        TTF_operations: 4
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P4W6-zidle-03-white-base-LOCAL01:
+      image: 04_objects/zidle/foglar/P4W6-zidle-03-white-base-LOCAL01.png
+      sha256: d99f641364f3bae24d478d7d15bac23590f87defa0037831ab07d4381dbf7478
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: active-LOCAL-neutral-white-working
+      canonical: false
+      current_identity_authority: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W2-extracted-zidle
+        role: active-neutral-white-native-view
+        active: true
+      provenance:
+        type: LOCAL-installed-cleaning-white-base
+        source: 04_objects/zidle/foglar/P4W6-zidle-03.png
+        source_sha256: 09cc1b16750f61ce91d23cd8c353eb0a53f1b879dd47a8498a17987f66cf07e5
+        recipe: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-zidle-03-white-base01.json
+        recipe_sha256: 2c615963d94d139312e2d406c3e2fe97d668f5e4afbdba1c3e39466c982f5d94
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        keep_dark_up_to: 96
+        white_point: 240
+        native_alpha_grid_dark_ink_support_exact: true
+        resampling: false
+        new_MODEL_calls: 0
+      review:
+        author_requested_global_white_rule: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+    P6W5-approved-profile-independent-nurse-LOCAL08:
+      image: 03_composition/foglar/006_007/P6W5-approved-profile-independent-nurse-LOCAL08.png
+      sha256: 624972007a7881b66b375f2137cc6634e4aed7999584e3865026e74f25309c47
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-profile-nurse-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-reviewed-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-nurse-2026-12-06/assembly08.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_review:
+        Daniel_source_appearance_author_approved: true
+        new_nurse_and_assembly_pixels_author_reviewed: false
+        background_PPI: 211.5702479338843
+        production_print_approved: false
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-nurse-profile-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed independent nurse in current whole placement and visible P6W5 use; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-washing-further-right80-LOCAL07:
+      image: 03_composition/foglar/006_007/P6W5-washing-further-right80-LOCAL07.png
+      sha256: fd8e961a74d47039ff0c21c340fb1cf1524dd40cab753e6a2384c2fbca0bdd2e
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-approved-profile-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-further-2026-12-06/assembly07.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        translation:
+        - 80
+        - 0
+        scale_unchanged: true
+        Daniel_native_right_crop_x: 643.0459770114944
+        background_PPI: 211.5702479338843
+        strict_print_pass: false
+        exact_new_crop_author_reviewed: false
+    P6W5-washing-image-right-crop150-LOCAL06:
+      image: 03_composition/foglar/006_007/P6W5-washing-image-right-crop150-LOCAL06.png
+      sha256: 7797d6e6e06717b431b77a7c9da8a922f653a2f14556d7405b64a82fd1df3368
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-crop-2026-12-06/assembly06.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        record: 00_draft/archive/P6W5-right-crop-2026-12-06/crop-recipe.json
+        zoom: 1.5
+        Daniel_native_right_crop_x: 735
+        author_requested_working_use: true
+        strict_print_minimum_met: false
+        background_minimum_PPI: 211.5702479338843
+        exact_new_crop_author_reviewed: false
+        production_print_approved: false
+    P2W1-zidle-03-white-LOCAL01:
+      image: 04_objects/zidle/foglar/P2W1-zidle-03-white-LOCAL01.png
+      sha256: d500097868ec6b9ec6728c0e8c6c673ece98b33f45abcd161b7904bba234ea20
+      native_size:
+      - 1536
+      - 1024
+      canonical: false
+      status: active-original-washing-white-working-source
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-zidle
+        active: true
+      provenance:
+        type: LOCAL-white-base
+        parent: 04_objects/zidle/foglar/P2W1-zidle-03.png
+        parent_sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+        record: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/P2W1-zidle-03-white-base01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+    P6W5-original-washing-restored-white-LOCAL05:
+      image: 03_composition/foglar/006_007/P6W5-original-washing-restored-white-LOCAL05.png
+      sha256: 72c9f8cdbfa139403a51b937973f979ffd2bc33ea10bdaa48ce604e4d42cf7b3
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-restored-washing-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: selected-equal-to-native-stack-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/assembly05.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+    P3W5-zidle-02:
+      image: 04_objects/zidle/foglar/P3W5-zidle-02.png
+      sha256: 2692e581af953e24fb98c5f46f3636c01bf888ad7c24975bdb19def026397efe
+      native_size:
+      - 1293
+      - 1216
+      alpha_bounds:
+      - 34
+      - 119
+      - 1224
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: approved
+      content: furniture-layer
+      description: P3W5 samostatná židle02 — úsporné černé pero podle skutečného tent_ink; původní umístění, opěradlo,
+        sedák a spodní ořez, bez postav.
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: P5W5-chair-ink-02
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: zidle
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-layer-style-redo
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-e109b225-74fa-4311-9e09-a345e1a9c8ff.png
+        inputs:
+        - index: 1
+          image: 04_objects/tent/ink/tent_ink.png
+          role: primary actual pen technique only; no copied scene or paper tint
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          frozen_input: cache/P3W5-chair-ink-02/inputs/tent_ink.png
+        - index: 2
+          image: 04_objects/zidle/foglar/P3W5-zidle.png
+          role: binding source full canvas, chair geometry, perspective, lower-left envelope and seated-nurse registration
+          sha256: 5a463a6bdb09701461adfcd25f60c9c3600c541b8e5d741e63a16fbffe949848
+          frozen_input: cache/P3W5-chair-ink-02/inputs/P3W5-zidle.png
+        prompt: prompts/P3W5-chair-ink-02.md
+        prompt_sha256: 87520f656aeeea540025b87089733171b6756c0605e5f3ea4d816248624cb183
+        exact_submitted_prompt:
+          path: 00_draft/storyplot/P3W5-chair-ink-02/submitted-prompt.txt
+          sha256: 14c28d52c75478bfdd692ac893c74b7ab51f9883329540520072b044b8f075ad
+        creation_record: 00_draft/storyplot/P3W5-chair-ink-02/creation.json
+        native_bytes_alpha_preserved: true
+        scope: Only independent chair pen technique; approved environment02 and joined figure02 unchanged. Small
+          generated contour differences and native alpha1 specks remain.
+      review:
+        status: approved
+        date: '2026-11-23'
+        author_instruction: Ano
+        clarified_question: Myslíš „pokračujeme“ — použít novou židli v P3W5 a jít dál?
+        scope: Reviewed chair02 and P3W5 use only; future conversions and production print approval remain pending.
+        preview: exports/P3W5-chair-ink-02/comparison.png
+        activation: 00_draft/storyplot/P3W5-chair-02-activation/activation.json
+      review_history:
+      - status: awaiting-author-review
+        scope: Inactive chair02; environment02 approval does not activate this next layer or approve production
+          printing.
+        preview: exports/P3W5-chair-ink-02/comparison.png
+        alpha_samples:
+        - source_relative_point:
+          - 175
+          - 1000
+          native_point:
+          - 175
+          - 1000
+          alpha: 0
+        - source_relative_point:
+          - 250
+          - 1050
+          native_point:
+          - 250
+          - 1050
+          alpha: 0
+        - source_relative_point:
+          - 300
+          - 1100
+          native_point:
+          - 300
+          - 1100
+          alpha: 0
+        - source_relative_point:
+          - 50
+          - 100
+          native_point:
+          - 50
+          - 100
+          alpha: 0
+        - source_relative_point:
+          - 1100
+          - 1000
+          native_point:
+          - 1099
+          - 1000
+          alpha: 0
+    P3W5-zidle:
+      image: 04_objects/zidle/foglar/P3W5-zidle.png
+      sha256: 5a463a6bdb09701461adfcd25f60c9c3600c541b8e5d741e63a16fbffe949848
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 33
+      - 85
+      - 1199
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: approved
+      content: furniture-layer
+      description: P3W5 podpůrná samostatná původní židle, bez postav, s průhlednými otvory a doplněnými skrytými
+        částmi.
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: P5W5-layered-zidle
+        role: inactive-render-history
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: zidle
+        role: previous-scene-reference
+      provenance:
+        type: built-in-imagegen-support-extraction-reconstruction
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-d97ad8e4-aab1-4c5f-9205-863cdf251022.png
+        inputs:
+        - index: 2
+          image: 03_composition/foglar/002_003/P3W5.png
+          role: binding canvas/camera, reaction gaze, poses, clothing state and contacts
+          sha256: f71bce48e4346f2d273fffee9f83ac990719c519cb8990483e03942b20091229
+          frozen_input: cache/P3W5-ink-layers-02/inputs/P3W5.png
+        prompt_sha256: bdf9e823c254db9feaa0c5b065845f4e6480f15440de7666bd33c34d27196715
+        exact_submitted_prompt:
+          path: 00_draft/storyplot/P3W5-ink-layers-02/submitted-prompt-3.txt
+          sha256: 7c37ea87e068ff7d14c4eab107b7255fdf7b1a6086dbc219803a727e3c267fb5
+        creation_record: 00_draft/storyplot/P3W5-ink-layers-02/creation.json
+        native_bytes_alpha_preserved: true
+        scope: Figure technique redo plus independent original-technique environment/chair support; generated contours
+          differ.
+      review:
+        status: approved
+        date: '2026-11-22'
+        author_instruction: pouzi a podme dal
+        scope: Reviewed P3W5 figure02 and three-object assembly at exact staged placement. No approval of future
+          environment/chair conversion or production printing.
+        preview: exports/P3W5-ink-layers-02/comparison.png
+        activation: 00_draft/storyplot/P3W5-layers-02-activation/activation.json
+      review_history:
+      - status: awaiting-author-review
+        scope: Inactive candidates; P3W4 approval does not activate P3W5 or approve print.
+        preview: exports/P3W5-ink-layers-02/comparison.png
+        opening_alpha_samples:
+        - point:
+          - 175
+          - 1000
+          alpha: 0
+        - point:
+          - 250
+          - 1050
+          alpha: 0
+        - point:
+          - 300
+          - 1100
+          alpha: 0
+    P3W4-zidle-02:
+      image: 04_objects/zidle/foglar/P3W4-zidle-02.png
+      sha256: 3a5ea05acba832b0a7d6fe7100c2a0f13714f465acd254a9298fb1b3a8e9b6ec
+      native_size:
+      - 1293
+      - 1216
+      alpha_bounds:
+      - 0
+      - 133
+      - 1184
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: approved
+      content: furniture-layer
+      description: P3W4 — samostatný převod původní židle do úsporného pera podle actual tent_ink, stejné plátno
+        a spodní výřez; průhledné otvory.
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: P5W4-chair-ink-02
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: zidle
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-style-conversion
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-b66172a4-8e54-47b3-bf7a-a93aa3827718.png
+        inputs:
+        - index: 1
+          image: 04_objects/tent/ink/tent_ink.png
+          role: actual primary pen technique only
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          frozen_input: cache/P3W4-chair-ink-02/inputs/tent_ink.png
+        - index: 2
+          image: 04_objects/zidle/foglar/P3W4-zidle.png
+          role: binding full-canvas chair geometry, perspective, crop, seat support and transparent gaps
+          sha256: b058d181ed8e387b90301cd9b442f135f0d09f25fceb351926a6367109dcfe7c
+          frozen_input: cache/P3W4-chair-ink-02/inputs/P3W4-zidle.png
+        prompt: prompts/P3W4-chair-ink-02.md
+        prompt_sha256: 040a51699381f64d7d441e5f47166a82d1864d52713803fc60183cd69e8e7c79
+        exact_submitted_prompt: 00_draft/storyplot/P3W4-chair-ink-02/submitted-prompt.txt
+        exact_submitted_prompt_sha256: 8704790c7effb8d6ad05ad60d961611666fd608697eef2af087d14fc294e9053
+        creation_record: 00_draft/storyplot/P3W4-chair-ink-02/creation.json
+        native_bytes_alpha_preserved: true
+        limitation: Small generated contour differences; no pixel identity claim.
+      review:
+        status: approved-and-active-P3W4
+        scope: This independent chair02 P3W4 use; no future P3W5 artwork or print approval.
+        preview: exports/P3W4-chair-ink-02/P3W4-candidate.png
+      review_history:
+      - status: awaiting-author-review
+        scope: Inactive independent chair candidate, not activated or print-approved.
+        preview: exports/P3W4-chair-ink-02/comparison.png
+        opening_alpha_samples:
+        - source_point:
+          - 175
+          - 950
+          candidate_point:
+          - 175
+          - 950
+          alpha: 0
+        - source_point:
+          - 200
+          - 1000
+          candidate_point:
+          - 200
+          - 1000
+          alpha: 0
+        - source_point:
+          - 250
+          - 1050
+          candidate_point:
+          - 250
+          - 1050
+          alpha: 0
+      activation:
+        date: '2026-11-22'
+        author_instruction: Použij novou židli v P3W4 a pokračuj na P3W5, zase po vrstvách.
+        record: 00_draft/storyplot/P3W4-chair-02-activation/activation.json
+        scope: This independent chair02 P3W4 use; no future P3W5 artwork or print approval.
+    P3W4-zidle:
+      image: 04_objects/zidle/foglar/P3W4-zidle.png
+      sha256: b058d181ed8e387b90301cd9b442f135f0d09f25fceb351926a6367109dcfe7c
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 34
+      - 37
+      - 1231
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: approved
+      content: furniture-layer
+      description: P3W4 podpůrná samostatná původní židle; bez postav, skutečné alpha otvory, skryté části rekonstruované.
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: P5W4-layered-zidle
+        role: inactive-render-history
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: zidle
+        role: previous-scene-reference
+      provenance:
+        type: built-in-imagegen-support-extraction-reconstruction
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-8d462d59-8f34-4f76-acf1-d1949d0f3d64.png
+        inputs:
+        - index: 2
+          image: 03_composition/foglar/002_003/P3W4.png
+          role: binding camera/canvas/actions/expressions/clothes/contact source
+          sha256: f75e134e6cbb50a28887065ec07ae94496e574d9b74361fef2b072e489dd5b95
+          frozen_input: cache/P3W4-ink-layers-02/inputs/P3W4.png
+        prompt_sha256: 687dfcc7b7fc9e61f95e1b107b79401e3265d6a44f3c4f7562a8a9392b3ca866
+        exact_submitted_prompt:
+          path: 00_draft/storyplot/P3W4-ink-layers-02/submitted-prompt-3.txt
+          sha256: b1b2a809fda636c86aae0e393b1e9c36e064ba12b7a0de8c0f32b82bccc2967a
+        creation_record: 00_draft/storyplot/P3W4-ink-layers-02/creation.json
+        native_bytes_alpha_preserved: true
+        scope: First figure style redo with independent original-technique environment/chair support; generated
+          contours differ.
+      review:
+        status: approved-and-active-P3W4
+        scope: Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval.
+        preview: exports/P3W4-ink-layers-02/P3W4-candidate.png
+      review_history:
+      - status: awaiting-author-review
+        scope: Inactive candidate only; P3W3 approval does not activate P3W4 or approve printing.
+        preview: exports/P3W4-ink-layers-02/comparison.png
+      activation:
+        date: '2026-11-22'
+        author_instruction: vymen
+        record: 00_draft/storyplot/P3W4-layers-02-activation/activation.json
+        scope: Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval.
+      deactivation:
+        date: '2026-11-22'
+        replacement: 04_objects/zidle/foglar/P3W4-zidle-02.png
+        record: 00_draft/storyplot/P3W4-chair-02-activation/activation.json
+    P4W6-zidle-03:
+      image: 04_objects/zidle/foglar/P4W6-zidle-03.png
+      sha256: 09cc1b16750f61ce91d23cd8c353eb0a53f1b879dd47a8498a17987f66cf07e5
+      native_size:
+      - 1254
+      - 1254
+      alpha_bounds:
+      - 71
+      - 23
+      - 1219
+      - 1214
+      visible_alpha_bounds:
+      - 281
+      - 564
+      - 561
+      - 948
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: scenery-layer
+      description: Samostatná původní židle
+      native_bytes_alpha_unchanged: true
+      owned_contact_props: []
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: zidle
+        role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W2-extracted-zidle
+        role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
+      provenance:
+        type: built-in-imagegen-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203a9-9f3b-7c73-a014-5a0777a0cc56/exec-c9d0524f-08cc-47b0-93c2-5ec9470f13c1.png
+        parent_image: 03_composition/foglar/004_005/P4W6-05.png
+        parent_sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        prompt: prompts/P4W6-decomposition-06.md
+        prompt_section: zidle
+        prompt_sha256: 5d7865be0faa13362fd1e15e4c7bceb7e945659179b1c3e4e2391dfd75303c57
+        references:
+        - image: 03_composition/foglar/004_005/P4W6-05.png
+          sha256: 615c59a3758c33e7c9b04ccadfbd9941b55c954580ede9dc67e9925fdde91372
+        creation_record: 00_draft/storyplot/P4W6-decomposition-06/creation.json
+        registration: Page-level uniform scale/translation; approximate generative registration, not pixel identity.
+      approval:
+        status: author-requested-working-use
+        instruction: Rozpadni je pak na samostane vrstvy, Daniel ať zůstane v jedné s nurse a nurse rucnik překládá
+          přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
+        new_visual_approval_inferred: false
+        production_print_approved: false
+      use_history:
+      - role: original-source-parent-for-moved-neutral-white-view
+        white_working_variant: 04_objects/zidle/foglar/P4W6-zidle-03-white-base-LOCAL01.png
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-zidle-03-white-base01.json
+        new_MODEL_calls: 0
+    P4W2-zidle-02:
+      image: 04_objects/zidle/foglar/P4W2-zidle-02.png
+      description: Židle samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení; vlastní
+        poloha a kontakty obnovené jen v XML.
+      status: generated
+      content: object-layer
+      sha256: 1c54cfa7f0ed6dc3c88dc9551b92b7f06a9fd7799d6597f8ec3d57859b3d6749
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 58
+      - 39
+      - 1191
+      - 1186
+      alpha_extrema:
+      - 0
+      - 255
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-extracted-zidle
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-explicit-independent-decomposition
+        generated_at: '2026-11-21'
+        source_composition: 03_composition/foglar/004_005/P4W2-03.png
+        source_composition_sha256: 73e31b79a306670835408cd772999125d0a84084ac3aadb97c9a17d68c47a5f5
+        source_canvas:
+        - 1293
+        - 1216
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1ffc7-0198-7d22-a8d1-6a713975a526/exec-98d56d67-3035-4748-892f-2be768c56c15.png
+        returned_canvas:
+        - 1294
+        - 1216
+        prompt: prompts/P4W2-decomposition-03.md
+        prompt_sha256: 03316e136d921591a97cea421e53c1441ba38aac1172a6dca9b2404a20baffd5
+        prompt_section: zidle
+        generation_prompt_sha256: 19d988a9327262bc626b408f0f0beffa4b31265ca6e28ef0c866f23ae66ff031
+        original_snapshot_member: zidle
+        author_split: Every figure independently, furniture and tent separately; author explicitly requested for
+          P4W2 only.
+        registration:
+          scale: 1.0
+          tx: 0
+          ty: 0
+          match_score: 2918
+          source_roi:
+          - 350
+          - 540
+          - 660
+          - 950
+        sampling: Native returned bytes and alpha preserved; no crop, resampling, interpolation or pixel editing.
+          Actual return canvas recorded; page-level projection only.
+        print_role: Working extraction; 600 effective PPI target and print approval remain pending.
+      review:
+        status: working-layers-visual-check-complete
+        active_in_pages: true
+        comparison: 00_draft/storyplot/P4W2-decomposition-03/comparison-first.jpg
+        frame_check: passed
+        scope: Original poses, contact props and camera retained; minor redrawn contours and hatching differ. Original
+          composition preserved.
+    P2W1-zidle-03:
+      image: 04_objects/zidle/foglar/P2W1-zidle-03.png
+      description: Převedená původní dřevěná židle podle tent_ink a schváleného nového stanu, s řidší šrafurou a
+        černými stíny v překryvech. Opravená průhlednost otvorů; kandidát ke schválení.
+      status: approved
+      content: object-layer-style-transition-candidate
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+      alpha_bounds:
+      - 0
+      - 7
+      - 1506
+      - 999
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: zidle
+        role: historical-scene-reference
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-zidle
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-zidle
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-zidle
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-zidle
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: P5W2-zidle
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-zidle
+        role: prepared-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: zidle
+        role: scene-reference
+        active: false
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-zidle
+        role: active-render-layer
+        active: false
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: zidle
+        role: previous-scene-reference
+        active: false
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-zidle
+        role: inactive-history-layer
+        active: false
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: zidle
+        role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: built-in-imagegen-alpha-hole-repair
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-b2c6cd44-f1e6-4c9a-a8d1-dcc12b393f1c.png
+        references:
+        - source: 04_objects/zidle/foglar/P2W1-zidle-02.png
+          sha256: e3aa28d15696ccfd3c4b4cdc3d97b3282074385491cdef228fe9893b530a7f5f
+          input_order: 1
+          role: new-drawing-alpha-repair-target
+        - source: 04_objects/zidle/foglar/P2W1-zidle.png
+          sha256: 9e8fff30345f2ff462142dc574cc5aaf635fd210efd3bad10d0e8307ed35657e
+          input_order: 2
+          role: open-air-regions-and-registration-only
+        prompt: prompts/P2W1-zidle-ink-style-02.md
+        prompt_sha256: 9e12b67721663eaa28450f5ab512f2dbbf9d89be01be481736923200168e4e50
+        prompt_section: Přesné zadání opravy průhlednosti
+        generation_prompt_sha256: a886fa914b899645adb872acd413970aca456112075c203fe7bd85ab963221c8
+        requested_native_size:
+        - 1536
+        - 1024
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive study. About 428 effective PPI in the unchanged preview placement; 600 PPI production
+          target and print approval pending.
+      review:
+        status: author-approved-and-activated
+        active_in_pages: true
+        comparison: 00_draft/storyplot/ink-style-chair-02/comparison-02.jpg
+        test_window: P2W1
+        geometry_approval: true
+        visual_findings: Same chair family and registered full canvas; sparse hatching, larger black overlap shadows,
+          minor redrawn contour differences.
+        alpha_check:
+          opening_points:
+          - - 700
+            - 550
+          - - 699
+            - 566
+          - - 675
+            - 558
+          alpha_values:
+          - 0
+          - 0
+          - 0
+          visual_holes: Reviewed over checkerboard and inside the original P2W1 placement.
+        frame_check: Passed in staged full-page render; no gaps.
+      approval:
+        date: '2026-11-21'
+        source: 'Author: Ano, použij novou židli a pokračuj převodem přípravného stolku do stejného stylu.'
+        sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+        scope: New chair drawing and presented geometry; activate shared live uses. No print approval.
+      activation:
+        date: '2026-11-21'
+        pages:
+        - 02_pages/page2.xml
+        - 02_pages/page3.xml
+        - 02_pages/page4.xml
+        scope: Live references and render layers only; transformations/visibility and frozen snapshots preserved.
+    P2W1-zidle-02:
+      image: 04_objects/zidle/foglar/P2W1-zidle-02.png
+      description: Převedená původní dřevěná židle podle tent_ink a schváleného nového stanu, s řidší šrafurou a
+        černými stíny v překryvech. První výstup se závojem alpha pod opěradlem, zachovaný jako neaktivní historie.
+      status: generated
+      content: object-layer-style-transition-history
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: e3aa28d15696ccfd3c4b4cdc3d97b3282074385491cdef228fe9893b530a7f5f
+      alpha_bounds:
+      - 49
+      - 53
+      - 1490
+      - 968
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in: []
+      provenance:
+        type: built-in-imagegen-style-transfer
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-a9d6a97f-5aa5-419b-aa12-39f595674f47.png
+        references:
+        - source: 04_objects/zidle/foglar/P2W1-zidle.png
+          sha256: 9e8fff30345f2ff462142dc574cc5aaf635fd210efd3bad10d0e8307ed35657e
+          input_order: 1
+          role: geometry-and-registration-edit-target
+        - source: 04_objects/tent/foglar/P2W1-tent-02.png
+          sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+          input_order: 2
+          role: approved-converted-timber-style
+        - source: 04_objects/tent/source/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          input_order: 3
+          role: primary-pen-technique-only
+        prompt: prompts/P2W1-zidle-ink-style-02.md
+        prompt_sha256: 9e12b67721663eaa28450f5ab512f2dbbf9d89be01be481736923200168e4e50
+        prompt_section: Přesné zadání vestavěnému ImageGenu
+        generation_prompt_sha256: 1d90a0561db3c9c4f65df4271524dfa4126b1ed21659d0fa563bc2ec9ac2d1cd
+        requested_native_size:
+        - 3072
+        - 2048
+        returned_native_size:
+        - 1536
+        - 1024
+        sampling: Native returned bytes copied unchanged; no crop, resize, interpolation or programmatic alpha cleanup.
+        print_role: Inactive study. About 428 effective PPI in the unchanged preview placement; 600 PPI production
+          target and print approval pending.
+      review:
+        status: superseded-after-alpha-review
+        active_in_pages: false
+        comparison: 00_draft/storyplot/ink-style-chair-02/comparison-02.jpg
+        test_window: P2W1
+        geometry_approval: false
+        visual_findings: Same chair family and registered full canvas; sparse hatching, larger black overlap shadows,
+          minor redrawn contour differences.
+        alpha_failure: 'Translucent veil under backrest: alpha 83/63/70 at points 700,550 / 699,566 / 675,558.'
+    P4W1-zidle:
+      image: 04_objects/zidle/foglar/P4W1-zidle.png
+      description: Původní pracovní dřevěná židle v samostatném průhledném PNG, v celé registraci P4W1. Maluje se
+        nad Petrou a pod sedící zdravotnicí.
+      status: generated
+      content: object-layer
+      sha256: 623d4297b56e7d38fb07d67b5f4d99c369d7f84e6d6b180ed57d1b7eec74de40
+      native_size:
+      - 1293
+      - 1216
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W1
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W1
+        object: P6W1-zidle
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W2
+        object: zidle
+        role: scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W2
+        object: P6W2-fixed-chair-proposal
+        role: active-render-layer
+      alpha_bounds:
+      - 33
+      - 71
+      - 1140
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      provenance:
+        type: built-in-imagegen-author-requested-independent-layer
+        generated_at: '2026-11-21'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1fefe-4e52-78a3-8584-2103d6f0f29a/exec-31fc0fbe-fdef-4205-a871-0baaafabb145.png
+        references:
+        - source: 04_objects/tent/foglar/care-waiting-background-01.png
+          sha256: 8b78688fb58eb2a7f320cebc1a3d490c4df1cec717dafa15cbbba5536e092da0
+          input_order: 1
+          role: registered-extraction-source
+        prompt: prompts/P4W1-petra-separate-01.md
+        prompt_sha256: 16e98410c7dc10ba8254a9b3b3a45cf9cb76548cd1a11d9d4e956bf5f25c69e8
+        prompt_section: Židle
+        sampling: Native returned pixels preserved byte-for-byte; no crop, interpolation or alpha cleanup. Native
+          source/return width differences are retained.
+        print_role: Working P4W1 extraction/edit; no inherited author or print approval. The 600 effective PPI production
+          target remains pending.
+    P2W1-zidle:
+      image: 04_objects/zidle/foglar/P2W1-zidle.png
+      description: Židle zdravotnice — boční kamera. Registrované celé plátno stejné projekce; průhledné okolí,
+        zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 9e8fff30345f2ff462142dc574cc5aaf635fd210efd3bad10d0e8307ed35657e
+      alpha_bounds:
+      - 267
+      - 151
+      - 1340
+      - 884
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-zidle
+        role: previous-active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-zidle
+        role: previous-active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-zidle
+        role: previous-active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-zidle
+        role: previous-active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: zidle
+        role: historical-previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W3
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W4
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W5
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        object: P5W2-zidle
+        role: previous-active-render-layer
+        window: P5W2
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: zidle
+        role: previous-scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-zidle
+        role: previous-prepared-render-layer
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-241a3316-b03e-4bda-b4ef-ddc5b56fc323.png
+        source_at_creation: 04_objects/tent/corbusier/tent-interior-03.png
+        source: 04_objects/tent/foglar/tent-interior-03.png
+        source_sha256: 8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf
+        target: interior-chair
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: interior-chair
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: c6598e639034937aba414c77f21c0a078ad0bc1b6e5afe339b4f3fabbc5b5ac3
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
+          interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
+          XML.
+        image_at_creation: 04_objects/zidle/corbusier/P2W1-zidle.png
+      path_history:
+      - image: 04_objects/zidle/corbusier/P2W1-zidle.png
+        sha256: 9e8fff30345f2ff462142dc574cc5aaf635fd210efd3bad10d0e8307ed35657e
+        moved_to: 04_objects/zidle/foglar/P2W1-zidle.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar; image bytes unchanged.
+    P1W1-zidle:
+      image: 04_objects/zidle/foglar/P1W1-zidle.png
+      description: Židle zdravotnice — pohled zvenku. Registrované celé plátno stejné projekce; průhledné okolí,
+        zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: exterior
+      native_size:
+      - 1536
+      - 1024
+      sha256: dda43cd807baef45f1429bbff5f5e2c9d4bc007ac9675180876eed0341bfdc02
+      alpha_bounds:
+      - 41
+      - 31
+      - 1488
+      - 984
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page3.xml
+        object: P3W1-zidle
+        role: inactive-render-history
+        window: P3W1
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-18474a49-d0cd-4ff2-a906-d5a92f3f6bba.png
+        source_at_creation: 04_objects/tent/corbusier/tent-exterior-03.png
+        source: 04_objects/tent/foglar/tent-exterior-03.png
+        source_sha256: 992d04f4072775f9153558f2930c65b8005bcc6f9d8475d98261d4e0518dc504
+        target: exterior-chair
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: exterior-chair
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: e9297edb775e0495116d2b78931954ecd49959171b430c5e27bacb7b03b5d7c3
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
+          interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
+          XML.
+        image_at_creation: 04_objects/zidle/corbusier/P1W1-zidle.png
+      path_history:
+      - image: 04_objects/zidle/corbusier/P1W1-zidle.png
+        sha256: dda43cd807baef45f1429bbff5f5e2c9d4bc007ac9675180876eed0341bfdc02
+        moved_to: 04_objects/zidle/foglar/P1W1-zidle.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar; image bytes unchanged.
+    P5W2-zidle-06:
+      image: 04_objects/zidle/foglar/P5W2-zidle-06.png
+      sha256: 6fecd517155a259e9bbf782ec30ee35d3119fa1f934dbbaacd7de2c5ff2a1f0b
+      native_size:
+      - 1293
+      - 1216
+      alpha_bounds:
+      - 0
+      - 29
+      - 1214
+      - 1096
+      visible_alpha_bounds:
+      - 0
+      - 554
+      - 144
+      - 911
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: object-layer
+      description: Původní samostatná židle vlevo
+      members:
+      - zidle
+      native_bytes_alpha_unchanged: true
+      owned_contact_props:
+      - jedna původní levá židle
+      referenced_in:
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
+        object: zidle
+        role: historical-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
+        object: P7W4-extracted-zidle
+        role: disabled-historical-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      provenance:
+        type: built-in-imagegen-author-requested-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203af-66c4-7110-8fb2-59a5393272b2/exec-84d61c3d-a47c-416c-b1f7-447f000d5f13.png
+        parent_image: 03_composition/foglar/004_005/P5W2-06.png
+        parent_sha256: f6cf9cdca97b27eff88abed6288800f4a69dc2bb63b44378ac9cc9078cc4ebb3
+        prompt_section: zidle
+        prompt_sha256: 69dffaab6f5507b909e9f15f1b4d427e8bc4d5a6f369d1367cadd80dd6a0b058
+        references:
+        - image: 03_composition/foglar/004_005/P5W2-06.png
+          sha256: f6cf9cdca97b27eff88abed6288800f4a69dc2bb63b44378ac9cc9078cc4ebb3
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+        creation_record: 00_draft/storyplot/P5W2-decomposition-07/creation.json
+        registration: Uniform page scale/translation; native canvas/alpha unchanged; approximate generative registration.
+      approval:
+        status: author-requested-working-decomposition
+        instruction: Pouzi a pak nech rozpadnout na vrstvy, spike Petra a Daniel Tvoří jednu vrstvu ve složce Daniel
+        scope: Approved source 06 and requested layer use; no print/future drawing approval.
+      review:
+        active_in_pages: false
+        effective_ppi: 508.78661087866107
+        target_effective_ppi: 600
+        print_approved: false
+        P5W4_replaced_by_approved04: 00_draft/storyplot/P5W4-approved04-layers-and-bubbles-2026-11-26-05/approval.json
+style_transition:
+  target: 04_objects/tent/source/tent_ink.png
+  target_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+  approved_tent: 04_objects/tent/foglar/P2W1-tent-02.png
+  candidate: 04_objects/zidle/foglar/P2W1-zidle-03.png
+  candidate_sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+  candidate_status: author-approved-and-activated
+  comparison: 00_draft/storyplot/ink-style-chair-02/comparison-02.jpg
+  approved_reference: 04_objects/zidle/foglar/P2W1-zidle-03.png
+  approved_reference_sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+  approval_source: Author explicitly requested use of the new chair, 2026-11-21

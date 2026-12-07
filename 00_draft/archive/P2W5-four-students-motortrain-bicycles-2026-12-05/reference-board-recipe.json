@@ -1,0 +1,101 @@
+{
+  "path": "04_objects/workday-refs/foglar/P2W5-NONCHARACTER-packs-bike-motortrain-pen-native-board01.png",
+  "sha256": "e58d0808e5502f5629a2b71a70b70e6c93d04c4737054fc6369ad34a8cb129e7",
+  "size": [
+    1680,
+    1665
+  ],
+  "operation": "LOCAL-exact-native-NONCHARACTER-reference-board",
+  "components": [
+    {
+      "source": "04_objects/backgrounds/foglar/train-four-closed-backpacks-family-native-01.png",
+      "source_sha256": "81141cc801f27a195e2c4953009b7bc50ab01fb371d694e46012fa04f8f27279",
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "destination": [
+        0,
+        0
+      ],
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "TOP LEFT: original FOUR closed bagfamily designs, A/P top row and D/S bottom row",
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true
+    },
+    {
+      "source": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "source_sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "crop": [
+        0,
+        0,
+        120,
+        245
+      ],
+      "destination": [
+        1548,
+        0
+      ],
+      "native_size": [
+        120,
+        245
+      ],
+      "role": "TOP RIGHT narrow strip: actual NONCHAR pen technique only",
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true
+    },
+    {
+      "source": "04_objects/backgrounds/foglar/P1W4-empty-tree-bike-layer-10.png",
+      "source_sha256": "fbc2410af21bc18ef1424d173b9626a1150d5604553bffda6b2da1e6bf906993",
+      "crop": [
+        490,
+        495,
+        1294,
+        1080
+      ],
+      "destination": [
+        0,
+        1040
+      ],
+      "native_size": [
+        804,
+        585
+      ],
+      "role": "BOTTOM LEFT: exact complete classic diamond-frame bicycle geometry ONLY, no people",
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true
+    },
+    {
+      "source": "04_objects/backgrounds/foglar/P1W1-M262-motoracek-station-native-01.png",
+      "source_sha256": "f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a",
+      "crop": [
+        400,
+        385,
+        1120,
+        654
+      ],
+      "destination": [
+        824,
+        1040
+      ],
+      "native_size": [
+        720,
+        269
+      ],
+      "role": "BOTTOM RIGHT: approved motortrain side/body/windows/door geometry ONLY, no people",
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true
+    }
+  ],
+  "resampling": false,
+  "MODEL_calls": 0
+}

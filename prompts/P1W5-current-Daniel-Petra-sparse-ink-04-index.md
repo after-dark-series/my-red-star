@@ -14,7 +14,6 @@ Nativní1294×1216RGB06 bajtově přesný, pouze uniformníXMLregistrace, bez pr
 - [První skutečný prompt04](P1W5-current-Daniel-Petra-sparse-ink-04.md)
 - [Druhý skutečný prompt05](P1W5-current-Daniel-Petra-sparse-ink-05.md)
 - [Návrh06 ve skutečném rámu/papíru](../exports/P1W5-current-Daniel-Petra-sparse-ink-2026-11-28-04/P1W5-proposed06.png)
-- [Nativní PNG06](../03_composition/foglar/001/P1W5-current-Daniel-Petra-sparse-ink-06.png)
 - [Celá stránka s pouze P1W5nahrazeným v soukromém náhledu](../exports/P1W5-current-Daniel-Petra-sparse-ink-2026-11-28-04/page1-P1W5-proposed06-readable.png)
 - [Skutečná tvorba a kontroly](../00_draft/storyplot/P1W5-current-Daniel-Petra-sparse-ink-2026-11-28-04/creation.json)
 - [Ruční revize pózy/identity/stylu](../00_draft/storyplot/P1W5-current-Daniel-Petra-sparse-ink-2026-11-28-04/pose-identity-style-review06.json)

@@ -1,0 +1,278 @@
+[
+  {
+    "page": "page18",
+    "source": "02_pages/page18.xml",
+    "canvas_px": [
+      1748,
+      2480
+    ],
+    "physical_mm": [
+      147.99733333333333,
+      209.97333333333333
+    ],
+    "output_ppi": 300.0,
+    "minimum_ppi": 300.0,
+    "target_ppi": 600.0,
+    "source_xml_sha256": "cf683effa14303ec65df334c06aae4dd0ab4a371933754dd0f6ec59d8fd88e4c",
+    "layers": [
+      {
+        "path": "03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png",
+        "sha256": "6c566fe40c094eafa303ed72e392689b66a3d52094c97ebfe435caa9892865cf",
+        "native_px": [
+          1866,
+          843
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1866,
+          843
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/adela-outfit-hose-canon-2026-12-04/scene-native04.json; actual unchanged returned native grid",
+          "output_px": [
+            1866,
+            843
+          ],
+          "returned_px": [
+            1866,
+            843
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P17W1-hose-canon11-scene04",
+        "object": "P17W1-hose-canon11-scene04",
+        "window": "P18W1",
+        "visible_bounds_px": [
+          82,
+          91,
+          1666,
+          804
+        ],
+        "visible_alpha_sha256": "86e7d743efef9afc4738ef9bead772374e333276702bb3e57d4537b45f0d4fe7",
+        "effective_ppi": [
+          353.40909090909093,
+          353.2122905027933
+        ],
+        "minimum_effective_ppi": 353.2122905027933,
+        "enlargement_headroom_at_300": 1.1773743016759777,
+        "required_native_px_at_minimum": [
+          1584,
+          716
+        ],
+        "required_native_px_at_target": [
+          3168,
+          1432
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P17W1-return93-frame",
+        "object": "P17W1-return93-frame",
+        "window": "P18W1",
+        "visible_bounds_px": [
+          67,
+          76,
+          1681,
+          819
+        ],
+        "visible_alpha_sha256": "3fc5a7fb36e64f6491cbe97d3a6395e7718c13a3c38fcdb5a4c3e890ee6b1efb",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1616,
+          745
+        ],
+        "required_native_px_at_target": [
+          3232,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P14W1-reflow93-time-caption.png",
+        "sha256": "126c6cdd9d04d34466f56c93cef1b4ddada45fe921bb73abcfedc8cf2626db86",
+        "native_px": [
+          820,
+          96
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          820,
+          96
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P14W1-reflow93-time-caption.png",
+          "operation": "observed",
+          "evidence": "LOCAL original geometric caption box at2xpage, no MODELcall or image editing; stage.py",
+          "output_px": [
+            820,
+            96
+          ],
+          "returned_px": [
+            820,
+            96
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P17W1-time93-box",
+        "object": "P17W1-time93-box",
+        "window": "P18W1",
+        "visible_bounds_px": [
+          98,
+          108,
+          508,
+          156
+        ],
+        "visible_alpha_sha256": "0de9fb345bb22d504add105497faea45060eaaf82d9cf3dccf858683ee3d8ce7",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          410,
+          48
+        ],
+        "required_native_px_at_target": [
+          820,
+          96
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+        "native_px": [
+          3496,
+          4960
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          3496,
+          4960
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            3496,
+            4960
+          ],
+          "returned_px": [
+            3496,
+            4960
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "page17-paper-tone-reflow93",
+        "object": "page17-paper-tone-reflow93",
+        "window": null,
+        "visible_bounds_px": [
+          0,
+          0,
+          1748,
+          2480
+        ],
+        "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1748,
+          2480
+        ],
+        "required_native_px_at_target": [
+          3496,
+          4960
+        ]
+      }
+    ],
+    "failures": [],
+    "metadata_failures": [],
+    "unverified": [
+      "P17W1-time93-box",
+      "P17W1-hose-canon11-scene04"
+    ],
+    "reserve_shortfalls": [
+      "P17W1-hose-canon11-scene04"
+    ],
+    "has_artwork": true,
+    "sampling_minimum_pass": true,
+    "print_quality_pass": true,
+    "source_sampling_verified": false,
+    "reserve_pass": false
+  }
+]

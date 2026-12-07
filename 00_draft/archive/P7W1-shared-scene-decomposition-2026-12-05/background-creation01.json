@@ -1,0 +1,55 @@
+{
+  "task": "Author asks composition with each person separate after accepting common-scene scale",
+  "subject": "background",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen-edit",
+  "intent": "background-extraction/registered source edit, not fresh avatar redraw",
+  "prompt": "prompts/P7W1-shared01-extract-background-registered-layer01.md",
+  "prompt_sha256": "72712dbf09cc3bdb6d66ec0baab71288268a5bd54f436de5543af1f6a34bf8ab",
+  "inputs": [
+    {
+      "path": "03_composition/foglar/006_007/P7W1-Daniel15-Nurse14-Petra03-shared-care-scale-whole-native-01.png",
+      "sha256": "0a37f0e0ad05c31c5526a41bbb4ccca882b4ff6d91e53445d3dab323e1163188",
+      "role": "SOLE exact author-accepted whole scene edit target; scale/identity/pose/registration authority"
+    }
+  ],
+  "transparent_background": false,
+  "expected_source_canvas": [
+    1293,
+    1217
+  ],
+  "actual_call_status": "succeeded-one-builtin-one-source-edit-target",
+  "approval_scope": "new derived assets requested, not yet author pixel reviewed",
+  "note": "ImageGen extraction is a derived redraw, never claimed pixel-identical cutout.",
+  "actual_calls": 1,
+  "actual_input_uses": 1,
+  "output": {
+    "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-aec9de43-0ec5-4ffe-bdce-8bc0012e07f3.png",
+    "project_copy": "04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png",
+    "sha256": "638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178",
+    "native_size": [
+      1293,
+      1216
+    ],
+    "mode": "RGB",
+    "alpha_extrema": null,
+    "native_bytes_alpha_unchanged": true
+  },
+  "qa": {
+    "method": "ImageGen source extraction / derived redraw, NOT a pixel-identical cutout",
+    "canvas_requested": [
+      1293,
+      1217
+    ],
+    "canvas_returned": [
+      1293,
+      1216
+    ],
+    "same_canvas_achieved": false,
+    "registration_method": "whole-layer uniform scale and translation only; no PNG resize or body-part stretch",
+    "unseen_completion": null,
+    "author_approved_exact_new_pixels": false,
+    "global_canon_promoted": false,
+    "production_print_approved": false
+  }
+}

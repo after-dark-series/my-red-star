@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "operation": "LOCAL-registered-alpha-extraction",
+  "source": "03_composition/foglar/018_019/P20W1-complete-barn-wall-white-LOCAL02.png",
+  "source_sha256": "e69a903dca4e46aa52085970b6fa9f63dc1cc76ec2c54c2d46ea44241650aa70",
+  "mask_geometry_parent": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+  "mask_geometry_parent_sha256": "366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062",
+  "output": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+  "output_sha256": "ed50b26b6931aecfa87976659e3353298ac7135c28c0ad7ac06a44c3f4ffbc69",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "mask": "00_draft/archive/P20W1-complete-barn-wall-2026-12-06/missing-upper-background-mask-final.png",
+  "mask_sha256": "cae8547700e240cacf00a5209b10c4350b702f2fa9c6d790744a652dbf61e004",
+  "method": "4connected original pure-white background flood from TOP/LEFT/RIGHT borders inside native y0..369. Original ink/AA (every value<255), enclosed head/face whites and all y>=370 protected. No resampling/feather.",
+  "new_alpha_only_RGB_grid_exact_to_white02": true,
+  "status": "final-upper370-background-patch",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0
+}

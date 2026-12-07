@@ -1,0 +1,73 @@
+{
+  "tool": "built-in image_gen",
+  "actual_model_calls": 1,
+  "actual_direct_image_uses": 5,
+  "direct_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "DIRECT WHOLE original own Daniel15 face/body"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "DIRECT WHOLE original own nurse14 face/body/uniform"
+    },
+    {
+      "path": "00_draft/archive/P6W5-joint-wound-care-2026-12-06/inputs/Daniel15-nurse14-SAME-own-heads-native.png",
+      "sha256": "227da53506574e47f5a313af7a442d637d73cb617846e43e68c81438bd502ac3",
+      "native_size": [
+        715,
+        330
+      ],
+      "role": "EXACT SAME own native head pair, Daniel LEFT/nurse RIGHT; exact own crop preprocessing only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png",
+      "sha256": "58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "NONCHARACTER original empty canonical tent/cot, camera only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "role": "NONCHARACTER actual pen-technique sample only"
+    }
+  ],
+  "prompt": "prompts/P6W5-Daniel15-nurse14-joint-wound-care-slim-lower-abdomen02.md",
+  "prompt_sha256": "6b89470c8eb515c1db08e9f7c307f5f9068b01e02972b7763fe2eef3d65f6735",
+  "external_native": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-a54a5714-2c21-4cc8-9684-cd453ac92d87.png",
+  "project_native": "04_objects/nurse/foglar/P6W5-Daniel15-nurse14-joint-wound-care-slim-native02.png",
+  "sha256": "1510650f7b06799f22cc878b5789eff9cba06d090bb4ac06060b0acf64a885cf",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_range": [
+    0,
+    255
+  ],
+  "native_bytes_unedited": true,
+  "one_joint_contact_layer": true,
+  "previous_people_scene_inputs": 0,
+  "author_reviewed": false,
+  "activation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

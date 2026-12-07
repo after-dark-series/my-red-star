@@ -1,0 +1,40 @@
+{
+  "operation": "restore",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04b.png",
+  "source_sha256": "a79c5c3fdc69f79fdb1466610d01e79c086c7a0b26377a147d673dbb5d18f490",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "donor": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+  "donor_sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+  "donor_channels_used": "RGB only; alpha remains from source",
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-upper-hem-2026-12-06/restore-original-edge-mask.png",
+  "mask_input_sha256": "7de499a9a1f202493125946622f34b5555611711a023acbde6583960278760de",
+  "threshold": 128,
+  "protections": [],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    1003,
+    419,
+    1005,
+    422
+  ],
+  "changed_pixels": 2,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04c.png",
+  "output_sha256": "d613afc03181fc893b2b8e0defb4f543ac9a23ec2afbaf00b2d0e3101662dfc0",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-upper-hem-2026-12-06/restore-effective-mask.png",
+  "effective_mask_sha256": "7de499a9a1f202493125946622f34b5555611711a023acbde6583960278760de",
+  "effective_mask_bbox": [
+    1003,
+    419,
+    1005,
+    422
+  ]
+}

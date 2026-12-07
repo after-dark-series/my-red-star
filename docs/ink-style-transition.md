@@ -1,3 +1,7 @@
+## Bílý pracovní základ — globální pravidlo 2026-12-05
+
+Černobílé perokresby se generují s neutrálním inkoustem a bílými vnitřními plochami RGB255. Samostatné objekty zachovávají skutečně průhledné okolí a otvory. Papírovou barvu a texturu přidává pouze jedna společná stránková vrstva po složení; LOCAL kontexty ji nesmějí zapékat. Pokud MODEL vrátí krémový podklad, původní PNG se zachová a skill cleaning vytvoří barevnou LOCAL pracovní variantu podle [společného profilu](ink-white-base-profile.json). V celé skupině platí stejná křivka, native grid, alpha a podpora tmavého inkoustu zůstávají přesné. Stejný zdroj se stejným profilem se nepřevádí opakovaně. Bílý LOCAL je základem i pro další čištění, s výplní255,255,255. Profil je pro tuto rodinu perokreseb; nepřenáší se na fotografie či výslovně barevné obrazy. Historické prompty, MODEL soubory a schválení zůstávají zachované.
+
 Aktuální hlavu a kratší kudrnatý účes Spikea od2026-12-03 určuje [schválený dvoupohledový04](../04_objects/spike/foglar/spike-short-hair-canon-04.png), nativní bezztrátový výřez pouze Spikeových portrétů. [Celý03](../04_objects/spike/foglar/spike-avatar-check-stubble-03.png) zůstává autoritou těla, proporcí a oděvu. Pro novou kresbu přiložit obě reference v těchto rolích; starší objem vlasů03 je nahrazen. Danielův kánon se nemění. [Schválení a rozsah](../00_draft/storyplot/Spike-short-hair-canon-2026-12-03-02/approval02.json).
 
 # Převod kresby podle tent_ink

@@ -1,0 +1,82 @@
+{
+  "operation": "LOCAL literal native reference-board assembly only, no resize/retouch or prior-scene pixels",
+  "head_board": {
+    "output": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+    "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+    "size": [
+      1130,
+      340
+    ],
+    "parts": [
+      {
+        "source": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+        "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+        "source_size": [
+          370,
+          330
+        ],
+        "placement": [
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      {
+        "source": "04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+        "sha256": "f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707",
+        "source_size": [
+          380,
+          340
+        ],
+        "placement": [
+          370,
+          0
+        ],
+        "scale": 1
+      },
+      {
+        "source": "04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png",
+        "sha256": "8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884",
+        "source_size": [
+          380,
+          330
+        ],
+        "placement": [
+          750,
+          0
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "noncharacter_board": {
+    "output": "04_objects/workday-refs/foglar/P7-empty-tent-and-actual-pen-native-board01.png",
+    "sha256": "870ab20daede0241e756f5bc81b62236bcdd134ba431fdf44cc41a53d4dba903",
+    "size": [
+      1414,
+      1216
+    ],
+    "parts": [
+      {
+        "source": "04_objects/tent/foglar/P5W4-new-canon-empty-room-04.png",
+        "sha256": "6d034174a290fb5ed5f50347848f37b9cee7c42a5a442ef7de45c5248350495d",
+        "placement": [
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      {
+        "source": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+        "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+        "placement": [
+          1294,
+          0
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "new_model_calls": 0,
+  "global_canon": false
+}

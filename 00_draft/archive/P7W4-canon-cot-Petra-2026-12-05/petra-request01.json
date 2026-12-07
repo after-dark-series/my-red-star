@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "type": "joint-source-layer-extraction-derived-redraw",
+  "object": "petra",
+  "prompt": "prompts/P7W4-canon-cot-Petra01-extract-visible-Petra01.md",
+  "submitted_prompt": "Use case: background-extraction.\nSOLE EDIT TARGET: attached newly generated joint Petra/canonical-cot source1536x1024. Extract ONLY the SAME VISIBLE PETRA and her ONE disinfectant bottle onto genuine transparent RGBA, keep exact full source canvas and source positions/scale/face/pose/hand contacts.\nRetain her own light low ponytail/face, shirt/scarf/skirt, complete RIGHT support forearm/palm/fingers exactly where she rests on the bed edge, and LEFT hand holding the one upright bottle. Keep only the upper-body silhouette ACTUALLY VISIBLE in this source. The cot occludes her lower body: preserve that natural lower visible boundary; do NOT invent hidden legs, extend her torso or add fabric below it. Fingers resting across the mattress edge remain part of Petra's layer. Skin/shirt interiors stay opaque. Remove ALL cot, mattress, sheet, supports, paper backdrop and ground shadows to alpha0; genuine transparency around the silhouette and gaps. No furniture/halo/frame/text. Source extraction only, not a new character interpretation. Return full1536x1024 registered canvas, not a tight crop.\n",
+  "prompt_sha256": "11f1296241f7a87f6b22d39103f68e07d117337d9cdeb9fed983f60b58095829",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png",
+      "role": "SOLE EDIT TARGET newly generated coherent cot/Petra contact joint01, extraction only",
+      "sha256": "8c013db54f848cfe449d52f4473330270705651e3f0402b7a0470466129e3654",
+      "bytes": 1670301
+    }
+  ],
+  "actual_direct_input_files": 1,
+  "fresh_character_redraw": false,
+  "state": "prepared-before-call"
+}

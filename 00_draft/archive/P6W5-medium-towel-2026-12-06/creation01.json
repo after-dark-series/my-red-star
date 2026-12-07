@@ -1,0 +1,29 @@
+{
+  "tool": "built-in image_gen",
+  "actual_model_calls": 1,
+  "actual_direct_image_uses": 1,
+  "prompt": "prompts/P6W5-medium-towel-object-edit01.md",
+  "prompt_sha256": "4067538ea8e6de8d8b829cb9a51675daf82ab6f4337070dfff3a6bc8cc670a0e",
+  "direct_inputs": [
+    {
+      "path": "04_objects/petra/foglar/P6W5-Petra03-larger-towel-independent-native01-white-LOCAL01.png",
+      "sha256": "87d1273e706e8d59fb6218b53da225e2feffedf0f8da6e2fa621c80a9b538f5f",
+      "role": "SOLE actual object-edit target; woman invariant, only towel size changes",
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "operation": "NONCHARACTER towel-only precise-object-edit",
+  "native_output": "04_objects/petra/foglar/P6W5-Petra03-medium-towel-object-edit-native01.png",
+  "sha256": "09db93192442475d07c62c92bdbfebda0560253fe126ec7aa8e7ac985e8f2fbe",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-8db3e497-330f-4a1a-ac0c-71dc81b3cf3c.png",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "native_bytes_untouched": true,
+  "new_canonical_avatar_input_uses": 0
+}

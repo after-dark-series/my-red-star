@@ -1,0 +1,60 @@
+{
+  "author_feedback": "Crop montage and scene orientation rejected; fresh whole characters allowed; patient must fit original wall/cot.",
+  "spatial_revision": "Exact original tent/cot restored. Patient on long aisle edge; hip and supporting palm registered on mattress, two soles on floor; source figure alone with no bed pixels. Nurse on left aisle, Petra in foreground at right head end, not between cot and wall.",
+  "approximate_landmarks_D_native": {
+    "crown": [
+      590,
+      25
+    ],
+    "chin": [
+      565,
+      367
+    ],
+    "hip": [
+      640,
+      1020
+    ],
+    "support_palm": [
+      835,
+      1005
+    ],
+    "near_knee": [
+      340,
+      1050
+    ],
+    "soles": [
+      [
+        185,
+        1510
+      ],
+      [
+        340,
+        1525
+      ]
+    ]
+  },
+  "landmark_uncertainty_native_px": 20,
+  "figure_scales_in_original_room_coordinates": {
+    "Daniel": 0.26,
+    "nurse": 0.4,
+    "Petra": 0.4
+  },
+  "head_scales_comparison": "D approx350*.26=91px, N approx225*.4=90px in original room coordinate plane. Seated silhouette total not compared as standing head-count.",
+  "occluded_pelvis_and_hidden_3D_geometry": "unassessed; modest near-thigh overlap, no new anatomy",
+  "room_render": "source bytes unchanged; one uniform scale .82, crop only",
+  "native_sources": {
+    "04_objects/tent/foglar/P2W1-tent-02.png": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+    "04_objects/daniel/foglar/P6W6-Daniel15-canon-long-side-fine-cleaned-PythonLOCAL03.png": "bffc6ffc6d5d0e1b7f664c96503f3bc4ac4db8a03a27cbb3eeeae840c24c2c01",
+    "04_objects/nurse/foglar/P6W6-nurse14-canon-aisle-independent-native01.png": "3f23bf87b7ae9f14de3f113102bf9b81cd62a2b7167e7e394657cf69e6eb4542",
+    "04_objects/petra/foglar/P6W6-Petra03-canon-aisle-independent-native01.png": "f2830fe4c06977399e70a0321dfc92ecaf21cc7f113dc3214e99a9ef57add10f",
+    "04_objects/bublina/foglar/P6W6-canon-space-nurse-closed-geometric01.png": "d1810987060361821873217b70a4e194fc888f5b9f9962cf3c74a62bc48380b8"
+  },
+  "new_native_generation_review": "whole figures, two hands/feet each, own identity/wardrobe retained, original source alpha untouched; working new pixels not author-reviewed",
+  "cleaning": "two explicit local native RGB erases only; protected near thigh/external silhouette/AA, source alpha and all outside effective masks exact",
+  "new_MODEL_calls": 3,
+  "true_direct_input_image_uses": 12,
+  "no_previous_people_scene_inputs": true,
+  "exact_new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

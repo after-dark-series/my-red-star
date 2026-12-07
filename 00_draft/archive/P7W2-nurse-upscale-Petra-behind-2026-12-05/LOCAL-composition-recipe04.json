@@ -1,0 +1,27 @@
+{
+  "type": "LOCAL four-raster proposal XML aperture render, not MODEL",
+  "actual_model_calls": 0,
+  "output": "03_composition/foglar/006_007/P7W2-nurse-upscale-Petra-behind-LOCAL-composition04.png",
+  "sha256": "f5a0504b8a7595ccfa1ad0691bb0fa3ee69a1b1684e64ffa689590bd6a124ecc",
+  "native_size": [
+    758,
+    713
+  ],
+  "source_grid_ppi": 300,
+  "aperture": [
+    908,
+    91,
+    1666,
+    804
+  ],
+  "ordered_views": [
+    "<layer key=\"P7W2-nape-background-layer01\" id=\"P7W2-nape-background-layer01\" window=\"P7W2\" image=\"04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Kulisa a lehátko — od zátylku\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-Petra-behind-nurse-proposal04\" id=\"P7W2-Petra-behind-nurse-proposal04\" window=\"P7W2\" image=\"04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png\" x=\"1420\" y=\"75\" scale=\"0.351809210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Návrh — Petra za zdravotnicí\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    <clipPolygon><point x=\"908\" y=\"91\" /><point x=\"1666\" y=\"91\" /><point x=\"1666\" y=\"642\" /><point x=\"1494\" y=\"384\" /><point x=\"908\" y=\"384\" /></clipPolygon></layer>",
+    "<layer key=\"P7W2-nape-daniel-layer01\" id=\"P7W2-nape-daniel-layer01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"983.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — samostatná schválená poloha\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nurse-kneeling02\" id=\"P7W2-nurse-kneeling02\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-nurse14-kneeling-side-care-independent02.png\" x=\"1329.0585789473662\" y=\"122.08378289473751\" scale=\"0.504\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Návrh — klečící zdravotnice14 větší o 20 %\">\n      <nativeSize width=\"1312\" height=\"1199\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"1364.984375\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"659.758223684211\" />\n        <point x=\"1556.72039473684\" y=\"501.444078947368\" />\n        <point x=\"1364.984375\" y=\"501.444078947368\" />\n      </clipPolygon>\n    </layer>"
+  ],
+  "paper_frame_excluded_applied_once_outside": true,
+  "placement_recipe": "00_draft/archive/P7W2-nurse-upscale-Petra-behind-2026-12-05/placement04.json",
+  "new_optical_detail": false,
+  "status": "OFF pending exact candidate review"
+}

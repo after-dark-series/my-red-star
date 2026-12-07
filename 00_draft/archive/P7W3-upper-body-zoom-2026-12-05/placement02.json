@@ -1,0 +1,78 @@
+{
+  "author_request": "Zvětší ho tak aby od pasu níže byl mimo obraz",
+  "type": "whole native views XML camera zoom/crop, no native editing",
+  "patient": {
+    "key": "P7W3-Daniel15-overhead-proposal01",
+    "id": "P7W3-Daniel15-overhead-proposal01",
+    "window": "P7W3",
+    "image": "04_objects/daniel/foglar/P7W3-Daniel-overhead-cleaned04-byteexact-Layers-alias01.png",
+    "x": "62",
+    "y": "611.5",
+    "scale": "1.0",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "compositionRole": "foglar",
+    "label": "Návrh — Daniel15 shora, lemy odstraněny Pythonem, oděrky zachovány"
+  },
+  "nurse": {
+    "key": "P7W3-nurse-overhead-independent02-proposal",
+    "id": "P7W3-nurse-overhead-independent02-proposal",
+    "window": "P7W3",
+    "image": "04_objects/nurse/foglar/P7W3-nurse14-vertical-overhead-back-lean-independent-native02.png",
+    "x": "834.9581925898408",
+    "y": "1052.4899775679241",
+    "scale": "0.7",
+    "rotation": "-40",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Návrh — sestra14 shora nad Danielem"
+  },
+  "patient_scale_before": 0.4934895833333333,
+  "common_zoom_factor": 2.0263852242744065,
+  "patient_scale_after": 1.0,
+  "nurse_scale_before": 0.3454427083333333,
+  "nurse_scale_after": 0.7,
+  "nurse_rotation_unchanged": -40,
+  "patient_native_visible_x": [
+    20,
+    778
+  ],
+  "patient_native_visible_y": [
+    259.5,
+    764.5
+  ],
+  "waist_crop": "RIGHT frame at patientnativeX778, before waist/pelvis/lower-body; whole head and upper torso remain.",
+  "clinical_contact": {
+    "cotton_native_nurse": [
+      57,
+      230
+    ],
+    "patient_native_right_flank": [
+      700,
+      590
+    ],
+    "page_target": [
+      762.0,
+      1201.5
+    ],
+    "nurse_whole_anchor": [
+      834.9581925898408,
+      1052.4899775679241
+    ],
+    "registration": "Full whole-figure uniform scales; round-to-integer rendering sampled exactly, no part stretch."
+  },
+  "sampling_ppi_patient": 300.0,
+  "sampling_ppi_nurse_nominal": 428.5714285714286,
+  "minimum300_pass": true,
+  "reserve600_met": false,
+  "native_pixels_alpha_unchanged": true,
+  "actual_model_calls": 0,
+  "actual_model_input_uses": 0,
+  "author_requested_working_placement_not_unseen_approved": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

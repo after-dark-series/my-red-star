@@ -1,0 +1,92 @@
+{
+  "type": "procedural native600PPI closed ellipse+tail, editable TTF shared overlay",
+  "date": "2026-12-06",
+  "author_request": "dopln hotovo, soudruzko, podejte mu rucnik a pujdem to osetrit na lehatko",
+  "speaker": "nurse",
+  "semantic_text": "Hotovo, soudružko. Podejte mu ručník a půjdeme to ošetřit na lehátko.",
+  "typeset_text": "Hotovo, soudružko.\nPodejte mu ručník\na půjdeme to ošetřit\nna lehátko.",
+  "source": "04_objects/bublina/foglar/P6W5-nurse-hotovo-towel-cot-shape01.png",
+  "sha256": "cbc92f747ec0ed0fb97896a47abb9560bf307d99628b04218b62e6f04083c45f",
+  "native_size": [
+    660,
+    572
+  ],
+  "shape_body_page_box": [
+    96,
+    1667,
+    426,
+    1877
+  ],
+  "tail_page_tip": [
+    368,
+    1950
+  ],
+  "shape_recipe": {
+    "native_to_page_scale": 0.5,
+    "supersample_antialias": 4,
+    "ellipse_native_box": [
+      0,
+      0,
+      660,
+      420
+    ],
+    "tail_native_polygon": [
+      [
+        556,
+        346
+      ],
+      [
+        608,
+        316
+      ],
+      [
+        544,
+        566
+      ]
+    ],
+    "inner_mask_filter": "MinFilter9 native; ~2pagepx outline",
+    "fill_RGB": [
+      255,
+      255,
+      255
+    ],
+    "outline_RGB": [
+      0,
+      0,
+      0
+    ],
+    "exterior": "alpha0"
+  },
+  "text_native_size": [
+    525,
+    234
+  ],
+  "text_page_origin": [
+    129.75,
+    1713.5
+  ],
+  "text_font": "render/fonts/LiberationSans-Regular.ttf",
+  "font_sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
+  "font_native_size": 60,
+  "font_page_size": 30,
+  "native_line_spacing": 8,
+  "all_glyphs_inside_white_body": true,
+  "nodes": [
+    "<layer key=\"P6W5-nurse-hotovo-shape01\" id=\"P6W5-nurse-hotovo-shape01\" window=\"P6W5\" image=\"04_objects/bublina/foglar/P6W5-nurse-hotovo-towel-cot-shape01.png\" x=\"96\" y=\"1667\" scale=\".5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" label=\"Zdravotnice — hotovo, ručník a ošetření na lehátku\"><nativeSize width=\"660\" height=\"572\" /><clip x0=\"82\" y0=\"1651\" x1=\"840\" y1=\"2364\" /></layer>",
+    "<layer key=\"P6W5-nurse-hotovo-text01\" id=\"P6W5-nurse-hotovo-text01\" window=\"P6W5\" x=\"129.75\" y=\"1713.5\" scale=\".5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" label=\"Zdravotnice — editovatelná replika\"><clip x0=\"82\" y0=\"1651\" x1=\"840\" y1=\"2364\" /><text font=\"LiberationSans-Regular.ttf\" fontSize=\"60\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Hotovo, soudružko.\nPodejte mu ručník\na půjdeme to ošetřit\nna lehátko.</text></layer>"
+  ],
+  "character_core_overlap": {
+    "P6W5-restored-towel-Daniel15-Petra03-pair04": {
+      "pixels": 0,
+      "bbox": null
+    },
+    "P6W5-restored-towel-nurse14": {
+      "pixels": 0,
+      "bbox": null
+    }
+  },
+  "new_MODEL_calls": 0,
+  "paper_filter_baked": false,
+  "overlay_shared_between_Layers_and_Composition": true,
+  "layersDisabled_deliberately_absent": true
+}

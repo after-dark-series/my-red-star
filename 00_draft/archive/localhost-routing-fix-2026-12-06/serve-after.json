@@ -1,0 +1,72 @@
+{
+  "TCP": {
+    "3004": {
+      "HTTP": true
+    },
+    "80": {
+      "HTTP": true
+    },
+    "8080": {
+      "HTTP": true
+    },
+    "8081": {
+      "HTTP": true
+    },
+    "8770": {
+      "HTTP": true
+    }
+  },
+  "Web": {
+    "lubomirs-macbook-air.tail9b53ab.ts.net:3004": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:3004"
+        }
+      }
+    },
+    "lubomirs-macbook-air.tail9b53ab.ts.net:80": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:8766"
+        },
+        "/shadows-fall-on-the-hills": {
+          "Proxy": "http://127.0.0.1:8081"
+        },
+        "/sleeping-beauty": {
+          "Proxy": "http://127.0.0.1:3001"
+        }
+      }
+    },
+    "lubomirs-macbook-air.tail9b53ab.ts.net:8080": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:8767"
+        },
+        "/export": {
+          "Proxy": "http://127.0.0.1:8080/export"
+        }
+      }
+    },
+    "lubomirs-macbook-air.tail9b53ab.ts.net:8081": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:8081"
+        }
+      }
+    },
+    "lubomirs-macbook-air.tail9b53ab.ts.net:8770": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:8770"
+        }
+      }
+    },
+    "my-red-star.localhost.tail9b53ab.ts.net:80": {
+      "Handlers": {
+        "/": {
+          "Proxy": "http://127.0.0.1:8770"
+        }
+      }
+    }
+  }
+}

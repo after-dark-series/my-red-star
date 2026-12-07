@@ -1,0 +1,1507 @@
+{
+  "page": "page1",
+  "source": "02_pages/page1.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "dc9fb223c597b3bf01ae8f45dd7b6663e56b36e1cc760236c99ea3fa7a479195",
+  "layers": [
+    {
+      "path": "04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png",
+      "sha256": "0ea6bced5111ba6cf94ceeec5acde21f2d017fc6a4f6101be58d210dd729f0a1",
+      "native_px": [
+        1870,
+        841
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1870,
+        841
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png",
+        "operation": "fit",
+        "evidence": "builtin-native-byteexact;no-source-retouch-resize-alpha-repair; 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01",
+        "output_px": [
+          1870,
+          841
+        ],
+        "returned_px": [
+          1870,
+          841
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W1-train-station-layer01",
+      "object": "P1W1-train-station-layer01",
+      "window": "P1W1",
+      "visible_bounds_px": [
+        82,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "34194b81aa4c17d28416720993f49d1f6809857e159c4bd83fe41e685e9d8334",
+      "effective_ppi": [
+        353.9432176656152,
+        353.8569424964937
+      ],
+      "minimum_effective_ppi": 353.8569424964937,
+      "enlargement_headroom_at_300": 1.179523141654979,
+      "required_native_px_at_minimum": [
+        1585,
+        713
+      ],
+      "required_native_px_at_target": [
+        3170,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/P1W1-CSD354-1-Vsudybylka-station-native-02.png",
+      "sha256": "7f6ba0cb1ffe968bc2f8956b32bc8797c6fc176b47d21625fd5da24266f13b00",
+      "native_px": [
+        1870,
+        841
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1870,
+        841
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/P1W1-CSD354-1-Vsudybylka-station-native-02.png",
+        "operation": "observed",
+        "evidence": "Actual built-in ImageGen object edit; native bytes unchanged; prompts/P1W1-CSD354-1-Vsudybylka-1964-object-edit01.md; one call, three direct inputs; MODEL alias is byte-identical, not another call.",
+        "output_px": [
+          1870,
+          841
+        ],
+        "returned_px": [
+          1870,
+          841
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W1-CSD354-1-locomotive-view02",
+      "object": "P1W1-CSD354-1-locomotive-view02",
+      "window": "P1W1",
+      "visible_bounds_px": [
+        90,
+        193,
+        713,
+        715
+      ],
+      "visible_alpha_sha256": "2af6e29401860f14acba04e3bf6c305cf8e74a23dbc8fb82bb435d4b8143e4ac",
+      "effective_ppi": [
+        353.9432176656152,
+        353.8569424964937
+      ],
+      "minimum_effective_ppi": 353.8569424964937,
+      "enlargement_headroom_at_300": 1.179523141654979,
+      "required_native_px_at_minimum": [
+        1585,
+        713
+      ],
+      "required_native_px_at_target": [
+        3170,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png",
+      "sha256": "0ea6bced5111ba6cf94ceeec5acde21f2d017fc6a4f6101be58d210dd729f0a1",
+      "native_px": [
+        1870,
+        841
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1870,
+        841
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png",
+        "operation": "fit",
+        "evidence": "builtin-native-byteexact;no-source-retouch-resize-alpha-repair; 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01",
+        "output_px": [
+          1870,
+          841
+        ],
+        "returned_px": [
+          1870,
+          841
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W1-original-luggage-retention02",
+      "object": "P1W1-original-luggage-retention02",
+      "window": "P1W1",
+      "visible_bounds_px": [
+        434,
+        648,
+        716,
+        785
+      ],
+      "visible_alpha_sha256": "82d9ab432d566302b56ff8534b9d4df46112ae55cf148e049c4a07520316e297",
+      "effective_ppi": [
+        353.9432176656152,
+        353.8569424964937
+      ],
+      "minimum_effective_ppi": 353.8569424964937,
+      "enlargement_headroom_at_300": 1.179523141654979,
+      "required_native_px_at_minimum": [
+        1585,
+        713
+      ],
+      "required_native_px_at_target": [
+        3170,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W1-frame",
+      "object": "P1W1-frame",
+      "window": "P1W1",
+      "visible_bounds_px": [
+        67,
+        76,
+        1681,
+        819
+      ],
+      "visible_alpha_sha256": "3fc5a7fb36e64f6491cbe97d3a6395e7718c13a3c38fcdb5a4c3e890ee6b1efb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/001/P1W2-train-closed-backpacks-whole-native-07.png",
+      "sha256": "c31d8fd985cbe711537d6681e5e291db1639a79f32649e656f19ac0592669f0c",
+      "native_px": [
+        1295,
+        1215
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1295,
+        1215
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/001/P1W2-train-closed-backpacks-whole-native-07.png",
+        "operation": "observed",
+        "evidence": "actual-builtin-WHOLE-native-unchanged;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          1295,
+          1215
+        ],
+        "returned_px": [
+          1295,
+          1215
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W2-train-WHOLE-backpacks07",
+      "object": "P1W2-train-WHOLE-backpacks07",
+      "window": "P1W2",
+      "visible_bounds_px": [
+        82,
+        871,
+        840,
+        1584
+      ],
+      "visible_alpha_sha256": "c024a87dce23853e89310f910cecf532be2165c0f1bb0dff9df13e561a338027",
+      "effective_ppi": [
+        511.1842105263157,
+        511.2201963534362
+      ],
+      "minimum_effective_ppi": 511.1842105263157,
+      "enlargement_headroom_at_300": 1.7039473684210524,
+      "required_native_px_at_minimum": [
+        761,
+        713
+      ],
+      "required_native_px_at_target": [
+        1521,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W2-closed-backpacks07-Petra-balloon-native.png",
+      "sha256": "8bf1407e5ed9d9a9c550b09ebcff663581709f925712b0e560617166571ceb38",
+      "native_px": [
+        712,
+        336
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        711,
+        335
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W2-closed-backpacks07-Petra-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          712,
+          336
+        ],
+        "returned_px": [
+          712,
+          336
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W2-backpacks07-Petra-balloon",
+      "object": "P1W2-backpacks07-Petra-balloon",
+      "window": "P1W2",
+      "visible_bounds_px": [
+        347,
+        882,
+        703,
+        1050
+      ],
+      "visible_alpha_sha256": "7e5045f17ae993292f96af7533831f6e3237ee608402fa917ea659ae80f889df",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        356,
+        168
+      ],
+      "required_native_px_at_target": [
+        712,
+        336
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W2-closed-backpacks07-Spike-balloon-native.png",
+      "sha256": "a931de1e7858dab8da8bada5b904a26f7372babb80143422e2788194a9cb989a",
+      "native_px": [
+        452,
+        298
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        451,
+        297
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W2-closed-backpacks07-Spike-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          452,
+          298
+        ],
+        "returned_px": [
+          452,
+          298
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W2-backpacks07-Spike-balloon",
+      "object": "P1W2-backpacks07-Spike-balloon",
+      "window": "P1W2",
+      "visible_bounds_px": [
+        612,
+        1022,
+        838,
+        1171
+      ],
+      "visible_alpha_sha256": "16720fd8ce7d5ac120d1c865b9c48ec0ed008d5f73876ef3d8412f083ef4d894",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        226,
+        149
+      ],
+      "required_native_px_at_target": [
+        452,
+        298
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W2-frame",
+      "object": "P1W2-frame",
+      "window": "P1W2",
+      "visible_bounds_px": [
+        70,
+        859,
+        852,
+        1596
+      ],
+      "visible_alpha_sha256": "5dcaad39dc8e7c33078e126fc4ee7b00c90b744d4b77526fa6af6d59b72bff42",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/001/P1W3-train-closed-backpack-lift-whole-native-02.png",
+      "sha256": "e702ea140cae379dc727fcb5ab741f41c749fe49069ab92b31a1f5cac0edc269",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/001/P1W3-train-closed-backpack-lift-whole-native-02.png",
+        "operation": "observed",
+        "evidence": "actual-builtin-WHOLE-native-unchanged;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "returned_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W3-train-WHOLE-backpacks02",
+      "object": "P1W3-train-WHOLE-backpacks02",
+      "window": "P1W3",
+      "visible_bounds_px": [
+        908,
+        871,
+        1666,
+        1584
+      ],
+      "visible_alpha_sha256": "c2a74314966221a972c847041bd5b844df138f404e117936da8bec49a44d001f",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W3-closed-backpacks02-Daniel-balloon-native.png",
+      "sha256": "e6a156d94b3c358c5a9fc08cb66e67b65fb7619bc504dc2a501b2c48cb3b8469",
+      "native_px": [
+        628,
+        456
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        627,
+        455
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W3-closed-backpacks02-Daniel-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          628,
+          456
+        ],
+        "returned_px": [
+          628,
+          456
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W3-backpacks02-Daniel-balloon",
+      "object": "P1W3-backpacks02-Daniel-balloon",
+      "window": "P1W3",
+      "visible_bounds_px": [
+        1089,
+        882,
+        1403,
+        1110
+      ],
+      "visible_alpha_sha256": "11f0890b2bceae88d539ae387a48d4da1abfc3d1aae6b6f7a77c817722b75eac",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        314,
+        228
+      ],
+      "required_native_px_at_target": [
+        628,
+        456
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W3-closed-backpacks02-Adela-balloon-native.png",
+      "sha256": "71371ea8b1eee5347b169aaf095a1ec5e7e690656a95c371cd929541dddf4116",
+      "native_px": [
+        332,
+        374
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        331,
+        373
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W3-closed-backpacks02-Adela-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06",
+        "output_px": [
+          332,
+          374
+        ],
+        "returned_px": [
+          332,
+          374
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W3-backpacks02-Adela-balloon",
+      "object": "P1W3-backpacks02-Adela-balloon",
+      "window": "P1W3",
+      "visible_bounds_px": [
+        1217,
+        962,
+        1383,
+        1149
+      ],
+      "visible_alpha_sha256": "318da1df5fe758663a75ac2215311dd52aea859974600ff2823944803a4cd27f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        166,
+        187
+      ],
+      "required_native_px_at_target": [
+        332,
+        374
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W3-frame",
+      "object": "P1W3-frame",
+      "window": "P1W3",
+      "visible_bounds_px": [
+        896,
+        859,
+        1678,
+        1596
+      ],
+      "visible_alpha_sha256": "9fa4f2370b6b21eb9be2e31551edb892a3e8fdfa1067a3e4edd41d7c454544f6",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/001/P1W4-train-introductions-exams-no-text-whole-native-10.png",
+      "sha256": "751c963a12376f0df9d2856873cc437474eef58593c3fbc48d27f204f3251721",
+      "native_px": [
+        1292,
+        1217
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1292,
+        1217
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/001/P1W4-train-introductions-exams-no-text-whole-native-10.png",
+        "operation": "observed",
+        "evidence": "actual-builtin-WHOLE-model-native-byteexact;no-source-retouch-resize-alpha-repair;00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12",
+        "output_px": [
+          1292,
+          1217
+        ],
+        "returned_px": [
+          1292,
+          1217
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-before-loan-WHOLE10",
+      "object": "P1W4-before-loan-WHOLE10",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        82,
+        1651,
+        840,
+        2364
+      ],
+      "visible_alpha_sha256": "d5950735f60ee201b8d1c921c4f658ff09f331c6f0e0c8a196404a4aa2c9e089",
+      "effective_ppi": [
+        511.34564643799473,
+        511.3445378151261
+      ],
+      "minimum_effective_ppi": 511.3445378151261,
+      "enlargement_headroom_at_300": 1.704481792717087,
+      "required_native_px_at_minimum": [
+        758,
+        714
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1428
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-before-loan10-Daniel-balloon-native.png",
+      "sha256": "e33bd9efe871651c487a0fe0e10379cab94082b4d041956baa999149f93a29d0",
+      "native_px": [
+        692,
+        582
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        691,
+        581
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-before-loan10-Daniel-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12",
+        "output_px": [
+          692,
+          582
+        ],
+        "returned_px": [
+          692,
+          582
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-before-loan10-Daniel-balloon",
+      "object": "P1W4-before-loan10-Daniel-balloon",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        97,
+        1662,
+        443,
+        1953
+      ],
+      "visible_alpha_sha256": "6c02d0be1fef62341b3145ed36a5112ce4deba45ac00578855f1b9d32282b177",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        346,
+        291
+      ],
+      "required_native_px_at_target": [
+        692,
+        582
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-before-loan10-Petra-balloon-native.png",
+      "sha256": "b35229387a5ee696e7dba49aea0a6b92eeb254fca72e5a64ddd2f80fdb99de1a",
+      "native_px": [
+        568,
+        384
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        567,
+        383
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-before-loan10-Petra-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12",
+        "output_px": [
+          568,
+          384
+        ],
+        "returned_px": [
+          568,
+          384
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-before-loan10-Petra-balloon",
+      "object": "P1W4-before-loan10-Petra-balloon",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        447,
+        1662,
+        731,
+        1854
+      ],
+      "visible_alpha_sha256": "9c229407a8256967c5e9dc9a74609ce2f410f932e7bcea7e7fb2142931f75097",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        284,
+        192
+      ],
+      "required_native_px_at_target": [
+        568,
+        384
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-before-loan10-Spike-balloon-native.png",
+      "sha256": "98f70744a58c63479a4be60bb91062efdcdf44eab0d59aafcde82ef8bb257699",
+      "native_px": [
+        548,
+        368
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        547,
+        367
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-before-loan10-Spike-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12",
+        "output_px": [
+          548,
+          368
+        ],
+        "returned_px": [
+          548,
+          368
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-before-loan10-Spike-balloon",
+      "object": "P1W4-before-loan10-Spike-balloon",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        552,
+        1755,
+        826,
+        1939
+      ],
+      "visible_alpha_sha256": "8bf0ca6b60c2bac142e5fdde175ceaf847e32ce0eaac00d7c8c0a1c1780a6aed",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        274,
+        184
+      ],
+      "required_native_px_at_target": [
+        548,
+        368
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-before-loan10-Adela-balloon-native.png",
+      "sha256": "d901b54008947f7f086b8ae57dc23302425dd2465912d9c93a50a233be5185f8",
+      "native_px": [
+        376,
+        182
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        375,
+        181
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-before-loan10-Adela-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12",
+        "output_px": [
+          376,
+          182
+        ],
+        "returned_px": [
+          376,
+          182
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-before-loan10-Adela-balloon",
+      "object": "P1W4-before-loan10-Adela-balloon",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        368,
+        1847,
+        556,
+        1938
+      ],
+      "visible_alpha_sha256": "e5670c6f2cbc66ed3e71500ddc28d827a0a51f657e09ca1c32828ef1b698ed58",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        188,
+        91
+      ],
+      "required_native_px_at_target": [
+        376,
+        182
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W4-frame",
+      "object": "P1W4-frame",
+      "window": "P1W4",
+      "visible_bounds_px": [
+        70,
+        1639,
+        852,
+        2376
+      ],
+      "visible_alpha_sha256": "1ac8c92119c1ebe636bba79702da93b54376bf76eed683f362bee2b50cc80a4b",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/001/P1W5-Daniel14-restrained-thighs-book-loan-whole-03.png",
+      "sha256": "4339e4fc3b1005c1a38c511473bfeeafe32b3cf9cfb4396e4c437b427cfbe6fc",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/001/P1W5-Daniel14-restrained-thighs-book-loan-whole-03.png",
+        "operation": "observed",
+        "evidence": "actual-builtin-original-return-byte-exact; no requested-size assumption/resampling; 00_draft/storyplot/P1W5-Daniel-leg-middle-ground-2026-12-02-15/native03.json",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "returned_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W5-Daniel14-restrained-thighs-proposal03",
+      "object": "P1W5-Daniel14-restrained-thighs-proposal03",
+      "window": "P1W5",
+      "visible_bounds_px": [
+        908,
+        1651,
+        1666,
+        2364
+      ],
+      "visible_alpha_sha256": "05526f9a3d73a0327982cf08e16befba0098b2b34d641b5d9277751a4f3a7ef0",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-train-book-touch08-Adela-balloon-native.png",
+      "sha256": "f5d9227f5a9403cd08daede4cafd2923991818bf2309e4b6918c4a1849138cb6",
+      "native_px": [
+        818,
+        538
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        817,
+        537
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-train-book-touch08-Adela-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-W4-Adela-thighs-face-canon-2026-12-01-09",
+        "output_px": [
+          818,
+          538
+        ],
+        "returned_px": [
+          818,
+          538
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W5-loan08-reuse-P1W4-book-touch08-Adela-balloon",
+      "object": "P1W5-loan08-reuse-P1W4-book-touch08-Adela-balloon",
+      "window": "P1W5",
+      "visible_bounds_px": [
+        1243,
+        1662,
+        1652,
+        1931
+      ],
+      "visible_alpha_sha256": "3a9bda4af77d7d850b7ab745a11e19f0178e4773ecca37af15e9ab3bd0d8a2a1",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        409,
+        269
+      ],
+      "required_native_px_at_target": [
+        818,
+        538
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P1W4-train-book-touch08-Daniel-balloon-native.png",
+      "sha256": "5cd3fc79767f8f7a5b4fe41f2e031c403b5871e08392d958bab040e959b5c7c0",
+      "native_px": [
+        326,
+        282
+      ],
+      "alpha_bounds": [
+        2,
+        2,
+        325,
+        281
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P1W4-train-book-touch08-Daniel-balloon-native.png",
+        "operation": "observed",
+        "evidence": "procedural-native-geometric-600PPI-noAI-no-resampling;00_draft/storyplot/Train-W4-Adela-thighs-face-canon-2026-12-01-09",
+        "output_px": [
+          326,
+          282
+        ],
+        "returned_px": [
+          326,
+          282
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W5-loan08-reuse-P1W4-book-touch08-Daniel-balloon",
+      "object": "P1W5-loan08-reuse-P1W4-book-touch08-Daniel-balloon",
+      "window": "P1W5",
+      "visible_bounds_px": [
+        923,
+        1749,
+        1086,
+        1890
+      ],
+      "visible_alpha_sha256": "f0089c672fb78221d23c02eb524aecd58b5d0de4957f1ecd9d33ca540d68513b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        163,
+        141
+      ],
+      "required_native_px_at_target": [
+        326,
+        282
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W5-frame",
+      "object": "P1W5-frame",
+      "window": "P1W5",
+      "visible_bounds_px": [
+        896,
+        1639,
+        1678,
+        2376
+      ],
+      "visible_alpha_sha256": "4f5d60af0e0dc9effed7f24e1b5f1a965049d7df54b3ddaeb29e07fbea7d07f0",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/neutral/paper-white.png",
+      "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+      "native_px": [
+        1580,
+        1490
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1580,
+        1490
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/neutral/paper-white.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-white-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          1580,
+          1490
+        ],
+        "returned_px": [
+          1580,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P1W1-date-paper",
+      "object": "P1W1-date-paper",
+      "window": "P1W1",
+      "visible_bounds_px": [
+        100,
+        107,
+        450,
+        149
+      ],
+      "visible_alpha_sha256": "7896e0cc49e0b29a46ec0383faa86656f28bec585569a08cacba8ec531b959f2",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        790,
+        745
+      ],
+      "required_native_px_at_target": [
+        1580,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page1-paper-tone",
+      "object": "page1-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P1W5-frame",
+    "P1W5-loan08-reuse-P1W4-book-touch08-Daniel-balloon",
+    "P1W5-loan08-reuse-P1W4-book-touch08-Adela-balloon",
+    "P1W5-Daniel14-restrained-thighs-proposal03",
+    "P1W4-frame",
+    "P1W4-before-loan10-Adela-balloon",
+    "P1W4-before-loan10-Spike-balloon",
+    "P1W4-before-loan10-Petra-balloon",
+    "P1W4-before-loan10-Daniel-balloon",
+    "P1W4-before-loan-WHOLE10",
+    "P1W3-frame",
+    "P1W3-backpacks02-Adela-balloon",
+    "P1W3-backpacks02-Daniel-balloon",
+    "P1W3-train-WHOLE-backpacks02",
+    "P1W2-frame",
+    "P1W2-backpacks07-Spike-balloon",
+    "P1W2-backpacks07-Petra-balloon",
+    "P1W2-train-WHOLE-backpacks07",
+    "P1W1-CSD354-1-locomotive-view02"
+  ],
+  "reserve_shortfalls": [
+    "P1W5-frame",
+    "P1W5-Daniel14-restrained-thighs-proposal03",
+    "P1W4-frame",
+    "P1W4-before-loan-WHOLE10",
+    "P1W3-frame",
+    "P1W3-train-WHOLE-backpacks02",
+    "P1W2-frame",
+    "P1W2-train-WHOLE-backpacks07",
+    "P1W1-original-luggage-retention02",
+    "P1W1-CSD354-1-locomotive-view02",
+    "P1W1-train-station-layer01"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

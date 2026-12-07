@@ -1,0 +1,31 @@
+{
+  "operation": "LOCAL literal lossless native placement, no resize/retouch or people pixels",
+  "output": "04_objects/workday-refs/foglar/P6W6-original-tent-layout-and-actual-pen-native-board01.png",
+  "sha256": "1ddaa58366fa30005a50981b4e316c4f1a1bd6ffedc2a35d8f0c3d3aad7ce32c",
+  "native_size": [
+    1656,
+    1024
+  ],
+  "parts": [
+    {
+      "source": "04_objects/tent/foglar/P2W1-tent-02.png",
+      "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+      "placement": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "role": "Established whole empty-tent floor layout; geometry authority only"
+    },
+    {
+      "source": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "placement": [
+        1536,
+        0
+      ],
+      "scale": 1,
+      "role": "Actual author-selected NONCHARACTER pen technique only"
+    }
+  ]
+}

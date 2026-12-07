@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "feature": "Composition Tools: rotation, uniform scale and position of individual placed native layers",
+  "api_tests": {
+    "tests": 39,
+    "result": "PASS"
+  },
+  "workspace_script_regressions": {
+    "tests": 1,
+    "result": "PASS"
+  },
+  "javascript_syntax": "PASS",
+  "browser_isolated_fixture": {
+    "preview_changed": true,
+    "rotation_degrees": 5,
+    "scale": 0.6,
+    "save_succeeded": true,
+    "native_layers_remained_editable": true,
+    "new_LOCAL_selected": true
+  },
+  "browser_real_P6W6": {
+    "five_actual_native_parts_available": true,
+    "Python57_component_selected": true,
+    "rotation_and_scale_preview_changed": true,
+    "reset_succeeded": true,
+    "source_page_sha256_unchanged": "323caf4ffb8cf6a79ed04abb3e7ea72c40fa9fbc474c81bca53452f9fbd71eb7",
+    "no_production_art_edit_saved": true
+  },
+  "native_PPI_guard_test": "PASS: low native PPI rejected before local flattening/publication",
+  "native_PNG_and_old_snapshot_preservation_tests": "PASS",
+  "source_mode_roundtrip_RGBA_equality_test": "PASS",
+  "catalog_LOCAL_provenance_test": "PASS; no model calls",
+  "screenshot": "exports/composition-transforms-2026-12-05/panel.jpg",
+  "files": {
+    "orchestrator/composition_transforms.py": "a17e298a6570a0c2c45ca774e480aad72a2b07c005c912d0b46460c07c30d72e",
+    "orchestrator/layer_editor.py": "f778734d1fcf84ea650026727fd15afd7e7a5fe43fb810f76d2805d27235ebcf",
+    "server/composition.py": "e6594d2036155ad4e70277ad91e78e03a2dbc59fd0ad28e96b21d8ffe5113a42",
+    "server/web.py": "5b1958f09101ce5c86df761482a7f86c84250bd852dd2e93f4aff85033ddfb7d",
+    "server/web_views.py": "54797cb0f0afaeed5428007112101a5baa7a86e0c1ff4f639896f82a90278c6d",
+    "server/static/composition.js": "cc4ce11fc195f91bbca571a87ec4af25f96f34cbe1ede1455e686fbfefd5e7a8",
+    "server/static/composition-transforms.js": "503adc52b94a3b00529171fcb80f7891ff1b0a25bd4b6de073a4b8aeae5ce25f",
+    "server/static/workspace.js": "a258c528293a119999bad615b8ead9cfdef30eb6b4d970a46432799c5e3814c1",
+    "server/static/workspace.css": "122bba553599e8a97543e6995a951eda18cbb4b0935e993df0cff9b45d44b018",
+    "postman/specs/my-red-star.yaml": "69b9641d77b60f5e66a5877895dc83421ac04dade38d62b16fa18fd228f936f5",
+    "server/tests/test_composition_transforms.py": "3b6582e8af2ae01cc569cd35dc49f5a003c654457f894cd34d43f5181ee7266b",
+    "server/tests/test_api.py": "f1f82cc3cd8693fa17f488f8bfc27f1028a4dc77ca622aaae38e26d4b6b5d78c",
+    "server/README.md": "3eb80b6e23b3d3be37021d49cfd384a9bede197d6709c08e0f13917a663c44fe"
+  },
+  "test_server_stopped": true,
+  "server_TMPDIR": "cache/server/tmp",
+  "own_scratch_removed_after_verification": true
+}

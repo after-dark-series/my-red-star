@@ -840,6 +840,11 @@ paths:
                         minimum: -1
                         maximum: 1
                         description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
                 order:
                   type: array
                   description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají ve svých pozicích.
@@ -1233,6 +1238,45 @@ paths:
           $ref: '#/components/responses/Error'
         '500':
           $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/composition/transforms:
+    parameters: *id001
+    get:
+      operationId: composition.transforms
+      summary: Transformace skutečně vložených samostatných vrstev kompozice
+      responses:
+        '200':
+          description: Revize a původní vrstvy s pozicí, jednotným měřítkem a otočením.
+          content:
+            application/json:
+              schema: {type: object}
+        '404': {$ref: '#/components/responses/Error'}
+    patch:
+      operationId: composition.transform_save
+      summary: Uložit transformace původních vrstev a nový místní náhled kompozice
+      description: Nejprve ověří DPI původních vrstev. Zachová jejich PNG a původní snapshoty; bez generování obrázků.
+      requestBody: *id002
+      responses:
+        '200':
+          description: Uložená revize a nová místní kompozice.
+          content:
+            application/json:
+              schema: {type: object}
+        '409': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
+  /page/{page}/window/{window}/composition/transforms/preview:
+    parameters: *id001
+    post:
+      operationId: composition.transform_preview
+      summary: Náhled transformací původních vrstev bez zápisu XML nebo PNG
+      requestBody: *id002
+      responses:
+        '200':
+          description: Výřez okna ze společného rendereru.
+          content:
+            image/png:
+              schema: {type: string, format: binary}
+        '409': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
   /page/{page}/window/{window}/layers/preview:
     parameters: *id001
     post:
@@ -1556,6 +1600,7 @@ paths:
         - annotations.js
         - window-render.js
         - composition.js
+        - composition-transforms.js
         - layers-lazura.js
         - lazura-carousel.js
         - visibility-preview.js

@@ -1,0 +1,55 @@
+{
+  "operation": "MODEL built-in ImageGen fresh proposal01",
+  "output": "04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-modest-pose-native01-QA-briefs.png",
+  "sha256": "378689b8d07ae9e1704070352c81693a29b14f8a6bf9092d07dce213989832f8",
+  "native_size": [
+    1199,
+    1312
+  ],
+  "native_bytes_unedited": true,
+  "actual_model_calls": 1,
+  "direct_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT WHOLE current Daniel15 FACE+BODY",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "00_draft/archive/P6W6-modest-seated-pose-2026-12-05/inputs/Daniel15-own-head-native-370x330.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "role": "Exact SAME OWN native head, crop330,0-700,330, no resample",
+      "native_size": [
+        370,
+        330
+      ]
+    },
+    {
+      "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+      "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+      "role": "NONCHARACTER original empty-tent cot construction/perspective ONLY",
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "Actual NONCHARACTER pen technique ONLY",
+      "native_size": [
+        120,
+        245
+      ]
+    }
+  ],
+  "prompt": "prompts/P6W6-Daniel15-seated-pelvis-turn-natural-occlusion-proposal01.md",
+  "prompt_sha256": "1bf583ecce28b989d9fc5d96ccea97d7d78619e6a9e3bc01767dfda7e4d223a1",
+  "review": "Internal clothing QA: nearer thigh occludes crotch but generator copied an unwanted briefs waistband. Never input to next attempt; unplaced, not author-rejected.",
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

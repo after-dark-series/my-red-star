@@ -1,0 +1,119 @@
+{
+  "operation": "LOCAL XML assembly, no native raster edits or new MODEL",
+  "page": "02_pages/page18.xml",
+  "window": "P18W1",
+  "output": "03_composition/foglar/016_017/P18W1-Adela-hair-fountain-layered-LOCAL07.png",
+  "output_sha256": "09c3c0e35e9c01a5be201a5cc3b976dbcc974e77c2393cd9649c7676544d4ab8",
+  "output_native_grid": [
+    1584,
+    713
+  ],
+  "output_is_page_grid_reference_not_new_optical_detail": true,
+  "actual_art_raster_views": [
+    {
+      "key": "P18W1-barn-tub-canon12-15-proposal02",
+      "image": "03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-confirmed-thigh-torso-arc-erased-PythonLOCAL06.png",
+      "sha256": "8082e77152f327210e7eb85f0fa84a2586d283ae13bd368486cbadd1a45fc545",
+      "attributes": {
+        "key": "P18W1-barn-tub-canon12-15-proposal02",
+        "id": "P18W1-barn-tub-canon12-15-proposal02",
+        "window": "P18W1",
+        "image": "03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-confirmed-thigh-torso-arc-erased-PythonLOCAL06.png",
+        "x": "81.30677764565996",
+        "y": "91.0",
+        "scale": "0.8478002378121284",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "true",
+        "layersDisabled": "true",
+        "compositionRole": "foglar",
+        "label": "Návrh — u stodoly, potvrzený oblouk mezi stehnem a trupem odstraněný Pythonem"
+      },
+      "children": [
+        {
+          "tag": "nativeSize",
+          "attributes": {
+            "width": "1870",
+            "height": "841"
+          }
+        },
+        {
+          "tag": "clip",
+          "attributes": {
+            "x0": "82",
+            "y0": "91",
+            "x1": "1666",
+            "y1": "804"
+          }
+        }
+      ]
+    },
+    {
+      "key": "P18W1-Adela-body-hair-fountain-fork01",
+      "image": "04_objects/adela/foglar/Adela-body-hair-fountain-fork-standalone-native01.png",
+      "sha256": "0fa26e29ee00c3619bb7e1c304bb82a702583b107687267e8755dd0b6e085403",
+      "attributes": {
+        "key": "P18W1-Adela-body-hair-fountain-fork01",
+        "id": "P18W1-Adela-body-hair-fountain-fork01",
+        "window": "P18W1",
+        "image": "04_objects/adela/foglar/Adela-body-hair-fountain-fork-standalone-native01.png",
+        "x": "887.5648038049941",
+        "y": "449.61950059453034",
+        "scale": "0.04662901307966706",
+        "anchorX": "510",
+        "anchorY": "780",
+        "rotation": "-18",
+        "disabled": "true",
+        "layersDisabled": "true",
+        "compositionRole": "foglar",
+        "label": "Chloupky Adély — samostatná fontánka k návrhu u stodoly"
+      },
+      "children": [
+        {
+          "tag": "nativeSize",
+          "attributes": {
+            "width": "1024",
+            "height": "1536"
+          }
+        },
+        {
+          "tag": "clip",
+          "attributes": {
+            "x0": "868.0653983353152",
+            "y0": "417.4030915576694",
+            "x1": "916.3900118906065",
+            "y1": "471.66230677764565"
+          }
+        }
+      ]
+    }
+  ],
+  "actual_art_raster_view_count": 2,
+  "native_art_TTF_operations": 0,
+  "caption_TTF_outside_reference_unchanged": 1,
+  "additional_page_context": "original frame, caption box, editable caption TTF and shared paper, once outside art-only reference",
+  "hair_native_anchor": [
+    510,
+    780
+  ],
+  "hair_anchor_in_base_native": [
+    951,
+    423
+  ],
+  "hair_whole_uniform_scale_relative_to_base": 0.055,
+  "hair_rotation_degrees": -18,
+  "hair_native_bytes_alpha_size_exact": true,
+  "base_native_bytes_exact": true,
+  "hair_viewport_clip_in_base_native": [
+    928,
+    385,
+    985,
+    449
+  ],
+  "existing_proposal_both_modes_OFF": true,
+  "new_hair_both_modes_OFF": true,
+  "live_hose_unchanged": true,
+  "new_MODEL_calls": 0,
+  "new_MODEL_image_input_uses": 0,
+  "author_scope": "Reuse exact standalone hair01 in Adela lap; requested working XML placement, no global body/face canon promotion."
+}

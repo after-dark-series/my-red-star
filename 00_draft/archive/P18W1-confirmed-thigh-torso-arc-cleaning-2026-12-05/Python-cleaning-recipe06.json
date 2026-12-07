@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-right-thigh-line-erased-PythonLOCAL05.png",
+  "source_sha256": "404c2f4d64f255c491bae4aef560ee9ae1d2ec5e9f747e01d7a48fe664852781",
+  "native_size": [
+    1870,
+    841
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    253,
+    249,
+    243
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-target-native06.png",
+  "mask_input_sha256": "4a7a1ee87bde2c601dc117b459c7e5490837e7275b3a7170d6ab02089652ea01",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-protected-native06.png",
+      "sha256": "4af6a65da66bb5b0f709c4ee725843d02dcbf0360a7f35319997fe90204fa594"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    891,
+    341,
+    934,
+    425
+  ],
+  "changed_pixels": 696,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-confirmed-thigh-torso-arc-erased-PythonLOCAL06.png",
+  "output_sha256": "8082e77152f327210e7eb85f0fa84a2586d283ae13bd368486cbadd1a45fc545",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-effective-native06.png",
+  "effective_mask_sha256": "863110205364ad9a6e69b8463b93dbe1171a78c8b943ab67214893ce54026d7d",
+  "effective_mask_bbox": [
+    891,
+    341,
+    934,
+    425
+  ]
+}

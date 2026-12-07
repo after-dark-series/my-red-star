@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "type": "approved-source-layer-extraction-derived-redraw",
+  "object": "background",
+  "prompt": "prompts/P7W4-approved-POV02-EXTRACT-empty-tent01.md",
+  "submitted_prompt": "Use case: background-extraction.\nEDIT TARGET: the single attached AUTHOR-APPROVED1536x1024 low-reclining first-person scene. Create the matching EMPTY TENT BACKGROUND ONLY, keeping the exact full3:2 canvas and source low eye-level viewpoint.\nREMOVE BOTH human legs/feet and the ENTIRE bed/mattress/sheet INCLUDING the far wooden bed-end horizontal rail and its two small straps/brackets. Fill these areas with coherent quiet pale canvas wall in the same economical black-ink/sparse diagonal hatch technique. Preserve the existing upper wall texture/white space as closely as possible; extend it naturally behind the removed foreground. No people, limbs, skin scuffs, ghost contours, bed, sheet folds, furniture, props, medical objects, new horizon rail, text or frame. Keep the low view, not overhead; a quiet source-consistent wall backdrop, no new elaborate room design. Opaque full-canvas RGB, not transparency. Original1536x1024 registered canvas.\n",
+  "prompt_sha256": "a5658a13733f9e3a6ff0bf60fa482856d3d3b95a39481a3187bcc94418eab394",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png",
+      "role": "SOLE EDIT TARGET accepted own low-reclining source02, not an identity input for a new pose",
+      "sha256": "58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6",
+      "bytes": 2668386
+    }
+  ],
+  "actual_direct_input_files": 1,
+  "previous_source_02_is_explicit_extraction_target": true,
+  "fresh_character_redraw": false,
+  "state": "returned",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 1,
+  "native_output": "04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png",
+  "native_sha256": "825efaf38340499ffc84acd2d121be346047a335b39ae830dee66afaeab1fefb",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-0f1cac04-95cd-4cad-befe-49de250ad1e4.png",
+  "native_byteexact_tool_output": true,
+  "derived_redraw_not_pixelidentical_cutout": true,
+  "author_new_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

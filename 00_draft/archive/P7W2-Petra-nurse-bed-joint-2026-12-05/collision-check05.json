@@ -1,0 +1,96 @@
+{
+  "type": "read-only-actual-native-Daniel-overlay",
+  "native": "04_objects/nurse/foglar/P7W2-Petra-far-right-nurse14-rim-clearance-shared-native05.png",
+  "native_sha256": "7f204d68c497b0acb790758a6c9940d9037cff7898132a4cfa40f2d0a4cc8ae7",
+  "external": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-8e92ef45-ec44-44e7-a6fc-cc51e6fdfd6f.png",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "group_render_XML": "<layer key=\"P7W2-PN-bed05-QA-only\" id=\"P7W2-PN-bed05-QA-only\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-Petra-far-right-nurse14-rim-clearance-shared-native05.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Stan a ostatní kulisa — bez postele\">\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    <nativeSize width=\"1293\" height=\"1216\" /></layer>\n    ",
+  "actual_Daniel_render_XML": "<layer key=\"P7W2-joint-care-Daniel-left01\" id=\"P7W2-joint-care-Daniel-left01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"823.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — původní kresba posunutá doleva\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+  "Daniel_native": "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png",
+  "Daniel_native_sha256": "73d5f811870385021f29a2db5c09072cbb928af8b53ea70e61bb139e0aa2ea8e",
+  "page7_sha256": "0a185d6d7e1a3978273fcf6c1d25d21a686e08255a56a51d384635530a1d4cf7",
+  "checks": {
+    "nurse_RIGHT_glove": {
+      "native_group_box": [
+        768,
+        635,
+        872,
+        746
+      ],
+      "page_box": [
+        1358,
+        463,
+        1419,
+        528
+      ],
+      "Daniel_alpha_max_in_box": 255,
+      "Daniel_nonzero_alpha_pixels": 574,
+      "Daniel_alpha128plus_pixels": 490
+    },
+    "nurse_forceps_cotton": {
+      "native_group_box": [
+        807,
+        640,
+        880,
+        786
+      ],
+      "page_box": [
+        1381,
+        466,
+        1424,
+        552
+      ],
+      "Daniel_alpha_max_in_box": 255,
+      "Daniel_nonzero_alpha_pixels": 16,
+      "Daniel_alpha128plus_pixels": 3
+    },
+    "nurse_LEFT_glove_and_bowl": {
+      "native_group_box": [
+        773,
+        781,
+        1044,
+        891
+      ],
+      "page_box": [
+        1361,
+        549,
+        1520,
+        613
+      ],
+      "Daniel_alpha_max_in_box": 255,
+      "Daniel_nonzero_alpha_pixels": 2397,
+      "Daniel_alpha128plus_pixels": 2272
+    },
+    "Petra_hands_bottle": {
+      "native_group_box": [
+        1170,
+        214,
+        1293,
+        397
+      ],
+      "page_box": [
+        1594,
+        216,
+        1666,
+        324
+      ],
+      "Daniel_alpha_max_in_box": 0,
+      "Daniel_nonzero_alpha_pixels": 0,
+      "Daniel_alpha128plus_pixels": 0
+    }
+  },
+  "preview": "exports/P7W2-Petra-nurse-bed-joint-2026-12-05/proposal05-Daniel-overlap-check.png",
+  "preview_sha256": "d44a17ecf3de2281d66a007325caec132aa14904ed498821725a7823a1c617d9",
+  "no_live_XML_changes": true,
+  "patient_not_generation_input": true,
+  "patient_transform_unchanged": true,
+  "live_activation": false
+}

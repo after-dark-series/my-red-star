@@ -1,0 +1,171 @@
+{
+  "status": "active-author-requested-derived-extraction",
+  "verified_at": "2026-12-04T21:26:36.093473+01:00",
+  "page": "02_pages/page4.xml",
+  "window": "P4W1",
+  "url": "http://my-red-star.localhost/mac/page/4/window/1",
+  "author_scope": "Use the selected three-person drawing without its generated background; retain consistent existing background.",
+  "foreground": "04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+  "foreground_sha256": "3a7aad58035ef34cc5864a59a154c28fd11759a3fb27d94796ce30287f9802a0",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "native_alpha_extrema": [
+    0,
+    255
+  ],
+  "foreground_is_one_joined_object": true,
+  "native_png_edited_or_reencoded_by_agent": false,
+  "extraction_method": "One built-in ImageGen background extraction edit, one image input: approved full-scene proposal01.",
+  "foreground_pixel_identical_to_parent": false,
+  "foreground_review": "Faces/hair, clothing, dry right-side injury, all three figures and their support action remain qualitatively recognizable; ImageGen changes some ink details and canvas framing. No exact source-pixel preservation claimed.",
+  "background": {
+    "new_background_model_calls": 0,
+    "new_background_raster_copies": 0,
+    "original_sources_and_render_node_values_exact": {
+      "P4W1-tent": {
+        "image": "04_objects/tent/foglar/P2W1-tent-02.png",
+        "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+        "node_sha256": "d544b1f79297f8c509558315b5fecac99f55a059f4057ca3ee7e994a7eecedf3"
+      },
+      "P4W1-zidle": {
+        "image": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+        "sha256": "ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de",
+        "node_sha256": "28b8b824567c59a29e7aa7bf8e1427137fbf0e812174d9819a80efa3a6e44ab9"
+      },
+      "P4W1-table-ink-03": {
+        "image": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+        "sha256": "bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3",
+        "node_sha256": "aa233fd47746423ceee6955d360fc8c9e74d1385825c5e73fd66fc520448aad6"
+      },
+      "P4W1-flap-ink-02": {
+        "image": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+        "sha256": "e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42",
+        "node_sha256": "73e4f50c4683e345b30fc457e3ccbc35abf0822d2350c1adb6f7bcab4ca9a283"
+      },
+      "P4W1-paper": {
+        "image": "04_objects/backgrounds/neutral/paper-white.png",
+        "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+        "node_sha256": "63ac68ea02884a49ae19f0313d75ee21aff80ca8b27044e1c0ab514b7c266fa4"
+      },
+      "P4W1-frame": {
+        "image": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "node_sha256": "90b8735f5eb965274fc0950517e5e8d4d2b3a0e234b23eef96d521aec193c6e5"
+      }
+    },
+    "XML_indentation_normalized": true
+  },
+  "placement": {
+    "x": 32.29172566371682,
+    "y": 199.62646017699126,
+    "uniform_scale": 0.3648672566371681,
+    "old_alpha_bbox_128": [
+      12,
+      44,
+      1015,
+      1507
+    ],
+    "new_alpha_bbox_128": [
+      168,
+      11,
+      988,
+      1254
+    ],
+    "registration": "Same whole-group height, horizontal center and lowest foot as previous trio; no independent body-part transforms",
+    "native_grid_ppi": 822.2168324035897
+  },
+  "selected_context": "03_composition/foglar/004_005/P4W1-tent-ink-copy-trio-existing-tent-LOCAL01.png",
+  "selected_context_sha256": "45cfd14ea2b51bba232a369d823d39fdb54dce24b4bec6b3c6cb0c1a26f33b14",
+  "local_render_views": [
+    {
+      "key": "P4W1-paper",
+      "image": "04_objects/backgrounds/neutral/paper-white.png",
+      "x": "66.0",
+      "y": "75.0",
+      "scale": "0.5"
+    },
+    {
+      "key": "P4W1-tent",
+      "image": "04_objects/tent/foglar/P2W1-tent-02.png",
+      "x": "-76.75",
+      "y": "89",
+      "scale": "0.7001953125"
+    },
+    {
+      "key": "P4W1-tent-ink-copy-extracted-trio01",
+      "image": "04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+      "x": "32.29172566371682",
+      "y": "199.62646017699126",
+      "scale": "0.3648672566371681"
+    },
+    {
+      "key": "P4W1-zidle",
+      "image": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+      "x": "126.306640625",
+      "y": "89",
+      "scale": "0.7001953125"
+    },
+    {
+      "key": "P4W1-table-ink-03",
+      "image": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+      "x": "-76.75",
+      "y": "89",
+      "scale": "0.7001953125"
+    },
+    {
+      "key": "P4W1-flap-ink-02",
+      "image": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+      "x": "-76.75",
+      "y": "89",
+      "scale": "0.7001953125"
+    },
+    {
+      "key": "P4W1-frame",
+      "image": "04_objects/frames/storyboard/rectangle-03.png",
+      "x": "66",
+      "y": "75",
+      "scale": "1"
+    },
+    {
+      "key": "page4-paper-tone",
+      "image": "04_objects/backgrounds/foglar/paper-warm.png",
+      "x": "0",
+      "y": "0",
+      "scale": "0.5"
+    }
+  ],
+  "local_context_is_flat_primary": false,
+  "original_frozen_snapshots_byte_exact": 27,
+  "outside_P4W1_full_resolution_pixels_exact": true,
+  "other_pages_written_by_task": false,
+  "other_page_changes_observed_during_task": [
+    "02_pages/page8.xml",
+    "02_pages/page15.xml",
+    "02_pages/page1.xml"
+  ],
+  "checks": {
+    "write_guard": "PASS",
+    "render": "06_print/page4.png",
+    "frame_coverage": "PASS",
+    "print_check": "page4: PASS — 0 resolution/layout failures, 0 XML metadata failures; 19 history warnings",
+    "live_http": {
+      "/mac/page/4/window/1": 200,
+      "/mac/page/4/window/1/composition?style=foglar": 200,
+      "page_png_status": 200,
+      "live_png_matches_local_render": true,
+      "live_png_size": [
+        1748,
+        2480
+      ]
+    }
+  },
+  "model_calls": 1,
+  "actual_image_input_uses": 1,
+  "new_native_pixel_author_approval_claimed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "page_after_sha256": "e7347b70521409af1ed635d2c3c544aecf71d1090de7dc0870720327f9f9e8e8",
+  "before_page_xml": "before-page4.xml.gz"
+}

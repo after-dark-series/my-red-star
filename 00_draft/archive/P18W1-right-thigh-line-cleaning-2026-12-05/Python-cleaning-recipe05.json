@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-arm-preserved-PythonLOCAL04.png",
+  "source_sha256": "6dc5d382f1a9d655adb262c524d2eb8a18fbbd488f0330198e25db30707f9c16",
+  "native_size": [
+    1870,
+    841
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    253,
+    249,
+    243
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-right-thigh-line-target-native05.png",
+  "mask_input_sha256": "496f83558720185e041b2a48e2c97451e8f8e613a32ecbfa5c5450adf39c8adc",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-right-thigh-line-protected-native05.png",
+      "sha256": "e3df57f936fc9858091637e45f70477a4ae9c2e2f1b728ed024173ea0e8bb906"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    919,
+    362,
+    933,
+    409
+  ],
+  "changed_pixels": 204,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-right-thigh-line-erased-PythonLOCAL05.png",
+  "output_sha256": "404c2f4d64f255c491bae4aef560ee9ae1d2ec5e9f747e01d7a48fe664852781",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-right-thigh-line-effective-native05.png",
+  "effective_mask_sha256": "60635757cfd91cafa971acf3dca63caa3f097274e41a8eb652f5129057f346b3",
+  "effective_mask_bbox": [
+    919,
+    362,
+    933,
+    409
+  ]
+}

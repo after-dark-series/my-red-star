@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-modest-pose-native01-QA-briefs.png",
+  "source_sha256": "378689b8d07ae9e1704070352c81693a29b14f8a6bf9092d07dce213989832f8",
+  "native_size": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-pose-briefs-cleaning-2026-12-05/garment-target-native02.png",
+  "mask_input_sha256": "48ecc59570960fc072c16bd62bd9937671cda34977c8334ee7dda50454e145d7",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-pose-briefs-cleaning-2026-12-05/body-protected-native02.png",
+      "sha256": "2f3b721872c1c927de721ce1de83d82b2569268a86502210cd5f270294c71e94"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    418,
+    664,
+    665,
+    813
+  ],
+  "changed_pixels": 7134,
+  "output": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-briefs-erased-PythonLOCAL02.png",
+  "output_sha256": "e5008de86b7589dbe9638d87474e655d14d4f944c0f8d4646cc338a14e3781ab",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-pose-briefs-cleaning-2026-12-05/garment-effective-native02.png",
+  "effective_mask_sha256": "acd8eaea64502c3a35de5c72259258e3fdd39216f3c28e741debb95135278215",
+  "effective_mask_bbox": [
+    418,
+    664,
+    665,
+    813
+  ]
+}

@@ -13,12 +13,23 @@ for(const height of [720,520])test(`desktop layers remain reachable from the fir
   const first=page.getByRole('button',{name:'Zvětšit vrstvu P12W1-bedroom',exact:true});
   await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeLessThanOrEqual(1);
   await expect(first).toBeInViewport({ratio:1});
+  // Hover the next row, where the old centered detail covered the scroll rail.
+  const thumbnail=track.locator('.layer-thumbnail').nth(2);
+  const rail=await track.boundingBox(), thumb=await thumbnail.boundingBox();
+  // Use its visible top edge so Playwright does not scroll a clipped card first.
+  await page.mouse.move(thumb.x+thumb.width/2,Math.max(rail.y,thumb.y)+20);
+  const detail=page.getByRole('region',{name:'Detail podkladu',exact:true});
+  await expect(detail).toBeVisible();
+  const preview=await detail.boundingBox();
+  expect(preview.x).toBeGreaterThanOrEqual(rail.x+rail.width);
+  await page.mouse.wheel(0,200);
+  await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeGreaterThan(100);
+  await expect(detail).toBeHidden();
   const more=page.getByRole('button',{name:'Další vrstvy ↓',exact:true});
   await expect(more).toBeEnabled();await more.click();
   await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeGreaterThan(100);
   const box=await track.boundingBox();
-  // Use the edge so a thumbnail's hover preview cannot intercept the wheel.
-  await page.mouse.move(box.x+box.width-2,box.y+box.height/2);
+  await page.mouse.move(box.x+box.width/4,box.y+box.height/2);
   await page.mouse.wheel(0,4000);
   await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeGreaterThan(200);
   await expect(more).toBeDisabled();
@@ -28,6 +39,11 @@ for(const height of [720,520])test(`desktop layers remain reachable from the fir
   await page.mouse.wheel(0,-4000);
   await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeLessThanOrEqual(1);
   await expect(first).toBeInViewport({ratio:1});
+  await first.click();
+  await expect(detail).toBeVisible();
+  expect((await detail.boundingBox()).x).toBeLessThan(rail.x+rail.width);
+  await page.keyboard.press('Escape');
+  await expect(detail).toBeHidden();
   await page.reload();await expect(page.locator('.window-reader')).not.toHaveAttribute('inert','');
   await expect.poll(()=>track.evaluate(el=>el.scrollTop)).toBeLessThanOrEqual(1);
   await expect(first).toBeInViewport({ratio:1});

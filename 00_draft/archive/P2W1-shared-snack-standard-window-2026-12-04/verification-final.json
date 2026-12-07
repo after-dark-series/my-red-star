@@ -1,0 +1,72 @@
+{
+  "status": "complete-proposal-unapproved-inactive",
+  "window": "P2W1",
+  "author_scope_reply": "Pokračovat prvním oknem",
+  "standard_aperture": [
+    758,
+    713
+  ],
+  "original_other_window_geometries_exact": true,
+  "other_window_live_RGBA_exact": true,
+  "all_old_frozen_snapshots_RAW_exact": true,
+  "MODEL_calls": 1,
+  "true_direct_input_images": 5,
+  "native_original_components": 8,
+  "MODEL_snapshot_appended": 1,
+  "LOCAL_proof_snapshot_appended": 1,
+  "native_bytes_unchanged": true,
+  "new_card_OFF_both_modes": true,
+  "current_description_ON": true,
+  "stage_guard_pass": true,
+  "stage_frame_pass": true,
+  "source_grid_effective_ppi": 511.64095371669003,
+  "production_print_approved": false,
+  "new_global_canon": false,
+  "other_page_XML_vs_task_start": {
+    "02_pages/page9.xml": true,
+    "02_pages/page8.xml": true,
+    "02_pages/page6.xml": true,
+    "02_pages/page14.xml": true,
+    "02_pages/page15.xml": true,
+    "02_pages/page7.xml": true,
+    "02_pages/page5.xml": true,
+    "02_pages/page17.xml": true,
+    "02_pages/page16.xml": true,
+    "02_pages/page4.xml": true,
+    "02_pages/page12.xml": true,
+    "02_pages/page13.xml": false,
+    "02_pages/page1.xml": true,
+    "02_pages/page3.xml": true,
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": true,
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": true,
+    "02_pages/deferred/second-check/page17.xml": true,
+    "02_pages/deferred/swimming-ban/page8.xml": true,
+    "02_pages/deferred/swimming-invitation/page6.xml": true
+  },
+  "concurrent_changes_preserved": [
+    "02_pages/page13.xml"
+  ],
+  "shared_lineage_validation": {
+    "pass": false,
+    "error": "V rodokmenu chybí obrázek použitý v kapitole: 04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+    "baseline": {
+      "pass": false,
+      "error": "V rodokmenu chybí obrázek použitý v kapitole: 04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png"
+    },
+    "same_preexisting_error": true,
+    "new_records_are_additive_and_hash_bound": true,
+    "new_subgraph_hashes_endpoints_pass": true
+  },
+  "native": "03_composition/foglar/002_003/P2W1-train-shared-snack-D15-A11-P03-S04-whole-native-01.png",
+  "framed_proposal": "03_composition/foglar/002_003/P2W1-shared-snack-whole01-standard-frame-proposal.png",
+  "prompt": "prompts/P2W1-train-shared-snack-D15-A11-P03-S04-whole01.md",
+  "page2_sha256": "f23fa458a5286bf0f7201eed663eb77e9316bc998108cd4bd57d937a846194f3",
+  "actual_render_matches_live_XML_RGBA": true,
+  "checks": {
+    "working_render": "PASS",
+    "P2W1_staged_source_sampling": "PASS at511.64PPI; no600reserve claim",
+    "P2W1_staged_guard": "PASS",
+    "frame_check": "PASS",
+    "whole_page_strict_print": "EXPECTED INCOMPLETE: five active description placeholders; proposal not activated, other four windows not part of this task"
+  }
+}

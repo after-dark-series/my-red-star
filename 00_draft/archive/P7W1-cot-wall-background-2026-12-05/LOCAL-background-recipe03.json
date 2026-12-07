@@ -1,0 +1,119 @@
+{
+  "type": "LOCAL native-grid two-raster XML background assembly, zero extra MODEL calls",
+  "output": "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png",
+  "sha256": "35e9bf7a5f8a8f2ff5746ce385236ac014b7a905caa94e3dc2ffe229ca0d7c43",
+  "size": [
+    1293,
+    1216
+  ],
+  "source_grid_inherited_not_new_optical_detail": true,
+  "new_model_native": {
+    "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-8445cb4e-1cbd-45f4-8e46-b419d9cefd18.png",
+    "project_copy": "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native02.png",
+    "sha256": "e564fcd1dd6409976dd670bf4a6f40974968b6a6fca3637f5094011219a53209",
+    "native_size": [
+      1293,
+      1216
+    ],
+    "mode": "RGB",
+    "native_bytes_unchanged": true
+  },
+  "original_foreground": {
+    "path": "04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png",
+    "sha256": "638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178",
+    "uniform_scale": 1,
+    "position": [
+      0,
+      0
+    ],
+    "protected_polygon": [
+      [
+        0,
+        684
+      ],
+      [
+        35,
+        670
+      ],
+      [
+        80,
+        661
+      ],
+      [
+        125,
+        657
+      ],
+      [
+        165,
+        661
+      ],
+      [
+        205,
+        671
+      ],
+      [
+        241,
+        688
+      ],
+      [
+        275,
+        711
+      ],
+      [
+        315,
+        729
+      ],
+      [
+        400,
+        731
+      ],
+      [
+        600,
+        736
+      ],
+      [
+        800,
+        741
+      ],
+      [
+        1000,
+        748
+      ],
+      [
+        1160,
+        758
+      ],
+      [
+        1208,
+        765
+      ],
+      [
+        1234,
+        777
+      ],
+      [
+        1293,
+        789
+      ],
+      [
+        1293,
+        1216
+      ],
+      [
+        0,
+        1216
+      ]
+    ],
+    "protected_RGB_exact": true
+  },
+  "actual_ordered_views": [
+    "<layer key=\"new-wall-trunk\" id=\"new-wall-trunk\" window=\"P7W1\" image=\"04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native02.png\" x=\"0.0\" y=\"0.0\" scale=\"1.0\" anchor=\"top_left\" kind=\"panel\">\n      <clip x0=\"0\" y0=\"0\" x1=\"1293\" y1=\"1216\" />\n    </layer>\n    ",
+    "<layer key=\"original-cot-pillow-floor\" id=\"original-cot-pillow-floor\" window=\"P7W1\" image=\"04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png\" x=\"0\" y=\"0\" scale=\"1\" anchor=\"top_left\" kind=\"object\">\n      <clipPolygon>\n        <point x=\"0\" y=\"684\" />\n        <point x=\"35\" y=\"670\" />\n        <point x=\"80\" y=\"661\" />\n        <point x=\"125\" y=\"657\" />\n        <point x=\"165\" y=\"661\" />\n        <point x=\"205\" y=\"671\" />\n        <point x=\"241\" y=\"688\" />\n        <point x=\"275\" y=\"711\" />\n        <point x=\"315\" y=\"729\" />\n        <point x=\"400\" y=\"731\" />\n        <point x=\"600\" y=\"736\" />\n        <point x=\"800\" y=\"741\" />\n        <point x=\"1000\" y=\"748\" />\n        <point x=\"1160\" y=\"758\" />\n        <point x=\"1208\" y=\"765\" />\n        <point x=\"1234\" y=\"777\" />\n        <point x=\"1293\" y=\"789\" />\n        <point x=\"1293\" y=\"1216\" />\n        <point x=\"0\" y=\"1216\" />\n      </clipPolygon>\n    </layer>\n  "
+  ],
+  "render_XML": "<?xml version='1.0' encoding='utf-8'?>\n<page id=\"page7\" version=\"2\" width=\"1293\" height=\"1216\" dpi=\"300\" status=\"generated\">\n  <story format=\"markdown\" status=\"generated\">LOCAL two-raster background assembly.</story>\n  <windows status=\"generated\">\n    <window id=\"P7W1\" version=\"1\">\n      <geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"0\" y=\"0\" />\n        <size width=\"1293\" height=\"1216\" />\n        <clip x0=\"0\" y0=\"0\" x1=\"1293\" y1=\"1216\" />\n      </geometry>\n    </window>\n  </windows>\n  <render>\n    <layer key=\"new-wall-trunk\" id=\"new-wall-trunk\" window=\"P7W1\" image=\"04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native02.png\" x=\"0.0\" y=\"0.0\" scale=\"1.0\" anchor=\"top_left\" kind=\"panel\">\n      <clip x0=\"0\" y0=\"0\" x1=\"1293\" y1=\"1216\" />\n    </layer>\n    <layer key=\"original-cot-pillow-floor\" id=\"original-cot-pillow-floor\" window=\"P7W1\" image=\"04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png\" x=\"0\" y=\"0\" scale=\"1\" anchor=\"top_left\" kind=\"object\">\n      <clipPolygon>\n        <point x=\"0\" y=\"684\" />\n        <point x=\"35\" y=\"670\" />\n        <point x=\"80\" y=\"661\" />\n        <point x=\"125\" y=\"657\" />\n        <point x=\"165\" y=\"661\" />\n        <point x=\"205\" y=\"671\" />\n        <point x=\"241\" y=\"688\" />\n        <point x=\"275\" y=\"711\" />\n        <point x=\"315\" y=\"729\" />\n        <point x=\"400\" y=\"731\" />\n        <point x=\"600\" y=\"736\" />\n        <point x=\"800\" y=\"741\" />\n        <point x=\"1000\" y=\"748\" />\n        <point x=\"1160\" y=\"758\" />\n        <point x=\"1208\" y=\"765\" />\n        <point x=\"1234\" y=\"777\" />\n        <point x=\"1293\" y=\"789\" />\n        <point x=\"1293\" y=\"1216\" />\n        <point x=\"0\" y=\"1216\" />\n      </clipPolygon>\n    </layer>\n  </render>\n</page>\n",
+  "original_foreground_mask": "00_draft/archive/P7W1-cot-wall-background-2026-12-05/protected-original-foreground-mask.png",
+  "mask_sha256": "129e6b8bf164beb0842ab6524042684b4b7b5f0c59b27c595d05a1bcf29f33bc",
+  "actual_model_calls": 0,
+  "native_raw_editing": false,
+  "supersedes_unpublished_LOCAL02": true
+}

@@ -1,0 +1,83 @@
+{
+  "operation": "LOCAL-render-existing-XML-art-only",
+  "MODEL_calls": 0,
+  "MODEL_input_uses": 0,
+  "page": "02_pages/page6.xml",
+  "window": "P6W4",
+  "crop": [
+    906,
+    869,
+    1668,
+    1586
+  ],
+  "canvas_dpi": 300,
+  "raster_views": [
+    {
+      "id": "view-1",
+      "image": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "layer_xml": "<layer key=\"P6W4-paper\" id=\"P6W4-paper\" window=\"P6W4\" image=\"04_objects/backgrounds/foglar/paper-warm.png\" x=\"0\" y=\"780\" anchor=\"top_left\" scale=\"0.5\" silhouetteFill=\"#FFFFFF\" kind=\"panel\" label=\"Podklad papíru\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"906\" y0=\"869\" x1=\"1668\" y1=\"1586\" />\n    </layer>\n    "
+    },
+    {
+      "id": "view-2",
+      "image": "04_objects/tent/foglar/P4W2-tent-03.png",
+      "sha256": "6c73bfc14a651749ab10157d7bcab2ed2627ffe37e9d11b0386d5715a345e48f",
+      "layer_xml": "<layer key=\"P6W4-extracted-tent\" id=\"P6W4-extracted-tent\" window=\"P6W4\" image=\"04_objects/tent/foglar/P4W2-tent-03.png\" x=\"907.9255756578948\" y=\"871\" anchor=\"top_left\" scale=\"0.5863486842105263\" kind=\"object\" label=\"Stan s pevným vybavením — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1294\" height=\"1216\" />\n    </layer>\n    "
+    },
+    {
+      "id": "view-3",
+      "image": "04_objects/tent/foglar/P4W2-tent-04.png",
+      "sha256": "6a4a07603033d45889a206b84725eebd3f2df5fe8e3b2c75a28bd58d7d2d8de9",
+      "layer_xml": "<layer key=\"P6W4-extracted-tent-curtain\" id=\"P6W4-extracted-tent-curtain\" window=\"P6W4\" image=\"04_objects/tent/foglar/P4W2-tent-04.png\" x=\"906.75287828947376\" y=\"869.827302631579\" anchor=\"top_left\" scale=\"0.5382680921052632\" kind=\"object\" label=\"Vstupní závěs — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1409\" height=\"1116\" />\n    </layer>\n    "
+    },
+    {
+      "id": "view-4",
+      "image": "04_objects/spike/foglar/P6W4-Spike-short-hair04-seated-low-open-palm-layer-01.png",
+      "sha256": "3b31aa0346d9d598b629b7f62fbd9d02dc19e9e512d8a331147a37ed74571146",
+      "layer_xml": "<layer key=\"P6W4-Spike-short-hair04-seated-open-palm-proposal01\" id=\"P6W4-Spike-short-hair04-seated-open-palm-proposal01\" window=\"P6W4\" image=\"04_objects/spike/foglar/P6W4-Spike-short-hair04-seated-low-open-palm-layer-01.png\" x=\"895.7640911699573\" y=\"1052.6164808346439\" scale=\"0.22321507991660877\" anchor=\"top_left\" kind=\"object\" label=\"P6W4 — schválený Spike, kratší účes04, sedící s nízkou otevřenou dlaní01\" disabled=\"false\" layersDisabled=\"false\" group=\"P6W4 — kratší účes04, rozhovor s Petrou\" notes=\"Exact last-shown native01 and full registration approved. 00_draft/storyplot/P6W4-Spike-open-palm-approved-2026-12-04-24/approval24.json\"><clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1024\" height=\"1536\" /></layer>"
+    },
+    {
+      "id": "view-5",
+      "image": "04_objects/zidle/foglar/P4W2-zidle-02.png",
+      "sha256": "1c54cfa7f0ed6dc3c88dc9551b92b7f06a9fd7799d6597f8ec3d57859b3d6749",
+      "layer_xml": "<layer key=\"P6W4-extracted-zidle\" id=\"P6W4-extracted-zidle\" window=\"P6W4\" image=\"04_objects/zidle/foglar/P4W2-zidle-02.png\" x=\"907.9255756578948\" y=\"871\" anchor=\"top_left\" scale=\"0.5863486842105263\" kind=\"object\" label=\"Židle — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1294\" height=\"1216\" />\n    </layer>\n    \n    \n    \n    "
+    },
+    {
+      "id": "view-6",
+      "image": "04_objects/daniel/foglar/P4W4-daniel-nurse14-08.png",
+      "sha256": "586e1ea4ce0a26f6eea00184b61d26bc6dc8c3539507a7957e17514ed3324a1f",
+      "layer_xml": "<layer key=\"P6W4-nurse14-review\" id=\"P6W4-nurse14-review\" window=\"P6W4\" image=\"04_objects/daniel/foglar/P4W4-daniel-nurse14-08.png\" x=\"1001.8346016665821\" y=\"879.2749005093506\" anchor=\"top_left\" scale=\"0.5204250128064742\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice14 — schválená\" group=\"Schválená zdravotnice14 — P4W4\" notes=\"Autor dne2026-11-25 výslovně schválil a použil zobrazený návrh: „Pouzi ji na stránce 4“. Přesné PNG/alpha/transform/clip z náhledu51 beze změny. Celý původní objekt a frozen snapshoty zachovány; bez tiskového schválení.\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1254\" height=\"1254\" />\n      <clipPolygon>\n        <point x=\"1486.1957874137327\" y=\"879.2749005093506\" />\n        <point x=\"1486.1957874137327\" y=\"1044.9774114228494\" />\n        <point x=\"1481.0972486163942\" y=\"1060.910345164532\" />\n        <point x=\"1479.8226139170597\" y=\"1083.2164524028876\" />\n        <point x=\"1483.6465180150635\" y=\"1102.3359728929067\" />\n        <point x=\"1500.2167691064133\" y=\"1111.8957331379163\" />\n        <point x=\"1505.3153079037518\" y=\"1144.3989179709488\" />\n        <point x=\"1482.3718833157288\" y=\"1153.321360866291\" />\n        <point x=\"1481.0972486163942\" y=\"1325.397045276463\" />\n        <point x=\"1486.1957874137327\" y=\"1355.9882780604935\" />\n        <point x=\"1472.174805721052\" y=\"1373.1958465015107\" />\n        <point x=\"1472.174805721052\" y=\"1398.0512231385355\" />\n        <point x=\"1484.2838353647307\" y=\"1405.6990313345432\" />\n        <point x=\"1654.4475677259006\" y=\"1420.9946477265585\" />\n        <point x=\"1654.4475677259006\" y=\"879.2749005093506\" />\n      </clipPolygon>\n    </layer>\n    "
+    },
+    {
+      "id": "view-7",
+      "image": "04_objects/daniel/foglar/P6W4-Daniel07B-current15-coherent-upper-Python02.png",
+      "sha256": "ecb8153182bc96d4f034b191dc11ce52eb24abb99fe7a720fb1bdde90949d9db",
+      "layer_xml": "<layer key=\"P6W4-Daniel07B-current15-coherent-upper-proposal02\" id=\"P6W4-Daniel07B-current15-coherent-upper-proposal02\" window=\"P6W4\" image=\"04_objects/daniel/foglar/P6W4-Daniel07B-current15-coherent-upper-Python02.png\" x=\"1001.8346016665821\" y=\"879.2749005093506\" anchor=\"top_left\" scale=\"0.6373173496673034\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"P6W4 — Daniel15, nová hlava/krk/ramena02\" group=\"P6W4 — původní tělo, nový koherentní vršek15\" notes=\"UNAPPROVED/OFF LOCAL original07B body+generated coherentCURRENT15 head-neck-shoulders. Author explicitly selected partial/local workflow after failedfullpair/noimage. Wholeoriginalbody/limbs/ownhands/contacts/nurse/basin outsideuppermask andALLy270+RGBA exact. OriginalN14visibleview/carecontacts/otheractors/env/lettering remain. Sameoriginalwholetransform/clip/nativeSize/protectedpolygon. No global15 BODYpromotion/newwholeMODELclaim. Enablethis/disableONLYoldpartner, originalN14view staysACTIVE.\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1024\" height=\"1024\" />\n      <clipPolygon>\n        <point x=\"1001.8346016665821\" y=\"879.2749005093506\" />\n        <point x=\"1486.1957874137327\" y=\"879.2749005093506\" />\n        <point x=\"1486.1957874137327\" y=\"1044.9774114228494\" />\n        <point x=\"1481.0972486163942\" y=\"1060.910345164532\" />\n        <point x=\"1479.8226139170597\" y=\"1083.2164524028876\" />\n        <point x=\"1483.6465180150635\" y=\"1102.3359728929067\" />\n        <point x=\"1500.2167691064133\" y=\"1111.8957331379163\" />\n        <point x=\"1505.3153079037518\" y=\"1144.3989179709488\" />\n        <point x=\"1482.3718833157288\" y=\"1153.321360866291\" />\n        <point x=\"1481.0972486163942\" y=\"1325.397045276463\" />\n        <point x=\"1486.1957874137327\" y=\"1355.9882780604935\" />\n        <point x=\"1472.174805721052\" y=\"1373.1958465015107\" />\n        <point x=\"1472.174805721052\" y=\"1398.0512231385355\" />\n        <point x=\"1484.2838353647307\" y=\"1405.6990313345432\" />\n        <point x=\"1654.4475677259006\" y=\"1420.9946477265585\" />\n        <point x=\"1654.4475677259006\" y=\"1531.8878665686693\" />\n        <point x=\"1001.8346016665821\" y=\"1531.8878665686693\" />\n      </clipPolygon>\n    </layer>\n    \n    "
+    },
+    {
+      "id": "view-8",
+      "image": "04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png",
+      "sha256": "a095ac51dc391b6312402652cc51e8964d4c83b17c11c6e2be778e3a09f380cb",
+      "layer_xml": "<layer key=\"P6W4-extracted-pripravny-stolek\" id=\"P6W4-extracted-pripravny-stolek\" window=\"P6W4\" image=\"04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png\" x=\"900.30304276315792\" y=\"947.811677631579\" anchor=\"top_left\" scale=\"0.5757944078947368\" kind=\"object\" label=\"Přípravný stolek — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1409\" height=\"1116\" />\n    </layer>\n    "
+    },
+    {
+      "id": "view-9",
+      "image": "04_objects/petra/foglar/P4W2-petra.png",
+      "sha256": "c75ec1c1ab4c55380feb5fb52601171f92d6b54ae992228a95b099f0903a6da9",
+      "layer_xml": "<layer key=\"P6W4-extracted-petra\" id=\"P6W4-extracted-petra\" window=\"P6W4\" image=\"04_objects/petra/foglar/P4W2-petra.png\" x=\"956.5925164473684\" y=\"975.3700657894738\" anchor=\"top_left\" scale=\"0.5030871710526316\" kind=\"object\" label=\"Petra s dezinfekcí — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1409\" height=\"1116\" />\n    </layer>\n    "
+    },
+    {
+      "id": "view-10",
+      "image": "04_objects/plachta/foglar/P4W2-plachta-02.png",
+      "sha256": "c9aa4919a791dbab68b48438ba73d0b7071b6564c1e491b3dd1215bda55fb6c4",
+      "layer_xml": "<layer key=\"P6W4-extracted-plachta\" id=\"P6W4-extracted-plachta\" window=\"P6W4\" image=\"04_objects/plachta/foglar/P4W2-plachta-02.png\" x=\"907.9255756578948\" y=\"871\" anchor=\"top_left\" scale=\"0.5863486842105263\" kind=\"object\" label=\"Přední plachta — samostatně\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n      <nativeSize width=\"1294\" height=\"1216\" />\n    </layer>\n    "
+    }
+  ],
+  "excluded": "all lettering, frame and page-global multiply tint; no native raster edits or resampling",
+  "output": "03_composition/foglar/006_007/P6W4-no-swim-invitation-ART-LOCAL04.png",
+  "sha256": "36e9ee888bb95acf7cb3b5d7915535f896d6e2d41aaa8c181daa8dc718f16549",
+  "output_px": [
+    762,
+    717
+  ]
+}

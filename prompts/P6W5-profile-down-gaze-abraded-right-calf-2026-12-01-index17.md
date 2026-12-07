@@ -3,7 +3,7 @@
 Autor souhlasí s celkovým uspořádáním17 a požaduje dvě změny: Daniel sleduje ošetřované stehno a má odřené lýtko. Nový18 sklápí jeho vlastní hlavu/bradu a pohled dolů k látce na vlastním zvednutém pravém vnějším stehnu. Na viditelné zvednuté pravé lýtko mezi kolenem a kotníkem přidává dvě čitelné suché černé oděrky stejného rukopisu jako na pravém stehně/paži. Zdravá levá stojná noha ve vodě zůstává čistá.
 
 - [Celý návrh18 s původním prostředím a letteringem](../exports/P6W5-profile-gaze-right-calf-2026-12-01-17/P6W5-profile-down-gaze-abraded-right-calf18-proposal.png)
-- [Původní nativní PNG18 — celá společně vytvořená trojice a vlastní rekvizity](../03_composition/foglar/006_007/P6W5-whole-trio-left-profile-down-gaze-abraded-right-calf-18.png)
+- Původní nativní PNG18 — celá společně vytvořená trojice a vlastní rekvizity
 - [Skutečný prompt18](P6W5-whole-trio-left-profile-Daniel-down-gaze-abraded-right-calf-18.md)
 - [Pět skutečných přímých vstupů18, role a SHA-256](../00_draft/storyplot/P6W5-profile-gaze-right-calf-2026-12-01-17/request18.json)
 - [Nativní zdroj18 a SHA-256](../00_draft/storyplot/P6W5-profile-gaze-right-calf-2026-12-01-17/native18.json)

@@ -1,0 +1,50 @@
+{
+  "mask": "00_draft/archive/P20W1-complete-barn-wall-2026-12-06/missing-upper-background-mask-final.png",
+  "mask_sha256": "cae8547700e240cacf00a5209b10c4350b702f2fa9c6d790744a652dbf61e004",
+  "method": "4connected original pure-white background flood from TOP/LEFT/RIGHT borders inside native y0..369. Original ink/AA (every value<255), enclosed head/face whites and all y>=370 protected. No resampling/feather.",
+  "mask_pixels": 446348,
+  "changed_pixels": 64974,
+  "changed_bbox": [
+    12,
+    0,
+    1536,
+    370
+  ],
+  "every_changed_parent_pixel_was_white255": true,
+  "all_original_ink_AA_global_exact": true,
+  "all_y370_and_below_exact": true,
+  "head_face_core_ROIs_exact": {
+    "Adela-hair": [
+      385,
+      280,
+      485,
+      330
+    ],
+    "Daniel-hair": [
+      1000,
+      100,
+      1180,
+      195
+    ],
+    "Daniel-face": [
+      1035,
+      260,
+      1090,
+      300
+    ],
+    "Daniel-neck": [
+      1160,
+      300,
+      1180,
+      340
+    ]
+  },
+  "native_size": [
+    1536,
+    1024
+  ],
+  "patch": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+  "patch_sha256": "ed50b26b6931aecfa87976659e3353298ac7135c28c0ad7ac06a44c3f4ffbc69",
+  "final": "03_composition/foglar/018_019/P20W1-complete-barn-wall-protected-foreground-LOCAL04b.png",
+  "final_sha256": "fa0cda5e4f76149a84614873efa08af56847d7fd93f2e87a4e72ce37e1bdd880"
+}

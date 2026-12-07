@@ -15,9 +15,14 @@ styles:
       description: Jeden celý použitý bílý ručník volně shrnutý na matraci vedle Daniela, bez rukou nebo kusů nábytku.
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: P7W1-independent-rucnik
         role: disabled-render-history
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       alpha_bounds:
       - 33
       - 96
@@ -56,8 +61,7 @@ styles:
           - 1649
           - 842
           - 2411
-        sampling: Native returned PNG bytes and alpha unchanged; placement only in page XML. Minor regenerated contours
-          differ.
+        sampling: Native returned PNG bytes and alpha unchanged; placement only in page XML. Minor regenerated contours differ.
         record: 00_draft/storyplot/P4W5-independent-layers-10/creation.json
       review:
         status: superseded-loose-towel-history
@@ -67,8 +71,8 @@ styles:
         print_approved: false
       working_use:
         date: '2026-11-22'
-        scope: Explicit requested P4W5 independent figures and dish/tweezers/towel revision. No style conversion,
-          future replacements or print approval.
+        scope: Explicit requested P4W5 independent figures and dish/tweezers/towel revision. No style conversion, future replacements
+          or print approval.
         page: 02_pages/page4.xml
         window: P4W5
         mode: layers

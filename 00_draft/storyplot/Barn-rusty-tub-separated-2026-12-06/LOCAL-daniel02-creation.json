@@ -1,0 +1,64 @@
+{
+  "operation": "LOCAL-color-only-white-base",
+  "source": "04_objects/daniel/foglar/Barn-rusty-tub-Daniel-bucket-stream-separated-native01.png",
+  "source_sha256": "a79a11b9178722938c08630180b6b865d1050d25e1e0bbbfcad9be4a97b7d1ef",
+  "output": "04_objects/daniel/foglar/Barn-rusty-tub-Daniel-bucket-stream-separated-white-PythonLOCAL02.png",
+  "output_sha256": "daf328907666e00df684d23d5b6f387c7515771528a83911d7747273671150af",
+  "profile": "docs/ink-white-base-profile.json",
+  "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "helper_recipe": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/white-base-daniel-LOCAL02-recipe.json",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "grid_alpha_exact": true,
+  "neutral_RGB_verified": true,
+  "dark_ink_support_le96_exact": true,
+  "alpha_threshold_bounds_for_QA": {
+    "0": [
+      78,
+      0,
+      1508,
+      986
+    ],
+    "8": [
+      80,
+      6,
+      526,
+      983
+    ],
+    "32": [
+      80,
+      6,
+      526,
+      982
+    ],
+    "128": [
+      80,
+      7,
+      525,
+      982
+    ]
+  },
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_geometry_body_or_alpha_edits": true,
+  "raster_sampling_record": {
+    "path": "04_objects/daniel/foglar/Barn-rusty-tub-Daniel-bucket-stream-separated-white-PythonLOCAL02.png",
+    "output_px": [
+      1536,
+      1024
+    ],
+    "returned_px": [
+      1536,
+      1024
+    ],
+    "operation": "fit",
+    "samples_per_output_pixel": [
+      1.0,
+      1.0
+    ],
+    "evidence": "decoded-api-response-and-pipeline-transform"
+  }
+}

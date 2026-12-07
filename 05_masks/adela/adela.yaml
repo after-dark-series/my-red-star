@@ -1,0 +1,191 @@
+version: 1
+subject: adela
+styles:
+  foglar:
+    P18W1-Adela-confirmed-thigh-torso-arc-target-native06:
+      image: 05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-target-native06.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 4a7a1ee87bde2c601dc117b459c7e5490837e7275b3a7170d6ab02089652ea01
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-right-thigh-line-erased-PythonLOCAL05.png
+      source_sha256: 404c2f4d64f255c491bae4aef560ee9ae1d2ec5e9f747e01d7a48fe664852781
+      role: author-confirmed-thigh-torso-internal-arc03-target
+      recipe_record: 00_draft/archive/P18W1-confirmed-thigh-torso-arc-cleaning-2026-12-05/mask-spec06.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-confirmed-thigh-torso-arc-protected-native06:
+      image: 05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-protected-native06.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 4af6a65da66bb5b0f709c4ee725843d02dcbf0360a7f35319997fe90204fa594
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-right-thigh-line-erased-PythonLOCAL05.png
+      source_sha256: 404c2f4d64f255c491bae4aef560ee9ae1d2ec5e9f747e01d7a48fe664852781
+      role: outer-silhouettes-shared-junction-hatch-tips-lower-contour-protection
+      recipe_record: 00_draft/archive/P18W1-confirmed-thigh-torso-arc-cleaning-2026-12-05/mask-spec06.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-confirmed-thigh-torso-arc-effective-native06:
+      image: 05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-effective-native06.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 863110205364ad9a6e69b8463b93dbe1171a78c8b943ab67214893ce54026d7d
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-right-thigh-line-erased-PythonLOCAL05.png
+      source_sha256: 404c2f4d64f255c491bae4aef560ee9ae1d2ec5e9f747e01d7a48fe664852781
+      role: actual-effective-erase-mask
+      recipe_record: 00_draft/archive/P18W1-confirmed-thigh-torso-arc-cleaning-2026-12-05/mask-spec06.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-right-thigh-line-target-native05:
+      image: 05_masks/adela/foglar/P18W1-Adela-right-thigh-line-target-native05.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 496f83558720185e041b2a48e2c97451e8f8e613a32ecbfa5c5450adf39c8adc
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-arm-preserved-PythonLOCAL04.png
+      source_sha256: 6dc5d382f1a9d655adb262c524d2eb8a18fbbd488f0330198e25db30707f9c16
+      role: thin-gray-thigh-line-target
+      recipe_record: 00_draft/archive/P18W1-right-thigh-line-cleaning-2026-12-05/mask-spec05.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-right-thigh-line-protected-native05:
+      image: 05_masks/adela/foglar/P18W1-Adela-right-thigh-line-protected-native05.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: e3df57f936fc9858091637e45f70477a4ae9c2e2f1b728ed024173ea0e8bb906
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-arm-preserved-PythonLOCAL04.png
+      source_sha256: 6dc5d382f1a9d655adb262c524d2eb8a18fbbd488f0330198e25db30707f9c16
+      role: heavy-body-contour-AA-hatching-and-merge-continuation-protection
+      recipe_record: 00_draft/archive/P18W1-right-thigh-line-cleaning-2026-12-05/mask-spec05.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-right-thigh-line-effective-native05:
+      image: 05_masks/adela/foglar/P18W1-Adela-right-thigh-line-effective-native05.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 60635757cfd91cafa971acf3dca63caa3f097274e41a8eb652f5129057f346b3
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-arm-preserved-PythonLOCAL04.png
+      source_sha256: 6dc5d382f1a9d655adb262c524d2eb8a18fbbd488f0330198e25db30707f9c16
+      role: actual-effective-erase-mask
+      recipe_record: 00_draft/archive/P18W1-right-thigh-line-cleaning-2026-12-05/mask-spec05.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-briefs-target-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-target-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 66085c80786b9427893acfb29f1fcbcc67473e11070106dbc147db3aba054fb4
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: visible-garment-contour-target
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-briefs-protected-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-protected-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 1611665e6d51a56575430d7c848a424d0e6b48549fef667f15a307225cf965c9
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: body-arm-thigh-hatching-protection
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-briefs-effective-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-effective-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: b5cc8e93e5d518abfb51c47d3de6f14fa9ca9cc1f74dc0c52b094b08fe75fcee
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: effective-erase-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-arm-contour-restore-native04:
+      image: 05_masks/adela/foglar/P18W1-Adela-arm-contour-restore-native04.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 5e23c8f0908025442b5d3a474da317971d78ec59ce45e6531009127713e738a6
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png
+      source_sha256: 636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b
+      role: original-arm-only-restoration-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/repair-spec04.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-arm-contour-effective-native04:
+      image: 05_masks/adela/foglar/P18W1-Adela-arm-contour-effective-native04.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 5e23c8f0908025442b5d3a474da317971d78ec59ce45e6531009127713e738a6
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png
+      source_sha256: 636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b
+      role: effective-restoration-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/repair-spec04.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay

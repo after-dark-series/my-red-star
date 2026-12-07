@@ -1,0 +1,43 @@
+{
+  "source": "03_composition/foglar/004_005/P4W1-tent-ink-copy-full-scene-proposal01.png",
+  "sha256": "c6716d6e6499ae8d836161c3ce616baa1aa72b464401f9cc4cd3df3e6f95a764",
+  "actual_input_images": [
+    {
+      "path": "03_composition/foglar/004_005/P4W1-tent-ink-copy-full-scene-proposal01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P4W1-tent-ink-copy-full-scene-proposal01.png",
+      "sha256": "c6716d6e6499ae8d836161c3ce616baa1aa72b464401f9cc4cd3df3e6f95a764",
+      "role": "Author-approved foreground reference and exact background-extraction edit target; not a new direct canonical-avatar generation"
+    }
+  ],
+  "prompt": "prompts/P4W1-approved-trio-background-extraction01.md",
+  "mode": "builtin image_gen edit, transparent background requested",
+  "author_request": "Ok, tohle bych tam chtel ale nejspise bez pozadi: to by jsme dokonce mozna meli klonovat abychom zachovali jeho konzistenci",
+  "existing_background_sources": [
+    "04_objects/tent/foglar/P2W1-tent-02.png",
+    "04_objects/zidle/foglar/P2W1-zidle-03.png",
+    "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+    "04_objects/plachta/foglar/P2W1-plachta-02.png"
+  ],
+  "page_before_sha256": "f6667725f997595b0b015ea97ebe489bdc6963c36432d0a63632bf7a575d05f3",
+  "status": "active-author-requested-derived-extraction",
+  "native_path": "04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+  "native_sha256": "3a7aad58035ef34cc5864a59a154c28fd11759a3fb27d94796ce30287f9802a0",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-b2a9273b-35f4-4b4b-b687-b38291a86886.png",
+  "actual_builtin_calls": 1,
+  "actual_image_inputs": 1,
+  "native_file_edited": false,
+  "native_size": [
+    1254,
+    1254
+  ],
+  "native_mode": "RGBA",
+  "native_alpha_extrema": [
+    0,
+    255
+  ],
+  "usage_recorded": true,
+  "selected_context": "03_composition/foglar/004_005/P4W1-tent-ink-copy-trio-existing-tent-LOCAL01.png",
+  "verification_record": "00_draft/archive/P4W1-transparent-trio-existing-tent-2026-12-04/verification.json",
+  "background_reused": true,
+  "background_generated_again": false
+}

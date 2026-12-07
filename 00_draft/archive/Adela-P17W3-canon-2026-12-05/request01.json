@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "author_instruction": "vytvor kanon z tehle podoby Adely: http://my-red-star.localhost/mac/page/17/window/3",
+  "source_url": "http://my-red-star.localhost/mac/page/17/window/3",
+  "source_live_layer": "P16W3-approved-raised-arm-underarm117",
+  "source_image": "03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png",
+  "source_sha256": "d901fe3fe7167e031f211f7e4c8f72c4e077b51b454fdb2a35ef4e81d69ff529",
+  "prompt": "prompts/Adela-P17W3-selected-appearance-standalone-canon-proposal12.md",
+  "prompt_sha256": "90fa4a1060057905a414a70c83857493aee41f89522c6e9d92bfa42238d7d292",
+  "actual_input_count": 4,
+  "inputs": [
+    {
+      "path": "00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela-P17W3-selected-appearance-native-crop01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela-P17W3-selected-appearance-native-crop01.png",
+      "sha256": "27cc0643313504fa228311ccfacdbcfc6930faf00ecc564104a0e54a557f750e",
+      "native_size": [
+        660,
+        962
+      ],
+      "mode": "RGB",
+      "role": "AUTHOR SELECTED Adela in CURRENT live P17W3; sole new appearance/face/head/hair/hat/torso/wardrobe authority. Surrounding hops/basket not output subjects.",
+      "native_1_to_1_crop": {
+        "source": "03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png",
+        "source_sha256": "d901fe3fe7167e031f211f7e4c8f72c4e077b51b454fdb2a35ef4e81d69ff529",
+        "box": [
+          815,
+          0,
+          1475,
+          962
+        ],
+        "resampling": false
+      }
+    },
+    {
+      "path": "00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela-P17W3-SAME-selected-head-native-crop01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela-P17W3-SAME-selected-head-native-crop01.png",
+      "sha256": "4210b2d0edb33e99997138a5659a3a78e741c57ae8e222f24472e7945d5d9dea",
+      "native_size": [
+        333,
+        340
+      ],
+      "mode": "RGB",
+      "role": "SAME exact selected Adela face/head/hair/strawhat detail, not another identity.",
+      "native_1_to_1_crop": {
+        "source": "03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png",
+        "source_sha256": "d901fe3fe7167e031f211f7e4c8f72c4e077b51b454fdb2a35ef4e81d69ff529",
+        "box": [
+          1105,
+          40,
+          1438,
+          380
+        ],
+        "resampling": false
+      }
+    },
+    {
+      "path": "00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela11-LOWER-LEGS-ONLY-native-crop01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Adela-P17W3-canon-2026-12-05/inputs/Adela11-LOWER-LEGS-ONLY-native-crop01.png",
+      "sha256": "47328a15a424f105839958990facf16604858391193acf7f7ffc377bd6d27a33",
+      "native_size": [
+        1024,
+        646
+      ],
+      "mode": "RGBA",
+      "role": "Historical approved original11 LOWER LEGS/feet/left anklet ONLY, for unseen lower-leg lengths/fullness; no face, upper-body or wardrobe authority.",
+      "native_1_to_1_crop": {
+        "source": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+        "source_sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+        "box": [
+          0,
+          890,
+          1024,
+          1536
+        ],
+        "resampling": false
+      }
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "Actual NONCHARACTER pen technique only."
+    }
+  ],
+  "status": "prepared-not-yet-generated",
+  "selected_scene_as_input_explicit_author_exception": true,
+  "new_output_pixel_approval_not_inferred": true
+}

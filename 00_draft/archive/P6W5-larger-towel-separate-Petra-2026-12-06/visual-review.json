@@ -1,0 +1,72 @@
+{
+  "native_assets": [
+    {
+      "subject": "Daniel",
+      "native": "04_objects/daniel/foglar/P6W5-Daniel-basin-covered-extraction-native01.png",
+      "native_sha256": "53083a76ec7779c868005bdcf27024bbbc1c26569f129830d5e65a7272636f9e",
+      "working": "04_objects/daniel/foglar/P6W5-Daniel-basin-covered-extraction-native01-white-LOCAL01.png",
+      "working_sha256": "fc824662a97cfb1e57983f64e0c417a233e0b9ee57cf6286283fbafa4b8ee8ff",
+      "creation": "00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/Daniel-creation01.json",
+      "white_record": "00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/Daniel-white-base01.json"
+    },
+    {
+      "subject": "Petra",
+      "native": "04_objects/petra/foglar/P6W5-Petra03-larger-towel-independent-native01.png",
+      "native_sha256": "4c58328f538647110bb4dbdf13c9ad1a4290b6ff6052c27662dcb9dfc7ef78cb",
+      "working": "04_objects/petra/foglar/P6W5-Petra03-larger-towel-independent-native01-white-LOCAL01.png",
+      "working_sha256": "87d1273e706e8d59fb6218b53da225e2feffedf0f8da6e2fa621c80a9b538f5f",
+      "creation": "00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/Petra-creation01.json",
+      "white_record": "00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/Petra-white-base01.json"
+    }
+  ],
+  "user_request": "Zkus vetsi rucnik - Petra by mela byt v samostatne vrstve",
+  "actual_MODEL_calls": 2,
+  "actual_direct_image_uses": 5,
+  "Petra_generation": "Fresh direct P03 whole+same own head+NONCHAR room+pen; no previous person scene input",
+  "Daniel_generation": "Source-only derived extraction, not pixel identical; reconstructed LEFT forearm/holding hand exists in native, retained small cloth as modest underlay",
+  "actual_layering": "Original white room, independent derived Daniel/basin base, fresh independent Petra+towel, original white nurse, unchanged balloon and editable TTF",
+  "both_complete_native_characters_retained": true,
+  "whole_pose_and_proportions_visual_review": "Petra full standing adult silhouette, own current P03 hair/wardrobe, two own holding hands/two shoes. D original face/feet/basin registered approximately to same source canvas, extraction changed forearm so not exact-source claimed. Hidden limb/body parts remain unassessed.",
+  "approximate_towel_boxes_native": {
+    "old_small": [
+      282,
+      690,
+      555,
+      852
+    ],
+    "new_large": [
+      116,
+      560,
+      597,
+      1240
+    ]
+  },
+  "towel_box_measurements_are": "visual approximate pixels, not calibrated centimetres",
+  "overlay_checks": {
+    "old_small_towel_core": {
+      "native_box": [
+        290,
+        710,
+        525,
+        825
+      ],
+      "sampled_D_opaque_pixels": 27025,
+      "minimum_overlay_alpha": 253,
+      "covered_fraction_alpha250": 1.0
+    },
+    "reconstructed_D_left_hand": {
+      "native_box": [
+        280,
+        650,
+        350,
+        706
+      ],
+      "sampled_D_opaque_pixels": 3920,
+      "minimum_overlay_alpha": 253,
+      "covered_fraction_alpha250": 1.0
+    }
+  },
+  "working_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

@@ -1,0 +1,19 @@
+{
+  "operation": "LOCAL-color-only-white-base-background-working",
+  "source": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-background-edit-native01.png",
+  "source_sha256": "62d0661ff126e325c6d66aa6091ad9eb74d807bd19d0108aba7f16cd9947a6ca",
+  "output": "03_composition/foglar/018_019/Barn-tub-interior-background-working-white-LOCAL02.png",
+  "output_sha256": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "profile": "docs/ink-white-base-profile.json",
+  "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "helper_recipe": "00_draft/archive/Barn-tub-background-only-2026-12-06/white-background02-recipe.json",
+  "same_native_grid_mode_implicit_alpha_dark_ink_support": true,
+  "actual_model_calls": 0,
+  "actual_LOCAL_color_operations": 1,
+  "scope": "New MODEL01 is neutralized once. This is only the BACKGROUND source; its generatively redrawn people/tub are superseded in final03 by exact old white05 source views. Original white05 is REUSED unchanged and not re-whitened."
+}

@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P6W6-Daniel15-thigh-seam-cleaned-PythonLOCAL04.png",
+  "source_sha256": "5a713f64064f860db5f6089dedff56c01dee1e7ddf5aa2edac323c66a5fb29cb",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-remove-confirmed-thigh-arc-2026-12-05/target-confirmed-arc05.png",
+  "mask_input_sha256": "ed31fcfed6699376db92b9e69bfd2e7eb1f8c475d59559b3e130c3412875d684",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-remove-confirmed-thigh-arc-2026-12-05/protected-silhouette-hatching05.png",
+      "sha256": "f447855c3de488a46985170103cc60ed78746341424a0e66c81dff0f7d91b317"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    540,
+    868,
+    678,
+    1034
+  ],
+  "changed_pixels": 3237,
+  "output": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P6W6-Daniel15-long-thigh-arc-erased-PythonLOCAL05.png",
+  "output_sha256": "a43c1fab9540f5f08de4f4d4638fe9fc556e3fd812dd23784c5528ed0e5ec90d",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-remove-confirmed-thigh-arc-2026-12-05/effective-confirmed-arc05.png",
+  "effective_mask_sha256": "c409ea715c83725514a8ebb2756e4b2b3ac6bc8af38d99f066f38589a8165c84",
+  "effective_mask_bbox": [
+    540,
+    860,
+    678,
+    1034
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png",
+  "source_sha256": "dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4",
+  "native_size": [
+    1870,
+    841
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    253,
+    249,
+    243
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-briefs-target-native03.png",
+  "mask_input_sha256": "66085c80786b9427893acfb29f1fcbcc67473e11070106dbc147db3aba054fb4",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-briefs-protected-native03.png",
+      "sha256": "1611665e6d51a56575430d7c848a424d0e6b48549fef667f15a307225cf965c9"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    899,
+    328,
+    1030,
+    440
+  ],
+  "changed_pixels": 3815,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png",
+  "output_sha256": "636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/05_masks/adela/foglar/P18W1-Adela-briefs-effective-native03.png",
+  "effective_mask_sha256": "b5cc8e93e5d518abfb51c47d3de6f14fa9ca9cc1f74dc0c52b094b08fe75fcee",
+  "effective_mask_bbox": [
+    899,
+    328,
+    1030,
+    440
+  ]
+}

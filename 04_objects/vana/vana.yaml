@@ -1,0 +1,90 @@
+version: 2
+name: Vana
+kind: object
+path_base: repository
+styles:
+  foglar:
+    Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02:
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 254
+      canonical: false
+      candidate: true
+      referenced_in: []
+      review:
+        author_requested_extraction: true
+        exact_new_pixels_author_approved: false
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+      image: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
+      name: Prázdná zrezlá vana s vodou — bílá samostatná vrstva
+      sha256: 4c4cbf525267de9575071f29f694ec616e9fa159e247d7cbe98de10830770c12
+      status: standalone-independent-working-layer-unplaced
+      provenance:
+        type: LOCAL-cleaning-white-base-color-only
+        parent: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png
+        parent_sha256: f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab
+        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_MODEL_calls: 0
+        actual_MODEL_input_uses: 0
+        native_grid_alpha_dark_ink_support_exact: true
+      reuse:
+        imagegen_on_render: false
+        native_registration:
+        - 0
+        - 0
+        - 1
+        - 0
+    Barn-rusty-tub-empty-water-separated-native01:
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 254
+      canonical: false
+      candidate: true
+      referenced_in: []
+      review:
+        author_requested_extraction: true
+        exact_new_pixels_author_approved: false
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+      image: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png
+      name: Prázdná zrezlá vana s vodou — původní generovaná extrakce
+      sha256: f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab
+      status: standalone-extraction-native-parent-unplaced
+      working_derivative: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
+      provenance:
+        type: builtin-source-edit-extraction
+        shared_actual_call_id: Barn-rusty-tub-decomp-vana01-20261206
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 1
+        actual_input:
+          path: 03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png
+          sha256: cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6
+          native_size:
+          - 1536
+          - 1024
+          mode: RGB
+          role: SOLE exact selected whole source to extract from; not an avatar/pose revision
+        actual_prompt: prompts/Barn-rusty-tub-LOCAL05-EXTRACT-vana01.md
+        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/creation-vana01.json
+        native_byteexact_copy: true
+        derived_redraw_not_pixel_identical_cutout: true
+        fresh_avatar_inputs: false
+      local_uses:
+      - operation: color-only-white-base
+        output: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
+        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json
+        actual_MODEL_calls: 0

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "operation": "explicit-selected-source-local-CLOTHING-stroke-edit-not-character-redraw",
+  "author_instruction": "Použij tuhle verzi přímo do Komixu do chmelové části a pak odmaz horni okraj kalhotek",
+  "actual_prompt": "prompts/P16W5-C09-upper-waistband-two-strokes-object-edit01.md",
+  "prompt_sha256": "8b2a91565ae799cb9c9799514060da7fa6cd49a152a19f46e285892a8884efec",
+  "actual_input_count": 1,
+  "actual_inputs": [
+    {
+      "path": "00_draft/archive/P16W5-Adela-rest-C09-waist-edge-2026-12-05/inputs/C09-upper-briefs-edge-native-detail.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P16W5-Adela-rest-C09-waist-edge-2026-12-05/inputs/C09-upper-briefs-edge-native-detail.png",
+      "sha256": "530d3292444f668eeb0cfc1a794e239a9181f0feba656fdb1a90aa3108d3d746",
+      "native_size": [
+        300,
+        370
+      ],
+      "mode": "RGBA",
+      "role": "EXACT native detail EDIT TARGET of already author-selected C09 upper briefs edge; same-source clothing/skin only, not a new identity authority.",
+      "native_crop": {
+        "source": "04_objects/adela/foglar/Adela-chmel-canon12-angle-C-neutral-wrist-resting-hand-native09.png",
+        "box": [
+          800,
+          390,
+          1100,
+          760
+        ],
+        "resampling": false
+      }
+    }
+  ],
+  "source_edit_scope_authorized": true,
+  "new_model_result_to_be_USED_ONLY_as_bounded_XML_view_patch": true,
+  "full_original_C09_native_retained_unchanged": true
+}

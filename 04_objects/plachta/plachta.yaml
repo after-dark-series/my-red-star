@@ -4,6 +4,68 @@ kind: prop
 path_base: repository
 styles:
   foglar:
+    P7W6-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-moved-from-P8-white-LOCAL01.png
+      sha256: 57a58746388288c71b9ec415faea757b16b83ce43786ee7d34f70b99b9dd1ca8
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W6-LOCAL-assembly01.json
+        record_sha256: fc6463483ad64e26affaef65a2560773db064359cfe014b3b02b313efc5ba3c7
+        actual_raster_views: 14
+        TTF_operations: 4
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P4W6-plachta-03-white-base-LOCAL01:
+      image: 04_objects/plachta/foglar/P4W6-plachta-03-white-base-LOCAL01.png
+      sha256: 7c6d50de3a6eb833b66f89c4c2a990ae5104bb8fc017c22e932f381ecd248263
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: active-LOCAL-neutral-white-working
+      canonical: false
+      current_identity_authority: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W2-extracted-plachta
+        role: active-neutral-white-native-view
+        active: true
+      provenance:
+        type: LOCAL-installed-cleaning-white-base
+        source: 04_objects/plachta/foglar/P4W6-plachta-03.png
+        source_sha256: 7a8f036a8f607ad6a3ce7fa4ae84420e9d0a77243e28c0aeecc37fde2b9e3c2d
+        recipe: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-plachta-03-white-base01.json
+        recipe_sha256: ad992abc7a1c010be8dc1f28f7e393fe10723592b86222be764556f9acf08101
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        keep_dark_up_to: 96
+        white_point: 240
+        native_alpha_grid_dark_ink_support_exact: true
+        resampling: false
+        new_MODEL_calls: 0
+      review:
+        author_requested_global_white_rule: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
     P2W1-plachta-02:
       image: 04_objects/plachta/foglar/P2W1-plachta-02.png
       sha256: e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42
@@ -20,8 +82,8 @@ styles:
       - 254
       status: approved
       content: object-layer-style-transition-candidate
-      description: Společná přední odhrnutá plachta02 s celým vlastním provazem, úsporné pero podle tent_ink; původní
-        registrované celé plátno, bez osob a jiné kulisy.
+      description: Společná přední odhrnutá plachta02 s celým vlastním provazem, úsporné pero podle tent_ink; původní registrované
+        celé plátno, bez osob a jiné kulisy.
       referenced_in:
       - page: 02_pages/page4.xml
         window: P4W1
@@ -87,8 +149,8 @@ styles:
           sha256: 079ca57725d25a8af1f91a19f638e2ca9ba5c366574cae0afefe65b26591b611
         creation_record: 00_draft/storyplot/P2W1-plachta-ink-02/creation.json
         native_bytes_alpha_preserved: true
-        scope: Only shared foreground flap and rope pen technique; all other assets unchanged. Native exterior gray
-          RGB at tested alpha0 does not paint; no background repair claim.
+        scope: Only shared foreground flap and rope pen technique; all other assets unchanged. Native exterior gray RGB at
+          tested alpha0 does not paint; no background repair claim.
       review:
         status: approved
         scope: Exact reviewed flap02 and five P2W1-P2W4/P3W2 placements; no future artwork or production print approval.
@@ -158,8 +220,8 @@ styles:
         activation: 00_draft/storyplot/P2W1-plachta-02-activation/activation.json
       review_history:
       - status: awaiting-author-review
-        scope: Inactive candidate in five P2W1-P2W4/P3W2 placements. Prior table approval does not activate this
-          layer or approve printing.
+        scope: Inactive candidate in five P2W1-P2W4/P3W2 placements. Prior table approval does not activate this layer or
+          approve printing.
         preview: exports/P2W1-plachta-ink-02/comparison.png
         exterior_alpha_samples:
         - point:
@@ -246,13 +308,21 @@ styles:
       owned_contact_props: []
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: plachta
         role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-extracted-plachta
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: built-in-imagegen-decomposition
         generated_at: '2026-11-22'
@@ -269,14 +339,19 @@ styles:
         registration: Page-level uniform scale/translation; approximate generative registration, not pixel identity.
       approval:
         status: author-requested-working-use
-        instruction: Rozpadni je pak na samostane vrstvy, Daniel ať zůstane v jedné s nurse a nurse rucnik překládá
-          přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
+        instruction: Rozpadni je pak na samostane vrstvy, Daniel ať zůstane v jedné s nurse a nurse rucnik překládá přes horni
+          stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
         new_visual_approval_inferred: false
         production_print_approved: false
+      use_history:
+      - role: original-source-parent-for-moved-neutral-white-view
+        white_working_variant: 04_objects/plachta/foglar/P4W6-plachta-03-white-base-LOCAL01.png
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-plachta-03-white-base01.json
+        new_MODEL_calls: 0
     P4W2-plachta-02:
       image: 04_objects/plachta/foglar/P4W2-plachta-02.png
-      description: Přední plachta samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení;
-        vlastní poloha a kontakty obnovené jen v XML.
+      description: Přední plachta samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení; vlastní
+        poloha a kontakty obnovené jen v XML.
       status: generated
       content: object-layer
       sha256: c9aa4919a791dbab68b48438ba73d0b7071b6564c1e491b3dd1215bda55fb6c4
@@ -317,27 +392,26 @@ styles:
         prompt_section: plachta
         generation_prompt_sha256: 38adf9b6ddd389de9bde73b55fe6f9ada01676cc038ef685073fd502c065120f
         original_snapshot_member: plachta
-        author_split: Every figure independently, furniture and tent separately; author explicitly requested for
-          P4W2 only.
+        author_split: Every figure independently, furniture and tent separately; author explicitly requested for P4W2 only.
         registration:
           scale: 1
           tx: 0
           ty: 0
           source_roi: null
-        sampling: Native returned bytes and alpha preserved; no crop, resampling, interpolation or pixel editing.
-          Actual return canvas recorded; page-level projection only.
+        sampling: Native returned bytes and alpha preserved; no crop, resampling, interpolation or pixel editing. Actual return
+          canvas recorded; page-level projection only.
         print_role: Working extraction; 600 effective PPI target and print approval remain pending.
       review:
         status: working-layers-visual-check-complete
         active_in_pages: true
         comparison: 00_draft/storyplot/P4W2-decomposition-03/comparison-first.jpg
         frame_check: passed
-        scope: Original poses, contact props and camera retained; minor redrawn contours and hatching differ. Original
-          composition preserved.
+        scope: Original poses, contact props and camera retained; minor redrawn contours and hatching differ. Original composition
+          preserved.
     P2W1-plachta:
       image: 04_objects/plachta/foglar/P2W1-plachta.png
-      description: Blízká odhrnutá plachta — přední plán. Registrované celé plátno stejné projekce; průhledné okolí,
-        zachované bílé vnitřní plochy.
+      description: Blízká odhrnutá plachta — přední plán. Registrované celé plátno stejné projekce; průhledné okolí, zachované
+        bílé vnitřní plochy.
       status: generated
       content: object-layer
       view: interior
@@ -407,9 +481,14 @@ styles:
         object: P6W4-plachta
         role: prepared-render-layer
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: plachta
         role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       provenance:
         type: built-in-imagegen-registered-layer-extraction
         generated_at: '2026-11-20'
@@ -427,10 +506,8 @@ styles:
         prompt_variant: interior-flap
         prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
         generation_prompt_sha256: 5cde6f655639d67e33d9827affd5e7f780d3be5d31cd31d0b70fd660410562a5
-        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or
-          interpolation.
-        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical
-          XML.
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same full canvas, no resizing or interpolation.
+        print_role: Editable working layer; no print approval. Page placement and visibility belong to canonical XML.
         image_at_creation: 04_objects/plachta/corbusier/P2W1-plachta.png
       path_history:
       - image: 04_objects/plachta/corbusier/P2W1-plachta.png

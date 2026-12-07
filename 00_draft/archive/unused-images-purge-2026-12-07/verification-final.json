@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "removed_source_images": 27,
+  "removed_catalog_entries": 51,
+  "retired_graph_image_nodes": 17,
+  "removed_duplicate_exports": 0,
+  "removed_preview_cache_blobs": 325,
+  "source_image_bytes_removed": 37538464,
+  "duplicate_export_bytes_removed": 0,
+  "preview_cache_bytes_removed": 145619288,
+  "total_logical_bytes_removed": 183157752,
+  "protected_source_hashes_exact": 997,
+  "page_XML_hashes_exact": 25,
+  "newly_missing_catalog_paths": 0,
+  "preexisting_missing_catalog_paths": 31,
+  "all_graph_edges_references_policy_scope_exact": true,
+  "unchanged_render_inputs_prove_unchanged_pixels": true,
+  "extra_render_not_needed": true,
+  "MODEL_calls": 0,
+  "repaired_preexisting_style_alias": {
+    "previous_missing_path": "04_objects/tent/unclassified/generated-image-1795163667633.png",
+    "retained_byte_identical_source": "04_objects/tent/ink/generated-image-1795163667633.png",
+    "sha256": "ce0bc7d94f5cdd0056157d5b02c519ee686e2e9e3e0c9c2be968aa46c462b80e",
+    "style_version_and_pixels_unchanged": true
+  },
+  "validation": {
+    "render_unit_tests": {
+      "tests": 178,
+      "pass": true
+    },
+    "marker_python_tests": {
+      "tests": 22,
+      "pass": true
+    },
+    "marker_js_tests": {
+      "tests": 11,
+      "pass": true
+    },
+    "orchestrator_tests": {
+      "tests": 160,
+      "preexisting_repository_reference_errors": 6,
+      "all_other_tests_pass": true
+    },
+    "server_tests": {
+      "tests": 398,
+      "preexisting_Postman_request_count_mismatch": "84 != 92",
+      "sandbox_port_error_retested_separately_and_passed": true,
+      "all_other_tests_pass": true
+    },
+    "scripts_tests": {
+      "tests": 80,
+      "preexisting_failures": 39,
+      "preexisting_errors": 8,
+      "issues": "Catalog naming/shape assumptions and preexisting missing references"
+    },
+    "workspace_js_tests_pass": true,
+    "server_launch_tests_pass_outside_sandbox": true
+  },
+  "exceptions_retained": [
+    "31 preexisting missing catalog PNG paths (listed in purge manifest)",
+    "Preexisting stale generator references in P1/P5/P6",
+    "Preexisting authored Postman collection has84 requests vs92 operations",
+    "Existing whitespace and historical XML snapshot formatting preserved"
+  ]
+}

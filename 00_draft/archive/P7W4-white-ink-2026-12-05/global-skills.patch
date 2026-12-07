@@ -1,0 +1,57 @@
+--- /Users/landrisek/.codex/skills/.system/imagegen/SKILL.md
++++ /Users/landrisek/.codex/skills/.system/imagegen/SKILL.md
+@@ -123,6 +123,17 @@
+ 
+ This rule concerns fictional-character redraws, not unrelated image editing or background extraction. Follow an explicit later author instruction that changes the workflow for a specific task without treating it as a global canon change.
+ 
++## Neutral ink assets and shared paper
++
++For black-and-white pen-and-ink artwork intended for a layered comic or graphic novel:
++- Generate neutral black/gray ink with PURE WHITE RGB `255,255,255` interior planes. An isolated object keeps a genuinely transparent exterior and holes; a complete panel keeps its opaque white canvas. A white working base does not mean an opaque rectangle around a cutout.
++- Do not bake cream/yellow paper, sepia, paper grain or a tinted halo into individual assets. Warm reference images supply identity or ink technique only. Add paper color and texture through the project's single shared page filter after assembly, exactly once.
++- Inspect the returned native pixels separately from the page preview. If paper color is baked in, retain the byte-exact MODEL original and make a separately recorded LOCAL white-base working derivative using the `cleaning` skill's existing `white-base` helper before integration. Keep the native grid, geometry, dark ink support and alpha; use pure white for later erasures.
++- Read the project's shared ink profile, when present at `docs/ink-white-base-profile.json`, and use the same recorded curve for the related layer set. Reuse an existing derivative with the same source/profile hashes; do not repeatedly whiten an already normalized LOCAL.
++- Keep original creation prompts, actual inputs and canonical identities unchanged. Record color-only derivation honestly and check the isolated white asset plus the result through the common page filter.
++
++This policy applies to layered monochrome ink art, not photographs, watercolor, or explicitly colored artwork.
++
+ ## Proportions of recurring human characters
+ 
+ Apply this check when drawing established human characters whose project uses ordinary human proportions. Respect the author's chosen stylization, age, body build and current body variants; do not impose adult or heroic proportions on children, caricatures or unrelated illustration styles.
+--- /Users/landrisek/.codex/skills/cleaning/SKILL.md
++++ /Users/landrisek/.codex/skills/cleaning/SKILL.md
+@@ -1,11 +1,25 @@
+ ---
+ name: cleaning
+-description: "Cíleně čistí rastrové perokresby Pythonem: odmazává zadané linky, švy a lemy a opravuje poškozené kontury z původních pixelů. Použij pro drobné lokální zásahy v existující kresbě; ne pro úklid souborů, nové postavy, změny pózy nebo výtvarnou regeneraci."
++description: "Čistí rastrové perokresby Pythonem: odmazává zadané linky, švy a lemy, opravuje kontury z původních pixelů a sjednocuje barevný podklad na bílý pro společný papírový filtr. Použij pro lokální či barevné opravy existující kresby; ne pro úklid souborů, nové postavy, změny pózy nebo výtvarnou regeneraci."
+ ---
+ 
+ # Cleaning
+ 
+ Pracuj deterministicky v nativním rastru. Zadanou linku odstraň tak, aby zůstaly zachované sousední tělesné obrysy, ruce, šrafy a ostatní kresba. Nevydávej úpravu za novou MODEL generaci ani za nový kánon.
++
++## Bílý pracovní základ a společný papírový filtr
++
++U černobílých perokreseb pro vrstvený komiks drž RGB vnitřních ploch čistě bílé `255,255,255` a inkoust neutrální. Okolí samostatného objektu a otvory zůstávají průhledné; bílý základ není nový neprůhledný obdélník. Zachovej původní alpha v celé mřížce. Papírovou barvu a texturu přidává jediný společný stránkový filtr po složení, ne každé PNG zvlášť. Barevné fotografie, akvarel a výslovně barevná díla sem nespadají.
++
++Při zapečeném krémovém podkladu použij existující `scripts/pixel_clean.py white-base`. Je-li v projektu `docs/ink-white-base-profile.json`, načti jeho `keep_dark_up_to` a `white_point` a aplikuj tutéž křivku na celou související skupinu vrstev. Jinak hodnoty vyber z nativních histogramů a ulož jeden projektový profil. Neodhaduj je z již tónovaného náhledu stránky.
++
++```bash
++python /cesta/cleaning/scripts/pixel_clean.py white-base \
++  --source puvodni.png --output nova-bila-LOCAL.png --record white-base-recipe.json \
++  --keep-dark-up-to HODNOTA_Z_PROFILU --white-point HODNOTA_Z_PROFILU
++```
++
++Původní MODEL PNG a tvorbová historie zůstávají beze změny. Výstup je nová barevná LOCAL varianta, bez převzorkování či nové anatomie. Zapiš hash profilu a skutečného rodiče; stejný zdroj se stejným profilem podruhé nepřeváděj. Při změně profilu začni z původního barevného rodiče, nikoli z již zesvětleného LOCAL. Ověř přesné alpha, neutrální RGB, bílé světlé plochy a zachování podpory tmavého inkoustu, potom prohlédni samostatný bílý podklad i hotovou stránku přes společný filtr. Nový bílý LOCAL používej také pro další odmazávání, vždy s výplní `255,255,255`.
+ 
+ ## Nejdřív určit skutečný podklad a linky
+ 
+--- /Users/landrisek/.codex/skills/cleaning/references/graphic-novel.md
++++ /Users/landrisek/.codex/skills/cleaning/references/graphic-novel.md
+@@ -10,3 +10,5 @@
+ - Frozen snapshoty dřívější tvorby ponech beze změny. Nový LOCAL snapshot musí uvést skutečný inventář renderovacích pohledů a TTF operací. Plochý kontrolní PNG nezaváděj jako primární kresbu místo skutečných vrstev.
+ - Nové PNG měří stejnou nativní mřížku jako zdroj; samotné DPI ani větší diagnostický náhled nepřidávají detail. Nový bílý pracovní podklad nepřimíchává vlastní žlutou záplatu: společný tón papíru zůstává samostatnou existující vrstvou.
+ - Ověř očekávaný rozdíl, nedotčené obrysy, shodu Layers/Composition, rám, rozlišení a finální render relevantními projektovými kontrolami. Rozsah pixelové přesnosti popiš ke správnému rodiči či bílé základně. Aktivaci a pixelové/tiskové schválení eviduj odděleně.
++
++- U barevného sjednocení používej projektový `docs/ink-white-base-profile.json`, pokud existuje. Transparentní okolí zůstává transparentní, světlé vnitřky bílé; jediný společný papírový filtr se aplikuje po složení. Do LOCAL kontextu nezapékej papír, který runtime znovu přidává.

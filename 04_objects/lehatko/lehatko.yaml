@@ -4,6 +4,629 @@ kind: prop
 path_base: repository
 styles:
   foglar:
+    P7W5-connected-bubble-tails-LOCAL03:
+      image: 03_composition/foglar/006_007/P7W5-connected-bubble-tails-LOCAL03.png
+      sha256: 7177168148b319f70d24d3855d2b0e9d24e48d897bfc9f4700c81f3fd08b82e2
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-connect-bubble-tails-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 8
+        TTF_operations: 2
+    P7W5-Petra-tweezers-speaking-LOCAL02:
+      image: 03_composition/foglar/006_007/P7W5-Petra-tweezers-speaking-LOCAL02.png
+      sha256: ad16b3576b1a4b37912cd526032d718b23be98853afec74f906f4aa8903ba492
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: current-P7W5-working-LOCAL-two-region-edit
+      shared_local_operation_id: P7W5-Petra-tweezers-speaking-20261206
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-Petra-tweezers-speaking-2026-12-06/assembly02.json
+        actual_model_calls: 0
+        raster_views: 8
+        unique_native_rasters: 7
+        TTF_operations: 2
+        frame_paper_excluded: true
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W4-calf-care-bed-background-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W4-calf-care-bed-background-LOCAL01.png
+      sha256: 9f68dd5a4ad636bad4792aa1e4148ca52e5ebdcba26f3d4f803afeba1427cb00
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      standalone_object: false
+      context_only: true
+      status: active-P7W4-LOCAL-bed-background
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-calf-bed-context-LOCAL01
+        active: false
+        selected_context: true
+      provenance:
+        type: LOCAL-native-XML-assembly
+        record: 00_draft/archive/P7W4-bed-background-2026-12-06/assembly.json
+        actual_MODEL_calls: 0
+        actual_MODEL_input_uses: 0
+        shared_LOCAL_operation_id: P7W4-bed-background-20261206-01
+        shared_operation_counted_once_across_catalogs: true
+        actual_raster_views: 4
+        unique_raster_sources: 4
+        TTF_operations: 0
+      current_use:
+        author_requested_background: true
+        author_approved_exact_new_pixels: false
+        new_global_canon: false
+        production_print_approved: false
+    P7W4-moved-Spike-Petra-dialogue-LOCAL05:
+      image: 03_composition/foglar/006_007/P7W4-moved-Spike-Petra-dialogue-LOCAL05.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: selected-active-native-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W4-assembly.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+      current_use:
+        author_requested_existing_art_and_dialogue_relayout: true
+        new_global_canon: false
+        production_print_approved: false
+    P7W2-neutral-white-base-LOCAL-composition15:
+      image: 03_composition/foglar/006_007/P7W2-neutral-white-base-LOCAL-composition15.png
+      sha256: a8f50d447abae3018df63af7b94b7a2a5d301c9cdb75a552b73c74f9116d2150
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: current-P7-neutral-white-LOCAL-context
+      canonical: false
+      provenance:
+        type: LOCAL-actual-native-XML-assembly
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/P7W2-LOCAL-assembly.json
+        actual_model_calls: 0
+        shared_operation_id: P7W2-white-base-20261206
+        raster_views: 5
+        unique_PNG_sources: 4
+        TTF_operations: 0
+        paper_filter_excluded: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-neutral-white-base-LOCAL15
+        active: true
+      review:
+        active_in_pages: true
+        author_requested_working_color_correction: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W4-neutral-white-base-LOCAL-composition04:
+      image: 03_composition/foglar/006_007/P7W4-neutral-white-base-LOCAL-composition04.png
+      sha256: 14fbfb80c8b58027f52506ed0da8bd10aaa0b98a4b4db824ae8ef325c59743c3
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      provenance:
+        type: LOCAL-actual-four-raster-XML-assembly
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/LOCAL-composition-recipe04.json
+        actual_model_calls: 0
+        shared_operation_id: P7W4-white-ink-LOCAL04-20261205
+        raster_views: 4
+        TTF_operations: 0
+        paper_filter_excluded: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-neutral-white-base-LOCAL04
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      review:
+        author_requested_working_color_correction: true
+        global_canon_promoted: false
+        production_print_approved: false
+        author_approved_current_visible_use: true
+        approval_record: 00_draft/archive/P7-white-base-all-2026-12-06/W4-author-approval.json
+        approval_scope: Exact lastshown current P7W4 visible assembly and unchanged placements only; no offscreen/global/production-print
+          promotion.
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P7W4-canonical-railless-cot-white-base-PythonLOCAL03:
+      image: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+      sha256: a23bcf8cc3c68a95db689dab3e9d075712494bd6b92e6471b77e8dde6fd328d5
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      status: active-P7W4-neutral-white-LOCAL
+      canonical: false
+      provenance:
+        type: LOCAL-cleaning-shared-white-base-profile
+        actual_pixel_parent: 04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png
+        parent_sha256: 50e21a8206f9b2cacd78d0d42fd3634eded6f930a96b10749bddb887680fac13
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/white-base-recipe02.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        new_MODEL_calls: 0
+        native_grid_and_alpha_exact: true
+        dark_ink_support_exact: true
+        no_new_optical_detail: true
+      review:
+        author_requested_color_correction: true
+        exact_new_pixels_author_reviewed: false
+        active_in_pages: true
+        global_canon_promoted: false
+        production_print_approved: false
+        author_approved_current_visible_use: true
+        approval_record: 00_draft/archive/P7-white-base-all-2026-12-06/W4-author-approval.json
+        approval_scope: Exact lastshown current P7W4 visible assembly and unchanged placements only; no offscreen/global/production-print
+          promotion.
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-canonical-railless-bed02
+        role: current-independent-neutral-white-layer
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-calf-canonical-bed
+        active: true
+      current_placement:
+        key: P7W4-canonical-railless-bed02
+        id: P7W4-canonical-railless-bed02
+        window: P7W4
+        image: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+        x: '752.0'
+        y: '871'
+        scale: '0.6962890625'
+        anchor: top_left
+        kind: object
+        disabled: 'false'
+        layersDisabled: 'false'
+        label: Kanonické lehátko — bez zvýšeného čela
+    P7W2-original-women-front-skirt-clip-LOCAL-composition14:
+      image: 03_composition/foglar/006_007/P7W2-original-women-front-skirt-clip-LOCAL-composition14.png
+      sha256: 1ac0150ff11aae8737a55ffcc347fd9702ff619903928f606a36acb42cdf360e
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-inactive-before-P7-white-base
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-original-women-front-clip-LOCAL14
+        role: current-context-equal-to-five-native-views
+        render_card_active: false
+        active: false
+      provenance:
+        type: LOCAL-native-XML-reorder-and-lower-silhouette-clip
+        record: 00_draft/archive/P7W2-original-women-front-clip-2026-12-05/LOCAL-assembly14.json
+        record_sha256: 5395c8bf66f9157eb8920898143f4c35984f65273ab47d38e33d8ecd4e980a2f
+        actual_raster_views: 5
+        actual_unique_native_PNGs: 4
+        actual_TTF_operations: 0
+        shared_context_id: P7W2-original-women-front-clip14-20261205
+        new_MODEL_calls: 0
+        new_native_pixel_operations: 0
+      review:
+        author_selected_original_base_scene: true
+        author_requested_new_order_and_clips: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+        active_in_pages: false
+    P7W2-Petra-nurse14-far-right-clearance-shared-native06:
+      image: 04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png
+      sha256: 42140c47a78d0451fdd4223abe4b36046ed12c0a989d901a336e290efebac20f
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 255
+      status: retained-unplaced-alternative-author-returned-original-independent-women
+      canonical: false
+      current_identity_authority: false
+      members:
+      - petra
+      - nurse
+      - lehatko
+      intended_for:
+        page: 02_pages/page7.xml
+        window: P7W2
+        role: joint-layer-hands-at-rim-clear-of-separate-patient
+      referenced_in: []
+      provenance:
+        type: builtin-fresh-direct-canonical-group
+        creation: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation06.json
+        creation_sha256: 3b5eedef06c52595509b142a31ecc477619f2f31d6f32c0d371d4a90cee83a3f
+        prompt: prompts/P7W2-Petra-nurse14-far-right-hands-clearance-joint06.md
+        actual_inputs:
+        - path: 04_objects/nurse/foglar/nurse-avatar-14.png
+          sha256: 2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950
+          role: DIRECT whole own nurse14 face/body/wardrobe
+        - path: 04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png
+          sha256: 1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd
+          role: DIRECT whole own Petra03 face/body/wardrobe
+        - path: 04_objects/workday-refs/foglar/P7W2-N14-P03-direct-own-heads-reference01.png
+          sha256: a03e798fe5c28bb97f0d8f80464d2d58df54216055163db51dd983653957182e
+          role: SAME own native N14 and P03 head detail pair only
+        - path: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png
+          sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+          role: NONCHARACTER bed/pillow perspective only, no output room
+        - path: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: Actual NONCHARACTER pen technique only
+        shared_generation_id: P7W2-PNbed-edge06-20261205
+        one_actual_call_shared_across_catalogs: true
+        actual_direct_file_uses: 5
+        native_bytes_alpha_unchanged: true
+        earlier_candidate_inputs: 0
+        Daniel_model_input: false
+      review:
+        author_requested_revision: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        current_proposal: false
+        QA_status: current-unplaced-proposal-all-hand-tool-boxes-clear
+        collision_record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/collision-check06.json
+        global_canon_promoted: false
+        production_print_approved: false
+        all_four_hand_tool_boxes_clear_of_Daniel: true
+        visual_review: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/visual-review06.json
+        diagnostic_preview: exports/P7W2-Petra-nurse-bed-joint-2026-12-05/proposal06-Daniel-overlap-check.png
+        author_returned_original_scene: true
+        selection_feedback: 00_draft/archive/P7W2-original-women-front-clip-2026-12-05/author-request.json
+      review_history:
+      - author_requested_revision: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        current_proposal: true
+        QA_status: current-unplaced-proposal-all-hand-tool-boxes-clear
+        collision_record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/collision-check06.json
+        global_canon_promoted: false
+        production_print_approved: false
+        all_four_hand_tool_boxes_clear_of_Daniel: true
+        visual_review: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/visual-review06.json
+        diagnostic_preview: exports/P7W2-Petra-nurse-bed-joint-2026-12-05/proposal06-Daniel-overlap-check.png
+    P7W4-canonical-railless-low-POV-cot-extraction-native02:
+      image: 04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png
+      sha256: 50e21a8206f9b2cacd78d0d42fd3634eded6f930a96b10749bddb887680fac13
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 254
+      status: author-approved-active-P7W4-exact-use
+      canonical: false
+      current_identity_authority: false
+      members:
+      - lehatko
+      provenance:
+        type: builtin-joint-source-extraction-derived-redraw
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png
+          role: SOLE EDIT TARGET newly generated coherent cot/Petra contact joint01, extraction only
+          sha256: 8c013db54f848cfe449d52f4473330270705651e3f0402b7a0470466129e3654
+          bytes: 1670301
+        actual_input_count: 1
+        prompt: prompts/P7W4-canon-cot-Petra01-extract-empty-bed01.md
+        prompt_sha256: a9de683a5472e2298fcbc58baea4dcd5033df8cda2fdec2e2265a02c6c95e77c
+        creation_record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/bed-creation01.json
+        native_bytes_alpha_unedited: true
+        derived_redraw_not_pixelidentical_cutout: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-canonical-railless-bed02
+        role: retained-original-color-source-via-current-white-LOCAL
+        active: false
+        approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+        via: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      current_placement:
+        view:
+          key: P7W4-canonical-railless-bed02
+          id: P7W4-canonical-railless-bed02
+          window: P7W4
+          image: 04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png
+          x: '752.0'
+          y: '871'
+          scale: '0.6962890625'
+          anchor: top_left
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Kanonické lehátko — bez zvýšeného čela
+        recipe: 00_draft/archive/P7W3-W4-standard-format-2026-12-05/placement.json
+      review:
+        record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/visual-review01.json
+        author_requested_working: true
+        exact_new_pixels_author_approved: true
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+        exact_current_use_author_approved: false
+        approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+        approval_scope: Exact shown P7W4 source/visible use and whole placement only; no global canon, unseen-context or print
+          approval.
+        current_standard_layout_author_requested: true
+        current_standard_layout_pixel_reviewed: false
+        current_layout_record: 00_draft/archive/P7W3-W4-standard-format-2026-12-05/placement.json
+        current_P7W4_use_via_white_LOCAL: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+      current_placement_review:
+        author_requested_standard_758x713: true
+        exact_new_placement_author_reviewed: false
+        original_native_approval_unchanged: true
+      review_history:
+      - type: before-standard-format-placement
+        review:
+          record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/visual-review01.json
+          author_requested_working: true
+          exact_new_pixels_author_approved: true
+          active_in_pages: true
+          global_canon_promoted: false
+          production_print_approved: false
+          exact_current_use_author_approved: true
+          approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+          approval_scope: Exact shown P7W4 source/visible use and whole placement only; no global canon, unseen-context or
+            print approval.
+        placement:
+          recipe: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/placement02.json
+          view:
+            key: P7W4-canonical-railless-bed02
+            id: P7W4-canonical-railless-bed02
+            window: P7W4
+            image: 04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png
+            x: '908'
+            y: '870.8333333333334'
+            scale: '0.4934895833333333'
+            anchor: top_left
+            kind: object
+            disabled: 'false'
+            layersDisabled: 'false'
+            label: Kanonické lehátko — bez zvýšeného čela
+      LOCAL_derivation_history:
+      - output: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/white-base-recipe02.json
+        operation: color-only-shared-white-base
+        new_MODEL_calls: 0
+      current_P7W4_color_use:
+        active_direct_original: false
+        white_working_variant: 04_objects/lehatko/foglar/P7W4-canonical-railless-cot-white-base-PythonLOCAL03.png
+        native_approval_unchanged: true
+    P7W4-Petra03-canonical-railless-cot-contact-joint-native01:
+      image: 04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png
+      sha256: 8c013db54f848cfe449d52f4473330270705651e3f0402b7a0470466129e3654
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 254
+      status: unplaced-coherent-contact-parent-for-P7W4-independent-layers
+      canonical: false
+      members:
+      - petra
+      - lehatko
+      provenance:
+        type: builtin-fresh-direct-original-Petra03-and-approved-empty-cot02
+        shared_actual_call_id: P7W4-canon-cot-Petra-joint01-20261205
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png
+          role: DIRECT WHOLE original Petra03 face/BODY/wardrobe
+          sha256: 1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd
+          bytes: 1293189
+        - path: 04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png
+          role: SAME own native Petra03 HEAD/HAIR
+          sha256: 8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884
+          bytes: 174502
+        - path: 04_objects/lehatko/foglar/P8W5-lehatko-02.png
+          role: NONCHARACTER approved EMPTY frontal cot02 furniture family, rail-free, reproject to head-end low POV
+          sha256: d3a9addd1e5b64703cb8787f2d08446f1b76e5dd646cbc83b46bdac85ffa96cd
+          bytes: 1123424
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          role: NONCHARACTER actual pen only
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          bytes: 49521
+        actual_input_count: 4
+        prompt: prompts/P7W4-Petra03-canonical-railless-cot-contact-joint01.md
+        prompt_sha256: 7fe77c8e7b280f0a109afc4f4bd1c7cfab2a8fe14dc81cdb199a63b0024bd969
+        creation_record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/joint-creation01.json
+        previous_people_scene_inputs: 0
+        Daniel_inputs: 0
+        native_bytes_alpha_unedited: true
+      use_history:
+      - date: '2026-12-05'
+        type: actual-source-edit-extraction-input
+        output: 04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png
+        record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/bed-creation01.json
+        actual_calls: 1
+      - date: '2026-12-05'
+        type: actual-source-edit-extraction-input
+        output: 04_objects/petra/foglar/P7W4-Petra03-cot-palm-support-extraction-native01.png
+        record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/petra-creation01.json
+        actual_calls: 1
+      review:
+        record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/visual-review01.json
+        author_new_pixels_approved: false
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W2-independent-bed-XML-view13:
+      image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png
+      sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      status: active-XML-bed-source-view-only
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-bed-independent-source-view13
+        role: active-independent-bed-clipPolygon-view
+        active: true
+      provenance:
+        type: EXISTING-immutable-native-source-XML-view-only
+        record: 00_draft/archive/P7W2-bed-separated-order-2026-12-05/LOCAL-assembly13.json
+        record_sha256: 3f66d5c87314f6ccfca921d0bafdb400927d66ac5f36ac0249817e66cea8ba27
+        same_native_source_as_room_view: true
+        new_native_raster_edits: 0
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+      review:
+        author_requested_working: true
+        exact_new_placement_pixel_approved: false
+        production_print_approved: false
+      generation_uses:
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-hands-front-shared-native01.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation01.json
+        shared_generation_id: P7W2-Petra-nurse-bed-joint01-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        is_one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-hands-right-edge-shared-native02.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation02.json
+        shared_generation_id: P7W2-PNbed-edge02-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-both-edge-shared-native03.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation03.json
+        shared_generation_id: P7W2-PNbed-edge03-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-bottle-high-nurse14-rim-hands-shared-native04.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation04.json
+        shared_generation_id: P7W2-PNbed-edge04-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra-far-right-nurse14-rim-clearance-shared-native05.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation05.json
+        shared_generation_id: P7W2-PNbed-edge05-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation06.json
+        shared_generation_id: P7W2-PNbed-edge06-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      use_history:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        role: retained-native-source-current-LOCAL14
+        record: 00_draft/archive/P7W2-original-women-front-clip-2026-12-05/LOCAL-assembly14.json
+        same_source_alpha_and_whole_transform: true
+        author_selected_original_scene: true
+        new_MODEL_calls: 0
+    P7W4-approved-POV02-empty-bed-extraction-native01:
+      image: 04_objects/lehatko/foglar/P7W4-approved-POV02-empty-bed-extraction-native01.png
+      sha256: 14549bbfc059b5084061744387d84775531a0e90bc30df43c372c4ec57e5a302
+      native_size:
+      - 1536
+      - 1024
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 254
+      status: retained-inactive-raised-rail-changes-requested
+      canonical: false
+      current_identity_authority: false
+      members:
+      - lehatko
+      provenance:
+        type: builtin-approved-whole-source-layer-extraction-derived-redraw
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png
+          role: SOLE EDIT TARGET accepted own low-reclining source02, not an identity input for a new pose
+          sha256: 58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6
+          bytes: 2668386
+        actual_input_count: 1
+        prompt: prompts/P7W4-approved-POV02-EXTRACT-empty-bed01.md
+        prompt_sha256: 71b09c314e071293e0878c272057a58f30744d4559e0a68bf3f5bf7d42b6f4bf
+        creation_record: 00_draft/archive/P7W4-POV-separated-2026-12-05/bed-creation01.json
+        native_bytes_alpha_unedited: true
+        derived_redraw_not_pixelidentical_cutout: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-POV-bed-native01
+        role: retained-inactive-noncanonical-raised-end-rail
+        active: false
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      current_placement:
+        recipe: 00_draft/archive/P7W4-POV-separated-2026-12-05/placement01.json
+        view:
+          key: P7W4-POV-bed-native01
+          id: P7W4-POV-bed-native01
+          window: P7W4
+          image: 04_objects/lehatko/foglar/P7W4-approved-POV02-empty-bed-extraction-native01.png
+          x: '908'
+          y: '870.8333333333334'
+          scale: '0.4934895833333333'
+          anchor: top_left
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Postel — matrace a vzdálené čelo
+      review:
+        record: 00_draft/archive/P7W4-POV-separated-2026-12-05/visual-review01.json
+        author_requested_working: true
+        exact_derived_pixels_author_approved: false
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/author-bed-feedback01.json
+        current_cot_family_changes_requested: true
     P8W5-lehatko-02:
       image: 04_objects/lehatko/foglar/P8W5-lehatko-02.png
       sha256: d3a9addd1e5b64703cb8787f2d08446f1b76e5dd646cbc83b46bdac85ffa96cd
@@ -18,27 +641,27 @@ styles:
       - sheet
       - pillow
       description: Čelní detail stejného nízkého lehátka od hlavy. Široká bílá matrace/prostěradlo pod oběma předloktími/velkými
-        dlaněmi/knihou; jeden polštář za horní částí těla. Části konstrukce/nohy jsou záměrně mimo nový těsný výřez,
-        žádný stůl. Nativní transparentní prop bez lidí/knihy.
+        dlaněmi/knihou; jeden polštář za horní částí těla. Části konstrukce/nohy jsou záměrně mimo nový těsný výřez, žádný
+        stůl. Nativní transparentní prop bez lidí/knihy.
       native_bytes_alpha_unchanged: true
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: P10W1-lehatko-02
         role: active-front-close-render-layer
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: lehatko
         role: scene-reference
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: lehatko
         role: scene-reference
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: P10W2-lehatko-02
         role: active-render-layer
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W3
         role: own-canonical-parent-or-empty-environment-reference
       provenance:
@@ -69,11 +692,11 @@ styles:
           disabled: 'false'
           layersDisabled: 'false'
           label: Lehátko — čelní detail matrace
-          notes: Úplně nový čelní detail na výslovný pokyn autora kvůli nepřirozeně malé ruce v předchozím záběru.
-            Samostatná nativní vrstva, PNG/alpha beze změny, pouze uniformní XML umístění. U postavy záměrně viditelná
-            jen horní část těla s oběma celými předloktími/rukama a celou knihou; spodní tělo a části nábytku jsou
-            mimo tento nový detail. Žádná lokální záplata kloubu, žádné staré chybnéP8W5paže jako vstup. První pracovní
-            kresby, ne předem schválený nový kánon/tisk.
+          notes: Úplně nový čelní detail na výslovný pokyn autora kvůli nepřirozeně malé ruce v předchozím záběru. Samostatná
+            nativní vrstva, PNG/alpha beze změny, pouze uniformní XML umístění. U postavy záměrně viditelná jen horní část
+            těla s oběma celými předloktími/rukama a celou knihou; spodní tělo a části nábytku jsou mimo tento nový detail.
+            Žádná lokální záplata kloubu, žádné staré chybnéP8W5paže jako vstup. První pracovní kresby, ne předem schválený
+            nový kánon/tisk.
           anchor: top_left
       review:
         author_requested_new_angle: true
@@ -117,14 +740,14 @@ styles:
           disabled: 'false'
           layersDisabled: 'false'
           label: P9W1 — lehátko s polštářem
-          notes: '2026-11-25: autor výslovně vybírá přesný náhled09 a používá jakoP9W1. Původní nativníPNG/alpha,
-            scale a vzájemné pozice beze změny; celý záběr pouze přeložen(-826,-1560) z review do nové levé horní
-            buňky. Konkrétní kresba/umístění schválené, nikoli nový kánon nebo tisk.'
+          notes: '2026-11-25: autor výslovně vybírá přesný náhled09 a používá jakoP9W1. Původní nativníPNG/alpha, scale a
+            vzájemné pozice beze změny; celý záběr pouze přeložen(-826,-1560) z review do nové levé horní buňky. Konkrétní
+            kresba/umístění schválené, nikoli nový kánon nebo tisk.'
           anchor: top_left
         production_print_approved: false
       current_page8_assignment:
         windows:
-        - P8W6
+        - P9W6
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -146,6 +769,13 @@ styles:
           - 826
           - 1560
         source_approval_records_and_generation_names_historical_unchanged: true
+      use_history:
+      - date: '2026-12-05'
+        type: actual-builtin-direct-original-input
+        output: 04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png
+        record: 00_draft/archive/P7W4-canon-cot-Petra-2026-12-05/joint-creation01.json
+        shared_actual_call_id: P7W4-canon-cot-Petra-joint01-20261205
+        role: NONCHARACTER approved EMPTY frontal cot02 furniture family, rail-free, reproject to head-end low POV
     P8W5-lehatko-01:
       image: 04_objects/lehatko/foglar/P8W5-lehatko-01.png
       sha256: 77ce7fa7e9e1da417b4b1051df798fb5bf04ecb8e42bd356c1625190b1857057
@@ -159,15 +789,15 @@ styles:
       - lehatko
       - sheet
       - pillow
-      description: Jedno kompletní samostatné nízké dřevěné lehátko se slabou matrací, bílým prostěradlem a jedním
-        polštářem vpravo u hlavy; původní konstrukční rodinaP8W3. Průhledné okolí a mezery mezi nohami/vzpěrami.
+      description: Jedno kompletní samostatné nízké dřevěné lehátko se slabou matrací, bílým prostěradlem a jedním polštářem
+        vpravo u hlavy; původní konstrukční rodinaP8W3. Průhledné okolí a mezery mezi nohami/vzpěrami.
       native_bytes_alpha_unchanged: true
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: P10W1-lehatko-01
         role: retired-side-view-source-history
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: lehatko
         role: retired-side-view-source-history
@@ -199,8 +829,8 @@ styles:
           disabled: 'false'
           layersDisabled: 'false'
           label: Lehátko — prostěradlo a polštář
-          notes: První samostatná pracovní kresba z výslovně schváleného návrhu. Nativní PNG/alpha beze změny, pouze
-            uniformní XML registrace. Žádné předem odvozené schválení nové kresby či tisku.
+          notes: První samostatná pracovní kresba z výslovně schváleného návrhu. Nativní PNG/alpha beze změny, pouze uniformní
+            XML registrace. Žádné předem odvozené schválení nové kresby či tisku.
           anchor: top_left
       review:
         author_approved_plan: true
@@ -222,3 +852,40 @@ styles:
       - 45
       - 1223
       - 1254
+      generation_uses:
+      - output: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
+        role: EMPTY NONCHARACTER cot/mattress/pillow construction only, reproject to overhead.
+        input_sha256: 77ce7fa7e9e1da417b4b1051df798fb5bf04ecb8e42bd356c1625190b1857057
+        request: 00_draft/archive/P7W3-Daniel15-overhead-2026-12-05/request01.json
+        shared_actual_call_id: P7W3-Daniel15-overhead-20261205-01
+        actual_direct_files_from_this_source: 1
+        not_an_additional_model_call: true
+    P7W5-after-calf-insertion-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W5-after-calf-insertion-LOCAL01.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-author-requested-whole-window-translation
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: active-LOCAL-context-selected-Layers-native-card-OFF
+        active: true
+      provenance:
+        type: LOCAL-native-XML-translated-window-assembly
+        recipe: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W5-assembly01.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+        frame_paper_excluded: true
+      placement:
+        active: true
+        page: 02_pages/page7.xml
+        window: P7W5
+      review:
+        source_drawings_and_words_unchanged: true
+        translated_art_RGBA_exact: true
+        author_requested_relocation: true
+        production_print_approved: false

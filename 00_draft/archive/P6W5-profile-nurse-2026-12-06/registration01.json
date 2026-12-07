@@ -1,0 +1,90 @@
+{
+  "page": "02_pages/page6.xml",
+  "window": "P6W5",
+  "Daniel_native_source": "04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png",
+  "Daniel_native_pixels_alpha_unchanged": true,
+  "Daniel_whole_placement": {
+    "x": 400,
+    "y": 1670,
+    "scale": 0.55
+  },
+  "nurse_native_source": "04_objects/nurse/foglar/P6W5-nurse14-profile-Daniel-flank-independent-native01-white-LOCAL01.png",
+  "nurse_whole_placement": {
+    "x": 222.75,
+    "y": 1876.5,
+    "scale": 0.4
+  },
+  "native_contacts": {
+    "support_fingers": {
+      "page_box": [
+        629,
+        2080,
+        666,
+        2158
+      ],
+      "overlap_alpha200plus_pixels": 986
+    },
+    "support_palm": {
+      "page_box": [
+        603,
+        2145,
+        650,
+        2195
+      ],
+      "overlap_alpha200plus_pixels": 1480
+    },
+    "cloth": {
+      "page_box": [
+        666,
+        2195,
+        713,
+        2273
+      ],
+      "overlap_alpha200plus_pixels": 2893
+    }
+  },
+  "balloon_face_ROIs_clear": {
+    "Daniel_face": [
+      695,
+      1790,
+      817,
+      1960
+    ],
+    "nurse_face": [
+      380,
+      1975,
+      485,
+      2087
+    ]
+  },
+  "bubble": "00_draft/archive/P6W5-profile-nurse-2026-12-06/bubble-geometry01.json",
+  "working_approvals": {
+    "P6W5-tent": {
+      "reason": "Author explicitly requests using the accepted profile with a separately generated washing nurse in the current working crop. Existing background source/placement and disclosed211.57PPI limit unchanged; no print approval.",
+      "source_sha256": "58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca",
+      "minimum_effective_ppi": 211.5702479338843,
+      "fingerprint": "b957249ee84b33b249828287f7c1080fc2e5aadeb98e5315ed6d4cf24f8dee79"
+    },
+    "P6W5-tent-curtain": {
+      "reason": "Author explicitly requests using the accepted profile with a separately generated washing nurse in the current working crop. Existing background source/placement and disclosed211.57PPI limit unchanged; no print approval.",
+      "source_sha256": "56fce403e05df9a49b5cbef66b5eeeefd8a9cb3a98069ab9cd4c326bea4e0985",
+      "minimum_effective_ppi": 211.5702479338843,
+      "fingerprint": "060b3c33416d9fb3e811f8ae6d9e80f37c051ccd8c7ce6be4b9be90b7ad7314b"
+    },
+    "P6W5-zidle": {
+      "reason": "Author explicitly requests using the accepted profile with a separately generated washing nurse in the current working crop. Existing background source/placement and disclosed211.57PPI limit unchanged; no print approval.",
+      "source_sha256": "d500097868ec6b9ec6728c0e8c6c673ece98b33f45abcd161b7904bba234ea20",
+      "minimum_effective_ppi": 211.5702479338843,
+      "fingerprint": "33c61292e64ff2c7c5c9895f65a4fcc514fb5af96c5d7f377185320c41aff689"
+    }
+  },
+  "new_MODEL_calls": 1,
+  "direct_model_inputs": 5,
+  "patient_model_inputs": 0,
+  "profile_source_previously_author_approved": true,
+  "new_nurse_pixels_author_reviewed": false,
+  "guard": "PASS for requested working crop",
+  "frame": "PASS",
+  "background_PPI_unchanged": 211.5702479338843,
+  "strict_print_pass": false
+}

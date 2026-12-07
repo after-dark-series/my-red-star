@@ -1,0 +1,65 @@
+{
+  "tool": "built-in image_gen",
+  "actual_model_calls": 1,
+  "actual_direct_image_uses": 5,
+  "direct_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "DIRECT WHOLE own current N14 FACE/BODY/UNIFORM, independent new nurse only"
+    },
+    {
+      "path": "00_draft/archive/P6W6-canon-space-revision-2026-12-05/inputs/nurse-own-head-native.png",
+      "sha256": "238f489afb03ab3bea4f70a9ac0192ec4145ae206ccc32a22b907bed32a7fa29",
+      "native_size": [
+        345,
+        290
+      ],
+      "role": "EXACT SAME own lossless head crop315,0-660,290, detail only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png",
+      "sha256": "58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "NONCHARACTER original empty canonical cot/tent, camera and support context only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "role": "NONCHARACTER actual pen-technique sample only"
+    },
+    {
+      "path": "00_draft/archive/P6W5-profile-nurse-2026-12-06/inputs/nurse-contact-layout-square01.png",
+      "sha256": "b55453a7b387fa1555f623e25b43fb1544f0f0cd5a5068c87940284470aeb7b4",
+      "native_size": [
+        1024,
+        1024
+      ],
+      "role": "NEW NONCHARACTER geometric anchor diagram only; no person/scene pixels"
+    }
+  ],
+  "prompt": "prompts/P6W5-nurse14-profile-Daniel-flank-washing-independent01.md",
+  "prompt_sha256": "fc42577b57b7e4e33bb0650815d83fd2ae420182518ee77bd94f9ebe03c9b645",
+  "native_output": "04_objects/nurse/foglar/P6W5-nurse14-profile-Daniel-flank-independent-native01.png",
+  "sha256": "41f75f5a8b92d9fb261b9392aafd88f991c3b8c1c2ac5fbc22bd939c082ed5b9",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-14d7a575-daba-46d2-bb28-3df035888bd9.png",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "native_bytes_unedited": true,
+  "patient_MODEL_inputs": 0,
+  "old_people_scene_inputs": 0
+}

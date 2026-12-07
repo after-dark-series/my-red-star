@@ -1,0 +1,1305 @@
+version: 1
+name: Pomocné podklady dne na chmelu
+kind: object
+path_base: 04_objects/workday-refs
+description: Byteexact LOCAL aliases of existing canonical native head crops, mixed head/pen board and actual noncharacter
+  pen, required for live editor reference paths. NOT new identity/body/model masters; historical actual generation paths remain
+  unchanged in immutable requests and snapshots.
+styles:
+  foglar:
+    P7-nape-empty-background-actual-pen-native-board01:
+      image: 04_objects/workday-refs/foglar/P7-nape-empty-background-actual-pen-native-board01.png
+      sha256: d931484433bce240dee1057f6285eb1a16b0dc3ce20842487811eda3f4025682
+      native_size:
+      - 1414
+      - 1216
+      mode: RGB
+      status: retained-actual-input-to-blocked-care-request-no-output
+      canonical: false
+      provenance:
+        type: LOCAL-literal-NONCHARACTER-native-board
+        recipe: 00_draft/archive/P7-nape-layered-care-2026-12-05/NONCHARACTER-board-recipe01.json
+        actual_model_calls: 0
+        resampling: false
+        usage_record: 00_draft/archive/P7-nape-layered-care-2026-12-05/care-blocked01.json
+    P2W5-NONCHARACTER-packs-bike-motortrain-pen-native-board01:
+      image: 04_objects/workday-refs/foglar/P2W5-NONCHARACTER-packs-bike-motortrain-pen-native-board01.png
+      sha256: e58d0808e5502f5629a2b71a70b70e6c93d04c4737054fc6369ad34a8cb129e7
+      native_size:
+      - 1680
+      - 1665
+      mode: RGB
+      canonical: false
+      current_identity: false
+      status: native-NONCHARACTER-actual-props-vehicle-style-reference-board
+      content: Actual four original closed bag designs, exact complete classic bicycle crop, approved motorcar side
+        crop and original pen strip. No people/headless-clothing pixels.
+      provenance:
+        path: 04_objects/workday-refs/foglar/P2W5-NONCHARACTER-packs-bike-motortrain-pen-native-board01.png
+        sha256: e58d0808e5502f5629a2b71a70b70e6c93d04c4737054fc6369ad34a8cb129e7
+        size:
+        - 1680
+        - 1665
+        operation: LOCAL-exact-native-NONCHARACTER-reference-board
+        components:
+        - source: 04_objects/backgrounds/foglar/train-four-closed-backpacks-family-native-01.png
+          source_sha256: 81141cc801f27a195e2c4953009b7bc50ab01fb371d694e46012fa04f8f27279
+          crop:
+          - 0
+          - 0
+          - 1536
+          - 1024
+          destination:
+          - 0
+          - 0
+          native_size:
+          - 1536
+          - 1024
+          role: 'TOP LEFT: original FOUR closed bagfamily designs, A/P top row and D/S bottom row'
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+        - source: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          source_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          crop:
+          - 0
+          - 0
+          - 120
+          - 245
+          destination:
+          - 1548
+          - 0
+          native_size:
+          - 120
+          - 245
+          role: 'TOP RIGHT narrow strip: actual NONCHAR pen technique only'
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+        - source: 04_objects/backgrounds/foglar/P1W4-empty-tree-bike-layer-10.png
+          source_sha256: fbc2410af21bc18ef1424d173b9626a1150d5604553bffda6b2da1e6bf906993
+          crop:
+          - 490
+          - 495
+          - 1294
+          - 1080
+          destination:
+          - 0
+          - 1040
+          native_size:
+          - 804
+          - 585
+          role: 'BOTTOM LEFT: exact complete classic diamond-frame bicycle geometry ONLY, no people'
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+        - source: 04_objects/backgrounds/foglar/P1W1-M262-motoracek-station-native-01.png
+          source_sha256: f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a
+          crop:
+          - 400
+          - 385
+          - 1120
+          - 654
+          destination:
+          - 824
+          - 1040
+          native_size:
+          - 720
+          - 269
+          role: 'BOTTOM RIGHT: approved motortrain side/body/windows/door geometry ONLY, no people'
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+        resampling: false
+        MODEL_calls: 0
+      model_input_uses:
+      - call: P2W5-motortrain-two-owned-bicycles-20261205-02
+        actual_direct_file_uses: 1
+        record: 00_draft/archive/P2W5-four-students-motortrain-bicycles-2026-12-05/creation02.json
+      - call: P2W5-arrival-chaos-20261205-03
+        actual_direct_file_uses: 1
+        role: Same exact original NONCHARACTER props/style/vehicle only, not character authority
+        record: 00_draft/archive/P2W5-arrival-chaos-2026-12-05/creation03.json
+      - call: P2W5-arrival-chaos-20261205-04
+        actual_direct_file_uses: 1
+        role: Same exact original NONCHARACTER props/style/vehicle only, not character authority
+        record: 00_draft/archive/P2W5-arrival-chaos-2026-12-05/creation04.json
+    P2W4-approved-train-NONCHARACTER-lower-body-native01:
+      image: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png
+      sha256: e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc
+      native_size:
+      - 676
+      - 154
+      mode: RGB
+      canonical: false
+      current_identity: false
+      status: native-NONCHARACTER-vehicle-continuity-crop
+      content: Exact native crop of approvedP2W4 vehicle only; no people/head/hand pixels.
+      provenance:
+        path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png
+        sha256: e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc
+        operation: LOCAL-exact-native-NONCHARACTER-crop
+        source: 03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png
+        source_sha256: 863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2
+        crop:
+        - 620
+        - 1060
+        - 1296
+        - 1214
+        size:
+        - 676
+        - 154
+        native_1_to_1: true
+        resampling: false
+        no_characters_in_crop: true
+        MODEL_calls: 0
+      model_input_uses:
+      - call: P1W1-motoracek-object-edit-20261205-01
+        actual_direct_file_uses: 1
+        role: Vehicle appearance continuity only, not character authority
+        record: 00_draft/archive/P1W1-motoracek-1964-2026-12-05/creation01.json
+    P2W4-approved-train-NONCHARACTER-roof-native01:
+      image: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png
+      sha256: eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337
+      native_size:
+      - 656
+      - 360
+      mode: RGB
+      canonical: false
+      current_identity: false
+      status: native-NONCHARACTER-vehicle-continuity-crop
+      content: Exact native crop of approvedP2W4 vehicle only; no people/head/hand pixels.
+      provenance:
+        path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png
+        sha256: eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337
+        operation: LOCAL-exact-native-NONCHARACTER-crop
+        source: 03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png
+        source_sha256: 863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2
+        crop:
+        - 640
+        - 210
+        - 1296
+        - 570
+        size:
+        - 656
+        - 360
+        native_1_to_1: true
+        resampling: false
+        no_characters_in_crop: true
+        MODEL_calls: 0
+      model_input_uses:
+      - call: P1W1-motoracek-object-edit-20261205-01
+        actual_direct_file_uses: 1
+        role: Vehicle appearance continuity only, not character authority
+        record: 00_draft/archive/P1W1-motoracek-1964-2026-12-05/creation01.json
+    P2W3-empty-train-seat-cushion-native-crop01:
+      image: 04_objects/workday-refs/foglar/P2W3-empty-train-seat-cushion-native-crop01.png
+      sha256: e8b1cd1560b72e345deb35f83c65bb2344ed2017c456b433c85936c3728fc07b
+      native_size:
+      - 450
+      - 255
+      mode: RGB
+      status: local-support-native-empty-seat-crop
+      canonical: false
+      current_identity_authority: false
+      provenance:
+        type: LOCAL-exact-native-NONCHARACTER-crop-no-resampling
+        recipe: 00_draft/archive/P2W3-seated-hand-knee-correction-2026-12-05/seat-crop-recipe.json
+        source: 04_objects/backgrounds/foglar/P1W2-train-real-empty-compartment-native-02.png
+        source_sha256: 67ccabf1e4ad54a010c3176dc4f490a89b4dc1c53882e5c07aa6ceb0b91d2a9b
+        crop:
+        - 10
+        - 785
+        - 460
+        - 1040
+        native_1_to_1: true
+        MODEL_calls: 0
+      generation_uses: []
+    LOCAL-four-current-heads-plus-pen-board:
+      image: 04_objects/workday-refs/foglar/LOCAL-four-current-heads-plus-pen-board.png
+      native_size:
+      - 1740
+      - 410
+      sha256: 6c4535fcecf8e85036151d87a448010b1dec1561efb44dca8ba26c6a04111825
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+      referenced_in:
+      - page: "02_pages/page13.xml"
+        window: "P13W1"
+        object: input-5
+        role: live-support-reference-only
+      provenance:
+        source: 00_draft/storyplot/Workday-spread-2026-12-03-85/inputs/LOCAL-four-current-heads-plus-pen-board.png
+        alias: 04_objects/workday-refs/foglar/LOCAL-four-current-heads-plus-pen-board.png
+        sha256: 6c4535fcecf8e85036151d87a448010b1dec1561efb44dca8ba26c6a04111825
+        source_sha256: 6c4535fcecf8e85036151d87a448010b1dec1561efb44dca8ba26c6a04111825
+        size:
+        - 1740
+        - 410
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+    SAME-Petra-current-native-head:
+      image: 04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png
+      native_size:
+      - 380
+      - 330
+      sha256: 8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+      referenced_in:
+      - page: "02_pages/page13.xml"
+        window: "P13W2"
+        object: input-2
+        role: live-support-reference-only
+      - page: "02_pages/page13.xml"
+        window: "P13W3"
+        object: input-2
+        role: live-support-reference-only
+      - page: "02_pages/page13.xml"
+        window: "P13W4"
+        object: input-2
+        role: live-support-reference-only
+      provenance:
+        source: 00_draft/storyplot/Workday-spread-2026-12-03-85/inputs/SAME-Petra-current-native-head.png
+        alias: 04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png
+        sha256: 8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884
+        source_sha256: 8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884
+        size:
+        - 380
+        - 330
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+      generation_uses:
+      - output: 03_composition/foglar/010_011/P12W2-Petra03-leads-Spike04-away-native-01.png
+        request: 00_draft/storyplot/P12W2-Petra-leads-Spike-away-2026-12-04-108/request01.json
+        role: SAME current03 native ownHEAD crop, face detail only; no scene/candidate
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W2-Petra03-Spike04-straw-hat-take-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request01.json
+        role: SAME current03 native ownHEAD crop, face detail only; no scene/candidate
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W3-Petra03-Spike04-straw-hat-wear-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request02.json
+        role: SAME current03 native ownHEAD crop, face detail only; no scene/candidate
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W4-Petra03-Spike04-straw-hat-leave-in-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request03.json
+        role: SAME current03 native ownHEAD crop, face detail only; no scene/candidate
+        actual_call_shared: true
+      reference_history:
+      - reference:
+          page: 02_pages/page12.xml
+          window: P12W2
+          object: input-3
+          role: live-support-reference-only
+        superseded_by_approval: 00_draft/storyplot/P12-hat-sequence-approved-reflow-2026-12-04-110/approval110.json
+        scope: Former live scene-input slot, actual old MODEL inputs/frozen record remain unchanged.
+    SAME-Spike-current-native-head:
+      image: 04_objects/workday-refs/foglar/SAME-Spike-current-native-head.png
+      native_size:
+      - 330
+      - 290
+      sha256: 5ea994957ebc9a4b22ee944203396591863f3e69f6f6c9334effb0e96546c7a7
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+      referenced_in: []
+      provenance:
+        source: 00_draft/storyplot/Workday-spread-2026-12-03-85/inputs/SAME-Spike-current-native-head.png
+        alias: 04_objects/workday-refs/foglar/SAME-Spike-current-native-head.png
+        sha256: 5ea994957ebc9a4b22ee944203396591863f3e69f6f6c9334effb0e96546c7a7
+        source_sha256: 5ea994957ebc9a4b22ee944203396591863f3e69f6f6c9334effb0e96546c7a7
+        size:
+        - 330
+        - 290
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT generation or new canonical authority
+      reference_history:
+      - reference:
+          page: 02_pages/page12.xml
+          window: P12W2
+          object: input-4
+          role: live-support-reference-only
+        superseded_by_approval: 00_draft/storyplot/P12-hat-sequence-approved-reflow-2026-12-04-110/approval110.json
+        scope: Former live scene-input slot, actual old MODEL inputs/frozen record remain unchanged.
+    actual-NONCHARACTER-pen-LEFT-native:
+      image: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+      native_size:
+      - 120
+      - 245
+      sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation
+        or new canonical authority
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W2
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W1
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W2
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W3
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W4
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W5
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W3
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W4
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page17.xml
+        window: P17W1
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page13.xml
+        window: P13W3
+        object: input-5
+        role: live-support-reference-only
+      - page: 02_pages/page13.xml
+        window: P13W4
+        object: input-5
+        role: live-support-reference-only
+      provenance:
+        source: 00_draft/storyplot/P5W1-current-Daniel14-cast-2026-12-01-03/inputs/actual-NONCHARACTER-pen-LEFT-native.png
+        alias: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+        sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        source_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        size:
+        - 120
+        - 245
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT
+          generation or new canonical authority
+      generation_uses:
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W1-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request02.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W2-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request03.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W3-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request04.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W4-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request05.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P10W4-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request07.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W5-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request08.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/P10W4-Adela-removes-Daniel15-square-glasses-native-01.png
+        request: 00_draft/storyplot/P10W4-Adela-removes-Daniel-glasses-2026-12-03-91/request01.json
+        role: actual SAME-current native head or actual pen support input, byteexact alias
+          from87
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request01.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request02.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W3-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request03.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-02.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request01.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-03.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request03.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request05.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request06.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-P14W1-Daniel-removes-shirt-native-01.png
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request01.json
+        status: success
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request03.json
+        status: success
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: null
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request04.json
+        status: failed-noimage
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: null
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request05.json
+        status: failed-noimage
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: null
+        request: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/request01.json
+        outcome: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/generation-outcome01.json
+        status: failed-output-moderation-noimage
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+        actual_call_shared: true
+      - output: 04_objects/adela/foglar/Adela11-solo-look-own-back-thigh-no-heart-front-knots-layer-02.png
+        request: 00_draft/storyplot/Adela11-solo-back-thigh-gaze-2026-12-04-100/request02.json
+        role: Actual NONCHARACTER PEN technique only, existing native crop
+        actual_call: solo100-02
+      - output: 04_objects/adela/foglar/Adela11-canon-soft-face-lightly-amused-rear-view-native-01.png
+        request: 00_draft/storyplot/Adela11-amused-canon-higher-skin-heart-2026-12-04-102/request01.json
+        role: Actual NONCHARACTER PEN technique only, existing native crop
+        actual_call: amused102-01
+      - output: 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+        request: 00_draft/storyplot/Daniel15-larger-amused-painter-2026-12-04-105/request01.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+        actual_call: painterlargerAMUSED105-01
+      - output: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+        request: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/request01.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/P15W1-Daniel15-paints-crate-numbers-LEFT-hand-native-02.png
+        request: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/request03.json
+        role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native
+          pen crop
+      - output: 03_composition/foglar/010_011/P12W2-Petra03-leads-Spike04-away-native-01.png
+        request: 00_draft/storyplot/P12W2-Petra-leads-Spike-away-2026-12-04-108/request01.json
+        role: Actual NONCHARACTER PEN technique only, no people/identity/pose
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W2-Petra03-Spike04-straw-hat-take-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request01.json
+        role: Actual NONCHARACTER PEN technique only, no people/identity/pose
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W3-Petra03-Spike04-straw-hat-wear-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request02.json
+        role: Actual NONCHARACTER PEN technique only, no people/identity/pose
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W4-Petra03-Spike04-straw-hat-leave-in-hat-native-01.png
+        request: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/request03.json
+        role: Actual NONCHARACTER PEN technique only, no people/identity/pose
+        actual_call_shared: true
+      - output: 04_objects/adela/foglar/Adela11-canon-WHITE-tied-shirt-cotton-briefs-proposal01.png
+        request: 00_draft/storyplot/Adela11-three-wardrobe-canons-2026-12-04-112/request-briefs-shirt-01.json
+        role: Actual NONCHARACTER pen technique only; no people, no costume or background
+          authority.
+        actual_call: wardrobe112-briefs-shirt-01
+      - output: 04_objects/adela/foglar/Adela11-canon-BLACK-two-piece-swimwear-proposal01.png
+        request: 00_draft/storyplot/Adela11-three-wardrobe-canons-2026-12-04-112/request-swim-01.json
+        role: Actual NONCHARACTER pen technique only; no people, no costume or background
+          authority.
+        actual_call: wardrobe112-swim-01
+      - output: 04_objects/adela/foglar/Adela11-canon-BLACK-two-piece-swimwear-SMALLER-bust-proposal02.png
+        request: 00_draft/storyplot/Adela11-swimwear-smaller-bust-2026-12-04-113/request02.json
+        role: Actual NONCHARACTER pen technique only; no people, no costume or background
+          authority.
+        actual_call: wardrobe113-swim02
+      - output: 04_objects/adela/foglar/Adela11-swimwear-SMALLER-bust-straw-hat-grass-bent-knee-pose01.png
+        request: 00_draft/storyplot/Adela11-swimwear-hat-grass-bent-knee-2026-12-04-114/request01.json
+        role: Actual NONCHARACTER pen technique only; no people, no costume or background
+          authority.
+        actual_call: pose114-01
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request01.json
+        role: ACTUAL NONCHARACTER PEN technique only, no people/wardrobe/scene composition
+          authority
+        actual_call: hop115-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene02.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request02.json
+        role: ACTUAL NONCHARACTER PEN technique only, no people/wardrobe/scene composition
+          authority
+        actual_call: hop115-02
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-hop-subtle-underarm-2026-12-04-117/request01.json
+        role: ACTUAL NONCHARACTER PEN technique only, no people/wardrobe/scene composition
+          authority
+        actual_call: underarm117-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/P12W2-cowboy-hat-OBJECT-EDIT-native-01.png
+        request: 00_draft/storyplot/P12-cowboy-hat-object-edit-2026-12-04-111/request01.json
+        role: Actual NONCHARACTER PEN technique only.
+      - output: 03_composition/foglar/010_011/P12W3-cowboy-hat-OBJECT-EDIT-native-01.png
+        request: 00_draft/storyplot/P12-cowboy-hat-object-edit-2026-12-04-111/request02.json
+        role: Actual NONCHARACTER PEN technique only.
+      - output: 03_composition/foglar/010_011/P12W4-cowboy-hat-OBJECT-EDIT-native-01.png
+        request: 00_draft/storyplot/P12-cowboy-hat-object-edit-2026-12-04-111/request03.json
+        role: Actual NONCHARACTER PEN technique only.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-after-hop-HOSE-washing-native-scene01.png
+        request: 00_draft/archive/adela-underarm-hose-2026-12-04/hose-request01.json
+        prompt: prompts/Adela11-Daniel15-after-hop-HOSE-washing-scene01.md
+        actual_call: Adela11-Daniel15-hose-wash-20261204-01
+        role: Actual NONCHARACTER PEN technique only, no people/wardrobe/pose/composition.
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle02.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle02.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle02.md
+        actual_call: hose-more-angles-20261204-02
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER PEN technique only, no people/wardrobe/pose/composition.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle03.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle03.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle03.md
+        actual_call: hose-more-angles-20261204-03
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER PEN technique only, no people/wardrobe/pose/composition.
+      - output: 04_objects/adela/foglar/Adela11-WHITE-briefs-BLACK-top-wardrobe-canon-proposal01.png
+        request: 00_draft/archive/adela-outfit-hose-canon-2026-12-04/wardrobe-request01.json
+        prompt: prompts/Adela11-WHITE-briefs-BLACK-top-wardrobe-canon-proposal01.md
+        actual_call: adela-outfit-canon-20261204-01
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER PEN technique only, no people/wardrobe/pose/composition.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png
+        request: 00_draft/archive/adela-outfit-hose-canon-2026-12-04/scene-request04.json
+        prompt: prompts/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.md
+        actual_call: adela-canon-hose-scene04-20261204
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER PEN technique only, no people/wardrobe/pose/composition.
+      - action: actual-MODEL-input
+        call_id: P12-P12W1-02-20261204
+        output: 03_composition/foglar/010_011/P12W1-Adela11-Daniel15-straw-hat-no-Spike-native-02.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W1-02.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W4-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W1-02-20261204
+        output: 03_composition/foglar/010_011/P12W1-adult-university-canon11-15-straw-hat-native-02.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W1-02.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W4-01.json
+      - action: actual-MODEL-input
+        call_id: Adela11-adult-shoes-skirt-1-20261204
+        output: 04_objects/adela/foglar/Adela11-adult-removing-white-canvas-shoes-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/Adela11-adult-shoes-off-skirt-on-2026-12-04/creation-1-01.json
+      - action: actual-MODEL-input
+        call_id: Adela11-adult-shoes-skirt-2-20261204
+        output: 04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png
+        input_sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        role: Actual NONCHARACTER black pen technique only, no person/identity/pose
+        record: 00_draft/archive/Adela11-adult-shoes-off-skirt-on-2026-12-04/creation-2-01.json
+    SAME-Daniel-current-native-head:
+      image: 04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png
+      native_size:
+      - 370
+      - 330
+      sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation
+        or new canonical authority
+      referenced_in:
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W1
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W2
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W3
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W4
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W5
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W3
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W4
+        object: input-3
+        role: live-support-reference-only
+      - page: 02_pages/page17.xml
+        window: P17W1
+        object: input-2
+        role: live-support-reference-only
+      provenance:
+        source: 00_draft/storyplot/Workday-spread-2026-12-03-85/inputs/SAME-Daniel-current-native-head.png
+        alias: 04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png
+        sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        source_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        size:
+        - 370
+        - 330
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT
+          generation or new canonical authority
+      generation_uses:
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W1-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request02.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W2-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request03.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W3-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request04.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W4-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request05.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P10W4-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request07.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W5-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request08.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/P10W4-Adela-removes-Daniel15-square-glasses-native-01.png
+        request: 00_draft/storyplot/P10W4-Adela-removes-Daniel-glasses-2026-12-03-91/request01.json
+        role: actual SAME-current native head or actual pen support input, byteexact alias
+          from87
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request01.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request02.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W3-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request03.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-02.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request01.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-03.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request03.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request05.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request06.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-P14W1-Daniel-removes-shirt-native-01.png
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request01.json
+        status: success
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request03.json
+        status: success
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: null
+        request: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/request01.json
+        outcome: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/generation-outcome01.json
+        status: failed-output-moderation-noimage
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+        actual_call_shared: true
+      - output: 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+        request: 00_draft/storyplot/Daniel15-larger-amused-painter-2026-12-04-105/request01.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+        actual_call: painterlargerAMUSED105-01
+      - output: 03_composition/foglar/010_011/P15W1-Daniel15-paints-crate-numbers-LEFT-hand-native-02.png
+        request: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/request03.json
+        role: SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330,
+          no resize; own FACE only
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request01.json
+        role: SAME Daniel15 native HEAD detail, existing crop330,0–700,330, own FACE/glasses
+          only, not a second person
+        actual_call: hop115-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene02.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request02.json
+        role: SAME Daniel15 native HEAD detail, existing crop330,0–700,330, own FACE/glasses
+          only, not a second person
+        actual_call: hop115-02
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-hop-subtle-underarm-2026-12-04-117/request01.json
+        role: SAME Daniel15 native HEAD detail, existing crop330,0–700,330, own FACE/glasses
+          only, not a second person
+        actual_call: underarm117-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-after-hop-HOSE-washing-native-scene01.png
+        request: 00_draft/archive/adela-underarm-hose-2026-12-04/hose-request01.json
+        prompt: prompts/Adela11-Daniel15-after-hop-HOSE-washing-scene01.md
+        actual_call: Adela11-Daniel15-hose-wash-20261204-01
+        role: SAME Daniel15 native HEAD, existing crop330,0–700,330, own face/glasses
+          detail only.
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle02.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle02.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle02.md
+        actual_call: hose-more-angles-20261204-02
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native HEAD, existing crop330,0–700,330, own face/glasses
+          detail only.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle03.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle03.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle03.md
+        actual_call: hose-more-angles-20261204-03
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native HEAD, existing crop330,0–700,330, own face/glasses
+          detail only.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png
+        request: 00_draft/archive/adela-outfit-hose-canon-2026-12-04/scene-request04.json
+        prompt: prompts/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.md
+        actual_call: adela-canon-hose-scene04-20261204
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native HEAD, existing crop330,0–700,330, own face/glasses
+          detail only.
+      - action: actual-MODEL-input
+        call_id: P12-P12W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W4-01.json
+      - action: actual-LOCAL-source-not-MODEL-input
+        output: 04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png
+        role: exact native head operand at scale1; not directly attached to W1 model request
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/head-pair-LOCAL-recipe.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+        role: SAME Daniel15 native own HEAD crop, face detail only; same identity, not
+          another person
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W4-01.json
+    SAME-Adela-current-native-head:
+      image: 04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png
+      native_size:
+      - 400
+      - 330
+      sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+      status: local-support-alias
+      canonical: false
+      content: LOCAL byteexact file alias for supported live UI reference path; NOT generation
+        or new canonical authority
+      referenced_in:
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W1
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W2
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W3
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W4
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page15.xml
+        window: P15W5
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W3
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page16.xml
+        window: P16W4
+        object: input-4
+        role: live-support-reference-only
+      provenance:
+        source: 00_draft/storyplot/Workday-spread-2026-12-03-85/inputs/SAME-Adela-current-native-head.png
+        alias: 04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png
+        sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        source_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        size:
+        - 400
+        - 330
+        operation: LOCAL byteexact file alias for supported live UI reference path; NOT
+          generation or new canonical authority
+      generation_uses:
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W1-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request02.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W2-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request03.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W3-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request04.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W4-native-01.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request05.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P10W4-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request07.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/Workday-scarf-kiss-P11W5-native-02.png
+        request: 00_draft/storyplot/Workday-Daniel-Adela-scarf-kiss-2026-12-03-89/request08.json
+        role: actual SAME-current head or actual pen support input, byteexact alias from87
+      - output: 03_composition/foglar/010_011/P10W4-Adela-removes-Daniel15-square-glasses-native-01.png
+        request: 00_draft/storyplot/P10W4-Adela-removes-Daniel-glasses-2026-12-03-91/request01.json
+        role: actual SAME-current native head or actual pen support input, byteexact alias
+          from87
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request01.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request02.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W3-light-clothes-native-01.png
+        request: 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/request03.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-02.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request01.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-03.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request03.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W2-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request05.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-hop-work-P14W1-light-clothes-native-04.png
+        request: 00_draft/storyplot/After-kiss-Adela-rear-view-canon-revision-2026-12-03-96/request06.json
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: 03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request03.json
+        status: success
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: null
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request04.json
+        status: failed-noimage
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: null
+        request: 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/request05.json
+        status: failed-noimage
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+      - output: null
+        request: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/request01.json
+        outcome: 00_draft/storyplot/After-kiss-heart-paint-2026-12-04-98/generation-outcome01.json
+        status: failed-output-moderation-noimage
+        role: SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no
+          resize; own FACE only
+        actual_call_shared: true
+      - output: 04_objects/adela/foglar/Adela11-solo-look-own-back-thigh-no-heart-front-knots-layer-02.png
+        request: 00_draft/storyplot/Adela11-solo-back-thigh-gaze-2026-12-04-100/request02.json
+        role: SAME Adela11 native HEAD detail, existing byteexact alias from native crop310,0–710,330,
+          no resize
+        actual_call: solo100-02
+      - output: 04_objects/adela/foglar/Adela11-canon-soft-face-lightly-amused-rear-view-native-01.png
+        request: 00_draft/storyplot/Adela11-amused-canon-higher-skin-heart-2026-12-04-102/request01.json
+        role: SAME Adela11 native HEAD detail, existing byteexact alias from native crop310,0–710,330,
+          no resize
+        actual_call: amused102-01
+      - output: 04_objects/adela/foglar/Adela11-canon-WHITE-tied-shirt-cotton-briefs-proposal01.png
+        request: 00_draft/storyplot/Adela11-three-wardrobe-canons-2026-12-04-112/request-briefs-shirt-01.json
+        role: SAME Adela11 native lossless head crop310,0–710,330; own FACE/head/hair
+          detail only, not a second person.
+        actual_call: wardrobe112-briefs-shirt-01
+      - output: 04_objects/adela/foglar/Adela11-canon-BLACK-two-piece-swimwear-proposal01.png
+        request: 00_draft/storyplot/Adela11-three-wardrobe-canons-2026-12-04-112/request-swim-01.json
+        role: SAME Adela11 native lossless head crop310,0–710,330; own FACE/head/hair
+          detail only, not a second person.
+        actual_call: wardrobe112-swim-01
+      - output: 04_objects/adela/foglar/Adela11-canon-BLACK-two-piece-swimwear-SMALLER-bust-proposal02.png
+        request: 00_draft/storyplot/Adela11-swimwear-smaller-bust-2026-12-04-113/request02.json
+        role: SAME Adela11 native lossless head crop310,0–710,330; own FACE/head/hair
+          detail only, not a second person.
+        actual_call: wardrobe113-swim02
+      - output: 04_objects/adela/foglar/Adela11-swimwear-SMALLER-bust-straw-hat-grass-bent-knee-pose01.png
+        request: 00_draft/storyplot/Adela11-swimwear-hat-grass-bent-knee-2026-12-04-114/request01.json
+        role: SAME Adela11 native lossless head crop310,0–710,330; own FACE/head/hair
+          detail only, not a second person.
+        actual_call: pose114-01
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request01.json
+        role: SAME Adela11 native HEAD detail, existing crop310,0–710,330, own FACE only,
+          not a second person
+        actual_call: hop115-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene02.png
+        request: 00_draft/storyplot/Adela11-Daniel15-natural-hop-white-bottom-heart-2026-12-04-115/request02.json
+        role: SAME Adela11 native HEAD detail, existing crop310,0–710,330, own FACE only,
+          not a second person
+        actual_call: hop115-02
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png
+        request: 00_draft/storyplot/Adela11-Daniel15-hop-subtle-underarm-2026-12-04-117/request01.json
+        role: SAME Adela11 native HEAD detail, existing crop310,0–710,330, own FACE only,
+          not a second person
+        actual_call: underarm117-01
+        actual_call_shared: true
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-after-hop-HOSE-washing-native-scene01.png
+        request: 00_draft/archive/adela-underarm-hose-2026-12-04/hose-request01.json
+        prompt: prompts/Adela11-Daniel15-after-hop-HOSE-washing-scene01.md
+        actual_call: Adela11-Daniel15-hose-wash-20261204-01
+        role: SAME Adela11 native HEAD, existing crop310,0–710,330, own face detail only.
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle02.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle02.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle02.md
+        actual_call: hose-more-angles-20261204-02
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native HEAD, existing crop310,0–710,330, own face detail only.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-washing-angle03.png
+        request: 00_draft/archive/adela-hose-more-angles-2026-12-04/request-angle03.json
+        prompt: prompts/Adela11-Daniel15-hose-washing-angle03.md
+        actual_call: hose-more-angles-20261204-03
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native HEAD, existing crop310,0–710,330, own face detail only.
+      - output: 04_objects/adela/foglar/Adela11-WHITE-briefs-BLACK-top-wardrobe-canon-proposal01.png
+        request: 00_draft/archive/adela-outfit-hose-canon-2026-12-04/wardrobe-request01.json
+        prompt: prompts/Adela11-WHITE-briefs-BLACK-top-wardrobe-canon-proposal01.md
+        actual_call: adela-outfit-canon-20261204-01
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native HEAD, existing crop310,0–710,330, own face detail only.
+      - output: 03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png
+        request: 00_draft/archive/adela-outfit-hose-canon-2026-12-04/scene-request04.json
+        prompt: prompts/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.md
+        actual_call: adela-canon-hose-scene04-20261204
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native HEAD, existing crop310,0–710,330, own face detail only.
+      - action: actual-MODEL-input
+        call_id: P12-P12W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-P12W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-Adela11-Daniel15-straw-hat-no-Spike-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W4-01.json
+      - action: actual-LOCAL-source-not-MODEL-input
+        output: 04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png
+        role: exact native head operand at scale1; not directly attached to W1 model request
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/head-pair-LOCAL-recipe.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W2-01-20261204
+        output: 03_composition/foglar/010_011/P12W2-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W2-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W3-01-20261204
+        output: 03_composition/foglar/010_011/P12W3-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W3-01.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W4-01-20261204
+        output: 03_composition/foglar/010_011/P12W4-adult-university-canon11-15-straw-hat-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W4-01.json
+      - action: actual-MODEL-input
+        call_id: Adela11-adult-shoes-skirt-1-20261204
+        output: 04_objects/adela/foglar/Adela11-adult-removing-white-canvas-shoes-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/Adela11-adult-shoes-off-skirt-on-2026-12-04/creation-1-01.json
+      - action: actual-MODEL-input
+        call_id: Adela11-adult-shoes-skirt-2-20261204
+        output: 04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png
+        input_sha256: 83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db
+        role: SAME Adela11 native own HEAD crop; same identity detail
+        record: 00_draft/archive/Adela11-adult-shoes-off-skirt-on-2026-12-04/creation-2-01.json
+    LEGACY-Daniel-original-head-approved08-headless-NATIVE-reflow93:
+      image: 04_objects/workday-refs/foglar/LEGACY-Daniel-original-head-approved08-headless-NATIVE-reflow93.png
+      sha256: 1854b5ea36c32af3eda1b8f5a8e1bcddb4b8bd178225427787606e29788e919e
+      native_size:
+      - 1364
+      - 1266
+      status: local-legacy-support-alias
+      canonical: false
+      content: BYTEEXACT existing legacy native HEAD+headlessBODY board alias for supported editor path, NOTnewMODEL/currentcanon
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: daniel
+        role: live-LEGACY-support-reference-only-NOTcurrentcanon
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: "P18W2"
+        object: daniel
+        role: live-LEGACY-support-reference-only-NOTcurrentcanon
+      provenance:
+        operation: LOCAL exact file alias, no pixel editing/resampling/modelcall
+        source: 00_draft/storyplot/P9W3-Daniel-occlusion-Adela-canon-2026-11-26-81/inputs/Daniel-original-head-approved08-headless-NATIVE.png
+        source_sha256: 1854b5ea36c32af3eda1b8f5a8e1bcddb4b8bd178225427787606e29788e919e
+        alias: 04_objects/workday-refs/foglar/LEGACY-Daniel-original-head-approved08-headless-NATIVE-reflow93.png
+        alias_sha256: 1854b5ea36c32af3eda1b8f5a8e1bcddb4b8bd178225427787606e29788e919e
+        evidence: 00_draft/storyplot/Swim-work-reorder-return-2026-12-03-93/live-legacy-reference-alias93.json
+    SAME-Daniel15-Adela11-native-heads-P12:
+      image: 04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png
+      sha256: 1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86
+      native_size:
+      - 770
+      - 330
+      mode: RGBA
+      status: local-support-native-head-pair
+      canonical: false
+      current_identity_authority: false
+      provenance:
+        type: LOCAL-exact-native-heads-side-by-side-no-resampling
+        recipe: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/head-pair-LOCAL-recipe.json
+      generation_uses:
+      - action: actual-MODEL-input
+        call_id: P12-P12W1-02-20261204
+        output: 03_composition/foglar/010_011/P12W1-Adela11-Daniel15-straw-hat-no-Spike-native-02.png
+        input_sha256: 1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86
+        role: LOCAL exact side-by-side native own head crops from DIRECT same Daniel15
+          LEFT and Adela11 RIGHT, no resampling/edit/newidentity; actual one raster input
+        record: 00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W1-02.json
+      - action: actual-MODEL-input
+        call_id: P12-adult-W1-02-20261204
+        output: 03_composition/foglar/010_011/P12W1-adult-university-canon11-15-straw-hat-native-02.png
+        input_sha256: 1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86
+        role: LOCAL exact side-by-side native own head crops from DIRECT same Daniel15
+          LEFT and Adela11 RIGHT, no resampling/edit/newidentity; actual one raster input
+        record: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/creation-W1-02.json
+      - action: actual-MODEL-input
+        call_id: P2W2-studies-20261205-01
+        output: 03_composition/foglar/002_003/P2W2-Daniel15-Adela11-side-conversation-studies-whole-native-01.png
+        input_sha256: 1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86
+        role: Actual one raster of native same D15/A11 head crops, face detail only; same
+          direct WHOLE avatars remain body/identity authority.
+        record: 00_draft/archive/P2W2-side-conversation-studies-2026-12-05/creation01.json
+    SAME-Nurse14-native-head-P7:
+      image: 04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png
+      sha256: f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707
+      native_size:
+      - 380
+      - 340
+      status: reference
+      canonical: false
+      provenance:
+        type: LOCAL-unscaled-native-crop
+        source: 04_objects/nurse/foglar/nurse-avatar-14.png
+        source_sha256: 2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950
+        box:
+        - 320
+        - 0
+        - 700
+        - 340
+        recipe: 00_draft/archive/P7W1-nurse-Petra-care-2026-12-05/nurse-native-head-recipe.json
+        actual_model_calls: 0
+      generation_uses:
+      - record: 00_draft/archive/P7W1-nurse-Petra-care-2026-12-05/nurse-creation01.json
+        role: actual nurse own-head input, one use
+    SAME-Daniel15-Nurse14-Petra03-heads-P7:
+      image: 04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png
+      sha256: 7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e
+      native_size:
+      - 1130
+      - 340
+      status: reference
+      canonical: false
+      provenance:
+        type: LOCAL-literal-native-board-no-resampling
+        recipe: 00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json
+        actual_model_calls: 0
+        parts:
+        - source: 04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png
+          sha256: 7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12
+          source_size:
+          - 370
+          - 330
+          placement:
+          - 0
+          - 0
+          scale: 1
+        - source: 04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png
+          sha256: f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707
+          source_size:
+          - 380
+          - 340
+          placement:
+          - 370
+          - 0
+          scale: 1
+        - source: 04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png
+          sha256: 8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884
+          source_size:
+          - 380
+          - 330
+          placement:
+          - 750
+          - 0
+          scale: 1
+      generation_uses:
+      - record: 00_draft/archive/P7W1-joined-care-scale-2026-12-05/creation01.json
+        shared_actual_call_id: P7W1-joined-care-scale-whole01-20261205
+        role: actual one direct input file, one use
+    P7-empty-tent-and-actual-pen-native-board01:
+      image: 04_objects/workday-refs/foglar/P7-empty-tent-and-actual-pen-native-board01.png
+      sha256: 870ab20daede0241e756f5bc81b62236bcdd134ba431fdf44cc41a53d4dba903
+      native_size:
+      - 1414
+      - 1216
+      status: reference
+      canonical: false
+      provenance:
+        type: LOCAL-literal-native-board-no-resampling
+        recipe: 00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json
+        actual_model_calls: 0
+        parts:
+        - source: 04_objects/tent/foglar/P5W4-new-canon-empty-room-04.png
+          sha256: 6d034174a290fb5ed5f50347848f37b9cee7c42a5a442ef7de45c5248350495d
+          placement:
+          - 0
+          - 0
+          scale: 1
+        - source: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          placement:
+          - 1294
+          - 0
+          scale: 1
+      generation_uses:
+      - record: 00_draft/archive/P7W1-joined-care-scale-2026-12-05/creation01.json
+        shared_actual_call_id: P7W1-joined-care-scale-whole01-20261205
+        role: actual one direct input file, one use

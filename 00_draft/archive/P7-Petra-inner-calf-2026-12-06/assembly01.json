@@ -1,0 +1,81 @@
+{
+  "operation": "LOCAL-common-renderer-native-view-assembly",
+  "output": "03_composition/foglar/006_007/P7-bent-knees-Petra-tweezers-inner-calf-LOCAL01.png",
+  "sha256": "ed70aaa04256c613f3004cfbf9997bcb3e2021e792be70135aac7cca5bb28f4f",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "views": [
+    {
+      "key": "Petra-body-behind",
+      "image": "04_objects/petra/foglar/P7-Petra03-inner-right-calf-tweezers-independent-white-LOCAL02.png",
+      "position": [
+        215,
+        22.25
+      ],
+      "scale": 0.65,
+      "anchor": "top_left",
+      "sha256": "2f693d37aef4bc4ef7ef897b7b08bccc39cd7a481be3c39fbd01e0df5f61546c"
+    },
+    {
+      "key": "Daniel-exact-existing-legs",
+      "image": "04_objects/daniel/foglar/P7-Daniel15-POV-bent-knees-fuller-softer-transparent-white-LOCAL08.png",
+      "position": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "anchor": "top_left",
+      "sha256": "7607ed49991e206beefe4bc15726b75d41d7f39bb6acad7f757a5d3f3a01958b"
+    },
+    {
+      "key": "Petra-same-arms-in-front",
+      "image": "04_objects/petra/foglar/P7-Petra03-inner-right-calf-tweezers-independent-white-LOCAL02.png",
+      "position": [
+        215,
+        22.25
+      ],
+      "scale": 0.65,
+      "anchor": "top_left",
+      "clip": [
+        850,
+        400,
+        1020,
+        620
+      ],
+      "sha256": "2f693d37aef4bc4ef7ef897b7b08bccc39cd7a481be3c39fbd01e0df5f61546c"
+    }
+  ],
+  "raster_views": 3,
+  "unique_raster_sources": 2,
+  "TTF_operations": 0,
+  "frame_included": false,
+  "paper_included": false,
+  "new_MODEL_calls": 0,
+  "Petra_whole_uniform_transform_only": true,
+  "Daniel_native_pixels_alpha_grid_unchanged": true,
+  "contacts": {
+    "tweezer_tip_ROI": [
+      918,
+      486,
+      943,
+      507
+    ],
+    "support_hand_ROI": [
+      922,
+      532,
+      975,
+      582
+    ]
+  },
+  "contact_metrics": {
+    "tweezer_tip_dark_overlap_pixels": 67,
+    "support_hand_alpha_overlap_pixels": 1288
+  },
+  "active_in_pages": false,
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

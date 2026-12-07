@@ -1,0 +1,29 @@
+{
+  "author_request": "To je moc, neco stredniho",
+  "operation": "NONCHARACTER towel-only size edit, retain current entire Petra source geometry; not a new character redraw",
+  "prompt": "prompts/P6W5-medium-towel-object-edit01.md",
+  "prompt_sha256": "4067538ea8e6de8d8b829cb9a51675daf82ab6f4337070dfff3a6bc8cc670a0e",
+  "actual_direct_inputs": [
+    {
+      "path": "04_objects/petra/foglar/P6W5-Petra03-larger-towel-independent-native01-white-LOCAL01.png",
+      "sha256": "87d1273e706e8d59fb6218b53da225e2feffedf0f8da6e2fa621c80a9b538f5f",
+      "role": "SOLE actual object-edit target; woman invariant, only towel size changes",
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "tool": "built-in image_gen",
+  "actual_calls_requested": 1,
+  "new_canonical_avatar_input_uses": 0,
+  "transparent_background": true,
+  "target_towel_bounds_native": [
+    175,
+    560,
+    585,
+    1045
+  ],
+  "preserve_current_person_scale": true,
+  "current_page6_sha256": "67c784d04f0d18a3f5c34483ff1e69a2ff728869b11073368f27626f6f42a276"
+}

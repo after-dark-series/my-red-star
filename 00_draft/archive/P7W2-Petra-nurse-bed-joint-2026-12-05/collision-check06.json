@@ -1,0 +1,123 @@
+{
+  "type": "read-only-actual-native-Daniel-overlay",
+  "native": "04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png",
+  "native_sha256": "42140c47a78d0451fdd4223abe4b36046ed12c0a989d901a336e290efebac20f",
+  "external": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-750cc6d9-3554-4c35-9bab-77f4e6bef09e.png",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "group_render_XML": "<layer key=\"P7W2-PN-bed06-QA-only\" id=\"P7W2-PN-bed06-QA-only\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Stan a ostatní kulisa — bez postele\">\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    <nativeSize width=\"1294\" height=\"1216\" /></layer>\n    ",
+  "actual_Daniel_render_XML": "<layer key=\"P7W2-joint-care-Daniel-left01\" id=\"P7W2-joint-care-Daniel-left01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"823.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — původní kresba posunutá doleva\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+  "Daniel_native": "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png",
+  "Daniel_native_sha256": "73d5f811870385021f29a2db5c09072cbb928af8b53ea70e61bb139e0aa2ea8e",
+  "page7_sha256": "0a185d6d7e1a3978273fcf6c1d25d21a686e08255a56a51d384635530a1d4cf7",
+  "checks": {
+    "nurse_RIGHT_glove": {
+      "native_group_box": [
+        879,
+        569,
+        1004,
+        680
+      ],
+      "page_box": [
+        1423,
+        425,
+        1496,
+        490
+      ],
+      "Daniel_alpha_max_in_box": 0,
+      "Daniel_nonzero_alpha_pixels": 0
+    },
+    "nurse_forceps_cotton": {
+      "native_group_box": [
+        920,
+        568,
+        998,
+        722
+      ],
+      "page_box": [
+        1447,
+        424,
+        1493,
+        514
+      ],
+      "Daniel_alpha_max_in_box": 0,
+      "Daniel_nonzero_alpha_pixels": 0
+    },
+    "nurse_LEFT_glove_and_bowl": {
+      "native_group_box": [
+        889,
+        704,
+        1136,
+        820
+      ],
+      "page_box": [
+        1429,
+        504,
+        1574,
+        572
+      ],
+      "Daniel_alpha_max_in_box": 0,
+      "Daniel_nonzero_alpha_pixels": 0
+    },
+    "Petra_hands_bottle": {
+      "native_group_box": [
+        780,
+        270,
+        926,
+        444
+      ],
+      "page_box": [
+        1365,
+        249,
+        1451,
+        351
+      ],
+      "Daniel_alpha_max_in_box": 0,
+      "Daniel_nonzero_alpha_pixels": 0
+    }
+  },
+  "all_four_hand_tool_boxes_clear_of_actual_Daniel_alpha": true,
+  "preview": "exports/P7W2-Petra-nurse-bed-joint-2026-12-05/proposal06-Daniel-overlap-check.png",
+  "preview_sha256": "c68bdf88598aeafd7a47a4e19c0927457d62ebe0d39ce6b7329a2ea5178472f4",
+  "no_live_XML_changes": true,
+  "patient_not_generation_input": true,
+  "patient_transform_unchanged": true,
+  "live_activation": false,
+  "review_scope": "Hands and tools clear at original whole background registration. Independent read-only preview; room fit/author acceptance not inferred.",
+  "actual_preview_raster_views": [
+    {
+      "key": "P7W2-PN-bed06-QA-only",
+      "image": "04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png",
+      "sha256": "42140c47a78d0451fdd4223abe4b36046ed12c0a989d901a336e290efebac20f",
+      "XML": "<layer key=\"P7W2-PN-bed06-QA-only\" id=\"P7W2-PN-bed06-QA-only\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Stan a ostatní kulisa — bez postele\">\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    <nativeSize width=\"1294\" height=\"1216\" /></layer>"
+    },
+    {
+      "key": "P7W2-joint-care-Daniel-left01",
+      "image": "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png",
+      "sha256": "73d5f811870385021f29a2db5c09072cbb928af8b53ea70e61bb139e0aa2ea8e",
+      "XML": "<layer key=\"P7W2-joint-care-Daniel-left01\" id=\"P7W2-joint-care-Daniel-left01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"823.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — původní kresba posunutá doleva\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    "
+    },
+    {
+      "key": "P7W2-nape-frame",
+      "image": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "XML": "<layer key=\"P7W2-nape-frame\" id=\"P7W2-nape-frame\" window=\"P7W2\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"892\" y=\"75\" scale=\".5\" anchor=\"top_left\" label=\"Rám druhého okna — od zátylku\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"1580\" height=\"1490\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+    },
+    {
+      "key": "page7-paper-tone",
+      "image": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "XML": "<layer key=\"page7-paper-tone\" id=\"page7-paper-tone\" image=\"04_objects/backgrounds/foglar/paper-warm.png\" x=\"0\" y=\"0\" scale=\".5\" anchor=\"top_left\" blendMode=\"multiply\" label=\"Tón papíru\">\n      <nativeSize width=\"3496\" height=\"4960\" />\n    </layer>\n  "
+    }
+  ],
+  "actual_preview_raster_view_count": 4,
+  "actual_TTF_operations": 0,
+  "preview_is_diagnostic_not_primary": true
+}

@@ -1,0 +1,76 @@
+{
+  "type": "LOCAL XML aperture render, not MODEL",
+  "actual_model_calls": 0,
+  "aperture": [
+    82,
+    91,
+    840,
+    804
+  ],
+  "output": "03_composition/foglar/006_007/P7W1-nurse14-Petra03-care-LOCAL-art05.png",
+  "sha256": "fccaf2e10387412a953b3fb833511b100687df2ba1ddd7e3b3d2c59d40f75f59",
+  "size": [
+    758,
+    713
+  ],
+  "dpi": 300,
+  "paper_and_frame_excluded_applied_once_outside_composition": true,
+  "ordered_views": [
+    "<layer key=\"P7W1-Daniel15-head-left-right-flank-whole04\" id=\"P7W1-Daniel15-head-left-right-flank-whole04\" window=\"P7W1\" image=\"04_objects/daniel/foglar/P7W1-Daniel15-cot-original04-LOCAL-native-view05.png\" x=\"81.92557565789474\" y=\"91.0\" scale=\"0.5863486842105263\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel15 — hlava vlevo, odřený pravý bok ke čtenáři\">\n      <nativeSize width=\"1293\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W1-petra-care-layer01\" id=\"P7W1-petra-care-layer01\" window=\"P7W1\" image=\"04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png\" x=\"586\" y=\"195\" scale=\".34\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra — dezinfekce u nohou\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"82\" y=\"91\" />\n        <point x=\"840\" y=\"91\" />\n        <point x=\"840\" y=\"554\" />\n        <point x=\"785\" y=\"548\" />\n        <point x=\"728\" y=\"538\" />\n        <point x=\"668\" y=\"535\" />\n        <point x=\"82\" y=\"535\" />\n      </clipPolygon>\n    </layer>\n    ",
+    "<layer key=\"P7W1-nurse-care-layer01\" id=\"P7W1-nurse-care-layer01\" window=\"P7W1\" image=\"04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png\" x=\"354.5\" y=\"383.8\" scale=\"0.34\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice — pinzeta a miska\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    "
+  ],
+  "base_alias": {
+    "source": "03_composition/foglar/006_007/P7W1-Daniel15-head-LEFT-feet-RIGHT-exposed-RIGHT-flank-native-04.png",
+    "alias": "04_objects/daniel/foglar/P7W1-Daniel15-cot-original04-LOCAL-native-view05.png",
+    "sha256": "4bfff84185a3f104ab371501124284754419ac8fcf2581559f1b1eed998c840f",
+    "operation": "BYTEEXACT one-view file alias, zero local raster edits"
+  },
+  "native_layers": [
+    {
+      "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-ce6c23fd-9154-43d5-a5a6-31f9d2b2b671.png",
+      "project_copy": "04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png",
+      "sha256": "6fbc3e56ec779aaaace31e895864363c0f6fd6362a9a9f80292085796c5da10b",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1516,
+        1024
+      ],
+      "native_bytes_alpha_unchanged": true
+    },
+    {
+      "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-85ce4e72-2da0-4254-a65c-880db4eb8c61.png",
+      "project_copy": "04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png",
+      "sha256": "c02e050b8e414da351d96c450545a232df3f75181d38e0c0d779fb8d9ae86423",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bounds": [
+        31,
+        14,
+        1008,
+        1536
+      ],
+      "native_bytes_alpha_unchanged": true
+    }
+  ],
+  "petra_occlusion": "XML polygon follows far foot-end mattress boundary; full original figure retained",
+  "no_global_canon": true,
+  "no_new_optical_detail": true
+}

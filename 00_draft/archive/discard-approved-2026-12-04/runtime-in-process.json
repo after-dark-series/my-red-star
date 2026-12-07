@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "route": "/export/index",
+      "status": 200,
+      "page8_windows": [
+        "P8W3",
+        "P8W4"
+      ]
+    },
+    {
+      "route": "/iphone/page/8",
+      "status": 200,
+      "only_surviving_window_links": true
+    },
+    {
+      "route": "/iphone/page/6/window/4/composition",
+      "status": 200
+    }
+  ],
+  "actual_network_request": false,
+  "MODEL_calls": 0
+}

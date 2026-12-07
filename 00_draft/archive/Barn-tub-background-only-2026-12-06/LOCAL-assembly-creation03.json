@@ -1,0 +1,98 @@
+{
+  "operation": "LOCAL-registered-original-source-foreground-composite",
+  "output": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-LOCAL03.png",
+  "output_sha256": "e84e9ca6af3f9b54e16515734d3acd8c61594b6681ccb0f736ab2f7ecd478459",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_LOCAL_XML_assembly_operations": 1,
+  "raster_views": 19,
+  "unique_raster_sources": 3,
+  "TTF_operations": 0,
+  "source_inventory": [
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-interior-background-working-white-LOCAL02.png",
+      "sha256": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376",
+      "role": "NEW neutral-white model background source"
+    },
+    {
+      "path": "03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+      "sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+      "role": "EXACT ORIGINAL retained A12/D15/van artwork, whole0,0/uniform1, native same-grid source-pixel clipped views"
+    },
+    {
+      "path": "04_objects/backgrounds/neutral/paper-white.png",
+      "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+      "role": "EXISTING pure white technical silhouette underpaint, only background clearance"
+    }
+  ],
+  "geometry_recipe": "00_draft/archive/Barn-tub-background-only-2026-12-06/source-foreground-geometry.json",
+  "geometry_sha256": "104a6f771a32b547bc7234f1db2c19b233ed89d64c8d09c9f5bfeceeed848882",
+  "geometry_mask_evidence": "00_draft/archive/Barn-tub-background-only-2026-12-06/protected-foreground-geometry-mask.png",
+  "protected_source_pixel_count": 667207,
+  "protected_source_RGB_byteexact": true,
+  "core_ROIs": {
+    "Daniel-face": {
+      "box": [
+        405,
+        120,
+        465,
+        159
+      ],
+      "RGB_byteexact": true
+    },
+    "Daniel-torso": {
+      "box": [
+        300,
+        204,
+        372,
+        263
+      ],
+      "RGB_byteexact": true
+    },
+    "Adela-hat": {
+      "box": [
+        1100,
+        55,
+        1182,
+        105
+      ],
+      "RGB_byteexact": true
+    },
+    "Adela-back": {
+      "box": [
+        1050,
+        287,
+        1155,
+        376
+      ],
+      "RGB_byteexact": true
+    },
+    "Adela-grounded-leg": {
+      "box": [
+        1080,
+        655,
+        1128,
+        842
+      ],
+      "RGB_byteexact": true
+    },
+    "tub-side": {
+      "box": [
+        460,
+        830,
+        900,
+        890
+      ],
+      "RGB_byteexact": true
+    }
+  },
+  "source_RGB_alpha_grid_unchanged": true,
+  "no_bodypart_resampling_facepaste_or_new_anatomy": true,
+  "paper_filter_baked": false,
+  "original_source_profile_reused_no_repeat_whitening": true,
+  "user_scope": "Background-only exact foreground preservation. Final is a native-view composition; when activating, use recorded native views rather than replacing them with this flattened proof."
+}

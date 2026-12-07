@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04c.png",
+  "source_sha256": "d613afc03181fc893b2b8e0defb4f543ac9a23ec2afbaf00b2d0e3101662dfc0",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-brief-line-2026-12-06/target-mask-refined.png",
+  "mask_input_sha256": "6b33ac83d40e509d90c78563d88a672ee928af26cb8e5102f5c697fb831fd428",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-brief-line-2026-12-06/protect-contours-mask.png",
+      "sha256": "4bb9878fd488e15d514b025e6a95f21bf1461333ec0d74de022f94b3aadf2f05"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    999,
+    430,
+    1089,
+    536
+  ],
+  "changed_pixels": 225,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-left-seam-erased-PythonLOCAL08b.png",
+  "output_sha256": "7a679418629ff0c58d985d91218dbbe680bc73058d5a13e95bd597d41364d09e",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-brief-line-2026-12-06/effective-mask-refined.png",
+  "effective_mask_sha256": "5d2ad1210825930e4b8c1890a35b680e59f55577e5dbcf06a19928ecdf2e5f94",
+  "effective_mask_bbox": [
+    999,
+    423,
+    1089,
+    541
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "author_request": "Zkus tam pridat Petru na tenhle styl: http://my-red-star.localhost/mac/page/7/window/5, ktera pinzetou osetruje vnitrni cast lytka",
+  "state": "prepared",
+  "actual_builtin_calls": 0,
+  "actual_direct_input_files": 5,
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "bytes": 1293189,
+      "role": "DIRECT WHOLE original Petra03 own FACE/BODY/hair/clothing"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png",
+      "sha256": "8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884",
+      "bytes": 174502,
+      "role": "SAME03 original own native head"
+    },
+    {
+      "path": "04_objects/petra/foglar/P7W1-Petra03-canon-dark-skirt-dish-tweezers-layer-01-white-base-LOCAL01.png",
+      "sha256": "ecba2a3459fe1e0268606ea86239afecd35a8e7c21921630788b30d69aa88205",
+      "bytes": 821714,
+      "role": "Actual author-named P7W5 Petra appearance/style reference, not its bowl-hand pose"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "bytes": 49521,
+      "role": "Actual NONCHARACTER pen technique only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7-Petra-tweezers-inner-calf-layout01.png",
+      "sha256": "2d1a72fcab1f0aea8ab8cfffde0c579479654747cb61f43024ea2c7024762646",
+      "bytes": 30007,
+      "role": "New nonperson point/box geometry: tween tip930,500 and support palm955,575"
+    }
+  ],
+  "prompt": "prompts/P7-Petra03-inner-right-calf-tweezers-independent01.md",
+  "submitted_prompt": "Use case: illustration-story / independent compositing character layer.\nCreate ONE coherent RGBA CUTOUT of PETRA ONLY, exactly 18-year-old ADULT student, leaning forward in a quiet careful medical-assistance action. Landscape 3:2 canvas 1536x1024. She will later be layered behind an existing first-person pair of bent legs, with her own hands in front of one calf. The patient is NOT supplied and must NOT be drawn. No bed, wall, floor, furniture, additional person, patient leg, diagram marks or background. Transparent exterior, white skin and shirt interiors.\n\nINPUT ROLES: 1 DIRECT WHOLE original Petra03 is her own face/body/hair and outfit authority. 2 SAME original Petra03 native own-head crop reinforces that same face, not a second person. 3 The actual currently used Petra from P7W5 is the author-named appearance/style reference: white two-pocket shirt with rolled sleeves, dark neckerchief, belt and continuous dark A-line skirt, light wavy hair in a low ponytail, concentrated downturned gaze. Do not copy its old hand/mixing-bowl pose. 4 Actual NONCHARACTER pen-only detail supplies hand-drawn ink technique. 5 The point/box layout is geometry ONLY, contains no patient pixels, and must not appear in the final drawing.\n\nGEOMETRY, important for contact: keep Petra in the central area of the landscape canvas, at the exact approximate scale of the diagram. Her complete head/hair belongs inside x640..890,y35..245, with face looking DOWN and IMAGE RIGHT. Her torso and dark skirt occupy roughly x620..895,y245..790, with the lower body naturally cropped or concealed later by the separate patient layer. She is leaning in from beyond the patient's knees rather than posing at the camera. Preserve natural adult head/shoulder/hand proportions; don't fill the entire canvas with an oversized portrait.\n\nRIGHT OWN HAND holds ONE small fine pair of tweezers, fingers around x880..905,y460..495, the narrow metal tips ending at x930,y500 and pointing gently DOWN-RIGHT. Her eyes look directly toward that tip. This is the intended inner surface of the patient's anatomical RIGHT calf (IMAGE RIGHT in the final first-person view). It is LOWER LEG / calf treatment, never the thigh or crotch. Show her natural complete right upper arm, elbow, forearm and hand connected to her shoulder.\nLEFT OWN HAND is an open gentle supporting hand with palm/fingertips around x955,y575, a little below the tweezers, ready to steady the same calf. Its wrist and forearm must connect naturally to her other elbow/shoulder. Both actual hands belong to Petra; exactly two arms and two hands. Bare hands as in the author-named reference, no gloves. Do NOT draw the patient's skin or calf under either hand. Do not add a bowl, a second tool or floating detached fingers. Small purposeful gesture, neutral focused expression, mouth closed, not smiling at the viewer.\n\nSTYLE: vintage Czech adventure-comic black pen, varied confident contours, quiet opaque white skin/blouse, dark scarf/skirt, selective black shadow shapes and sparse directional hatching. Keep the same young feminine face and low wavy ponytail as her own canon and P7W5 reference. No dense gray wash, yellow paper, glossy rendering or photorealism.\n\nFinal standalone transparent layer is ONLY Petra plus her own complete arms/hands and one tweezers. No visible patient, no background, no ground shadow, no labels, boxes, dots, arrows, letters, borders, medical gore or watermark. Keep enough transparent margin for the layout to register onto the existing separate legs without moving their original pixels.\n",
+  "prompt_sha256": "f53ef121e3b23ff139a0c55a6c07c0631238eed70a76418e2fdff51ace6283f1",
+  "transparent_background": true,
+  "operation": "fresh-independent-Petra-with-author-named-style-reference-and-nonperson-contact-layout",
+  "direct_Daniel_pixel_inputs": 0,
+  "leg_pixels_not_supplied": true,
+  "placement": "Standalone unplaced layer, assembled with exact existing fuller legs; no page activation.",
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

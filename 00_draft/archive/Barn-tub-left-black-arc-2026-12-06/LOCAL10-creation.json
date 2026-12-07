@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_resampling_or_anatomy_redraw": true,
+  "no_new_ink": true,
+  "no_repeat_whitening": true,
+  "paper_filter_baked": false,
+  "unplaced": true,
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "operation": "LOCAL-Python-erase-author-confirmed-left-black-garment-arc",
+  "source": "03_composition/foglar/018_019/Barn-tub-original-foreground-left-seam-erased-PythonLOCAL08b.png",
+  "source_sha256": "7a679418629ff0c58d985d91218dbbe680bc73058d5a13e95bd597d41364d09e",
+  "output": "03_composition/foglar/018_019/Barn-tub-original-foreground-left-black-arc-erased-PythonLOCAL10.png",
+  "output_sha256": "b2915dc197d7aeb8829e0327d1dfff5f7fc7577375e928f70990796ec3972f5f",
+  "helper_recipe": "00_draft/archive/Barn-tub-left-black-arc-2026-12-06/erase-recipe.json",
+  "helper_recipe_sha256": "7da82991cd4bd2c057d348c68e1636b845011697d9bea275a6a4599119f88ffd",
+  "changed_pixels": 543,
+  "changed_bbox": [
+    991,
+    436,
+    1086,
+    549
+  ],
+  "outside_effective_exact": true,
+  "protected_trunk_hip_hatching_lower_outline_exact": true,
+  "contour_8connected": {
+    "trunk-hip": {
+      "source": {
+        "connected": true,
+        "actual_a": [
+          998,
+          423
+        ],
+        "actual_b": [
+          965,
+          480
+        ]
+      },
+      "final": {
+        "connected": true,
+        "actual_a": [
+          998,
+          423
+        ],
+        "actual_b": [
+          965,
+          480
+        ]
+      }
+    },
+    "lower-glute-outline": {
+      "source": {
+        "connected": true,
+        "actual_a": [
+          1046,
+          573
+        ],
+        "actual_b": [
+          1107,
+          524
+        ]
+      },
+      "final": {
+        "connected": true,
+        "actual_a": [
+          1046,
+          573
+        ],
+        "actual_b": [
+          1107,
+          524
+        ]
+      }
+    }
+  },
+  "status": "final-cleaned-foreground-parent"
+}

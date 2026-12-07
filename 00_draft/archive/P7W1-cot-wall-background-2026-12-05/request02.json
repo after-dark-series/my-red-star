@@ -1,0 +1,24 @@
+{
+  "task": "Refine only head-end trunk height so towel peeks above current foreground head",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen-NONCHARACTER-object-edit",
+  "prompt": "prompts/P7W1-empty-background-head-end-chest-visible-towel-refine02.md",
+  "prompt_sha256": "269867441395a2ce727e1353ad9f620d26adbb490b7f40e09bf935028dd5da89",
+  "inputs": [
+    {
+      "path": "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native01.png",
+      "sha256": "0b17757b23e8ffe33d1dd649ed3774f4fd18b17b843bd7fe55661ab5d99c1da8",
+      "role": "SOLE current empty background edit target; chest/towel-only edit"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "NONCHARACTER actual pen only"
+    }
+  ],
+  "actual_call_status": "prepared-not-called",
+  "character_inputs": 0,
+  "character_redraws": 0,
+  "reason": "First background layout correct, but towel hidden by existing head in LOCAL scene QA; source01 not author-rejected",
+  "global_canon_changed": false
+}

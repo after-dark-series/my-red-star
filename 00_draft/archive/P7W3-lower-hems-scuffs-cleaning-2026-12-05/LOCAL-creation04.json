@@ -1,0 +1,68 @@
+{
+  "operation": "LOCAL native Python lower-leg-opening-hem erase with exact scuff/contour protection, not MODEL",
+  "source": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png",
+  "source_sha256": "e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4",
+  "output": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-both-hems-erased-scuffs-preserved-PythonLOCAL04.png",
+  "output_sha256": "2d24cc14fda2e40c78a108c8ad1ccf8b78eb417c2ad369ed7766d58679da19dd",
+  "recipe": "00_draft/archive/P7W3-lower-hems-scuffs-cleaning-2026-12-05/Python-cleaning-recipe04.json",
+  "mask_spec": "00_draft/archive/P7W3-lower-hems-scuffs-cleaning-2026-12-05/mask-spec04.json",
+  "actual_page_art_views": [
+    {
+      "key": "P7W3-Daniel15-overhead-proposal01",
+      "source": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-both-hems-erased-scuffs-preserved-PythonLOCAL04.png",
+      "x": "82",
+      "y": "870.8333333333334",
+      "scale": "0.4934895833333333",
+      "clip": {
+        "x0": "82",
+        "y0": "871",
+        "x1": "840",
+        "y1": "1376"
+      },
+      "nativeSize": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_page_art_view_count": 1,
+  "TTF_operations": 0,
+  "frame_and_paper_applied_once_outside_native": true,
+  "actual_LOCAL_erase_operations_this_task": 2,
+  "internal_QA03": {
+    "actual_LOCAL_operation": 1,
+    "original_helper_record": "Python-cleaning-recipe03.json",
+    "original_output_path": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-both-hems-erased-scuffs-preserved-PythonLOCAL03.png",
+    "retained_QA_path": "04_objects/daniel/foglar/P7W3-lower-hems-scuff-protection-QA-PythonLOCAL03.png",
+    "sha256": "4257721fe3b05a2a7cd38a6c6f68f6044f025a71ba8fb08ac94e38119b640cde",
+    "byteexact_move": true,
+    "status": "internal-QA-protection-too-broad-kept-hem-stubs-and-body-outline-margin-too-narrow",
+    "author_rejected": false,
+    "MODEL_calls": 0,
+    "page_cards": 0,
+    "snapshots": 0,
+    "used_as_04_input": false,
+    "actual_parent": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png"
+  },
+  "QA03_used_as04_input": false,
+  "MODEL_calls": 0,
+  "MODEL_image_input_uses": 0,
+  "native_color_normalization": false,
+  "changed_pixels": 7617,
+  "changed_bbox": [
+    855,
+    389,
+    968,
+    654
+  ],
+  "outside_effective_mask_RGB_exact": true,
+  "protected_scuffs_RGB_exact": true,
+  "protected_contours_RGB_exact": true,
+  "native_size_mode_grid_and_alpha_exact": true,
+  "same_activation_flags": [
+    "true",
+    "true"
+  ],
+  "author_approved_exact_new_pixels": false,
+  "production_print_approved": false
+}

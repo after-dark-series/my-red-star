@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-06",
+  "author_request": "Pojďme na P18W2, kde už Adéla sedí ve vaně a Daniel jí polévá záda vodou.",
+  "actual_prompt": "prompts/P18W2-Adela12-seated-bath-Daniel15-pours-back-whole01.md",
+  "prompt_sha256": "9453be581c45bc517618d5f24ec43e4c53494bc237dbd3385fabb0817e52220e",
+  "actual_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE current Daniel15 face/head/hair/body/glasses; new action/clothes from text"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "native_size": [
+        370,
+        330
+      ],
+      "mode": "RGBA",
+      "role": "SAME Daniel15 lossless own head detail, crop330,0-700,330"
+    },
+    {
+      "path": "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "sha256": "a0a43ed5cf43e54f87b0adbfbfd72f7108387160cfc0956bc857183c229798a5",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE approved additional hop-field Adela12 own face/body/build/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png",
+      "sha256": "87592729e014f57d1a7f2a148093b130946f567e77dccb9fb9284cd6a1b91ca2",
+      "native_size": [
+        400,
+        410
+      ],
+      "mode": "RGBA",
+      "role": "SAME Adela12 lossless own head/hat detail, crop360,0-760,410"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "expected_tool": "builtin image_gen.imagegen",
+  "prior_scene_or_candidate_input": false,
+  "target": "P18W2",
+  "planned_placement": {
+    "x": 106,
+    "y": 1291,
+    "width": 1536,
+    "height": 1024,
+    "frame_x": 90,
+    "frame_y": 1275,
+    "frame_width": 1568,
+    "frame_height": 1056
+  },
+  "precall_page_hashes": {
+    "02_pages/page9.xml": "dc521e3a2eb1934e901bfc9f44ac9d704e30e545ffa2d26725e325b471a7fe9e",
+    "02_pages/page8.xml": "d55d4fad4a6c3e6a64dda986aeb1125a3a4dcf42888dd19326150a6d58300f9a",
+    "02_pages/page18.xml": "1edff0b23fd5c702465456295cb642f54e90259e64c8e3057b7c8e95649de220",
+    "02_pages/page6.xml": "885b31d8775ab576543a9be047b3d224440210e31f71cfd95cf31050bc53a292",
+    "02_pages/page14.xml": "fbafa1d64a09316b57adb2ab12dbdf349f999c0e37ddb676f1aa72507e08b776",
+    "02_pages/page15.xml": "5ad031b3af98611c5b73d7f22ec4e7d6ebf03b5a6d3395491343fa88fe8ba38b",
+    "02_pages/page7.xml": "14d3dbd9581278edd933b922e3bbc806de1724b5ccdcda66f4a84533b6d96b9e",
+    "02_pages/page5.xml": "06e4a2ab01d7117d7f8b2969d8705067504038f7cd9d47e4ba6cc5d0da9fab1b",
+    "02_pages/page17.xml": "564364d0011a8bcb19d0c539bd327fd3848d9e8cccef944e69a2e9ea182dfbc1",
+    "02_pages/page16.xml": "75430318214a9c08756b1320c2cbf67106f642dbe37f8846cde0852d2612adaf",
+    "02_pages/page4.xml": "5e83c7f6da530060b5407b10a6c7fcdf9f50d9eda9dd54bbe4157a8bb5e07de5",
+    "02_pages/page13.xml": "a0631c64ad9095c3a2c9b10dc7c3c80916dcce2971d05629423fc2a4de9e0cb5",
+    "02_pages/page1.xml": "37a122cd61b830f9a0173ecbc998e5a8962474defeea2aefbf4f03901a691ec2",
+    "02_pages/page3.xml": "a480c4f0e530d005ec848e7f6852781598275efcb7934e2020903576090825c5",
+    "02_pages/page10.xml": "cb283a70407b54da4183e51606f3ddf6ba74322ef27442fef54de62c49784099",
+    "02_pages/page2.xml": "ae9a85ebd6588bf66b18a3306128c7577719d06996895082168e65a5d767f3a5"
+  },
+  "new_global_canon_or_print_approval_inferred": false
+}

@@ -1,0 +1,7 @@
+Use case: precise-object-edit. Edit ONLY the attached small330x370 native crop of a hanging hand towel, three adult hands/forearm fragments, a dark skirt and light shorts. This crop contains no heads or upper bodies. Return ONLY the same small cropped view.
+
+Remove the ENTIRE hanging hand towel, both stitched hems and every cloth fragment. Restore the ordinary existing skirt/shorts outlines or genuine transparent gaps that the towel covered. No replacement object and no new scene.
+
+The two hands entering from the LEFT belong to the same adult woman in the dark skirt: let those hands rest loosely together near her belt, with natural relaxed fingers. The single hand entering from the RIGHT belongs to the other adult: relax that hand open in a small ordinary gesture, not pinching an invisible cloth. Keep the existing forearm directions, size and limb ownership, with only the small wrist/finger changes necessary to release the towel. No handshake, extra fingers, extra hand or sleeve. All people are exactly18-year-old adults.
+
+Preserve the exact330x370 portrait crop, camera, scale, registration and existing edge contours: the cut forearms, skirt and shorts must enter/leave at precisely the same border positions. Do not extend the scene beyond the attached view. Keep the same neutral black hand-ink contours, sparse hatching and pure WHITE RGB255 interior planes. Genuine alpha transparency in all open spaces; no gray backdrop, cream paper, frame, text, label, watermark or added prop. Do not draw anything outside this hands-and-clothing crop.

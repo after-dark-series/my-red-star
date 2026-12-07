@@ -1,0 +1,37 @@
+{
+  "type": "LOCAL two-raster nurse approved03 source plus cloth-only lower canvas continuation",
+  "output": "04_objects/nurse/foglar/P7W2-nurse03-approved-top-cloth-continuation-LOCAL04.png",
+  "sha256": "1d3487eeb22b2954c144c5aaf680721dee263b008308ab9d06fc1fb255fd4002",
+  "native_size": [
+    1455,
+    2110
+  ],
+  "actual_model_calls": 0,
+  "ordered_sources": [
+    "04_objects/nurse/foglar/P7W2-nurse03-WHITE-FABRIC-continuation-native01.png",
+    "04_objects/nurse/foglar/P7W2-nurse14-leaning-torso-upper-thighs-independent-native03.png"
+  ],
+  "fabric_whole_uniform_registration": {
+    "x": 764.125,
+    "y": 1010,
+    "scale": 0.7256493506493507,
+    "left_old": 820,
+    "left_new": 77,
+    "seam_old": 1043.5,
+    "seam_new": 385.0
+  },
+  "fabric_clip_native": [
+    0,
+    1081,
+    1455,
+    2110
+  ],
+  "original03_source_sha256": "f971dd3f86f4ca5b649aadbcc85f53b94335c9803191afb1689878018619b1a9",
+  "approved_top_RGBA_byteexact": false,
+  "approved_top_alpha_exact": true,
+  "approved_top_premultiplied_RGBA_exact": true,
+  "render_XML": "<?xml version='1.0' encoding='utf-8'?>\n<page id=\"page7\" version=\"2\" width=\"1455\" height=\"2110\" dpi=\"300\">\n  <story format=\"markdown\" />\n  <windows />\n  <render>\n    <layer key=\"new-fabric-only-below-crop\" id=\"new-fabric-only-below-crop\" image=\"04_objects/nurse/foglar/P7W2-nurse03-WHITE-FABRIC-continuation-native01.png\" x=\"764.125\" y=\"1010\" scale=\"0.7256493506493507\" anchor=\"top_left\">\n      <nativeSize width=\"965\" height=\"1629\" />\n      <clip x0=\"0\" y0=\"1081\" x1=\"1455\" y1=\"2110\" />\n    </layer>\n    <layer key=\"approved-nurse03-exact-source\" id=\"approved-nurse03-exact-source\" image=\"04_objects/nurse/foglar/P7W2-nurse14-leaning-torso-upper-thighs-independent-native03.png\" x=\"0\" y=\"0\" scale=\"1\" anchor=\"top_left\">\n      <nativeSize width=\"1455\" height=\"1081\" />\n    </layer>\n  </render>\n</page>\n",
+  "new_optical_detail": false,
+  "canvas_background": "transparent RGBA export using same XML renderer",
+  "internal_unpublished_opaque_Page_trial_discarded": true
+}

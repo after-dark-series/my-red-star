@@ -1,0 +1,87 @@
+{
+  "author_request": "To je ono, použij to do okna 6/6. Pak zkus naklonovat / doplnit ty oderky na pravem boku",
+  "scope": "Separate optional LOCAL07 scuff-cloning proposal after approvedLOCAL06 activation. AnatomicalRIGHT/imageLEFT flank/hip only. Existing native dry scuff ink copied at1:1, no new freehand marks, no interpolation, no anatomy changes.",
+  "source": "03_composition/foglar/006_007/P6W6-white-base-front-seams-cleaned-PythonLOCAL06.png",
+  "source_sha256": "f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259",
+  "actual_donor": "03_composition/foglar/006_007/P6W6-white-base-front-seams-cleaned-PythonLOCAL06.png",
+  "donor_sha256": "f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259",
+  "output": "03_composition/foglar/006_007/P6W6-right-flank-cloned-scuffs-PythonLOCAL07.png",
+  "output_sha256": "d5eb37e2c347a7e6878d114b7db1e9c378b505d035f4ab65618a0e047e9f331c",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "operations": [
+    {
+      "donor_box": [
+        645,
+        687,
+        674,
+        708
+      ],
+      "destination_xy": [
+        647,
+        754
+      ],
+      "donor_patch_raw_RGB_sha256": "f1083666f905990b4c7d36d226778079c0dbfb7b87808974507b4cab7b6f27b9",
+      "copied_native_pixels": 215,
+      "destination_box": [
+        647,
+        754,
+        676,
+        775
+      ],
+      "uniform_scale": 1,
+      "rotation": 0,
+      "resampling": false
+    },
+    {
+      "donor_box": [
+        647,
+        711,
+        675,
+        729
+      ],
+      "destination_xy": [
+        653,
+        784
+      ],
+      "donor_patch_raw_RGB_sha256": "ec4f72ad96652bfe9b348d91b2d8f8b5ca377f46244b8bc590bf46e6242e427a",
+      "copied_native_pixels": 198,
+      "destination_box": [
+        653,
+        784,
+        681,
+        802
+      ],
+      "uniform_scale": 1,
+      "rotation": 0,
+      "resampling": false
+    }
+  ],
+  "target_mask": "00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/scuffs-target-native07.png",
+  "target_mask_sha256": "7832ee303bd5b7a5696ebb87aa21bcf83e15a42f7d2d4350e49dbf811fcfdbf4",
+  "protected_mask": "00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/scuffs-protected-native07.png",
+  "protected_mask_sha256": "6b35cf7a66866aee60dcbd76178768a1a50a52b82b991d8b4a96705cdc414379",
+  "effective_mask": "00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/scuffs-effective-native07.png",
+  "effective_mask_sha256": "eb5ca2995fa2969820fcd06378e2a639dc1661944215395f4895c4a1e078674d",
+  "changed_native_RGB_pixels": 413,
+  "changed_bbox": [
+    647,
+    754,
+    678,
+    802
+  ],
+  "all_outside_effective_mask_RGB_exact": true,
+  "all_original_nonwhite_pixels_exact": true,
+  "all_contours_hands_crotch_and102_repaired_pixels_exact": true,
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "new_model_input_uses": 0,
+  "new_optical_detail": false,
+  "author_new_pixel_approved": false,
+  "proposal_OFF_both_modes": true,
+  "production_print_approved": false,
+  "recipe_script_sha256": "fb6c85de8c7beb7f0852ee544d43137140444c9cb31a6cf4364dcd9e55c89124"
+}

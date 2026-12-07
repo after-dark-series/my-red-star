@@ -1,0 +1,36 @@
+{
+  "method": "Manual approximate native silhouette landmarks from whole-image visual comparison; not calibrated anatomical volume",
+  "reference03": "03_composition/foglar/016_017/Barn-rusty-tub-Daniel15-front-Adela12-fuller-thighs-seat-independent-native03.png",
+  "candidate04": "03_composition/foglar/016_017/Barn-rusty-tub-Daniel15-front-Adela12-visibly-fuller-thighs-seat-independent-native04.png",
+  "native_canvas_both": [
+    1536,
+    1024
+  ],
+  "uncertainty_px_per_boundary": 12,
+  "03_approximate_seat_outer_x_span": [
+    892,
+    1146
+  ],
+  "04_approximate_seat_outer_x_span": [
+    885,
+    1214
+  ],
+  "03_approximate_grounded_upper_thigh_x_span_near_y610": [
+    1027,
+    1136
+  ],
+  "04_approximate_grounded_upper_thigh_x_span_near_y610": [
+    1061,
+    1201
+  ],
+  "03_approximate_hat_top_to_grounded_sole_y": [
+    33,
+    1013
+  ],
+  "04_approximate_hat_top_to_grounded_sole_y": [
+    24,
+    1010
+  ],
+  "interpretation": "Seat apparent width ~254 to329px and grounded upper thigh ~109 to140px; whole hat-to-sole height ~980 to986px. The fullness increase is not uniform whole-figure enlargement. Pose/perspective and manual uncertainty prevent an exact body-volume percentage claim.",
+  "hidden_3D_or_bent_leg_lengths": "unassessed"
+}

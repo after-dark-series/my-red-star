@@ -1,0 +1,53 @@
+{
+  "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png",
+  "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png",
+  "sha256": "1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86",
+  "size": [
+    770,
+    330
+  ],
+  "mode": "RGBA",
+  "role": "LOCAL exact side-by-side native own head crops from DIRECT same Daniel15 LEFT and Adela11 RIGHT, no resampling/edit/newidentity; actual one raster input",
+  "source_crops": [
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "role": "SAME Daniel15 native own HEAD crop, face detail only; same identity, not another person",
+      "size": [
+        370,
+        330
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "sha256": "83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db",
+      "role": "SAME Adela11 native own HEAD crop; same identity detail",
+      "size": [
+        400,
+        330
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "operations": [
+    {
+      "source": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "destination": [
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    {
+      "source": "04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "destination": [
+        370,
+        0
+      ],
+      "scale": 1
+    }
+  ]
+}

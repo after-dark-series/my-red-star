@@ -1,0 +1,12 @@
+Use case: identity-preserve / precise local anatomy-volume edit.
+Edit the ONE supplied transparent leg drawing. This image is the exact author-selected LOCAL EDIT TARGET, not a general pose reference. Preserve its existing reclining FIRST-PERSON perspective and its visibly bent-knee pose.
+
+AUTHOR CHANGE ONLY: make the legs moderately FULLER and SOFTER. Add a natural soft-tissue fullness to the calf bellies and a little to the visible distal thighs. Round the transitions around both knees. Let the calves taper smoothly toward normal, gently rounded ankles, with less pinched or angular tendon modeling. Use the ordinary healthy, softly rounded build of Daniel, exactly 18-year-old ADULT student. Soft natural volume, not bulky bodybuilder muscles, rigid anatomical ridges or uniform inflated tubes.
+
+Reduce the short harsh hatching that makes knee folds, shin edges and ankle tendons look bony. Keep economical varied black pen contours, a few light directional hatches and quiet white skin. Preserve the small dry nonbloody abrasion/scuff clusters on the IMAGE RIGHT leg; the IMAGE LEFT leg remains clean. Do not remove the injury marks while simplifying anatomical hatching.
+
+INVARIANTS: same two legs, same image framing and native canvas proportions; same cropped lower foreground thighs; same knee centers, knee heights and flexion angles; same spacing and direction of the thighs and lower legs; same calf-to-ankle connections; same foot and heel positions, sizes and rotations; same foreshortening. Keep both calves visible. Preserve the existing inward foot angle rather than inventing a new stance. Local silhouettes may move a little outward to add flesh, but joints and the camera must not move. Do not straighten the knees, spread or close the legs, rotate the view, enlarge the feet, add toes, add body parts or draw additional dark semicircular bands across the kneecaps.
+
+Standalone RGBA cutout ONLY: preserve genuine transparency everywhere outside and between the legs, and retain white leg interiors. NO bed, mattress, sheet, floor, wall, ground shadow, background, checkerboard painted into the drawing, border, text, label or watermark. Head, torso, waist, pelvis, lap, hands and clothing remain entirely outside the crop. No yellow paper or gray wash.
+
+One supplied image is the sole actual edit source. This is a scoped soft-volume edit of this existing proposed leg layer, not a new whole-character canon or a scene change.

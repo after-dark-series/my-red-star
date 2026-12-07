@@ -8,7 +8,6 @@ Nový04 je VYPNUTÝ NÁVRH, nikoli automaticky schválený obraz nebo nový avat
 
 - [Přesný skutečný prompt04](P1W4-natural-proportions-body-canon-04.md)
 - [Nový návrh s původním letteringem](../exports/P1W4-natural-proportions-body-canon-2026-11-27-04/P1W4-proposed04.png)
-- [Nativní PNG](../03_composition/foglar/001/P1W4-natural-proportions-body-canon-04.png)
 - [Skutečná tvorba a ověření](../00_draft/storyplot/P1W4-natural-proportions-body-canon-2026-11-27-04/creation.json)
 - [Ruční kontrola proporcí](../00_draft/storyplot/P1W4-natural-proportions-body-canon-2026-11-27-04/proportion-review04.json)
 - [Instalace a validace globálního skillu](../00_draft/storyplot/P1W4-natural-proportions-body-canon-2026-11-27-04/skill-change.json)

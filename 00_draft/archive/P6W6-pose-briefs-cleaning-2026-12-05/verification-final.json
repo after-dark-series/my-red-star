@@ -1,0 +1,48 @@
+{
+  "author_message": "Ok, slipy odmaz clearing skill",
+  "skill": "cleaning",
+  "source": "04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-modest-pose-native01-QA-briefs.png",
+  "source_sha256": "378689b8d07ae9e1704070352c81693a29b14f8a6bf9092d07dce213989832f8",
+  "output": "04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-briefs-erased-PythonLOCAL02.png",
+  "output_sha256": "e5008de86b7589dbe9638d87474e655d14d4f944c0f8d4646cc338a14e3781ab",
+  "scope": "Erase only briefs waistband/front seam/inner leg-opening line on pose study; preserve pose and native near-thigh occlusion. No anatomy drawn.",
+  "actual_MODEL_calls": 0,
+  "new_model_input_uses": 0,
+  "pose_concept_accepted": true,
+  "new_output_pixel_approved": false,
+  "live_page6_before_sha256": "323caf4ffb8cf6a79ed04abb3e7ea72c40fa9fbc474c81bca53452f9fbd71eb7",
+  "native_size": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "changed_native_pixels": 7134,
+  "changed_bbox": [
+    418,
+    664,
+    665,
+    813
+  ],
+  "all_outside_effective_mask_RGB_exact": true,
+  "all_protected_RGB_exact": true,
+  "implicit_alpha_exact": true,
+  "original_source_unchanged": true,
+  "new_ink_or_anatomy_pixels": 0,
+  "native_grid_and_whole_pose_unchanged": true,
+  "near_thigh_overlap_contour_source_pixels_exact": true,
+  "near_thigh_contour_eight_connected": true,
+  "near_thigh_connected_ink_span_x": [
+    445,
+    615
+  ],
+  "visual_review": "Whole figure and enlarged detail checked. Waistband and garment-opening contours removed; near thigh remains in front of crotch. Bare abdomen joins original hip silhouette, hands, dry scuffs, feet and cot retained. No genital anatomy is shown or added.",
+  "author_new_pixel_approval": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "asset_status": "unplaced revised pose study",
+  "installed_cleaning_helper_used": true,
+  "source_bytes_retained": true,
+  "old_creation_records_unchanged": true,
+  "live_page6_unchanged": true,
+  "temporary_helpers_removed_after_completion": true
+}

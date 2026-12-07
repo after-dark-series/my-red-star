@@ -163,7 +163,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
   const brightnessSave = brightnessPanel.querySelector('[data-layer-brightness-save]');
   // Keep the small, modeless control outside the tools drawer so the proof stays visible.
   editor.closest('.window-reader').append(brightnessPanel);
-  const fields = Object.fromEntries(['x', 'y', 'scale'].map(k => [k, editor.querySelector('#layer-' + k)]));
+  const fields = Object.fromEntries(['x', 'y', 'scale', 'rotation'].map(k => [k, editor.querySelector('#layer-' + k)]));
   const save = editor.querySelector('[data-layer-save]');
   const reset = editor.querySelector('[data-layer-reset]');
   const carousel = document.querySelector('[data-layer-carousel]');
@@ -488,10 +488,18 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
     if (track) track.append(addLayer);
   }
   function refreshPicker(selected = picker.value) {
-    const options = order.map((key, i) => {
+    const layers = order.map((key, i) => {
       const layer = {...state.layers.find(l => l.key === key), ...drafts.get(key)};
-      return [key, `${i + 1}. ${layer.group ? layer.group + ' / ' : ''}${layer.name}${layer.disabled ? ' · vypnuto' : ''}`];
-    });
+      return {...layer, position:i + 1, enabled:visibility.enabled(key, !layer.disabled)};
+    }).sort((a, b) => Number(b.enabled) - Number(a.enabled));
+    // Keep an explicit selection, including an inactive alternative. On first
+    // load prefer a visible drawing; the numbers still describe paint order.
+    if (!layers.some(layer => layer.key === selected)) {
+      selected = (layers.find(layer => layer.enabled && layer.artwork)
+        || layers.find(layer => layer.artwork) || layers[0])?.key;
+    }
+    const options = layers.map(layer => [layer.key,
+      `${layer.position}. ${layer.group ? layer.group + ' / ' : ''}${layer.name}${layer.enabled ? '' : ' · vypnuto'}`]);
     setOptions(picker, options, selected);
     setOptions(brightnessPicker, options, selected);
   }
@@ -525,7 +533,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
     const base = current();
     const updated = {...value(), ...updates};
     const delta = {key: base.key};
-    for (const k of ['image', 'x', 'y', 'scale', 'brightness']) if (updated[k] !== base[k]) delta[k] = updated[k];
+    for (const k of ['image', 'x', 'y', 'scale', 'rotation', 'brightness']) if (updated[k] !== base[k]) delta[k] = updated[k];
     if (Object.keys(delta).length > 1) drafts.set(base.key, delta); else drafts.delete(base.key);
     schedulePreview(delay);
   }
@@ -612,7 +620,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
   image.addEventListener('change', () => change({image:image.value}));
   visible.addEventListener('change', () => { visibility.set([picker.value],visible.checked).catch(error=>message(error.message,true)); controls(); });
   document.addEventListener('window-preview-visibility',()=>{ if(state) {
-    controls(); if(current()) { visible.checked=visibility.enabled(picker.value,!current().disabled); visible.disabled=visibility.saving || dirty() || !visibility.has(picker.value); }
+    refreshPicker(); controls(); if(current()) { visible.checked=visibility.enabled(picker.value,!current().disabled); visible.disabled=visibility.saving || dirty() || !visibility.has(picker.value); }
   } });
   document.addEventListener('window-visibility-saved',event=>{
     if (!state) return;
@@ -657,7 +665,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
       if (!response.ok) throw new Error('Vrstvy se nepodařilo načíst. Zkus otevřít Nástroje pro opakování.');
       state = await response.json();
       order = state.layers.map(l => l.key);
-      refreshPicker(editableOrder()[0] || order[0]);
+      refreshPicker();
       showLayer(); message(editableOrder().length
         ? 'Viditelnost se ukládá automaticky. Umístění a obrázek se ukládají tlačítkem Uložit do XML.'
         : 'Toto okno nemá obrázkové vrstvy v XML.');
@@ -729,7 +737,13 @@ function referenceInspector(base, track, kind = 'Reference pro příští genero
         picture.src = ref.preview || base + '/layers/image?' + new URLSearchParams({key:ref.key, image:ref.image, format:'webp', max_size:1800});
       }
     }
-    const top = pointer.matches && !pin ? Math.max(12, Math.min(track.getBoundingClientRect().bottom + 8, innerHeight * .28)) : 12;
+    const bounds = track.getBoundingClientRect(), left = Math.max(12, bounds.right + 12);
+    const beside = pointer.matches && !pin && getComputedStyle(track).display === 'grid'
+      && innerWidth - left - 12 >= 300;
+    panel.classList.toggle('reference-preview-beside', beside);
+    panel.style.setProperty('--reference-preview-left', `${left}px`);
+    const top = beside ? Math.max(12, bounds.top)
+      : pointer.matches && !pin ? Math.max(12, Math.min(bounds.bottom + 8, innerHeight * .28)) : 12;
     panel.style.top = `${top}px`; panel.style.height = `${Math.max(200, innerHeight - top - 16)}px`;
     panel.hidden = false; update();
   }

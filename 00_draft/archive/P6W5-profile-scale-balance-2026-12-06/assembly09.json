@@ -1,0 +1,85 @@
+{
+  "operation": "LOCAL native XML assembly after whole Daniel scale -16.36percent and whole nurse scale +20percent",
+  "page": "02_pages/page6.xml",
+  "window": "P6W5",
+  "record": "00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json",
+  "output": "03_composition/foglar/006_007/P6W5-profile-balanced-Daniel-nurse-LOCAL09.png",
+  "sha256": "b630de620603e7d854adbd8c0a37ba0c3c3886200ea488341eb936a25f8f39ea",
+  "native_size": [
+    758,
+    713
+  ],
+  "raster_views": 6,
+  "unique_native_rasters": 6,
+  "TTF_operations": 1,
+  "actual_model_calls": 0,
+  "actual_direct_image_uses": 0,
+  "native_raster_edits": 0,
+  "white_base_operations": 0,
+  "frame_paper_excluded": true,
+  "context_samples_per_output_pixel": [
+    0.705234159779614,
+    0.705234159779614
+  ],
+  "source_hashes": {
+    "04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png": "58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca",
+    "04_objects/tent/foglar/P3W2-tent-03-white-LOCAL01.png": "56fce403e05df9a49b5cbef66b5eeeefd8a9cb3a98069ab9cd4c326bea4e0985",
+    "04_objects/zidle/foglar/P2W1-zidle-03-white-LOCAL01.png": "d500097868ec6b9ec6728c0e8c6c673ece98b33f45abcd161b7904bba234ea20",
+    "04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png": "071e5fa66e75e1991e0a5a00b68aa7753655420c968726cca7a391c13f7af016",
+    "04_objects/nurse/foglar/P6W5-nurse14-profile-Daniel-flank-independent-native01-white-LOCAL01.png": "fb49bb8cca7a3993f1ca9642d3aa027db95d6217bc3f97eb76ec85ae36f86084",
+    "04_objects/bublina/foglar/P6W5-profile-nurse-flank-bubble01.png": "7dde4353739b18754801d07c0dbc8ae4e3202bb360a5eb34e327acfb01f5be80"
+  },
+  "views": [
+    "<layer key=\"P6W5-tent\" id=\"P6W5-tent\" window=\"P6W5\" image=\"04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png\" x=\"-614.3687499999999\" y=\"1422.5\" anchor=\"top_left\" scale=\"1.4178955078125002\" label=\"Původní stan a lehátko — bližší záběr\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-tent-curtain\" id=\"P6W5-tent-curtain\" window=\"P6W5\" image=\"04_objects/tent/foglar/P3W2-tent-03-white-LOCAL01.png\" x=\"-614.3687499999999\" y=\"1422.5\" anchor=\"top_left\" scale=\"1.4178955078125002\" label=\"Původní zatažený vstup\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-zidle\" id=\"P6W5-zidle\" window=\"P6W5\" image=\"04_objects/zidle/foglar/P2W1-zidle-03-white-LOCAL01.png\" x=\"-614.3687499999999\" y=\"1422.5\" anchor=\"top_left\" scale=\"1.4178955078125002\" label=\"Původní pracovní židle\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-daniel\" id=\"P6W5-daniel\" window=\"P6W5\" image=\"04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png\" x=\"470\" y=\"1760\" anchor=\"top_left\" kind=\"object\" label=\"Daniel15 — schválený pravý profil, samostatná vrstva\" disabled=\"false\" layersDisabled=\"false\" scale=\"0.46\" notes=\"Author explicitly selects exact previously shown profile01, source pixels/alpha unchanged; only whole placement/crop. Approval record 00_draft/archive/P6W5-profile-nurse-2026-12-06/Daniel-approval.json. New nurse is independently generated; no new Daniel MODEL or global canon promotion.\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"1024\" height=\"1536\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-nurse14-review\" id=\"P6W5-nurse14-review\" window=\"P6W5\" image=\"04_objects/nurse/foglar/P6W5-nurse14-profile-Daniel-flank-independent-native01-white-LOCAL01.png\" x=\"172.03\" y=\"1839.06\" anchor=\"top_left\" kind=\"object\" label=\"Zdravotnice14 — samostatná nová vrstva, omývá pravý bok\" disabled=\"false\" layersDisabled=\"false\" group=\"Schválená zdravotnice14 — P4W5\" notes=\"One actual fresh builtin, five own original/noncharacter/geometry input files, no patient input. Native1254x1254RGBA and one shared96/240 white-base derivative; whole uniform scale. New pixels author-requested WORKING trial, not yet author-reviewed or global canon. 00_draft/archive/P6W5-profile-nurse-2026-12-06/nurse-creation01.json\" scale=\"0.48\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"1254\" height=\"1254\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-nurse-left-flank-bubble34\" id=\"P6W5-nurse-left-flank-bubble34\" window=\"P6W5\" image=\"04_objects/bublina/foglar/P6W5-profile-nurse-flank-bubble01.png\" x=\"110.0\" y=\"1667.0\" scale=\"0.5\" anchor=\"top_left\" label=\"Zdravotnice — původní slova, nový geometrický ocásek k ústům\" disabled=\"false\" layersDisabled=\"false\" group=\"lettering\" notes=\"PROCEDURAL600PPI same body dimensions/same words/font/text/position; only tail rerouted to left nurse. 00_draft/storyplot/P6W5-swap-nurse-left-Petra-right-flank-2026-12-01-26/bubble34.json\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"840\" height=\"850\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-whole-trio09-nurse-text-proposal04\" id=\"P6W5-whole-trio09-nurse-text-proposal04\" window=\"P6W5\" x=\"142.5\" y=\"1680.5\" scale=\".5\" anchor=\"top_left\" group=\"lettering\" label=\"Zdravotnice — pokyn k podání ručníku\" disabled=\"false\" notes=\"Author-requested current P6W5 line59, real same LiberationSans50 native at scale.5 with lineSpacing6. Four centered lines inside EXACT original bubble34; glyph fit verified. No ImageGen/PNG/shape/tail/character/lettering-order changes. 00_draft/storyplot/P6W5-soudruzko-towel-line-2026-12-02-59/request59.json\" layersDisabled=\"false\">\n      <clip x0=\"82\" y0=\"1651\" x1=\"840\" y1=\"2364\" />\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"50\" fill=\"#000000\" align=\"center\" lineSpacing=\"6\">Soudružko, podejte\npanu inženýrovi ručník,\naby se mohl zakrýt\nna lehátku.</text>\n    </layer>\n    "
+  ],
+  "whole_transforms": {
+    "before": {
+      "P6W5-daniel": {
+        "x": "400",
+        "y": "1670",
+        "scale": ".55"
+      },
+      "P6W5-nurse14-review": {
+        "x": "222.75",
+        "y": "1876.5",
+        "scale": ".4"
+      }
+    },
+    "after": {
+      "P6W5-daniel": {
+        "x": 470,
+        "y": 1760,
+        "scale": 0.46
+      },
+      "P6W5-nurse14-review": {
+        "x": 172.03,
+        "y": 1839.06,
+        "scale": 0.48
+      }
+    },
+    "new_MODEL_calls": 0,
+    "native_pixel_edits": 0,
+    "before_page_sha256": "0fd5f67412e0491171208db0e33893dc83308d0e1247839dbe6991afa98c68d8",
+    "nurse_fixed_native_mouth": [
+      634,
+      468
+    ],
+    "mouth_page_before_after": [
+      476.35,
+      2063.7
+    ]
+  },
+  "nurse_mouth_page_unchanged": [
+    476.35,
+    2063.7
+  ],
+  "source_appearance_previously_author_approved": true,
+  "exact_new_layout_author_reviewed": false,
+  "production_print_approved": false
+}

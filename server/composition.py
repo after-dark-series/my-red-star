@@ -5,6 +5,19 @@ from . import window_views
 from .display import Display
 
 class Composition:
+    def transforms(self, page, window):
+        from orchestrator.composition_transforms import state
+        return state(self.service.root, page, window)
+
+    def transform_save(self, page, window, body):
+        from orchestrator.composition_transforms import edit
+        return edit(self.service.root, page, window, body)
+
+    def transform_preview(self, page, window, body):
+        from orchestrator.composition_transforms import edit
+        from starlette.responses import Response
+        return Response(edit(self.service.root, page, window, body, preview=True), media_type='image/png')
+
     def __init__(self, service, display=None):
         self.service = service
         self.display = display or Display()

@@ -1,0 +1,20 @@
+{
+  "operation": "materially narrower hands-and-clothing-only object edit; no full figures",
+  "prompt": "prompts/P7W5-remove-towel-hands-clothing-crop02.md",
+  "prompt_sha256": "26e04ced86c726214712e4dca651d534fbc78096de86434751b9b8a461db5b31",
+  "direct_inputs": [
+    {
+      "path": "00_draft/archive/P7W5-remove-towel-2026-12-06/inputs/towel-hands-clothing-only-native-crop.png",
+      "sha256": "c17071fa06d41daebe720a56e51e20615a3e5210b9eca00cbceb42123893dec1",
+      "native_size": [
+        330,
+        370
+      ],
+      "role": "SOLE native small towel/hands/clothing crop edit target"
+    }
+  ],
+  "whole_people_image_inputs": 0,
+  "heads_or_body_redraw": false,
+  "original_whole_source_remains_unchanged": true,
+  "preprocessing": "crop-preprocessing02.json"
+}

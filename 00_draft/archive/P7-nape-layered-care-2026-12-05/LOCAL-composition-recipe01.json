@@ -1,0 +1,92 @@
+{
+  "type": "LOCAL four-raster XML aperture assembly, no MODEL",
+  "output": "03_composition/foglar/006_007/P7W2-nape-four-independent-care-LOCAL-composition01.png",
+  "sha256": "35ac13fcb0bba3a020da8f3f2cc6e46195e01814126065a9bc4c6c47b81f84e5",
+  "native_size": [
+    758,
+    713
+  ],
+  "actual_model_calls": 0,
+  "raster_views": 4,
+  "TTF_operations": 0,
+  "frame_paper_excluded": true,
+  "ordered_views": [
+    "<layer key=\"P7W2-nape-background-layer01\" id=\"P7W2-nape-background-layer01\" window=\"P7W2\" image=\"04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Kulisa a lehátko — od zátylku\"><nativeSize width=\"1294\" height=\"1216\" /><clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" /></layer>",
+    "<layer key=\"P7W2-nape-petra-layer01\" id=\"P7W2-nape-petra-layer01\" window=\"P7W2\" image=\"04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png\" x=\"1094.09128289474\" y=\"108.590460526316\" scale=\"0.351809210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra — dezinfekce za nohama\"><nativeSize width=\"1024\" height=\"1536\" /><clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"384.174342105263\" /></layer>",
+    "<layer key=\"P7W2-nape-daniel-layer01\" id=\"P7W2-nape-daniel-layer01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"983.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — samostatná schválená poloha\"><nativeSize width=\"1294\" height=\"1216\" /><clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" /></layer>",
+    "<layer key=\"P7W2-nape-nurse-layer01\" id=\"P7W2-nape-nurse-layer01\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png\" x=\"1373.12289473684\" y=\"115.650098684211\" scale=\"0.375263157894737\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice — péče ze strany\"><nativeSize width=\"1024\" height=\"1536\" /><clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" /><clipPolygon><point x=\"1364.984375\" y=\"91\" /><point x=\"1666.36759868421\" y=\"91\" /><point x=\"1666.36759868421\" y=\"659.758223684211\" /><point x=\"1556.72039473684\" y=\"501.444078947368\" /><point x=\"1364.984375\" y=\"501.444078947368\" /></clipPolygon></layer>"
+  ],
+  "virtual_reference_canvas": [
+    1294,
+    1216
+  ],
+  "source_registration": {
+    "Daniel": {
+      "scale": 0.8,
+      "translation": [
+        129,
+        156
+      ],
+      "rationale": "whole uniform registration of extracted expanded canvas using original knee crest, feet and back-of-hair/pillow alignment; approximate landmark uncertainty 10 nativepx, no part stretch"
+    },
+    "Petra": {
+      "scale": 0.6,
+      "translation": [
+        318,
+        30
+      ],
+      "occlusion": "below far cot edge y500 hidden by XML clip; full source retained"
+    },
+    "Nurse": {
+      "scale": 0.64,
+      "translation": [
+        793.88,
+        42.039999999999964
+      ],
+      "contact_tip_native": [
+        33,
+        964
+      ],
+      "target_reference": [
+        815,
+        659
+      ],
+      "occlusion": "lower body behind cot right edge through XML-only polygon; full source retained"
+    }
+  },
+  "Layers_Composition_RGBA_equal": true,
+  "page_before_sha256": "1cb69a8a6e80db3843d862162962cbdf6c73aa74558afecfe71c7c295c233626",
+  "page_after_sha256": "7574d77318bda7248712e00a8af63962f1c80f05e719b46abfe5c4128ea46254",
+  "changed_page_bbox": [
+    893,
+    76,
+    1681,
+    819
+  ],
+  "all_pixels_outside_W2_frame_exact": true,
+  "approved_W1_XML_RGBA_exact": true,
+  "old_frozen_snapshots_raw_exact": true,
+  "other_pages": {
+    "02_pages/page9.xml": "091e33581cc50cef4b1932249b49a74ba35f7c0f16f2830fc3f89c74b08c320f",
+    "02_pages/page8.xml": "c8ef96698a0226f6d71b38d4e405057d576c35328bcd062651c7f45e96d93afa",
+    "02_pages/page18.xml": "05716820d9a7ec6162d0534c4807add4e3296b284d2cd3394659ae7452f46a69",
+    "02_pages/page6.xml": "49beb67b30fedc6d56948a4f49b3ccf2f4a63abaac30f0c034c4f8028fd94639",
+    "02_pages/page14.xml": "825713579b6e4aaff71a0811b68f78c6b03e7d26b3f4134d68c2bdea89ee1649",
+    "02_pages/page15.xml": "2bb3cae1dfdbed9be82f0b5da4c96884d0a85024c0d2615c9da20ed54e71786b",
+    "02_pages/page5.xml": "36e1ed54a8b30315967a302ae5265a4fad8f377448e98ec31e7efc993f05299e",
+    "02_pages/page17.xml": "eca112c60c90f9fb00476c16ba5f5dbdc2847e49e066ed3c5dc7a4d2a378f92e",
+    "02_pages/page16.xml": "a4f304f82958cc8bcfd18281c3c8ea8958c5412e72f3085ad6c5370a59a6bb99",
+    "02_pages/page4.xml": "26724a6266f015f0dae2d5bc94cb18398a0e4c1ac46fdcbcec44578e27453239",
+    "02_pages/page13.xml": "c71f5ff4f9aae4e108ecc4b0396b17c4d72eb8c902f798518fc90a065ce009a0",
+    "02_pages/page1.xml": "b6b3876ba45aa23980692062631dc6e9ff3357e18f14e72ff6dee98633332f62",
+    "02_pages/page3.xml": "91be61bf4264fa7b615882c69ed4871adda700079ef749f25ccf93993a67d2a6",
+    "02_pages/page10.xml": "07b1b7e040d585acc5eafda103a319eb7151148913044c2babba752800271244",
+    "02_pages/page2.xml": "b8cabc68c4e9123a406eb369fcd1e4c1a0971177a2977a7ed28b370aa749fdfc",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": "15ea19e1c3307cad00c1c29f0e24a1a370be00955a3356e8871e47d902600764",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": "a9fc4c42a3664b9e37a777fd83b02f368d175426f404a59be4fbe74b411535b9",
+    "02_pages/deferred/second-check/page17.xml": "b9cdec1ff1b7d6f08a395bae1d32c6e5610db9c5cc9d942897234078c8f0e193",
+    "02_pages/deferred/swimming-ban/page8.xml": "bc321f94c36e5fb219684abba981c08825f6ab12c1872338fe655e0285190034",
+    "02_pages/deferred/removed-P18W2-2026-12-05/page18.xml": "fe9c7d2492168b8f8e76e67e2cdbdd2b1477841fbe71613d1573ea883a59822e",
+    "02_pages/deferred/swimming-invitation/page6.xml": "eafd0add056e760aabac0239cd253b1a0277cf8b61f23fbccd70b3a15d09b2f9"
+  }
+}

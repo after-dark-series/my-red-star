@@ -1,0 +1,36 @@
+{
+  "type": "LOCAL THREE-raster actual current XML aperture, not MODEL",
+  "actual_model_calls": 0,
+  "output": "03_composition/foglar/006_007/P7W4-three-independent-POV-layers-LOCAL-composition01.png",
+  "sha256": "1f250fc38e947b0808dae552f36fda3360de831b14204d8269e66a15082354dd",
+  "native_size": [
+    758,
+    505
+  ],
+  "source_grid_ppi": 300,
+  "aperture": [
+    908,
+    871,
+    1666,
+    1376
+  ],
+  "ordered_views": [
+    "<layer key=\"P7W4-POV-background-native01\" id=\"P7W4-POV-background-native01\" window=\"P7W4\" image=\"04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png\" x=\"908\" y=\"870.8333333333334\" scale=\"0.4934895833333333\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Stanové pozadí\"><nativeSize width=\"1536\" height=\"1024\" /><clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1376\" /></layer>",
+    "<layer key=\"P7W4-POV-bed-native01\" id=\"P7W4-POV-bed-native01\" window=\"P7W4\" image=\"04_objects/lehatko/foglar/P7W4-approved-POV02-empty-bed-extraction-native01.png\" x=\"908\" y=\"870.8333333333334\" scale=\"0.4934895833333333\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Postel — matrace a vzdálené čelo\"><nativeSize width=\"1536\" height=\"1024\" /><clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1376\" /></layer>",
+    "<layer key=\"P7W4-POV-legs-native01\" id=\"P7W4-POV-legs-native01\" window=\"P7W4\" image=\"04_objects/daniel/foglar/P7W4-approved-POV02-legs-extraction-native01.png\" x=\"908\" y=\"870.8333333333334\" scale=\"0.4934895833333333\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — obě nohy z pohledu vleže\"><nativeSize width=\"1536\" height=\"1024\" /><clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1376\" /></layer>"
+  ],
+  "ordered_subjects": [
+    "tent background",
+    "bed",
+    "Daniel legs"
+  ],
+  "native_sources": {
+    "04_objects/daniel/foglar/P7W4-approved-POV02-legs-extraction-native01.png": "2d46660f53d9ff569579b5b1e5b66559f381d705d2690b1c5d9c1f7c13714b8e",
+    "04_objects/lehatko/foglar/P7W4-approved-POV02-empty-bed-extraction-native01.png": "14549bbfc059b5084061744387d84775531a0e90bc30df43c372c4ec57e5a302",
+    "04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png": "825efaf38340499ffc84acd2d121be346047a335b39ae830dee66afaeab1fefb",
+    "04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png": "58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6"
+  },
+  "paper_frame_excluded_applied_once_outside": true,
+  "new_optical_detail": false,
+  "derived_redraws_not_original_pixel_cutouts": true
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "type": "approved-source-layer-extraction-derived-redraw",
+  "object": "bed",
+  "prompt": "prompts/P7W4-approved-POV02-EXTRACT-empty-bed01.md",
+  "submitted_prompt": "Use case: background-extraction.\nEDIT TARGET: the single attached AUTHOR-APPROVED1536x1024 low-reclining first-person scene. Extract ONLY the EMPTY COT/BED onto GENUINE TRANSPARENT RGBA. Exact original full3:2 canvas, low eye-level geometry, registration and drawing style.\nThe bed includes the foreground mattress with its pale sheet/folds and the FAR HORIZONTAL WOODEN BED-END RAIL WITH TWO LITTLE STRAPS/BRACKETS, originally around Y660-790. Retain the exact source's visible bed contour locations and low foreshortened perspective. REMOVE BOTH human legs/feet and ALL their contact/cast shadows. Reconstruct only the hidden empty mattress/sheet behind the removed limbs, continuous natural sparse folds, no skin marks or ghost outlines. REMOVE the entire tent wall/background above and outside the bed silhouette to actual alpha0. Do not retain an opaque rectangular ivory backdrop. Sheet and wooden bed interiors stay opaque. No other objects, wall, floor, people, text, frame or border. No new high camera or new bed design. Full original1536x1024 canvas; do not crop or enlarge the bed.\n",
+  "prompt_sha256": "71b09c314e071293e0878c272057a58f30744d4559e0a68bf3f5bf7d42b6f4bf",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png",
+      "role": "SOLE EDIT TARGET accepted own low-reclining source02, not an identity input for a new pose",
+      "sha256": "58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6",
+      "bytes": 2668386
+    }
+  ],
+  "actual_direct_input_files": 1,
+  "previous_source_02_is_explicit_extraction_target": true,
+  "fresh_character_redraw": false,
+  "state": "returned",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 1,
+  "native_output": "04_objects/lehatko/foglar/P7W4-approved-POV02-empty-bed-extraction-native01.png",
+  "native_sha256": "14549bbfc059b5084061744387d84775531a0e90bc30df43c372c4ec57e5a302",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-9d1d7f4e-c293-4db2-884b-6c02ab682317.png",
+  "native_byteexact_tool_output": true,
+  "derived_redraw_not_pixelidentical_cutout": true,
+  "author_new_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

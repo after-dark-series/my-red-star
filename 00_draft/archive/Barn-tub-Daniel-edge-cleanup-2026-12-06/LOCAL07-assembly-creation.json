@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_resampling_or_new_anatomy": true,
+  "no_repeat_whitening": true,
+  "paper_filter_baked": false,
+  "author_approved_exact_new_pixels": false,
+  "unplaced": true,
+  "operation": "LOCAL-registered-XML-assembly-Daniel-edge-mask-correction",
+  "output": "03_composition/foglar/018_019/Barn-tub-interior-Daniel-edges-cleaned-LOCAL07.png",
+  "output_sha256": "474838e7ec32e7b59b996df620bf1644e65e89a4abc29fd9eecb26997a2304b3",
+  "mode": "RGB",
+  "actual_raster_views": 14,
+  "unique_raster_sources": 4,
+  "TTF_operations": 0,
+  "source_inventory": [
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-interior-background-working-white-LOCAL02.png",
+      "sha256": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376"
+    },
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04c.png",
+      "sha256": "d613afc03181fc893b2b8e0defb4f543ac9a23ec2afbaf00b2d0e3101662dfc0"
+    },
+    {
+      "path": "04_objects/backgrounds/neutral/paper-white.png",
+      "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25"
+    },
+    {
+      "path": "04_objects/daniel/foglar/Barn-tub-Daniel15-original-pixels-clean-edge-PythonLOCAL06.png",
+      "sha256": "596e35cadf0827afed4c598e3c452af4fd9fe89a7c37413f0d4b8936a946fee5"
+    }
+  ],
+  "geometry": "00_draft/archive/Barn-tub-Daniel-edge-cleanup-2026-12-06/source-foreground-geometry07.json",
+  "geometry_sha256": "768a46f1ada4aa4c6b0530a95e54799fb4b8e460dada422409fbfb552cc36fcc",
+  "previous_review_artifact": "03_composition/foglar/018_019/Barn-tub-interior-original-foreground-upper-hem-removed-LOCAL05.png",
+  "previous_review_artifact_sha256": "0f3a439ea25c6f977b697eb67ccb75d81ac85a5249ae83d1e5b298150556784c",
+  "changes": "Three Daniel white-underpaint views removed; three coarse Daniel foreground views replaced by one native exact-RGB alpha-masked view. All other thirteen views are unchanged XML strings.",
+  "other_views_exact_count": 13
+}

@@ -3,6 +3,8 @@
 Graphic novel authoring pipeline adapted from the neighboring `graphic-novel`
 project, with this book's own artwork, state and desktop/mobile frontend.
 
+Current P6W5 uses the exact author-approved raised07 framing. Daniel's right-profile artwork and the rear-facing nurse with sponge are separate editable native layers; the full available torso and navel remain visible. The nurse's instruction to wash lightly and then lie down stays editable in a smaller balloon with the original font size. The selected LOCAL12 context records seven actual raster views and one TTF operation, with frame and paper separate. Petra, towel handoff and P6W6 stay off. The existing background remains at 212 PPI, below the unchanged 300 PPI strict print minimum. Details: [approved independent layers](00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json).
+
 ```text
 00_draft/         Plot and visual story research
 01_chapters/      Authored chapter prose: chapterN.md

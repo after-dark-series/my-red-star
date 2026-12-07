@@ -1,0 +1,7 @@
+Source-only local edit of the attached isolated Petra ink drawing. Petra is an eighteen-year-old adult, fully clothed. Keep this exact character, her recognizable face, light wavy ponytail, gaze, head angle, white two-pocket rolled-sleeve shirt, dark neckerchief, belt and skirt, body proportions and leaning pose. Retain the same 1536 by 1024 canvas, figure registration, monochrome fine pen linework, pure-white opaque clothing/skin interiors and transparent exterior.
+
+Make exactly two local changes:
+1. In her anatomical LEFT hand, on the RIGHT of the image near her waist, replace the disinfectant bottle with one small clearly readable pair of medical tweezers. Her fingers naturally grip the joined end; the two slender metal arms and slightly separated tips point upward. Remove the entire bottle and cap. Keep the elbow/wrist and overall hand location unchanged, without another hand, bottle, gauze or other prop.
+2. Slightly open her mouth in a natural quiet mid-sentence expression. Keep her existing lips' width and facial identity, with a small dark opening visible between the lips; neither a broad grin nor an exaggerated open mouth. Preserve her nose, eyes, cheeks, chin, hair and gaze.
+
+Her anatomical RIGHT arm extends down toward the LEFT of the image and the existing spread palm rests on the cot: keep that whole support arm and every fingertip exactly registered and unchanged. Keep every other part of the drawing unchanged. No bed, room, other person, lettering, added shadow, tint or paper texture. Transparent background.

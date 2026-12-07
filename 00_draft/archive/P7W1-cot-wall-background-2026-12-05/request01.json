@@ -1,0 +1,26 @@
+{
+  "task": "P7W1 regenerate only empty background: cot directly against tent wall, chest with towel behind pillow/head at left",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen-edit",
+  "prompt": "prompts/P7W1-empty-background-cot-against-wall-head-end-chest-towel01.md",
+  "prompt_sha256": "f151b6e1b8014e96caa96db84da7acdb57decfcbd65e46c72c13a39e9a762ace",
+  "inputs": [
+    {
+      "path": "04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png",
+      "sha256": "638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178",
+      "role": "SOLE empty background edit target, cot/pillow/floor registration authority; no people"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "NONCHARACTER actual pen-technique only"
+    }
+  ],
+  "actual_call_status": "prepared-not-called",
+  "direct_images": 2,
+  "character_inputs": 0,
+  "character_redraws": 0,
+  "native_editing": false,
+  "global_canon_changed": false,
+  "current_Daniel_source_to_preserve": "04_objects/daniel/foglar/P7W1-shared01-daniel-lower-abdomen-finished-PythonLOCAL06.png"
+}

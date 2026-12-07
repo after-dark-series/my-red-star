@@ -1,0 +1,26 @@
+{
+  "type": "LOCAL four-raster proposal XML aperture render, not MODEL",
+  "actual_model_calls": 0,
+  "source_grid_ppi": 300,
+  "output": "03_composition/foglar/006_007/P7W2-nurse-kneeling-LOCAL-composition03.png",
+  "sha256": "7365dd459073345a0615ceacd2d12bcc4c8d79f3c0f78da17066eabaf7103028",
+  "native_size": [
+    758,
+    713
+  ],
+  "aperture": [
+    908,
+    91,
+    1666,
+    804
+  ],
+  "ordered_views": [
+    "<layer key=\"P7W2-nape-background-layer01\" id=\"P7W2-nape-background-layer01\" window=\"P7W2\" image=\"04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Kulisa a lehátko — od zátylku\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nape-petra-layer01\" id=\"P7W2-nape-petra-layer01\" window=\"P7W2\" image=\"04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png\" x=\"1094.09128289474\" y=\"108.590460526316\" scale=\"0.351809210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra — dezinfekce za nohama\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"384.174342105263\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nape-daniel-layer01\" id=\"P7W2-nape-daniel-layer01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"983.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — samostatná schválená poloha\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nurse-kneeling02\" id=\"P7W2-nurse-kneeling02\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-nurse14-kneeling-side-care-independent02.png\" x=\"1338.4665789473663\" y=\"181.30378289473754\" scale=\"0.42\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Návrh — klečící zdravotnice14\">\n      <nativeSize width=\"1312\" height=\"1199\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"1364.984375\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"659.758223684211\" />\n        <point x=\"1556.72039473684\" y=\"501.444078947368\" />\n        <point x=\"1364.984375\" y=\"501.444078947368\" />\n      </clipPolygon>\n    </layer>"
+  ],
+  "paper_frame_excluded_applied_once_outside": true,
+  "native_pixels_unchanged": true,
+  "status": "OFF pending exact candidate review"
+}

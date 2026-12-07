@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "status": "four-unplaced-review-proposals-complete",
+  "actual_new_calls": 5,
+  "actual_new_direct_image_uses": 15,
+  "actual_pose_chain_totals": {
+    "MODEL_calls": 8,
+    "direct_input_uses": 22
+  },
+  "final_variants": [
+    {
+      "variant": "A",
+      "number": 4,
+      "title": "A — přímo od hlavy, jedna paže volně stranou",
+      "image": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-angle-A-head-end-low-native04.png",
+      "sha256": "b6f181b821215ffd3a36e0850f32cd32d3580031edb8a99a76e644c2a02c39e0",
+      "native_size": [
+        1199,
+        1312
+      ],
+      "prompt": "prompts/Adela-chmel-canon12-relaxed-angle-A-head-end-low-04.md",
+      "request": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/request04.json",
+      "creation": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/creation04.json"
+    },
+    {
+      "variant": "B",
+      "number": 8,
+      "title": "B — šikmo zezadu, volná ruka na břiše",
+      "image": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-angle-B-clear-arms-belly-hand-native08.png",
+      "sha256": "151f992bcc9911121f95a71f68ba57cc19543ddc2e7cdda78c60f7590fa99648",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "prompt": "prompts/Adela-chmel-canon12-relaxed-angle-B-clear-near-arm-belly-far-arm-nape-08.md",
+      "request": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/request08.json",
+      "creation": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/creation08.json"
+    },
+    {
+      "variant": "C",
+      "number": 6,
+      "title": "C — shora a šikmo, obě paže volné",
+      "image": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-angle-C-high-rear-both-arms-rest-native06.png",
+      "sha256": "04bbf848b0372551ee8698b2c0c7f7676a8f5f6d1b46e2aa52bafa3ebcbca0e4",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "prompt": "prompts/Adela-chmel-canon12-relaxed-angle-C-high-rear-both-arms-rest-06.md",
+      "request": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/request06.json",
+      "creation": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/creation06.json"
+    },
+    {
+      "variant": "D",
+      "number": 7,
+      "title": "D — téměř zboku, delší opření",
+      "image": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-angle-D-low-side-rear-offset-knees-native07.png",
+      "sha256": "eab6b7eb9cdec1bfd38a28b5ae6d3bbf87e86df50eefbc5b2a07b2b9a005ff54",
+      "native_size": [
+        1774,
+        887
+      ],
+      "prompt": "prompts/Adela-chmel-canon12-relaxed-angle-D-low-side-rear-offset-knees-07.md",
+      "request": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/request07.json",
+      "creation": "00_draft/archive/Adela-chmel-relaxed-angle-series-2026-12-05/creation07.json"
+    }
+  ],
+  "internal_QA": {
+    "number": 5,
+    "native": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-angle-B-rear-oblique-belly-hand-native05-QA-arm-connection.png",
+    "reason": "REVISION CANDIDATE, internal QA only, not author-rejected. Retained unchanged; never used as B08 input."
+  }
+}

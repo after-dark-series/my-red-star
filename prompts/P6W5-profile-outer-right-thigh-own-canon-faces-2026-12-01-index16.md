@@ -3,7 +3,7 @@
 Autor požaduje věrnější vlastní tváře, Daniela v profilu s nohou na okraji lavoru, Petru před ním vlevo a sestru ošetřující vnější stranu poraněného pravého stehna. První16 autor odmítá jako nefyziologicky natočený: trup mířil vlevo, ale zvednutá noha opačně. Nový17 orientuje hlavu, ramena, trup, pánev, zvednuté pravé koleno i prsty chodidla vlevo. Pravé koleno je před kyčlí vlevo, bérec přirozeně dolů a pravé chodidlo opřené o levý/přední okraj lavoru; levá noha je ve vodě. Pravá dlaň zůstává na vlastním boku a neprůhledné bílé slipy bezpečně oblečené.
 
 - [Celý opravený návrh17 s původním prostředím a letteringem](../exports/P6W5-profile-outer-thigh-canon-faces-2026-12-01-16/P6W5-correct-left-profile-outer-right-thigh17-proposal.png)
-- [Původní nativní PNG17 — celá společně vytvořená trojice a vlastní rekvizity](../03_composition/foglar/006_007/P6W5-whole-trio-correct-left-profile-outer-right-thigh-own-faces-17.png)
+- Původní nativní PNG17 — celá společně vytvořená trojice a vlastní rekvizity
 - [Skutečný prompt17](P6W5-whole-trio-correct-left-profile-forward-right-knee-outer-thigh-17.md)
 - [Skutečný původní prompt16, odmítnuté natočení](P6W5-whole-trio-true-profile-outer-right-thigh-own-canon-faces-16.md)
 - [Pět skutečných přímých vstupů17, role a SHA-256](../00_draft/storyplot/P6W5-profile-outer-thigh-canon-faces-2026-12-01-16/request17.json)

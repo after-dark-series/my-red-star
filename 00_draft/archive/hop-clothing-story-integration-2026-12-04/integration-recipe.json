@@ -1,0 +1,106 @@
+{
+  "author_request": "Pouzi to do uceleneho pribehu",
+  "sequence": [
+    "P14 first kiss",
+    "P15W1 shoes off",
+    "short practical clothing ellipse",
+    "P15W2 barefoot picking/shared heavy basket",
+    "P15W3 close shared work",
+    "P16 crates/heart/final picking",
+    "P17W1 hose",
+    "P17W2 barefoot skirt ON/upward dressing"
+  ],
+  "native_view_aliases": [
+    {
+      "source": "04_objects/adela/foglar/Adela11-adult-removing-white-canvas-shoes-native-01.png",
+      "alias": "03_composition/foglar/010_011/P15W1-Adela11-shoes-off-approved-native-view01.png",
+      "sha256": "d1886334a1081ab1e1cdef1b9657b8859abe5abddca98a775a2c410900f68c7c",
+      "size": [
+        1536,
+        1024
+      ],
+      "operation": "LOCAL-BYTEEXACT-whole-native-single-view-alias",
+      "new_MODEL_calls": 0,
+      "new_MODEL_input_uses": 0,
+      "native_pixels_unchanged": true
+    },
+    {
+      "source": "04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png",
+      "alias": "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png",
+      "sha256": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+      "size": [
+        1024,
+        1536
+      ],
+      "operation": "LOCAL-BYTEEXACT-whole-native-single-view-alias",
+      "new_MODEL_calls": 0,
+      "new_MODEL_input_uses": 0,
+      "native_pixels_unchanged": true
+    }
+  ],
+  "heavy_basket_reuse": {
+    "image": "03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png",
+    "sha256": "1a710f1df44de2a296e422307ab5a034adf49e0e3fdb223b28f289c05df36a03",
+    "actual_original_prompt": "prompts/After-kiss-P14W3-Daniel-carries-heavy-basket-canon-01.md",
+    "actual_original_inputs": [
+      {
+        "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+        "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+        "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+        "size": [
+          1024,
+          1536
+        ],
+        "role": "DIRECT current WHOLE Daniel15 sole own FACE+BODY+SQUARE GLASSES+anatomicalRIGHT dry abrasions authority; scene shirtless/darkshorts/darkshoes"
+      },
+      {
+        "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+        "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+        "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+        "size": [
+          1024,
+          1536
+        ],
+        "role": "DIRECT current WHOLE Adela11 sole FACE+BODY proportions authority; scene white tied blouse and plain opaque white cotton briefs, BAREFOOT with LEFTanklet, empty white shoes aside, skirt set aside"
+      },
+      {
+        "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+        "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+        "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+        "size": [
+          370,
+          330
+        ],
+        "role": "SAME Daniel15 native HEAD detail; byteexact alias of crop330,0–700,330, no resize; own FACE only"
+      },
+      {
+        "path": "04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+        "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+        "sha256": "83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db",
+        "size": [
+          400,
+          330
+        ],
+        "role": "SAME Adela11 native HEAD detail; byteexact alias of crop310,0–710,330, no resize; own FACE only"
+      },
+      {
+        "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+        "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+        "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+        "size": [
+          120,
+          245
+        ],
+        "role": "Actual NONCHARACTER PEN technique only, byteexact alias of existing native pen crop"
+      }
+    ],
+    "new_MODEL_calls": 0,
+    "exact_new_author_pixel_approval": false,
+    "scope": "author-requested coherent continuity use of retained native proposal; original explicit both-hands basket workbeat retained"
+  },
+  "new_MODEL_calls": 0,
+  "new_MODEL_input_uses": 0,
+  "new_LOCAL_byteexact_alias_operations": 2,
+  "native_raster_edits": 0,
+  "reflow": "No page insertion or renumbering; new P15W1 frame only and new P17W2 portrait. Old frame retained OFF."
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-06",
+  "shared_actual_call_id": "P18W2-restart01-20261206",
+  "type": "MODEL-fresh-direct-canonical-whole-scene",
+  "scope": "Completely new side/mug composition, own internal QA07: body image-side wound placement and pouring arm inconsistent with anatomical sides; hair top touches crop. Not author-rejected, not placed/selected, never subsequent input.",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "actual_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE Daniel15 FACE+BODY+hair+glasses/injury-side"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "native_size": [
+        370,
+        330
+      ],
+      "mode": "RGBA",
+      "role": "SAME Daniel15 own head, native crop330,0–700,330"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE MAIN approved Adela11 FACE+BODY+hair, not additional hop-field12"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "sha256": "83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db",
+      "native_size": [
+        400,
+        330
+      ],
+      "mode": "RGBA",
+      "role": "SAME Adela11 own head, native crop310,0–710,330"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "actual_prompt": "prompts/P18W2-fresh-start-side-view-mug-Adela11-Daniel15-04.md",
+  "prompt_sha256": "e58bda50a3325635c120b29089335aa9791db10ec3339981ca5885ccf541e5b2",
+  "native_output": "03_composition/foglar/018_019/Barn-P18W2-restart-side-mug-internal-QA-native07.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-3a18b45e-f666-430c-96a7-1712592faa3d.png",
+  "native_sha256": "f18a431bcbfd66ca947b60919f648ef04a8f259f04de2db09a2ed5cc2e8738dc",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "prior_scene_or_candidate_input": false,
+  "native_retouch_resize_alpha_repair": false,
+  "usage_recorded_once": {
+    "calls": 1,
+    "prompt_bytes": 2679,
+    "input_images": 5,
+    "image_bytes": 3232966
+  },
+  "token_usage_unavailable": true,
+  "internal_QA_only": true,
+  "page_card_or_snapshot_created": false,
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

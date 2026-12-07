@@ -3,7 +3,7 @@
 Autor žádá další variantu s pohledem Daniela přímo na ruce sestry. Po prvním19 ponechává jeho natočení trupu a výslovně volí gesto pravé ruky u brýlí. Novou21 poté kritizuje jako příliš překvapenou/nekanonickou/bez čárek pod nosem/ne z profilu/s podivnou blánou mezi stehny. Nový22 zklidňuje obličej, sklápí hlavu do levého profilu a má otevřenou průhlednou mezeru mezi nohama. Trup ovšem zůstává mírně tříčtvrtečný a philtrum čárky jsou v nativním výřezu drobné, při velikosti celého okna velmi jemné. Nejde o přesný90stupňový profil celého těla ani o vyhlášení nového kánonu.
 
 - [Celý návrh22 s původním prostředím a letteringem](../exports/P6W5-profile-gaze-nurse-hands-2026-12-01-18/P6W5-calm-profile-two-lines-open-gap22-proposal.png)
-- [Původní nativní PNG22 — celá nová trojice a vlastní rekvizity](../03_composition/foglar/006_007/P6W5-whole-trio-calm-canon-left-profile-two-lines-open-leg-gap-22.png)
+- Původní nativní PNG22 — celá nová trojice a vlastní rekvizity
 - [Přesný nativní výřez tváře22 pouze pro kontrolu](../exports/P6W5-profile-gaze-nurse-hands-2026-12-01-18/QA-native22-face-only.png)
 - [Přesný nativní výřez mezery mezi nohama22 pouze pro kontrolu](../exports/P6W5-profile-gaze-nurse-hands-2026-12-01-18/QA-native22-leg-gap-only.png)
 - [Skutečný prompt22](P6W5-whole-trio-calm-canon-left-profile-two-philtrum-lines-open-leg-gap-22.md)

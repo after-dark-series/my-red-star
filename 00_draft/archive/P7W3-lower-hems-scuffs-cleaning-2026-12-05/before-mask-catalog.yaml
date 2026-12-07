@@ -1,0 +1,88 @@
+version: 1
+subject: daniel
+styles:
+  foglar:
+    P7W3-upper-waist-effective-native02:
+      image: 05_masks/daniel/foglar/P7W3-upper-waist-effective-native02.png
+      generated: false
+      source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
+      source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
+      native_size:
+      - 1536
+      - 1024
+      sha256: d5b1d187e630d7e4dfa1dc0d8a84eaf8c41f361eea7f0c140afa03e4cd0e2040
+      mode: L
+      role: effective-native-erase-mask
+      recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/mask-spec02.json
+      effective_recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/Python-cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W3
+        object: P7W3-Daniel15-overhead-proposal01
+        role: LOCAL-cleaning-geometry-operand-not-render-overlay
+    P7W3-upper-waist-protected-native02:
+      image: 05_masks/daniel/foglar/P7W3-upper-waist-protected-native02.png
+      generated: false
+      source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
+      source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
+      native_size:
+      - 1536
+      - 1024
+      sha256: e3c44ade72e4592578a47389e11f1c8a83bacbe94e64714a4e11344f44f304f2
+      mode: L
+      role: protected-body-contours-and-leg-hems
+      recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/mask-spec02.json
+      effective_recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/Python-cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W3
+        object: P7W3-Daniel15-overhead-proposal01
+        role: LOCAL-cleaning-geometry-operand-not-render-overlay
+    P7W3-upper-waist-target-native02:
+      image: 05_masks/daniel/foglar/P7W3-upper-waist-target-native02.png
+      generated: false
+      source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
+      source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
+      native_size:
+      - 1536
+      - 1024
+      sha256: 2c4c6398cf4c391e2abdc964166965b9bd58fd8b24b29335b6513966201c0449
+      mode: L
+      role: target-two-waistband-curves
+      recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/mask-spec02.json
+      effective_recipe_record: 00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/Python-cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W3
+        object: P7W3-Daniel15-overhead-proposal01
+        role: LOCAL-cleaning-geometry-operand-not-render-overlay
+    P4W2-daniel-29B-face-mask:
+      image: 05_masks/daniel/foglar/P4W2-daniel-29B-face-mask.png
+      generated: false
+      fill: '#FFFFFF'
+      source_image: 04_objects/daniel/foglar/P4W2-daniel-29B.png
+      source_sha256: b514b595c06c682d189e5399d8b7ad3c7f1935b02f1dbef6eb5e9919c369e656
+      native_size:
+      - 1024
+      - 1024
+      sha256: be396df59f1de8990d2a5aacf5c0362e80fd946d907b3b08e314208fcd78b949
+      alpha_bounds:
+      - 455
+      - 60
+      - 539
+      - 166
+      region: face skin from hairline to jaw/chin, excludes hair/ear/neck
+      recipe_record: 00_draft/storyplot/P4W2-daniel-face-mask-38/contour.json
+      method: manual cubic Bezier face contour, supersampled coverage and source-alpha intersection
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-daniel-face-mask-29B
+        role: disabled-history-layer
+      approval:
+        date: '2026-11-24'
+        instruction: Pouzi
+        scope: Enable the exact prepared white face overlay in P4W2; no new face drawing or print certification
+        sha256: be396df59f1de8990d2a5aacf5c0362e80fd946d907b3b08e314208fcd78b949
+        active: false
+      current_use: 'Disabled history: author selects original29B face without white mask or facial-feature overlay.'

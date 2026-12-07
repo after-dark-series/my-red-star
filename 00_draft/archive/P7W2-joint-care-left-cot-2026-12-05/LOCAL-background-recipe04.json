@@ -1,0 +1,41 @@
+{
+  "type": "LOCAL two-raster original cot-left guide plus NONCHARACTER right-front edge edit only",
+  "actual_model_calls": 0,
+  "output": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+  "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "ordered_sources": [
+    "04_objects/tent/foglar/P7W2-cot-left-NONCHARACTER-LOCAL-guide03.png",
+    "04_objects/tent/foglar/P7W2-left-cot-right-front-edge-native01.png"
+  ],
+  "patch_rectangle_native": [
+    900,
+    790,
+    1294,
+    1216
+  ],
+  "all_outside_patch_RGBA_exact": true,
+  "changed_native_bbox": [
+    900,
+    790,
+    1294,
+    1216
+  ],
+  "render_XML": "<?xml version='1.0' encoding='utf-8'?>\n<page id=\"page7\" version=\"2\" width=\"1294\" height=\"1216\" dpi=\"300\">\n  <story format=\"markdown\" />\n  <windows />\n  <render>\n    <layer key=\"original-left-cot-room-guide\" id=\"original-left-cot-room-guide\" image=\"04_objects/tent/foglar/P7W2-cot-left-NONCHARACTER-LOCAL-guide03.png\" x=\"0\" y=\"0\" scale=\"1\" anchor=\"top_left\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n    </layer>\n    <layer key=\"missing-right-front-bed-edge\" id=\"missing-right-front-bed-edge\" image=\"04_objects/tent/foglar/P7W2-left-cot-right-front-edge-native01.png\" x=\"9\" y=\"0\" scale=\"1.0007733952049498\" anchor=\"top_left\">\n      <nativeSize width=\"1293\" height=\"1216\" />\n      <clip x0=\"900\" y0=\"790\" x1=\"1294\" y1=\"1216\" />\n    </layer>\n  </render>\n</page>\n",
+  "source_sampling_per_output_pixel": 0.999227202472952,
+  "new_optical_detail": false,
+  "whole_patch_registration": {
+    "x": 9,
+    "y": 0,
+    "scale": 1.0007733952049498
+  },
+  "assembly_correction": {
+    "type": "own-unpublished-provisional-LOCAL-only",
+    "previous_sha256": "8f844857646b5612ff866d28e051b660da34f856a31210381dbc6e572ac50acf",
+    "reason": "Native perimeter at y790 was9px LEFT of retained cot. Whole patch translated9px RIGHT, no native MODEL edits.",
+    "no_frozen_snapshot_or_page_reference_preceded_correction": true
+  }
+}

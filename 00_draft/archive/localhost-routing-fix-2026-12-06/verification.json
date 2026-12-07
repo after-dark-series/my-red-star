@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "reported_URL": "http://my-red-star.localhost/",
+  "cause": "Tailscale Serve owns port80; only existing tailnet host keys were configured, local hostname had no matching HTTP handler",
+  "change": "One new Web HTTP host alias forwarding to127.0.0.1:8770",
+  "added_keys": [
+    "my-red-star.localhost.tail9b53ab.ts.net:80"
+  ],
+  "existing_five_host_configs_and_all_listeners_exact": true,
+  "public_funnel_added": false,
+  "service_or_app_restart": false,
+  "Caddyfile_unchanged": true,
+  "verified": [
+    {
+      "path": "/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4790
+    },
+    {
+      "path": "/mac/page/6/window/5",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1789
+    },
+    {
+      "path": "/iphone/page/6/window/5",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1810
+    },
+    {
+      "path": "/assets/workspace.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 41544
+    },
+    {
+      "path": "/assets/page-preview.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 2961
+    },
+    {
+      "path": "/assets/window-render.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 2969
+    },
+    {
+      "path": "/assets/object-library.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 4409
+    },
+    {
+      "path": "/assets/visibility-preview.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 7440
+    },
+    {
+      "path": "/assets/layer-foglar.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 6787
+    },
+    {
+      "path": "/assets/workspace.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 46140
+    },
+    {
+      "path": "/assets/lazura-carousel.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 4670
+    },
+    {
+      "path": "/assets/annotations.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 7769
+    },
+    {
+      "path": "/assets/composition.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 27228
+    },
+    {
+      "path": "/assets/composition-transforms.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 6005
+    },
+    {
+      "path": "/assets/layers-lazura.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 13001
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "task": "User rejects scaling, asks common layer; whole trio/cot generated together to establish one human scale",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen",
+  "intent": "fresh shared scene from current canons only",
+  "prompt": "prompts/P7W1-Daniel15-Nurse14-Petra03-joined-care-consistent-scale-whole01.md",
+  "prompt_sha256": "bdb74022b3919a1f54167774169d8eb1612c130a41043ad6fa03245e6b32182f",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT whole Daniel15 face/body"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole selected nurse14 appearance face/body/uniform"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole approved Petra03 face/body/clothes"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+      "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+      "role": "DIRECT same three own native head crops, literal LOCAL board, no resampling"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7-empty-tent-and-actual-pen-native-board01.png",
+      "sha256": "870ab20daede0241e756f5bc81b62236bcdd134ba431fdf44cc41a53d4dba903",
+      "role": "NONCHARACTER empty tent/cot + actual pen native board, no people"
+    }
+  ],
+  "reference_recipe": "00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json",
+  "direct_images": 5,
+  "literal_component_placements": 8,
+  "actual_call_status": "succeeded-one-builtin-five-direct-images",
+  "prior_people_scene_inputs": 0,
+  "global_canon_changed": false,
+  "native_editing": false,
+  "actual_calls": 1,
+  "actual_input_uses": 5,
+  "output": {
+    "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-52e55e20-debc-42bc-ab80-1976bee49a24.png",
+    "project_copy": "03_composition/foglar/006_007/P7W1-Daniel15-Nurse14-Petra03-shared-care-scale-whole-native-01.png",
+    "sha256": "0a37f0e0ad05c31c5526a41bbb4ccca882b4ff6d91e53445d3dab323e1163188",
+    "native_size": [
+      1293,
+      1217
+    ],
+    "mode": "RGB",
+    "native_bytes_unchanged": true
+  },
+  "qa": {
+    "identity": "recognizable own D15/N14/P03 faces and clothes",
+    "scale": "coherent shared floor/cot, ordinary adult standing Petra and kneeling nurse; heads comparable to reclining Daniel",
+    "approx_source_crown_chin": {
+      "daniel": {
+        "crown": [
+          156,
+          525
+        ],
+        "chin": [
+          225,
+          651
+        ],
+        "axis_length": 144,
+        "uncertainty_px": 15,
+        "pose": "tilted reclining"
+      },
+      "nurse": {
+        "crown": [
+          493,
+          442
+        ],
+        "chin": [
+          483,
+          610
+        ],
+        "axis_length": 168,
+        "uncertainty_px": 15,
+        "pose": "leaning near foreground"
+      },
+      "petra": {
+        "crown": [
+          1102,
+          59
+        ],
+        "chin": [
+          1096,
+          211
+        ],
+        "axis_length": 152,
+        "uncertainty_px": 12,
+        "pose": "standing at foot end"
+      }
+    },
+    "head_scale_judgment": "near nurse projected axis roughly17percent larger than tilted Daniel, within perspective/landmark uncertainty; no standing head-count test applied to reclining/kneeling figures",
+    "injury": "own RIGHT near side only; far leg clean",
+    "contacts": "kneeling nurse tips meet right flank, left bowl; Petra bottle upright, feet on shared floor",
+    "status": "exact shown whole scene author accepted OK; no globalcanon/production print approval"
+  },
+  "approval": {
+    "instruction": "OK a teď udělejte kompozici, ať máme, tady může být každá z těch postav samostatně.",
+    "scope": "Exact lastshown shared whole01 only, plus authorization to decompose into separate character layers; no unseen derived-layer pixel approval"
+  }
+}

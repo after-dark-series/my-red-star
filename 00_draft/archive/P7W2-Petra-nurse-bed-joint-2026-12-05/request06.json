@@ -1,0 +1,74 @@
+{
+  "author_correction": "No tohle nebude fungovat, protože teď se budu zase překrývat s Danielou. To znamená, že oni musí být rukama někde na okraji té postele. Petra možná v pohodě, ale ta zdravotnice.",
+  "feedback_on01": "Shared composition01 rejected for nurse reach over later Daniel placement. Petra general concept may be retained, no exact pixels approved.",
+  "tool": "builtin image_gen.imagegen",
+  "mode": "fresh group06, entire nurse hand/tool cluster in far-right30%, Petra behind/right at chest",
+  "transparent_background": true,
+  "prompt": "prompts/P7W2-Petra-nurse14-far-right-hands-clearance-joint06.md",
+  "prompt_file_sha256": "997be93cbf09ec4cac32821f5e12a6c86c72ef9ef7d334d3ed867d4e60dc774e",
+  "exact_submitted_prompt": "Create ONE transparent RGBA black-ink comic cutout, ONLY an EMPTY BED plus Petra03 and nurse14. Fresh from original canonical references, no previous people scene.\n\nCOMPOSITION RULE: reserve the LEFT70% of the canvas for the EMPTY MATTRESS/pillow. Put BOTH WOMEN in the FAR-RIGHT30%. The ENTIRE nurse's arm/hand/bowl/tool silhouettes must stay in the RIGHTMOST30% (x>=910 on a1294-wide canvas). Do NOT let a glove, elbow, bowl edge or cotton cross left of this line. Do not draw the line. This clearance is essential for a separately composited reclining person.\n\nNURSE at far RIGHT, closer than Petra. Compact natural adult head/body scale. Her shoulders, BOTH elbows, BOTH gloved hands, shallow bowl, forceps and cotton remain far RIGHT, close to her own waist and immediately outside/above the long right bed edge. Own LEFT glove holds ONE shallow bowl; own RIGHT glove holds forceps with small cotton just over THIS BOWL. Both elbows bent naturally, no horizontal outstretched arm. Put the complete bowl+gloves+forceps in x950..1250,y610..810. No reaching toward mattress center. White belted collared two-pocket uniform dress/cross/rolled sleeves, own compact aquiline nose/dark low bun, calm face looking at bowl.\nPETRA is farther BACK and RIGHT of nurse, face above nurse's right shoulder, NOT spread left toward mattress. Smaller in depth, normal adult proportions. Her whole visible upper body stays in the far-right strip. Holds ONE small disinfectant bottle HIGH at her own chest in her own TWO bare hands, x1100..1270,y250..470. Face and both hands remain visible above/beside nurse, no fusion. She has her own light wavy low ponytail/side curl, white two-pocket rolled-sleeve shirt/dark Pioneer scarf/A-line skirt. All faces/hands/bottle fit inside canvas; lower bodies occluded by bed or outside bottom/right crop.\n\nBED CAMERA: nearly-square1294:1216, original head-end perspective from NONCHARACTER reference, near pillow across lower-left foreground, long mattress RIGHT edge recedes from lower-right foreground toward upper-middle. Preserve the recognizable simple cot/linen/pillow; NO patient. Far top mattress edge around y500, near edge around bottom. Left/central bed completely unobstructed. Women stand physically behind/right of rim, hands visible just above/outside right edge. One coherent perspective, natural connected arms/wrists/hands, one bowl and one bottle.\n\nInputs:1 DIRECT WHOLE original nurse14 face/head/BODY/uniform;2 DIRECT WHOLE original Petra03 face/head/BODY/clothes;3 SAME native original head pair (LEFT nurse14, RIGHT Petra03) facial detail only;4 EMPTY NONCHARACTER room ONLY bed perspective, do not draw room;5 actual NONCHARACTER pen only. Both exactly18 adult. No earlier candidate or Daniel is supplied. Sparse varied black contour/hatching, quiet opaque white skin/linen/clothing and dark scarf/skirt accents. Genuine transparency outside ONE combined two-woman-and-bed group. No Daniel/patient/outline, extra person, room, wall, lamp, trunk, chair, floor, ground shadow, speech, text, frame or diagram. Most important: ALL FOUR hands and every tool at far RIGHT, the whole left/central mattress empty.",
+  "actual_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole own nurse14 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole own Petra03 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7W2-N14-P03-direct-own-heads-reference01.png",
+      "sha256": "a03e798fe5c28bb97f0d8f80464d2d58df54216055163db51dd983653957182e",
+      "role": "SAME own native N14 and P03 head detail pair only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+      "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+      "role": "NONCHARACTER bed/pillow perspective only, no output room"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "actual_input_file_count": 5,
+  "prior_character_scene_inputs": 0,
+  "proposal01_input": false,
+  "Daniel_image_input": false,
+  "post_generation_collision_check_with_actual_Daniel_planned": true,
+  "page_xml_hashes_before": {
+    "02_pages/page9.xml": "dc521e3a2eb1934e901bfc9f44ac9d704e30e545ffa2d26725e325b471a7fe9e",
+    "02_pages/page8.xml": "d55d4fad4a6c3e6a64dda986aeb1125a3a4dcf42888dd19326150a6d58300f9a",
+    "02_pages/page18.xml": "cf683effa14303ec65df334c06aae4dd0ab4a371933754dd0f6ec59d8fd88e4c",
+    "02_pages/page6.xml": "944da8fdd0db71794568ee1a879a87f6345389d0e1361a61c35168236ad8d304",
+    "02_pages/page14.xml": "1f3c78843867342dad8c146c639b4f7e196555a4f3b28656f1b9824e415937e8",
+    "02_pages/page15.xml": "561727aa1a9ff76eac02430379d86727370060c89f2700238f599e1e6f71b97b",
+    "02_pages/page7.xml": "0a185d6d7e1a3978273fcf6c1d25d21a686e08255a56a51d384635530a1d4cf7",
+    "02_pages/page5.xml": "06e4a2ab01d7117d7f8b2969d8705067504038f7cd9d47e4ba6cc5d0da9fab1b",
+    "02_pages/page17.xml": "564364d0011a8bcb19d0c539bd327fd3848d9e8cccef944e69a2e9ea182dfbc1",
+    "02_pages/page16.xml": "f58f17c6ef6e0e8a6cad0e696dadd94fdc184c3893dec9a6f9a14ba57cfae7d6",
+    "02_pages/page4.xml": "f6354138fe7e78d84fce0de46b640268d5a523154e1d10405660301b31bf9270",
+    "02_pages/page13.xml": "c1f403f00266063453c9b04a55b4fa6f06014a3e9a962554186bdd1e0e79f4f0",
+    "02_pages/page1.xml": "5957f46c2241d099a5ec117eea7586bc1d6b5c7f82a1ddc07d0f8eecd5089208",
+    "02_pages/page3.xml": "a480c4f0e530d005ec848e7f6852781598275efcb7934e2020903576090825c5",
+    "02_pages/page10.xml": "f36b9157714387b3c70293ffea50ea854ae8e1915f7b30d4d3ef2f7339bd7421",
+    "02_pages/page2.xml": "ae9a85ebd6588bf66b18a3306128c7577719d06996895082168e65a5d767f3a5",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": "da644964b843155aa92442df8d451084a70014f705b6988a59918268c9fa0cda",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": "b11f9d40c5a1d9454d378d4a24a1bbbb3bbc1955700494556eb28844ed694a58",
+    "02_pages/deferred/second-check/page17.xml": "cb6d6f41deefc8f82a751bdcda02cb55ebb01ba2572bd8241ffcbac5e175c303",
+    "02_pages/deferred/swimming-ban/page8.xml": "14bc3b92438c40253be33a5bb9be67f7e36ba93fb2e0688b2004215e24dd3e8b",
+    "02_pages/deferred/removed-P18W2-2026-12-05/page18.xml": "1f0b1107e22a893c37c1ff87fd9706a85be66a0a4b8bf666741beacca8b9ace0",
+    "02_pages/deferred/swimming-invitation/page6.xml": "d04c6e6dc63fadc39c6d2a0df72de000aca4cd82d9ac264eae23805ec973cadb"
+  },
+  "activation_requested": false,
+  "global_canon_promotion": false,
+  "production_print_approved": false,
+  "internal_revision_reason": "05 clears Petra but moves nurse glove/bowl too farLEFT/lower. Fresh06 reserves entire left70% and keeps all nurse hands/bowl right of910; still direct originals only.",
+  "proposal02_input": false,
+  "proposal03_input": false,
+  "proposal04_input": false,
+  "proposal05_input": false
+}

@@ -131,6 +131,7 @@ def state(root, page, window, *, composition=False, style=None):
                        'foglar_conversion': eligible(node),
                        'x': float(node.get('x', 0)), 'y': float(node.get('y', 0)),
                        'scale': float(node.get('scale', 1)),
+                       'rotation': float(node.get('rotation', 0)),
                        'brightness': float(node.get('brightness', 0)),
                        'uniform': 'scaleX' not in node.attrib and 'scaleY' not in node.attrib,
                        'disabled': node.get('disabled') == 'true',
@@ -168,7 +169,7 @@ def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800,
             render[:] = [next(replacements) if node.get('key') in layers else node for node in render]
         seen = set()
         for change in changes:
-            if not isinstance(change, dict) or set(change) - {'key', 'image', 'x', 'y', 'scale', 'disabled', 'brightness'}:
+            if not isinstance(change, dict) or set(change) - {'key', 'image', 'x', 'y', 'scale', 'rotation', 'disabled', 'brightness'}:
                 raise ValueError('Neplatná změna vrstvy.')
             key = change.get('key')
             if not isinstance(key, str) or key not in layers or key in seen:
@@ -183,14 +184,14 @@ def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800,
                     node.attrib.pop('brightness', None)
                 else:
                     node.set('brightness', str(value))
-            for field in ('x', 'y', 'scale'):
+            for field in ('x', 'y', 'scale', 'rotation'):
                 if field not in change:
                     continue
                 value = change[field]
                 if type(value) not in (int, float) or not math.isfinite(value):
-                    raise ValueError('Pozice a měřítko musí být konečná čísla.')
-                if (field == 'scale' and not 0 < value <= 100) or (field != 'scale' and abs(value) > 100000):
-                    raise ValueError('Pozice nebo měřítko je mimo povolený rozsah.')
+                    raise ValueError('Posun, měřítko a otočení musí být konečná čísla.')
+                if (field == 'scale' and not 0 < value <= 100) or (field != 'scale' and abs(value) > (36000 if field == 'rotation' else 100000)):
+                    raise ValueError('Posun, měřítko nebo otočení je mimo povolený rozsah.')
                 if field == 'scale' and ('scaleX' in node.attrib or 'scaleY' in node.attrib):
                     raise ValueError('Tato vrstva má nezávislá měřítka os; uprav je v Markeru.')
                 if float(node.get(field, 1 if field == 'scale' else 0)) != value:

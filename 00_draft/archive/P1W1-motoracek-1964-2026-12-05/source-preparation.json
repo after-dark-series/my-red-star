@@ -1,0 +1,51 @@
+{
+  "technical_photo": {
+    "path": "04_objects/backgrounds/source/M262-0-CD-technical-reference.jpg",
+    "sha256": "825d7d4af3d5980a8597cb027f6e1f082e6d0e7c143aa7bcfca5026bd3696a18",
+    "source": "https://ceskedrahy.cz/sites/default/files/assets/tiskove-centrum/tiskove-zpravy/hur.jpg"
+  },
+  "noncharacter_crop_recipes": [
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png",
+      "sha256": "eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337",
+      "operation": "LOCAL-exact-native-NONCHARACTER-crop",
+      "source": "03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png",
+      "source_sha256": "863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2",
+      "crop": [
+        640,
+        210,
+        1296,
+        570
+      ],
+      "size": [
+        656,
+        360
+      ],
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true,
+      "MODEL_calls": 0
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png",
+      "sha256": "e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc",
+      "operation": "LOCAL-exact-native-NONCHARACTER-crop",
+      "source": "03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png",
+      "source_sha256": "863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2",
+      "crop": [
+        620,
+        1060,
+        1296,
+        1214
+      ],
+      "size": [
+        676,
+        154
+      ],
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true,
+      "MODEL_calls": 0
+    }
+  ]
+}

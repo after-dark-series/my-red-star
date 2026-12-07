@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_resampling_or_new_anatomy": true,
+  "white_fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "no_repeat_whitening": true,
+  "operation": "LOCAL-registered-XML-assembly-source-swap",
+  "output": "03_composition/foglar/018_019/Barn-tub-interior-original-foreground-upper-hem-removed-LOCAL05.png",
+  "output_sha256": "0f3a439ea25c6f977b697eb67ccb75d81ac85a5249ae83d1e5b298150556784c",
+  "actual_raster_views": 19,
+  "unique_raster_sources": 3,
+  "TTF_operations": 0,
+  "source_inventory": [
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04c.png",
+      "sha256": "d613afc03181fc893b2b8e0defb4f543ac9a23ec2afbaf00b2d0e3101662dfc0",
+      "role": "Cleaned foreground: nine full registered views, same native geometry"
+    },
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-interior-background-working-white-LOCAL02.png",
+      "sha256": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376",
+      "role": "Unchanged current barn background"
+    },
+    {
+      "path": "04_objects/backgrounds/neutral/paper-white.png",
+      "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+      "role": "Unchanged nine white clearance views"
+    }
+  ],
+  "geometry": "00_draft/archive/Barn-tub-upper-hem-2026-12-06/source-foreground-geometry05.json",
+  "geometry_sha256": "82a6738d7d4ec26f663438f0d17d02c1992b30ba933dcb175cd2828e7c9ef2ed",
+  "previous_geometry": "00_draft/archive/Barn-tub-background-only-2026-12-06/source-foreground-geometry.json",
+  "previous_geometry_sha256": "104a6f771a32b547bc7234f1db2c19b233ed89d64c8d09c9f5bfeceeed848882",
+  "previous_final_comparison_only": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-LOCAL03.png",
+  "previous_final_sha256": "e84e9ca6af3f9b54e16515734d3acd8c61594b6681ccb0f736ab2f7ecd478459",
+  "pixel_verification": {
+    "source_changed_pixels": 1026,
+    "final_changed_pixels": 1026,
+    "changed_bbox": [
+      1002,
+      420,
+      1190,
+      463
+    ],
+    "source_outside_effective_exact": true,
+    "final_outside_effective_exact": true,
+    "protected_body_leg_opening_pixels_exact": true,
+    "all_actual_changes_to_white_RGB255": true,
+    "original_grid_mode_implicit_alpha_exact": true,
+    "outer_waist8connected": {
+      "left": {
+        "source": true,
+        "final": true
+      },
+      "right": {
+        "source": true,
+        "final": true
+      }
+    },
+    "raster_views": 19,
+    "unique_raster_sources": 3,
+    "foreground_views_referenced_to_cleaned_source": 9,
+    "all_view_geometry_transforms_clips_order_unchanged": true
+  },
+  "paper_filter_baked": false
+}

@@ -1,0 +1,484 @@
+{
+  "task": "P7W1 independent nurse14 and Petra03 care layers",
+  "actual_model_calls": 2,
+  "actual_direct_image_uses": 6,
+  "prior_people_scene_model_inputs": 0,
+  "native_model_outputs": {
+    "nurse": {
+      "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-ce6c23fd-9154-43d5-a5a6-31f9d2b2b671.png",
+      "project_copy": "04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png",
+      "sha256": "6fbc3e56ec779aaaace31e895864363c0f6fd6362a9a9f80292085796c5da10b",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1516,
+        1024
+      ],
+      "native_bytes_alpha_unchanged": true
+    },
+    "petra": {
+      "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-85ce4e72-2da0-4254-a65c-880db4eb8c61.png",
+      "project_copy": "04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png",
+      "sha256": "c02e050b8e414da351d96c450545a232df3f75181d38e0c0d779fb8d9ae86423",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bounds": [
+        31,
+        14,
+        1008,
+        1536
+      ],
+      "native_bytes_alpha_unchanged": true
+    }
+  },
+  "native_bytes_alpha_unchanged": true,
+  "base_original04_bytes_unchanged": true,
+  "base_actual_alias": "04_objects/daniel/foglar/P7W1-Daniel15-cot-original04-LOCAL-native-view05.png",
+  "LOCAL_composition": {
+    "source": "03_composition/foglar/006_007/P7W1-nurse14-Petra03-care-LOCAL-art05.png",
+    "sha256": "fccaf2e10387412a953b3fb833511b100687df2ba1ddd7e3b3d2c59d40f75f59",
+    "actual_model_calls": 0,
+    "art_only": true,
+    "size": [
+      758,
+      713
+    ],
+    "source_grid_ppi": 300
+  },
+  "current_mode": "layers",
+  "independent_worker_layers": [
+    "P7W1-nurse-care-layer01",
+    "P7W1-petra-care-layer01"
+  ],
+  "nurse_pinzet_tip_registration": {
+    "source_tip": [
+      95,
+      536
+    ],
+    "scale": 0.34,
+    "translation": [
+      354.5,
+      383.8
+    ],
+    "page_tip": [
+      386.8,
+      566.04
+    ]
+  },
+  "petra_placement": {
+    "x": 586,
+    "y": 195,
+    "scale": 0.34,
+    "occluded_behind_cot": true
+  },
+  "composition_and_native_layers_rgba_exact": true,
+  "old_frozen_raw_exact": true,
+  "all_other_deferred_pages_raw_exact": true,
+  "other_page_hashes": {
+    "02_pages/page9.xml": "de0a6a888627d4ce751328d43be2effb3f5c6059dd6f02e5b679821f79032ca5",
+    "02_pages/page8.xml": "c8ef96698a0226f6d71b38d4e405057d576c35328bcd062651c7f45e96d93afa",
+    "02_pages/page18.xml": "fe9c7d2492168b8f8e76e67e2cdbdd2b1477841fbe71613d1573ea883a59822e",
+    "02_pages/page6.xml": "72d632b7dcb7ddefa4c30f8f00c9878847c0280a5bca9acf0d07a92f582764df",
+    "02_pages/page14.xml": "825713579b6e4aaff71a0811b68f78c6b03e7d26b3f4134d68c2bdea89ee1649",
+    "02_pages/page15.xml": "2bb3cae1dfdbed9be82f0b5da4c96884d0a85024c0d2615c9da20ed54e71786b",
+    "02_pages/page5.xml": "36e1ed54a8b30315967a302ae5265a4fad8f377448e98ec31e7efc993f05299e",
+    "02_pages/page17.xml": "eca112c60c90f9fb00476c16ba5f5dbdc2847e49e066ed3c5dc7a4d2a378f92e",
+    "02_pages/page16.xml": "11f996469721fa0cf18930d36e97079445289a4c46fccd89c5a1066dcae71c58",
+    "02_pages/page4.xml": "e7347b70521409af1ed635d2c3c544aecf71d1090de7dc0870720327f9f9e8e8",
+    "02_pages/page13.xml": "c71f5ff4f9aae4e108ecc4b0396b17c4d72eb8c902f798518fc90a065ce009a0",
+    "02_pages/page1.xml": "dc9fb223c597b3bf01ae8f45dd7b6663e56b36e1cc760236c99ea3fa7a479195",
+    "02_pages/page3.xml": "91be61bf4264fa7b615882c69ed4871adda700079ef749f25ccf93993a67d2a6",
+    "02_pages/page10.xml": "07b1b7e040d585acc5eafda103a319eb7151148913044c2babba752800271244",
+    "02_pages/page2.xml": "54622fc70f6a8021713cd9a9f3c2f001ed190923e681481edfe2581c648e19d7",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": "15ea19e1c3307cad00c1c29f0e24a1a370be00955a3356e8871e47d902600764",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": "a9fc4c42a3664b9e37a777fd83b02f368d175426f404a59be4fbe74b411535b9",
+    "02_pages/deferred/second-check/page17.xml": "b9cdec1ff1b7d6f08a395bae1d32c6e5610db9c5cc9d942897234078c8f0e193",
+    "02_pages/deferred/swimming-ban/page8.xml": "7de4d510dc6475279d3f86b693d9496bfc46fc6401f46a590597237952f1a244",
+    "02_pages/deferred/swimming-invitation/page6.xml": "eafd0add056e760aabac0239cd253b1a0277cf8b61f23fbccd70b3a15d09b2f9"
+  },
+  "changed_pixel_bounds": [
+    354,
+    198,
+    840,
+    732
+  ],
+  "all_outside_W1_pixels_exact": true,
+  "quality": {
+    "page": "page7",
+    "source": "02_pages/page7.xml",
+    "canvas_px": [
+      1748,
+      2480
+    ],
+    "physical_mm": [
+      147.99733333333333,
+      209.97333333333333
+    ],
+    "output_ppi": 300.0,
+    "minimum_ppi": 300.0,
+    "target_ppi": 600.0,
+    "source_xml_sha256": "cca97351558507591b8af711a5be8cc26ac65445516a699cbba07b8b9021b528",
+    "layers": [
+      {
+        "path": "04_objects/daniel/foglar/P7W1-Daniel15-cot-original04-LOCAL-native-view05.png",
+        "sha256": "4bfff84185a3f104ab371501124284754419ac8fcf2581559f1b1eed998c840f",
+        "native_px": [
+          1293,
+          1216
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1293,
+          1216
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "03_composition/foglar/006_007/P7W1-Daniel15-head-LEFT-feet-RIGHT-exposed-RIGHT-flank-native-04.png",
+          "operation": "observed",
+          "evidence": "Actual builtin native04 unchanged; 00_draft/archive/P7W1-head-left-right-flank-2026-12-05/creation04.json; fresh from original five inputs, no earlier person scene input.",
+          "output_px": [
+            1293,
+            1216
+          ],
+          "returned_px": [
+            1293,
+            1216
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-Daniel15-head-left-right-flank-whole04",
+        "object": "P7W1-Daniel15-head-left-right-flank-whole04",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          82,
+          91,
+          840,
+          804
+        ],
+        "visible_alpha_sha256": "4f00f3393f63b04b0fb3f7d3802b1316589e767b26249469a6e45e6ae2d8b1b2",
+        "effective_ppi": [
+          511.74142480211077,
+          511.64095371669003
+        ],
+        "minimum_effective_ppi": 511.64095371669003,
+        "enlargement_headroom_at_300": 1.7054698457223,
+        "required_native_px_at_minimum": [
+          758,
+          713
+        ],
+        "required_native_px_at_target": [
+          1516,
+          1426
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png",
+        "sha256": "c02e050b8e414da351d96c450545a232df3f75181d38e0c0d779fb8d9ae86423",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          31,
+          14,
+          1008,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png",
+          "operation": "observed",
+          "evidence": "Actual builtin native RGBA unchanged; 00_draft/archive/P7W1-nurse-Petra-care-2026-12-05/petra-creation01.json; one call/3 original inputs; no old scene input.",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-petra-care-layer01",
+        "object": "P7W1-petra-care-layer01",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          679,
+          198,
+          840,
+          550
+        ],
+        "visible_alpha_sha256": "8f3c7d183143e0dd7d7aa119569339df26d7ffb50d00fe2871a19873948aa571",
+        "effective_ppi": [
+          882.7586206896551,
+          882.7586206896551
+        ],
+        "minimum_effective_ppi": 882.7586206896551,
+        "enlargement_headroom_at_300": 2.942528735632184,
+        "required_native_px_at_minimum": [
+          348,
+          522
+        ],
+        "required_native_px_at_target": [
+          696,
+          1044
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png",
+        "sha256": "6fbc3e56ec779aaaace31e895864363c0f6fd6362a9a9f80292085796c5da10b",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1516,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png",
+          "operation": "observed",
+          "evidence": "Actual builtin native RGBA unchanged; 00_draft/archive/P7W1-nurse-Petra-care-2026-12-05/nurse-creation01.json; one call/3 original inputs; no old scene input.",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-nurse-care-layer01",
+        "object": "P7W1-nurse-care-layer01",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          354,
+          384,
+          831,
+          732
+        ],
+        "visible_alpha_sha256": "e382cbe0724506d7f43c964d692c0866c9ca580dc01bcf7f4b1e278be230a663",
+        "effective_ppi": [
+          882.7586206896551,
+          882.7586206896551
+        ],
+        "minimum_effective_ppi": 882.7586206896551,
+        "enlargement_headroom_at_300": 2.942528735632184,
+        "required_native_px_at_minimum": [
+          522,
+          348
+        ],
+        "required_native_px_at_target": [
+          1044,
+          696
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-new-cot-frame",
+        "object": "P7W1-new-cot-frame",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          67,
+          76,
+          855,
+          819
+        ],
+        "visible_alpha_sha256": "f5b161c236b22b4af7db3adb567bdd43b5bf1a45e97f97f8397cb098f7217199",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1616,
+          745
+        ],
+        "required_native_px_at_target": [
+          3232,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+        "native_px": [
+          3496,
+          4960
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          3496,
+          4960
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            3496,
+            4960
+          ],
+          "returned_px": [
+            3496,
+            4960
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "page7-paper-tone",
+        "object": "page7-paper-tone",
+        "window": null,
+        "visible_bounds_px": [
+          0,
+          0,
+          1748,
+          2480
+        ],
+        "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1748,
+          2480
+        ],
+        "required_native_px_at_target": [
+          3496,
+          4960
+        ]
+      }
+    ],
+    "failures": [],
+    "metadata_failures": [],
+    "unverified": [
+      "P7W1-nurse-care-layer01",
+      "P7W1-petra-care-layer01",
+      "P7W1-Daniel15-head-left-right-flank-whole04"
+    ],
+    "reserve_shortfalls": [
+      "P7W1-Daniel15-head-left-right-flank-whole04"
+    ],
+    "has_artwork": true,
+    "sampling_minimum_pass": true,
+    "print_quality_pass": true,
+    "source_sampling_verified": false,
+    "reserve_pass": false
+  },
+  "frame_failures": [],
+  "global_canons_unchanged": true,
+  "production_print_approved": false,
+  "proof": "exports/P7W1-nurse-Petra-care-2026-12-05/P7W1-active.png",
+  "reader_checks": [
+    {
+      "url": "/iphone/page/7",
+      "status": 200
+    },
+    {
+      "url": "/mac/page/7",
+      "status": 200
+    },
+    {
+      "url": "/page/7/window/1/render-source",
+      "status": 200
+    }
+  ],
+  "reader_preview_layers_composition_exact": true,
+  "reader_no_model_calls": true,
+  "reader_method": "In-process TestClient only, no Tailscale network claim",
+  "make_render_pass": true,
+  "make_min300_print_check_pass": true,
+  "make_frame_check_pass": true
+}

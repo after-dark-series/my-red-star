@@ -1,0 +1,73 @@
+{
+  "status": "complete-working-active",
+  "page": "02_pages/page1.xml",
+  "window": "P1W1",
+  "author_request": "Tak ji vyměň za ČSD 354.1 Všudybylku, ať to odpovídá roku 1964.",
+  "guard_pass": true,
+  "frame_pass": true,
+  "sampling_minimum300_pass": true,
+  "reserve600_pass": false,
+  "production_print_approved": false,
+  "active_matches_staged_RGBA": true,
+  "Layers_Composition_RGBA_exact": true,
+  "current_selected_LOCAL_matches_active_crop_RGBA": true,
+  "all_other_windows_RGBA_exact": true,
+  "all_old_render_layers_exact": true,
+  "all_old_frozen_snapshots_RAW_exact": true,
+  "old_snapshot_count": 22,
+  "new_actual_MODEL_snapshots": 1,
+  "new_actual_LOCAL_snapshots": 1,
+  "other_page_XML_vs_task_start": {
+    "02_pages/page9.xml": true,
+    "02_pages/page8.xml": false,
+    "02_pages/page6.xml": true,
+    "02_pages/page14.xml": true,
+    "02_pages/page15.xml": true,
+    "02_pages/page7.xml": true,
+    "02_pages/page5.xml": true,
+    "02_pages/page17.xml": true,
+    "02_pages/page16.xml": true,
+    "02_pages/page4.xml": false,
+    "02_pages/page12.xml": true,
+    "02_pages/page13.xml": true,
+    "02_pages/page3.xml": true,
+    "02_pages/page2.xml": true,
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": true,
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": true,
+    "02_pages/deferred/second-check/page17.xml": true,
+    "02_pages/deferred/swimming-ban/page8.xml": true,
+    "02_pages/deferred/swimming-invitation/page6.xml": true
+  },
+  "concurrent_other_page_changes_observed_and_preserved": [
+    "02_pages/page8.xml",
+    "02_pages/page4.xml"
+  ],
+  "other_page_writes_by_this_task": [],
+  "before_page1_sha256": "847649cf42bda9846fec546537decfc3b8f294839276b08908d3a2b6ba68b5d8",
+  "after_page1_sha256": "dc9fb223c597b3bf01ae8f45dd7b6663e56b36e1cc760236c99ea3fa7a479195",
+  "native_sha256": "7f6ba0cb1ffe968bc2f8956b32bc8797c6fc176b47d21625fd5da24266f13b00",
+  "native_byteexact": true,
+  "model_calls": 1,
+  "direct_model_inputs": 3,
+  "publication_model_calls": 0,
+  "new_global_canon": false,
+  "prompt": "prompts/P1W1-CSD354-1-Vsudybylka-1964-object-edit01.md",
+  "selected_LOCAL": "03_composition/foglar/001/P1W1-CSD354-1-Vsudybylka-LOCAL-reference02.png",
+  "visual_review": {
+    "specific_CSD354_1_features": "side water tanks, three large coupled drivers, smaller leading and trailing wheels, central upper lamp, two lower lamps, 354.195 plate, no tall slatted cowcatcher",
+    "front_bogie_second_axle": "partly occluded by steam and underframe; not every hidden mechanical detail is certified",
+    "coupling_seam": "original first-coach roof removed from the local-view region; complete coherent new cab and connection",
+    "original_luggage": "retained original view at identical transform",
+    "native_photo_accuracy": "qualitative drawn likeness from actual locomotive photo; not a dimensioned engineering drawing"
+  },
+  "HTTP_window_render_source_selects_new_LOCAL": true,
+  "HTTP_full_page_RGBA_exact": true,
+  "commands": {
+    "make print-check PRINT_PAGE=1": "PASS: 0 resolution/layout failures, 0 XML metadata failures; 19 existing history warnings",
+    "make frame-check FRAME_PAGE=1": "PASS",
+    "render_page preflight=strict": "PASS"
+  },
+  "transient_QA_registry_records_removed": [
+    "d3fa9a054c6a398ee20f4570167d1473f4d07690672dcfb99a1174c2a46866e6"
+  ]
+}

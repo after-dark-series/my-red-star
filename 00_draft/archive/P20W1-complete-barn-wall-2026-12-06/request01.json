@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "request": "U toho posledního obrázku tam chybí zadní část té stodoly. Je uřezaná ty desky.",
+  "target_page": "P20W1",
+  "scope": "Missing upper wood wall only. Existing scene is an edit target, not a new character identity input. Foreground/lower scene protected after edit.",
+  "source": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+  "source_sha256": "366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062",
+  "prompt": "prompts/P20W1-complete-barn-upper-wall-background-only01.md",
+  "prompt_sha256": "18ac4b04ee47b509db7f760ae43bbdff4a111dea698fe72b5507457fca834840",
+  "actual_file_inputs": [
+    {
+      "path": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+      "role": "EXACT existing-scene EDIT TARGET, background repair only"
+    }
+  ],
+  "expected_native_size": [
+    1536,
+    1024
+  ],
+  "status": "prepared-not-yet-model-result"
+}

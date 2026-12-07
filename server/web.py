@@ -89,6 +89,7 @@ class Web:
                  'page-preview.js': 'application/javascript',
                  'annotations.js': 'application/javascript', 'window-render.js': 'application/javascript',
                  'composition.js': 'application/javascript',
+                 'composition-transforms.js': 'application/javascript',
                  'layers-lazura.js': 'application/javascript',
                  'visibility-preview.js': 'application/javascript',
                  'lazura-carousel.js': 'application/javascript',

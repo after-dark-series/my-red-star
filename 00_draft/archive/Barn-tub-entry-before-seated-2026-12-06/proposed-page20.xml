@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<page id="page20" version="2" width="1748" height="2480" dpi="300" status="generated">
+  <printQuality minimumPpi="300" reservePpi="600" generationPpi="600">
+    <asset sha256="d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9" image="04_objects/frames/storyboard/rectangle-04.png" operation="fit" evidence="native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation" width="3232" height="1490" returnedWidth="3232" returnedHeight="1490" samplesX="1" samplesY="1" />
+    <asset sha256="e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169" image="04_objects/backgrounds/foglar/paper-warm.png" operation="fit" evidence="procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail" width="3496" height="4960" returnedWidth="3496" returnedHeight="4960" samplesX="1" samplesY="1" />
+    <asset sha256="aa84724d24a057cd49e59b7e91be28bfd1e49a444a5bb4bc5549a2da0d930db9" image="03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png" operation="observed" evidence="00_draft/archive/P18W2-restart-2026-12-06/creation08.json" width="1536" height="1024" returnedWidth="1536" returnedHeight="1024" samplesX="1" samplesY="1" />
+    <asset sha256="366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062" image="03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png" operation="observed" evidence="00_draft/archive/P18W2-restart-2026-12-06/LOCAL-color-creation09.json" parentSha256="aa84724d24a057cd49e59b7e91be28bfd1e49a444a5bb4bc5549a2da0d930db9" width="1536" height="1024" returnedWidth="1536" returnedHeight="1024" samplesX="1" samplesY="1" />
+  </printQuality>
+  <story format="markdown" status="generated">
+# Voda na záda
+
+Po napouštění a Adélině vstupu do vany na P19 navazuje klidný boční polodetail.
+
+## P20W1 — voda na záda
+
+Po směně u stodoly. Klidný boční polodetail: Adéla11 sedí vlevo ve staré oprýskané vaně, její záda a levý bok jsou k čtenáři. Má vlastní jemnou tvář, tmavý nízký culík přes rameno, sklopený pohled k rukám a uvolněná zavřená ústa. Předloktí opírá o blízký okraj vany; hrudník a spodní část těla přirozeně zakrývá okraj, voda a poloha. Ramena a horní část zad jsou měkké a uvolněné. Daniel15 stojí vpravo v levém profilu, bez košile, s vlastními hranatými černými brýlemi a rozcuchanými tmavými vlasy. Zdravou anatomicky levou rukou drží jeden malý plechový hrnek a opatrně z něj lije krátký proud vody na viditelnou horní část Adéliných zad pod šíjí. Kapky po zádech stékají do vany. Daniel sleduje vodu s klidnou soustředěnou tváří; jeho poraněná pravá strana je odvrácená a přirozeně skrytá za tělem. Tmavé pracovní kraťasy jsou jen při dolním okraji, dolní části postav zůstávají mimo tento polodetail. Obě celé hlavy a gesto polévání jsou v záběru. V popředí je oprýskaný horní okraj vany, v pozadí úsporně šrafovaná prkenná stěna a slamák na suché přepravce vlevo. Oba jsou dospělí osmnáctiletí vysokoškoláci v roce1964. Bez dialogu a dalšího popisku, černá perokresba na bílém pracovním podkladu.
+</story>
+  <windows status="generated">
+    <window id="P20W1" version="1" renderMode="composition">
+      <geometry type="rectangle" anchor="top_left">
+        <position x="106" y="91" />
+        <size width="1536" height="1024" />
+        <clip x0="106" y0="91" x1="1642" y1="1115" />
+      </geometry>
+      <description>Po směně u stodoly. Klidný boční polodetail: Adéla11 sedí vlevo ve staré oprýskané vaně, její záda a levý bok jsou k čtenáři. Má vlastní jemnou tvář, tmavý nízký culík přes rameno, sklopený pohled k rukám a uvolněná zavřená ústa. Předloktí opírá o blízký okraj vany; hrudník a spodní část těla přirozeně zakrývá okraj, voda a poloha. Ramena a horní část zad jsou měkké a uvolněné. Daniel15 stojí vpravo v levém profilu, bez košile, s vlastními hranatými černými brýlemi a rozcuchanými tmavými vlasy. Zdravou anatomicky levou rukou drží jeden malý plechový hrnek a opatrně z něj lije krátký proud vody na viditelnou horní část Adéliných zad pod šíjí. Kapky po zádech stékají do vany. Daniel sleduje vodu s klidnou soustředěnou tváří; jeho poraněná pravá strana je odvrácená a přirozeně skrytá za tělem. Tmavé pracovní kraťasy jsou jen při dolním okraji, dolní části postav zůstávají mimo tento polodetail. Obě celé hlavy a gesto polévání jsou v záběru. V popředí je oprýskaný horní okraj vany, v pozadí úsporně šrafovaná prkenná stěna a slamák na suché přepravce vlevo. Oba jsou dospělí osmnáctiletí vysokoškoláci v roce1964. Bez dialogu a dalšího popisku, černá perokresba na bílém pracovním podkladu.</description>
+      <scene>
+        <object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png" />
+        <object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png" />
+      </scene>
+      <generation output="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png">
+        <composition status="approved">
+          <selected style="foglar" source="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png" />
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-native01.png" sha256="a5d17974115ab5661826e5e0b275f779c5e1d2bc9919af6e78a465de3120f150"><geometry type="rectangle" anchor="top_left"><position x="106" y="1291" /><size width="1536" height="1024" /><clip x0="106" y0="1291" x1="1642" y1="2315" /></geometry><description>Use case: illustration-story. ONE fresh coherent landscape 3:2 black-pen comic panel, 1964 Czech hop-picking brigade. A quiet practical washing scene after work, with exactly TWO fictional adult university students, both exactly18 years old. Pure WHITE working canvas.
+
+FIVE ORIGINAL INPUT FILES: image1 DIRECT WHOLE Daniel15, his face/head/hair/BODY/square glasses and injury-side authority; image2 SAME own lossless head detail. Image3 DIRECT WHOLE Adela12, her own face/head/hair and fuller natural body build; image4 SAME own lossless head/hat detail, but her hat is OFF her head in this scene. Image5 actual NONCHARACTER PEN technique only. Draw both coherently fresh from these originals. Their avatar poses/clothes/background are not the requested scene. No previous character scene or candidate is an input.
+
+ACTION IS THE PRIORITY: Adela is ALREADY SEATED INSIDE one old freestanding enamel bathtub, and Daniel gently POURS WATER DIRECTLY ONTO HER UPPER BACK. A clearly visible continuous narrow stream connects the lip of his tilted galvanized bucket to her shoulder blades; water runs down her back into the bath with small splashes. Do not pour beside her or merely fill an empty tub. Daniel stands on dry ground immediately LEFT of the tub, bends slightly toward her, controls ONE partly emptied bucket with two connected own hands, one at the handle and one supporting its base. Bucket is near her shoulder height, safely to her left, without touching her head. He watches where water lands, calm small closed-mouth smile, thick SQUARE BLACK GLASSES, own compact soft face and tousled dark hair. Shirtless, dark work shorts and low canvas shoes. Dry small scuff clusters ONLY on his anatomical RIGHT arm/flank/leg (imageLEFT in a frontal view); his healthy left side stays clean.
+
+Adela sits upright comfortably at the RIGHT end of the bath, seen from BEHIND in a natural rear three-quarter view. Both legs are INSIDE the bath, submerged/occluded by the opaque tub wall and water; no leg dangling outside. Her lower torso, hips and opaque WHITE bikini bottom are naturally hidden by the near rim. Her back, nape and shoulder blades above the water are visible; no top or back straps. No frontal chest view. She leans forward just a little for rinsing, two own forearms resting naturally on the rolled rim, without exaggerated arching. Turn only her head slightly LEFT toward Daniel, enough for a readable small profile and quiet amused smile matching her own face. Keep her dark LOW ponytail, laid over the far shoulder so the water reaches her back. Preserve ordinary adult head/shoulder proportions and her fuller build; hidden legs and pelvis must not be invented into the visible silhouette. Her straw hat rests dry on the wooden crate to imageRIGHT.
+
+CONTINUITY OF PLACE: weathered vertical timber BARN WALL and closed plank door behind RIGHT, horizontal iron door latch at far right, crate with a few hop cones and the straw hat nearby; distant hop trellis rows and farm countryside open to LEFT. Exactly one long OLD RUSTY ENAMEL BATHTUB across the lower foreground, long axis LEFT-RIGHT, slightly diagonal, worn rolled rim, chipped white enamel and irregular rust patches, low original-looking supports on compact dirt. Modest shallow water inside. No modern faucet, bathroom fittings, shower stand, hose, extra people or extra pails.
+
+CAMERA/COMPOSITION: a coherent landscape 3:2 medium-wide rear-side view, slightly elevated enough to see the back-water contact and bath water. Daniel to imageLEFT, seated Adela to imageRIGHT, believable common scale in the same depth. Complete tub, all visible hands, both heads and Daniel's full grounded shoes comfortably inside frame with small white margins. Seated height follows her pelvis being INSIDE the tub, not standing on it. Clear connected shoulders/elbows/wrists, balanced standing legs. No huge heads, shortened legs, stretched parts, avatar cutout collage or anatomical duplicates. Calm candid everyday body language, no pinup posing.
+
+STYLE: varied hand-drawn BLACK pen contours, selective solid blacks, sparse directional hatching and quiet PURE WHITE RGB255 interior planes. Neutral black/gray ONLY, no cream, yellow, sepia, paper grain, tinted halo or baked paper tone. Warm reference colors supply identity/technique only. Whole opaque white canvas; no transparency, blur, letters, caption, speech balloon, frame, watermark, grid or multiple panels.
+</description><scene><object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png" /><object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png" /></scene><generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-native01.png"><composition><reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png" /><reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png" /><reference source="/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" /></composition><decomposition canvas="composition" background="#00FF00"><layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P18W2-daniel.png"><member ref="daniel" /><instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction></layer><layer id="adela" output="/my-red-star/04_objects/adela/foglar/P18W2-adela.png"><member ref="adela" /><instruction>Vyjmi pouze objekt adela z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction></layer></decomposition></generation></snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-white-LOCAL02.png" sha256="114691df5df0ea30adf3fd82810c47f8d9eb6499cd40c42d31dc9556ca9db354" derivedFrom="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-native01.png"><geometry type="rectangle" anchor="top_left"><position x="106" y="1291" /><size width="1536" height="1024" /><clip x0="106" y0="1291" x1="1642" y1="2315" /></geometry><description>LOCAL white-base color normalization with the installed cleaning helper and shared96/240 profile. Sole raster parent: 03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-native01.png. Native1536x1024RGB/grid/implicit alpha/dark-ink support retained; no geometry/anatomy or MODEL operation. Actual record: 00_draft/archive/P18W2-seated-bath-2026-12-06/LOCAL-color-creation02.json</description><scene><object id="native-parent" type="reference" source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-native01.png" /></scene><generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-back-white-LOCAL02.png" /></snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-native03.png" sha256="47697db5988e250d365872c31991974785a44dcba3dd85cb3377a85e98bf394d"><geometry type="rectangle" anchor="top_left"><position x="106" y="1291" /><size width="1536" height="1024" /><clip x0="106" y0="1291" x1="1642" y1="2315" /></geometry><description>Use case: illustration-story. ONE fresh coherent landscape 3:2 black-pen comic panel, 1964 Czech hop-picking brigade. A quiet practical washing scene after work, with exactly TWO fictional adult university students, both exactly18 years old. Pure WHITE working canvas.
+
+FIVE ORIGINAL INPUT FILES: image1 DIRECT WHOLE Daniel15, his face/head/hair/BODY/square glasses and injury-side authority; image2 SAME own lossless head detail. Image3 DIRECT WHOLE Adela12, her own face/head/hair and fuller natural body build; image4 SAME own lossless head/hat detail, but her hat is OFF her head in this scene. Image5 actual NONCHARACTER PEN technique only. Draw both coherently fresh from these originals. Their avatar poses/clothes/background are not the requested scene. No previous character scene or candidate is an input.
+
+ACTION — UNAMBIGUOUS CONTACT IS THE FIRST PRIORITY: Adela is ALREADY SEATED INSIDE one old freestanding enamel bathtub. Daniel gently pours a small controlled stream DIRECTLY ONTO THE CENTRE OF HER UPPER BACK, BETWEEN HER SHOULDER BLADES. Place the tilted bucket lip OVER HER UPPER BACK, a short distance ABOVE the skin, so a SHORT ALMOST VERTICAL continuous water stream lands visibly ON THE SKIN two hand widths BELOW HER NAPE. Show a small contact splash ON HER BACK, with water running DOWN HER SPINE into the bath. The stream must terminate on visible back skin, well INSIDE both side contours of her torso. It must NOT fall beside her, along the outer silhouette, or into the open water of the bathtub. Do not draw a long sideways arc from a distant low bucket. Reserve unobstructed white skin around the splash so the contact is completely readable.
+
+Daniel stands close on dry ground immediately LEFT of the tub, bends slightly toward Adela, extends both connected arms toward her and lifts ONE partly emptied bucket above her upper back. One own hand controls the handle, the other supports the bucket base. Bucket is safely LEFT of her head but its POURING LIP reaches over her back. Two functional connected grips; no bucket on the rim, no hand touching her head. He watches the splash on her back, calm small closed-mouth smile, thick SQUARE BLACK GLASSES, own compact soft face and tousled dark hair. Shirtless, dark work shorts and low canvas shoes, both soles grounded. Dry small scuff clusters ONLY on his anatomical RIGHT arm/flank/leg (imageLEFT in a frontal view); his healthy left side stays clean.
+
+Adela sits upright comfortably at the RIGHT end of the bath, seen from BEHIND in a natural rear three-quarter view. Both legs are INSIDE the bath, submerged/occluded by the opaque tub wall and water; no leg dangling outside. Her lower torso, hips and opaque WHITE bikini bottom are naturally hidden by the near rim. Her back, nape and shoulder blades above the water are visible; no top or back straps. No frontal chest view. She leans forward just a little for rinsing, two own forearms resting naturally on the rolled rim, without exaggerated arching. Turn only her head slightly LEFT toward Daniel, enough for a readable small profile and quiet amused smile matching her own face. Keep her dark LOW ponytail, laid over the far shoulder so the water reaches her back. Preserve ordinary adult head/shoulder proportions and her fuller build; hidden legs and pelvis must not be invented into the visible silhouette. Her straw hat rests dry on the wooden crate to imageRIGHT.
+
+CONTINUITY OF PLACE: weathered vertical timber BARN WALL and closed plank door behind RIGHT, horizontal iron door latch at far right, crate with a few hop cones and the straw hat nearby; distant hop trellis rows and farm countryside open to LEFT. Exactly one long OLD RUSTY ENAMEL BATHTUB across the lower foreground, long axis LEFT-RIGHT, slightly diagonal, worn rolled rim, chipped white enamel and irregular rust patches, low original-looking supports on compact dirt. Modest shallow water inside. No modern faucet, bathroom fittings, shower stand, hose, extra people or extra pails.
+
+CAMERA/COMPOSITION: a coherent landscape 3:2 medium-wide rear-side view, slightly elevated enough to see the back-water contact and bath water. Daniel to imageLEFT, seated Adela to imageRIGHT, believable common scale in the same depth. Complete tub, all visible hands, both heads and Daniel's full grounded shoes comfortably inside frame with small white margins. Seated height follows her pelvis being INSIDE the tub, not standing on it. Clear connected shoulders/elbows/wrists, balanced standing legs. No huge heads, shortened legs, stretched parts, avatar cutout collage or anatomical duplicates. Calm candid everyday body language, no pinup posing.
+
+STYLE: varied hand-drawn BLACK pen contours, selective solid blacks, sparse directional hatching and quiet PURE WHITE RGB255 interior planes. Neutral black/gray ONLY, no cream, yellow, sepia, paper grain, tinted halo or baked paper tone. Warm reference colors supply identity/technique only. Whole opaque white canvas; no transparency, blur, letters, caption, speech balloon, frame, watermark, grid or multiple panels.
+</description><scene><object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png" /><object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png" /></scene><generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-native03.png"><composition><reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png" /><reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png" /><reference source="/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" /></composition><decomposition canvas="composition" background="#00FF00"><layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P18W2-daniel-02.png"><member ref="daniel" /><instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction></layer><layer id="adela" output="/my-red-star/04_objects/adela/foglar/P18W2-adela-02.png"><member ref="adela" /><instruction>Vyjmi pouze objekt adela z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction></layer></decomposition></generation></snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-white-LOCAL04.png" sha256="ca371436691089024c547904e45d7076677706dd4ae25a111dd66f9a485365e8" derivedFrom="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-native03.png"><geometry type="rectangle" anchor="top_left"><position x="106" y="1291" /><size width="1536" height="1024" /><clip x0="106" y0="1291" x1="1642" y1="2315" /></geometry><description>LOCAL white-base color normalization with the installed cleaning helper and shared96/240 profile. Sole raster parent: 03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-native03.png. Native1536x1024RGB/grid/implicit alpha/dark-ink support retained; no geometry/anatomy or MODEL operation. Actual record: 00_draft/archive/P18W2-seated-bath-2026-12-06/LOCAL-color-creation04.json</description><scene><object id="native-parent" type="reference" source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-native03.png" /></scene><generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela12-seated-bath-Daniel15-pours-centre-back-white-LOCAL04.png" /></snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-native05.png" sha256="245fb5dd70be71d6af92ae40408a98554abb6df54e2da5d1d3bf68a8a21af157">
+            <geometry type="rectangle" anchor="top_left">
+              <position x="106" y="1291" />
+              <size width="1536" height="1024" />
+              <clip x0="106" y0="1291" x1="1642" y1="2315" />
+            </geometry>
+            <description>Use case: illustration-story. ONE coherent landscape 3:2 black-pen comic panel. Two fictional ADULT university students, both exactly18, washing after hop-picking work in rural Czechoslovakia,1964. Candid ordinary moment.
+
+IDENTITY AND NATURAL EXPRESSION ARE FIRST PRIORITY. Five ORIGINAL inputs: 1 WHOLE Daniel15 is his own face/head/hair/body/glasses and injury authority; 2 SAME own native head detail. 3 WHOLE APPROVED MAIN Adela11 is her sole own FACE, HEAD, HAIR and BODY authority; 4 SAME Adela11 native head detail. 5 actual NONCHARACTER PEN technique only. Draw both afresh from these originals. Their avatar poses/clothes/background are not the bathing scene. No earlier scene, candidate or Adela12 is supplied.
+
+ADELA'S FACE: keep the exact recognizable person from images3–4: soft compact oval face, full quiet cheeks, small short nose, short rounded chin, gently shaped eyes with ordinary lids, relaxed near-level brows, and the original modest lips. Her expression is at rest, closed relaxed lips with only the faintest natural warmth. Her gaze rests down toward the water beside her hands, NOT an upward flirtatious gaze at Daniel. Show a soft THREE-QUARTER facial view with chin level or slightly lowered, not a long sharp profile or a lifted pointed chin. Choose a natural rear-side camera and easy head turn, without twisting her neck. Keep her dark LOW ponytail. No generic glamour face, enlarged doll eyes, dramatic lashes, arched brow, cheek dimple, pout or upturned smirk.
+
+ADELA'S VISIBLE TRUNK: use her own ordinary young woman's build from WHOLE11. Soft gently sloping shoulders, natural rounded shoulder-to-arm transitions, modest upper arms, a softly curved ribcage and waist. Her shoulders remain clearly less broad than Daniel's at comparable depth. Quiet white planes across the back with just a few light anatomical marks and water trails. No angular trapezius wedges, bulky deltoids, broad male V-back, cut latissimus outline, squared ribcage or heavily drawn muscle ridges. Keep adult whole-body proportions and a natural waist, without shrinking her torso or exaggerating an hourglass. Her fuller thighs/hips are below the water and must not become a broad muscular upper back.
+
+DANIEL'S EXPRESSION: his own compact face, short rounded chin, small nose, tousled hair and thick SQUARE BLACK GLASSES. He concentrates calmly on pouring, lips closed and almost straight, cheeks relaxed, eyes simply watching the landing water. No grin, curled lip corner, raised eyebrow, squinting smirk or staged romantic expression.
+
+ACTION: Adela is ALREADY SEATED INSIDE one old freestanding bathtub, to imageRIGHT. Back visible in a natural rear three-quarter view; chest faces away and remains concealed. Bare back with no top straps. Opaque WHITE bikini bottom and BOTH legs are hidden by water and tub wall. One or both forearms rest comfortably on the rolled rim. Daniel stands close at imageLEFT, shirtless, dark work shorts, low canvas shoes, both feet on dry ground, dry scuffs only on anatomicalRIGHT (imageLEFT in frontal view). He uses TWO connected own hands to tilt ONE partly emptied galvanized bucket above her upper back, one on the handle and one supporting its base. Its pouring lip reaches OVER her back. A SHORT nearly vertical stream lands ON VISIBLE SKIN between her shoulder blades, well inside the torso's two side contours, with a small contact splash and water running down her spine into the tub. Do not pour beside her or merely into open bath water. Keep their two postures easy and unposed, hands and limb segments coherently connected.
+
+PLACE AND COMPOSITION: long old chipped white ENAMEL BATHTUB with irregular rust patches/rolled rim/low feet across the foreground; weathered vertical timber barn wall and closed plank door with horizontal iron latch behind RIGHT; distant hop trellis and countryside open at LEFT. A wooden crate with hop cones and Adela's dry STRAW HAT at right. Exactly two people, one tub, one pail. Full tub, both heads, visible hands and Daniel's full shoes inside comfortable margins. Common plausible figure/prop scale, full adult leg lengths, no huge heads or cutout collage.
+
+INK: varied hand-drawn BLACK contours, selective solid blacks, sparse directional hatching and quiet PURE WHITE RGB255 interior planes. Neutral black/gray only, no cream, sepia, paper grain, tinted halo or baked paper tone. Whole opaque white canvas. No letters, captions, speech balloons, frame, watermark, blur, grid or multiple panels.
+</description>
+            <scene>
+              <object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png" />
+              <object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png" />
+            </scene>
+            <generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-native05.png">
+              <composition>
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png" />
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png" />
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" />
+              </composition>
+              <decomposition canvas="composition" background="#00FF00">
+                <layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P18W2-daniel-03.png">
+                  <member ref="daniel" />
+                  <instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
+                </layer>
+                <layer id="adela" output="/my-red-star/04_objects/adela/foglar/P18W2-adela-03.png">
+                  <member ref="adela" />
+                  <instruction>Vyjmi pouze objekt adela z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
+                </layer>
+              </decomposition>
+            </generation>
+          </snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-white-LOCAL06.png" sha256="20928c8bdd386bf1ba1a5a7d143a09492238cbb78c58602646148c4daf0bf2e2" derivedFrom="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-native05.png">
+            <geometry type="rectangle" anchor="top_left">
+              <position x="106" y="1291" />
+              <size width="1536" height="1024" />
+              <clip x0="106" y0="1291" x1="1642" y1="2315" />
+            </geometry>
+            <description>LOCAL white-base color-only normalization of sole MODEL05 parent using installed cleaning96/240, same native1536x1024RGB/grid/implicit alpha/dark-ink support. No MODEL or new anatomy. 00_draft/archive/P18W2-canon11-face-body-2026-12-06/LOCAL-color-creation06.json</description>
+            <scene>
+              <object id="native-parent" type="reference" source="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-native05.png" />
+            </scene>
+            <generation output="/my-red-star/03_composition/foglar/018_019/P18W2-Adela11-Daniel15-natural-faces-soft-back-white-LOCAL06.png" />
+          </snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png" sha256="aa84724d24a057cd49e59b7e91be28bfd1e49a444a5bb4bc5549a2da0d930db9">
+            <geometry type="rectangle" anchor="top_left">
+              <position x="106" y="1291" />
+              <size width="1536" height="1024" />
+              <clip x0="106" y0="1291" x1="1642" y1="2315" />
+            </geometry>
+            <description>Use case: illustration-story. Draw ONE NEW landscape3:2 pen-and-ink comic composition from a blank page and this brief. Exactly TWO fictional18-year-old ADULT university students washing after hop-picking work, rural Czechoslovakia1964.
+
+Five original references only: image1 WHOLE Daniel15, image2 his SAME native head detail; image3 WHOLE approved MAIN Adela11, image4 her SAME native head detail; image5 actual NONCHARACTER PEN technique. These establish their own recognizable faces, hair and ordinary adult body builds. Avatar clothes/poses/background are not the requested scene. No previous character scene or draft is an input.
+
+NEW SIMPLE SIDE VIEW, a little toward Adela's back. Medium shot: both faces, shoulders, upper bodies, hands and the upper part of an old chipped enamel bathtub. Daniel's lower body and the tub's feet are outside the picture. Adela is seated at imageLEFT, facing LEFT along the bath; Daniel stands BEHIND her at imageRIGHT, with his BODY IN LEFT-FACING PROFILE. His healthy anatomical LEFT shoulder and arm are the NEAR side toward the camera. His injured anatomical RIGHT shoulder/arm/flank are the FAR side, naturally hidden behind his torso. The worn rolled rim crosses the low foreground.
+
+Adela's bare back is naturally visible toward Daniel. She sits easily with softly sloping shoulders, ordinary feminine upper arms/ribcage/waist from her own WHOLE11, one forearm resting on the near rim. Her chest and opaque white bikini bottom are naturally concealed by the rim, water and resting forearm. Her face has a modest easy turn toward the near water, giving a soft three-quarter view: the same compact cheeks, small nose and rounded chin as her own head reference. Eyes lowered toward her hands, mouth relaxed at rest. Her dark low ponytail falls over the near shoulder. No posed twist or glamorous grin.
+
+Daniel uses his HEALTHY LEFT HAND to pour a gentle short stream from ONE SMALL TIN MUG onto the visible skin of her upper back below the nape. Clearly show water meeting her back and a few small drops running down. The near visible LEFT arm, shoulder and flank MUST BE CLEAN. Do not copy wounds onto this near arm. The scuffed RIGHT arm hangs low on the FAR side, mostly occluded. This is a true body rotation, not mirrored injuries. He watches his hand and the water with an ordinary calm attentive face, mouth at rest. His own thick SQUARE BLACK GLASSES and tousled hair, head in gentle left-facing three-quarter/profile, shirtless, dark work shorts below the crop. Leave a CLEAR WHITE MARGIN above BOTH COMPLETE heads, including all of Daniel’s hair. Frame a little wider if necessary; no cropped crown. Two hands total, comfortably bent pouring elbow. The large filling bucket has already been put down outside this view.
+
+Weathered timber barn planks quietly behind them, a straw hat on a dry crate at the edge of the background. Intimate everyday workday care, easy unposed body language, coherent shared scale. Recognizable original faces, soft shoulders, quiet white skin planes; restrained marks on the back. Variable BLACK hand-drawn contours and sparse directional hatching on PURE WHITE RGB255 opaque canvas. No cream/sepia/paper grain, text, frame, speech balloons, extra people or collage.
+</description>
+            <scene>
+              <object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png" />
+              <object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png" />
+            </scene>
+            <generation output="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png">
+              <composition>
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png" />
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png" />
+                <reference source="/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" />
+              </composition>
+              <decomposition canvas="composition" background="#00FF00">
+                <layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P18W2-daniel-04.png">
+                  <member ref="daniel" />
+                  <instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
+                </layer>
+                <layer id="adela" output="/my-red-star/04_objects/adela/foglar/P18W2-adela-04.png">
+                  <member ref="adela" />
+                  <instruction>Vyjmi pouze objekt adela z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
+                </layer>
+              </decomposition>
+            </generation>
+          </snapshot>
+          <snapshot source="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png" sha256="366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062" derivedFrom="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png">
+            <geometry type="rectangle" anchor="top_left">
+              <position x="106" y="1291" />
+              <size width="1536" height="1024" />
+              <clip x0="106" y0="1291" x1="1642" y1="2315" />
+            </geometry>
+            <description>LOCAL white-base color-only96/240, sole MODEL08 parent, same1536x1024RGB/grid/implicit alpha/dark-ink support. No MODEL/anatomy operation. 00_draft/archive/P18W2-restart-2026-12-06/LOCAL-color-creation09.json</description>
+            <scene>
+              <object id="native-parent" type="reference" source="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png" />
+            </scene>
+            <generation output="/my-red-star/03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png" />
+          </snapshot>
+          <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png" />
+          <reference source="/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png" />
+          <reference source="/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" />
+        </composition>
+        <bubbles />
+      </generation>
+    </window>
+  </windows>
+  <render>
+    <layer key="P18W2-fresh-side-mug-MODEL08" id="P18W2-fresh-side-mug-MODEL08" window="P20W1" image="03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-native08.png" x="106" y="91" scale="1" anchor="top_left" kind="panel" compositionRole="foglar" disabled="true" layersDisabled="true" label="Nový začátek08 — boční polodetail, plechový hrnek, MODEL">
+      <nativeSize width="1536" height="1024" />
+      <clip x0="106" y0="91" x1="1642" y1="1115" />
+    </layer>
+    <layer key="P18W2-fresh-side-mug-white09" id="P18W2-fresh-side-mug-white09" window="P20W1" image="03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png" x="106" y="91" scale="1" anchor="top_left" kind="panel" compositionRole="foglar" disabled="false" layersDisabled="false" label="Daniel polévá Adéle záda — schválený boční záběr">
+      <nativeSize width="1536" height="1024" />
+      <clip x0="106" y0="91" x1="1642" y1="1115" />
+    </layer>
+    <layer key="P18W2-frame" id="P18W2-frame" window="P20W1" image="04_objects/frames/storyboard/rectangle-04.png" x="90" y="75" scale=".5" anchor="top_left" label="Rám druhého okna s vanou">
+      <nativeSize width="3232" height="1490" />
+      <nineSlice width="3136" height="2112" left="32" top="32" right="32" bottom="32" />
+    </layer>
+    <layer key="page20-bath-paper-tone" id="page20-bath-paper-tone" image="04_objects/backgrounds/foglar/paper-warm.png" x="0" y="0" scale="0.5" anchor="top_left" blendMode="multiply" label="Tón papíru">
+      <nativeSize width="3496" height="4960" />
+    </layer>
+  </render>
+</page>

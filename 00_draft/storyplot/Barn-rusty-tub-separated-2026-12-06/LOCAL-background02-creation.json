@@ -1,0 +1,64 @@
+{
+  "operation": "LOCAL-color-only-white-base",
+  "source": "04_objects/backgrounds/foglar/Barn-rusty-tub-empty-barn-yard-separated-native01.png",
+  "source_sha256": "410ef6939aff5e4cdcd9608098061ae594ce7fe9d8be91d9a5066e93495aa94b",
+  "output": "04_objects/backgrounds/foglar/Barn-rusty-tub-empty-barn-yard-separated-white-PythonLOCAL02.png",
+  "output_sha256": "62c695aa7ca0e583f0765ed3b36b4db809887c49e704506d4b9db82a293fba6d",
+  "profile": "docs/ink-white-base-profile.json",
+  "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "helper_recipe": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/white-base-background-LOCAL02-recipe.json",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "grid_alpha_exact": true,
+  "neutral_RGB_verified": true,
+  "dark_ink_support_le96_exact": true,
+  "alpha_threshold_bounds_for_QA": {
+    "0": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "8": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "32": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "128": [
+      0,
+      0,
+      1536,
+      1024
+    ]
+  },
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_geometry_body_or_alpha_edits": true,
+  "raster_sampling_record": {
+    "path": "04_objects/backgrounds/foglar/Barn-rusty-tub-empty-barn-yard-separated-white-PythonLOCAL02.png",
+    "output_px": [
+      1536,
+      1024
+    ],
+    "returned_px": [
+      1536,
+      1024
+    ],
+    "operation": "fit",
+    "samples_per_output_pixel": [
+      1.0,
+      1.0
+    ],
+    "evidence": "decoded-api-response-and-pipeline-transform"
+  }
+}

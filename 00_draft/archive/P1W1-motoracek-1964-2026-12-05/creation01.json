@@ -1,0 +1,113 @@
+{
+  "author_request": "Tohle použij a pojďme předělat i tu původní parní lokomotivu na tenhleten typ vlaku, který je takový spíš jako mosoráček.",
+  "scope": "P1W1 vehicle-only replacement with motor railcar consistent with now-approved P2W4. Original station remains base, full new native immutable and only relevant vehicle/smoke XML views active; frame/date/other panels unchanged.",
+  "tool": "builtin image_gen",
+  "classification": "precise-object-edit",
+  "status": "author-requested-working-not-yet-pixel-approved",
+  "prompt": "prompts/P1W1-motoracek-M262-1964-object-edit01.md",
+  "actual_prompt_text": "Use case: precise-object-edit. Edit IMAGE1, the existing wide BLACK INK station scene, replacing its LEFT steam engine and the first immediately connected coach with ONE coherent 1964 CSD MOTOR RAILCAR in the M262.0 family. The author explicitly replaces the previous steam direction with the motor-train appearance of the approved later panel. This is a VEHICLE-ONLY edit, NOT a character redraw. Return the complete SAME1870x841 panoramic canvas/camera, no border/text/crop.\nIMAGE1 is the ORIGINAL STATION EDIT TARGET. Keep its exact station canopy, foreground columns, hanging clock, lantern, platform/rails, luggage, bench, anonymous distant people and landscape. Same train orientation: front end at LEFT, long body/trailers receding to RIGHT, exactly on the same rails and ground contacts. Remove the entire old locomotive, boiler, chimney, steam domes, rods, big driving wheels and ALL STEAM/SMOKE CLOUDS. The new front motor coach replaces the OLD ENGINE PLUS THE FIRST COACH, extending from roughly nativeX65 toX1135 behind the near column atX775, with the remaining short train continuing to the right. It must read as a passenger motor railcar with a cab built into the coach, not a diesel locomotive in front of the old engine. No steam components survive.\nIMAGE2 is a REAL CSD M262.0 photo, TECHNICAL VEHICLE GEOMETRY ONLY. Use its broad upright rounded-corner cab, TWO large front windscreens flanking the narrower CENTRAL glazed front door, central TOP lamp, lower round lights, two round buffers/coupling, short underframe guards, gently curved roof and long passenger body on TWO two-axle bogies. Preserve the recognizable old Czech motor-coach construction, not a modern railbus, tram or 1970s810. No steam driving rods or tall cowcatcher. Do not copy photo scenery, overhead wire, people, colors or modern markings. Do not add a visible driver or new people. Tiny markings may stay illegible; no generated long labels.\nIMAGES3 and4 are EXACT NATIVE NONCHARACTER crops from the AUTHOR-APPROVED later train panel:3 upper roof/metal window-frame area ABOVE all heads;4 plain LOWER COACH BODY below all people. They establish the SAME story train's plain light upper side, gently curved roof, large opening passenger windows, narrow metal frames and dark lower body panel. NO people or faces are in these crops. Make the motor coach/trailer appearance agree with them. Use photo2 mainly for the missing front cab and bogies, and crops3-4 for the comic's side-body/window/roof design. The passenger trailer(s) recede behind the motor car, with coherent coupling and rail perspective.\nThe near foreground station column at nativeX735-820 must stay in front of the vehicle exactly as image1, never disappear or turn into part of a door. The original suitcase/backpack/rolled blanket near nativeX420-750,Y655-820 stay in exactly the same place in front of the train; do not merge wheels or new body into the bags. Keep original luggage pixels and architecture as stable as possible. Clear the old plume to ordinary light sky and any old cylinder steam near wheels to normal track/platform. Roof height of new railcar in the left region about nativeY330-380; coherent complete cab/bogie above rail contact nearY720, not a tiny car floating where the boiler was. Full length naturally recedes behind the original foreground columns.\nIMAGE5 actual NONCHARACTER PEN-only LEFT native crop is technique only. BLACK hand-drawn varied contours, selective solid shadows, quiet white planes and sparse directional hatching. Preserve the original station rendering/light, no color/sepia/airbrush/photographic pasted textures. No newly designed characters, no changes to distant people or other story panels. No caption, date, lettering, frame or inset. One complete station image with a coherent motor railcar replacing the steam engine and its immediate coach connection.",
+  "actual_prompt_sent_sha256": "2bcaf96438b7315ffdb3c8813512edf7b9ea9e06dd8ebdd95839b61ca618ce2e",
+  "prompt_file_sha256": "adb7c75674f477257f58513ffdcd175d135346756fa16c45281a76f663f3fe26",
+  "inputs": [
+    {
+      "path": "04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png",
+      "role": "EDIT TARGET: original station, vehicle-only replacement and smoke removal; all people/architecture preserved",
+      "sha256": "0ea6bced5111ba6cf94ceeec5acde21f2d017fc6a4f6101be58d210dd729f0a1"
+    },
+    {
+      "path": "04_objects/backgrounds/source/M262-0-CD-technical-reference.jpg",
+      "role": "TECHNICAL GEOMETRY ONLY: real M262.0 front/cab/roof/bogies, not color/scenery/wires/people",
+      "sha256": "825d7d4af3d5980a8597cb027f6e1f082e6d0e7c143aa7bcfca5026bd3696a18"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png",
+      "role": "AUTHOR-APPROVED TRAIN CONTINUITY ONLY: native roof/upper window frame crop, ABOVE all people",
+      "sha256": "eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png",
+      "role": "AUTHOR-APPROVED TRAIN CONTINUITY ONLY: native lower coach-body crop, BELOW all people",
+      "sha256": "e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "Actual NONCHARACTER pen-only technique reference",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41"
+    }
+  ],
+  "actual_direct_images": 5,
+  "true_direct_image_inputs": 5,
+  "unique_original_sources": 4,
+  "noncharacter_crop_recipes": [
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png",
+      "sha256": "eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337",
+      "operation": "LOCAL-exact-native-NONCHARACTER-crop",
+      "source": "03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png",
+      "source_sha256": "863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2",
+      "crop": [
+        640,
+        210,
+        1296,
+        570
+      ],
+      "size": [
+        656,
+        360
+      ],
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true,
+      "MODEL_calls": 0
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png",
+      "sha256": "e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc",
+      "operation": "LOCAL-exact-native-NONCHARACTER-crop",
+      "source": "03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png",
+      "source_sha256": "863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2",
+      "crop": [
+        620,
+        1060,
+        1296,
+        1214
+      ],
+      "size": [
+        676,
+        154
+      ],
+      "native_1_to_1": true,
+      "resampling": false,
+      "no_characters_in_crop": true,
+      "MODEL_calls": 0
+    }
+  ],
+  "previous_people_scene_inputs": false,
+  "original_station_is_edit_target_NOT_character_redraw": true,
+  "photo_source": "https://ceskedrahy.cz/sites/default/files/assets/tiskove-centrum/tiskove-zpravy/hur.jpg",
+  "photo_page": "https://ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/historicky-motorak-spoji-cd-muzeum-se-zeleznicnim-depozitarem-ntm",
+  "historical_sources": [
+    {
+      "url": "https://ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/historicky-motorak-spoji-cd-muzeum-se-zeleznicnim-depozitarem-ntm",
+      "claim": "M262.0 built1949-1960; suitable technical period reference for1964"
+    },
+    {
+      "url": "https://www.vagonarske-muzeum.cz/download/vagonka-vyroba/motorovevozy/08m262-0.pdf",
+      "claim": "M262.0 is a four-axle motor coach, later third series from1958; architecture reference only, no claim of exact interior migration"
+    }
+  ],
+  "native_source": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-7117d320-93bf-4419-8ee1-25c8a02ba989.png",
+  "project_copy": "04_objects/backgrounds/foglar/P1W1-M262-motoracek-station-native-01.png",
+  "sha256": "f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a",
+  "native_size": [
+    1870,
+    841
+  ],
+  "mode": "RGB",
+  "native_byteexact": true,
+  "actual_builtin_calls": 1,
+  "native_editing": false,
+  "byteidentical_MODEL_alias": "03_composition/foglar/001/P1W1-M262-motoracek-model-native-01.png",
+  "MODEL_alias_extra_calls": 0,
+  "MODEL_alias_reason": "Runtime frozen MODEL snapshot requires PNG inside03_composition; exact alias of the one actual native response, not a second generation."
+}

@@ -1,0 +1,296 @@
+{
+  "author_request": "Pythonem odmaz horni okraj slipů",
+  "scope": "Both parallel boundaries and intervening hatching of upper waistband of last proposed full joined scene03. Front seams below the band and all leg openings retained. One coherent whole image remains.",
+  "operation": "LOCAL Python/Pillow RGB-only upper-band erase; no MODEL/ImageGen",
+  "parent": "03_composition/foglar/006_007/P6W6-tent-wall-chest-headroom-joined-whole-native-03.png",
+  "parent_sha256": "ec96e3704a963e4abd5d9357bc61e0ca117e2d921c1aa5f332fe977d6978a2a6",
+  "output": "03_composition/foglar/006_007/P6W6-tent-wall-chest-upper-brief-edge-PythonLOCAL01.png",
+  "output_sha256": "705163fcd5aa99b708da4835a383f46d41b3e21060c81df8dd6ccf1f462de3f7",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "upper_path_points": [
+    [
+      632,
+      741
+    ],
+    [
+      638,
+      744.5
+    ],
+    [
+      646,
+      747
+    ],
+    [
+      654,
+      749
+    ],
+    [
+      662,
+      750.5
+    ],
+    [
+      670,
+      752
+    ],
+    [
+      680,
+      753.5
+    ],
+    [
+      690,
+      754
+    ],
+    [
+      700,
+      754
+    ],
+    [
+      710,
+      753
+    ],
+    [
+      720,
+      751
+    ],
+    [
+      730,
+      749
+    ],
+    [
+      740,
+      746.5
+    ],
+    [
+      748,
+      743.5
+    ],
+    [
+      751,
+      741.5
+    ]
+  ],
+  "lower_path_points": [
+    [
+      632,
+      754
+    ],
+    [
+      640,
+      756
+    ],
+    [
+      646,
+      758
+    ],
+    [
+      654,
+      760
+    ],
+    [
+      662,
+      762
+    ],
+    [
+      670,
+      763
+    ],
+    [
+      680,
+      764
+    ],
+    [
+      690,
+      764
+    ],
+    [
+      700,
+      764
+    ],
+    [
+      710,
+      763
+    ],
+    [
+      720,
+      762
+    ],
+    [
+      730,
+      760
+    ],
+    [
+      740,
+      757
+    ],
+    [
+      749,
+      754
+    ]
+  ],
+  "polygon": [
+    [
+      632,
+      738
+    ],
+    [
+      638,
+      741.5
+    ],
+    [
+      646,
+      744
+    ],
+    [
+      654,
+      746
+    ],
+    [
+      662,
+      747.5
+    ],
+    [
+      670,
+      749
+    ],
+    [
+      680,
+      750.5
+    ],
+    [
+      690,
+      751
+    ],
+    [
+      700,
+      751
+    ],
+    [
+      710,
+      750
+    ],
+    [
+      720,
+      748
+    ],
+    [
+      730,
+      746
+    ],
+    [
+      740,
+      743.5
+    ],
+    [
+      748,
+      740.5
+    ],
+    [
+      751,
+      738.5
+    ],
+    [
+      749,
+      757
+    ],
+    [
+      740,
+      760
+    ],
+    [
+      730,
+      763
+    ],
+    [
+      720,
+      765
+    ],
+    [
+      710,
+      766
+    ],
+    [
+      700,
+      767
+    ],
+    [
+      690,
+      767
+    ],
+    [
+      680,
+      767
+    ],
+    [
+      670,
+      766
+    ],
+    [
+      662,
+      765
+    ],
+    [
+      654,
+      763
+    ],
+    [
+      646,
+      761
+    ],
+    [
+      640,
+      759
+    ],
+    [
+      632,
+      757
+    ]
+  ],
+  "mask_supersampling": 4,
+  "guard_native": [
+    630,
+    738,
+    753,
+    767
+  ],
+  "fill_source_native": [
+    678,
+    705,
+    700,
+    723
+  ],
+  "fill_method": "quiet native skin/paper RGB patch from same parent, literal tiles only under explicit upper-band mask",
+  "mask": "00_draft/archive/P6W6-upper-brief-edge-Python-2026-12-05/upper-waist-contour-mask-native01.png",
+  "mask_sha256": "e99cbb877fb0716ebfdb47df72141bf2b74777d35461287b591fd820ea2ddacd",
+  "mask_bbox": [
+    631,
+    738,
+    754,
+    768
+  ],
+  "changed_RGB_bbox": [
+    631,
+    738,
+    754,
+    768
+  ],
+  "changed_RGB_pixels": 2205,
+  "outside_explicit_mask_pixels_exact": true,
+  "all_y768plus_pixels_exact": true,
+  "native_resolution_unchanged": true,
+  "alpha": "RGB parent and output, no alpha channel created or edited",
+  "original_native_bytes_retained": true,
+  "new_MODEL_calls": 0,
+  "new_model_input_uses": 0,
+  "global_canon_changed": false,
+  "author_new_pixel_approved": false,
+  "production_print_approved": false,
+  "tiled_fill_origin_native": [
+    630,
+    738
+  ],
+  "mask_resampling": "Pillow LANCZOS from4x mask only; native source never resampled"
+}

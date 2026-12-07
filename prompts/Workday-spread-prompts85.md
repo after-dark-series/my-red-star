@@ -7,9 +7,9 @@ Každý pokus přímo z aktuálních celých avatarů, stejné nativní hlavy a 
 - P10W1, pokus01: [Workday-P10W1-01.md](../prompts/Workday-P10W1-01.md) → `03_composition/foglar/010_011/Workday-P10W1-native-01.png` — aktivní pracovní kresba.
 - P10W2, pokus02: [Workday-P10W2-01.md](../prompts/Workday-P10W2-01.md) → `03_composition/foglar/010_011/Workday-P10W2-native-01.png` — nepoužitá interní meziverze.
 - P10W3, pokus03: [Workday-P10W3-01.md](../prompts/Workday-P10W3-01.md) → `03_composition/foglar/010_011/Workday-P10W3-native-01.png` — aktivní pracovní kresba.
-- P10W4, pokus04: [Workday-P10W4-01.md](../prompts/Workday-P10W4-01.md) → `03_composition/foglar/010_011/Workday-P10W4-native-01.png` — aktivní pracovní kresba.
-- P11W1, pokus05: [Workday-P11W1-01.md](../prompts/Workday-P11W1-01.md) → `03_composition/foglar/010_011/Workday-P11W1-native-01.png` — aktivní pracovní kresba.
-- P11W2, pokus06: [Workday-P11W2-01.md](../prompts/Workday-P11W2-01.md) → `03_composition/foglar/010_011/Workday-P11W2-native-01.png` — aktivní pracovní kresba.
-- P11W3, pokus07: [Workday-P11W3-01.md](../prompts/Workday-P11W3-01.md) → `03_composition/foglar/010_011/Workday-P11W3-native-01.png` — aktivní pracovní kresba.
-- P11W4, pokus08: [Workday-P11W4-01.md](../prompts/Workday-P11W4-01.md) → `03_composition/foglar/010_011/Workday-P11W4-native-01.png` — aktivní pracovní kresba.
+- P10W4, pokus04: [Workday-P10W4-01.md](../prompts/Workday-P10W4-01.md) — nahrazený pokus.
+- P11W1, pokus05: [Workday-P11W1-01.md](../prompts/Workday-P11W1-01.md) — nahrazený pokus.
+- P11W2, pokus06: [Workday-P11W2-01.md](../prompts/Workday-P11W2-01.md) — nahrazený pokus.
+- P11W3, pokus07: [Workday-P11W3-01.md](../prompts/Workday-P11W3-01.md) — nahrazený pokus.
+- P11W4, pokus08: [Workday-P11W4-01.md](../prompts/Workday-P11W4-01.md) — nahrazený pokus.
 - P10W2, pokus09: [Workday-P10W2-02-bare-ankles.md](../prompts/Workday-P10W2-02-bare-ankles.md) → `03_composition/foglar/010_011/Workday-P10W2-native-02.png` — aktivní pracovní kresba.

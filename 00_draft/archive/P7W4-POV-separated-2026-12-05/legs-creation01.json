@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "type": "approved-source-layer-extraction-derived-redraw",
+  "object": "legs",
+  "prompt": "prompts/P7W4-approved-POV02-EXTRACT-Daniel-legs01.md",
+  "submitted_prompt": "Use case: background-extraction.\nEDIT TARGET: the single attached AUTHOR-APPROVED1536x1024 low-reclining first-person leg scene. Extract ONLY the ONE person's TWO complete visible thigh/knee/calf/ankle/foot chains onto GENUINE TRANSPARENT RGBA. Keep EXACT full original3:2 canvas, silhouette positions, sizes, low camera, injury marks, black contours and opaque ivory skin interiors. No new pose, anatomy, face, clothing, scale or crop. His right leg is IMAGE RIGHT and dry-scuffed; left clean.\nREMOVE all cot, sheet, far wooden bed rail, mattress contact shadows, tent wall, room, background hatching and paper outside the legs; leave genuine alpha0 around/between legs and beyond both feet. Retain all original source leg detail and the full two foreground thighs cut naturally by the lower frame. Include exactly the original two legs and two feet, no body extension. Skin interiors must remain opaque, not empty holes. No ground shadow, halo, caption, frame or border. This is source-layer extraction of the accepted drawing, not a fresh character interpretation. Return the whole original1536x1024 registered canvas, not a tight bounding-box cutout.\n",
+  "prompt_sha256": "eb7b1586867c54359e258f4d6110b111e2e4441952736f76e5c6bf4a8c6cc816",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png",
+      "role": "SOLE EDIT TARGET accepted own low-reclining source02, not an identity input for a new pose",
+      "sha256": "58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6",
+      "bytes": 2668386
+    }
+  ],
+  "actual_direct_input_files": 1,
+  "previous_source_02_is_explicit_extraction_target": true,
+  "fresh_character_redraw": false,
+  "state": "returned",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 1,
+  "native_output": "04_objects/daniel/foglar/P7W4-approved-POV02-legs-extraction-native01.png",
+  "native_sha256": "2d46660f53d9ff569579b5b1e5b66559f381d705d2690b1c5d9c1f7c13714b8e",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-3c8afc31-edaf-46bf-9e2e-1354ddb26233.png",
+  "native_byteexact_tool_output": true,
+  "derived_redraw_not_pixelidentical_cutout": true,
+  "author_new_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

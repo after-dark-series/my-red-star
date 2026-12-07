@@ -1,0 +1,49 @@
+{
+  "Daniel_native_bytes_unchanged": true,
+  "Daniel_source": "04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png",
+  "Daniel_whole_placement": {
+    "x": "470",
+    "y": "1700",
+    "scale": "0.46"
+  },
+  "Daniel_whole_Y_shift": -60,
+  "Daniel_shift_reason": "Show the original slender lower abdomen and navel inside fixed frame",
+  "nurse_source": "04_objects/nurse/foglar/P6W5-nurse14-independent-right-facing-wash-native02-white-LOCAL01.png",
+  "nurse_whole_placement": {
+    "x": "140",
+    "y": "1770",
+    "scale": ".5"
+  },
+  "nurse_mouth_native_anchor": [
+    655,
+    443
+  ],
+  "nurse_mouth_page": [
+    467.5,
+    1991.5
+  ],
+  "activation": false,
+  "author_reviewed": false,
+  "new_model_calls": 1,
+  "patient_model_inputs": 0,
+  "contact_ROIs": {
+    "support_glove": [
+      640,
+      2035,
+      725,
+      2140
+    ],
+    "cloth_glove": [
+      640,
+      2180,
+      752,
+      2300
+    ]
+  },
+  "overlap_alpha200plus_pixels": {
+    "support_glove": 4580,
+    "cloth_glove": 12030
+  },
+  "frame_check": "PASS",
+  "navel_and_lower_abdomen_visually_visible": true
+}

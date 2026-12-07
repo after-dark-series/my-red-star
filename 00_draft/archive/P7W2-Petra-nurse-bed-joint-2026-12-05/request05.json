@@ -1,0 +1,73 @@
+{
+  "author_correction": "No tohle nebude fungovat, protože teď se budu zase překrývat s Danielou. To znamená, že oni musí být rukama někde na okraji té postele. Petra možná v pohodě, ale ta zdravotnice.",
+  "feedback_on01": "Shared composition01 rejected for nurse reach over later Daniel placement. Petra general concept may be retained, no exact pixels approved.",
+  "tool": "builtin image_gen.imagegen",
+  "mode": "fresh group05, Petra fartherRIGHT/behind nurse, both hand groups clear of patient",
+  "transparent_background": true,
+  "prompt": "prompts/P7W2-Petra-far-right-nurse14-rim-clearance-joint05.md",
+  "prompt_file_sha256": "1e3651a9422da4c84c512d2fa02a3c06f49d8421ebfb31613ad0f27c28f42596",
+  "exact_submitted_prompt": "Create ONE unified transparent RGBA black-and-white vintage ink comic asset, containing ONLY an EMPTY BED, Petra03 and nurse14. Fresh from the original canon references. No Daniel/patient.\n\nTHE WOMEN ARE BOTH AT THE EXTREME RIGHT OF THE BED. PETRA IS FARTHER BACK AND TO THE RIGHT OF THE NURSE, NOT TO HER LEFT. Put Petra at the far RIGHT rear corner: her whole upper body, face, bottle and both hands are in the RIGHTMOST QUARTER of the canvas. Nurse is closer, slightly LOWER and LEFT of Petra, still entirely on the RIGHT side of the mattress. Separate their faces vertically/depth-wise: smaller distant Petra high at upper-right, closer nurse a little lower/left, both complete heads and hands visible, natural adult proportions from each own WHOLE reference. They do not form a horizontal line spreading toward the mattress center.\n\nPETRA holds ONE small disinfectant bottle HIGH at her own upper chest in her own TWO hands, close to her own right-side position. BOTH bottle and hands must be at far RIGHT, never at the center or left side of the image. Elbows compact by her torso, no arm over the mattress. Her hands/bottle should be roughly x1000..1220,y280..500 on a1294x1216 canvas. Her whole body follows that position, not just stretched arms.\nNURSE keeps BOTH GLOVED HANDS COMPACT AT THE LONG RIGHT BED RIM. Own LEFT supports ONE shallow metal bowl immediately before her waist next to/outside that rim. Own RIGHT holds slender forceps with a small cotton swab just ABOVE HER OWN BOWL. Elbows bent close to torso, forearms short and naturally connected. Entire glove/forceps/cotton/bowl cluster should be roughly x900..1220,y650..860. No stretched diagonal arm across the bed. The nurse looks down at her bowl, calm expression.\n\nCLEARANCE: Leave the whole LEFT AND CENTRAL mattress free of women's arms, hands, bottle and tools, to receive a separate reclining figure later. No woman's hand/tool may extend into x<850 at mid/lower mattress height. Petra's hands are far-right and high, NOT left of the nurse. Keep her face/hands visible behind and to the right of nurse's shoulder without fusion or overlap hiding them. Exactly two own arms/hands per woman.\n\nReference roles: Input1 WHOLE original nurse14 is her own face/head/body/uniform authority: exactly18 adult, compact aquiline nose, smooth dark low bun, white belted collared two-pocket shirt-dress/cross/rolled sleeves. Input2 WHOLE original Petra03 is her own face/head/body/wardrobe authority: exactly18 adult, light wavy low ponytail and side curl, white two-pocket rolled-sleeve shirt/dark Pioneer scarf/A-line skirt. Input3 SAME original native heads (LEFT nurse14, RIGHT Petra03) are own facial detail only. Input4 EMPTY NONCHARACTER room is ONLY bed/pillow perspective authority, no room output. Input5 actual NONCHARACTER pen is ink technique only. No earlier people scene, failed proposal, Daniel image or patient is supplied.\n\nKeep a nearly-square1294:1216 head-end view of the bed from input4: near pillow across lower-left foreground, empty mattress dominates the left/lower canvas, long RIGHT mattress edge recedes toward upper-middle/right far corner. Keep that bed geometry recognizable. Both women's hips/lower bodies BEHIND the bed; a small skirt portion outside its right edge is acceptable. One shared coherent perspective; hands above rim, heads and bodies of natural adult proportions. Distant Petra is smaller than closer nurse. Opaque white linen/skin/clothing, true alpha outside the ONE combined group; sparse varied black ink, quiet whites, black scarf/skirt accents. Full faces, all four hands and tools fit the canvas. No other character, patient outline, room, walls, lamp, trunk, chair, floor, ground shadow, speech, text, frame or diagram. Most important: Petra FARTHER RIGHT/BEHIND nurse with bottle at chest; nurse hands and bowl compact at right rim; center of bed clear.",
+  "actual_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole own nurse14 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole own Petra03 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7W2-N14-P03-direct-own-heads-reference01.png",
+      "sha256": "a03e798fe5c28bb97f0d8f80464d2d58df54216055163db51dd983653957182e",
+      "role": "SAME own native N14 and P03 head detail pair only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+      "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+      "role": "NONCHARACTER bed/pillow perspective only, no output room"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "actual_input_file_count": 5,
+  "prior_character_scene_inputs": 0,
+  "proposal01_input": false,
+  "Daniel_image_input": false,
+  "post_generation_collision_check_with_actual_Daniel_planned": true,
+  "page_xml_hashes_before": {
+    "02_pages/page9.xml": "dc521e3a2eb1934e901bfc9f44ac9d704e30e545ffa2d26725e325b471a7fe9e",
+    "02_pages/page8.xml": "d55d4fad4a6c3e6a64dda986aeb1125a3a4dcf42888dd19326150a6d58300f9a",
+    "02_pages/page18.xml": "cf683effa14303ec65df334c06aae4dd0ab4a371933754dd0f6ec59d8fd88e4c",
+    "02_pages/page6.xml": "944da8fdd0db71794568ee1a879a87f6345389d0e1361a61c35168236ad8d304",
+    "02_pages/page14.xml": "1f3c78843867342dad8c146c639b4f7e196555a4f3b28656f1b9824e415937e8",
+    "02_pages/page15.xml": "561727aa1a9ff76eac02430379d86727370060c89f2700238f599e1e6f71b97b",
+    "02_pages/page7.xml": "0a185d6d7e1a3978273fcf6c1d25d21a686e08255a56a51d384635530a1d4cf7",
+    "02_pages/page5.xml": "06e4a2ab01d7117d7f8b2969d8705067504038f7cd9d47e4ba6cc5d0da9fab1b",
+    "02_pages/page17.xml": "564364d0011a8bcb19d0c539bd327fd3848d9e8cccef944e69a2e9ea182dfbc1",
+    "02_pages/page16.xml": "f58f17c6ef6e0e8a6cad0e696dadd94fdc184c3893dec9a6f9a14ba57cfae7d6",
+    "02_pages/page4.xml": "f6354138fe7e78d84fce0de46b640268d5a523154e1d10405660301b31bf9270",
+    "02_pages/page13.xml": "c1f403f00266063453c9b04a55b4fa6f06014a3e9a962554186bdd1e0e79f4f0",
+    "02_pages/page1.xml": "5957f46c2241d099a5ec117eea7586bc1d6b5c7f82a1ddc07d0f8eecd5089208",
+    "02_pages/page3.xml": "a480c4f0e530d005ec848e7f6852781598275efcb7934e2020903576090825c5",
+    "02_pages/page10.xml": "f36b9157714387b3c70293ffea50ea854ae8e1915f7b30d4d3ef2f7339bd7421",
+    "02_pages/page2.xml": "ae9a85ebd6588bf66b18a3306128c7577719d06996895082168e65a5d767f3a5",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": "da644964b843155aa92442df8d451084a70014f705b6988a59918268c9fa0cda",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": "b11f9d40c5a1d9454d378d4a24a1bbbb3bbc1955700494556eb28844ed694a58",
+    "02_pages/deferred/second-check/page17.xml": "cb6d6f41deefc8f82a751bdcda02cb55ebb01ba2572bd8241ffcbac5e175c303",
+    "02_pages/deferred/swimming-ban/page8.xml": "14bc3b92438c40253be33a5bb9be67f7e36ba93fb2e0688b2004215e24dd3e8b",
+    "02_pages/deferred/removed-P18W2-2026-12-05/page18.xml": "1f0b1107e22a893c37c1ff87fd9706a85be66a0a4b8bf666741beacca8b9ace0",
+    "02_pages/deferred/swimming-invitation/page6.xml": "d04c6e6dc63fadc39c6d2a0df72de000aca4cd82d9ac264eae23805ec973cadb"
+  },
+  "activation_requested": false,
+  "global_canon_promotion": false,
+  "production_print_approved": false,
+  "internal_revision_reason": "04 nurse hand/tool/bowl ROIs pass with ZERO patient-alpha pixels; high Petra bottle visible but partial left hand still behind current knee. Move coherent Petra whole stance fartherRIGHT/back, keep nurse compact bowl gesture.",
+  "proposal02_input": false,
+  "proposal03_input": false,
+  "proposal04_input": false
+}

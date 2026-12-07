@@ -13,6 +13,5 @@ Nativní08:1293×1216RGB bajtově přesný, jen uniformníXMLumístění; bez na
 - [Aktuální přesný prompt08](P1W5-anatomical-right-flank-Petra-pioneer03-08.md)
 - [Skutečný předchozí prompt07](P1W5-anatomical-right-flank-lowfall-07.md)
 - [Návrh08 v rámci/papíru](../exports/P1W5-anatomical-right-flank-lowfall-2026-11-28-07/P1W5-proposed08.png)
-- [Nativní PNG08](../03_composition/foglar/001/P1W5-anatomical-right-flank-Petra-pioneer03-08.png)
 - [Skutečná tvorba/kontroly](../00_draft/storyplot/P1W5-anatomical-right-flank-lowfall-2026-11-28-07/creation.json)
 - [Ruční kontrola pádu](../00_draft/storyplot/P1W5-anatomical-right-flank-lowfall-2026-11-28-07/right-flank-pose-review08.json)

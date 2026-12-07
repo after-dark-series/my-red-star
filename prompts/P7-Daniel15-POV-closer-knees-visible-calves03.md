@@ -1,0 +1,14 @@
+Use case: illustration-story.
+Create ONE fresh landscape 3:2 black-ink comic illustration: a natural first-person view from an adult man's eyes while reclining on a cot with his head on a low pillow. Only his own two legs and the cot are in the picture.
+
+PRIMARY AUTHOR CHANGE: find the middle ground between a tight view of knee tops and a very widely spread low-angle view. Both CALVES must remain clearly visible, but bring the KNEES much closer together. Use a comfortable, relaxed, nearly parallel hip-width stance. Knees remain distinct with a modest gap, approximately half a kneecap's width between their inner contours. The two knees belong in the central half of the image, rather than at the far left and right edges. No wide V-shaped splay. Both feet point mostly forward, not sideways toward each other.
+
+CAMERA AND ANATOMY: a slightly raised reclining eye level from the pillow, looking forward and gently downward along the legs. It still feels like lying back, not sitting upright or an external overhead camera. Foreground distal thighs rise toward two moderately bent knees; beyond each knee its own anatomically connected lower leg and CALF descend away to its own ankle and bare heel resting on the mattress. Show enough of the side/outer contour and lower length of each calf that both leg chains are readable even with the smaller gap. Natural perspective and moderate knee bend; no distortion, hyperextended or backwards knee, crossed leg, merged calf, duplicated foot or floating heel. The sheet supports both feet. A simple quiet canvas wall and distant low cot end support the perspective.
+
+SUBJECT: Daniel, exactly 18-year-old ADULT student. Input 1 is the DIRECT WHOLE original Daniel15 avatar: BODY proportions, moderate thigh fullness and injury map ONLY; do not copy its standing pose or external frontal camera. His head, torso, waist, pelvis, lap and clothing are outside the crop; the bottom border cuts through the distal thighs. Only distal thighs, knees, calves/shins, ankles and feet. No other people, hands, medical equipment or added props.
+
+SIDES: this is his OWN FIRST-PERSON view. HIS anatomical RIGHT leg is IMAGE RIGHT, with sparse small dry nonbloody abrasion/scuff dashes on the outer knee, shin and visible thigh, consistent with his original injury map. His IMAGE LEFT leg is clean. Do not mirror the injury side. No blood, open wounds or bandages.
+
+STYLE: input 2 is the actual NONCHARACTER pen-technique reference only. Varied black hand-drawn contours, selective black shadow shapes, quiet WHITE skin and sheet, sparse short directional hatching. Vintage Czech adventure-comic ink. Neutral white working background, no yellow paper tint or gray wash. Opaque full-canvas scene. No panel border, text, labels, watermark or reference board.
+
+Only the two original files described above are supplied. No previous person scene, knee candidate, extraction or review sheet is an image input.

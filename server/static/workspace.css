@@ -83,6 +83,13 @@
 .layer-brightness-panel output{font-variant-numeric:tabular-nums}
 .layer-brightness-panel .caption{margin:0 0 8px;font-size:11px}
 .layer-brightness-panel .layer-buttons button{min-height:44px;font-size:12px;margin:0}
+.composition-transform-panel{position:fixed;inset:auto 12px 12px auto;width:min(420px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;margin:0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);box-shadow:0 5px 28px #20252038}
+.composition-transform-panel header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.composition-transform-panel header button{width:auto;margin:0;min-height:36px}
+.composition-transform-panel label{display:block;font-size:13px;margin-top:8px;min-width:0}
+.composition-transform-panel input,.composition-transform-panel select{width:100%;font-size:16px;min-height:40px}
+.composition-transform-panel .layer-position{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.composition-transform-panel .layer-buttons button{font-size:12px;min-height:44px}
 .delete-dialog{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow:auto;padding:22px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}
 .delete-dialog::backdrop{background:#20252088}
 .delete-dialog p{font-size:14px}.delete-dialog .delete-source{overflow-wrap:anywhere;font-size:12px;color:var(--muted)}
@@ -234,6 +241,7 @@ body.window-desktop .layer-card .layer-thumbnail{border-color:var(--line)}
 body.window-desktop .layer-card .layer-thumbnail[aria-pressed=true]{border-color:var(--blue)}
 .reference-preview{position:fixed;z-index:20;left:50%;transform:translateX(-50%);width:min(1100px,calc(100vw - 32px));padding:12px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:6px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 48px #20252055}
 .reference-preview[hidden]{display:none}
+.reference-preview.reference-preview-beside{left:var(--reference-preview-left);right:12px;width:auto;max-width:1100px;transform:none}
 .reference-preview header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .reference-preview header button{width:auto;min-height:36px;margin:0;padding:6px 12px}
 .reference-preview-actions{display:flex;gap:6px;flex-shrink:0}

@@ -1,0 +1,63 @@
+{
+  "author_request": "Nasaď a pokračujme",
+  "scope": "P2W1 exact prior approved use; next P2W2 close side-view proposal with original four dialogue beats, standard758x713. New pixels not preapproved.",
+  "tool": "builtin image_gen",
+  "status": "prepared-not-yet-called",
+  "prompt": "prompts/P2W2-Daniel15-Adela11-side-conversation-studies-whole01.md",
+  "actual_prompt_text": "Use case: illustration-story. ONE original coherent BLACK INK comic panel P2W2, Czechoslovak train summer1964. Standard NEAR-SQUARE LANDSCAPE 758:713 aspect, about1293x1216 native. A closer SIDE/DIAGONAL TWO-SHOT of Adela and Daniel talking quietly about university during their snack. New image directly from their own canons; no previous character scene/candidate input or chaining.\nINPUT1=direct WHOLE Daniel15 FACE/BODY. INPUT2=direct WHOLE Adela11 FACE/BODY/default clothes. INPUT3=exact native own D15HEAD on LEFT and own A11HEAD on RIGHT, identity details only; WHOLE inputs remain body/proportion authority. INPUT4 NONCHARACTER ONLY: four original packs upperleft, countryside-only crop upperright, pen technique lowerleft. INPUT5 EMPTY train architecture ONLY; do not copy its frontal doorway camera or draw an interior door behind the pair. NO previous character drawing is a pose or likeness source.\nCAMERA: From ACROSS THE AISLE at an oblique angle toward the SAME BENCH that Daniel and Adela already share. On screen Adela is LEFT/nearer the inner door and Daniel RIGHT/farther toward the outside window, both sitting side by side, turning their own heads toward each other. Adela gentle THREE-QUARTER face looks right to Daniel; Daniel turns LEFT with readable three-quarter/profile square glasses. No four-person lineup or repeated symmetrical end-on view. Show only these TWO people; Spike and Petra remain OFFSCREEN on the opposite bench. A small oblique piece of real OUTER WINDOW behind Daniel at right shows passing low fields/trees from the landscape reference; no hops yet. Upholstered bench, light wood wall, modest train fittings; glimpses of Adela LIGHT two-dark-strap pack left and Daniel GRAY one-dark-strap pack right on their rack only if natural. The other two packs are outside the crop, not extra duplicated baggage.\nLETTERING FOOTPRINT IS ESSENTIAL: leave the TOP roughly35-38percent as quiet light wall/ceiling/window-sky with only minimal structural lines, to receive FOUR editable speech balloons later. Both head CROWNS at about nativeY440-470, mouths aroundY600-650; no heads, hair, hands or important props in nativeY0-380. Place Adela head nearX350-450 and Daniel head nearX950, separated enough for comfortable eye contact. Draw their seated torsos/hips and upper thighs below with ordinary ADULT proportions. Medium framing naturally CROPS the connected thighs at bottom; do not shorten legs or shrink torso to fit whole feet. No text, bubbles or painted outer frame in the model image.\nBoth exactly18-year-old grown university students, clean healthy pre-injury travel state. Daniel own tousled short dark hair, thick BLACK SQUARE complete glasses, own soft young face/short chin, clean white SHORT-SLEEVED shirt with ONE breast pocket and dark shorts. No scuffs, bandages, exposed briefs, tears or injuries from body source. Adela own dark low ponytail, compact soft face and short round chin/small mouth, own ordinary adult build with fuller thighs, white shirt/dark neckerchief/dark skirt. Gentle interested looks, restrained half-smiles/slightly speaking mouths, no broad grin or chibi heads.\nAdela holds the small open PAPER BAG of plums on her lap with one own hand; her other own hand makes a small relaxed conversational gesture toward Daniel. Daniel's rustic loaf in opened plain paper stays in his lap; his hands rest naturally on paper/low bread chunk while speaking, not putting food into his mouth. One already-borrowed CLOSED book stays on Daniel's own seat edge at his outside-window side if visible; no new book exchange or reading yet. Each person has two connected own arms, no contact tangle, no extra hands, no table or new props.\nThe FOUR later-lettered speech beats are Adela asks what he studies, Daniel says engineering/last exam yesterday, Spike adds civil engineering from OFFSCREEN LEFT, Adela says education/last exam Friday. Draw only the two people and scene; NO letters, balloons, quotation marks, labels, captions, sound effects or extra faces. Spike's offscreen line will be added geometrically later.\nSTYLE: hand-varied BLACK contours, clean quiet WHITE planes, selective black clothing/shadows, sparse directional hatch from actual pen reference. Native white paper, no sepia wash/color/airbrush/heavy all-over hatching. No pasted/collaged heads, body-part stretching, giant heads, modern gadgets, new people, framed picture of countryside or copied pen-reference lantern. One naturally drawn close side view, ready for separate top-area lettering.",
+  "actual_prompt_sent_sha256": "2cac234b82be873bbf1fa1d862bb90bae53fd3ba32bdc31b62c34cdc39bdc59f",
+  "prompt_file_sha256": "b9a37073627d6d6e51ebea142685cbc3a0e88f0bdcff05321c0ad46637b8ce9a",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "role": "DIRECT WHOLE D15 face/body; clean white short-sleeve single-pocket shirt/dark shorts per train scene",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "role": "DIRECT WHOLE A11 face/body/wardrobe",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Adela11-native-heads-P12.png",
+      "role": "Actual native same-source own D15 HEAD LEFT / A11 HEAD RIGHT; head identity only, no new avatar",
+      "sha256": "1cf0f9e31e3750c87bde0b4599366565c821883ddb95cca58eac94ee92174a86"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W1-countryside-four-packs-pen-native-board01.png",
+      "role": "NONCHARACTER ONLY packs TOP LEFT/countryside TOP RIGHT/actual pen BOTTOM LEFT; environment/equipment/technique, no people",
+      "sha256": "c4ff8403383546163ecbdfb3c061aac78a8f4ba30466a5c25bc8948b9388f87e"
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/P1W2-train-real-empty-compartment-native-02.png",
+      "role": "EMPTY train architecture/fittings ONLY, not camera; do not copy end-on door view",
+      "sha256": "67ccabf1e4ad54a010c3176dc4f490a89b4dc1c53882e5c07aa6ceb0b91d2a9b"
+    }
+  ],
+  "head_pair_recipe": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/head-pair-LOCAL-recipe.json",
+  "NONCHARACTER_board_recipe": "00_draft/archive/P2W1-four-students-reverse-window-2026-12-04/creation01.json",
+  "direct_image_inputs": 5,
+  "unique_original_sources": 6,
+  "native_component_uses_including_repeated_own_head_sources": 8,
+  "previous_character_scene_inputs": false,
+  "original_dialogue": [
+    {
+      "speaker": "adela",
+      "text": "Co studuješ?"
+    },
+    {
+      "speaker": "daniel",
+      "text": "Strojárnu. Včera poslední zkouška."
+    },
+    {
+      "speaker": "spike",
+      "text": "Já stavebku.",
+      "offscreen": true
+    },
+    {
+      "speaker": "adela",
+      "text": "Já peďák. Poslední jsem měla v pátek."
+    }
+  ],
+  "intended_status": "proposal-unapproved-inactive-pending-selection"
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-05",
+  "status": "generated-unplaced-relaxed-one-hand-clothing-supported-pose03-awaiting-review",
+  "author_feedback": "00_draft/archive/Adela-chmel-relaxed-one-hand-clothes-support-2026-12-05/author-feedback02.json",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 3,
+  "actual_inputs": [
+    {
+      "path": "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "sha256": "a0a43ed5cf43e54f87b0adbfbfd72f7108387160cfc0956bc857183c229798a5",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE author-approved supplemental chmel canon12, own identity/BODY/wardrobe/hat; new resting pose from text."
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "ACTUAL NONCHARACTER pen technique only."
+    },
+    {
+      "path": "04_objects/kosile/foglar/P5W4-kosile-only-01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/kosile/foglar/P5W4-kosile-only-01.png",
+      "sha256": "3d8c61332baaf79ba0409f9d971410df29fb8917b2a0e9739fef321d08ea6e6c",
+      "native_size": [
+        1206,
+        1305
+      ],
+      "mode": "RGBA",
+      "role": "EMPTY white cotton SHIRT ONLY, garment construction/fabric ref, folded into soft support. No human pixels/identity; not approval of old costume for a person."
+    }
+  ],
+  "actual_prompt": "prompts/Adela-chmel-canon12-relaxed-one-hand-folded-clothes-head-support03.md",
+  "prompt_sha256": "ff4cffc902015a04b3b676c39365c0d2b09a72bb73b717974660d6c965d4523f",
+  "native_output": "04_objects/adela/foglar/Adela-chmel-canon12-relaxed-one-hand-clothes-support-native03.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a24671-bda3-7893-9057-8eeb58905716/exec-7e574313-2f2b-4055-a01a-d572093860e1.png",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "native_sha256": "c797992b60c072eb884b3a4bfd16b19d1076836904126aff44ef5dc29a64d6ec",
+  "native_byteexact_copy": true,
+  "previous_generated_scene_candidate_inputs": false,
+  "native_retouch_resize_alpha_repair": false,
+  "page_changes": false,
+  "visual_review": {
+    "rest_and_contacts": "One hand loosely behind nape, the second whole arm/hand extended loosely beside torso; head/upper shoulders visibly rest on folded white collared shirt and dark cloth/skirt. Abdomen relaxed, torso near ground rather than an unsupported crunch.",
+    "head_knees_camera": "Rear three-quarter view from head end: hat/low ponytail/clothing support nearest, head directed along body toward two bent knees, face hidden by worn strawhat; one grass stalk extends beyond brim.",
+    "limbs": "Two connected arms/hands, two bent knees and two feet on implied common ground. Foreground upper arm appears larger from perspective; hidden shoulder/nape contact partially occluded, not calibrated.",
+    "identity_and_proportions": "DIRECT approved whole12 authority used; same black top/white bottom/strawhat/dark low ponytail/full thighs. Facial likeness cannot be assessed because face is covered. Standing head-count method not applicable under foreshortening.",
+    "laterality": "User requested only one hand behind head, without specifying anatomical side; generated variant meets that asymmetric pose. One braided anklet retained; exact anatomical laterality in oblique pose not used as a readiness claim.",
+    "style": "Variable black-pen contours, selective fills/white planes/directional hatching; native transparency preserved.",
+    "alpha": "Native alpha0–254; no production alpha repair, retouch or resampling.",
+    "author_approved_exact_new_pixels": false,
+    "active_in_pages": false,
+    "new_global_canon_promoted": false,
+    "production_print_approved": false
+  },
+  "source_canon": "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+  "usage_recorded": true,
+  "actual_pose_chain_totals": {
+    "MODEL_calls": 3,
+    "direct_input_uses": 7
+  },
+  "documentation_correction": "Prior AGENTS02 summary accidentally repeated model01 hash0b11...; true model02 hash from native/creation/catalog is157a2434a521e1853072b3b48def7509b4731ee274646e3c7afc1606cbbb0006. No source pixels or original creation records changed."
+}

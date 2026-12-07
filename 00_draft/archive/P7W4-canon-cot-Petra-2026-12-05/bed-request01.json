@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "type": "joint-source-layer-extraction-derived-redraw",
+  "object": "bed",
+  "prompt": "prompts/P7W4-canon-cot-Petra01-extract-empty-bed01.md",
+  "submitted_prompt": "Use case: background-extraction.\nSOLE EDIT TARGET: attached newly generated joint Petra/canonical-cot source1536x1024. Extract ONLY the SAME EMPTY LOW COT and its quiet white sheet onto genuine transparent RGBA. Same full canvas, geometry and registration.\nREMOVE Petra entirely, including support hand/fingers, bottle and human shadows. Fill the small hidden mattress-edge area naturally and preserve the source's free flat far edge. The thin wooden support stays strictly BELOW the mattress. NO headboard, footboard, raised rail, posts, upright straps/brackets, pillow, people or new props. Mattress and sheet interiors opaque; all empty area above/outside cot silhouette alpha0. No wall, backdrop, shadow halo, frame or text. Do not redesign, change camera, move, enlarge or crop the bed. Exact original1536x1024 canvas.\n",
+  "prompt_sha256": "a9de683a5472e2298fcbc58baea4dcd5033df8cda2fdec2e2265a02c6c95e77c",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png",
+      "role": "SOLE EDIT TARGET newly generated coherent cot/Petra contact joint01, extraction only",
+      "sha256": "8c013db54f848cfe449d52f4473330270705651e3f0402b7a0470466129e3654",
+      "bytes": 1670301
+    }
+  ],
+  "actual_direct_input_files": 1,
+  "fresh_character_redraw": false,
+  "state": "prepared-before-call"
+}

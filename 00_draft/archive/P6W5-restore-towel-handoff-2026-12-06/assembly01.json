@@ -1,0 +1,83 @@
+{
+  "operation": "LOCAL existing approved towel handoff reuse at W5 with neutral white working sources",
+  "page": "02_pages/page6.xml",
+  "window": "P6W5",
+  "output": "03_composition/foglar/006_007/P6W5-towel-handoff-restored-white-LOCAL01.png",
+  "sha256": "1cd3f8727979a0d20b4e4663b8c288688d56add35c5593bb326586c588d9725a",
+  "native_size": [
+    758,
+    713
+  ],
+  "raster_views": 4,
+  "unique_native_rasters": 4,
+  "TTF_operations": 1,
+  "new_MODEL_calls": 0,
+  "new_model_input_uses": 0,
+  "source_old_keys": [
+    "P6W6-environment",
+    "P6W6-Daniel15-Petra03-canon-skirt-pair-proposal04",
+    "P6W6-nurse14-review",
+    "P6W6-bubble-01-shape",
+    "P6W6-bubble-01-text"
+  ],
+  "source_context": "03_composition/foglar/006_007/P6W6-approved-canon-skirt04-local-reference03.png",
+  "native_translation": [
+    -826,
+    0
+  ],
+  "original_scales_alpha_and_relative_geometry_unchanged": true,
+  "white_operations": [
+    {
+      "parent": "04_objects/tent/foglar/P4W4-tent-12.png",
+      "output": "04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png",
+      "alpha_exact": true,
+      "native_grid_exact": true,
+      "dark_ink_support_exact": true,
+      "same_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+      "source_sampling_inherited": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "parent": "04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04.png",
+      "output": "04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04-white-LOCAL01.png",
+      "alpha_exact": true,
+      "native_grid_exact": true,
+      "dark_ink_support_exact": true,
+      "same_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+      "source_sampling_inherited": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "parent": "04_objects/nurse/foglar/P4W6-nurse14-02.png",
+      "output": "04_objects/nurse/foglar/P4W6-nurse14-02-white-LOCAL01.png",
+      "alpha_exact": true,
+      "native_grid_exact": true,
+      "dark_ink_support_exact": true,
+      "same_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+      "source_sampling_inherited": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "views": [
+    "<layer key=\"P6W5-restored-towel-environment12\" id=\"P6W5-restored-towel-environment12\" window=\"P6W5\" image=\"04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png\" x=\"-402.0\" y=\"1595\" anchor=\"top_left\" scale=\"1\" label=\"Obnovený stan a lehátko — bílý pracovní základ\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\" group=\"P6W5 — obnovené podání ručníku\">\n      <clip x0=\"80.0\" y0=\"1649\" x1=\"842.0\" y1=\"2366\" />\n      <nativeSize width=\"1452\" height=\"968\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-restored-towel-Daniel15-Petra03-pair04\" id=\"P6W5-restored-towel-Daniel15-Petra03-pair04\" window=\"P6W5\" image=\"04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04-white-LOCAL01.png\" x=\"341.0\" y=\"1667\" scale=\".46\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra podává Danielovi ručník — schválená dvojice04\" group=\"P6W5 — obnovené podání ručníku\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"80.0\" y0=\"1649\" x1=\"842.0\" y1=\"2366\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-restored-towel-nurse14\" id=\"P6W5-restored-towel-nurse14\" window=\"P6W5\" image=\"04_objects/nurse/foglar/P4W6-nurse14-02-white-LOCAL01.png\" x=\"79.5041118421052\" y=\"1649\" anchor=\"top_left\" scale=\"0.5896381578947368\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice14 — původní schválená vrstva\" group=\"P6W5 — obnovené podání ručníku\">\n      <clip x0=\"80.0\" y0=\"1649\" x1=\"842.0\" y1=\"2366\" />\n      <nativeSize width=\"1294\" height=\"1216\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-restored-towel-Petra-bubble\" id=\"P6W5-restored-towel-Petra-bubble\" window=\"P6W5\" image=\"04_objects/bublina/foglar/P4W5-bublina.png\" x=\"616.0\" y=\"1800\" scale=\"0.5\" anchor=\"top_left\" group=\"P6W5 — obnovené podání ručníku\" label=\"Petra — původní bublina „Tady máš.“\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"82.0\" y0=\"1651\" x1=\"840.0\" y1=\"2364\" />\n      <nativeSize width=\"404\" height=\"312\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-restored-towel-Petra-text\" id=\"P6W5-restored-towel-Petra-text\" window=\"P6W5\" x=\"642.0\" y=\"1885.75\" scale=\"0.5\" anchor=\"top_left\" group=\"P6W5 — obnovené podání ručníku\" label=\"Petra — editovatelná replika „Tady máš.“\" disabled=\"false\" layersDisabled=\"false\">\n      <clip x0=\"82.0\" y0=\"1651\" x1=\"840.0\" y1=\"2364\" />\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"64\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Tady máš.</text>\n    </layer>\n    "
+  ],
+  "source_hashes": {
+    "04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png": "2a5f546a38ec70ef9c956ba667d6ff8258e3f9b50a6ac4779e3536207a3db14c",
+    "04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04-white-LOCAL01.png": "7169806ffa0a2199dddae4dea260ebabb533c6a06a4eb402d5ad3a633b1c6377",
+    "04_objects/nurse/foglar/P4W6-nurse14-02-white-LOCAL01.png": "ff792013c2503bba9975687ac4d8d17cc5c6a5c77bcbcba18fb8098f6345fe7a",
+    "04_objects/bublina/foglar/P4W5-bublina.png": "b1f2937c98ad8ef1eb794198526a481bb7844739ac3ce67501c98f8270461636"
+  },
+  "frame_paper_excluded": true,
+  "P6W6_all_layers_and_frame_OFF_both_modes": true,
+  "record": "00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/assembly01.json"
+}

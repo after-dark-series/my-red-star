@@ -1,0 +1,55 @@
+{
+  "instruction": "Vypni P6W5 W6 a zapni na W5, jak mu podava rucnik",
+  "selected_old_approved_context": "03_composition/foglar/006_007/P6W6-approved-canon-skirt04-local-reference03.png",
+  "context_sha256": "69f97e8cbf2e7d8583bf75bde1e9bbdf4793673ec19457e90bb67b0dbc55bb24",
+  "white_profile": "docs/ink-white-base-profile.json",
+  "white_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "profile": {
+    "version": 1,
+    "id": "my-red-star-neutral-ink-v1",
+    "scope": "layered-monochrome-pen-ink",
+    "keep_dark_up_to": 96,
+    "white_point": 240,
+    "channels": "max-RGB to neutral gray with recorded cleaning white-base LUT",
+    "white_fill_RGB": [
+      255,
+      255,
+      255
+    ],
+    "alpha_policy": "preserve-byteexact",
+    "native_grid": "preserve-no-resampling",
+    "paper_filter": {
+      "source": "04_objects/backgrounds/foglar/paper-warm.png",
+      "blend_mode": "multiply",
+      "scope": "one shared page layer after assembly, excluded from LOCAL context"
+    }
+  },
+  "sources": [
+    {
+      "parent": "04_objects/tent/foglar/P4W4-tent-12.png",
+      "parent_sha256": "22cf523d610d8034e3edbd82b3c43f674b8c79ac0ec39636693f134cf8182851",
+      "output": "04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png",
+      "record": "00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/P4W4-tent-12-white-base.json",
+      "keep_dark_up_to": 96,
+      "white_point": 240
+    },
+    {
+      "parent": "04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04.png",
+      "parent_sha256": "044c5b00f39c34214a17c0a3b69a1786aeab5704c218c38aa3e1922f9841d370",
+      "output": "04_objects/daniel/foglar/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04-white-LOCAL01.png",
+      "record": "00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/P6W6-Daniel15-Petra03-canon-dark-skirt-small-towel-pair-04-white-base.json",
+      "keep_dark_up_to": 96,
+      "white_point": 240
+    },
+    {
+      "parent": "04_objects/nurse/foglar/P4W6-nurse14-02.png",
+      "parent_sha256": "5c81d160f5b028d128300dddcdbceb6cca251abf2b189530f2af082bb4dc5dc9",
+      "output": "04_objects/nurse/foglar/P4W6-nurse14-02-white-LOCAL01.png",
+      "record": "00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/P4W6-nurse14-02-white-base.json",
+      "keep_dark_up_to": 96,
+      "white_point": 240
+    }
+  ],
+  "new_MODEL_calls": 0,
+  "mapping": "Exact old P6W6 towel04 native transforms translated826px LEFT into W5; same standard aperture/frame. W6 full stack/frame OFF."
+}

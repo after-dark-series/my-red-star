@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "request": "U toho posledního obrázku tam chybí zadní část té stodoly. Je uřezaná ty desky.",
+  "target_page": "P20W1",
+  "scope": "Missing upper wood wall only. Existing scene is an edit target, not a new character identity input. Foreground/lower scene protected after edit.",
+  "source": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+  "source_sha256": "366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062",
+  "prompt": "prompts/P20W1-complete-barn-upper-wall-background-only01.md",
+  "prompt_sha256": "18ac4b04ee47b509db7f760ae43bbdff4a111dea698fe72b5507457fca834840",
+  "actual_file_inputs": [
+    {
+      "path": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+      "role": "EXACT existing-scene EDIT TARGET, background repair only"
+    }
+  ],
+  "expected_native_size": [
+    1536,
+    1024
+  ],
+  "status": "succeeded",
+  "shared_actual_call_id": "P20W1-complete-barn-wall01-20261206",
+  "type": "MODEL-background-only-existing-scene-edit",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 1,
+  "actual_model_calls": 1,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-53eb8ce0-459c-47db-bdf0-d4be74440150.png",
+  "native_output": "03_composition/foglar/018_019/P20W1-complete-barn-wall-background-edit-native01.png",
+  "native_sha256": "8bcf1708eac9490faf808b998e522efe6f79f3f3d852d2c1cf426e1c39a8b91c",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "token_usage_unavailable": true,
+  "no_new_global_avatar": true,
+  "author_approved_new_pixels": false,
+  "unplaced_at_creation": true
+}

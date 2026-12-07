@@ -1,4 +1,37 @@
+2026-12-06 — P7W6 / P8W1: Do posledního okna P7 přidána Danielova krátká omluva „Omlouvám se, Petro.“ Původní scéna z chráněně odloženého P8W5 je znovu aktivní jako P8W1 s replikou „Choval jsem se jako blbec.“ Stejné kresby, celé původní transformace posunuté do prvního standardního pole; Spike v P8 zůstává mimo obraz. Původní odložená P8 je beze změny. Čtení nyní pokračuje P7→P8→P9. Ověření: 00_draft/archive/P7-apology-P8-restore-2026-12-06/verification-final.json.
+
+AKTUÁLNÍ P7 2026-12-06: Šest zaplněných oken v pravidelném rastru2×3 (758×713). Nové W4 je schválená společná kresba Petry ošetřující Danielovo pravé lýtko. Původní W4 s otázkou Spikea a odpovědí Petry je nyní W5; předání košile bez ručníku přešlo z W5 do W6. Původní vypnuté varianty a odložená P8 zůstávají zachované. [Ověření](../00_draft/archive/P7-calf-insert-full-page-2026-12-06/verification-final.json).
+
+AKTUÁLNÍ VANA 2026-12-06: P19W1 napouštění → nové P19W2 schválený vstup do vany → P20W1 zachované polévání zad sedící Adély. Nativní vrstvy vstupu aktivní, původní oba záběry beze změny kresby a měřítka. [Ověření](../00_draft/archive/Barn-tub-entry-before-seated-2026-12-06/verification-final.json).
+
+AKTUÁLNÍ P7/P8 2026-12-06: P7 má šest oken v pravidelném rastru2×3. Původní P8W1→P7W5 a P8W2→P7W6; P8W3–5 jsou schované. Celá původní P8 je chráněně odložená, ve čtení se prázdná P8 nezobrazuje. [Ověření](../00_draft/archive/P8-hide-P7-compact-2026-12-06/verification-final.json).
+
+AKTUÁLNÍ P17W2 2026-12-05: Na přímý pokyn autora nahradila srdíčko větší černá pěticípá hvězda. Původní neoznačená kresba Adély a samostatná geometrie; ostatní obrazové prvky přesné. [Ověření](../00_draft/archive/P17W2-larger-five-point-star-2026-12-05/verification-final.json).
+
+AKTUÁLNÍ P6 2026-12-06: Ve W5 pracovní varianta s větším ručníkem; Petra s ručníkem a Daniel s lavorem jsou samostatné celé vrstvy. Původní stan, zdravotnice, „Tady máš.“, rám a společný papír zachované. W6 celé vypnuté. [Ověření](../00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/verification-final.json).
+
+AKTUÁLNÍ P16: pět oken. V závěrečném pravém W5 je autorem schválená společná kresba06: Adéla s plnějšími stehny odpočívá vedle čtoucího Daniela a hladí ho ve vlasech. Obě spodní okna W4/W5 mají na následný pokyn autora standardní rozměr 758×713 px, zarovnaný spodní okraj a bližší výřezy původních kreseb bez deformace. [Ověření rozměrů](../00_draft/archive/P16-bottom-standard-size-2026-12-05/verification-final.json). Předchozí samostatná Adéla C09 je vypnutá historie. [Ověření](../00_draft/archive/P16W5-reading06-author-approved-2026-12-05/verification-final.json).
+
+AKTUÁLNÍ P13: dvě běžná okna 758×713 vedle sebe nahoře. Původní sběr a sundání brýlí, celé tváře/ruce a replika „Zavři oči.“ zachované; upravené pouze umístění, výřez druhé kresby a původní lettering.
+
+AKTUÁLNÍ P15: W1 a W2 mají shodný formát758×713. Zouvání zachovává celou postavu; sukně má bližší ořez na tvář/ruce. W3/W4 i P17 beze změny kresby. [Ověření](../00_draft/archive/P15-equal-W1-W2-2026-12-04/activation.json).
+
+AKTUÁLNÍ P15: nahoře W1 zouvání a nové W2 bosá Adéla se sukní u stehen; plný koš/práce nyní W3 a blízký společný sběr W4. Čtyři okna ve třech řádcích, celé zdrojové kresby bez deformace. P17 se nemění. [Ověření](../00_draft/archive/P15W2-skirt-ON-insertion-2026-12-04/activation.json).
+
+AKTUÁLNÍ ODĚVNÍ NÁVAZNOST: P15 zouvání → práce naboso/plný koš → blízký společný sběr; P16 dokončení směny; P17 hadice → opětovné oblékání sukně bosou Adélou. Nová živá P17W2 je oblékání, původní druhá kontrola zůstává odložená. Bez přečíslování nebo nového generování. [Ověření](../00_draft/archive/hop-clothing-story-integration-2026-12-04/activation.json).
+
+AKTUÁLNÍ P12: opravené dospělé proporce, vlastní tváře Adély11/Daniela15; čtyři nové scény zapnuté v obou režimech. Předchozí dětsky působící verze jsou vypnuté. [Nové scény a prompty](../prompts/P12-adult-proportions-and-Adela-shoes-skirt.md). Samostatné studie zouvání a oblékání sukně zatím mimo pořadí.
+
+AKTUÁLNÍ P12 2026-12-04: Spike v nové kresbě není. V úvodu pracuje trojice Petra/Daniel/Adéla, potom Adéla Danielovi vezme obyčejný slamák, nasadí si jej a odvede ho k sousední řadě za zdravou levou ruku. Všechna čtyři nová okna zapnutá v obou režimech; původní obrazy a kloboukové vrstvy vypnutá historie. P13 kresby beze změny, pouze aktualizovaná slovní návaznost. [Scény a přesné prompty](../prompts/P12-Adela-Daniel-straw-hat-no-Spike.md).
+
+AKTUÁLNÍ STAV 2026-12-04: 15 živých stran (P1–P9 a P12–P17), původní čísla zachovaná. Koupání P10–P11 a druhá kontrola P17W2–W5 jsou schované v `02_pages/deferred/` se všemi potřebnými zdroji. P6W4 ponechává jen repliku „Musíme to umýt.“; pozvání a odpověď jsou vyřazené. Na následný pokyn autora je zákaz koupání P8W1–W2 opět zapnutý včetně reakce „Celý léto?!“; původní P8 má čtyři okna, odchod (W3) ve druhém řádku a první táborák (W4) ve třetím. P16 zachovává číslování → srdíčko → sběr s podpažím; P17W1 oplachování pod hadicí zůstává aktivní. [Ověření obnovení P8](../00_draft/archive/swimming-ban-restored-2026-12-04/verification.json).
+
+Starší výrobní záznamy níže zachycují předchozí stavy a číslování; nenahrazují tento aktuální stav ani `00_draft/plot.md`.
+
 AKTUÁLNÍ P12: VeW2/W3/W4 kovbojský klobouk namísto slamáku, lokální pohledy nad původní schválenou kresbou. Ověřené původní obličeje/prsty přesné; text a typografie stejné, ocásek vede pod širší krempou.17stran beze změny pořadí. [Recept a ověření](../00_draft/storyplot/P12-cowboy-hat-object-edit-2026-12-04-111/local-hat-view-recipe111.json).
+
+AKTUÁLNÍ P16 — TŘI OKNA: číslování přepravek → zachované malování srdíčka → schválený sběr se zvednutou paží. Autor výslovně zvolil vložit prostřední okno a zachovat oba dosavadní záběry. Původní P16W2 je nyní P16W3. [Ověření](../00_draft/archive/page16-heart-insertion-2026-12-04/verification.json).
+
 
 AKTUÁLNÍ — 17 ŽIVÝCH STRAN: P12 Petra se Spikeovým slamáčkem a jejich odchod → P13 Adéla/Daniel sami, práce a sundání brýlí → P14 první polibek → P15 společná práce → P16 přepravky a srdíčko → P17 návrat a druhá kontrola. Nové okno s kloboukem schválené a zapnuté v obou režimech; původní záběry přesunuté beze změny kresby. [Schválení](../00_draft/storyplot/P12-hat-sequence-approved-reflow-2026-12-04-110/approval110.json), [ověření přesunu](../00_draft/storyplot/P12-hat-sequence-approved-reflow-2026-12-04-110/page-reflow110.json).
 
@@ -338,3 +371,12 @@ CURRENT 008_009 PERMANENT UNUSED PNG PURGE24 2026-11-26: author explicitly corre
 2026-11-26 — P5W3 autorem schválená tvář01 podle původníhoP3W5 je aktivní jen uvnitř obličeje. Původní08 tělo/ručník/ruce/kontakty i všechny ostatní kresby přesné. Evidence `00_draft/storyplot/P5W3-Daniel-face-only-exact-body-towel-2026-11-26-01/activation/activation.json`.
 
 2026-11-26 — P5W4 Danielova bublina má nově spodní zahnutý ocásek vlevo od tváře, konec vedle úst501,1924. Elipsa/font/text/umístění i původní kresby přesné, bez ImageGenu. Nová tvář zůstává vypnutým návrhem. Evidence `00_draft/storyplot/P5W4-Daniel-balloon-tail-clear-face-2026-11-26-01/change.json`.
+
+
+2026-12-05 — Nové P7W4 navazuje na detail trupu vlastním nízkým pohledem Daniela vleže na stehna, pokrčená kolena a lýtka, pravá noha odřená. Nohy, postel a stanové pozadí jsou tři samostatné vrstvy. Přijatý nerozdělený originál02 zůstává jako vypnutá alternativa; tři předchozí okna přesná.
+
+
+2026-12-05 — P7W4 má kanonické nízké lehátko s volným koncem bez zvýšeného čela. Za ním stojí Petra03, pravou dlaní opřená o okraj matrace, v levé dezinfekce. Její vrstva, lehátko, původní Danielovy nohy i stanové pozadí jsou oddělené; nízký pacientův pohled a předchozí tři okna zůstávají.
+
+
+2026-12-05 — P7W3 a P7W4 mají na výslovné upřesnění autora stejný formát jako horní okna: otvor758×713 a rám790×745. Nativní kresby zachované, bez deformace postav; W3 rozšířený svislý výřez, W4 jednotně přiblížené vrstvy s bočním ořezem a zachovanou oporou Petřiny dlaně.

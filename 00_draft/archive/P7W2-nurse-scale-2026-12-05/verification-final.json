@@ -1,0 +1,827 @@
+{
+  "task": "P7W2 nurse scale +65percent around fixed contact, natural arm crop",
+  "actual_model_calls": 0,
+  "source_native_sha256": "93739a3c086fdcd60374d1df694e14363c69595b07b809e5502d37a449cc2bf1",
+  "all_preexisting_native_assets_exact": {
+    "03_composition/foglar/006_007/P7W1-Daniel15-Nurse14-Petra03-shared-care-scale-whole-native-01.png": "0a37f0e0ad05c31c5526a41bbb4ccca882b4ff6d91e53445d3dab323e1163188",
+    "04_objects/backgrounds/foglar/paper-warm.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "03_composition/foglar/006_007/P7W1-Daniel15-white-briefs-cot-bent-knees-whole-native-01.png": "c067decd55922747e711799496dcc596ee16739c7d9b26aa3d637a4b8ed38eec",
+    "03_composition/foglar/006_007/P7W1-lower-abdomen-finished-Python-LOCAL-composition06.png": "34ccc070f8a398278411c1fdd3bec1f96aa79902d99e82c73d096ef5be046659",
+    "03_composition/foglar/006_007/P7W1-lower-abdomen-cleaned-Python-LOCAL-composition05.png": "576da4602732b07cf71eee7d6081769f75a84ff363341b4aea87499883b759a0",
+    "03_composition/foglar/006_007/P7W1-upper-and-lower-hems-erased-Python-LOCAL-composition03.png": "62f5fe46798c5b9795b1c5f7fbaad53194ee71e939cc08b0a52debb7d1374c61",
+    "04_objects/daniel/foglar/P7W1-Daniel15-cot-original04-LOCAL-native-view05.png": "4bfff84185a3f104ab371501124284754419ac8fcf2581559f1b1eed998c840f",
+    "04_objects/petra/foglar/P7W1-petra-independent-care-layer01.png": "c02e050b8e414da351d96c450545a232df3f75181d38e0c0d779fb8d9ae86423",
+    "03_composition/foglar/006_007/P7-Daniel15-head-end-nape-over-bent-knees-whole-native-01.png": "a8a1c1e3c049a52ce8e526bcd9e5bad0f181ed57d9f0efa83f37d53289fdd192",
+    "04_objects/frames/storyboard/rectangle-04.png": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+    "03_composition/foglar/006_007/P7W1-nurse14-Petra03-care-LOCAL-art05.png": "fccaf2e10387412a953b3fb833511b100687df2ba1ddd7e3b3d2c59d40f75f59",
+    "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png": "73d5f811870385021f29a2db5c09072cbb928af8b53ea70e61bb139e0aa2ea8e",
+    "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png": "35e9bf7a5f8a8f2ff5746ce385236ac014b7a905caa94e3dc2ffe229ca0d7c43",
+    "03_composition/foglar/006_007/P7W2-nape-four-independent-care-LOCAL-composition01.png": "35ac13fcb0bba3a020da8f3f2cc6e46195e01814126065a9bc4c6c47b81f84e5",
+    "04_objects/daniel/foglar/P7W1-shared01-daniel-lower-abdomen-finished-PythonLOCAL06.png": "f75e1a5409fb458cba38368b38c4807e8abe0e44a2cfd08401301e3c6afcf649",
+    "03_composition/foglar/006_007/P7W1-confirmed-right-hem-erased-Python-LOCAL-composition04.png": "7ea8fae0b33fe6075ccfafd84a54b76b82dfcbde270ea984b5d03a7e991cb8cd",
+    "04_objects/nurse/foglar/P7W1-nurse-independent-care-layer01.png": "6fbc3e56ec779aaaace31e895864363c0f6fd6362a9a9f80292085796c5da10b",
+    "04_objects/nurse/foglar/P7W1-shared01-nurse-registered-extraction01.png": "47a0a681c57f4860a4bec11ed7f6d4377de912eb9150cfa36fe4c512c981d5f7",
+    "03_composition/foglar/006_007/P7W1-shared01-separated-characters-LOCAL-composition01.png": "52979db77eede3a48625ab1cb53c7e9219b689c1c6640b7ab583510368b54c90",
+    "04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png": "93739a3c086fdcd60374d1df694e14363c69595b07b809e5502d37a449cc2bf1",
+    "03_composition/foglar/006_007/P7W1-cot-wall-head-end-chest-LOCAL-composition01.png": "9cb3558344405eecca4c187de130ab5a574df0c6ac1dcc64bc437fe79643ba14",
+    "04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png": "42cf23a31e4af9fee0ebd0066715c1175b4f7dbe7ee8fc830d0518a4b34908f6",
+    "03_composition/foglar/006_007/P7W1-upper-waistband-erased-Python-LOCAL-composition02.png": "d99b964e96391b2545fd4716bc19e63e1fe2b6b9f65ebb10b1a4029e83615773",
+    "04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png": "0f4ad5e5f21d792836eefb04bd0fd7602a39111b02c535a7d61680d3ac527566",
+    "04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01.png": "81cc6b7216cd1089aaa175ed5b9fb8f9858618c7effe23595ee06da3b5002034"
+  },
+  "placement_recipe": "00_draft/archive/P7W2-nurse-scale-2026-12-05/placement-recipe02.json",
+  "fixed_contact_page": [
+    1385.5065789473663,
+    477.4037828947375
+  ],
+  "factor": 1.65,
+  "effective_native_nurse_ppi": 484.50847889838053,
+  "current_LOCAL": {
+    "source": "03_composition/foglar/006_007/P7W2-nape-nurse-larger-LOCAL-composition02.png",
+    "sha256": "aa4ff9d5da25c3da81991e2cc8d3b7b5ed3a3dac9e3557bd975a612dd93dcac7",
+    "size": [
+      758,
+      713
+    ],
+    "source_grid_ppi": 300,
+    "actual_model_calls": 0
+  },
+  "all_old_native_render_blocks_except_nurse_exact": true,
+  "nurse_block_only_xyzscale_changed": true,
+  "all_non_W2_window_raw_exact": true,
+  "W1_raw_and_RGBA_exact": true,
+  "all_outside_W2_pixels_exact": true,
+  "changed_pixel_bounds": [
+    1371,
+    91,
+    1666,
+    660
+  ],
+  "current_layers_composition_rgba_exact": true,
+  "old_frozen_raw_exact": true,
+  "new_LOCAL_snapshots": 1,
+  "other_page_hashes": {
+    "02_pages/page9.xml": "091e33581cc50cef4b1932249b49a74ba35f7c0f16f2830fc3f89c74b08c320f",
+    "02_pages/page8.xml": "c8ef96698a0226f6d71b38d4e405057d576c35328bcd062651c7f45e96d93afa",
+    "02_pages/page18.xml": "05716820d9a7ec6162d0534c4807add4e3296b284d2cd3394659ae7452f46a69",
+    "02_pages/page6.xml": "3d8a80e1f8e4eb922fc2ce5f3b241a0d0f103a4bd528b8e0c458a48c464b65c5",
+    "02_pages/page14.xml": "825713579b6e4aaff71a0811b68f78c6b03e7d26b3f4134d68c2bdea89ee1649",
+    "02_pages/page15.xml": "2bb3cae1dfdbed9be82f0b5da4c96884d0a85024c0d2615c9da20ed54e71786b",
+    "02_pages/page5.xml": "36e1ed54a8b30315967a302ae5265a4fad8f377448e98ec31e7efc993f05299e",
+    "02_pages/page17.xml": "eca112c60c90f9fb00476c16ba5f5dbdc2847e49e066ed3c5dc7a4d2a378f92e",
+    "02_pages/page16.xml": "a4f304f82958cc8bcfd18281c3c8ea8958c5412e72f3085ad6c5370a59a6bb99",
+    "02_pages/page4.xml": "26724a6266f015f0dae2d5bc94cb18398a0e4c1ac46fdcbcec44578e27453239",
+    "02_pages/page13.xml": "c71f5ff4f9aae4e108ecc4b0396b17c4d72eb8c902f798518fc90a065ce009a0",
+    "02_pages/page1.xml": "b6b3876ba45aa23980692062631dc6e9ff3357e18f14e72ff6dee98633332f62",
+    "02_pages/page3.xml": "91be61bf4264fa7b615882c69ed4871adda700079ef749f25ccf93993a67d2a6",
+    "02_pages/page10.xml": "07b1b7e040d585acc5eafda103a319eb7151148913044c2babba752800271244",
+    "02_pages/page2.xml": "b8cabc68c4e9123a406eb369fcd1e4c1a0971177a2977a7ed28b370aa749fdfc",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml": "15ea19e1c3307cad00c1c29f0e24a1a370be00955a3356e8871e47d902600764",
+    "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml": "a9fc4c42a3664b9e37a777fd83b02f368d175426f404a59be4fbe74b411535b9",
+    "02_pages/deferred/second-check/page17.xml": "b9cdec1ff1b7d6f08a395bae1d32c6e5610db9c5cc9d942897234078c8f0e193",
+    "02_pages/deferred/swimming-ban/page8.xml": "bc321f94c36e5fb219684abba981c08825f6ab12c1872338fe655e0285190034",
+    "02_pages/deferred/removed-P18W2-2026-12-05/page18.xml": "fe9c7d2492168b8f8e76e67e2cdbdd2b1477841fbe71613d1573ea883a59822e",
+    "02_pages/deferred/swimming-invitation/page6.xml": "6a636c5c3085abda585944393165d345824905e0e42cff938b0077265b6a5ed4"
+  },
+  "all_other_pages_deferred_exact": true,
+  "actual_model_input_uses": 0,
+  "global_canons_unchanged": true,
+  "quality": {
+    "page": "page7",
+    "source": "02_pages/page7.xml",
+    "canvas_px": [
+      1748,
+      2480
+    ],
+    "physical_mm": [
+      147.99733333333333,
+      209.97333333333333
+    ],
+    "output_ppi": 300.0,
+    "minimum_ppi": 300.0,
+    "target_ppi": 600.0,
+    "source_xml_sha256": "4361b5c532714a9b0eab3458b1f2c0b1a72b7d3fb629435812ce1a9869324a80",
+    "layers": [
+      {
+        "path": "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png",
+        "sha256": "35e9bf7a5f8a8f2ff5746ce385236ac014b7a905caa94e3dc2ffe229ca0d7c43",
+        "native_px": [
+          1293,
+          1216
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1293,
+          1216
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png",
+          "operation": "observed",
+          "evidence": "Actual LOCAL native-grid two-raster XML background assembly: final wall/chest MODEL02 + exact original cot/pillow/floor. No extra MODEL/detail. 00_draft/archive/P7W1-cot-wall-background-2026-12-05/LOCAL-background-recipe03.json.",
+          "output_px": [
+            1293,
+            1216
+          ],
+          "returned_px": [
+            1293,
+            1216
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-shared01-background-layer",
+        "object": "P7W1-shared01-background-layer",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          82,
+          91,
+          840,
+          804
+        ],
+        "visible_alpha_sha256": "399af759e6c328467fb9b4a52cb3b03480617310fc1e1c6e5205817ba4070fda",
+        "effective_ppi": [
+          511.74142480211077,
+          511.64095371669003
+        ],
+        "minimum_effective_ppi": 511.64095371669003,
+        "enlargement_headroom_at_300": 1.7054698457223,
+        "required_native_px_at_minimum": [
+          758,
+          713
+        ],
+        "required_native_px_at_target": [
+          1516,
+          1426
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P7W1-shared01-daniel-lower-abdomen-finished-PythonLOCAL06.png",
+        "sha256": "f75e1a5409fb458cba38368b38c4807e8abe0e44a2cfd08401301e3c6afcf649",
+        "native_px": [
+          1293,
+          1216
+        ],
+        "alpha_bounds": [
+          72,
+          39,
+          1184,
+          1190
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P7W1-shared01-daniel-lower-abdomen-finished-PythonLOCAL06.png",
+          "operation": "observed",
+          "evidence": "Actual LOCAL Python tiny final seam-remnant cleanup, native alpha/outside mask exact, no resampling/model/detail; 00_draft/archive/P7W1-lower-abdomen-finish-Python-2026-12-05/Python-finish-recipe06.json",
+          "parent_sha256": "027cf76464415aad3bb36a94f5c3ca0a1c480f3f31a7f4abe15469a3fd7482bc",
+          "output_px": [
+            1293,
+            1216
+          ],
+          "returned_px": [
+            1293,
+            1216
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-shared01-daniel-layer",
+        "object": "P7W1-shared01-daniel-layer",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          123,
+          131,
+          685,
+          660
+        ],
+        "visible_alpha_sha256": "cb5175c95bfc4372e97b8c053a2e3125b21f585d1632d44f17a76c89a115a599",
+        "effective_ppi": [
+          511.74142480211077,
+          511.64095371669003
+        ],
+        "minimum_effective_ppi": 511.64095371669003,
+        "enlargement_headroom_at_300": 1.7054698457223,
+        "required_native_px_at_minimum": [
+          758,
+          713
+        ],
+        "required_native_px_at_target": [
+          1516,
+          1426
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01.png",
+        "sha256": "81cc6b7216cd1089aaa175ed5b9fb8f9858618c7effe23595ee06da3b5002034",
+        "native_px": [
+          1151,
+          1367
+        ],
+        "alpha_bounds": [
+          114,
+          55,
+          1151,
+          1344
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01.png",
+          "operation": "observed",
+          "evidence": "Actual builtin derived extraction native PNG unchanged, one edit-target input; 00_draft/archive/P7W1-shared-scene-decomposition-2026-12-05/petra-creation01.json. Returned canvas truthfully recorded, whole uniform XML registration only.",
+          "output_px": [
+            1151,
+            1367
+          ],
+          "returned_px": [
+            1151,
+            1367
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-shared01-petra-layer",
+        "object": "P7W1-shared01-petra-layer",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          314,
+          124,
+          831,
+          766
+        ],
+        "visible_alpha_sha256": "3687b6cee0e73c64c2991342ff431a1667da18c8659c8da218b84b43b268951e",
+        "effective_ppi": [
+          601.567944250871,
+          602.2026431718061
+        ],
+        "minimum_effective_ppi": 601.567944250871,
+        "enlargement_headroom_at_300": 2.005226480836237,
+        "required_native_px_at_minimum": [
+          574,
+          681
+        ],
+        "required_native_px_at_target": [
+          1148,
+          1362
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P7W1-shared01-nurse-registered-extraction01.png",
+        "sha256": "47a0a681c57f4860a4bec11ed7f6d4377de912eb9150cfa36fe4c512c981d5f7",
+        "native_px": [
+          1409,
+          1116
+        ],
+        "alpha_bounds": [
+          0,
+          50,
+          1377,
+          1103
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P7W1-shared01-nurse-registered-extraction01.png",
+          "operation": "observed",
+          "evidence": "Actual builtin derived extraction native PNG unchanged, one edit-target input; 00_draft/archive/P7W1-shared-scene-decomposition-2026-12-05/nurse-creation01.json. Returned canvas truthfully recorded, whole uniform XML registration only.",
+          "output_px": [
+            1409,
+            1116
+          ],
+          "returned_px": [
+            1409,
+            1116
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-shared01-nurse-layer",
+        "object": "P7W1-shared01-nurse-layer",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          291,
+          342,
+          689,
+          751
+        ],
+        "visible_alpha_sha256": "66e7dab9729246f40e9e14f6fd62d2e21a3ea39b4e1d3e2ec811e4ac7c60efc2",
+        "effective_ppi": [
+          777.0220588235294,
+          776.7981438515081
+        ],
+        "minimum_effective_ppi": 776.7981438515081,
+        "enlargement_headroom_at_300": 2.589327146171694,
+        "required_native_px_at_minimum": [
+          544,
+          431
+        ],
+        "required_native_px_at_target": [
+          1088,
+          862
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W1-new-cot-frame",
+        "object": "P7W1-new-cot-frame",
+        "window": "P7W1",
+        "visible_bounds_px": [
+          67,
+          76,
+          855,
+          819
+        ],
+        "visible_alpha_sha256": "f5b161c236b22b4af7db3adb567bdd43b5bf1a45e97f97f8397cb098f7217199",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1616,
+          745
+        ],
+        "required_native_px_at_target": [
+          3232,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png",
+        "sha256": "0f4ad5e5f21d792836eefb04bd0fd7602a39111b02c535a7d61680d3ac527566",
+        "native_px": [
+          1294,
+          1216
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1294,
+          1216
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png",
+          "operation": "observed",
+          "evidence": "Actual built-in derived source-isolation native, one author-approved edit-target image; unchanged returned bytes. 00_draft/archive/P7-nape-layered-care-2026-12-05/background-creation01.json",
+          "output_px": [
+            1294,
+            1216
+          ],
+          "returned_px": [
+            1294,
+            1216
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W2-nape-background-layer01",
+        "object": "P7W2-nape-background-layer01",
+        "window": "P7W2",
+        "visible_bounds_px": [
+          908,
+          91,
+          1666,
+          804
+        ],
+        "visible_alpha_sha256": "8d1b00dd6af0cd3caaaad1f7df3c01ae6aa64ba6b0ec638a9621f3479855cb0e",
+        "effective_ppi": [
+          511.4624505928853,
+          511.64095371669003
+        ],
+        "minimum_effective_ppi": 511.4624505928853,
+        "enlargement_headroom_at_300": 1.7048748353096177,
+        "required_native_px_at_minimum": [
+          760,
+          713
+        ],
+        "required_native_px_at_target": [
+          1519,
+          1426
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png",
+        "sha256": "42cf23a31e4af9fee0ebd0066715c1175b4f7dbe7ee8fc830d0518a4b34908f6",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          81,
+          0,
+          989,
+          1505
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png",
+          "operation": "observed",
+          "evidence": "Actual built-in independent clothed character native, FOUR own-original/empty direct files, no patient input/output, bytes unedited. 00_draft/archive/P7-nape-layered-care-2026-12-05/petra-independent-creation01.json",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W2-nape-petra-layer01",
+        "object": "P7W2-nape-petra-layer01",
+        "window": "P7W2",
+        "visible_bounds_px": [
+          1159,
+          109,
+          1379,
+          384
+        ],
+        "visible_alpha_sha256": "6858a7331fc89f7dc7944d59cfef4ee733c8085d5630d3ed37c867d1648b7d1d",
+        "effective_ppi": [
+          853.3333333333334,
+          853.3333333333334
+        ],
+        "minimum_effective_ppi": 853.3333333333334,
+        "enlargement_headroom_at_300": 2.8444444444444446,
+        "required_native_px_at_minimum": [
+          360,
+          540
+        ],
+        "required_native_px_at_target": [
+          720,
+          1080
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png",
+        "sha256": "73d5f811870385021f29a2db5c09072cbb928af8b53ea70e61bb139e0aa2ea8e",
+        "native_px": [
+          1294,
+          1216
+        ],
+        "alpha_bounds": [
+          49,
+          19,
+          1262,
+          1184
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png",
+          "operation": "observed",
+          "evidence": "Actual built-in derived source-isolation native, one author-approved edit-target image; unchanged returned bytes. 00_draft/archive/P7-nape-layered-care-2026-12-05/daniel-creation01.json",
+          "output_px": [
+            1294,
+            1216
+          ],
+          "returned_px": [
+            1294,
+            1216
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W2-nape-daniel-layer01",
+        "object": "P7W2-nape-daniel-layer01",
+        "window": "P7W2",
+        "visible_bounds_px": [
+          1006,
+          195,
+          1574,
+          733
+        ],
+        "visible_alpha_sha256": "ac9df37a031baa6d838d31b5a35b1778f02bc8be4d591c0d229c8d1224ac97d6",
+        "effective_ppi": [
+          639.5387149917627,
+          640.0
+        ],
+        "minimum_effective_ppi": 639.5387149917627,
+        "enlargement_headroom_at_300": 2.131795716639209,
+        "required_native_px_at_minimum": [
+          607,
+          570
+        ],
+        "required_native_px_at_target": [
+          1214,
+          1140
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png",
+        "sha256": "93739a3c086fdcd60374d1df694e14363c69595b07b809e5502d37a449cc2bf1",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          10,
+          31,
+          1015,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png",
+          "operation": "observed",
+          "evidence": "Actual built-in independent clothed character native, FOUR own-original/empty direct files, no patient input/output, bytes unedited. 00_draft/archive/P7-nape-layered-care-2026-12-05/nurse-independent-creation01.json",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W2-nape-nurse-layer01",
+        "object": "P7W2-nape-nurse-layer01",
+        "window": "P7W2",
+        "visible_bounds_px": [
+          1371,
+          91,
+          1666,
+          582
+        ],
+        "visible_alpha_sha256": "9a8f220d0087d82bc0363705e68979d254d7d519110971239809d316180903b2",
+        "effective_ppi": [
+          484.54258675078864,
+          484.54258675078864
+        ],
+        "minimum_effective_ppi": 484.54258675078864,
+        "enlargement_headroom_at_300": 1.615141955835962,
+        "required_native_px_at_minimum": [
+          634,
+          951
+        ],
+        "required_native_px_at_target": [
+          1268,
+          1902
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P7W2-nape-frame",
+        "object": "P7W2-nape-frame",
+        "window": "P7W2",
+        "visible_bounds_px": [
+          893,
+          76,
+          1681,
+          819
+        ],
+        "visible_alpha_sha256": "e5e55f3be7af12ff357fcb528f53c4dc119cf3aa0e7529dcd193b1fca6d5430b",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1616,
+          745
+        ],
+        "required_native_px_at_target": [
+          3232,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+        "native_px": [
+          3496,
+          4960
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          3496,
+          4960
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            3496,
+            4960
+          ],
+          "returned_px": [
+            3496,
+            4960
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "page7-paper-tone",
+        "object": "page7-paper-tone",
+        "window": null,
+        "visible_bounds_px": [
+          0,
+          0,
+          1748,
+          2480
+        ],
+        "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1748,
+          2480
+        ],
+        "required_native_px_at_target": [
+          3496,
+          4960
+        ]
+      }
+    ],
+    "failures": [],
+    "metadata_failures": [],
+    "unverified": [
+      "P7W2-nape-nurse-layer01",
+      "P7W2-nape-daniel-layer01",
+      "P7W2-nape-petra-layer01",
+      "P7W2-nape-background-layer01",
+      "P7W1-shared01-nurse-layer",
+      "P7W1-shared01-petra-layer",
+      "P7W1-shared01-daniel-layer",
+      "P7W1-shared01-background-layer"
+    ],
+    "reserve_shortfalls": [
+      "P7W2-nape-nurse-layer01",
+      "P7W2-nape-background-layer01",
+      "P7W1-shared01-daniel-layer",
+      "P7W1-shared01-background-layer"
+    ],
+    "has_artwork": true,
+    "sampling_minimum_pass": true,
+    "print_quality_pass": true,
+    "source_sampling_verified": false,
+    "reserve_pass": false
+  },
+  "frame_failures": [],
+  "production_print_approved": false,
+  "proof": "exports/P7W2-nurse-scale-2026-12-05/P7W2-active.png",
+  "native_source_raster_operations": 0,
+  "local_render_operations": 1,
+  "reader_checks": [
+    {
+      "url": "/iphone/page/7/window/2",
+      "status": 200
+    },
+    {
+      "url": "/mac/page/7/window/2",
+      "status": 200
+    },
+    {
+      "url": "/page/7/window/2/render-source",
+      "status": 200
+    }
+  ],
+  "reader_preview_layers_composition_exact": true,
+  "reader_no_model_calls": true,
+  "reader_method": "In-process TestClient only, no real Tailscale network claim",
+  "make_render_pass": true,
+  "make_min300_print_check_pass": true,
+  "make_frame_check_pass": true
+}

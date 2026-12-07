@@ -1,0 +1,39 @@
+{
+  "type": "visual-QA-approved-source-decomposition-and-reassembly",
+  "approved_source": "04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png",
+  "derived_layers_are_redraws_not_pixelidentical_cutouts": true,
+  "native_registration": "All THREE returned native canvases1536x1024; same full-canvas uniform transform/no stretch/crop/native edit.",
+  "pose": "Low reclining camera, near thighs and two raised knees/connected calves/feet preserved; ownRIGHT IMAGE RIGHT scuffed and LEFT clean.",
+  "bed": "Independent RGBA mattress/sheet plus distant rail and brackets; hidden sheet filled, both heels visually rest on it.",
+  "background": "Independent empty opaque canvas wall; no legs/bed ghosts.",
+  "alpha": "Legs and bed preserve returned0-254 alpha; backgroundRGB. No local alpha cleanup or paper neutralization.",
+  "observed_difference": "New source-edit outputs redraw contour/hatching/sheet detail; no exact original-pixel claim. New reassembled result visually coherent.",
+  "registration_landmarks_approx_native": {
+    "knee_apices": [
+      [
+        260,
+        235
+      ],
+      [
+        1270,
+        235
+      ]
+    ],
+    "bed_rail_y": 665,
+    "heel_contacts": [
+      [
+        500,
+        890
+      ],
+      [
+        1040,
+        890
+      ]
+    ]
+  },
+  "landmark_uncertainty_px": 35,
+  "offscreen3D_floor_and_pelvis_uncalibrated": true,
+  "author_approved_exact_original_source": true,
+  "author_approved_unseen_derived_layers": false,
+  "production_print_approved": false
+}

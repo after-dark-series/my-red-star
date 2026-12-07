@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-06",
+  "operation": "LOCAL-native-XML-assembly",
+  "output": "03_composition/foglar/018_019/P20W1-complete-barn-wall-protected-foreground-LOCAL04b.png",
+  "output_sha256": "fa0cda5e4f76149a84614873efa08af56847d7fd93f2e87a4e72ce37e1bdd880",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "actual_raster_views": 2,
+  "unique_raster_sources": 2,
+  "TTF_operations": 0,
+  "native_views_XML": [
+    "<layer key=\"P18W2-fresh-side-mug-white09\" id=\"P18W2-fresh-side-mug-white09\" window=\"P20W1\" image=\"03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png\" x=\"106\" y=\"91\" scale=\"1\" anchor=\"top_left\" kind=\"panel\" compositionRole=\"foglar\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel polévá Adéle záda — schválený boční záběr\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"106\" y0=\"91\" x1=\"1642\" y1=\"1115\" />\n    </layer>\n    ",
+    "<layer key=\"P20W1-complete-upper-wall-patch03b\" id=\"P20W1-complete-upper-wall-patch03b\" window=\"P20W1\" image=\"03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png\" x=\"106\" y=\"91\" scale=\"1\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Doplněná horní prkenná stěna stodoly — postavy chráněné\"><nativeSize width=\"1536\" height=\"1024\" /><clip x0=\"106\" y0=\"91\" x1=\"1642\" y1=\"1115\" />\n    </layer>"
+  ],
+  "source_inventory": [
+    {
+      "path": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+      "sha256": "366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062"
+    },
+    {
+      "path": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+      "sha256": "ed50b26b6931aecfa87976659e3353298ac7135c28c0ad7ac06a44c3f4ffbc69"
+    }
+  ],
+  "pixel_verification": {
+    "mask": "00_draft/archive/P20W1-complete-barn-wall-2026-12-06/missing-upper-background-mask-final.png",
+    "mask_sha256": "cae8547700e240cacf00a5209b10c4350b702f2fa9c6d790744a652dbf61e004",
+    "method": "4connected original pure-white background flood from TOP/LEFT/RIGHT borders inside native y0..369. Original ink/AA (every value<255), enclosed head/face whites and all y>=370 protected. No resampling/feather.",
+    "mask_pixels": 446348,
+    "changed_pixels": 64974,
+    "changed_bbox": [
+      12,
+      0,
+      1536,
+      370
+    ],
+    "every_changed_parent_pixel_was_white255": true,
+    "all_original_ink_AA_global_exact": true,
+    "all_y370_and_below_exact": true,
+    "head_face_core_ROIs_exact": {
+      "Adela-hair": [
+        385,
+        280,
+        485,
+        330
+      ],
+      "Daniel-hair": [
+        1000,
+        100,
+        1180,
+        195
+      ],
+      "Daniel-face": [
+        1035,
+        260,
+        1090,
+        300
+      ],
+      "Daniel-neck": [
+        1160,
+        300,
+        1180,
+        340
+      ]
+    },
+    "native_size": [
+      1536,
+      1024
+    ],
+    "patch": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+    "patch_sha256": "ed50b26b6931aecfa87976659e3353298ac7135c28c0ad7ac06a44c3f4ffbc69",
+    "final": "03_composition/foglar/018_019/P20W1-complete-barn-wall-protected-foreground-LOCAL04b.png",
+    "final_sha256": "fa0cda5e4f76149a84614873efa08af56847d7fd93f2e87a4e72ce37e1bdd880"
+  },
+  "frame_paper_excluded": true,
+  "status": "active-complete-upper-wall-native-two-view-assembly",
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

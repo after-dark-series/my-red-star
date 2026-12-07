@@ -1,0 +1,25 @@
+{
+  "operation": "LOCAL four-raster shared-XML-renderer aperture assembly",
+  "actual_model_calls": 0,
+  "output": "03_composition/foglar/006_007/P7W1-lower-abdomen-cleaned-Python-LOCAL-composition05.png",
+  "sha256": "576da4602732b07cf71eee7d6081769f75a84ff363341b4aea87499883b759a0",
+  "native_size": [
+    758,
+    713
+  ],
+  "source_grid_ppi": 300,
+  "aperture": [
+    82,
+    91,
+    840,
+    804
+  ],
+  "ordered_views": [
+    "<layer key=\"P7W1-shared01-background-layer\" id=\"P7W1-shared01-background-layer\" window=\"P7W1\" image=\"04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png\" x=\"81.92557565789474\" y=\"91.0\" scale=\"0.5863486842105263\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Kulisa a lehátko\">\n      <nativeSize width=\"1293\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W1-shared01-daniel-layer\" id=\"P7W1-shared01-daniel-layer\" window=\"P7W1\" image=\"04_objects/daniel/foglar/P7W1-shared01-daniel-lower-abdomen-cleaned-PythonLOCAL05.png\" x=\"81.92557565789474\" y=\"91.0\" scale=\"0.5863486842105263\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel15 — samostatná postava\">\n      <nativeSize width=\"1293\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W1-shared01-petra-layer\" id=\"P7W1-shared01-petra-layer\" window=\"P7W1\" image=\"04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01.png\" x=\"256.65748355263156\" y=\"96.27713815789474\" scale=\"0.4983963815789474\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra03 — dezinfekce\">\n      <nativeSize width=\"1151\" height=\"1367\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W1-shared01-nurse-layer\" id=\"P7W1-shared01-nurse-layer\" window=\"P7W1\" image=\"04_objects/nurse/foglar/P7W1-shared01-nurse-registered-extraction01.png\" x=\"167.05695476973685\" y=\"322.99765213815795\" scale=\"0.38640378289473687\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice14 — pinzeta a miska\">\n      <nativeSize width=\"1409\" height=\"1116\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    "
+  ],
+  "frame_paper_excluded": true,
+  "new_optical_detail": false
+}

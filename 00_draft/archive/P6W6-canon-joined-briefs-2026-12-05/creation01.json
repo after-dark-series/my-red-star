@@ -1,0 +1,109 @@
+{
+  "author_request": "Tohle vrat a vygeneruj ho znovu ve slipech a v jedne vrstve vsichni primo z kanonu, aby meli spravnou velikost a perspektivu",
+  "mode": "builtin-imagegen",
+  "intent": "fresh shared seated-Daniel/standing-nurse/Petra scene directly from current canons, not prior scene edit",
+  "prompt": "prompts/P6W6-Daniel15-Nurse14-Petra03-seated-white-briefs-joined-whole01.md",
+  "prompt_sha256": "c418d0a71f6dd9f90e11389217d80bd2f18fb30a48640f52d8aa6ed53a76afa2",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT whole Daniel15 face/body"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole selected nurse14 appearance face/body/uniform"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole approved Petra03 face/body/clothes"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+      "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+      "role": "DIRECT same three own native head crops, literal LOCAL board, no resampling"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7-empty-tent-and-actual-pen-native-board01.png",
+      "sha256": "870ab20daede0241e756f5bc81b62236bcdd134ba431fdf44cc41a53d4dba903",
+      "role": "NONCHARACTER empty tent/cot + actual pen native board, no people"
+    }
+  ],
+  "reference_board_recipe": "00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json",
+  "direct_image_files": 5,
+  "literal_native_components": 8,
+  "actual_call_status": "succeeded-one-builtin-five-direct-images",
+  "prior_people_scene_inputs": 0,
+  "global_canon_changed": false,
+  "native_editing": false,
+  "actual_calls": 1,
+  "actual_input_uses": 5,
+  "output": {
+    "external_source": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-cfb702dc-859c-4d4c-bccb-88393e8f27a9.png",
+    "project_copy": "03_composition/foglar/006_007/P6W6-Daniel15-Nurse14-Petra03-seated-white-briefs-joined-whole-native-01.png",
+    "sha256": "451e4e9a2f59455468ca55aad502094d910b9f8a808ace69b12609548ab4cdde",
+    "native_size": [
+      1293,
+      1216
+    ],
+    "mode": "RGB",
+    "native_bytes_unchanged": true
+  },
+  "qa": {
+    "judgment": "reviewable coherent common-scale scene; no obvious limb-scale discontinuity or huge foreground person",
+    "wardrobe": "white briefs fully worn, no lap towel",
+    "pose": "Daniel seated with both bare soles on same floor, nurse and Petra standing",
+    "identity": "own square glasses/hair, nurse14 profile/bun, Petra03 wavy low ponytail and continuous dark skirt recognizable",
+    "approximate_crown_chin": {
+      "nurse": {
+        "crown": [
+          439,
+          156
+        ],
+        "chin": [
+          453,
+          325
+        ],
+        "axis_length_px": 170,
+        "uncertainty_px": 15,
+        "pose": "forward-leaning profile"
+      },
+      "daniel": {
+        "crown": [
+          711,
+          263
+        ],
+        "chin": [
+          677,
+          456
+        ],
+        "axis_length_px": 196,
+        "uncertainty_px": 18,
+        "pose": "seated tilted three-quarter with thick hair"
+      },
+      "petra": {
+        "crown": [
+          978,
+          148
+        ],
+        "chin": [
+          985,
+          318
+        ],
+        "axis_length_px": 170,
+        "uncertainty_px": 15,
+        "pose": "standing downward three-quarter"
+      }
+    },
+    "head_scale": "seated Daniel hair-inclusive axis about15percent larger than nearby women; includes hair/tilt uncertainty; anatomical skulls visually comparable. No standing head-count cutoff imposed on seated pose.",
+    "contacts": "both male feet and women shoes share floor near nativeY1150; nurse hand meets his right shoulder, both assisting hands connected; cot perspective coherent",
+    "unassessed": "precise hidden pelvis/contact anatomy; no calibrated stature claims",
+    "author_pixel_approved": false,
+    "production_print_approved": false
+  },
+  "submitted_prompt": "Use case: illustration-story. Create ONE NEW COHERENT wordless comic panel, aspect 758:713. A single shared drawing of exactly THREE eighteen-year-old ADULTS and one normal cot in a 1964 canvas infirmary tent. All people, cot and ground are drawn together in ONE opaque image, with unified human scale and a single perspective. This is a FRESH drawing directly from the canonical avatars, not an edit of any previous scene.\n\nPRIMARY PRIORITY — SCALE / PERSPECTIVE: Moderate natural medium-wide camera from slightly above mattress height, long side of cot seen at a mild oblique angle. All three are nearby, within a shallow common depth zone; no huge foreground helper or tiny patient. Nurse and Petra have comparable standing body sizes; seated Daniel has a comparable anatomical skull/shoulder scale. Adult thigh/shin lengths and pelvis placement must follow the direct whole-body references under the seated joint flexion. Cot mattress roughly knee-high; Daniel's feet and both standing women's shoes share one coherent floor plane. Show connected adult limbs, complete hands and feet; arrange the camera to fit them rather than shorten legs. Keep the whole group inside the frame with breathing room. Reserve a quiet empty ceiling/wall area in the upper-right about the top23percent for later editable lettering; no heads there.\n\nDANIEL15, CENTER: Sits upright on the near long edge of the cot, not lying down. Bare chest, bare feet, BOTH knees naturally bent, BOTH soles supported on the floor. He wears fully worn OPAQUE WHITE BRIEFS with a visible waist band and leg openings, front covered; NO towel in his lap. His own right hand rests naturally on his right thigh; left hand supports him on the mattress beside his hip. He turns his face slightly left/up to listen to the nurse. Own soft clean-shaven face, short tousled dark hair, SMALL upturned nose, thick intact BLACK SQUARE GLASSES, tiny two philtrum relief ticks, moderate adult thigh fullness, lean calves, natural neck and torso. Dry nonbloody scuffs only on his ANATOMICAL RIGHT shoulder/outer arm/lateral flank/outer thigh and shin (IMAGE LEFT in this front three-quarter pose). Left side clean. Calm slightly apprehensive closed mouth.\n\nNURSE14, LEFT: Stands close beside Daniel's injured right shoulder, fully grounded, a modest forward lean from hips. Gloved hand lightly near his right shoulder, other gloved hand open in a small explanatory gesture. She looks at Daniel as she explains the next step; no surgery, needles or procedure at the briefs. Her own slightly aquiline profile nose, smooth dark hair in LOW bun, white below-knee shirt-dress with two pockets/medical cross/belt, rolled sleeves, white canvas shoes and higher socks. Same ordinary adult scale as seated Daniel; no giant or miniature figure.\n\nPETRA03, RIGHT: Stands close to the cot at the same depth as the nurse, not in extreme foreground. Attentive three-quarter view looking down-left at a small metal bowl and ONE pair of tweezers she is preparing at her own waist, two natural connected hands. Her light wavy hair/low ponytail and side lock, own face from image3, white two-pocket shirt/rolled sleeves, dark triangular Pioneer neckerchief and belt, continuous dark A-line skirt ending above the knees, white canvas lace-up shoes. Slim adult proportions, natural full-length legs. No huge cropped torso blocking Daniel, no extra people.\n\nINPUT ROLES: Image1 is DIRECT WHOLE CURRENT Daniel15 face AND body authority, including his square glasses and ordinary adult proportions. Image2 is DIRECT WHOLE SELECTED nurse14 face/body/uniform appearance. Image3 is DIRECT WHOLE APPROVED Petra03 face/body/hair/skirt. Image4 shows lossless native close-ups of those SAME THREE OWN heads in order Daniel/nurse/Petra, identity details only, not a posed scene. Image5 is NONCHARACTER ONLY: established empty canvas tent/wooden cot family at left, actual author-selected sparse hand-ink pen strip at right. Use cot/pillow/sheet, canvas/wood supports and a small bedside table with supplies, adapted to the coherent new camera; no duplicated mattress/cot. Existing towels may remain on a distant shelf, but none on Daniel.\n\nSTYLE: One organically drawn shared black hand-ink scene on light ivory paper, varied contours, quiet white skin and fabric planes, selective black clothing/hair shadows and sparse short directional hatching following the pen reference. NO collage/cutout look, no gray airbrush muscles. No text, balloon, comic frame, caption, watermark, blood or modern medical electronics. The actual editable nurse line will be overlaid later. Do not copy any avatar standing pose into the scene; generate the described seated and standing interactions together.",
+  "submitted_prompt_sha256": "40757b801f68070f91276416d3c3bbeb03f97e6e2ffb3ada087a44385891fcab",
+  "saved_prompt_file_sha256": "c418d0a71f6dd9f90e11389217d80bd2f18fb30a48640f52d8aa6ed53a76afa2"
+}

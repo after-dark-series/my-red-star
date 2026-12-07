@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-05",
+  "status": "generated-unplaced-C09-neutral-wrist-proposal-awaiting-review",
+  "author_instruction": "Oprav",
+  "author_feedback": "00_draft/archive/Adela-chmel-C-relaxed-wrist-2026-12-05/author-feedback-C06.json",
+  "variant": "C",
+  "number": 9,
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 3,
+  "actual_inputs": [
+    {
+      "path": "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "sha256": "a0a43ed5cf43e54f87b0adbfbfd72f7108387160cfc0956bc857183c229798a5",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE approved ADDITIONAL hop-field canon12: own identity/head/hair/body/proportions/hat/wardrobe; new C resting-hand pose from text."
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "ACTUAL NONCHARACTER black-pen technique only."
+    },
+    {
+      "path": "04_objects/kosile/foglar/P5W4-kosile-only-01.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/kosile/foglar/P5W4-kosile-only-01.png",
+      "sha256": "3d8c61332baaf79ba0409f9d971410df29fb8917b2a0e9739fef321d08ea6e6c",
+      "native_size": [
+        1206,
+        1305
+      ],
+      "mode": "RGBA",
+      "role": "EMPTY white cotton SHIRT garment-only fabric/construction, refolded as soft support; no human identity input."
+    }
+  ],
+  "actual_prompt": "prompts/Adela-chmel-canon12-angle-C-neutral-wrist-edge-resting-hand09.md",
+  "prompt_sha256": "168078502b0dd21bcb8c100eb3529004fa566ced39c493514ac36299454401c6",
+  "native_output": "04_objects/adela/foglar/Adela-chmel-canon12-angle-C-neutral-wrist-resting-hand-native09.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a24671-bda3-7893-9057-8eeb58905716/exec-3e5cdc28-928f-4080-a77b-b326138bd7df.png",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "native_sha256": "1997941929acfa16a15fea815745a26d973c434714ab0c48ab807748520d4e0e",
+  "native_byteexact_copy": true,
+  "previous_generated_scene_candidate_inputs": false,
+  "native_retouch_resize_alpha_repair": false,
+  "page_XML_writes": 0,
+  "visual_review": {
+    "wrist_hand": "Camera-near wrist continues forearm axis with no abrupt upturned palm kink. Hand rests obliquely/edge-down, dorsum partly visible; fingers loosely curled down rather than spread/upturned in an offering gesture.",
+    "arm_chain": "Visible near shoulder-upper arm-elbow-forearm-wrist-hand continuous; far arm bends to loose belly hand. Two own arms/hands. Perspective foreshortening affects projected segment lengths; hidden geometry not calibrated.",
+    "rest_camera": "Rear elevated oblique C concept retained, both arms away from head. Hat/low ponytail/stalk, relaxed supported supine torso, two bent knees, two feet and folded white shirt/dark cloth support remain in new coherent drawing.",
+    "identity": "DIRECT whole approved hop-field12 used; face covered and exact facial likeness unassessed. New head/pose/body contours vary because this is fresh generation, not a local pixel-preserving wrist edit.",
+    "proportions": "Qualitative visible limb/support inspection only; no universal standing head-count or physiological guarantee.",
+    "native": "Native canvas/RGBA/alpha retained exactly; no raster resampling/retouch/alpha repair/headpaste or part stretch.",
+    "author_approved_exact_new_pixels": false,
+    "active_in_pages": false,
+    "new_global_canon_promoted": false,
+    "production_print_approved": false
+  },
+  "usage_recorded": true,
+  "actual_pose_chain_totals": {
+    "MODEL_calls": 9,
+    "direct_input_uses": 25
+  }
+}

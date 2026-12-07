@@ -1,0 +1,25 @@
+{
+  "skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "skill_sha256": "4d91afc5136eda7ce7cd9433833b29d8075e8d925eecd4e692730956081efdc3",
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "operation": "erase",
+  "arguments": [
+    "--source",
+    "03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png",
+    "--mask",
+    "05_masks/daniel/foglar/P7W3-upper-waist-target-native02.png",
+    "--protect",
+    "05_masks/daniel/foglar/P7W3-upper-waist-protected-native02.png",
+    "--output",
+    "03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png",
+    "--effective-mask",
+    "05_masks/daniel/foglar/P7W3-upper-waist-effective-native02.png",
+    "--record",
+    "00_draft/archive/P7W3-upper-waist-cleaning-2026-12-05/Python-cleaning-recipe02.json",
+    "--fill",
+    "#fdfaf6"
+  ],
+  "manual_QA": "Inspected native source, enlarged source/coordinate detail, target/protection overlay, enlarged result and whole framed XML proof. Upper waistband strokes removed; retained contour/end continuations and thigh hems visibly continuous. Original source color retained outside effective mask; no global normalization. Existing proposal remains OFF both modes.",
+  "new_MODEL_calls": 0
+}

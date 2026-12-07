@@ -1,0 +1,51 @@
+{
+  "type": "manual source + placed visual review",
+  "source": "04_objects/nurse/foglar/P7W2-nurse14-full-body-forward-lean-natural-skirt-native04.png",
+  "identity": "Own14 low dark bun, compact aquiline profile, smooth exactly18 face, collared medical uniform/two flap pockets/cross/belt. Direct whole14 BODY and same-head inputs. New exact scene face not a new global master.",
+  "native_pose": "One complete normal adult standing with hips over grounded feet and torso bent forward from hips, coherent shoulders/elbows/gloves; natural below-knee A-line dress with real hem and two complete lower legs/shoes.",
+  "approximate_native_landmarks": {
+    "crown": [
+      350,
+      35
+    ],
+    "chin": [
+      330,
+      305
+    ],
+    "waist": [
+      600,
+      535
+    ],
+    "hip": [
+      680,
+      650
+    ],
+    "earliest_hem_corner": [
+      420,
+      995
+    ],
+    "knees": [
+      550,
+      1130
+    ],
+    "ankles": [
+      545,
+      1410
+    ],
+    "soles": [
+      545,
+      1500
+    ]
+  },
+  "uncertainty_px": 20,
+  "proportion_assessment": "Forward lean and downward camera foreshorten overall bounding height. Visible head/shoulder/torso/hip flow inspected, natural thigh/shin chains retained in full source, no part stretch; not evaluated by a standing bbox/head threshold.",
+  "placed": "Readable face/torso/waist, natural skirt continues beyond lower frame; no hem/knees/lower legs in window, original full figure retained. Petra absent.",
+  "earliest_hem_corner_projected_approx": [
+    1462.105158797201,
+    817.5978729367408
+  ],
+  "window_bottom_y": 804,
+  "hidden_3D_floor_contacts_unassessed": true,
+  "new_pixel_author_approval": false,
+  "candidate_has_no_unresolved_visible_proportion_error_in_placed_window": true
+}

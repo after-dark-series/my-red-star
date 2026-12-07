@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "reason": "Existing duplicate same-hash aliases blocked text save validation. Preserve original hash-bound sampling record once; all alias PNGs and their separate actual creation receipts/catalogs remain intact.",
+  "removed_duplicate_alias_records": [
+    {
+      "sha256": "a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d",
+      "retained_record": {
+        "sha256": "a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d",
+        "image": "03_composition/foglar/006_007/P7W4-moved-Spike-Petra-dialogue-LOCAL05.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W4-assembly.json",
+        "width": "758",
+        "height": "713",
+        "samplesX": "1",
+        "samplesY": "1"
+      },
+      "redundant_alias_record": {
+        "sha256": "a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d",
+        "image": "03_composition/foglar/006_007/P7W5-after-calf-insertion-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W5-assembly01.json",
+        "width": "758",
+        "height": "713",
+        "samplesX": "1",
+        "samplesY": "1"
+      },
+      "both_native_files_hash_exact": true,
+      "sampling_metadata_identical": true
+    },
+    {
+      "sha256": "d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf",
+      "retained_record": {
+        "sha256": "d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf",
+        "image": "03_composition/foglar/006_007/P7W5-shirt-handoff-no-towel-LOCAL03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P7W5-remove-towel-2026-12-06/assembly03.json",
+        "width": "758",
+        "height": "713",
+        "samplesX": "1",
+        "samplesY": "1"
+      },
+      "redundant_alias_record": {
+        "sha256": "d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf",
+        "image": "03_composition/foglar/006_007/P7W6-after-calf-insertion-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W6-assembly01.json",
+        "width": "758",
+        "height": "713",
+        "samplesX": "1",
+        "samplesY": "1"
+      },
+      "both_native_files_hash_exact": true,
+      "sampling_metadata_identical": true
+    }
+  ],
+  "new_artwork": 0,
+  "sampling_metadata_changed": false,
+  "all_other_registry_RAW_exact": true,
+  "registry_after_sha256": "76049d0be7f4018ea47e654e5fc4eb014ca061f324745a68011cd997da665467"
+}

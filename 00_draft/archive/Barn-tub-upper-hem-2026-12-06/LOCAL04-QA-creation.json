@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_resampling_or_new_anatomy": true,
+  "white_fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "no_repeat_whitening": true,
+  "operation": "LOCAL-Python-erase-initial-mask-QA",
+  "source": "03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+  "source_sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+  "output": "03_composition/foglar/018_019/Barn-tub-original-foreground-upper-hem-erased-PythonLOCAL04.png",
+  "output_sha256": "db698275e1ca3fb0849d5c330ad4ae5e3666d36e1b7c7bd1b4ae31b3c911c470",
+  "helper_recipe": "00_draft/archive/Barn-tub-upper-hem-2026-12-06/erase-recipe.json",
+  "target": {
+    "path": "00_draft/archive/Barn-tub-upper-hem-2026-12-06/target-mask.png",
+    "sha256": "c37fc6e4ba6a45e0d0b719f6726dec45cd3a0c8f43425da35f1288c7f0dc6fa2",
+    "mode": "L",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "protect": {
+    "path": "00_draft/archive/Barn-tub-upper-hem-2026-12-06/protect-mask.png",
+    "sha256": "32302ac64d10abe22d0e7358ae0b2e9ad842420b02dd79d851d13a89ab2e2e91",
+    "mode": "L",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "effective": {
+    "path": "00_draft/archive/Barn-tub-upper-hem-2026-12-06/effective-mask.png",
+    "sha256": "c37fc6e4ba6a45e0d0b719f6726dec45cd3a0c8f43425da35f1288c7f0dc6fa2",
+    "mode": "L",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "status": "internal-QA-thin-gray-waist-line-remained-not-final",
+  "changed_pixels": 763
+}

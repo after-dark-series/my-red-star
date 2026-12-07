@@ -3,7 +3,7 @@
 Poslední autorovo upřesnění nahrazuje podpírání paže: Daniel si dává poraněnou pravou paži za vlastní záda, levá volně visí. Před břichem nemá žádnou cizí ruku. Zdravotnice má levou na vlastním boku a pouze pravou rukou s látkou otírá vnitřní pravé zvednuté stehno u kolene, mimo pánev. Petra vlevo zády, Daniel uprostřed v plně oblečených neprůhledných bílých slipech s pravým chodidlem na levém okraji lavoru, levým ve vodě; zdravotnice vpravo.
 
 - [Celý návrh12 s původním prostředím a letteringem](../exports/P6W5-nurse-arm-connection-whole-trio-2026-12-01-14/P6W5-Daniel-right-arm-behind-back12-proposal.png)
-- [Původní nativní PNG12: společně kreslená trojice a vlastní lavor](../03_composition/foglar/006_007/P6W5-whole-trio-current-canons-white-briefs-right-arm-behind-back-12.png)
+- Původní nativní PNG12: společně kreslená trojice a vlastní lavor
 - [Skutečný prompt12](P6W5-whole-trio-white-briefs-Daniel-right-arm-behind-back-12.md)
 - [Pět skutečných vstupů12, role a SHA-256](../00_draft/storyplot/P6W5-nurse-arm-connection-whole-trio-2026-12-01-14/request12.json)
 - [Nativní zdroj12 a SHA-256](../00_draft/storyplot/P6W5-nurse-arm-connection-whole-trio-2026-12-01-14/native12.json)

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "type": "fresh-direct-own-canon-independent-clothed-nurse-layer",
+  "author_request": "Samostatná nurse; nemají být vidět kolena, spíš stehna a trup nad Danielem",
+  "prompt": "prompts/P7W2-nurse14-independent-lean-over-patient-torso-upper-thighs03.md",
+  "submitted_prompt": "Use case: illustration-story.\nAsset: ONLY ONE independent established nurse14, exactly18, on genuine transparent RGBA. No other person.\nDraw a MEDIUM-CLOSE three-quarter LEFT view of her leaning well forward over an offscreen low cot and patient to LEFT. Her head, shoulders, torso, hips and UPPER THIGHS are visible. The image is deliberately cropped THROUGH MID-THIGHS at bottom/right: knees, calves, socks and shoes are OUTSIDE the image. No exposed knees. Keep ordinary adult proportions from her own whole original body, not a short-legged miniature.\nCamera is from the cot HEAD-END side, somewhat above her working hands, looking DOWN over her shoulders. She stays beside the cot on its RIGHT, high on her offscreen knees with hips lifted; her upper thighs descend out of frame at lower RIGHT. Her torso leans diagonally LEFT so her chest/shoulders are OVER the unseen patient's flank, instead of sitting upright beside his shoulder. Her own calm face looks DOWN-LEFT toward the work.\nRIGHT gloved hand extends to LOWER LEFT holding forceps with a small white cotton pad; tip isolated far to LEFT of her body, ready to register to the separate patient layer. LEFT gloved hand holds ONE shallow metal bowl immediately below the working forearm. Two coherent shoulder-to-elbow-to-wrist chains and two own gloves. Natural reach and bent elbows, no elongated detached arm.\nSame nurse14 smooth exactly18 face, compact aquiline nose, neat dark LOW BUN, white collared long shirt-dress with two flap chest pockets/small medical cross/rolled sleeves/belt. Keep torso/hips/upper thighs CLOTHED in the same continuous white dress, folds showing the upper-leg direction beneath it. The dress hem itself remains outside this mid-thigh crop. Opaque white skin and uniform interiors.\nInputs:1 WHOLE original nurse14 is her own identity/BODY/uniform authority;2 native HEAD of SAME nurse14 is own face/hair only;3 EMPTY left-shifted cot/tent is NONCHARACTER camera/support context only, no furniture in output;4 actual NONCHARACTER pen-only crop supplies expressive variable black ink contour/selective solid shadows/quiet white interiors/sparse directional hatching.\nComposition: head and forward-leaning shoulders upper middle/LEFT; hips and clothed upper thighs to RIGHT, continuing past the bottom/right crop. Cotton tip far LOWER LEFT, bowl below working forearm. Real transparent gaps around/between silhouette and arms. Output ONLY the cropped nurse, forceps/cotton and bowl. NO patient, bed, pillow, floor, background, shadow ground, text, frame, legs below mid-thigh or reference board.",
+  "prompt_sha256": "0cf689e9d9c54340964e4e89b67cd2a3c280825f945bcf3045310ef880d3abc6",
+  "inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "role": "DIRECT WHOLE original nurse14 identity/BODY/uniform",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "bytes": 1551765
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+      "role": "SAME own native original nurse14 HEAD/HAIR",
+      "sha256": "f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707",
+      "bytes": 180132
+    },
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+      "role": "NONCHARACTER EMPTY cot/tent camera only",
+      "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+      "bytes": 2210600
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "NONCHARACTER actual pen only",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "bytes": 49521
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "previous_people_scene_inputs": 0,
+  "patient_inputs": 0,
+  "intended_crop": "head through clothed upper thighs; knees/calves/shoes out of frame",
+  "candidate_unplaced": true
+}

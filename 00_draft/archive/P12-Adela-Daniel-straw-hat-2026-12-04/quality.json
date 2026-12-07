@@ -1,0 +1,710 @@
+{
+  "page": "page12",
+  "source": "02_pages/page12.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "6a47b41b2bd905b86d618480a5312694b5331724532121082ad3c527cd53e2f7",
+  "layers": [
+    {
+      "path": "03_composition/foglar/010_011/P12W1-Adela11-Daniel15-straw-hat-no-Spike-native-02.png",
+      "sha256": "fbbb236a7722a87c8802b5fbdbe571f58eb150717264b36c2ebb61a63962b945",
+      "native_px": [
+        1869,
+        842
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1869,
+        842
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P12W1-Adela11-Daniel15-straw-hat-no-Spike-native-02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W1-02.json; actual-builtin-returned-native-grid; no-optical-detail-claim",
+        "output_px": [
+          1869,
+          842
+        ],
+        "returned_px": [
+          1869,
+          842
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W1-Adela11-Daniel15-straw-hat-current",
+      "object": "P12W1-Adela11-Daniel15-straw-hat-current",
+      "window": "P12W1",
+      "visible_bounds_px": [
+        82,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "20755a32b2f42980dd5092318601344f1368c735f4c0e784e19273ff69e0eb76",
+      "effective_ppi": [
+        353.9772727272727,
+        353.781512605042
+      ],
+      "minimum_effective_ppi": 353.781512605042,
+      "enlargement_headroom_at_300": 1.1792717086834734,
+      "required_native_px_at_minimum": [
+        1584,
+        714
+      ],
+      "required_native_px_at_target": [
+        3168,
+        1428
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W1-frame",
+      "object": "P12W1-frame",
+      "window": "P12W1",
+      "visible_bounds_px": [
+        67,
+        76,
+        1681,
+        819
+      ],
+      "visible_alpha_sha256": "3fc5a7fb36e64f6491cbe97d3a6395e7718c13a3c38fcdb5a4c3e890ee6b1efb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/P12W2-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+      "sha256": "e8369369297570e0660d996e90dc0026610bbf1910c6db669a4729dbfed726c4",
+      "native_px": [
+        1293,
+        1217
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1217
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P12W2-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W2-01.json; actual-builtin-returned-native-grid; no-optical-detail-claim",
+        "output_px": [
+          1293,
+          1217
+        ],
+        "returned_px": [
+          1293,
+          1217
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W2-Adela11-Daniel15-straw-hat-current",
+      "object": "P12W2-Adela11-Daniel15-straw-hat-current",
+      "window": "P12W2",
+      "visible_bounds_px": [
+        82,
+        871,
+        840,
+        1584
+      ],
+      "visible_alpha_sha256": "dc2750424a5252c76c4070b6d925f2b0fcb5aea9d9838492d217bf1fe78dde03",
+      "effective_ppi": [
+        511.74142480211077,
+        512.061711079944
+      ],
+      "minimum_effective_ppi": 511.74142480211077,
+      "enlargement_headroom_at_300": 1.7058047493403692,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W2-frame",
+      "object": "P12W2-frame",
+      "window": "P12W2",
+      "visible_bounds_px": [
+        67,
+        856,
+        855,
+        1599
+      ],
+      "visible_alpha_sha256": "586f0e626493e9a3f86d402dc7bb22c1057f67fb73c20135400739c50136950d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P12W1-reflow93-time-caption.png",
+      "sha256": "aca33096aed5e2c55ca56c2d277bac2f88ad5fb4c1ed3a0d341217ac48e52b48",
+      "native_px": [
+        392,
+        96
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        392,
+        96
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P12W1-reflow93-time-caption.png",
+        "operation": "observed",
+        "evidence": "LOCAL original geometric caption box at2xpage, no MODELcall or image editing; stage.py",
+        "output_px": [
+          392,
+          96
+        ],
+        "returned_px": [
+          392,
+          96
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W1-time93-box",
+      "object": "P12W1-time93-box",
+      "window": "P12W1",
+      "visible_bounds_px": [
+        98,
+        108,
+        294,
+        156
+      ],
+      "visible_alpha_sha256": "0ac5c77e8ec633986d768faec3fb83bf454e5319288deb2a6ab8f559dcbb6b7d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        196,
+        48
+      ],
+      "required_native_px_at_target": [
+        392,
+        96
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/P12W3-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+      "sha256": "f0d4656c77abc71320df75e0a51d66fd90186d9650d41f27b1c0765178598417",
+      "native_px": [
+        1292,
+        1217
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1292,
+        1217
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P12W3-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W3-01.json; actual-builtin-returned-native-grid; no-optical-detail-claim",
+        "output_px": [
+          1292,
+          1217
+        ],
+        "returned_px": [
+          1292,
+          1217
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W3-Adela11-Daniel15-straw-hat-current",
+      "object": "P12W3-Adela11-Daniel15-straw-hat-current",
+      "window": "P12W3",
+      "visible_bounds_px": [
+        908,
+        871,
+        1666,
+        1584
+      ],
+      "visible_alpha_sha256": "b1f5a9a2b0fe5d7a9ed3a3ebeed28193130d91c71902e37dfe2ab776f2a54e18",
+      "effective_ppi": [
+        511.34564643799473,
+        511.3445378151261
+      ],
+      "minimum_effective_ppi": 511.3445378151261,
+      "enlargement_headroom_at_300": 1.704481792717087,
+      "required_native_px_at_minimum": [
+        758,
+        714
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1428
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W3-hat109-frame",
+      "object": "P12W3-hat109-frame",
+      "window": "P12W3",
+      "visible_bounds_px": [
+        893,
+        856,
+        1681,
+        1599
+      ],
+      "visible_alpha_sha256": "e1f2d4b0b19b0b6232572537da5bb1b62d31ed3ceebdefce64388db595138394",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/P12W4-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+      "sha256": "baf61732883f726cd81d164622da973e6aae7491b1430eb750f55afafc5ad25b",
+      "native_px": [
+        1869,
+        842
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1869,
+        842
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P12W4-Adela11-Daniel15-straw-hat-no-Spike-native-01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/creation-W4-01.json; actual-builtin-returned-native-grid; no-optical-detail-claim",
+        "output_px": [
+          1869,
+          842
+        ],
+        "returned_px": [
+          1869,
+          842
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W4-Adela11-Daniel15-straw-hat-current",
+      "object": "P12W4-Adela11-Daniel15-straw-hat-current",
+      "window": "P12W4",
+      "visible_bounds_px": [
+        82,
+        1651,
+        1666,
+        2364
+      ],
+      "visible_alpha_sha256": "b676e0580ec4e12bc357f057aa9cc8ecdde8186861f87c05e5a0c599d8e7cef9",
+      "effective_ppi": [
+        353.9772727272727,
+        353.781512605042
+      ],
+      "minimum_effective_ppi": 353.781512605042,
+      "enlargement_headroom_at_300": 1.1792717086834734,
+      "required_native_px_at_minimum": [
+        1584,
+        714
+      ],
+      "required_native_px_at_target": [
+        3168,
+        1428
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W4-hat109-frame",
+      "object": "P12W4-hat109-frame",
+      "window": "P12W4",
+      "visible_bounds_px": [
+        67,
+        1636,
+        1681,
+        2379
+      ],
+      "visible_alpha_sha256": "8111df236a5d2b38b8a89812bb65eac390f204b826ce21d98b33112f4f6f3bb2",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P12W4-Adela-straw-hat-invitation-geometric01.png",
+      "sha256": "b58524ff9ff1010561ffe9c389ac19acfe6d0ae131976252500108e802666df1",
+      "native_px": [
+        1400,
+        340
+      ],
+      "alpha_bounds": [
+        51,
+        24,
+        1281,
+        277
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P12W4-Adela-straw-hat-invitation-geometric01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P12-Adela-Daniel-straw-hat-2026-12-04/bubble-geometry.json; deterministic original geometric600-grid; no MODEL",
+        "output_px": [
+          1400,
+          340
+        ],
+        "returned_px": [
+          1400,
+          340
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P12W4-Adela-invitation-shape",
+      "object": "P12W4-Adela-invitation-shape",
+      "window": "P12W4",
+      "visible_bounds_px": [
+        1023,
+        1665,
+        1643,
+        1797
+      ],
+      "visible_alpha_sha256": "64ddbec51399dc39b78113ebf5282f9f76f6aeaf392571f5b4a5967a122138bc",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        700,
+        170
+      ],
+      "required_native_px_at_target": [
+        1400,
+        340
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page12-current-warm-paper",
+      "object": "page12-current-warm-paper",
+      "window": null,
+      "visible_bounds_px": [
+        82,
+        91,
+        1666,
+        2364
+      ],
+      "visible_alpha_sha256": "1364c51cf211e743622a128d8c616ebf6b6fd42e6d9b73acc3fef86596394c49",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P12W4-Adela-invitation-shape",
+    "P12W4-Adela11-Daniel15-straw-hat-current",
+    "P12W3-Adela11-Daniel15-straw-hat-current",
+    "P12W1-time93-box",
+    "P12W2-Adela11-Daniel15-straw-hat-current",
+    "P12W1-Adela11-Daniel15-straw-hat-current"
+  ],
+  "reserve_shortfalls": [
+    "P12W4-Adela11-Daniel15-straw-hat-current",
+    "P12W3-Adela11-Daniel15-straw-hat-current",
+    "P12W2-Adela11-Daniel15-straw-hat-current",
+    "P12W1-Adela11-Daniel15-straw-hat-current"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

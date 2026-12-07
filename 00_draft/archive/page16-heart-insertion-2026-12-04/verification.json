@@ -1,0 +1,92 @@
+{
+  "verified_at": "2026-12-04T18:19:36.831103+01:00",
+  "status": "active-and-verified",
+  "author_request": "Doplnit existující scénu, kde Daniel maluje Adéle srdíčko, na iPhone stránku16.",
+  "author_layout_choice": "Přidat prostřední okno a zachovat oba současné záběry.",
+  "url": "http://lubomirs-macbook-air.tail9b53ab.ts.net:8770/iphone/page/16",
+  "window_order": [
+    {
+      "id": "P16W1",
+      "scene": "Číslování přepravek"
+    },
+    {
+      "id": "P16W2",
+      "scene": "Malování srdíčka — přesné zachované vrstvy A102/D105/BG106"
+    },
+    {
+      "id": "P16W3",
+      "scene": "Původní schválený společný sběr — zvednutá paže117"
+    }
+  ],
+  "layout": {
+    "P16W1": {
+      "left": 274,
+      "top": 160,
+      "width": 1200,
+      "height": 700
+    },
+    "P16W2": {
+      "left": 274,
+      "top": 920,
+      "width": 1200,
+      "height": 700
+    },
+    "P16W3": {
+      "left": 274,
+      "top": 1680,
+      "width": 1200,
+      "height": 700
+    }
+  },
+  "uniform_scene_reflow_scale": 0.8,
+  "original_artwork_sha256_unchanged": {
+    "04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png": "8bc764784c0fb13ef8a412c99f680c0e79e2ec6da2f22a5cc4a06ff69453ab60",
+    "04_objects/backgrounds/foglar/paper-warm.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png": "435e4b2c478ce18de3349c8ea15e47658d9d560fadb3742b4b5bbc1c7237c117",
+    "04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png": "d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84",
+    "03_composition/foglar/010_011/Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01.png": "d901fe3fe7167e031f211f7e4c8f72c4e077b51b454fdb2a35ef4e81d69ff529",
+    "03_composition/foglar/010_011/Adela11-Daniel15-natural-hop-WHITE-swim-bottom-skin-heart-scene02.png": "7c5e9b75fddd20e2f7023dddefa9e8701aa7b4afa781337a42049d1e460302a7",
+    "04_objects/frames/storyboard/rectangle-04.png": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+    "03_composition/foglar/010_011/P15W1-Daniel15-paints-crate-numbers-LEFT-hand-native-02.png": "00b1d24fd69a3fbefcb51d4bbd3601fa885edd796929a503f343564e1ae7be29"
+  },
+  "old_window_layers_retained": true,
+  "old_frozen_snapshots_byte_exact": 4,
+  "existing_frozen_LOCAL_snapshot_reused_in_middle_window": true,
+  "new_model_calls": 0,
+  "other_pages_changed_by_transaction": false,
+  "checks": {
+    "print_check": "PASS — 0 resolution/layout failures, 0 metadata failures; 4 history warnings",
+    "frame_check": "PASS",
+    "render": "06_print/page16.png — 1748x2480",
+    "iphone_live": {
+      "requestedUrl": "http://lubomirs-macbook-air.tail9b53ab.ts.net:8770/iphone/page/16",
+      "browser": "installed Chrome",
+      "phoneViewport": [
+        390,
+        844
+      ],
+      "openedWindows": [
+        2,
+        3
+      ],
+      "httpStatus": 200,
+      "windowLinks": [
+        "/iphone/page/16/window/1",
+        "/iphone/page/16/window/2",
+        "/iphone/page/16/window/3"
+      ],
+      "status": "passed"
+    },
+    "server_reader_tests": "6 passed",
+    "phone_reader_browser_tests": "1 passed, 1 desktop-only test skipped",
+    "render_unit_tests": "178 passed",
+    "marker_python_tests": "22 passed",
+    "complete_regression_suite": "Does not pass: existing references to removed historical inputs (tent/unclassified/generated-image-1795163667633.png, tent_ink3.png and intentionally deleted 00_draft/storyplot inputs). No restoration attempted.",
+    "orchestrator_tests": "160 run, 64 existing missing-reference errors",
+    "script_tests": "80 run, 83 subtest failures and 20 errors due missing historical inputs"
+  },
+  "new_source_artwork_created": false,
+  "new_global_identity_approval": false,
+  "production_print_approved": false,
+  "before_page_xml": "before-page16.xml.gz"
+}

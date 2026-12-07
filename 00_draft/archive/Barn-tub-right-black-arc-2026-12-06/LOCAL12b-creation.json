@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_uses": 0,
+  "no_resampling_or_anatomy_redraw": true,
+  "no_new_ink": true,
+  "no_repeat_whitening": true,
+  "paper_filter_baked": false,
+  "unplaced": true,
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "operation": "LOCAL-Python-erase-right-black-garment-arc",
+  "source": "03_composition/foglar/018_019/Barn-tub-original-foreground-left-black-arc-erased-PythonLOCAL10.png",
+  "source_sha256": "b2915dc197d7aeb8829e0327d1dfff5f7fc7577375e928f70990796ec3972f5f",
+  "output": "03_composition/foglar/018_019/Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b.png",
+  "output_sha256": "07f5f409a457786a28e5ef55cbcfe13dd921ea914be112d06b673460ec66a977",
+  "helper_recipe": "00_draft/archive/Barn-tub-right-black-arc-2026-12-06/erase-recipe-refined.json",
+  "helper_recipe_sha256": "562634843e4af12b979d0aff43bf9a8547c9caf03a5e3abbc9676c1310ef30b1",
+  "pixel_helper_result": {
+    "operation": "erase",
+    "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-left-black-arc-erased-PythonLOCAL10.png",
+    "source_sha256": "b2915dc197d7aeb8829e0327d1dfff5f7fc7577375e928f70990796ec3972f5f",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "source_resampled": false,
+    "new_MODEL_calls": 0,
+    "fill_RGB": [
+      255,
+      255,
+      255
+    ],
+    "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-right-black-arc-2026-12-06/target-mask-refined.png",
+    "mask_input_sha256": "f72c3cc61a6dae96198c864b72702d4ce1eda4c3f038f59256f5fc46af5dd4f0",
+    "threshold": 128,
+    "protections": [
+      {
+        "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-right-black-arc-2026-12-06/protect-contours-mask-refined.png",
+        "sha256": "0982380937536495c40b5a38a9211b066c99a141e5d9fe7f4351aa91cc762433"
+      }
+    ],
+    "min_alpha": 1,
+    "alpha_margin": 0,
+    "outside_effective_mask_exact": true,
+    "alpha_exact": true,
+    "changed_bbox": [
+      1086,
+      465,
+      1197,
+      549
+    ],
+    "changed_pixels": 680,
+    "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b.png",
+    "output_sha256": "07f5f409a457786a28e5ef55cbcfe13dd921ea914be112d06b673460ec66a977",
+    "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-right-black-arc-2026-12-06/effective-mask-refined.png",
+    "effective_mask_sha256": "cde8a14b2bec078fc938a4ad547ffb0172314241344d261fe33d9d76e106c242",
+    "effective_mask_bbox": [
+      1086,
+      464,
+      1197,
+      549
+    ]
+  },
+  "status": "final-cleaned-foreground-parent",
+  "note": "Independent erase from immutable10; no 12-to-12b parent. Refined mask removes 13 extra original pixels of residual branch at lower join, preserving central crease connectivity."
+}

@@ -1,0 +1,30 @@
+{
+  "author_instruction": "P7W5 potrebujeme odstranit rucnk, ten uz v deji neni",
+  "tool": "built-in image_gen",
+  "operation": "source-only precise object removal from existing whole contact group",
+  "prompt": "prompts/P7W5-remove-obsolete-towel-source-edit01.md",
+  "prompt_sha256": "93fd3ef731d7148c0dc47f56a906c1ddea774fcdb30438a23b4342b2655308c7",
+  "direct_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P7W4-approved05-lower-brief-hems-PythonLOCAL12-white-LOCAL01.png",
+      "sha256": "0e4b26c0ec4258d9944b8780c3da33aa2328f8540cc782c7908d14d6db7b39f2",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "SOLE current whole contact-group edit target and identity/pose/style authority"
+    }
+  ],
+  "new_global_avatar_inputs": 0,
+  "raw_canvas_requested": [
+    1024,
+    1536
+  ],
+  "remove_related_dialogue": [
+    "Děkuji, Petro.",
+    "Ručník už můžeme uklidit do prádla."
+  ],
+  "preserve_dialogue": "Vem si moji košili, ať nejdeš do stanu s holým zadkem.",
+  "activation_scope": "Author-requested working object correction, not global canon or production-print approval",
+  "new_pixels_author_reviewed": false
+}

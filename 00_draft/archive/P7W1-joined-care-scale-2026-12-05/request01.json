@@ -1,0 +1,42 @@
+{
+  "task": "User rejects scaling, asks common layer; whole trio/cot generated together to establish one human scale",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen",
+  "intent": "fresh shared scene from current canons only",
+  "prompt": "prompts/P7W1-Daniel15-Nurse14-Petra03-joined-care-consistent-scale-whole01.md",
+  "prompt_sha256": "bdb74022b3919a1f54167774169d8eb1612c130a41043ad6fa03245e6b32182f",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT whole Daniel15 face/body"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole selected nurse14 appearance face/body/uniform"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole approved Petra03 face/body/clothes"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+      "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+      "role": "DIRECT same three own native head crops, literal LOCAL board, no resampling"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7-empty-tent-and-actual-pen-native-board01.png",
+      "sha256": "870ab20daede0241e756f5bc81b62236bcdd134ba431fdf44cc41a53d4dba903",
+      "role": "NONCHARACTER empty tent/cot + actual pen native board, no people"
+    }
+  ],
+  "reference_recipe": "00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json",
+  "direct_images": 5,
+  "literal_component_placements": 8,
+  "actual_call_status": "prepared-not-called",
+  "prior_people_scene_inputs": 0,
+  "global_canon_changed": false,
+  "native_editing": false
+}

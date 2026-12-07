@@ -129,8 +129,13 @@ styles:
         window: P6W6
         role: composition-reference
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         role: previous-composition-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       provenance:
         type: imported
         original_source_image: 01_objects/tent/tent_ink.png
@@ -158,6 +163,1411 @@ styles:
         original_source_image: 01_objects/tent/tent_ink3.png
         notes: Moved without re-encoding; no page or window assigned.
   foglar:
+    P6W5-compact-gentle-wash-balloon-LOCAL12:
+      image: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+      sha256: edadaf2b555ec64c107c75b81093cf531c952b775537bf13363d7aa5f0528736
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/assembly12.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        active: true
+        native_layers_primary: true
+        nurse_independent_layer: true
+        source_art_appearance_approval_retained: true
+        font_size_scale_unchanged: true
+        production_print_approved: false
+    P6W5-gentle-wash-lie-down-dialogue-LOCAL11:
+      image: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+      sha256: 585951cba81d0646ca9f40fbd1b06d3527640e19ea7da656c56fef91703cf21d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-user-requested-lettering-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/assembly11.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        page: 02_pages/page6.xml
+        window: P6W5
+        current_wording: Lehce to umyjeme a pak si lehnete na lůžko.
+        lettering_record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+        source_art_approval_retained: true
+        nurse_separate: true
+        production_print_approved: false
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+    P6W5-approved-raised-rear-nurse-independent-LOCAL10:
+      image: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+      sha256: e046c0a166a57996390a9640a997a4d287d6891dc394d3dea57e87fe0576cc3b
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-approved-raised-rear-nurse-LOCAL10
+        active: false
+        selected_context: false
+        role: retained-approved-prior-wording-context
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+        assembly_record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_approved_exact_last_shown07: true
+        native_layers_primary: true
+        nurse_separate_from_Daniel: true
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+        original_approval_retained: true
+        record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+    P7W5-connected-bubble-tails-LOCAL03:
+      image: 03_composition/foglar/006_007/P7W5-connected-bubble-tails-LOCAL03.png
+      sha256: 7177168148b319f70d24d3855d2b0e9d24e48d897bfc9f4700c81f3fd08b82e2
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-connect-bubble-tails-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 8
+        TTF_operations: 2
+    P7W5-Petra-tweezers-speaking-LOCAL02:
+      image: 03_composition/foglar/006_007/P7W5-Petra-tweezers-speaking-LOCAL02.png
+      sha256: ad16b3576b1a4b37912cd526032d718b23be98853afec74f906f4aa8903ba492
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: current-P7W5-working-LOCAL-two-region-edit
+      shared_local_operation_id: P7W5-Petra-tweezers-speaking-20261206
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-Petra-tweezers-speaking-2026-12-06/assembly02.json
+        actual_model_calls: 0
+        raster_views: 8
+        unique_native_rasters: 7
+        TTF_operations: 2
+        frame_paper_excluded: true
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W4-calf-care-bed-background-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W4-calf-care-bed-background-LOCAL01.png
+      sha256: 9f68dd5a4ad636bad4792aa1e4148ca52e5ebdcba26f3d4f803afeba1427cb00
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      standalone_object: false
+      context_only: true
+      status: active-P7W4-LOCAL-bed-background
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-calf-bed-context-LOCAL01
+        active: false
+        selected_context: true
+      provenance:
+        type: LOCAL-native-XML-assembly
+        record: 00_draft/archive/P7W4-bed-background-2026-12-06/assembly.json
+        actual_MODEL_calls: 0
+        actual_MODEL_input_uses: 0
+        shared_LOCAL_operation_id: P7W4-bed-background-20261206-01
+        shared_operation_counted_once_across_catalogs: true
+        actual_raster_views: 4
+        unique_raster_sources: 4
+        TTF_operations: 0
+      current_use:
+        author_requested_background: true
+        author_approved_exact_new_pixels: false
+        new_global_canon: false
+        production_print_approved: false
+    P7W5-shirt-handoff-no-towel-LOCAL03:
+      image: 03_composition/foglar/006_007/P7W5-shirt-handoff-no-towel-LOCAL03.png
+      sha256: d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: selected-active-no-towel-native-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-remove-towel-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_review:
+        author_requested_local_object_removal: true
+        new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P5W4-new-canon-empty-room-04-white-LOCAL01:
+      image: 04_objects/tent/foglar/P5W4-new-canon-empty-room-04-white-LOCAL01.png
+      sha256: d450086648186ee73e0ee17c977a6ff4a86f2965e9dccfc8cf4afd675e6e44c1
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      canonical: false
+      status: active-restored-shirt-white-source
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W5-shirt-P7W4-approved04-tent
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-white-base
+        parent: 04_objects/tent/foglar/P5W4-new-canon-empty-room-04.png
+        parent_sha256: 6d034174a290fb5ed5f50347848f37b9cee7c42a5a442ef7de45c5248350495d
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P5W4-new-canon-empty-room-04-white-base.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+      current_use:
+        author_requested_reactivation: true
+        original_source_approval_retained: true
+        new_global_canon: false
+        production_print_approved: false
+    P7W4-moved-Spike-Petra-dialogue-LOCAL05:
+      image: 03_composition/foglar/006_007/P7W4-moved-Spike-Petra-dialogue-LOCAL05.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: selected-active-native-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W4-assembly.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+      current_use:
+        author_requested_existing_art_and_dialogue_relayout: true
+        new_global_canon: false
+        production_print_approved: false
+    P7W5-restored-shirt-handoff-white-LOCAL02:
+      image: 03_composition/foglar/006_007/P7W5-restored-shirt-handoff-white-LOCAL02.png
+      sha256: e68a813e2b6a21f6845e0d781c3838d16df9b1f5b41be956e302163bd5143a17
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-towel-removal-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W5-assembly.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 3
+      current_use:
+        author_requested_existing_art_and_dialogue_relayout: true
+        new_global_canon: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        window: P7W5
+        active: false
+        record: 00_draft/archive/P7W5-remove-towel-2026-12-06/assembly03.json
+    P6W5-profile-balanced-Daniel-nurse-LOCAL09:
+      image: 03_composition/foglar/006_007/P6W5-profile-balanced-Daniel-nurse-LOCAL09.png
+      sha256: b630de620603e7d854adbd8c0a37ba0c3c3886200ea488341eb936a25f8f39ea
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-prior-P6W5-working-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-prior-context
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_layout:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_requested_whole_scale_correction: true
+        native_pixels_alpha_unchanged: true
+        source_appearance_previously_author_approved: true
+        exact_new_layout_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+    P7W5-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W5-moved-from-P8-white-LOCAL01.png
+      sha256: 0d573bf9663f5ac1908586ede9ae70a5bf2bd53335d0c42dc7636446e15096a6
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W5-LOCAL-assembly01.json
+        record_sha256: b51ab77f4a420db36fca76e716435d0eaaecd64e62c01513dfa55d9270da3b71
+        actual_raster_views: 6
+        TTF_operations: 1
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P7W6-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-moved-from-P8-white-LOCAL01.png
+      sha256: 57a58746388288c71b9ec415faea757b16b83ce43786ee7d34f70b99b9dd1ca8
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W6-LOCAL-assembly01.json
+        record_sha256: fc6463483ad64e26affaef65a2560773db064359cfe014b3b02b313efc5ba3c7
+        actual_raster_views: 14
+        TTF_operations: 4
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P4W5-tent-11-white-base-LOCAL01:
+      image: 04_objects/tent/foglar/P4W5-tent-11-white-base-LOCAL01.png
+      sha256: 9e1f54b8d69d12e4cc573fc4efa679c6f2a01d1dc3cab3df38c8c802d6320a21
+      native_size:
+      - 1254
+      - 1254
+      mode: RGB
+      status: active-LOCAL-neutral-white-working
+      canonical: false
+      current_identity_authority: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W1-independent-tent
+        role: active-neutral-white-native-view
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W1-table-foreground
+        role: active-neutral-white-native-view
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-installed-cleaning-white-base
+        source: 04_objects/tent/foglar/P4W5-tent-11.png
+        source_sha256: a0a1bafb5fd3f5d6651e88fc8edbaf80aed79af4cec6f6c7d7824b4b0f24b102
+        recipe: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W5-tent-11-white-base01.json
+        recipe_sha256: f6110fed47db61334cb692688d271b2c783047a42ed5559f588b3165ac775f87
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        keep_dark_up_to: 96
+        white_point: 240
+        native_alpha_grid_dark_ink_support_exact: true
+        resampling: false
+        new_MODEL_calls: 0
+      review:
+        author_requested_global_white_rule: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+    P4W6-tent-05-white-base-LOCAL01:
+      image: 04_objects/tent/foglar/P4W6-tent-05-white-base-LOCAL01.png
+      sha256: eae5063f5f77d9c4615c20b21d398bf8fc63f78473eb7b2e7d92eecac06d66a5
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: active-LOCAL-neutral-white-working
+      canonical: false
+      current_identity_authority: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W2-extracted-tent
+        role: active-neutral-white-native-view
+        active: true
+      provenance:
+        type: LOCAL-installed-cleaning-white-base
+        source: 04_objects/tent/foglar/P4W6-tent-05.png
+        source_sha256: c2acc286fbabfc9ed23dccf2b10088c4cc26df31d87c0b286e19a629fb6dd194
+        recipe: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-tent-05-white-base01.json
+        recipe_sha256: 0b6ec3b531ef45df2ae18e238e48a111d1bb3b5cb135177738a5c52f30c8fe04
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        keep_dark_up_to: 96
+        white_point: 240
+        native_alpha_grid_dark_ink_support_exact: true
+        resampling: false
+        new_MODEL_calls: 0
+      review:
+        author_requested_global_white_rule: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+    P6W5-approved-profile-independent-nurse-LOCAL08:
+      image: 03_composition/foglar/006_007/P6W5-approved-profile-independent-nurse-LOCAL08.png
+      sha256: 624972007a7881b66b375f2137cc6634e4aed7999584e3865026e74f25309c47
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-profile-nurse-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-reviewed-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-nurse-2026-12-06/assembly08.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_review:
+        Daniel_source_appearance_author_approved: true
+        new_nurse_and_assembly_pixels_author_reviewed: false
+        background_PPI: 211.5702479338843
+        production_print_approved: false
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-nurse-profile-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed independent nurse in current whole placement and visible P6W5 use; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-washing-further-right80-LOCAL07:
+      image: 03_composition/foglar/006_007/P6W5-washing-further-right80-LOCAL07.png
+      sha256: fd8e961a74d47039ff0c21c340fb1cf1524dd40cab753e6a2384c2fbca0bdd2e
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-approved-profile-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-further-2026-12-06/assembly07.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        translation:
+        - 80
+        - 0
+        scale_unchanged: true
+        Daniel_native_right_crop_x: 643.0459770114944
+        background_PPI: 211.5702479338843
+        strict_print_pass: false
+        exact_new_crop_author_reviewed: false
+    P6W5-washing-image-right-crop150-LOCAL06:
+      image: 03_composition/foglar/006_007/P6W5-washing-image-right-crop150-LOCAL06.png
+      sha256: 7797d6e6e06717b431b77a7c9da8a922f653a2f14556d7405b64a82fd1df3368
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-crop-2026-12-06/assembly06.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        record: 00_draft/archive/P6W5-right-crop-2026-12-06/crop-recipe.json
+        zoom: 1.5
+        Daniel_native_right_crop_x: 735
+        author_requested_working_use: true
+        strict_print_minimum_met: false
+        background_minimum_PPI: 211.5702479338843
+        exact_new_crop_author_reviewed: false
+        production_print_approved: false
+    P2W1-tent-02-white-LOCAL01:
+      image: 04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png
+      sha256: 58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca
+      native_size:
+      - 1536
+      - 1024
+      canonical: false
+      status: active-original-washing-white-working-source
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-tent
+        active: true
+      provenance:
+        type: LOCAL-white-base
+        parent: 04_objects/tent/foglar/P2W1-tent-02.png
+        parent_sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+        record: 00_draft/archive/P6W6-sitting-down-proposal-2026-12-06/tent-white-base01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+    P3W2-tent-03-white-LOCAL01:
+      image: 04_objects/tent/foglar/P3W2-tent-03-white-LOCAL01.png
+      sha256: 56fce403e05df9a49b5cbef66b5eeeefd8a9cb3a98069ab9cd4c326bea4e0985
+      native_size:
+      - 1536
+      - 1024
+      canonical: false
+      status: active-original-washing-white-working-source
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-tent-curtain
+        active: true
+      provenance:
+        type: LOCAL-white-base
+        parent: 04_objects/tent/foglar/P3W2-tent-03.png
+        parent_sha256: 716553d84352a94fb3194a5ec569881ccbb2e4e153525dcb015d7ee5526cb169
+        record: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/P3W2-tent-03-white-base01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+    P6W5-original-washing-restored-white-LOCAL05:
+      image: 03_composition/foglar/006_007/P6W5-original-washing-restored-white-LOCAL05.png
+      sha256: 72c9f8cdbfa139403a51b937973f979ffd2bc33ea10bdaa48ce604e4d42cf7b3
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/assembly05.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+    P6W5-slightly-smaller-towel-separate-Petra-white-LOCAL04:
+      image: 03_composition/foglar/006_007/P6W5-slightly-smaller-towel-separate-Petra-white-LOCAL04.png
+      sha256: ac884e647ee3aaf2e20747d8b3f223f4f02b11305bdff655422042a96b66b3a4
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-smaller-towel-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-slightly-smaller-towel-2026-12-06/assembly04.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-smaller-towel-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed smaller towel in current independent Petra layer and placement; no global canon or
+          print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-medium-towel-separate-Petra-white-LOCAL03:
+      image: 03_composition/foglar/006_007/P6W5-medium-towel-separate-Petra-white-LOCAL03.png
+      sha256: 2aeb6184935e0f1b3f6047c81dd5a745f303a3b831bf0cbb481e153c8e3e0ed8
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-medium-towel-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-medium-towel-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-medium-towel-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed medium towel in current independent Petra layer and current placement; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-towel-handoff-restored-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P6W5-towel-handoff-restored-white-LOCAL01.png
+      sha256: 1cd3f8727979a0d20b4e4663b8c288688d56add35c5593bb326586c588d9725a
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-source-after-independent-Petra-larger-towel
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-restored-towel-white-LOCAL01
+        role: retained-superseded-small-towel-pair
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        record: 00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/assembly01.json
+        shared_context_id: P6W5-towel-restore-20261206
+        new_MODEL_calls: 0
+        actual_raster_views: 4
+        TTF_operations: 1
+      review:
+        author_requested_scene_reactivation: true
+        new_profile_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      use_history: []
+    P4W4-tent-12-white-LOCAL01:
+      image: 04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png
+      sha256: 2a5f546a38ec70ef9c956ba667d6ff8258e3f9b50a6ac4779e3536207a3db14c
+      native_size:
+      - 1452
+      - 968
+      mode: RGBA
+      canonical: false
+      status: active-working-neutral-white-original-approved-towel-reuse
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-restored-towel-environment12
+        active: true
+      provenance:
+        type: LOCAL-cleaning-white-base
+        parent: 04_objects/tent/foglar/P4W4-tent-12.png
+        parent_sha256: 22cf523d610d8034e3edbd82b3c43f674b8c79ac0ec39636693f134cf8182851
+        recipe: 00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/P4W4-tent-12-white-base.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        shared_operation_id: P4W4-tent-12-white-LOCAL01-20261206
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+      review:
+        geometry_and_original_native_previously_approved: true
+        author_requested_reactivation_W5: true
+        new_white_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      generation_uses:
+      - output: 04_objects/petra/foglar/P6W5-Petra03-larger-towel-independent-native01.png
+        record: 00_draft/archive/P6W5-larger-towel-separate-Petra-2026-12-06/Petra-creation01.json
+        actual_shared_call_count: 1
+        role: actual direct NONCHARACTER room or pen input
+    P7W2-neutral-white-base-LOCAL-composition15:
+      image: 03_composition/foglar/006_007/P7W2-neutral-white-base-LOCAL-composition15.png
+      sha256: a8f50d447abae3018df63af7b94b7a2a5d301c9cdb75a552b73c74f9116d2150
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: current-P7-neutral-white-LOCAL-context
+      canonical: false
+      provenance:
+        type: LOCAL-actual-native-XML-assembly
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/P7W2-LOCAL-assembly.json
+        actual_model_calls: 0
+        shared_operation_id: P7W2-white-base-20261206
+        raster_views: 5
+        unique_PNG_sources: 4
+        TTF_operations: 0
+        paper_filter_excluded: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-neutral-white-base-LOCAL15
+        active: true
+      review:
+        active_in_pages: true
+        author_requested_working_color_correction: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01:
+      image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01.png
+      sha256: 065a41109e720481a4a3689cc2167aeaecce7a450819b1668f9b72c5433387e1
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      status: active-P7-neutral-white-LOCAL
+      canonical: false
+      provenance:
+        type: LOCAL-cleaning-shared-white-base-profile
+        actual_pixel_parent: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png
+        parent_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/white-base-recipe05.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        new_MODEL_calls: 0
+        native_grid_and_alpha_exact: true
+        dark_ink_support_exact: true
+        no_new_optical_detail: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-joint-care-left-background04
+        role: current-independent-neutral-white-source-view
+        active: true
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-bed-independent-source-view13
+        role: current-independent-neutral-white-source-view
+        active: true
+      current_placements:
+      - key: P7W2-joint-care-left-background04
+        id: P7W2-joint-care-left-background04
+        window: P7W2
+        image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01.png
+        x: '907.632401315789'
+        y: '91'
+        scale: '0.586348684210526'
+        anchor: top_left
+        kind: panel
+        disabled: 'false'
+        layersDisabled: 'false'
+        label: Stan a ostatní kulisa — bez postele
+      - key: P7W2-bed-independent-source-view13
+        id: P7W2-bed-independent-source-view13
+        window: P7W2
+        image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01.png
+        x: '907.632401315789'
+        y: '91'
+        scale: '0.586348684210526'
+        anchor: top_left
+        kind: panel
+        disabled: 'false'
+        layersDisabled: 'false'
+        label: Postel — samostatná vrstva z původní kresby
+        notes: Independent native source view, exact same retained PNG/whole transform; source bed silhouette via
+          XML clipPolygon only, no raster editing/redraw. Paint after nurse and before Daniel.
+      review:
+        author_requested_color_correction: true
+        exact_new_pixels_author_reviewed: false
+        active_in_pages: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01:
+      image: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01.png
+      sha256: 5f89370249208f6796ee0b29753b52d13b7e990421c5ad77eaa6825c1d6749ca
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      status: active-P7-neutral-white-LOCAL
+      canonical: false
+      provenance:
+        type: LOCAL-cleaning-shared-white-base-profile
+        actual_pixel_parent: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png
+        parent_sha256: 35e9bf7a5f8a8f2ff5746ce385236ac014b7a905caa94e3dc2ffe229ca0d7c43
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/white-base-recipe01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        new_MODEL_calls: 0
+        native_grid_and_alpha_exact: true
+        dark_ink_support_exact: true
+        no_new_optical_detail: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-shared01-background-layer
+        role: current-independent-neutral-white-source-view
+        active: true
+      current_placements:
+      - key: P7W1-shared01-background-layer
+        id: P7W1-shared01-background-layer
+        window: P7W1
+        image: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01.png
+        x: '81.92557565789474'
+        y: '91.0'
+        scale: '0.5863486842105263'
+        anchor: top_left
+        kind: panel
+        disabled: 'false'
+        layersDisabled: 'false'
+        label: Kulisa a lehátko
+      review:
+        author_requested_color_correction: true
+        exact_new_pixels_author_reviewed: false
+        active_in_pages: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W4-neutral-white-base-LOCAL-composition04:
+      image: 03_composition/foglar/006_007/P7W4-neutral-white-base-LOCAL-composition04.png
+      sha256: 14fbfb80c8b58027f52506ed0da8bd10aaa0b98a4b4db824ae8ef325c59743c3
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      provenance:
+        type: LOCAL-actual-four-raster-XML-assembly
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/LOCAL-composition-recipe04.json
+        actual_model_calls: 0
+        shared_operation_id: P7W4-white-ink-LOCAL04-20261205
+        raster_views: 4
+        TTF_operations: 0
+        paper_filter_excluded: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-neutral-white-base-LOCAL04
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      review:
+        author_requested_working_color_correction: true
+        global_canon_promoted: false
+        production_print_approved: false
+        author_approved_current_visible_use: true
+        approval_record: 00_draft/archive/P7-white-base-all-2026-12-06/W4-author-approval.json
+        approval_scope: Exact lastshown current P7W4 visible assembly and unchanged placements only; no offscreen/global/production-print
+          promotion.
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P7W4-empty-tent-white-base-PythonLOCAL02:
+      image: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+      sha256: 0697847ac5011fec65547daa181f7cd50ecf3609e3c04a1ed8321429675cbf95
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      status: active-P7W4-neutral-white-LOCAL
+      canonical: false
+      provenance:
+        type: LOCAL-cleaning-shared-white-base-profile
+        actual_pixel_parent: 04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png
+        parent_sha256: 825efaf38340499ffc84acd2d121be346047a335b39ae830dee66afaeab1fefb
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/white-base-recipe01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        new_MODEL_calls: 0
+        native_grid_and_alpha_exact: true
+        dark_ink_support_exact: true
+        no_new_optical_detail: true
+      review:
+        author_requested_color_correction: true
+        exact_new_pixels_author_reviewed: false
+        active_in_pages: true
+        global_canon_promoted: false
+        production_print_approved: false
+        author_approved_current_visible_use: true
+        approval_record: 00_draft/archive/P7-white-base-all-2026-12-06/W4-author-approval.json
+        approval_scope: Exact lastshown current P7W4 visible assembly and unchanged placements only; no offscreen/global/production-print
+          promotion.
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-POV-background-native01
+        role: current-independent-neutral-white-layer
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-calf-tent-background
+        active: true
+      current_placement:
+        key: P7W4-POV-background-native01
+        id: P7W4-POV-background-native01
+        window: P7W4
+        image: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+        x: '752.0'
+        y: '871'
+        scale: '0.6962890625'
+        anchor: top_left
+        kind: panel
+        disabled: 'false'
+        layersDisabled: 'false'
+        label: Stanové pozadí
+    P7W2-original-women-front-skirt-clip-LOCAL-composition14:
+      image: 03_composition/foglar/006_007/P7W2-original-women-front-skirt-clip-LOCAL-composition14.png
+      sha256: 1ac0150ff11aae8737a55ffcc347fd9702ff619903928f606a36acb42cdf360e
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-inactive-before-P7-white-base
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-original-women-front-clip-LOCAL14
+        role: current-context-equal-to-five-native-views
+        render_card_active: false
+        active: false
+      provenance:
+        type: LOCAL-native-XML-reorder-and-lower-silhouette-clip
+        record: 00_draft/archive/P7W2-original-women-front-clip-2026-12-05/LOCAL-assembly14.json
+        record_sha256: 5395c8bf66f9157eb8920898143f4c35984f65273ab47d38e33d8ecd4e980a2f
+        actual_raster_views: 5
+        actual_unique_native_PNGs: 4
+        actual_TTF_operations: 0
+        shared_context_id: P7W2-original-women-front-clip14-20261205
+        new_MODEL_calls: 0
+        new_native_pixel_operations: 0
+      review:
+        author_selected_original_base_scene: true
+        author_requested_new_order_and_clips: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+        active_in_pages: false
+    P7W4-approved-POV02-empty-tent-extraction-native01:
+      image: 04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png
+      sha256: 825efaf38340499ffc84acd2d121be346047a335b39ae830dee66afaeab1fefb
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      alpha_extrema: null
+      status: author-approved-active-P7W4-exact-use
+      canonical: false
+      current_identity_authority: false
+      members:
+      - tent
+      provenance:
+        type: builtin-approved-whole-source-layer-extraction-derived-redraw
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/daniel/foglar/P7-Daniel15-LOW-reclining-POV-thighs-knees-calves-RIGHT-scuffed-native02.png
+          role: SOLE EDIT TARGET accepted own low-reclining source02, not an identity input for a new pose
+          sha256: 58ea0b3be512f68fa7e4ca17733847148da47e3c6386fcfa34c4b76694f886e6
+          bytes: 2668386
+        actual_input_count: 1
+        prompt: prompts/P7W4-approved-POV02-EXTRACT-empty-tent01.md
+        prompt_sha256: a5658a13733f9e3a6ff0bf60fa482856d3d3b95a39481a3187bcc94418eab394
+        creation_record: 00_draft/archive/P7W4-POV-separated-2026-12-05/background-creation01.json
+        native_bytes_alpha_unedited: true
+        derived_redraw_not_pixelidentical_cutout: true
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: P7W4-POV-background-native01
+        role: retained-original-color-source-via-current-white-LOCAL
+        active: false
+        approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+        via: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      current_placement:
+        view:
+          key: P7W4-POV-background-native01
+          id: P7W4-POV-background-native01
+          window: P7W4
+          image: 04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png
+          x: '752.0'
+          y: '871'
+          scale: '0.6962890625'
+          anchor: top_left
+          kind: panel
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Stanové pozadí
+        recipe: 00_draft/archive/P7W3-W4-standard-format-2026-12-05/placement.json
+      review:
+        record: 00_draft/archive/P7W4-POV-separated-2026-12-05/visual-review01.json
+        author_requested_working: true
+        exact_derived_pixels_author_approved: true
+        active_in_pages: false
+        global_canon_promoted: false
+        production_print_approved: false
+        exact_current_use_author_approved: false
+        approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+        approval_scope: Exact shown P7W4 source/visible use and whole placement only; no global canon, unseen-context
+          or print approval.
+        current_standard_layout_author_requested: true
+        current_standard_layout_pixel_reviewed: false
+        current_layout_record: 00_draft/archive/P7W3-W4-standard-format-2026-12-05/placement.json
+        current_P7W4_use_via_white_LOCAL: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+      current_placement_review:
+        author_requested_standard_758x713: true
+        exact_new_placement_author_reviewed: false
+        original_native_approval_unchanged: true
+      review_history:
+      - type: before-standard-format-placement
+        review:
+          record: 00_draft/archive/P7W4-POV-separated-2026-12-05/visual-review01.json
+          author_requested_working: true
+          exact_derived_pixels_author_approved: true
+          active_in_pages: true
+          global_canon_promoted: false
+          production_print_approved: false
+          exact_current_use_author_approved: true
+          approval_record: 00_draft/archive/P7W4-author-approved-2026-12-05/approval.json
+          approval_scope: Exact shown P7W4 source/visible use and whole placement only; no global canon, unseen-context
+            or print approval.
+        placement:
+          recipe: 00_draft/archive/P7W4-POV-separated-2026-12-05/placement01.json
+          view:
+            key: P7W4-POV-background-native01
+            id: P7W4-POV-background-native01
+            window: P7W4
+            image: 04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png
+            x: '908'
+            y: '870.8333333333334'
+            scale: '0.4934895833333333'
+            anchor: top_left
+            kind: panel
+            disabled: 'false'
+            layersDisabled: 'false'
+            label: Stanové pozadí
+      LOCAL_derivation_history:
+      - output: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+        recipe: 00_draft/archive/P7W4-white-ink-2026-12-05/white-base-recipe01.json
+        operation: color-only-shared-white-base
+        new_MODEL_calls: 0
+      current_P7W4_color_use:
+        active_direct_original: false
+        white_working_variant: 04_objects/tent/foglar/P7W4-empty-tent-white-base-PythonLOCAL02.png
+        native_approval_unchanged: true
+    P6W6-right-flank-cloned-scuffs-PythonLOCAL07:
+      image: 03_composition/foglar/006_007/P6W6-right-flank-cloned-scuffs-PythonLOCAL07.png
+      sha256: d5eb37e2c347a7e6878d114b7db1e9c378b505d035f4ab65618a0e047e9f331c
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: optional-Python-scuff-clone-proposal-OFF
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-right-flank-cloned-scuffs-PythonLOCAL07
+        role: optional-right-flank-scuffs-proposal
+        active: false
+      provenance:
+        type: LOCAL-Python-registered-native-scuff-clone
+        recipe: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/Python-scuff-clone-recipe07.json
+        recipe_sha256: c563b3243349a676cd93ce47a73501d4d4b9e7d3d5f6e5c954a76ad8d872bebe
+        actual_pixel_parent: 03_composition/foglar/006_007/P6W6-white-base-front-seams-cleaned-PythonLOCAL06.png
+        parent_sha256: f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259
+        actual_donor: 03_composition/foglar/006_007/P6W6-white-base-front-seams-cleaned-PythonLOCAL06.png
+        donor_sha256: f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259
+        shared_operation_id: P6W6-right-flank-scuffs-LOCAL07-20261205
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+        resampling: false
+        new_optical_detail: false
+        all_original_nonwhite_pixels_exact: true
+        all_outside_effective_mask_RGB_exact: true
+      review:
+        author_requested_experiment: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        production_print_approved: false
+    P6W6-white-base-front-seams-cleaned-PythonLOCAL06:
+      image: 03_composition/foglar/006_007/P6W6-white-base-front-seams-cleaned-PythonLOCAL06.png
+      sha256: f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: author-approved-active-P6W6
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-upper-brief-edge-PythonLOCAL01
+        role: active-author-approved-LOCAL06-use
+        active: false
+        approval_record: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/approval06.json
+      provenance:
+        type: LOCAL-Python-installed-cleaning-protected-erase
+        record: 00_draft/archive/P6W6-crotch-lines-cleaning-2026-12-05/request-and-masks06.json
+        record_sha256: d72c8b380b6353bcdf4a7c72862cadcd26c3a78200cd7d609c359e92c9582a4a
+        operation_record: 00_draft/archive/P6W6-crotch-lines-cleaning-2026-12-05/Python-cleaning-operation06.json
+        actual_pixel_parent: 03_composition/foglar/006_007/P6W6-white-base-thigh-hems-cleaned-PythonLOCAL05.png
+        parent_sha256: 41bfe5fe3290b26618826e1dea6e5d3635594865bcf289aba6ade3b98367de32
+        skill_script_sha256: b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43
+        outside_effective_mask_RGB_exact: true
+        approved102_flank_pixels_exact: true
+        inner_thigh_continuationY821plus_exact: true
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+      review:
+        author_requested: true
+        author_new_pixel_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        approval_record: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/approval06.json
+        global_canon_promoted: false
+      review_history:
+      - author_requested: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        production_print_approved: false
+      active_placement:
+        window: P6W6
+        key: P6W6-canon-joined-upper-brief-edge-PythonLOCAL01
+        x: 907.9255756578948
+        y: 1651.0
+        scale: 0.5863486842105263
+        disabled: false
+        layersDisabled: false
+    P6W6-white-base-thigh-hems-cleaned-PythonLOCAL05:
+      image: 03_composition/foglar/006_007/P6W6-white-base-thigh-hems-cleaned-PythonLOCAL05.png
+      sha256: 41bfe5fe3290b26618826e1dea6e5d3635594865bcf289aba6ade3b98367de32
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: LOCAL-cleaning-thigh-hems-proposal-OFF
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-upper-brief-edge-PythonLOCAL01
+        role: retained-LOCAL05-before-front-seam-cleanup-history
+        active: false
+      provenance:
+        type: LOCAL-Python-cleaning-skill-protected-erase
+        record: 00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/cleaning-recipe05.json
+        record_sha256: 3a65c49a6e9bedf0f43bd5f6884779468c0dede44789fe043eec1ac575365564
+        actual_pixel_parent: 03_composition/foglar/006_007/P6W6-white-base-flank-contour-restored-PythonLOCAL04.png
+        parent_sha256: efa65343115b978b3945375fb47cdb803d8955aafde7f72b07f947843d866f11
+        actual_executed_skill_script_sha256: b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43
+        outside_effective_mask_RGB_exact: true
+        approved102_flank_pixels_exact: true
+        all_protected_pixels_exact: true
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+      review:
+        author_requested: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        production_print_approved: false
+      current_use_feedback:
+        author_request: 'odstran ted ty zbyle linky v rozkroku pythonem: jsou vsichni v samostatne vrstve?'
+        scope: Additional central front-seam cleanup only; no global body/face rejection or deletion. Single joinedcast/tent
+          layer retained.
+        record: 00_draft/archive/P6W6-crotch-lines-cleaning-2026-12-05/request-and-masks06.json
+        current_candidate: false
+    P6W6-white-base-flank-contour-restored-PythonLOCAL04:
+      image: 03_composition/foglar/006_007/P6W6-white-base-flank-contour-restored-PythonLOCAL04.png
+      sha256: efa65343115b978b3945375fb47cdb803d8955aafde7f72b07f947843d866f11
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: approved
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-upper-brief-edge-PythonLOCAL01
+        role: retained-approved-parent04-artwork-history
+        active: false
+      provenance:
+        type: LOCAL-Python-exact-donor-contour-restoration
+        record: 00_draft/archive/P6W6-restore-flank-contour-Python-2026-12-05/Python-contour-repair04.json
+        record_sha256: 6173ff066fa18224dadb00a60e4dc61f7a4310cf192eeed3292495cfe874a041
+        actual_pixel_parent: 03_composition/foglar/006_007/P6W6-tent-wall-chest-white-base-waist-clean-PythonLOCAL03.png
+        parent_sha256: 9747ee5f6ecfc76237dda189e135f87226d3d5b0b0d178fb89e97f35245569f6
+        donor_original_MODEL: 03_composition/foglar/006_007/P6W6-tent-wall-chest-headroom-joined-whole-native-03.png
+        donor_sha256: ec96e3704a963e4abd5d9357bc61e0ca117e2d921c1aa5f332fe977d6978a2a6
+        donor_white_base_recipe: 00_draft/archive/P6W6-white-waist-cleanup-Python-2026-12-05/Python-white-base-recipe03.json
+        restored_RGB_pixels: 102
+        outside_restore_mask_RGB_exact_to_parent: true
+        no_freehand_contour: true
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+      review:
+        author_requested: true
+        author_new_pixel_approved: true
+        active_in_pages: false
+        production_print_approved: false
+      approval:
+        author_request: To je ono
+        record: 00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/parent-approval04.json
+        scope: Exact last-shown whiteLOCAL04 artwork/contour repair only; no globalcanon/print or unseenLOCAL05
+          approval.
+      current_use_feedback:
+        author_request: pls odstraň lem slipů na stehnech
+        scope: Parent04 artwork accepted; additional protected thigh-hem cleaning requested. Existing activation
+          flags retained.
+        record: 00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/cleaning-recipe05.json
+        current_candidate: false
+    P6W6-tent-wall-chest-white-base-waist-clean-PythonLOCAL03:
+      image: 03_composition/foglar/006_007/P6W6-tent-wall-chest-white-base-waist-clean-PythonLOCAL03.png
+      sha256: 9747ee5f6ecfc76237dda189e135f87226d3d5b0b0d178fb89e97f35245569f6
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: LOCAL-Python-white-base-proposal-OFF
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-upper-brief-edge-PythonLOCAL01
+        role: retained-white-LOCAL03-before-contour-repair-history
+        active: false
+      provenance:
+        type: LOCAL-Python-neutral-white-base-then-waist-erase
+        record: 00_draft/archive/P6W6-white-waist-cleanup-Python-2026-12-05/Python-white-base-recipe03.json
+        record_sha256: 59afdba4bb376b9c297b97e692cc1c1d24d2b107f26d1fbe16919d510449bcc6
+        actual_pixel_parent: 03_composition/foglar/006_007/P6W6-tent-wall-chest-headroom-joined-whole-native-03.png
+        parent_sha256: ec96e3704a963e4abd5d9357bc61e0ca117e2d921c1aa5f332fe977d6978a2a6
+        mask_geometry_source: 00_draft/archive/P6W6-upper-brief-edge-Python-2026-12-05/upper-waist-contour-mask-native01.png
+        whole_scene_color_normalization: true
+        outside_mask_original_RGB_exact_claimed: false
+        outside_mask_RGB_exact_to_white_base: true
+        outside_waist_dark_ink_support_R160_exact: true
+        new_MODEL_calls: 0
+        new_model_input_uses: 0
+      review:
+        author_requested: true
+        author_new_pixel_approved: false
+        active_in_pages: false
+        production_print_approved: false
+      current_use_feedback:
+        author_request: Problem je s černým okrajem jeho boku, který to promazalo ... tam by to chtělo fakt chirurgicky
+        scope: Only erased flank-contour pixels at local mask endpoints need repair; white-base work retained, no
+          global body/face rejection or deletion.
+        record: 00_draft/archive/P6W6-restore-flank-contour-Python-2026-12-05/Python-contour-repair04.json
+        current_candidate: false
+    P6W6-tent-wall-chest-headroom-joined-whole-native-03:
+      image: 03_composition/foglar/006_007/P6W6-tent-wall-chest-headroom-joined-whole-native-03.png
+      sha256: ec96e3704a963e4abd5d9357bc61e0ca117e2d921c1aa5f332fe977d6978a2a6
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: proposal-unapproved-OFF-both-modes
+      canonical: false
+      current_identity_authority: false
+      members:
+      - daniel
+      - nurse
+      - petra
+      - tent
+      - lehatko
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-tent-continuity-whole03
+        role: common-scale-fixed-tent-proposal-OFF
+        active: false
+      provenance:
+        type: builtin-imagegen-fresh-shared-whole-scene
+        date: '2026-12-05'
+        shared_actual_call_id: P6W6-tent-continuity-whole03-20261205
+        shared_creation_record: 00_draft/archive/P6W6-tent-continuity-2026-12-05/creation03.json
+        shared_creation_sha256: 598aa0e762b1210262d656fd582bb6055f65a7c5689032b629922b304a4bedac
+        actual_calls: 1
+        actual_direct_images:
+        - path: 04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png
+          sha256: 977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341
+          role: DIRECT whole Daniel15 face/body
+        - path: 04_objects/nurse/foglar/nurse-avatar-14.png
+          sha256: 2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950
+          role: DIRECT whole selected nurse14 appearance face/body/uniform
+        - path: 04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png
+          sha256: 1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd
+          role: DIRECT whole approved Petra03 face/body/clothes
+        - path: 04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png
+          sha256: 7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e
+          role: DIRECT same three own native head crops, literal LOCAL board, no resampling
+        - path: 04_objects/workday-refs/foglar/P6W6-original-tent-layout-and-actual-pen-native-board01.png
+          sha256: 1ddaa58366fa30005a50981b4e316c4f1a1bd6ffedc2a35d8f0c3d3aad7ce32c
+          role: NONCHARACTER binding original EMPTY TENT fixed layout plus actual pen; no prior people scene
+        actual_input_uses: 5
+        prior_people_scene_inputs: 0
+        submitted_prompt: prompts/P6W6-Daniel15-Nurse14-Petra03-tent-wall-chest-headroom-whole03.md
+        submitted_prompt_sha256: 7f1573c297d4b6dbae56fa6c51e741a51cdb25045b8bea693497352aa50a7eaa
+        native_bytes_unchanged: true
+        visual_review:
+          status: reviewable-fixed-room-common-scale-proposal
+          record: 00_draft/archive/P6W6-tent-continuity-2026-12-05/creation03.json
+          author_pixel_approved: false
+      review:
+        candidate: true
+        author_requested: true
+        author_pixel_approved: false
+        active_in_pages: false
+        production_print_approved: false
+      current_use_feedback:
+        author_request: Pythonem odmaz horni okraj slipů
+        scope: Upper waistband only local edit, exact MODEL original retained; no global body/face rejection or
+          whole-scene approval inferred
+        record: 00_draft/archive/P6W6-upper-brief-edge-Python-2026-12-05/Python-recipe01.json
+    P7-nape-approved01-background-extraction01:
+      image: 04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png
+      sha256: 0f4ad5e5f21d792836eefb04bd0fd7602a39111b02c535a7d61680d3ac527566
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      alpha_extrema: null
+      status: active-author-requested-working-P7W2
+      canonical: false
+      candidate: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-nape-background-layer01
+        role: current-independent-background-layer
+      provenance:
+        type: builtin-derived-approved-source-isolation
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 03_composition/foglar/006_007/P7-Daniel15-head-end-nape-over-bent-knees-whole-native-01.png
+          sha256: a8a1c1e3c049a52ce8e526bcd9e5bad0f181ed57d9f0efa83f37d53289fdd192
+          role: SOLE author-approved source EDIT TARGET; not canonical avatar input
+        actual_input_count: 1
+        prompt: prompts/P7-nape-approved01-background-extraction01.md
+        prompt_sha256: cc1624fe8a53f050a27ccb9107ca481bb2a412e48a5cb37c64df8e0985106402
+        creation_record: 00_draft/archive/P7-nape-layered-care-2026-12-05/background-creation01.json
+        native_bytes_unedited: true
+        derived_redraw_not_pixelidentical_cutout: true
+      current_placement:
+        recipe: 00_draft/archive/P7-nape-layered-care-2026-12-05/LOCAL-composition-recipe01.json
+        whole_uniform_XML_only: true
+        full_native_source_retained: true
+        occlusion_by_XML_only: false
+      review:
+        author_requested_working: true
+        exact_new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
     P7W5-author-hidden-Spike-LOCAL-reference02:
       image: 03_composition/foglar/006_007/P7W5-author-hidden-Spike-LOCAL-reference02.png
       sha256: 085330f56e16abc3c44eff9699aabc4c8df725c46dacfef94e6a063a03cbb767
@@ -170,10 +1580,16 @@ styles:
       current_identity_authority: false
       content: LOCAL-XML-window-reference-with-Spike-hidden-not-MODEL-not-flat-primary
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W5
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W5
         role: current-selected-LOCAL-reference
         visibility_record: 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/author-visibility32.json
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W5
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: LOCAL-renderer-window-view
         actual_operands: 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/LOCAL-assembly32.json
@@ -185,41 +1601,6 @@ styles:
         global_canon_changed: false
         production_print_approved: false
         visibility_record: 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/author-visibility32.json
-    P7W4-approved-Spike04-current-trio-LOCAL-reference06:
-      image: 03_composition/foglar/006_007/P7W4-approved-Spike04-current-trio-LOCAL-reference06.png
-      sha256: 3d800bfd7cb93212fe2aaa72ed3161fc3f0ee1cd10d14afd16816e30b0c2381f
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: approved
-      canonical: false
-      current_identity_authority: false
-      content: LOCAL-XML-window-reference-not-MODEL-not-flat-primary
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        approval_record: 00_draft/storyplot/P7W4-Spike-short-hair-approved-2026-12-04-30/approval30.json
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved05-upper-brief-hem-LOCAL11-XML-reference07.png
-      provenance:
-        type: LOCAL-renderer-window-view
-        actual_operands: 00_draft/storyplot/P7W4-Spike-short-hair-approved-2026-12-04-30/LOCAL-assembly30.json
-        new_MODEL_calls: 0
-        new_MODEL_input_uses: 0
-      review:
-        author_drawing_approved: true
-        exact_accepted_preview_pixels: true
-        current_selected_reference: true
-        primary_artwork: false
-        global_canon_changed: false
-        production_print_approved: false
-        approval_record: 00_draft/storyplot/P7W4-Spike-short-hair-approved-2026-12-04-30/approval30.json
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved05-upper-brief-hem-LOCAL11-XML-reference07.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved05-upper-brief-hem-LOCAL11-XML-reference07.png
-        record: 00_draft/storyplot/P7W4-approved05-upper-brief-hem-Python-2026-12-04-114/approval.json
     P7W3-approved-Spike04-Petra03-bench-LOCAL-reference04:
       image: 03_composition/foglar/006_007/P7W3-approved-Spike04-Petra03-bench-LOCAL-reference04.png
       sha256: efd528d0419b41ee30fd42fd1d52dfa24aaaae939155065c5cb994ce949a4531
@@ -232,10 +1613,16 @@ styles:
       current_identity_authority: false
       content: LOCAL-XML-window-reference-not-MODEL-not-flat-primary
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         role: current-selected-LOCAL-reference
         approval_record: 00_draft/storyplot/P7W3-Spike-short-hair-approved-2026-12-04-28/approval28.json
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: LOCAL-renderer-window-view
         actual_operands: 00_draft/storyplot/P7W3-Spike-short-hair-approved-2026-12-04-28/LOCAL-assembly28.json
@@ -262,9 +1649,13 @@ styles:
       content: LOCAL-XML-window-reference-not-MODEL-not-flat-primary
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         role: current-selected-LOCAL-reference
         approval_record: 00_draft/storyplot/P7W2-Spike-short-hair-approved-2026-12-04-26/approval26.json
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: LOCAL-renderer-window-view
         actual_operands: 00_draft/storyplot/P7W2-Spike-short-hair-approved-2026-12-04-26/LOCAL-assembly26.json
@@ -290,7 +1681,7 @@ styles:
       current_identity_authority: false
       content: LOCAL-XML-window-reference-not-MODEL-not-flat-primary
       referenced_in:
-      - page: 02_pages/page6.xml
+      - page: 02_pages/deferred/swimming-invitation/page6.xml
         window: P6W4
         role: current-selected-LOCAL-reference
         approval_record: 00_draft/storyplot/P6W4-Spike-open-palm-approved-2026-12-04-24/approval24.json
@@ -302,7 +1693,7 @@ styles:
       review:
         author_drawing_approved: true
         exact_accepted_preview_pixels: true
-        current_selected_reference: true
+        current_selected_reference: false
         primary_artwork: false
         global_canon_changed: false
         production_print_approved: false
@@ -691,7 +2082,7 @@ styles:
         or measured joint-angle claim. Selected02 never input; original own canonical parents only. Whole source
         unchanged, uniform XML view excludes12nativepx thin generated outer frame.'
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W3
         object: P10W3-adela-sits-canon-05
         role: author-approved-active-render-layer
@@ -802,12 +2193,12 @@ styles:
         measurement claim. Two exactly18 fully clothed adults hidden inside, one whole tent/canvas/shadows/shirt
         object; native PNG unchanged and no previous people image as input.'
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
+      - page: 02_pages/page10.xml
+        window: P10W5
         object: P9W5-elbow-contact-shadow-review
         role: active-render-layer
-      - page: 02_pages/page9.xml
-        window: P9W5
+      - page: 02_pages/page10.xml
+        window: P10W5
         object: tent+spike+petra
         role: approved-whole-native-receiving-canvas-view-render-only
       provenance:
@@ -882,186 +2273,6 @@ styles:
           or production print approval
         record: 00_draft/storyplot/P7W5-close-arms-natural-reach-2026-11-26-07/activation.json
         print_approved: false
-    P7W5-13:
-      image: 03_composition/foglar/006_007/P7W5-13.png
-      name: P7W5 — blízké lokty a přirozený dosah13
-      sha256: 743e666fe3ff0a2bffc44729ecbd21217730a73f6ba4a174836d49bfa4f8de91
-      native_size:
-      - 1293
-      - 1216
-      content: whole-tent-light-shadow-scene-used-through-receiving-canvas-view
-      members:
-      - tent
-      - spike
-      - petra
-      - single-shirt
-      age_years: 18
-      status: superseded-unapproved-disabled-proposal
-      description: 'Fresh canonical-only13: two fully clothed adults exactly18 hidden behind closed canvas, close
-        seated silhouette pose. Petra turns toward Spike, raised arms much closer together. Both Spike own elbows
-        bent, grips near each other within ordinary reach, no far horizontal arm across torso. One plain gray shirt
-        mass above her free head, no internal fold/seam lines. Her upper elbow contours partly merge with gathered
-        cloth, no exact elbow-angle/contact claim. Entire native scene one tent object via receiving-canvas XML
-        view, no production pixel edits or past people images as input.'
-      referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
-        object: P9W5-close-arms-shadow-review
-        role: disabled-review-layer
-      provenance:
-        type: builtin-imagegen-fresh-canonical-shadow-repair
-        date: '2026-11-26'
-        actual_references:
-        - image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          role: NON-CHARACTER ENVIRONMENT ONLY; same native architecture/night/canvas bands, ALL former human/shirt
-            shadows completely excluded
-        - image: 04_objects/spike/foglar/spike-avatar-01.png
-          sha256: b255db8b6497eb4821791b7ed33d39dc58c7dbad8f5d25a2553d8694f1dd3e4d
-          role: DIRECT own canonical Spike identity/hair/ordinary adult build ONLY; no standing avatar pose or background
-        - image: 04_objects/petra/foglar/petra-avatar-01.png
-          sha256: 9776a3b12808e654eecdced5b183a035cb1341b8a7e90a5904d9103ac8bc21dd
-          role: DIRECT own canonical Petra head/hair and natural young-adult shoulder/torso/waist proportions ONLY;
-            no standing avatar pose/clothing-line modeling/background
-        environment_preparation:
-          image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          source: 03_composition/foglar/006_007/P7W5-02.png
-          source_sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
-          native_size:
-          - 1293
-          - 1216
-          native_crop_bands:
-          - - 0
-            - 0
-            - 1293
-            - 440
-          - - 0
-            - 440
-            - 360
-            - 965
-          - - 1025
-            - 440
-            - 1293
-            - 965
-          - - 0
-            - 965
-            - 1293
-            - 1216
-          empty_excluded_region:
-          - 360
-          - 440
-          - 1025
-          - 965
-          source_human_pixels_absent: true
-          all_pastes_unscaled_native_reference_preparation_only: true
-          production_source_unchanged: true
-        previous_person_pixels_attached: false
-        prompt: prompts/P7W5-close-arms-natural-reach-11.md
-        request_record: 00_draft/storyplot/P7W5-close-arms-natural-reach-2026-11-26-07/retry13-request.json
-        native_record: 00_draft/storyplot/P7W5-close-arms-natural-reach-2026-11-26-07/retry13-native.json
-        builtin_original: /Users/landrisek/.codex/generated_images/01a202f6-6886-7891-934b-0c1754c6568b/exec-3d4f4c42-a608-4b62-9789-2849b21cc19a.png
-        native_png_unchanged: true
-        production_pixel_edits_or_resampling: false
-      review:
-        active_in_pages: false
-        author_drawing_approved: false
-        author_review_pending: false
-        production_print_approved: false
-        target_ppi: 600
-        registration: Whole native uniform0.98 and source translation8,8; one receiving-canvas XML view
-        superseded_by: 03_composition/foglar/006_007/P7W5-15.png
-        reason: Later author clarification requires each palm directly at a distinct raised elbow.
-    P7W5-10:
-      image: 03_composition/foglar/006_007/P7W5-10.png
-      name: P7W5 — široké úchopy, čistý stín10
-      sha256: 8e723b80eb50365c9c842307390ed05ee6df212f35400ee2d04f5b18cc9a7f30
-      native_size:
-      - 1293
-      - 1216
-      content: whole-tent-light-shadow-scene-used-through-receiving-canvas-view
-      members:
-      - tent
-      - spike
-      - petra
-      - single-shirt
-      age_years: 18
-      status: author-changes-requested-disabled-history
-      description: 'Fresh canonical-only scene10: two seated projected silhouettes, Petra whole head uncovered and
-        elbows bent. Spike grips widely separated to either side of her head; single shirt is a solid dark band
-        with no internal fold/seam/hem lines. Actual drawn band sits above the head and hands grip its opposite
-        ends, not an exact elbow contact measurement. Far helping arm partly overlaps shoulder projection; no claim
-        of separately visible whole arm contours. Whole native scene remains one tent object through receiving-canvas
-        XML view; no pixel edits or previous people as generation input.'
-      referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
-        object: P9W5-wide-hands-shadow-review
-        role: disabled-review-layer
-      provenance:
-        type: builtin-imagegen-fresh-canonical-shadow-repair
-        date: '2026-11-26'
-        actual_references:
-        - image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          role: NON-CHARACTER ENVIRONMENT ONLY; same native architecture/night/canvas bands, ALL former human/shirt
-            shadows completely excluded
-        - image: 04_objects/spike/foglar/spike-avatar-01.png
-          sha256: b255db8b6497eb4821791b7ed33d39dc58c7dbad8f5d25a2553d8694f1dd3e4d
-          role: DIRECT own canonical Spike identity/hair/ordinary adult build ONLY; no standing avatar pose or background
-        - image: 04_objects/petra/foglar/petra-avatar-01.png
-          sha256: 9776a3b12808e654eecdced5b183a035cb1341b8a7e90a5904d9103ac8bc21dd
-          role: DIRECT own canonical Petra head/hair and natural young-adult shoulder/torso/waist proportions ONLY;
-            no standing avatar pose/clothing-line modeling/background
-        environment_preparation:
-          image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          source: 03_composition/foglar/006_007/P7W5-02.png
-          source_sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
-          native_size:
-          - 1293
-          - 1216
-          native_crop_bands:
-          - - 0
-            - 0
-            - 1293
-            - 440
-          - - 0
-            - 440
-            - 360
-            - 965
-          - - 1025
-            - 440
-            - 1293
-            - 965
-          - - 0
-            - 965
-            - 1293
-            - 1216
-          empty_excluded_region:
-          - 360
-          - 440
-          - 1025
-          - 965
-          source_human_pixels_absent: true
-          all_pastes_unscaled_native_reference_preparation_only: true
-          production_source_unchanged: true
-        previous_person_pixels_attached: false
-        prompt: prompts/P7W5-wide-hands-flat-shadow-09.md
-        request_record: 00_draft/storyplot/P7W5-wide-hands-flat-shadow-2026-11-26-06/retry10-request.json
-        native_record: 00_draft/storyplot/P7W5-wide-hands-flat-shadow-2026-11-26-06/retry10-native.json
-        builtin_original: /Users/landrisek/.codex/generated_images/01a202f6-6886-7891-934b-0c1754c6568b/exec-24d4c9f9-e7bc-4a09-8fe9-d1d9eb74122a.png
-        native_png_unchanged: true
-        production_pixel_edits_or_resampling: false
-      review:
-        active_in_pages: false
-        author_drawing_approved: false
-        author_review_pending: false
-        production_print_approved: false
-        target_ppi: 600
-        registration: Whole native uniform0.98 and source translation8,8; one receiving-canvas XML view
-        changes_requested: Right helping arm too long; turn Petra and bring her raised arms closer to shorten reach.
-        superseding_proposal: 03_composition/foglar/006_007/P7W5-15.png
     P7W5-08:
       image: 03_composition/foglar/006_007/P7W5-08.png
       name: P7W5 — krátké zadání, tričko přes lokty08
@@ -1083,8 +2294,8 @@ styles:
         fold lines; no claim of perfectly flat featureless cloth. Whole native scene remains one tent object through
         receiving-canvas XML view; no pixel edits, character/limb split or previous scene input.'
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
+      - page: 02_pages/page10.xml
+        window: P10W5
         object: P9W5-simple-shadow-review
         role: disabled-approved-history-render-layer
       provenance:
@@ -1183,8 +2394,8 @@ styles:
         native scene remains one tent object; same old02 environment base shows outside the lit receiving-canvas
         XML view. No separate person/limb PNG and no production raster/head/alpha edits.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
+      - page: 02_pages/page10.xml
+        window: P10W5
         object: P9W5-elbows-shadow-review
         role: disabled-approved-history-render-layer
       provenance:
@@ -1262,195 +2473,6 @@ styles:
           base retained, no new global identity or production print approval
         record: 00_draft/storyplot/P7W5-shirt-at-elbows-2026-11-26-03/activation.json
         print_approved: false
-    P7W5-04:
-      image: 03_composition/foglar/006_007/P7W5-04.png
-      name: P7W5 — tričko pouze jako stín přes hlavu04
-      sha256: b3b1b1f607fa8a7aeea3322bd5db669fa94e9f95289849e6901ed370007c5140
-      native_size:
-      - 1294
-      - 1216
-      content: whole-tent-light-shadow-scene-used-through-receiving-canvas-view
-      members:
-      - tent
-      - spike
-      - petra
-      - single-shirt
-      age_years: 18
-      status: author-changes-requested
-      description: Fresh canonical silhouette scene; gathered shirt is a FLAT projection with same gray/hatching
-        as bodies, compactly over Petra head and own forearms. Spike one hand helps, other on own knee. Exactly2
-        own arms each, no phantom limb and no spread garment presentation.  Whole native scene remains one tent
-        object; same old02 environment base shows outside the lit receiving-canvas XML view. No separate person/limb
-        PNG and no production raster/head/alpha edits.
-      referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
-        object: P9W5-shirt-shadow-review
-        role: disabled-review-layer
-      provenance:
-        type: builtin-imagegen-fresh-canonical-shadow-repair
-        date: '2026-11-26'
-        actual_references:
-        - image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          role: NON-CHARACTER ENVIRONMENT ONLY; same native architecture/night/canvas bands, ALL former human/shirt
-            shadows completely excluded
-        - image: 04_objects/spike/foglar/spike-avatar-01.png
-          sha256: b255db8b6497eb4821791b7ed33d39dc58c7dbad8f5d25a2553d8694f1dd3e4d
-          role: DIRECT own canonical Spike identity/hair ONLY; no avatar pose/background/modeling
-        - image: 04_objects/petra/foglar/petra-avatar-01.png
-          sha256: 9776a3b12808e654eecdced5b183a035cb1341b8a7e90a5904d9103ac8bc21dd
-          role: DIRECT own canonical Petra identity/low ponytail ONLY; no avatar pose/background/modeling
-        - image: 04_objects/tent/ink/tent_ink.png
-          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
-          role: ACTUAL PEN TECHNIQUE ONLY; do not transfer people/layout/architecture
-        environment_preparation:
-          image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          source: 03_composition/foglar/006_007/P7W5-02.png
-          source_sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
-          native_size:
-          - 1293
-          - 1216
-          native_crop_bands:
-          - - 0
-            - 0
-            - 1293
-            - 440
-          - - 0
-            - 440
-            - 360
-            - 965
-          - - 1025
-            - 440
-            - 1293
-            - 965
-          - - 0
-            - 965
-            - 1293
-            - 1216
-          empty_excluded_region:
-          - 360
-          - 440
-          - 1025
-          - 965
-          source_human_pixels_absent: true
-          all_pastes_unscaled_native_reference_preparation_only: true
-          production_source_unchanged: true
-        previous_person_pixels_attached: false
-        prompt: prompts/P7W5-shirt-shadow-over-head-04.md
-        request_record: 00_draft/storyplot/P7W5-shirt-shadow-overhead-2026-11-26-02/request.json
-        native_record: 00_draft/storyplot/P7W5-shirt-shadow-overhead-2026-11-26-02/native.json
-        builtin_original: /Users/landrisek/.codex/generated_images/01a202f6-6886-7891-934b-0c1754c6568b/exec-587b9c8b-9b36-451c-8a63-99f97638b80a.png
-        native_png_unchanged: true
-        production_pixel_edits_or_resampling: false
-      review:
-        active_in_pages: false
-        author_drawing_approved: false
-        author_review_pending: false
-        production_print_approved: false
-        target_ppi: 600
-        registration: Uniform native scene0.98 plus original-source translation8,8 to seat projections on same floor;
-          whole scene/canvas view, not an anatomical resize
-      author_feedback:
-        date: '2026-11-26'
-        instruction: Vypadá to jako turban. Petra má zvednuté ruce a Spike jí přetahuje tričko přes lokty; dvě ruce
-          jeho a dvě její.
-        record: 00_draft/storyplot/P7W5-shirt-at-elbows-2026-11-26-03/request.json
-    P7W5-03:
-      image: 03_composition/foglar/006_007/P7W5-03.png
-      name: P7W5 — dva stíny, dvě vlastní paže každého
-      sha256: a8fdd4aa8015ca300dd26018136b89f8bdbe3ed360e76b8108162f98b9cacec5
-      native_size:
-      - 1294
-      - 1216
-      content: whole-tent-light-shadow-scene-used-through-receiving-canvas-view
-      members:
-      - tent
-      - spike
-      - petra
-      - single-shirt
-      age_years: 18
-      status: author-changes-requested
-      description: Fresh canonical silhouette scene; exactly2 Petra raised arms and2 Spike arms/one shared shirt,
-        smooth featureless Petra torso with no phantom arm. Whole native scene remains one tent object; same old02
-        environment base shows outside the lit receiving-canvas XML view. No separate person/limb PNG and no production
-        raster/head/alpha edits.
-      referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W5
-        object: P9W5-two-arms-review
-        role: disabled-review-layer
-      provenance:
-        type: builtin-imagegen-fresh-canonical-shadow-repair
-        date: '2026-11-26'
-        actual_references:
-        - image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          role: NON-CHARACTER ENVIRONMENT ONLY; same native architecture/night/canvas bands, ALL former human/shirt
-            shadows completely excluded
-        - image: 04_objects/spike/foglar/spike-avatar-01.png
-          sha256: b255db8b6497eb4821791b7ed33d39dc58c7dbad8f5d25a2553d8694f1dd3e4d
-          role: DIRECT own canonical Spike identity/hair ONLY; no avatar pose/background/modeling
-        - image: 04_objects/petra/foglar/petra-avatar-01.png
-          sha256: 9776a3b12808e654eecdced5b183a035cb1341b8a7e90a5904d9103ac8bc21dd
-          role: DIRECT own canonical Petra identity/low ponytail ONLY; no avatar pose/background/modeling
-        - image: 04_objects/tent/ink/tent_ink.png
-          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
-          role: ACTUAL PEN TECHNIQUE ONLY; do not transfer people/layout/architecture
-        environment_preparation:
-          image: 04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png
-          sha256: d6b9e6be88fe877759c2212041e4f2d130ea71d0fc2f5174cbd7241306c2d06d
-          source: 03_composition/foglar/006_007/P7W5-02.png
-          source_sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
-          native_size:
-          - 1293
-          - 1216
-          native_crop_bands:
-          - - 0
-            - 0
-            - 1293
-            - 440
-          - - 0
-            - 440
-            - 360
-            - 965
-          - - 1025
-            - 440
-            - 1293
-            - 965
-          - - 0
-            - 965
-            - 1293
-            - 1216
-          empty_excluded_region:
-          - 360
-          - 440
-          - 1025
-          - 965
-          source_human_pixels_absent: true
-          all_pastes_unscaled_native_reference_preparation_only: true
-          production_source_unchanged: true
-        previous_person_pixels_attached: false
-        prompt: prompts/P7W5-two-arm-shadows-03.md
-        request_record: 00_draft/storyplot/P7W5-shadow-two-arms-2026-11-26-01/request.json
-        native_record: 00_draft/storyplot/P7W5-shadow-two-arms-2026-11-26-01/native.json
-        builtin_original: /Users/landrisek/.codex/generated_images/01a202f6-6886-7891-934b-0c1754c6568b/exec-42356a14-58d3-477d-b4ca-2bff263db59c.png
-        native_png_unchanged: true
-        production_pixel_edits_or_resampling: false
-      review:
-        active_in_pages: false
-        author_drawing_approved: false
-        author_review_pending: false
-        production_print_approved: false
-        target_ppi: 600
-        registration: Uniform native scene0.98 plus original-source translation8,8 to seat projections on same floor;
-          whole scene/canvas view, not an anatomical resize
-      author_feedback:
-        date: '2026-11-26'
-        instruction: Tričko je venku ze stanu, není vidět jako stín; má si ho přetahovat nad hlavou, ne ho zvedat
-          jako oběť.
-        record: 00_draft/storyplot/P7W5-shirt-shadow-overhead-2026-11-26-02/request.json
     P2W5-empty-ink-01:
       image: 04_objects/tent/foglar/P2W5-empty-ink-01.png
       name: P2W5 — nová samostatná tent
@@ -1538,11 +2560,11 @@ styles:
         prkenná podlaha/lehátko/lampa. Připravená pod budoucí průhlednou kontaktní dvojici; po aktuálním požadavku
         zeleného podkladu je zatím vypnutá.
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W4
         object: tent
         role: prepared-context-reference-history
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W4
         object: P10W4-exit-background-01
         role: disabled-prepared-background
@@ -1607,23 +2629,23 @@ styles:
         celoplošný podklad.'
       native_bytes_alpha_unchanged: true
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: P10W1-tent-02
         role: active-front-close-render-layer
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: tent
         role: scene-reference
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: tent
         role: scene-reference
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: P10W2-tent-02
         role: active-render-layer
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W3
         role: own-canonical-parent-or-empty-environment-reference
       provenance:
@@ -1701,7 +2723,7 @@ styles:
         production_print_approved: false
       current_page8_assignment:
         windows:
-        - P8W6
+        - P9W6
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -1723,75 +2745,6 @@ styles:
           - 826
           - 1560
         source_approval_records_and_generation_names_historical_unchanged: true
-    P8W5-tent-01:
-      image: 04_objects/tent/foglar/P8W5-tent-01.png
-      sha256: 9ce49ddaae02d3b0a5b3c2102e487924bd0e8e76affc209b2aad4714aa43d596
-      native_size:
-      - 1254
-      - 1254
-      mode: RGB
-      status: retired-side-view-working-history
-      content: furnished-empty-background
-      members:
-      - tent
-      - plank-floor
-      - chest-edge
-      - lamp
-      description: Bližší prázdná kulisa stejné táborové ošetřovny, bez lehátka či lidí. Stan je plátěný na dřevěných
-        tyčích, prkenná podlaha, světlo původním vchodem vlevo.
-      native_bytes_alpha_unchanged: true
-      referenced_in:
-      - page: 02_pages/page10.xml
-        window: P10W1
-        object: P10W1-tent-01
-        role: retired-side-view-source-history
-      - page: 02_pages/page10.xml
-        window: P10W1
-        object: tent
-        role: retired-side-view-source-history
-      provenance:
-        type: builtin-imagegen-new-independent-layer
-        date: '2026-11-25'
-        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-b1443bc1-1edb-4777-933a-052ba7ed26c1.png
-        exact_request: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/room-request.json
-        actual_input_hashes:
-        - path: 04_objects/tent/foglar/P8W3-tent-06.png
-          sha256: c98cefc53a1e1222db53e9695d9f2325a5c06c86ec0d1c371b793eaa30611593
-        - path: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/room-registration-guide.png
-          sha256: 9b02ccd9fe2ad03be666cb2d493f210b45fd5d5d8152b2a9fbdf130a3e2c9201
-        - path: 04_objects/tent/ink/tent_ink.png
-          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
-        prompt: prompts/P8W5-prone-reading-layers-01.md
-        creation_record: 00_draft/storyplot/P8W5-prone-reading-layers-2026-11-25-06/creation.json
-        native_raster_unmodified: true
-        no_production_pixel_edit_resampling_or_paste: true
-        placement:
-          key: P8W5-tent-01
-          id: P8W5-tent-01
-          window: P8W5
-          image: 04_objects/tent/foglar/P8W5-tent-01.png
-          x: '870'
-          y: '1486'
-          scale: '0.7'
-          kind: panel
-          disabled: 'false'
-          layersDisabled: 'false'
-          label: Kulisa — stan a prkenná podlaha
-          notes: První samostatná pracovní kresba z výslovně schváleného návrhu. Nativní PNG/alpha beze změny, pouze
-            uniformní XML registrace. Žádné předem odvozené schválení nové kresby či tisku.
-          anchor: top_left
-      review:
-        author_approved_plan: true
-        author_requested_generation: true
-        author_approved_this_new_drawing: false
-        active_in_pages: false
-        status: first-working-proposal
-        effective_ppi: 428.5714285714286
-        production_target_ppi: 600
-        production_print_approved: false
-        superseded_by: P8W5-tent-02
-        retired_reason: author requests completely new front close angle due unnatural small hand
-        no_render_card_retained: true
     P8W3-camp-exterior-07:
       image: 04_objects/tent/foglar/P8W3-camp-exterior-07.png
       sha256: 5b4c794335e0af22c19594ea5d7e33f533c68abb87ef1069a1ab30880c57f9ef
@@ -1811,12 +2764,12 @@ styles:
         nativního PNG. Aktuálně před ním za průhledným vchodem samostatný geometrický pohled na bližší Adélu; původní
         celá trojice je vypnutá historie.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-camp-exterior-07
         role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: camp-exterior
         role: scene-reference
       - page: 02_pages/page4.xml
@@ -1888,8 +2841,8 @@ styles:
         lehátko s polštářem vpravo a celá levá hromádka košile/tmavých kraťasů/bílých slipů. Bez lidí. Odstraněn
         generátorem přidaný střední sloupek/spojka; nábytek a bod opory levé dlaně registrované jako schválený zdroj.'
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-tent-extracted-05
         role: inactive-history-render-layer
       provenance:
@@ -2441,14 +3394,32 @@ styles:
       - původní stan, vstup, lampa, truhla, deky, lehátko, lavice, podlaha a malá levá židle
       native_bytes_alpha_unchanged: true
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W5
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W5
         object: tent
         role: scene-reference
-      - page: 02_pages/page7.xml
-        window: P7W5
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W5
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W5
         object: P7W5-extracted-tent
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W5
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/page8.xml
+        window: P8W1
+        role: original-parent-of-active-white-working-view
+        active: false
+        indirect: true
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-01.json
       provenance:
         type: built-in-imagegen-author-requested-independent-decomposition
         generated_at: '2026-11-22'
@@ -2528,16 +3499,16 @@ styles:
       native_bytes_alpha_unchanged: true
       owned_contact_props: []
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: tent
         role: scene-reference
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-extracted-tent
         role: active-render-layer
-      - page: 02_pages/page8.xml
-        window: P8W2
+      - page: 02_pages/page9.xml
+        window: P9W2
         object: tent
         role: scene-reference
       provenance:
@@ -2598,13 +3569,21 @@ styles:
       owned_contact_props: []
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: tent
         role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-extracted-tent
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: built-in-imagegen-decomposition
         generated_at: '2026-11-22'
@@ -2625,6 +3604,11 @@ styles:
           přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
         new_visual_approval_inferred: false
         production_print_approved: false
+      use_history:
+      - role: original-source-parent-for-moved-neutral-white-view
+        white_working_variant: 04_objects/tent/foglar/P4W6-tent-05-white-base-LOCAL01.png
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-tent-05-white-base01.json
+        new_MODEL_calls: 0
     P3W3-tent-02:
       image: 04_objects/tent/foglar/P3W3-tent-02.png
       sha256: f74c5c2ed77bd8a139a8fb926d5e9292836359b91e3db2c984fda6e2322639ba
@@ -2691,11 +3675,15 @@ styles:
       - page: 02_pages/page6.xml
         window: P6W6
         object: P6W6-environment
-        role: active-render-layer
+        role: author-replaced-inactive-history
+        active: false
+        visibility_record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
       - page: 02_pages/page6.xml
         window: P6W6
         object: tent
-        role: scene-reference
+        role: author-replaced-inactive-history
+        active: false
+        visibility_record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
       provenance:
         type: deterministic-registered-source-layer-render
         created_at: '2026-11-22'
@@ -2787,6 +3775,21 @@ styles:
         sampling: 1452 x 968 page-grid composite at scale 1, 300 effective PPI; no new AI return, no invented source
           detail; all original source canvases remain unchanged.
         approval: Author approved this exact referenced appearance and requested four layers; no print approval.
+      placement_history:
+      - date: '2026-12-05'
+        page: 02_pages/page6.xml
+        window: P6W6
+        record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
+        scope: Author-requested working reuse of historical seated P7W1/current P8W1. Original native pixels/scales
+          and source-page use retained; no new pixel/global-canon/print approval.
+        active: false
+      local_derivatives:
+      - image: 04_objects/tent/foglar/P4W4-tent-12-white-LOCAL01.png
+        sha256: 2a5f546a38ec70ef9c956ba667d6ff8258e3f9b50a6ac4779e3536207a3db14c
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        record: 00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/P4W4-tent-12-white-base.json
+        operation: same96/240-neutral-white-working-base
+        new_MODEL_calls: 0
     P4W5-tent-11:
       image: 04_objects/tent/foglar/P4W5-tent-11.png
       sha256: a0a1bafb5fd3f5d6651e88fc8edbaf80aed79af4cec6f6c7d7824b4b0f24b102
@@ -2798,17 +3801,44 @@ styles:
       description: Původní pevné kulisy a vybavení P4W5, bez postav a malé misky na podlaze. Velký mycí lavor zůstává.
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: tent
         role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: P7W1-independent-tent
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: P7W1-table-foreground
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-from-P7W1-tent
+        role: retained-OFF-history-after-approved-LOCAL06
+        active: false
+        visibility_record: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/approval06.json
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-from-P7W1-table
+        role: retained-OFF-history-after-approved-LOCAL06
+        active: false
+        visibility_record: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/approval06.json
       provenance:
         type: built-in-imagegen-explicit-independent-P4W5-revision
         generated_at: '2026-11-22'
@@ -2851,6 +3881,19 @@ styles:
         window: P4W5
         mode: layers
         record: 00_draft/storyplot/P4W5-independent-layers-10/working-use.json
+      placement_history:
+      - date: '2026-12-05'
+        page: 02_pages/page6.xml
+        window: P6W6
+        record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
+        scope: Author-requested working reuse of historical seated P7W1/current P8W1. Original native pixels/scales
+          and source-page use retained; no new pixel/global-canon/print approval.
+        active: true
+      use_history:
+      - role: original-source-parent-for-moved-neutral-white-view
+        white_working_variant: 04_objects/tent/foglar/P4W5-tent-11-white-base-LOCAL01.png
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W5-tent-11-white-base01.json
+        new_MODEL_calls: 0
     P5W1-tent:
       image: 04_objects/tent/foglar/P5W1-tent.png
       sha256: a1b91a5be3bcbb3ba8e241d67f51bac49e4c04ec707629fddde15e142b1bb41f
@@ -2862,29 +3905,59 @@ styles:
       description: Prázdná původní široká ošetřovna s pevným vybavením pro samostatné postavy P5W1. Obsahuje lehátko,
         lavici, židli, truhlu, lampu, závěs, lavor a přípravný stolek s miskou; bez postav.
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: tent
         role: scene-reference
-      - page: 02_pages/page7.xml
-        window: P7W3
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-tent
         role: active-render-layer
-      - page: 02_pages/page7.xml
-        window: P7W3
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         via: 04_objects/petra/foglar/P7W3-Petra03-Spike03-WHOLE-bench-contact-06.png
         role: actualNONCHARACTER benchcrop context/edit input ONLY
         request: 00_draft/storyplot/P7W3-approved-pose-JOINT-bench-contact-2026-12-03-84/request-pair06.json
-      - page: 02_pages/page7.xml
-        window: P7W3
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         via: 04_objects/tent/foglar/P7W3-original-bench-removed-background-patch-01.png
         role: actualNONCHARACTER benchcrop context/edit input ONLY
         request: 00_draft/storyplot/P7W3-approved-pose-JOINT-bench-contact-2026-12-03-84/request-bg01.json
-      - page: 02_pages/page7.xml
-        window: P7W3
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         via: 04_objects/petra/foglar/P7W3-Petra03-Spike03-COMPACT-WHOLE-bench-supported-soles-07.png
         role: actualNONCHARACTER benchcrop context/edit input ONLY
         request: 00_draft/storyplot/P7W3-approved-pose-JOINT-bench-contact-2026-12-03-84/request-pair07.json
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
       members: []
       provenance:
         type: built-in-imagegen
@@ -3133,30 +4206,49 @@ styles:
         window: P6W5
         object: tent
         role: scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W5
         object: P6W5-tent
         role: active-render-layer
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: tent
         role: previous-scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: P6W6-tent
         role: inactive-history-layer
+        active: false
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: tent
         role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: tent
         role: scene-reference
-      - page: 02_pages/page17.xml
-        window: P17W2
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W2
         object: tent
         role: historical-generation-reference
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-space-original-tent01
+        role: active-byteexact-canonical-room-and-cot-uniform-view
+        record: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/assembly15.json
+        active: false
       provenance:
         type: built-in-imagegen-style-transfer
         generated_at: '2026-11-21'
@@ -3208,6 +4300,34 @@ styles:
         - 02_pages/page3.xml
         - 02_pages/page4.xml
         scope: Live scene references and shell layers only; transforms/visibility and frozen snapshots preserved.
+      generation_uses:
+      - request: 00_draft/archive/P6W6-modest-seated-pose-2026-12-05/request01.json
+        shared_actual_call_id: P6W6-modest-pose-01-20261205
+        input_sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+        role: NONCHARACTER original empty-tent cot construction/perspective ONLY
+        actual_direct_files_from_this_source: 1
+        not_an_additional_model_call: true
+        status: returned-clothed-pose-study
+        output: 04_objects/daniel/foglar/P6W6-Daniel15-pelvis-turn-modest-pose-native01-QA-briefs.png
+      - request: 00_draft/archive/P6W6-modest-seated-pose-2026-12-05/request02.json
+        shared_actual_call_id: P6W6-modest-pose-02-20261205
+        input_sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+        role: NONCHARACTER original empty-tent cot construction/perspective ONLY
+        actual_direct_files_from_this_source: 1
+        not_an_additional_model_call: true
+        status: blocked-output-no-image
+      - output: 04_objects/daniel/foglar/P6W6-Daniel15-canon-long-side-independent-native01.png
+        record: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/Daniel-creation01.json
+        role: actual direct NONCHARACTER camera/cot geometry
+        actual_shared_call_count: 1
+      - output: 04_objects/nurse/foglar/P6W6-nurse14-canon-aisle-independent-native01.png
+        record: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/nurse-creation01.json
+        role: actual direct NONCHARACTER camera/cot geometry
+        actual_shared_call_count: 1
+      - output: 04_objects/petra/foglar/P6W6-Petra03-canon-aisle-independent-native01.png
+        record: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/Petra-creation01.json
+        role: actual direct NONCHARACTER camera/cot geometry
+        actual_shared_call_count: 1
     P4W1-tent:
       image: 04_objects/tent/foglar/P4W1-tent.png
       description: Prázdný stan s původním úzkým lehátkem, podložkou a polštářem, se samostatně odebranou pracovní
@@ -3553,11 +4673,11 @@ styles:
       pixel_mode: RGB
       sha256: 992d04f4072775f9153558f2930c65b8005bcc6f9d8475d98261d4e0518dc504
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W3
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W3
         object: tent
         role: scene-reference
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W4
         object: tent
         role: canonical-scene-geometry-reference
@@ -3856,22 +4976,31 @@ styles:
         window: P6W5
         object: tent-curtain
         role: scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W5
         object: P6W5-tent-curtain
         role: active-render-layer
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: tent-curtain
         role: previous-scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: P6W6-tent-curtain
         role: inactive-history-layer
+        active: false
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: tent-curtain
         role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       provenance:
         type: built-in-imagegen-object-layer
         generated_at: '2026-11-21'
@@ -3912,14 +5041,26 @@ styles:
       owned_contact_props:
       - původní pevné kulisy, lehátko, podlaha a nízký lavor
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: tent
         role: historical-scene-reference
-      - page: 02_pages/page7.xml
-        window: P7W4
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-extracted-tent
         role: disabled-historical-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: built-in-imagegen-author-requested-decomposition
         generated_at: '2026-11-22'
@@ -3988,12 +5129,12 @@ styles:
         outside actual feathered wall-strip mask exact. Entire bench/clothesheap/entrance/lamp/chest/blankets/cot/pillow/floor
         keep original pixels. No figures inside asset; independent Daniel/nurse layers untouched.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-tent-wall-repair-06
         role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: tent
         role: scene-reference
       provenance:
@@ -4030,8 +5171,8 @@ styles:
           and background mask; no globalCanon/print approval
         production_print_approved: false
       current_page_opening:
-        page: 02_pages/page8.xml
-        window: P8W3
+        page: 02_pages/page9.xml
+        window: P9W3
         date: '2026-11-25'
         source_png_unchanged: true
         method: page-space clipPolygon complement; original gray doorway fill excluded only
@@ -4061,14 +5202,26 @@ styles:
       - dřevěné lehátko/matrace/polštář
       - truhla/deky/lampa/prkenná podlaha/lavor/levá židle
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-approved04-tent
         role: active-render-layer
-      - page: 02_pages/page7.xml
-        window: P7W4
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: tent
         role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: builtin-imagegen-approved-composition-decomposition
         source_image: 03_composition/foglar/004_005/P5W4-whole-scene-Petra-adult-avatar-04.png
@@ -4112,11 +5265,16 @@ styles:
       - environment-support
       content: MODEL-native originalNONCHARACTERcrop benchremoval/NOTfullenvironment/personscene
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-original-bench-removal-registered-background-view01
         role: active-registered-native-background-view-limitedpolygon
-        active: true
+        active: false
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        author_hidden_deferred: true
       provenance:
         type: builtin-noncharacter-original-benchremoval-crop-edit
         request: 00_draft/storyplot/P7W3-approved-pose-JOINT-bench-contact-2026-12-03-84/request-bg01.json
@@ -4147,417 +5305,6 @@ styles:
         author_approved_visible_P7W3_view: true
         author_visible_view_pixel_approved: true
         whole_native_outside_registered_polygon_approved: false
-    P7W3-approved-pose-joint-bench-contact-LOCAL-reference01:
-      image: 03_composition/foglar/006_007/P7W3-approved-pose-joint-bench-contact-LOCAL-reference01.png
-      sha256: bcb6934cbfce0e40ab402a7bdbee97cb176b96a3101b9f3a47a11f560ffa85ad
-      native_size:
-      - 1616
-      - 745
-      mode: RGBA
-      status: author-selected-LOCAL7-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W3-approved-Daniel15-head-neck-LOCAL-reference02.png
-      provenance:
-        type: LOCAL7 actualXMLart-render views inclsharedpaper; ONEphysicalbench inWHOLEjoinedpairbench
-        record: 00_draft/storyplot/P7W3-approved-pose-JOINT-bench-contact-2026-12-03-84/composition-assembly84.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_requested_wholebench_contactfix_insertion: true
-        exactnewnative_pixel_approved: true
-        approval_record: 00_draft/storyplot/P7W4-Petra03-canon-short-skirt-trio-2026-12-03-85/P7W3-author-approval85.json
-        production_print_approved: false
-        author_selected_current_visible_composition: true
-        approval_scope: Exactlastshown07+visibleBGpatch/currentplacement forP7W3 only; no globalcanon/printapproval
-        P7W3_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W3-approved-Daniel15-head-neck-LOCAL-reference02.png
-      use_history:
-      - window: P7W3
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W3-approved-Daniel15-head-neck-LOCAL-reference02.png
-        record: 00_draft/storyplot/P7W3-approved-LOCAL06-head-neck-activation-2026-12-03-93/approval93.json
-    P7W4-approved-trio02-smoothed-line-LOCAL-reference01:
-      image: 03_composition/foglar/006_007/P7W4-approved-trio02-smoothed-line-LOCAL-reference01.png
-      sha256: 39755e84856ee16b0b30528b480313f051bb047c1d591a6b3a2b4af3c0b74967
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-LOCAL4-art-view-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-extra-line-REMOVED-LOCAL-reference02.png
-      provenance:
-        type: LOCAL4 actualXMLart-render views inclsharedpaper, notMODEL/newavatar/flatprimary
-        record: 00_draft/storyplot/P7W4-selected02-right-thigh-line-Python-2026-12-03-86/composition-assembly86.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_selected_source02_and_requested_local_line_smoothing: true
-        exact_new_local_pixels_approved: false
-        approval_record: 00_draft/storyplot/P7W4-selected02-right-thigh-line-Python-2026-12-03-86/author-scope86.json
-        production_print_approved: false
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-extra-line-REMOVED-LOCAL-reference02.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-extra-line-REMOVED-LOCAL-reference02.png
-        record: 00_draft/storyplot/P7W4-upper-thigh-line-REMOVE-Python-2026-12-03-87/author-scope87.json
-    P7W4-approved02-UPPER-extra-line-REMOVED-LOCAL-reference02:
-      image: 03_composition/foglar/006_007/P7W4-approved02-UPPER-extra-line-REMOVED-LOCAL-reference02.png
-      sha256: 24514600fb25a8cea2241c52ed37fe62b35adc797fca0056525262cce7157cbc
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-LOCAL4-art-view-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-RIGHT-HALF-REMOVED-LOCAL-reference03.png
-      provenance:
-        type: LOCAL4 actualXMLart-render views inclsharedpaper, notMODEL/newavatar/flatprimary
-        record: 00_draft/storyplot/P7W4-upper-thigh-line-REMOVE-Python-2026-12-03-87/composition-assembly87.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_selected_source02_and_requested_local_line_smoothing: true
-        exact_new_local_pixels_approved: false
-        approval_record: 00_draft/storyplot/P7W4-upper-thigh-line-REMOVE-Python-2026-12-03-87/author-scope87.json
-        production_print_approved: false
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-RIGHT-HALF-REMOVED-LOCAL-reference03.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-RIGHT-HALF-REMOVED-LOCAL-reference03.png
-        record: 00_draft/storyplot/P7W4-upper-arc-RIGHT-HALF-REMOVE-Python-2026-12-03-88/author-scope88.json
-    P7W4-approved02-UPPER-arc-RIGHT-HALF-REMOVED-LOCAL-reference03:
-      image: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-RIGHT-HALF-REMOVED-LOCAL-reference03.png
-      sha256: df84ebd9923e0d6ebbec52248ccc040a16094b5e887a3d6f4bd1b5f00b5ee3ae
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-LOCAL4-art-view-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-FULL-to-ELBOW-REMOVED-LOCAL-reference04.png
-      provenance:
-        type: LOCAL4 actualXMLart-render views inclsharedpaper, notMODEL/newavatar/flatprimary
-        record: 00_draft/storyplot/P7W4-upper-arc-RIGHT-HALF-REMOVE-Python-2026-12-03-88/composition-assembly88.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_requested_right_half_arc_erasure: true
-        exact_new_local_pixels_approved: false
-        approval_record: 00_draft/storyplot/P7W4-upper-arc-RIGHT-HALF-REMOVE-Python-2026-12-03-88/author-scope88.json
-        production_print_approved: false
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-FULL-to-ELBOW-REMOVED-LOCAL-reference04.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-FULL-to-ELBOW-REMOVED-LOCAL-reference04.png
-        record: 00_draft/storyplot/P7W4-upper-arc-FULL-to-elbow-REMOVE-Python-2026-12-03-89/author-scope89.json
-    P7W4-approved02-UPPER-arc-FULL-to-ELBOW-REMOVED-LOCAL-reference04:
-      image: 03_composition/foglar/006_007/P7W4-approved02-UPPER-arc-FULL-to-ELBOW-REMOVED-LOCAL-reference04.png
-      sha256: 07a813e6f0db0477bcaf16e23a0a8bc0174d43482a16e59c61648332c9eb2f27
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-LOCAL4-art-view-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved02-THIGH-only-ELBOW-preserved-LOCAL-reference05.png
-      provenance:
-        type: LOCAL4 actualXMLart-render views inclsharedpaper, notMODEL/newavatar/flatprimary
-        record: 00_draft/storyplot/P7W4-upper-arc-FULL-to-elbow-REMOVE-Python-2026-12-03-89/composition-assembly89.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_requested_FULL_remaining_arc_to_ELBOW_erasure: true
-        exact_new_local_pixels_approved: false
-        approval_record: 00_draft/storyplot/P7W4-upper-arc-FULL-to-elbow-REMOVE-Python-2026-12-03-89/author-scope89.json
-        production_print_approved: false
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-THIGH-only-ELBOW-preserved-LOCAL-reference05.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved02-THIGH-only-ELBOW-preserved-LOCAL-reference05.png
-        record: 00_draft/storyplot/P7W4-thigh-only-ELBOW-restored-Python-2026-12-03-90/author-scope90.json
-    P7W4-approved02-THIGH-only-ELBOW-preserved-LOCAL-reference05:
-      image: 03_composition/foglar/006_007/P7W4-approved02-THIGH-only-ELBOW-preserved-LOCAL-reference05.png
-      sha256: 4578e14d92080fa631b63da325737f36fcc0987172ccb97b543c3331fd51513a
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-LOCAL4-art-view-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-approved-P7W4-use-now-superseded
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved-Spike04-current-trio-LOCAL-reference06.png
-        current_use_approval: 00_draft/storyplot/P7W4-Spike-short-hair-approved-2026-12-04-30/approval30.json
-      provenance:
-        type: LOCAL4 actualXMLart-render views inclsharedpaper, notMODEL/newavatar/flatprimary
-        record: 00_draft/storyplot/P7W4-thigh-only-ELBOW-restored-Python-2026-12-03-90/composition-assembly90.json
-        actual_ImageGen_calls_for_assembly: 0
-      review:
-        author_requested_thigh_only_elbow_preserved: true
-        exact_new_local_pixels_approved: true
-        approval_record: 00_draft/storyplot/P7W4-LOCAL10-author-approved-2026-12-03-91/approval91.json
-        production_print_approved: false
-        author_approved_current_P7W4_render: true
-        active_in_pages: false
-        current_use_window: P7W4
-        current_use_superseded_by: 03_composition/foglar/006_007/P7W4-approved-Spike04-current-trio-LOCAL-reference06.png
-        current_use_approval: 00_draft/storyplot/P7W4-Spike-short-hair-approved-2026-12-04-30/approval30.json
-    P7W3-approved-larger-head-LOCAL07-LOCAL-reference03:
-      image: 03_composition/foglar/006_007/P7W3-approved-larger-head-LOCAL07-LOCAL-reference03.png
-      sha256: 951ecc4fb4224c1e7a7498e156a99bcff5735824bb47ff6257e2150a490d379e
-      native_size:
-      - 1616
-      - 745
-      mode: RGBA
-      status: selected-approved-LOCAL9-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
-        role: historical-approved-P7W3-use-now-superseded
-        superseded_by: 03_composition/foglar/006_007/P7W3-approved-Spike04-Petra03-bench-LOCAL-reference04.png
-        current_use_approval: 00_draft/storyplot/P7W3-Spike-short-hair-approved-2026-12-04-28/approval28.json
-      provenance:
-        type: HONEST LOCAL9 actualXMLrender rasterviews +2TTF, notMODEL
-        record: 00_draft/storyplot/P7W3-approved-larger-head-LOCAL07-activation-2026-12-04-100/composition-assembly100.json
-        new_MODEL_calls: 0
-      review:
-        author_selected_current_visible_composition: true
-        exact_LOCAL07_and_placement_approved: true
-        approval_record: 00_draft/storyplot/P7W3-approved-larger-head-LOCAL07-activation-2026-12-04-100/approval100.json
-        global_canon_changed: false
-        production_print_approved: false
-        active_in_pages: false
-        current_use_window: P7W3
-        current_use_superseded_by: 03_composition/foglar/006_007/P7W3-approved-Spike04-Petra03-bench-LOCAL-reference04.png
-        current_use_approval: 00_draft/storyplot/P7W3-Spike-short-hair-approved-2026-12-04-28/approval28.json
-    P7W3-approved-Daniel15-head-neck-LOCAL-reference02:
-      image: 03_composition/foglar/006_007/P7W3-approved-Daniel15-head-neck-LOCAL-reference02.png
-      sha256: ffe22b3d00da78c52ac77e94a6bfd3d9ff2bc0a13d566bc0aea5584409661bd3
-      native_size:
-      - 1616
-      - 745
-      mode: RGBA
-      status: historical-approved-LOCAL6-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
-        role: historical-selected-LOCAL6-reference
-        active: false
-      provenance:
-        type: HONEST LOCAL6 actualXMLrender views, notMODEL
-        record: 00_draft/storyplot/P7W3-approved-LOCAL06-head-neck-activation-2026-12-03-93/composition-assembly93.json
-        new_MODEL_calls: 0
-      review:
-        author_selected_current_visible_composition: true
-        exact_LOCAL06_and_placement_approved: true
-        approval_record: 00_draft/storyplot/P7W3-approved-LOCAL06-head-neck-activation-2026-12-03-93/approval93.json
-        global_canon_changed: false
-        production_print_approved: false
-    P7W5-approved-Daniel15-glasses-open-shirt03-LOCAL-reference01:
-      image: 03_composition/foglar/006_007/P7W5-approved-Daniel15-glasses-open-shirt03-LOCAL-reference01.png
-      sha256: fa136ce40ae65898c05bca3020b5f2d4cb33ffd3889f233db0076bbd47045870
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-approved-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W5
-        role: historical-P7W5-context-before-Spike-hidden
-        active_in_pages: false
-        visibility_record: 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/author-visibility32.json
-      provenance:
-        type: HONEST LOCAL6 actualXMLrender views, notMODEL
-        record: 00_draft/storyplot/P7W5-approved-open-shirt03-activation-2026-12-03-95/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        author_selected_current_visible_composition: true
-        exact_selected_native_and_placement_approved: true
-        approval_record: 00_draft/storyplot/P7W5-approved-open-shirt03-activation-2026-12-03-95/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-        current_selected_reference: false
-        current_use_window: P7W5
-        current_use_superseded_by: 03_composition/foglar/006_007/P7W5-author-hidden-Spike-LOCAL-reference02.png
-        visibility_record: 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/author-visibility32.json
-    P8W1-approved-Daniel11-waist-LOCAL12-XML-reference01:
-      image: 03_composition/foglar/004_005/P8W1-approved-Daniel11-waist-LOCAL12-XML-reference01.png
-      sha256: 7faabba6c08c843fd3dccd2c6d61ce3abb207ee3bbd2b4d43ef9619e0a8a635e
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-author-requested-working-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-both-brief-edges-LOCAL13-XML-reference02.png
-      provenance:
-        type: HONEST LOCAL12 actualXML raster views +3 TTF operations, notMODEL
-        record: 00_draft/storyplot/P8W1-approved11-upper-brief-edge-Python-2026-12-04-108/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        source11_author_selected: true
-        working_LOCAL_edit_requested: true
-        exact_LOCAL_pixels_author_reviewed: false
-        approval_record: 00_draft/storyplot/P8W1-approved11-upper-brief-edge-Python-2026-12-04-108/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-        P8W1_selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-both-brief-edges-LOCAL13-XML-reference02.png
-      use_history:
-      - window: P8W1
-        selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-both-brief-edges-LOCAL13-XML-reference02.png
-        record: 00_draft/storyplot/P8W1-second-brief-edge-Python-2026-12-04-109/approval.json
-    P8W1-Daniel11-both-brief-edges-LOCAL13-XML-reference02:
-      image: 03_composition/foglar/004_005/P8W1-Daniel11-both-brief-edges-LOCAL13-XML-reference02.png
-      sha256: 5ef272e213f2d16403e08adbefd9b71ac4e99b985a0eb8e2563d72953a99296a
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-author-requested-working-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-thigh-hem-LOCAL16-XML-reference03.png
-      provenance:
-        type: HONEST LOCAL13 actualXML raster views +3 TTF operations, notMODEL
-        record: 00_draft/storyplot/P8W1-second-brief-edge-Python-2026-12-04-109/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        source11_author_selected: true
-        working_LOCAL_edit_requested: true
-        exact_LOCAL_pixels_author_reviewed: false
-        approval_record: 00_draft/storyplot/P8W1-second-brief-edge-Python-2026-12-04-109/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-        P8W1_selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-thigh-hem-LOCAL16-XML-reference03.png
-      use_history:
-      - window: P8W1
-        selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-thigh-hem-LOCAL16-XML-reference03.png
-        record: 00_draft/storyplot/P8W1-thigh-brief-hem-Python-2026-12-04-110/approval.json
-    P8W1-Daniel11-thigh-hem-LOCAL16-XML-reference03:
-      image: 03_composition/foglar/004_005/P8W1-Daniel11-thigh-hem-LOCAL16-XML-reference03.png
-      sha256: 04b219964eac42ecfbf378ffc85bfa4c0b4ae5aa10ccf97ff6d789212e367e2e
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-author-requested-working-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-two-strokes-LOCAL17-XML-reference04.png
-      provenance:
-        type: HONEST LOCAL16 actualXML raster views +3 TTF operations, notMODEL
-        record: 00_draft/storyplot/P8W1-thigh-brief-hem-Python-2026-12-04-110/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        source11_author_selected: true
-        working_LOCAL_edit_requested: true
-        exact_LOCAL_pixels_author_reviewed: false
-        approval_record: 00_draft/storyplot/P8W1-thigh-brief-hem-Python-2026-12-04-110/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-        P8W1_selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-two-strokes-LOCAL17-XML-reference04.png
-      use_history:
-      - window: P8W1
-        selected_reference_superseded_by: 03_composition/foglar/004_005/P8W1-Daniel11-two-strokes-LOCAL17-XML-reference04.png
-        record: 00_draft/storyplot/P8W1-remaining-brief-strokes-Python-2026-12-04-111/approval.json
-    P8W1-Daniel11-two-strokes-LOCAL17-XML-reference04:
-      image: 03_composition/foglar/004_005/P8W1-Daniel11-two-strokes-LOCAL17-XML-reference04.png
-      sha256: 2a528a933edc14c4678c2607612cdbb34efbf9a6661900dcba19e826ce7efa41
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-author-requested-working-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
-        role: current-selected-LOCAL-reference-not-flat-primary
-      provenance:
-        type: HONEST LOCAL XML reference:12 actual raster views +3 TTF operations, notMODEL
-        record: 00_draft/storyplot/P8W1-remaining-brief-strokes-Python-2026-12-04-111/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        source11_author_selected: true
-        working_LOCAL_edit_requested: true
-        exact_LOCAL_pixels_author_reviewed: false
-        approval_record: 00_draft/storyplot/P8W1-remaining-brief-strokes-Python-2026-12-04-111/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-    P7W4-approved05-upper-brief-hem-LOCAL11-XML-reference07:
-      image: 03_composition/foglar/006_007/P7W4-approved05-upper-brief-hem-LOCAL11-XML-reference07.png
-      sha256: 12c5f865fe4e33f05851318bdb061cd72137d94bd05b9a9ecaed81ee66f7e8e7
-      native_size:
-      - 790
-      - 745
-      mode: RGBA
-      status: selected-author-requested-working-LOCAL-reference-only
-      canonical: false
-      current_identity_authority: false
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        role: historical-selected-reference-not-flat-primary
-        superseded_by: 03_composition/foglar/006_007/P7W4-approved05-lower-brief-hems-LOCAL12-XML-reference08.png
-      provenance:
-        type: HONEST LOCAL XML reference:8 actual rasterviews +3 TTF operations, notMODEL
-        record: 00_draft/storyplot/P7W4-approved05-upper-brief-hem-Python-2026-12-04-114/composition-assembly.json
-        new_MODEL_calls: 0
-      review:
-        source05_author_selected: true
-        working_LOCAL_edit_requested: true
-        exact_LOCAL_pixels_author_reviewed: false
-        approval_record: 00_draft/storyplot/P7W4-approved05-upper-brief-hem-Python-2026-12-04-114/approval.json
-        global_canon_changed: false
-        production_print_approved: false
-        P7W4_selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved05-lower-brief-hems-LOCAL12-XML-reference08.png
-      use_history:
-      - window: P7W4
-        selected_reference_superseded_by: 03_composition/foglar/006_007/P7W4-approved05-lower-brief-hems-LOCAL12-XML-reference08.png
-        record: 00_draft/storyplot/P7W4-lower-brief-hem-Python-2026-12-04-115/approval.json
     P7W4-approved05-lower-brief-hems-LOCAL12-XML-reference08:
       image: 03_composition/foglar/006_007/P7W4-approved05-lower-brief-hems-LOCAL12-XML-reference08.png
       sha256: 423367b09e0e9fa9be9c0924dc11fad9770860e78dc42c69d368250d6caece37
@@ -4569,9 +5316,15 @@ styles:
       canonical: false
       current_identity_authority: false
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         role: current-selected-LOCAL-reference-not-flat-primary
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: HONEST LOCAL XML reference:8 actual rasterviews +3 TTF operations, notMODEL
         record: 00_draft/storyplot/P7W4-lower-brief-hem-Python-2026-12-04-115/composition-assembly.json
@@ -4586,6 +5339,502 @@ styles:
         author_selected_current_visible_composition: true
         exact_active_composition_pixels_author_approved: true
         exact_whole_placement_author_approved: true
+    P6W4-no-swim-invitation-ART-LOCAL04:
+      image: 03_composition/foglar/006_007/P6W4-no-swim-invitation-ART-LOCAL04.png
+      sha256: 36e9ee888bb95acf7cb3b5d7915535f896d6e2d41aaa8c181daa8dc718f16549
+      native_size:
+      - 762
+      - 717
+      mode: RGB
+      status: author-requested-working-LOCAL-dialogue-cut
+      canonical: false
+      current_identity_authority: false
+      content: LOCAL-art-only-XML-render-not-MODEL-not-flat-primary
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W4
+        role: current-selected-LOCAL-reference
+      provenance:
+        type: LOCAL-renderer-art-stack-view
+        actual_operands: 00_draft/archive/discard-approved-2026-12-04/P6W4-LOCAL04-recipe.json
+        new_MODEL_calls: 0
+        new_MODEL_input_uses: 0
+      review:
+        exact_new_pixels_author_reviewed: false
+        primary_artwork: false
+        global_canon_changed: false
+        production_print_approved: false
+    P7W1-shared01-background-registered-extraction01:
+      image: 04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png
+      sha256: 638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: approved
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-shared01-background-layer
+        role: active-empty-room-cot-below-three-independent-people
+      provenance:
+        type: builtin-imagegen-remove-people-empty-environment-derived-edit
+        creation_record: 00_draft/archive/P7W1-shared-scene-decomposition-2026-12-05/background-creation01.json
+        prompt: prompts/P7W1-shared01-extract-background-registered-layer01.md
+        native_source: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-aec9de43-0ec5-4ffe-bdce-8bc0012e07f3.png
+        actual_calls: 1
+        actual_direct_images:
+        - path: 03_composition/foglar/006_007/P7W1-Daniel15-Nurse14-Petra03-shared-care-scale-whole-native-01.png
+          sha256: 0a37f0e0ad05c31c5526a41bbb4ccca882b4ff6d91e53445d3dab323e1163188
+          role: SOLE exact author-accepted whole scene edit target; scale/identity/pose/registration authority
+        native_bytes_unchanged: true
+      review:
+        method: ImageGen source extraction / derived redraw, NOT a pixel-identical cutout
+        canvas_requested:
+        - 1293
+        - 1217
+        canvas_returned:
+        - 1293
+        - 1216
+        same_canvas_achieved: false
+        registration_method: whole-layer uniform scale and translation only; no PNG resize or body-part stretch
+        unseen_completion: null
+        author_approved_exact_new_pixels: true
+        global_canon_promoted: false
+        production_print_approved: false
+      author_approvals:
+      - date: '2026-12-05'
+        instruction: Použij
+        scope: Exact shown P7W1 use at recorded source hash/placement before Python waistband change only
+        record: 00_draft/archive/P7W1-Daniel-upper-hem-Python-2026-12-05/parent-composition-author-approval.json
+        sha256: 638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W1-cot-wall-head-end-chest-native01:
+      image: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native01.png
+      sha256: 0b17757b23e8ffe33d1dd649ed3774f4fd18b17b843bd7fe55661ab5d99c1da8
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      status: internal-QA-source
+      canonical: false
+      referenced_in: []
+      provenance:
+        type: builtin-imagegen-NONCHARACTER-background-object-edit
+        date: '2026-12-05'
+        native_source: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-55bfe88c-bce9-44d5-9808-fa4dd5e2dc76.png
+        prompt: prompts/P7W1-empty-background-cot-against-wall-head-end-chest-towel01.md
+        creation_record: 00_draft/archive/P7W1-cot-wall-background-2026-12-05/creation01.json
+        actual_calls: 1
+        actual_direct_images:
+        - path: 04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png
+          sha256: 638a6e23a26fcade85fd28661c61d9562f7d39f687dcd4559c2cc03056966178
+          role: SOLE empty background edit target, cot/pillow/floor registration authority; no people
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          role: NONCHARACTER actual pen-technique only
+        character_inputs: 0
+        native_bytes_unchanged: true
+      review:
+        people_absent: true
+        layout: far wall immediately behind long cot edge, one low head-end trunk behind pillow at LEFT with one
+          folded towel
+        registration: native generated pillow slightly changed; original cot/pillow/floor foreground retained via
+          exact native-source XML view
+        global_canon_promoted: false
+        author_approved_exact_new_pixels: false
+        production_print_approved: false
+      generation_uses:
+      - record: 00_draft/archive/P7W1-cot-wall-background-2026-12-05/creation02.json
+        role: actual sole empty edit target; source01 not author-rejected
+    P7W1-cot-wall-head-end-chest-native02:
+      image: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native02.png
+      sha256: e564fcd1dd6409976dd670bf4a6f40974968b6a6fca3637f5094011219a53209
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: working-source
+      canonical: false
+      referenced_in: []
+      provenance:
+        type: builtin-imagegen-NONCHARACTER-background-object-edit
+        date: '2026-12-05'
+        native_source: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-8445cb4e-1cbd-45f4-8e46-b419d9cefd18.png
+        prompt: prompts/P7W1-empty-background-head-end-chest-visible-towel-refine02.md
+        creation_record: 00_draft/archive/P7W1-cot-wall-background-2026-12-05/creation02.json
+        actual_calls: 1
+        actual_direct_images:
+        - path: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-native01.png
+          sha256: 0b17757b23e8ffe33d1dd649ed3774f4fd18b17b843bd7fe55661ab5d99c1da8
+          role: SOLE current empty background edit target; chest/towel-only edit
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          role: NONCHARACTER actual pen only
+        character_inputs: 0
+        native_bytes_unchanged: true
+      review:
+        people_absent: true
+        layout: one taller practical head-end chest behind pillow, single towel moved higher; cot remains against
+          canvas wall
+        author_approved_exact_new_pixels: false
+        global_canon_promoted: false
+        production_print_approved: false
+      generation_uses:
+      - output: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
+        role: EMPTY NONCHARACTER tent/cot/pillow/trunk/towel continuity only, no human content; reproject from above.
+        input_sha256: e564fcd1dd6409976dd670bf4a6f40974968b6a6fca3637f5094011219a53209
+        request: 00_draft/archive/P7W3-Daniel15-overhead-2026-12-05/request01.json
+        shared_actual_call_id: P7W3-Daniel15-overhead-20261205-01
+        actual_direct_files_from_this_source: 1
+        not_an_additional_model_call: true
+    P7W1-cot-wall-head-end-chest-LOCAL-background03:
+      image: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03.png
+      sha256: 35e9bf7a5f8a8f2ff5746ce385236ac014b7a905caa94e3dc2ffe229ca0d7c43
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      status: working
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-shared01-background-layer
+        role: retained-original-via-neutral-white-working-variant
+        active: false
+        via: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01.png
+      provenance:
+        type: LOCAL-native-grid-two-source-XML-background-assembly
+        recipe: 00_draft/archive/P7W1-cot-wall-background-2026-12-05/LOCAL-background-recipe03.json
+        actual_model_calls: 0
+        original_foreground_source: 04_objects/tent/foglar/P7W1-shared01-background-registered-extraction01.png
+        original_foreground_RGB_exact: true
+        new_optical_detail: false
+      review:
+        author_requested: true
+        author_approved_exact_new_pixels: false
+        global_canon_promoted: false
+        production_print_approved: false
+      LOCAL_derivation_history:
+      - output: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01.png
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/white-base-recipe01.json
+        operation: color-only-shared-white-base
+        new_MODEL_calls: 0
+      current_P7_color_use:
+        active_direct_original: false
+        white_working_variant: 04_objects/tent/foglar/P7W1-cot-wall-head-end-chest-LOCAL-background03-white-base-LOCAL01.png
+        native_approval_unchanged: true
+    P7W2-empty-head-end-tent-without-cot-native01:
+      image: 04_objects/tent/foglar/P7W2-empty-head-end-tent-without-cot-native01.png
+      sha256: 49215b9bdd6e9b23b7c8633b11f9fa99f7cf1902a99d18ffd6075fba1e27bd6f
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: required-NONCHARACTER-assembly-source
+      canonical: false
+      provenance:
+        type: builtin-NONCHARACTER-precise-object-edit
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png
+          role: NONCHARACTER empty room edit target, remove cot only
+          sha256: 0f4ad5e5f21d792836eefb04bd0fd7602a39111b02c535a7d61680d3ac527566
+          bytes: 2561942
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          role: NONCHARACTER actual pen only
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          bytes: 49521
+        actual_input_count: 2
+        prompt: prompts/P7W2-empty-head-end-tent-cot-removal01.md
+        prompt_sha256: 0d95c287fb2aee00873af2d1da6a636172ae28f6844bb2f5fdc9e3c94406955b
+        creation_record: 00_draft/archive/P7W2-joint-care-left-cot-2026-12-05/P7W2-empty-head-end-tent-cot-removal01-creation.json
+        character_inputs: 0
+        native_bytes_unedited: true
+    P7W2-left-cot-right-front-edge-native01:
+      image: 04_objects/tent/foglar/P7W2-left-cot-right-front-edge-native01.png
+      sha256: 292e6501ae45d8d487e4426ffb06a908caef3fc17e5ad376dd3b11dc831136f7
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      status: required-NONCHARACTER-assembly-source
+      canonical: false
+      provenance:
+        type: builtin-NONCHARACTER-precise-object-edit
+        actual_builtin_calls: 1
+        actual_direct_input_images:
+        - path: 04_objects/tent/foglar/P7W2-cot-left-NONCHARACTER-LOCAL-guide03.png
+          role: NONCHARACTER actual LOCAL cot-left guide EDIT TARGET, no people
+          sha256: cd96912f606935b8389a502ee09b2d7368805174c3b4b7fdeeeaec654bc3be48
+          bytes: 2193796
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          role: NONCHARACTER actual pen only
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          bytes: 49521
+        actual_input_count: 2
+        prompt: prompts/P7W2-left-cot-missing-right-front-edge-object-edit01.md
+        prompt_sha256: 43d0af7311e8a5117140dbc5a203ad63759cd961652061fca588bc08b62dc77f
+        creation_record: 00_draft/archive/P7W2-joint-care-left-cot-2026-12-05/cot-edge-creation01.json
+        character_inputs: 0
+        native_bytes_unedited: true
+    P7W2-cot-vacated-floor-LOCAL-background02:
+      image: 04_objects/tent/foglar/P7W2-cot-vacated-floor-LOCAL-background02.png
+      sha256: 3ccc4d4a11f2e81987d38550866a60c33202de1f21151df82f78a3c712c42c09
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      status: required-LOCAL-assembly-source
+      canonical: false
+      provenance:
+        type: LOCAL two-raster original-room / regenerated vacated-floor XML assembly
+        actual_model_calls: 0
+        recipe: 00_draft/archive/P7W2-joint-care-left-cot-2026-12-05/LOCAL-room-recipe02.json
+        new_optical_detail: false
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-pose14-empty-tent
+        role: active-existing-empty-no-cot-room-view
+        record: 00_draft/archive/P6W6-approved-pose-2026-12-05/assembly14.json
+        active: false
+    P7W2-cot-left-NONCHARACTER-LOCAL-guide03:
+      image: 04_objects/tent/foglar/P7W2-cot-left-NONCHARACTER-LOCAL-guide03.png
+      sha256: cd96912f606935b8389a502ee09b2d7368805174c3b4b7fdeeeaec654bc3be48
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      status: required-LOCAL-assembly-source
+      canonical: false
+      provenance:
+        type: LOCAL NONCHARACTER guide, exact cot native uniform translation into own empty room
+        actual_model_calls: 0
+        recipe: 00_draft/archive/P7W2-joint-care-left-cot-2026-12-05/LOCAL-cot-left-guide03.json
+        new_optical_detail: false
+    P7W2-cot-left-completed-LOCAL-background04:
+      image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png
+      sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      status: active-immutable-source-for-room-and-independent-bed-XML-views
+      canonical: false
+      provenance:
+        type: LOCAL two-raster original cot-left guide plus NONCHARACTER right-front edge edit only
+        actual_model_calls: 0
+        recipe: 00_draft/archive/P7W2-joint-care-left-cot-2026-12-05/LOCAL-background-recipe04.json
+        new_optical_detail: false
+      current_placement:
+        recipe: 00_draft/archive/P7W2-nurse03-activation-2026-12-05/placement06.json
+        current_view:
+          key: P7W2-joint-care-left-background04
+          id: P7W2-joint-care-left-background04
+          window: P7W2
+          image: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png
+          x: '907.632401315789'
+          y: '91'
+          scale: '0.586348684210526'
+          anchor: top_left
+          kind: panel
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Kulisa a lehátko — posun doleva
+        native_source_bytes_unchanged: true
+      use_history:
+      - date: '2026-12-05'
+        type: actual-builtin-direct-original-input
+        output: 04_objects/petra/foglar/P7W2-Petra03-forward-lean-disinfectant-independent-native02.png
+        record: 00_draft/archive/P7W2-Petra-leaning-behind-2026-12-05/creation01.json
+        actual_calls_counted_once: 1
+        scene: P7W2
+      - previous_status: proposal-P7W2-left-cot-background-OFF
+        record: 00_draft/archive/P7W2-bed-separated-order-2026-12-05/LOCAL-assembly13.json
+        same_source_now_in_two_complementary_XML_views: true
+      - page: 02_pages/page7.xml
+        window: P7W2
+        role: retained-native-source-current-LOCAL14
+        record: 00_draft/archive/P7W2-original-women-front-clip-2026-12-05/LOCAL-assembly14.json
+        same_source_alpha_and_whole_transform: true
+        author_selected_original_scene: true
+        new_MODEL_calls: 0
+      current_XML_views:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-joint-care-left-background04
+        role: complementary-room-view
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-bed-independent-source-view13
+        role: independent-bed-view
+      generation_uses:
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-hands-front-shared-native01.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation01.json
+        shared_generation_id: P7W2-Petra-nurse-bed-joint01-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        is_one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-hands-right-edge-shared-native02.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation02.json
+        shared_generation_id: P7W2-PNbed-edge02-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-both-edge-shared-native03.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation03.json
+        shared_generation_id: P7W2-PNbed-edge03-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra03-bottle-high-nurse14-rim-hands-shared-native04.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation04.json
+        shared_generation_id: P7W2-PNbed-edge04-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra-far-right-nurse14-rim-clearance-shared-native05.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation05.json
+        shared_generation_id: P7W2-PNbed-edge05-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      - output: 04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png
+        record: 00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/creation06.json
+        shared_generation_id: P7W2-PNbed-edge06-20261205
+        role: NONCHARACTER bed/pillow perspective only, no output room
+        actual_input_file_sha256: f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0
+        one_shared_call_not_per_catalog: true
+      referenced_in: []
+      LOCAL_derivation_history:
+      - output: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01.png
+        recipe: 00_draft/archive/P7-white-base-all-2026-12-06/white-base-recipe05.json
+        operation: color-only-shared-white-base
+        new_MODEL_calls: 0
+      current_P7_color_use:
+        active_direct_original: false
+        white_working_variant: 04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04-white-base-LOCAL01.png
+        native_approval_unchanged: true
+    P7W5-after-calf-insertion-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W5-after-calf-insertion-LOCAL01.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-author-requested-whole-window-translation
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: active-LOCAL-context-selected-Layers-native-card-OFF
+        active: true
+      provenance:
+        type: LOCAL-native-XML-translated-window-assembly
+        recipe: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W5-assembly01.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+        frame_paper_excluded: true
+      placement:
+        active: true
+        page: 02_pages/page7.xml
+        window: P7W5
+      review:
+        source_drawings_and_words_unchanged: true
+        translated_art_RGBA_exact: true
+        author_requested_relocation: true
+        production_print_approved: false
+    P7W6-after-calf-insertion-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-after-calf-insertion-LOCAL01.png
+      sha256: d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-author-requested-whole-window-translation
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: active-LOCAL-context-selected-Layers-native-card-OFF
+        active: true
+      provenance:
+        type: LOCAL-native-XML-translated-window-assembly
+        recipe: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W6-assembly01.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+        frame_paper_excluded: true
+      placement:
+        active: true
+        page: 02_pages/page7.xml
+        window: P7W6
+      review:
+        source_drawings_and_words_unchanged: true
+        translated_art_RGBA_exact: true
+        author_requested_relocation: true
+        production_print_approved: false
+    P5W3-tent-04-white-LOCAL01:
+      image: 04_objects/tent/foglar/P5W3-tent-04-white-LOCAL01.png
+      sha256: 4591f4410cf72d501d151b8328df3027bf100cbb3d10e57b326157c1741a91d0
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      canonical: false
+      status: active-author-requested-restoration-white-working-view
+      referenced_in:
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: P8W1-restored-P7W5-extracted-tent
+        role: active-native-render-view
+        active: true
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/author-request.json
+      provenance:
+        type: LOCAL-once-only-white-base
+        parent: 04_objects/tent/foglar/P5W3-tent-04.png
+        parent_sha256: 6fd53c1e1ea6e0c0fdf8bda7c0ddb6374d8c24ecf0c3bd58618d7471e53133e1
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+      current_review:
+        author_requested_existing_scene_restoration: true
+        new_pixel_approval: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P8W1-restored-apology-art-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png
+      sha256: cadbeec99a5089d54750d2c34a5681ec29ffe6bb8da1994d05d563a405f968a8
+      native_size:
+      - 766
+      - 721
+      mode: RGBA
+      canonical: false
+      status: active-selected-LOCAL-art-context-shared-lettering-outside
+      referenced_in:
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: P8W1-restored-apology-art-LOCAL01
+        role: current-selected-context-native-card-OFF
+        active: true
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/author-request.json
+      provenance:
+        type: LOCAL-native-XML-restored-art-assembly
+        recipe: 00_draft/archive/P7-apology-P8-restore-2026-12-06/P8W1-assembly01.json
+        actual_model_calls: 0
+        raster_views: 4
+        TTF_operations: 0
+        frame_paper_shared_lettering_excluded: true
+        antialias_guard_px: 4
+      current_review:
+        author_requested_restoration: true
+        primary_artwork: false
+        production_print_approved: false
   design_intent_dimensions_m:
     width: 4
     depth: 6

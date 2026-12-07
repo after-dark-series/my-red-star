@@ -1,0 +1,44 @@
+{
+  "author_request": "Je to ono, ale problem je spis navaznost na stan: postel tam byla u zdi a kuf s rucniky za ni",
+  "intent": "Fresh canonical common-scale trio, corrected to established fixed tent furniture layout; no previous people-scene input",
+  "mode": "builtin-imagegen",
+  "prompt": "prompts/P6W6-Daniel15-Nurse14-Petra03-tent-wall-chest-headroom-whole03.md",
+  "saved_prompt_sha256": "6783f9584ff211ea5554a7c4f7735c3e62345e6d65ae20d3fd7ca8c4b79e57f7",
+  "submitted_prompt_sha256": "7f1573c297d4b6dbae56fa6c51e741a51cdb25045b8bea693497352aa50a7eaa",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT whole Daniel15 face/body"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole selected nurse14 appearance face/body/uniform"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole approved Petra03 face/body/clothes"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+      "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+      "role": "DIRECT same three own native head crops, literal LOCAL board, no resampling"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P6W6-original-tent-layout-and-actual-pen-native-board01.png",
+      "sha256": "1ddaa58366fa30005a50981b4e316c4f1a1bd6ffedc2a35d8f0c3d3aad7ce32c",
+      "role": "NONCHARACTER binding original EMPTY TENT fixed layout plus actual pen; no prior people scene"
+    }
+  ],
+  "reference_board_recipe": "00_draft/archive/P6W6-tent-continuity-2026-12-05/reference-board01.json",
+  "reused_own_head_board_recipe": "00_draft/archive/P7W1-joined-care-scale-2026-12-05/reference-boards-recipe.json",
+  "direct_image_files": 5,
+  "literal_native_components": 8,
+  "actual_call_status": "prepared-not-called",
+  "prior_people_scene_inputs": 0,
+  "feedback_previous01": "author accepts common-scale people concept, requests room/furniture continuity correction; no new global body/face rejection or whole-scene approval inferred",
+  "global_canon_changed": false,
+  "targeted_change": "same binding original room layout; camera back and empty upper18percent to fit existing editable dialogue; no previous02 pixels attached"
+}

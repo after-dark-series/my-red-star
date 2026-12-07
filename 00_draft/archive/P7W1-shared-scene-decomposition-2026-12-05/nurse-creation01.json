@@ -1,0 +1,58 @@
+{
+  "task": "Author asks composition with each person separate after accepting common-scene scale",
+  "subject": "nurse",
+  "date": "2026-12-05",
+  "mode": "builtin-imagegen-edit",
+  "intent": "background-extraction/registered source edit, not fresh avatar redraw",
+  "prompt": "prompts/P7W1-shared01-extract-nurse-registered-layer01.md",
+  "prompt_sha256": "aa7793ad8f2f14f659b93f57ecf63925ee8528b097a273caf6697ab0c4b75bd3",
+  "inputs": [
+    {
+      "path": "03_composition/foglar/006_007/P7W1-Daniel15-Nurse14-Petra03-shared-care-scale-whole-native-01.png",
+      "sha256": "0a37f0e0ad05c31c5526a41bbb4ccca882b4ff6d91e53445d3dab323e1163188",
+      "role": "SOLE exact author-accepted whole scene edit target; scale/identity/pose/registration authority"
+    }
+  ],
+  "transparent_background": true,
+  "expected_source_canvas": [
+    1293,
+    1217
+  ],
+  "actual_call_status": "succeeded-one-builtin-one-source-edit-target",
+  "approval_scope": "new derived assets requested, not yet author pixel reviewed",
+  "note": "ImageGen extraction is a derived redraw, never claimed pixel-identical cutout.",
+  "actual_calls": 1,
+  "actual_input_uses": 1,
+  "output": {
+    "external_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-3c880d7b-8d4b-41bf-b615-b6ed7e3c658e.png",
+    "project_copy": "04_objects/nurse/foglar/P7W1-shared01-nurse-registered-extraction01.png",
+    "sha256": "47a0a681c57f4860a4bec11ed7f6d4377de912eb9150cfa36fe4c512c981d5f7",
+    "native_size": [
+      1409,
+      1116
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "native_bytes_alpha_unchanged": true
+  },
+  "qa": {
+    "method": "ImageGen source extraction / derived redraw, NOT a pixel-identical cutout",
+    "canvas_requested": [
+      1293,
+      1217
+    ],
+    "canvas_returned": [
+      1409,
+      1116
+    ],
+    "same_canvas_achieved": false,
+    "registration_method": "whole-layer uniform scale and translation only; no PNG resize or body-part stretch",
+    "unseen_completion": null,
+    "author_approved_exact_new_pixels": false,
+    "global_canon_promoted": false,
+    "production_print_approved": false
+  }
+}

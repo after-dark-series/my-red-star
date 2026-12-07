@@ -1,0 +1,765 @@
+{
+  "page": "page16",
+  "source": "02_pages/page16.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "1e54655c5db5c69e8c518215cc7e4271385be36f3918f5535e8b6f6a8704330e",
+  "layers": [
+    {
+      "path": "03_composition/foglar/010_011/P15W1-Adela11-shoes-off-approved-native-view01.png",
+      "sha256": "d1886334a1081ab1e1cdef1b9657b8859abe5abddca98a775a2c410900f68c7c",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/adela/foglar/Adela11-adult-removing-white-canvas-shoes-native-01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Adela11-adult-shoes-off-skirt-on-2026-12-04/creation-1-01.json; actual builtin native grid/no optical detail claim",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "returned_px": [
+          1536,
+          1024
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W1-approved-shoes-off-native-view",
+      "object": "P15W1-approved-shoes-off-native-view",
+      "window": "P16W1",
+      "visible_bounds_px": [
+        82,
+        91,
+        840,
+        804
+      ],
+      "visible_alpha_sha256": "fcd6738753c6328880a291b842805d528daf1b9a708b042d3095ec6be2c64f67",
+      "effective_ppi": [
+        430.6542056074766,
+        430.8555399719495
+      ],
+      "minimum_effective_ppi": 430.6542056074766,
+      "enlargement_headroom_at_300": 1.4355140186915887,
+      "required_native_px_at_minimum": [
+        1070,
+        713
+      ],
+      "required_native_px_at_target": [
+        2140,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W1-shoes-off-full-view-frame",
+      "object": "P15W1-shoes-off-full-view-frame",
+      "window": "P16W1",
+      "visible_bounds_px": [
+        67,
+        76,
+        855,
+        819
+      ],
+      "visible_alpha_sha256": "f5b161c236b22b4af7db3adb567bdd43b5bf1a45e97f97f8397cb098f7217199",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/P16W2-Adela-belt-art-LOCAL01.png",
+      "sha256": "ccbc6106570e26fa1badc0413c43973549978ae080a4e763bd2e2e59699066cb",
+      "native_px": [
+        758,
+        713
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        758,
+        713
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P16W2-Adela-belt-art-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "Actual LOCAL art-only three-raster XML render; no new model/detail; base plus generated belt plus same-source hands.",
+        "output_px": [
+          758,
+          713
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P16W2-belt-LOCAL-composition01",
+      "object": "P16W2-belt-LOCAL-composition01",
+      "window": "P16W2",
+      "visible_bounds_px": [
+        908,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "fb3ab4ec846f8c8e105ca017dbcaeb52dcfb59b95be1e6aca6f2864845445d30",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W2-skirt-ON-frame",
+      "object": "P15W2-skirt-ON-frame",
+      "window": "P16W2",
+      "visible_bounds_px": [
+        893,
+        76,
+        1681,
+        819
+      ],
+      "visible_alpha_sha256": "e5e55f3be7af12ff357fcb528f53c4dc119cf3aa0e7529dcd193b1fca6d5430b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png",
+      "sha256": "1a710f1df44de2a296e422307ab5a034adf49e0e3fdb223b28f289c05df36a03",
+      "native_px": [
+        1870,
+        841
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1870,
+        841
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01.png",
+        "operation": "observed",
+        "evidence": "actual builtin returned native byteexact; 00_draft/storyplot/After-kiss-clothes-order-heavy-basket-2026-12-03-97/native03.json",
+        "output_px": [
+          1870,
+          841
+        ],
+        "returned_px": [
+          1870,
+          841
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W2-retained-heavy-basket-barefoot-native",
+      "object": "P15W2-retained-heavy-basket-barefoot-native",
+      "window": "P16W3",
+      "visible_bounds_px": [
+        82,
+        871,
+        1666,
+        1584
+      ],
+      "visible_alpha_sha256": "8f4499ad4b0a880c6ce113e2d4a45113a03d069e47338e1bb0070cb2be100886",
+      "effective_ppi": [
+        353.9432176656152,
+        353.8569424964937
+      ],
+      "minimum_effective_ppi": 353.8569424964937,
+      "enlargement_headroom_at_300": 1.179523141654979,
+      "required_native_px_at_minimum": [
+        1585,
+        713
+      ],
+      "required_native_px_at_target": [
+        3170,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W2-afterkiss94-frame",
+      "object": "P15W2-afterkiss94-frame",
+      "window": "P16W3",
+      "visible_bounds_px": [
+        67,
+        856,
+        1681,
+        1599
+      ],
+      "visible_alpha_sha256": "c70cc17cdb4b05cffb7611e33526c8092ba2db0807a50412a7f616b21f59239d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/010_011/After-kiss-hop-work-P14W3-light-clothes-native-01.png",
+      "sha256": "90d62bf5f351af001f6fd32a65d08f15b0ae719aee65f6b2bd3c6253e737239e",
+      "native_px": [
+        1870,
+        841
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1870,
+        841
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/After-kiss-hop-work-P14W3-light-clothes-native-01.png",
+        "operation": "observed",
+        "evidence": "actual builtin returned native byteexact; 00_draft/storyplot/After-kiss-hop-work-light-clothes-2026-12-03-94/native03.json",
+        "output_px": [
+          1870,
+          841
+        ],
+        "returned_px": [
+          1870,
+          841
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W3-afterkiss94-native",
+      "object": "P15W3-afterkiss94-native",
+      "window": "P16W4",
+      "visible_bounds_px": [
+        82,
+        1651,
+        840,
+        1992
+      ],
+      "visible_alpha_sha256": "ecb370715074f3987ae5d65cc3efbe2f2039495a1481a1000a5187b8b72cfd75",
+      "effective_ppi": [
+        740.1055408970976,
+        739.8826979472141
+      ],
+      "minimum_effective_ppi": 739.8826979472141,
+      "enlargement_headroom_at_300": 2.466275659824047,
+      "required_native_px_at_minimum": [
+        758,
+        341
+      ],
+      "required_native_px_at_target": [
+        1516,
+        682
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P15W3-afterkiss94-frame",
+      "object": "P15W3-afterkiss94-frame",
+      "window": "P16W4",
+      "visible_bounds_px": [
+        67,
+        1636,
+        855,
+        2007
+      ],
+      "visible_alpha_sha256": "79526e1bff8fbfe12b1712a9373da824f2599602f207885c43d4b38797c66446",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/016_017/P16W5-reading-D15-own-face-one-Adela-navel-belly-headrest-whole-native05.png",
+      "sha256": "33ec0e1b6b4df187ed2d88912db66091a17416b68ff60d0ab5481fadb1370379",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/016_017/P16W5-reading-D15-own-face-one-Adela-navel-belly-headrest-whole-native05.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P16W5-reading-single-navel-D15-face-2026-12-05/creation05.json actual native whole output unchanged.",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "returned_px": [
+          1536,
+          1024
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P16W5-reading-D15-face-one-navel-proposal05",
+      "object": "P16W5-reading-D15-face-one-navel-proposal05",
+      "window": "P16W5",
+      "visible_bounds_px": [
+        908,
+        1651,
+        1666,
+        2156
+      ],
+      "visible_alpha_sha256": "5e1537abdf29e0ffaece97fcfbd1d53a3ddb76de185563a0b006bd07ae1b2d81",
+      "effective_ppi": [
+        607.915567282322,
+        608.3168316831683
+      ],
+      "minimum_effective_ppi": 607.915567282322,
+      "enlargement_headroom_at_300": 2.0263852242744065,
+      "required_native_px_at_minimum": [
+        758,
+        505
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1010
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P16W5-rest-frame",
+      "object": "P16W5-rest-frame",
+      "window": "P16W5",
+      "visible_bounds_px": [
+        893,
+        1636,
+        1681,
+        2171
+      ],
+      "visible_alpha_sha256": "92a7e311c159ce6140c292fa7b731e5ff0f21af43af691cc7b0aa90999c178f4",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page15-shoes-view-paper-tone",
+      "object": "page15-shoes-view-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        82,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "718df77be6a2d8453d1050d353553fc92765f1841a52b7baa49b1ab48c8cd9c1",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P16W5-rest-paper-tone",
+      "object": "P16W5-rest-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        908,
+        1651,
+        1666,
+        2156
+      ],
+      "visible_alpha_sha256": "714c893d457d7bb2953e2465597e8cd8a3ed53aa367f7a4944b5a8cb9d5c8ff5",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P16W5-reading-D15-face-one-navel-proposal05",
+    "P15W3-afterkiss94-native",
+    "P15W2-retained-heavy-basket-barefoot-native",
+    "P16W2-belt-LOCAL-composition01",
+    "P15W1-approved-shoes-off-native-view"
+  ],
+  "reserve_shortfalls": [
+    "P15W2-retained-heavy-basket-barefoot-native",
+    "P16W2-belt-LOCAL-composition01",
+    "P15W1-approved-shoes-off-native-view"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

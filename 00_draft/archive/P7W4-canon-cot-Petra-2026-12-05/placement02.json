@@ -1,0 +1,122 @@
+{
+  "type": "canonical rail-free cot and Petra support added, existing Daniel and background retained",
+  "window": "P7W4",
+  "aperture": [
+    908,
+    871,
+    1666,
+    1376
+  ],
+  "frame": [
+    892,
+    855,
+    1682,
+    1392
+  ],
+  "ordered_views": [
+    {
+      "key": "P7W4-POV-background-native01",
+      "id": "P7W4-POV-background-native01",
+      "window": "P7W4",
+      "image": "04_objects/tent/foglar/P7W4-approved-POV02-empty-tent-extraction-native01.png",
+      "x": "908",
+      "y": "870.8333333333334",
+      "scale": "0.4934895833333333",
+      "anchor": "top_left",
+      "kind": "panel",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Stanové pozadí"
+    },
+    {
+      "key": "P7W4-canonical-railless-bed02",
+      "id": "P7W4-canonical-railless-bed02",
+      "window": "P7W4",
+      "image": "04_objects/lehatko/foglar/P7W4-canonical-railless-low-POV-cot-extraction-native02.png",
+      "x": "908",
+      "y": "870.8333333333334",
+      "scale": "0.4934895833333333",
+      "anchor": "top_left",
+      "kind": "object",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Kanonické lehátko — bez zvýšeného čela"
+    },
+    {
+      "key": "P7W4-Petra03-palm-cot-support01",
+      "id": "P7W4-Petra03-palm-cot-support01",
+      "window": "P7W4",
+      "image": "04_objects/petra/foglar/P7W4-Petra03-cot-palm-support-extraction-native01.png",
+      "x": "1034.962890625",
+      "y": "954.5169270833335",
+      "scale": "0.384921875",
+      "anchor": "top_left",
+      "kind": "object",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Petra03 — dlaň opřená o lehátko"
+    },
+    {
+      "key": "P7W4-POV-legs-native01",
+      "id": "P7W4-POV-legs-native01",
+      "window": "P7W4",
+      "image": "04_objects/daniel/foglar/P7W4-approved-POV02-legs-extraction-native01.png",
+      "x": "908",
+      "y": "870.8333333333334",
+      "scale": "0.4934895833333333",
+      "anchor": "top_left",
+      "kind": "object",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Daniel — obě nohy z pohledu vleže"
+    }
+  ],
+  "Petra_registration": {
+    "factor_relative_to_bed_and_Daniel": 0.78,
+    "whole_scale": 0.384921875,
+    "petra_view": {
+      "key": "P7W4-Petra03-palm-cot-support01",
+      "id": "P7W4-Petra03-palm-cot-support01",
+      "window": "P7W4",
+      "image": "04_objects/petra/foglar/P7W4-Petra03-cot-palm-support-extraction-native01.png",
+      "x": "1034.962890625",
+      "y": "954.5169270833335",
+      "scale": "0.384921875",
+      "anchor": "top_left",
+      "kind": "object",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Petra03 — dlaň opřená o lehátko"
+    },
+    "palm_source_native_approx": [
+      555,
+      772
+    ],
+    "palm_target_bed_native_approx": [
+      690,
+      772
+    ],
+    "palm_target_page": [
+      1248.5078125,
+      1251.5559895833335
+    ],
+    "bed_native": "1536x1024 at unchanged whole base transform",
+    "native_sampling_ppi_Petra_nominal": 779.3789324132332
+  },
+  "Petra_whole_uniform_factor_relative_to_bed_and_Daniel": 0.78,
+  "support_palm_contact_bed_native_approx": [
+    690,
+    772
+  ],
+  "support_palm_contact_page": [
+    1248.5078125,
+    1251.5559895833335
+  ],
+  "Daniel_and_BG_raw_nodes_and_native_PNGs_exact": true,
+  "new_native_RGBA_unedited": true,
+  "no_part_stretch_or_face_paste": true,
+  "derived_extractions_not_pixelidentical_joint_cutouts": true,
+  "new_pixels_author_requested_working_not_unseen_approved": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

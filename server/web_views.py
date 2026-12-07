@@ -23,7 +23,7 @@ def document(name, body, body_class='', profile='mac', extra_head=''):
         body = header(profile) + body
     return f'''<!doctype html><html lang="cs"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(name)} · My Red Star</title>
-<link rel="stylesheet" href="/assets/workspace.css"><script src="/assets/page-preview.js" defer></script><script src="/assets/window-render.js" defer></script><script src="/assets/object-library.js" defer></script><script src="/assets/visibility-preview.js" defer></script><script src="/assets/layer-foglar.js" defer></script><script src="/assets/workspace.js" defer></script><script src="/assets/lazura-carousel.js" defer></script><script src="/assets/annotations.js" defer></script><script src="/assets/composition.js" defer></script><script src="/assets/layers-lazura.js" defer></script>{extra_head}</head>
+<link rel="stylesheet" href="/assets/workspace.css"><script src="/assets/page-preview.js" defer></script><script src="/assets/window-render.js" defer></script><script src="/assets/object-library.js" defer></script><script src="/assets/visibility-preview.js" defer></script><script src="/assets/layer-foglar.js" defer></script><script src="/assets/workspace.js" defer></script><script src="/assets/lazura-carousel.js" defer></script><script src="/assets/annotations.js" defer></script><script src="/assets/composition.js" defer></script><script src="/assets/composition-transforms.js" defer></script><script src="/assets/layers-lazura.js" defer></script>{extra_head}</head>
 <body class="{body_class}" data-profile="{profile}" data-preview-max="{PROFILES[profile]['preview_max']}">{body}</body></html>'''
 
 
@@ -230,6 +230,7 @@ def window(root, info, profile='mac', mode='composition'):
 <div class="layer-position"><label for="layer-x">Posun X<input id="layer-x" type="number" required step="any" min="-100000" max="100000"></label>
 <label for="layer-y">Posun Y<input id="layer-y" type="number" required step="any" min="-100000" max="100000"></label>
 <label for="layer-scale">Scale<input id="layer-scale" type="number" required step="any" min="0.000001" max="100"></label></div>
+<label for="layer-rotation">Otočení (°)<input id="layer-rotation" type="number" required step="any" min="-36000" max="36000"></label>
 <div class="layer-buttons"><button type="button" data-layer-step="-1">← Dozadu</button><button type="button" data-layer-step="1">Dopředu →</button></div>
 <p class="caption" data-layer-order>Pořadí vrstev: od pozadí k popředí.</p>
 <label class="layer-visible"><input type="checkbox" id="layer-visible"> Zobrazit vrstvu</label>
@@ -246,7 +247,7 @@ def window(root, info, profile='mac', mode='composition'):
 <p id="layer-brightness-help" class="caption">−100 černá · 0 původní · +100 bílá. Náhled se mění průběžně.</p>
 <div class="layer-buttons"><button type="button" data-layer-brightness-neutral>Původní světlost</button><button type="button" class="primary" data-layer-brightness-save disabled>Uložit do XML</button></div>
 </section></section>''' if mode == 'layers' else ''
-    composition_tools = ''
+    composition_tools = composition_transform_tools(base) if mode == 'composition' else ''
     reference_details = f'<details class="tool-section"><summary>Objekty a podklady</summary><div class="reference-grid">{object_cards(scene, base)}</div></details>' if mode == 'composition' else ''
     carousel_label = 'Reference pro příští generování' if mode == 'composition' else 'Vrstvy XML a uložená viditelnost'
     composition_data = f' data-composition-workspace="{base}"' if mode == 'composition' else ''
@@ -315,6 +316,23 @@ def layer_draft_controls():
 <p class="caption">Změny se uloží společně tlačítkem Uložit.</p><div>
 <button type="button" data-layer-draft-save>Uložit změny vrstev</button>
 <button type="button" data-layer-draft-reset>Zrušit změny vrstev</button></div></div>'''
+
+
+def composition_transform_tools(base):
+    return f'''<section class="composition-transform-tools" data-composition-transforms="{base}/composition/transforms">
+<button type="button" data-transform-open>Otočení a měřítko vložených vrstev</button>
+<section popover="auto" class="composition-transform-panel" role="dialog" aria-label="Vložené vrstvy" data-transform-panel>
+<header><strong>Vložené vrstvy</strong><button type="button" data-transform-close>Zavřít ×</button></header>
+<p data-transform-status role="status" aria-live="polite">Vyber vrstvu pro otočení nebo změnu měřítka.</p>
+<form hidden><label>Vložená vrstva<select data-transform-picker></select></label>
+<div class="layer-position"><label>Posun X<input data-transform-field="x" type="number" step="any" min="-100000" max="100000" required></label>
+<label>Posun Y<input data-transform-field="y" type="number" step="any" min="-100000" max="100000" required></label></div>
+<div class="layer-position"><label>Měřítko<input data-transform-field="scale" type="number" step="any" min="0.000001" max="100" required></label>
+<label>Otočení (°)<input data-transform-field="rotation" type="number" step="any" min="-36000" max="36000" required></label></div>
+<p class="caption">Náhled se mění průběžně. Otočení zachová uložený bod napojení vrstvy.</p>
+<div class="layer-buttons"><button type="button" data-transform-reset disabled>Zrušit změny</button>
+<button type="submit" class="primary" data-transform-save disabled>Uložit do XML</button></div></form>
+</section></section>'''
 
 
 def composition_controls(base):

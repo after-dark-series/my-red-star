@@ -1,0 +1,43 @@
+{
+  "operation": "restore-only-missing-original-supporting-arm-contour-pixels",
+  "source": "03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png",
+  "source_sha256": "636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b",
+  "donor": "03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png",
+  "donor_sha256": "dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4",
+  "mask": "05_masks/adela/foglar/P18W1-Adela-arm-contour-restore-native04.png",
+  "native_path": [
+    [
+      1030,
+      359
+    ],
+    [
+      1029,
+      367
+    ],
+    [
+      1029,
+      374
+    ],
+    [
+      1028,
+      382
+    ],
+    [
+      1028,
+      391
+    ],
+    [
+      1029,
+      401
+    ],
+    [
+      1029,
+      407
+    ]
+  ],
+  "corridor_width": 9,
+  "mask_intersection": "ONLY actual03-versus-original02 changed RGB pixels; no new line drawn",
+  "native_resampling": false,
+  "original_waist_and_leg_hem_erase_outside_arm_corridor_retained": true,
+  "new_MODEL_calls": 0
+}

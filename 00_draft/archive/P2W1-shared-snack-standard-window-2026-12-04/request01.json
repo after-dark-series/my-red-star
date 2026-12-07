@@ -1,0 +1,137 @@
+{
+  "author_request": "Podme na stranu 2 a dodržujme zavedený formát oken",
+  "author_scope_reply": "Pokračovat prvním oknem",
+  "window": "P2W1",
+  "status": "prepared-not-yet-called",
+  "mode": "builtin-fresh-whole-scene",
+  "prompt": "prompts/P2W1-train-shared-snack-D15-A11-P03-S04-whole01.md",
+  "prompt_sha256": "ce8e053976432e351f924ed4505d0556d90eb9a432dab238c4d631db001285b3",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "role": "Daniel15 direct whole FACE/BODY only; clean travel wardrobe per prompt",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "role": "Adela11 direct whole FACE/BODY and own wardrobe",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "role": "Petra03 direct whole FACE/BODY and own wardrobe",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W1-Spike03-BODY-own04-HEAD-native-board01.png",
+      "role": "Spike DIRECT native03 whole BODY and wardrobe LEFT; own current04 HEAD/HAIR ONLY RIGHT; source03 hair superseded",
+      "sha256": "527f19c1865a7c2ebdf8cab95a61bfcb49011f19ad32da3bfea22caab4655b56"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W1-empty-coupe-four-packs-pen-native-board01.png",
+      "role": "NONCHARACTER only: pack family TOP LEFT, empty compartment TOP RIGHT, actual pen BOTTOM LEFT; retain architecture/equipment, pen technique without lantern",
+      "sha256": "8160259d9cb2fedf360c9eb27013a543e49870be9c586bbda644524535602e92"
+    }
+  ],
+  "native_reference_boards": [
+    {
+      "path": "04_objects/workday-refs/foglar/P2W1-Spike03-BODY-own04-HEAD-native-board01.png",
+      "sha256": "527f19c1865a7c2ebdf8cab95a61bfcb49011f19ad32da3bfea22caab4655b56",
+      "size": [
+        1748,
+        1536
+      ],
+      "components": [
+        {
+          "source": "04_objects/spike/foglar/spike-avatar-check-stubble-03.png",
+          "sha256": "a3efc3245053eb00e83a4e937a683917673025d58b61ed0f452cdd498ed1a6b8",
+          "xy": [
+            0,
+            0
+          ],
+          "source_size": [
+            1024,
+            1536
+          ],
+          "native_1_to_1": true
+        },
+        {
+          "source": "04_objects/spike/foglar/spike-short-hair-canon-04.png",
+          "sha256": "59104b4950388b85758d66c62831304d3f20f04cf300165ab202eeb713cdc9be",
+          "xy": [
+            1024,
+            0
+          ],
+          "source_size": [
+            724,
+            1086
+          ],
+          "native_1_to_1": true
+        }
+      ],
+      "resampling": false,
+      "original_source_files_unchanged": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W1-empty-coupe-four-packs-pen-native-board01.png",
+      "sha256": "8160259d9cb2fedf360c9eb27013a543e49870be9c586bbda644524535602e92",
+      "size": [
+        2790,
+        1499
+      ],
+      "components": [
+        {
+          "source": "04_objects/backgrounds/foglar/train-four-closed-backpacks-family-native-01.png",
+          "sha256": "81141cc801f27a195e2c4953009b7bc50ab01fb371d694e46012fa04f8f27279",
+          "xy": [
+            0,
+            0
+          ],
+          "source_size": [
+            1536,
+            1024
+          ],
+          "native_1_to_1": true
+        },
+        {
+          "source": "04_objects/backgrounds/foglar/P1W2-train-real-empty-compartment-native-02.png",
+          "sha256": "67ccabf1e4ad54a010c3176dc4f490a89b4dc1c53882e5c07aa6ceb0b91d2a9b",
+          "xy": [
+            1536,
+            0
+          ],
+          "source_size": [
+            1254,
+            1254
+          ],
+          "native_1_to_1": true
+        },
+        {
+          "source": "04_objects/workday-refs/foglar/P4W1-tent-ink-copy-NONCHARACTER-pen-native01.png",
+          "sha256": "4ae06a9adc186126487471c06639eca87556534bb717c9625f77e5df748f70c9",
+          "xy": [
+            0,
+            1254
+          ],
+          "source_size": [
+            496,
+            245
+          ],
+          "native_1_to_1": true
+        }
+      ],
+      "resampling": false,
+      "original_source_files_unchanged": true
+    }
+  ],
+  "comparison_only_not_inputs": [
+    "03_composition/foglar/001/P1W5-Daniel14-restrained-thighs-book-loan-whole-03.png"
+  ],
+  "planned_frame": {
+    "x": 82,
+    "y": 91,
+    "width": 758,
+    "height": 713
+  },
+  "intended_status": "proposal-unapproved-inactive-pending-author-selection"
+}

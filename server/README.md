@@ -5,6 +5,13 @@
 replacing it. Configure `SERVER_PORT` in `.env` or the environment; explicit
 shell/Make values take precedence. The default differs from `graphic-novel`.
 
+Composition → Nástroje → **Otočení a měřítko vložených vrstev** edits the retained
+native stack, with a read-only live preview and explicit save. The
+`GET/PATCH /page/{page}/window/{window}/composition/transforms` and
+`POST .../composition/transforms/preview` operations share the Python renderer.
+Saving first validates native PPI, then retains a new LOCAL composition with its
+actual operands and immutable snapshot; the original PNGs remain editable.
+
 ## Frontend
 
 - `/`, `/mac`, `/iphone`: page index with desktop or phone presentation.
@@ -118,6 +125,14 @@ The server binds to `127.0.0.1`. Direct localhost access works without Caddy.
 [server/Caddyfile](Caddyfile) supplies an optional `my-red-star.localhost` proxy
 snippet for port 8770. Adding it to a shared proxy is a separate setup action;
 starting this application does not edit or restart a shared proxy.
+
+On this Mac, port 80 is currently owned by Tailscale Serve. The local
+`my-red-star.localhost` address routes to `127.0.0.1:8770` through the additional
+Serve Web key `my-red-star.localhost.tail9b53ab.ts.net:80`; Tailscale appends the
+tailnet suffix when matching HTTP hostnames. Keep the existing tailnet routes
+when maintaining this alias, and do not start a competing Caddy listener on
+port 80. The saved configuration and successful homepage, editor and asset
+checks are in [the routing repair record](../00_draft/archive/localhost-routing-fix-2026-12-06/verification.json).
 
 `SERVER_EXTERNAL_ORIGIN` can authorize an exact external origin for an existing
 private proxy. Host and Origin checks remain active; it does not change the

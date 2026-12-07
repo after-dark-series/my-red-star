@@ -1,0 +1,49 @@
+{
+  "author_request": "W1 a W2 bych dal stejne rozmerzy",
+  "panel_size": [
+    758,
+    713
+  ],
+  "P15W1_position": [
+    82,
+    91
+  ],
+  "P15W2_position": [
+    908,
+    91
+  ],
+  "before": {
+    "P15W1": {
+      "geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"82\" y=\"102\" />\n        <size width=\"1035\" height=\"690\" />\n        <clip x0=\"82\" y0=\"102\" x1=\"1117\" y1=\"792\" />\n      </geometry>\n      ",
+      "art": "<layer key=\"P15W1-approved-shoes-off-native-view\" id=\"P15W1-approved-shoes-off-native-view\" window=\"P15W1\" image=\"03_composition/foglar/010_011/P15W1-Adela11-shoes-off-approved-native-view01.png\" x=\"82\" y=\"102\" scale=\"0.673828125\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"82\" y0=\"102\" x1=\"1117\" y1=\"792\" />\n    </layer>\n    ",
+      "frame": "<layer key=\"P15W1-shoes-off-full-view-frame\" id=\"P15W1-shoes-off-full-view-frame\" window=\"P15W1\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"66\" y=\"86\" scale=\".5\" anchor=\"top_left\" label=\"Rám celého zouvání\" disabled=\"false\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"2134\" height=\"1444\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+    },
+    "P15W2": {
+      "geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"1206\" y=\"102\" />\n        <size width=\"460\" height=\"690\" />\n        <clip x0=\"1206\" y0=\"102\" x1=\"1666\" y1=\"792\" />\n      </geometry>\n      ",
+      "art": "<layer key=\"P15W2-skirt-ON-approved-native-view\" id=\"P15W2-skirt-ON-approved-native-view\" window=\"P15W2\" image=\"03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png\" x=\"1206\" y=\"102\" scale=\"0.44921875\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\" label=\"Adéla bosá, sukně u stehen — schválený záběr\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"1206\" y0=\"102\" x1=\"1666\" y1=\"792\" />\n    </layer>\n    ",
+      "frame": "<layer key=\"P15W2-skirt-ON-frame\" id=\"P15W2-skirt-ON-frame\" window=\"P15W2\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"1190\" y=\"86\" scale=\".5\" anchor=\"top_left\" label=\"Rám druhého okna převlékání\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"984\" height=\"1444\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+    }
+  },
+  "after": {
+    "P15W1": {
+      "geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"82\" y=\"91\" />\n        <size width=\"758\" height=\"713\" />\n        <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n      </geometry>\n      ",
+      "art": "<layer key=\"P15W1-approved-shoes-off-native-view\" id=\"P15W1-approved-shoes-off-native-view\" window=\"P15W1\" image=\"03_composition/foglar/010_011/P15W1-Adela11-shoes-off-approved-native-view01.png\" x=\"-217.404296875\" y=\"91\" scale=\"0.6962890625\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"82\" y0=\"91\" x1=\"840\" y1=\"804\" />\n    </layer>\n    ",
+      "frame": "<layer key=\"P15W1-shoes-off-full-view-frame\" id=\"P15W1-shoes-off-full-view-frame\" window=\"P15W1\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"66\" y=\"75\" scale=\".5\" anchor=\"top_left\" label=\"Rám celého zouvání\" disabled=\"false\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"1580\" height=\"1490\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+    },
+    "P15W2": {
+      "geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"908\" y=\"91\" />\n        <size width=\"758\" height=\"713\" />\n        <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      </geometry>\n      ",
+      "art": "<layer key=\"P15W2-skirt-ON-approved-native-view\" id=\"P15W2-skirt-ON-approved-native-view\" window=\"P15W2\" image=\"03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png\" x=\"908\" y=\"91\" scale=\"0.740234375\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\" label=\"Adéla bosá, sukně u stehen — schválený záběr\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+      "frame": "<layer key=\"P15W2-skirt-ON-frame\" id=\"P15W2-skirt-ON-frame\" window=\"P15W2\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"892\" y=\"75\" scale=\".5\" anchor=\"top_left\" label=\"Rám druhého okna převlékání\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"1580\" height=\"1490\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+    }
+  },
+  "source_raster_operations": 0,
+  "MODEL_calls": 0,
+  "crop_direction": {
+    "W1": "Uniform full-height fit and lateral crop biased to native x430; complete person, hands, bare foot/shoe and hat remain visible. Background side/basket removed by viewport only.",
+    "W2": "Uniform full-width closer crop from native y0 through approximately963px; face/hands/waistband emphasized, lower legs and feet outside panel. Full native and P17 fullbody use unchanged."
+  },
+  "native_bytes_unchanged": true,
+  "work_rows_RGBA_exact": true,
+  "all_old_frozen_RAW_exact": true,
+  "global_canon_changes": 0
+}

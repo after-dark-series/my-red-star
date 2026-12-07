@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "author_request": "Zkusme navrhnout úplně nezávislou kompozici: stará zrezlá vana, Daniel do ní lije vodu z velkého kýblu čelem ke čtenáři a zády ke čtenáři do ní vstupuje Adéla.",
+  "scope": "standalone unplaced proposal, no page assignment or activation",
+  "actual_prompt": "prompts/Barn-rusty-bathtub-Daniel-front-Adela-back-independent01.md",
+  "prompt_sha256": "898bd978e19016edd4fa4ec520e5a01affe888dcac9174a144fef6c359cf515b",
+  "actual_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE current Daniel15 face/head/hair/body/glasses; new action/clothes from text"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "native_size": [
+        370,
+        330
+      ],
+      "mode": "RGBA",
+      "role": "SAME Daniel15 lossless own head detail, crop330,0-700,330"
+    },
+    {
+      "path": "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png",
+      "sha256": "a0a43ed5cf43e54f87b0adbfbfd72f7108387160cfc0956bc857183c229798a5",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "role": "DIRECT WHOLE approved additional hop-field Adela12 own face/body/build/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png",
+      "sha256": "87592729e014f57d1a7f2a148093b130946f567e77dccb9fb9284cd6a1b91ca2",
+      "native_size": [
+        400,
+        410
+      ],
+      "mode": "RGBA",
+      "role": "SAME Adela12 lossless own head/hat detail, crop360,0-760,410"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ],
+      "mode": "RGB",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "expected_tool": "builtin image_gen.imagegen",
+  "prior_scene_or_candidate_input": false,
+  "head_crops_exact_to_own_sources": true,
+  "precall_page_hashes": {
+    "02_pages/page9.xml": "dc521e3a2eb1934e901bfc9f44ac9d704e30e545ffa2d26725e325b471a7fe9e",
+    "02_pages/page8.xml": "d55d4fad4a6c3e6a64dda986aeb1125a3a4dcf42888dd19326150a6d58300f9a",
+    "02_pages/page18.xml": "cf683effa14303ec65df334c06aae4dd0ab4a371933754dd0f6ec59d8fd88e4c",
+    "02_pages/page6.xml": "69c8e19d052c09aa372f42887f3e1bf0078324a2b82cb45942885374c1d5b4bd",
+    "02_pages/page14.xml": "1f3c78843867342dad8c146c639b4f7e196555a4f3b28656f1b9824e415937e8",
+    "02_pages/page15.xml": "561727aa1a9ff76eac02430379d86727370060c89f2700238f599e1e6f71b97b",
+    "02_pages/page7.xml": "ac79353cf97db2c28ed8beae1f2f7bde4385d73c782a737c9c46aead2633d6e6",
+    "02_pages/page5.xml": "06e4a2ab01d7117d7f8b2969d8705067504038f7cd9d47e4ba6cc5d0da9fab1b",
+    "02_pages/page17.xml": "564364d0011a8bcb19d0c539bd327fd3848d9e8cccef944e69a2e9ea182dfbc1",
+    "02_pages/page16.xml": "f58f17c6ef6e0e8a6cad0e696dadd94fdc184c3893dec9a6f9a14ba57cfae7d6",
+    "02_pages/page4.xml": "f6354138fe7e78d84fce0de46b640268d5a523154e1d10405660301b31bf9270",
+    "02_pages/page13.xml": "c1f403f00266063453c9b04a55b4fa6f06014a3e9a962554186bdd1e0e79f4f0",
+    "02_pages/page1.xml": "5957f46c2241d099a5ec117eea7586bc1d6b5c7f82a1ddc07d0f8eecd5089208",
+    "02_pages/page3.xml": "a480c4f0e530d005ec848e7f6852781598275efcb7934e2020903576090825c5",
+    "02_pages/page10.xml": "f36b9157714387b3c70293ffea50ea854ae8e1915f7b30d4d3ef2f7339bd7421",
+    "02_pages/page2.xml": "ae9a85ebd6588bf66b18a3306128c7577719d06996895082168e65a5d767f3a5"
+  },
+  "precall_canon_source_hashes": {
+    "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+    "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+    "04_objects/adela/foglar/Adela-P17W3-selected-appearance-canon-proposal12.png": "a0a43ed5cf43e54f87b0adbfbfd72f7108387160cfc0956bc857183c229798a5",
+    "04_objects/workday-refs/foglar/SAME-Adela-chmel12-native-head.png": "87592729e014f57d1a7f2a148093b130946f567e77dccb9fb9284cd6a1b91ca2",
+    "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41"
+  },
+  "precall_lineage_sha256": "844ff6388c837bb070a51c660fe115b74fab6bec483d5334c15f610587d93f94"
+}

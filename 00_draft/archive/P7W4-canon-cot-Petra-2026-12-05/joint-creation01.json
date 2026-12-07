@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-05",
+  "type": "fresh-direct-original-Petra03-canonical-empty-cot-contact-joint",
+  "author_request": "Podívej se na kánonickou postel, která nemá žádný viditelný zábradlí a vytvoř tu a doplň k ní Petru, která se o ni opírá rukou.",
+  "prompt": "prompts/P7W4-Petra03-canonical-railless-cot-contact-joint01.md",
+  "submitted_prompt": "Use case: illustration-story.\nCreate ONE coherent contact composition on genuine transparent RGBA, landscape3:2 /1536x1024 canvas: an EMPTY LOW INFIRMARY COT and Petra03 leaning a hand on its FAR mattress edge. NO patient or other person.\nCAMERA: From a reclining patient's eyes at the HEAD end, only about10cm above the mattress, looking almost horizontally towards the FOOT end. The mattress/sheet fills the LOWER foreground and recedes to an OPEN far edge around nativeY780. Far mattress corners aboutX350 andX1200; foreground width extends to both lower canvas corners. The sheet must remain beneath later separate feet aroundY890. Same low lying eye-level perspective throughout.\nCOT FAMILY: Match the directly attached approved EMPTY cot02: simple low wooden support UNDER a thin mattress, quiet WHITE sheet with sparse natural folds. ABSOLUTELY NO HEADBOARD, FOOTBOARD, RAISED END RAIL, SAFETY RAIL, POSTS, UPRIGHTS, STRAPS or BRACKETS above the mattress. The far end is a FREE FLAT mattress edge, with only a narrow thickness/support below its top surface. No wall bar drawn as if part of the cot. Its pillow belongs BEHIND the viewer's head and is OUTSIDE this looking-to-the-feet crop; NO pillow at the far end. Furniture, not a table or hospital metal bed. Do not copy the reference's reversed pillow position into this camera.\nPETRA03: Exactly18-year-old ADULT student, standing just BEYOND the far foot end on the floor, gently leaning forward FROM THE HIPS. Own RIGHT bare palm rests FLAT and bears a little weight on the far mattress edge nearX760,Y790; connected relaxed shoulder/elbow/wrist and fingers across the top surface, visible real contact, no hovering. Own LEFT hand holds ONE small upright dark-glass disinfectant bottle near her waist. Her head/upper torso are visible above the far edge BETWEEN later unseen foreground knees. Keep her centered aroundX770 with head roughlyY220-400, ordinary adult head about150-180px high, shoulders about300px wide; correct receding scale for a woman standing near the foot of an adult cot, not a huge foreground head or miniature doll. Mattress naturally occludes her pelvis/lower legs. Slight calm closed-mouth attentive expression, looking towards the reclining viewer/near patient.\nUse her OWN light side-parted waves, loose side lock and LOW wavy ponytail; own soft oval face, eyes/nose/mouth/jaw from her originals. White collared TWO-POCKET shirt, sleeves rolled to elbows, dark triangular Pioneer scarf, belt and short dark A-line skirt where visible. No nurse uniform, medical cross, second woman or different hair. Keep young adult body ratios; do not compress the torso to fit.\nINPUT1 DIRECT WHOLE ORIGINAL Petra03 supplies her own face/BODY/wardrobe. INPUT2 native HEAD of SAME Petra03 supplies own face/hair only. INPUT3 approved EMPTY canonical cot02 supplies NONCHARACTER furniture family only, adapt the camera and keep its flat rail-free form. INPUT4 actual NONCHARACTER pen-only crop supplies line technique. NO previous people scene/candidate is supplied. Foreground Daniel legs will be retained separately; DO NOT draw them here.\nEconomical varied BLACK hand-drawn contours, quiet opaque WHITE skin/shirt/sheet, selective black scarf/skirt shadows and sparse short directional hatching. Subtle ivory drawing interiors, genuine alpha0 around/between silhouette outside the cot and Petra. No tent wall, room, floor, ground shadows, backdrop, halo, lettering or frame. Keep the whole1536x1024 source canvas and modest margin above Petra's head.\n",
+  "prompt_sha256": "7fe77c8e7b280f0a109afc4f4bd1c7cfab2a8fe14dc81cdb199a63b0024bd969",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "role": "DIRECT WHOLE original Petra03 face/BODY/wardrobe",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "bytes": 1293189
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png",
+      "role": "SAME own native Petra03 HEAD/HAIR",
+      "sha256": "8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884",
+      "bytes": 174502
+    },
+    {
+      "path": "04_objects/lehatko/foglar/P8W5-lehatko-02.png",
+      "role": "NONCHARACTER approved EMPTY frontal cot02 furniture family, rail-free, reproject to head-end low POV",
+      "sha256": "d3a9addd1e5b64703cb8787f2d08446f1b76e5dd646cbc83b46bdac85ffa96cd",
+      "bytes": 1123424
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "NONCHARACTER actual pen only",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "bytes": 49521
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "previous_people_scene_inputs": 0,
+  "Daniel_inputs": 0,
+  "state": "returned",
+  "intent": "new coherent bed/Petra hand contact, then separate native layers; existing Daniel layer untouched",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 4,
+  "native_output": "04_objects/petra/foglar/P7W4-Petra03-canonical-railless-cot-contact-joint-native01.png",
+  "native_sha256": "8c013db54f848cfe449d52f4473330270705651e3f0402b7a0470466129e3654",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-9ca55a1d-d23c-4b27-a1a7-7e1a6a58671d.png",
+  "native_byteexact_tool_output": true,
+  "author_new_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

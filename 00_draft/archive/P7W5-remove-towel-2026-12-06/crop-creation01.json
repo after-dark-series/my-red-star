@@ -1,0 +1,35 @@
+{
+  "tool": "built-in image_gen",
+  "actual_model_calls": 1,
+  "actual_image_inputs": 1,
+  "direct_inputs": [
+    {
+      "path": "00_draft/archive/P7W5-remove-towel-2026-12-06/inputs/towel-hands-clothing-only-native-crop.png",
+      "sha256": "c17071fa06d41daebe720a56e51e20615a3e5210b9eca00cbceb42123893dec1",
+      "native_size": [
+        330,
+        370
+      ],
+      "role": "SOLE native small towel/hands/clothing crop edit target"
+    }
+  ],
+  "prompt": "prompts/P7W5-remove-towel-hands-clothing-crop02.md",
+  "prompt_sha256": "26e04ced86c726214712e4dca651d534fbc78096de86434751b9b8a461db5b31",
+  "external_native": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-57c9a313-c56e-440e-9bd0-0032eb6640e6.png",
+  "project_native": "04_objects/daniel/foglar/P7W5-no-towel-hands-clothing-patch-native01.png",
+  "sha256": "7d894de4b71fae00c779e8df15b1a2d16b1d4c83763152f727aeab747715ac82",
+  "native_size": [
+    1184,
+    1328
+  ],
+  "mode": "RGBA",
+  "alpha_range": [
+    0,
+    254
+  ],
+  "native_bytes_unchanged": true,
+  "scope": "ONLY small towel/hands/clothing crop; no full-figure or head generation",
+  "new_global_avatar_inputs": 0,
+  "author_reviewed": false,
+  "production_print_approved": false
+}

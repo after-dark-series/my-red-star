@@ -1,0 +1,8 @@
+{
+  "scope": "Own unpubished geometric outline QA only, all MODEL native pixels and pre-task artifacts exact",
+  "issue": "ellipse touched canvas top and MinFilter clamped white interior across top stroke",
+  "correction": "6 nativepx zero-alpha padding around ellipse before inner-border construction",
+  "before_shape_sha256": "f37ecb6236524c2e92c87eec744e9c16b3834ccac2ef9530e679494ae2e15352",
+  "before_proof_sha256": "db08957503e7b162ecc285b2eb51b590e05a8c03aece7def14fdbd174c6ba9ba",
+  "new_MODEL_calls": 0
+}

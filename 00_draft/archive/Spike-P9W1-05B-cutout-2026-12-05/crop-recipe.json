@@ -1,0 +1,135 @@
+{
+  "operation": "LOCAL native RGB crop plus manual anatomical alpha silhouette, no RGB redraw/resampling",
+  "source": "03_composition/foglar/008_009/P9W1-05B.png",
+  "source_sha256": "d3876bbe582b8cbe89098f17ac59b88cc9cb8af7ab2f6f3ed9c982cef2b7f592",
+  "source_size": [
+    1024,
+    1024
+  ],
+  "source_subject": "Spike, first/leftmost curly-haired adult male in supplied scene",
+  "stored_in_Daniel_by_explicit_author_request": true,
+  "initial_box": [
+    151,
+    574,
+    197,
+    645
+  ],
+  "final_native_crop_box": [
+    151,
+    574,
+    197,
+    642
+  ],
+  "native_polygon_in_source": [
+    [
+      161,
+      576
+    ],
+    [
+      166,
+      575
+    ],
+    [
+      177,
+      575
+    ],
+    [
+      183,
+      577
+    ],
+    [
+      188,
+      580
+    ],
+    [
+      192,
+      586
+    ],
+    [
+      194,
+      596
+    ],
+    [
+      195,
+      610
+    ],
+    [
+      195,
+      626
+    ],
+    [
+      193,
+      634
+    ],
+    [
+      188,
+      639
+    ],
+    [
+      180,
+      643
+    ],
+    [
+      174,
+      643
+    ],
+    [
+      168,
+      641
+    ],
+    [
+      162,
+      637
+    ],
+    [
+      158,
+      633
+    ],
+    [
+      156,
+      625
+    ],
+    [
+      155,
+      615
+    ],
+    [
+      155,
+      602
+    ],
+    [
+      154,
+      591
+    ],
+    [
+      153,
+      584
+    ],
+    [
+      156,
+      579
+    ]
+  ],
+  "alpha_polygon_supersampling": 8,
+  "green_key": "alpha=0 only if G>max(R,B)+14 and G>1.15*max(R,B); source RGB untouched",
+  "output": "04_objects/daniel/foglar/P9W1-05B-Spike-penis-scrotum-cutout01-600dpi.png",
+  "output_sha256": "34f78e105508eee7e67736db601910a161d11425609a6643ae6a56e0a632ac9e",
+  "native_size": [
+    46,
+    68
+  ],
+  "mode": "RGBA",
+  "dpi_metadata": [
+    600,
+    600
+  ],
+  "RGB_native_pixels_unchanged": true,
+  "actual_model_calls": 0,
+  "page_placement": null,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "author_request": "udelej vyrez penisu a sourku Spike na P9W1-05B.png a v 600 DPI uloz do slozky Daniel",
+  "source_order_evidence": "prompts/P9W1-fresh-main-avatars-05.md, explicit left-to-right SPIKE/PETRA/DANIEL/ADELA; source is author-supplied05B per Spike catalog",
+  "source_pixels_preserved": true,
+  "upscaling": false
+}

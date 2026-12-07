@@ -1,0 +1,40 @@
+{
+  "status": "moderation-blocked-no-returned-image",
+  "request_id": "60a6bafb-9bc5-4f12-83c0-3f28443d267d",
+  "reported_category": "sexual",
+  "reported_stage": "output",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 5,
+  "actual_direct_input_images": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT WHOLE current D15 FACE/BODY, head-end camera/pose from prompt"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT WHOLE original nurse14 FACE/BODY/uniform, new side care pose"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT WHOLE original Petra03 FACE/BODY/wardrobe, standing beyond feet holding bottle"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel15-Nurse14-Petra03-heads-P7.png",
+      "sha256": "7addc53a465a2a86edaefdd58d9c0922212904313b47b903fc7003cae12db40e",
+      "role": "Native SAME original D15/N14/P03 head triplet LEFT/MIDDLE/RIGHT, identity only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7-nape-empty-background-actual-pen-native-board01.png",
+      "sha256": "d931484433bce240dee1057f6285eb1a16b0dc3ce20842487811eda3f4025682",
+      "role": "NONCHARACTER new EMPTY head-end tent/cot/pillow LEFT + actual pen strip RIGHT"
+    }
+  ],
+  "prompt": "prompts/P7-nape-Daniel15-nurse14-Petra03-care-whole01.md",
+  "prompt_sha256": "e4ba6a4063673a89b9bcd6d70b3bd690e893caed6fc2bb054e7c2c730f0be151",
+  "returned_image": false,
+  "usage_recorded": true,
+  "alternative": "generate only separate fully clothed nurse and Petra, then LOCAL XML composition with existing Daniel/background; no retry of rejected whole-scene generation"
+}

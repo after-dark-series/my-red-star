@@ -1,0 +1,2992 @@
+version: 2
+name: Pozadí
+kind: background
+path_base: repository
+styles:
+  neutral:
+    P9W4-paper-white-01:
+      image: 04_objects/backgrounds/neutral/P9W4-paper-white-01.png
+      sha256: 1c00bea6078f7b5bb7bde2b4f061f7493d02ebc4c12d33fba3f1fab26e107d0e
+      native_size:
+      - 3168
+      - 1426
+      content: technical-plain-white-fill
+      status: active-planned-window-fill-not-illustration
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-planned-paper
+        role: active-technical-fill
+      provenance:
+        mode: native-geometric-600PPI-noAI
+        record: 00_draft/storyplot/P9W4-swimming-followup-canon-2026-11-26-23/registration.json
+        imagegen_calls: 0
+      review:
+        effective_ppi: 535.7142857142857
+        production_print_approved: false
+      current_layout:
+        date: '2026-11-26'
+        author_requested: true
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        placements:
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-planned-paper
+          active: true
+          effective_ppi: 535.7142857142857
+        native_source_RGBA_alpha_unchanged: true
+        production_print_approved: false
+    paper-white:
+      image: 04_objects/backgrounds/neutral/paper-white.png
+      description: Neprůhledné čistě bílé papírové pole pro pracovní sazbu a budoucí lettering; geometrická výplň
+        bez výtvarného detailu.
+      status: generated
+      content: paper-fill
+      native_size:
+      - 1580
+      - 1490
+      sha256: 1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-paper
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-paper
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W3
+        object: P4W3-paper
+        role: active-render-layer
+      - page: 02_pages/page4.xml
+        window: P4W4
+        object: P4W4-paper
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W2
+        object: P6W2-paper
+        role: active-render-layer
+      - page: "02_pages/page9.xml"
+        window: "P9W2"
+        object: P8W2-paper
+        role: active-render-layer
+      - page: 02_pages/page3.xml
+        object: P3W1-paper
+        role: inactive-render-history
+        window: P3W1
+      - page: 02_pages/page3.xml
+        object: P3W1-caption-paper
+        role: active-render-layer
+        window: P3W1
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: "P18W5"
+        object: P17W5-paper-half
+        role: active-render-layer
+      provenance:
+        type: procedural-constant-white-field
+        sampling: Native 1580 × 1490 constant RGBA grid; no resized illustration, no production approval.
+      current_page8_assignment:
+        windows:
+        - "P9W5"
+        record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
+        historical_creation_names_preserved: true
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P8-fill-P9-free-window-reflow-2026-11-26-82/reflow.json
+        moves:
+        - from_page: 02_pages/page8.xml
+          from_window: P8W5
+          to_page: 02_pages/page8.xml
+          to_window: P8W4
+          whole_layer_translation:
+          - 826
+          - -780
+        - from_page: 02_pages/page8.xml
+          from_window: P8W4
+          to_page: 02_pages/page9.xml
+          to_window: P9W2
+          whole_layer_translation:
+          - 0
+          - -780
+        source_approval_records_and_generation_names_historical_unchanged: true
+  foglar:
+    P16W5-empty-hop-ground-rest-native01:
+      image: 04_objects/backgrounds/foglar/P16W5-empty-hop-ground-rest-native01.png
+      name: P16W5 — prázdná zem mezi chmelem pro odpočinek
+      sha256: e79659654645d91279903d270dbd6766eaddf68a2fa335dc1bbe2a7cc554014a
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      status: generated-working-active-P16W5-empty-ground
+      canonical: false
+      candidate: false
+      content: empty-noncharacter-background
+      referenced_in:
+      - page: 02_pages/page16.xml
+        window: P16W5
+        object: P16W5-hop-ground01
+        role: active-native-empty-background
+      provenance:
+        type: builtin-fresh-NONCHARACTER-empty-hop-ground
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 2
+        actual_inputs:
+        - path: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+          sha256: d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84
+          native_size:
+          - 1642
+          - 958
+          mode: RGB
+          role: NONCHARACTER EMPTY hop-field family/environment only, no people.
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          native_size:
+          - 120
+          - 245
+          mode: RGB
+          role: ACTUAL NONCHARACTER pen technique only.
+        actual_prompt: prompts/P16W5-empty-hop-ground-rest-background01.md
+        actual_prompt_sent_sha256: 865392b8004c6956e35ab9ec7555b79d3886d31f1d2677e682c9d018e5350170
+        creation_record: 00_draft/archive/P16W5-Adela-rest-C09-waist-edge-2026-12-05/creation-background01.json
+        native_original: /Users/landrisek/.codex/generated_images/01a24671-bda3-7893-9057-8eeb58905716/exec-bf35c716-b335-47f0-8232-2cda8d8033b9.png
+        native_byteexact_copy: true
+      review:
+        author_exact_new_pixels_approved: false
+        active_in_pages: true
+        production_print_approved: false
+    P1W1-M262-motoracek-station-native-01:
+      image: 04_objects/backgrounds/foglar/P1W1-M262-motoracek-station-native-01.png
+      name: P1W1 — motoráček podle schválené P2W4
+      sha256: f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: author-approved-active-scoped-use-P1W1
+      content: One intact native vehicle-only station edit; only motorcar/smoke/coupling XML polygon displayed over
+        original station.
+      current_global_identity_master: false
+      current_global_body_master: false
+      provenance:
+        type: builtin-object-edit-native-byteexact
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 5
+        actual_inputs:
+        - path: 04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png
+          role: 'EDIT TARGET: original station, vehicle-only replacement and smoke removal; all people/architecture
+            preserved'
+          sha256: 0ea6bced5111ba6cf94ceeec5acde21f2d017fc6a4f6101be58d210dd729f0a1
+        - path: 04_objects/backgrounds/source/M262-0-CD-technical-reference.jpg
+          role: 'TECHNICAL GEOMETRY ONLY: real M262.0 front/cab/roof/bogies, not color/scenery/wires/people'
+          sha256: 825d7d4af3d5980a8597cb027f6e1f082e6d0e7c143aa7bcfca5026bd3696a18
+        - path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png
+          role: 'AUTHOR-APPROVED TRAIN CONTINUITY ONLY: native roof/upper window frame crop, ABOVE all people'
+          sha256: eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337
+        - path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png
+          role: 'AUTHOR-APPROVED TRAIN CONTINUITY ONLY: native lower coach-body crop, BELOW all people'
+          sha256: e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          role: Actual NONCHARACTER pen-only technique reference
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+        noncharacter_crop_recipes:
+        - path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-roof-native01.png
+          sha256: eb6fff2d51d23497d6c9144305406b9235887387e438d3a78aacf034151a9337
+          operation: LOCAL-exact-native-NONCHARACTER-crop
+          source: 03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png
+          source_sha256: 863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2
+          crop:
+          - 640
+          - 210
+          - 1296
+          - 570
+          size:
+          - 656
+          - 360
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+          MODEL_calls: 0
+        - path: 04_objects/workday-refs/foglar/P2W4-approved-train-NONCHARACTER-lower-body-native01.png
+          sha256: e90ce356ea1197a335c82efa82732d8e5e7fff2d16eece2073f991daf4a905dc
+          operation: LOCAL-exact-native-NONCHARACTER-crop
+          source: 03_composition/foglar/002_003/P2W4-first-hops-exterior-four-students-whole-native-01.png
+          source_sha256: 863ddce60f9552bda1376029040897bb312ee3100226e12fd996b0030cce6bd2
+          crop:
+          - 620
+          - 1060
+          - 1296
+          - 1214
+          size:
+          - 676
+          - 154
+          native_1_to_1: true
+          resampling: false
+          no_characters_in_crop: true
+          MODEL_calls: 0
+        actual_prompt: prompts/P1W1-motoracek-M262-1964-object-edit01.md
+        actual_prompt_sent_sha256: 2bcaf96438b7315ffdb3c8813512edf7b9ea9e06dd8ebdd95839b61ca618ce2e
+        native_original: /Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-7117d320-93bf-4419-8ee1-25c8a02ba989.png
+        native_byteexact_copy: true
+        production_retouch_resize_alpha_repair: false
+        creation_record: 00_draft/archive/P1W1-motoracek-1964-2026-12-05/creation01.json
+        photo_source: https://ceskedrahy.cz/sites/default/files/assets/tiskove-centrum/tiskove-zpravy/hur.jpg
+        photo_page: https://ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/historicky-motorak-spoji-cd-muzeum-se-zeleznicnim-depozitarem-ntm
+        historical_sources:
+        - url: https://ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/historicky-motorak-spoji-cd-muzeum-se-zeleznicnim-depozitarem-ntm
+          claim: M262.0 built1949-1960; suitable technical period reference for1964
+        - url: https://www.vagonarske-muzeum.cz/download/vagonka-vyroba/motorovevozy/08m262-0.pdf
+          claim: M262.0 is a four-axle motor coach, later third series from1958; architecture reference only, no claim
+            of exact interior migration
+        byteidentical_MODEL_alias: 03_composition/foglar/001/P1W1-M262-motoracek-model-native-01.png
+        MODEL_alias_extra_calls: 0
+        MODEL_alias_reason: Runtime frozen MODEL snapshot requires PNG inside03_composition; exact alias of the one
+          actual native response, not a second generation.
+        LOCAL_selected_context: 03_composition/foglar/001/P1W1-M262-motoracek-LOCAL-reference01.png
+        LOCAL_extra_model_calls: 0
+      review:
+        author_requested: true
+        author_approved: true
+        active_in_pages: true
+        scope: Exact lastshown rendered use/placement author-approved; unused native regions/globalcanons/production
+          print excluded.
+        author_request: Tohle použij a pojďme předělat i tu původní parní lokomotivu na tenhleten typ vlaku, který je
+          takový spíš jako mosoráček.
+        visual_review: Visible cab built into passenger motor coach, front door/two windscreens, headlamp, ordinary
+          buffers and two bogies, no remaining steam/chimney/rods. Side light upper/dark lower agrees with two exact
+          noncharacter approvedP2W4 crops. Original foreground column/luggage retained through exact source views; coupling
+          behind matches original trailer.
+        historical_scope: M262.0 used as documented1964-compatible front/bogie technical reference; no claim that every
+          existing drawn interior was migrated to a specific historical vehicle subtype.
+        production_print_approved: false
+        global_master_changed: false
+        approval_record: 00_draft/archive/P1W1-motoracek-author-approved-2026-12-05/approval.json
+        exact_use_approval:
+          native_sha256: f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a
+          proof_sha256: 25e2625aaaeb4eda23f87f864688c8bb1ef6f73d5f7b349c2fe6cb2d93d93f31
+          author_quote: Použij
+          scope: Displayed motorcar view and exact original-station context only
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W1
+        layer: P1W1-M262-motoracek-view01
+        role: active author-requested uniform vehicle/smoke polygon over retained original station
+      reuse:
+        imagegen_on_render: false
+        page: 02_pages/page1.xml
+        window: P1W1
+    P1W1-M262-motoracek-LOCAL-reference01:
+      image: 03_composition/foglar/001/P1W1-M262-motoracek-LOCAL-reference01.png
+      name: P1W1 — motoráček, skutečný XML kontext
+      sha256: 25e2625aaaeb4eda23f87f864688c8bb1ef6f73d5f7b349c2fe6cb2d93d93f31
+      native_size:
+      - 1616
+      - 745
+      mode: RGBA
+      canonical: false
+      status: author-approved-active-scoped-use-P1W1
+      content: Observed300PPI framed proof, seven actual raster view operations plus one existing editable TTF; original
+        station/column/luggage and date retained.
+      provenance:
+        type: LOCAL-actual-XML-render
+        MODEL_calls: 0
+        actual_raster_views:
+        - key: P1W1-train-station-layer01
+          id: P1W1-train-station-layer01
+          window: P1W1
+          image: 04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png
+          x: '81.30677764565996'
+          y: '91.0'
+          scale: '0.8478002378121284'
+          anchor: top_left
+          kind: panel
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Návrh — P1W1-train-station-layer01
+          group: Nový vlakový úvod — návrh01
+        - key: P1W1-M262-motoracek-view01
+          id: P1W1-M262-motoracek-view01
+          window: P1W1
+          image: 04_objects/backgrounds/foglar/P1W1-M262-motoracek-station-native-01.png
+          x: '81.30677764565996'
+          y: '91.0'
+          scale: '0.8478002378121284'
+          anchor: top_left
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Motoráček — motorový vůz, bok a odstraněná pára
+          group: P1W1 — motoráček podle schválené P2W4
+        - key: P1W1-original-column-retention03
+          id: P1W1-original-column-retention03
+          window: P1W1
+          image: 04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png
+          x: '81.30677764565996'
+          y: '91.0'
+          scale: '0.8478002378121284'
+          anchor: top_left
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Původní přední sloup — přesné původní pixely
+          group: P1W1 — motoráček podle schválené P2W4
+        - key: P1W1-original-luggage-retention02
+          id: P1W1-original-luggage-retention02
+          window: P1W1
+          image: 04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png
+          x: '81.30677764565996'
+          y: '91.0'
+          scale: '0.8478002378121284'
+          anchor: top_left
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Původní zavazadla — přesné původní pixely v popředí
+          group: ČSD 354.1 — výměna lokomotivy pro rok 1964
+        - key: P1W1-frame
+          id: P1W1-frame
+          window: P1W1
+          anchor: top_left
+          image: 04_objects/frames/storyboard/rectangle-04.png
+          x: '66'
+          y: '75'
+          scale: '.5'
+          label: Rám — Nástupiště
+        - key: P1W1-date-paper
+          id: P1W1-date-paper
+          window: P1W1
+          image: 04_objects/backgrounds/neutral/paper-white.png
+          x: '100'
+          y: '107'
+          scale: '.5'
+          anchor: top_left
+          kind: object
+        - key: page1-paper-tone
+          id: page1-paper-tone
+          image: 04_objects/backgrounds/foglar/paper-warm.png
+          x: '0'
+          y: '0'
+          anchor: top_left
+          scale: '.5'
+          blendMode: multiply
+          label: Tón papíru
+        TTF_operations: 1
+        font: render/fonts/LiberationSans-Regular.ttf
+        font_sha256: f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f
+        assembly_record: 00_draft/archive/P1W1-motoracek-1964-2026-12-05/placement-and-LOCAL-assembly.json
+        no_optical_gain: true
+      review:
+        author_requested: true
+        author_approved: true
+        production_print_approved: false
+        active_context: true
+        active_in_pages: true
+        scope: Exact lastshown rendered use/placement author-approved; unused native regions/globalcanons/production
+          print excluded.
+        approval_record: 00_draft/archive/P1W1-motoracek-author-approved-2026-12-05/approval.json
+        exact_use_approval:
+          native_sha256: f492b5184d0d6c5b64d868f8ed537deabd3d9aa2ca2701bc6536fcf6b4d66b0a
+          proof_sha256: 25e2625aaaeb4eda23f87f864688c8bb1ef6f73d5f7b349c2fe6cb2d93d93f31
+          author_quote: Použij
+          scope: Displayed motorcar view and exact original-station context only
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W1
+        role: selected honest LOCAL context, not a flat primary render layer
+    P2W1-passing-countryside-from-train-native-01:
+      image: 03_composition/foglar/002_003/P2W1-passing-countryside-from-train-native-01.png
+      name: P2W1 — míjená krajina z okna vlaku
+      sha256: ebb37a946009adceefb9d4553a7d58ed5eb0a297a6660df376a3af2157855afc
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      canonical: false
+      candidate: true
+      status: retained-inactive-environment-source-P2W1-needs-characters
+      content: Unpeopled outward view from moving train; landscape/stream/willows/village; no hop fields yet.
+      provenance:
+        type: builtin-fresh-NONCHARACTER-scene-native-unchanged
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 1
+        actual_inputs:
+        - path: 04_objects/workday-refs/foglar/P4W1-tent-ink-copy-NONCHARACTER-pen-native01.png
+          sha256: 4ae06a9adc186126487471c06639eca87556534bb717c9625f77e5df748f70c9
+          role: Actual NONCHARACTER pen technique ONLY, no scene/character input
+        actual_prompt: prompts/P2W1-passing-countryside-from-train-native01.md
+        actual_prompt_sent_sha256: e3a8dd82769501e2fdd9ff8374186f21ff1a30dcd084805e4a7e3d27fdb92df0
+        native_original: /Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-258c6531-4aa9-4cb2-ad95-8b9db2199ed0.png
+        native_byteexact_copy: true
+        production_retouch_resize_alpha_repair: false
+        creation_record: 00_draft/archive/P2W1-passing-countryside-2026-12-04/creation01.json
+      review:
+        author_approved: false
+        active_in_pages: false
+        production_print_approved: false
+        global_master_changed: false
+        composition_feedback:
+          author_quote: ale i stemi postavami?
+          scope: Standalone empty landscape is insufficient as P2W1; retain as NONCHARACTER environment source for new
+            whole scene. Actual creation/native/source history unchanged.
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W1
+        layer: P2W1-passing-countryside01
+        role: inactive new camera-direction proposal
+      reuse:
+        imagegen_on_render: false
+        page: 02_pages/page2.xml
+        window: P2W1
+    P3W1-approved-Spike-short-hair04-LOCAL-reference01:
+      image: 03_composition/foglar/002_003/P3W1-approved-Spike-short-hair04-LOCAL-reference01.png
+      sha256: 293c840b81619b9608f6234a5c86abd168f4da069c90139937256989fc35567e
+      native_size:
+      - 1584
+      - 713
+      mode: RGBA
+      status: approved
+      canonical: false
+      current_identity_authority: false
+      content: LOCAL4-art-view-reference-not-flat-primary
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W1
+        role: current-selected-LOCAL4-reference-not-primary-art
+        approval_record: 00_draft/storyplot/P3W1-Spike-short-hair-approved-2026-12-03-05/approval05.json
+      provenance:
+        type: LOCAL4 renderer assembly, not MODEL
+        actual_operands: 00_draft/storyplot/P3W1-Spike-short-hair-approved-2026-12-03-05/assembly05.json
+        new_MODEL_calls: 0
+        new_MODEL_input_uses: 0
+      review:
+        author_drawing_approved: true
+        exact_previously_shown_scene_pixels_approved: true
+        current_selected_reference: true
+        primary_artwork: false
+        global_canon_changed: false
+        production_print_approved: false
+        approval_record: 00_draft/storyplot/P3W1-Spike-short-hair-approved-2026-12-03-05/approval05.json
+    P3W5-empty-tree-path-layer-01:
+      image: 04_objects/backgrounds/foglar/P3W5-empty-tree-path-layer-01.png
+      sha256: 8315d3da697c5b42b5ef59914a4bdbdcbfdbe812dd2870f7be7b5e107ff96edd
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      alpha_extrema:
+      - 255
+      - 255
+      status: generated
+      canonical: false
+      current_identity_authority: false
+      content: empty-noncharacter-environment
+      members: []
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W5
+        object: backgrounds
+        role: disabled-author-review-independent-proposal
+      provenance:
+        type: builtin-noncharacter-old09-background-extraction
+        actual_request: 00_draft/storyplot/P3W5-Daniel-shirt01-Petra03-layers-2026-12-01-01/request-background01.json
+        actual_creation: 00_draft/storyplot/P3W5-Daniel-shirt01-Petra03-layers-2026-12-01-01/creation01.json
+        actual_inputs:
+        - path: 03_composition/foglar/001/P1W5-fresh-avatars-Petra-pushes-Daniel-09.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/03_composition/foglar/001/P1W5-fresh-avatars-Petra-pushes-Daniel-09.png
+          sha256: 503f68bfe48e65b66a8da3a1a26a855e047f80f548f3ed7d9160bd97ce701079
+          size:
+          - 1293
+          - 1216
+          mode: RGB
+          role: OLD whole09 EDITTARGET for NONCHARACTER environment extraction ONLY; remove all people/bike; never
+            character input
+        - path: 00_draft/storyplot/P5W1-current-Daniel14-cast-2026-12-01-03/inputs/actual-NONCHARACTER-pen-LEFT-native.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W1-current-Daniel14-cast-2026-12-01-03/inputs/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          size:
+          - 120
+          - 245
+          mode: RGB
+          role: Actual NONCHARACTER pen-only nativecrop
+        actual_prompt: prompts/P3W5-separate-current-cast-background-01.md
+        actual_prompt_sha256: 998cb186c38018e1921767f89cebacd222664a6017db590f8b169e224ce91f52
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a21e94-0cfd-73c0-a166-72382220b177/exec-302a82e3-52ee-49e7-8dab-9fc50ef5ea8f.png
+        this_native_builtin_calls: 1
+        this_native_direct_input_uses: 2
+        native_bytes_alpha_unchanged: true
+        retouch_resize_alpha_repair_or_headpaste_partstretch: false
+        previous_scene_people_input: true
+        visual_review:
+          status: proposal-awaiting-author
+          record: 00_draft/storyplot/P3W5-Daniel-shirt01-Petra03-layers-2026-12-01-01/visual-review01.json
+      review:
+        author_drawing_approved: false
+        active_in_pages: false
+        active_as_global_canon: false
+        current_candidate: false
+        production_print_approved: false
+        native_grid_effective_ppi: 511.64095371669003
+        record: 00_draft/storyplot/P3W5-Daniel-shirt01-Petra03-layers-2026-12-01-01/visual-review01.json
+        status: superseded-future-direction-whole-composition
+        latest_feedback: 00_draft/storyplot/P3W5-direct-canons-pedalling-rear-fender-2026-12-01-02/feedback-separate01.json
+        author_rejected: false
+    P5W1-empty-doorway-old-Spike-removal-01:
+      image: 04_objects/backgrounds/foglar/P5W1-empty-doorway-old-Spike-removal-01.png
+      sha256: 6ab6db76310e907f9cc5646c80e96a302549fb35cd812a26eb58386e84fc00f1
+      native_size:
+      - 1024
+      - 1536
+      mode: RGB
+      status: changes-requested-off-history-retained
+      canonical: false
+      current_identity_authority: false
+      content: empty-local-doorway-underlay
+      description: Prázdný vchod po odstranění starého Spikea. Pouze lokální XML polygon za původní postavou; ne
+        celý nový panel.
+      provenance:
+        tool: builtin image_gen.imagegen
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 2
+        actual_inputs:
+        - path: 00_draft/storyplot/Spike-P4W4-W5-activation-P5W1-proposal-2026-12-01-01/inputs/P5W1-original-door-removal-target.png
+          sha256: 2d62c4643f338a1dc26104d2b652bd9536c4cd4cecc351c535057309fcc1e302
+          native_crop_recipe:
+          - 215
+          - 90
+          - 548
+          - 590
+          parent_source: 03_composition/foglar/002_003/P3W1-02.png
+          parent_sha256: 107b0092291255346616ec1507c0fecb33306af002067c7f56d96f377be1aaad
+          role: EXACT old scene crop EDIT TARGET ONLY to remove man and restore EMPTY NONCHARACTER doorway; no new
+            person or identity authority
+        - path: 00_draft/storyplot/spike-check-shirt-sparse-face-ink-2026-11-27-02/inputs/actual-NONCHARACTER-pen-native.png
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          role: actual NONCHARACTER pen technique ONLY
+        prompt: prompts/P5W1-empty-doorway-remove-old-Spike-01.md
+        prompt_sha256: 151f304d4886da695ec872f45ca2c9bf6cce3c3274121cc2b4cdd147bb4a6111
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a22385-0e36-79b2-83ee-3e0919f9f9ba/exec-9340e163-7baf-476b-9356-3f571e8cb9bd.png
+        native_bytes_and_alpha_unchanged: true
+        source_retouch_resize_alpha_repair: false
+        old_scene_role: ONLY exact native crop EDIT TARGET to remove man; no person redraw
+        creation_record: 00_draft/storyplot/Spike-P4W4-W5-activation-P5W1-proposal-2026-12-01-01/creation.json
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: P5W1-Spike03-empty-doorway-underlay01
+        role: disabled-empty-local-doorway-underlay-proposal
+      review:
+        author_approved: false
+        active_in_pages: false
+        production_print_approved: false
+        preview: exports/Spike-P4W4-W5-activation-P5W1-proposal-2026-12-01-01/P5W1-proposed-Spike03-curtain01.png
+        status: local-joins-changes-requested-new-whole-background-direction
+      author_feedback:
+        date: '2026-12-01'
+        author_feedback: Viditelné zlomy lokálního návrhu01; generovat celého Spikea společně s celým pozadím podle
+          schváleného stanu a aktuálního Spikea, ostatní odděleně.
+        scope: Changes requested to local01 approach only; native sources/actual inputs/history retained. Whole-background02
+          is new UNAPPROVED proposal.
+        replacement_direction: 04_objects/tent/foglar/P5W1-current-Spike03-whole-background-02.png
+        record: 00_draft/storyplot/P5W1-Spike-whole-background-2026-12-01-02/feedback01.json
+      candidate: false
+      review_history:
+      - author_approved: false
+        active_in_pages: false
+        production_print_approved: false
+        preview: exports/Spike-P4W4-W5-activation-P5W1-proposal-2026-12-01-01/P5W1-proposed-Spike03-curtain01.png
+    P2W3-shared-P8W3-camp-exit-02:
+      image: 04_objects/tent/foglar/P8W3-camp-exterior-07.png
+      sha256: 5b4c794335e0af22c19594ea5d7e33f533c68abb87ef1069a1ab30880c57f9ef
+      native_size:
+      - 1024
+      - 1536
+      mode: RGB
+      status: author-selected-shared-camp-active-P2W3
+      canonical: false
+      content: reused-independent-noncharacter-camp-background
+      description: 'P2W3 používá přímo tutéž uloženou kulisu tábora jako P8W3: plátěné stany na nízkých podsadách,
+        vzdálenější stromy, trávník a stezka. Nový je pouze uniformní XML fit do původního otvoru za Petrou.'
+      provenance:
+        type: existing-native-PNG-reuse-NOT-new-generation
+        new_imagegen_calls: 0
+        source_native_path: 04_objects/tent/foglar/P8W3-camp-exterior-07.png
+        source_sha256: 5b4c794335e0af22c19594ea5d7e33f533c68abb87ef1069a1ab30880c57f9ef
+        original_actual_generation_record: 00_draft/storyplot/P8W3-open-entrance-2026-11-25-01/creation.json
+        original_actual_generation_provenance_unchanged: true
+        source_copy_reencode_retouch_resize_alpha_repair: false
+      placement:
+        page: 02_pages/page2.xml
+        window: P2W3
+        key: P2W3-camp-exit02
+        x: 100
+        y: 992
+        uniform_scale: 0.175
+        effective_native_grid_ppi: 1714.2857142857144
+        aperture_clip: Exact unchanged polygon copied from P2W3-outdoor-exit01
+        behind_tent_and_all_actors: true
+      review:
+        active_in_pages: true
+        author_selected_existing_source_for_P2W3: true
+        exact_new_whole_panel_approval_inferred: false
+        production_print_approved: false
+        preview: exports/P2W3-shared-P8W3-camp-activation-2026-11-29-05/P2W3-active-shared-camp02.png
+      selection:
+        date: '2026-11-29'
+        instruction: Pouzi
+        record: 00_draft/storyplot/P2W3-shared-P8W3-camp-activation-2026-11-29-05/activation.json
+    P2W3-outdoor-clearing-exit-01:
+      image: 04_objects/backgrounds/foglar/P2W3-outdoor-clearing-exit-01.png
+      sha256: 38f4d1ce74c200b0683e088a9e73097fb239758deb9d472962b6098f25a2ef0e
+      native_size:
+      - 1024
+      - 1536
+      mode: RGB
+      status: historical-replaced-use
+      canonical: false
+      content: independent-noncharacter-outdoor-background
+      description: P2W3 — travnatá otevřená louka s vyšlapanou pěšinou za prahem; světlá obloha, bez stromů u vstupu.
+        Samostatný nativní podklad za původním průhledným otvorem stanu a Petrou.
+      provenance:
+        type: builtin-imagegen-fresh-NONCHARACTER-landscape
+        builtin_calls: 1
+        direct_input_uses: 2
+        actual_inputs:
+        - path: 00_draft/storyplot/spike-check-shirt-sparse-face-ink-2026-11-27-02/inputs/actual-NONCHARACTER-pen-native.png
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          native_size:
+          - 270
+          - 245
+          mode: RGB
+          role: actual NONCHARACTER pen technique ONLY
+        - path: 04_objects/tent/foglar/P2W1-tent-02.png
+          sha256: 80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8
+          native_size:
+          - 1536
+          - 1024
+          mode: RGBA
+          role: EMPTY NONCHARACTER tent VIEWPOINT/context ONLY; no editing or redraw of source
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a22385-0e36-79b2-83ee-3e0919f9f9ba/exec-21849ed1-8394-4706-933f-afdfad414fed.png
+        prompt: prompts/P2W3-outdoor-clearing-behind-open-tent-01.md
+        prompt_sha256: 878dde68e25aec8112e128485d7f1772152dcd2f58a0062d5254d42772712f44
+        native_record: 00_draft/storyplot/P2W3-joint07-activation-outdoor-2026-11-29-03/outdoor-native01.json
+        source_native_bytes_unchanged: true
+        new_character_tent_or_whole_scene_generation: false
+      placement:
+        pair_source_unchanged: true
+        pair_same_reviewed_placement:
+        - 84.294921875
+        - 975.025390625
+        - 0.47613281250000006
+        background_native:
+          original_builtin_source: /Users/landrisek/.codex/generated_images/01a22385-0e36-79b2-83ee-3e0919f9f9ba/exec-21849ed1-8394-4706-933f-afdfad414fed.png
+          native_output: 04_objects/backgrounds/foglar/P2W3-outdoor-clearing-exit-01.png
+          sha256: 38f4d1ce74c200b0683e088a9e73097fb239758deb9d472962b6098f25a2ef0e
+          native_size:
+          - 1024
+          - 1536
+          mode: RGB
+          alpha_extrema: null
+          byte_exact: true
+          production_retouch_resize_alpha_repair: false
+          actual_builtin_calls: 1
+          actual_direct_input_uses: 2
+        background_plane:
+          x: 100
+          y: 1019
+          scale: 0.175
+        background_native_grid_ppi: 1714.2857142857144
+        background_page_clip_polygon:
+        - - 162.716796875
+          - 1032.845703125
+        - - 192.8251953125
+          - 1032.845703125
+        - - 208.2294921875
+          - 1072.056640625
+        - - 227.8349609375
+          - 1105.666015625
+        - - 257.2431640625
+          - 1128.072265625
+        - - 243.939453125
+          - 1165.8828125
+        - - 225.734375
+          - 1209.9951171875
+        - - 215.931640625
+          - 1247.10546875
+        - - 137.509765625
+          - 1259.708984375
+        - - 133.30859375
+          - 1219.7978515625
+        - - 125.6064453125
+          - 1182.6875
+        - - 115.103515625
+          - 1144.876953125
+        - - 113.703125
+          - 1130.1728515625
+        - - 133.30859375
+          - 1098.6640625
+        - - 149.4130859375
+          - 1062.25390625
+        background_native_tent_aperture_polygon:
+        - - 342
+          - 234
+        - - 385
+          - 234
+        - - 407
+          - 290
+        - - 435
+          - 338
+        - - 477
+          - 370
+        - - 458
+          - 424
+        - - 432
+          - 487
+        - - 418
+          - 540
+        - - 306
+          - 558
+        - - 300
+          - 501
+        - - 289
+          - 448
+        - - 274
+          - 394
+        - - 272
+          - 373
+        - - 300
+          - 328
+        - - 323
+          - 276
+        background_before_tent_and_all_actors: true
+        original_tent_alpha_and_PNG_unchanged: true
+        new_figure_or_tent_generation: false
+        source_retouch_resize_alpha_repair: false
+      review:
+        active_in_pages: false
+        author_requested_active_use: true
+        author_approved_exact_drawing: false
+        status: superseded-inactive-by-shared-camp
+        preview: exports/P2W3-joint07-activation-outdoor-2026-11-29-03/P2W3-active-joint07-outdoor01.png
+        production_print_approved: false
+      request:
+        instruction: Použij a doplň pozadí venkovního prostředí za stanem / východem
+        record: 00_draft/storyplot/P2W3-joint07-activation-outdoor-2026-11-29-03/request.json
+      status_before_replacement: author-requested-active-addition
+      review_history:
+      - active_in_pages: true
+        author_requested_active_use: true
+        author_approved_exact_drawing: false
+        status: new-drawing-requested-active-awaiting-author-visual-review
+        preview: exports/P2W3-joint07-activation-outdoor-2026-11-29-03/P2W3-active-joint07-outdoor01.png
+        production_print_approved: false
+      superseded_by:
+        source: 04_objects/tent/foglar/P8W3-camp-exterior-07.png
+        record: 00_draft/storyplot/P2W3-shared-P8W3-camp-activation-2026-11-29-05/activation.json
+        source_and_actual_generation_history_retained: true
+    P1W4-empty-tree-bike-layer-10:
+      image: 04_objects/backgrounds/foglar/P1W4-empty-tree-bike-layer-10.png
+      sha256: fbc2410af21bc18ef1424d173b9626a1150d5604553bffda6b2da1e6bf906993
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      status: approved
+      canonical: false
+      current_identity_authority: false
+      do_not_use_as_canonical_avatar: true
+      content: empty-tree-bicycle-environment
+      description: 'P1W4 prázdné prostředí10: strom s nízkou větví, celé kolo a štěrková zem. Starý Daniel zcela
+        odstraněn; nativní výstup bez postav.'
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W4
+        object: P3W4-empty-tree-bike-layer10
+        role: approved-active-independent-native-layer
+        approval_record: 00_draft/storyplot/P3W4-shirt01-activation-2026-12-01-02/approval.json
+      provenance:
+        type: builtin-NONCHARACTER-background-extraction-oldscene-edit-target-only
+        actual_creation: 00_draft/storyplot/P1W4-working-frontal06-trial-2026-11-29-10/creation10.json
+        actual_request: 00_draft/storyplot/P1W4-working-frontal06-trial-2026-11-29-10/request-background10.json
+        actual_prompt: prompts/P1W4-empty-tree-bike-extraction-10.md
+        actual_prompt_sha256: df4da530c3a446c811796784cafbfa35cb65c5c6fa2fadb156a9388049f6954e
+        actual_inputs:
+        - path: 03_composition/foglar/001/P1W4-Daniel-natural-leg-length-stepdown-09.png
+          sha256: 69178d04545d58b735f6cb72f2c63cc59f2c9a43edd27f58a238904203b33892
+          native_size:
+          - 1293
+          - 1216
+          mode: RGB
+          role: Existing scene EDIT TARGET ONLY for NONCHARACTER EMPTY environment extraction; all old-person pixels
+            removed. NEVER an input to new Daniel generation.
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a226c9-520d-7002-8a8f-6f82e8695eef/exec-998288a7-8112-4de9-a156-175114dd332d.png
+        this_native_actual_builtin_calls: 1
+        this_native_direct_input_uses: 1
+        native_bytes_and_alpha_unchanged: true
+        source_retouch_resize_alpha_repair: false
+        oldscene_edit_target_all_people_removed: true
+      review:
+        author_approved: true
+        active_in_pages: true
+        active_as_global_canon: false
+        production_print_approved: false
+        effective_ppi: 511.64095371669003
+        record: 00_draft/storyplot/P1W4-working-frontal06-trial-2026-11-29-10/visual-review10.json
+        page_preview: exports/P1W4-working-frontal06-trial-2026-11-29-10/P1W4-working06-proposal10.png
+        author_drawing_approved: true
+        approval_record: 00_draft/storyplot/P3W4-shirt01-activation-2026-12-01-02/approval.json
+        current_candidate: false
+        status: author-approved-active-P3W4-independent-layer
+      members: []
+      grouping: independent-empty-environment
+      approval:
+        date: '2026-12-01'
+        instruction: Použij tuhle novou verzi P3W4 a aktivuj ji.
+        record: 00_draft/storyplot/P3W4-shirt01-activation-2026-12-01-02/approval.json
+        scope: Exact last displayed P3W4 proposal01 including background10 + independentwholeDaniel01, SAME reviewed
+          uniform transforms/clip/order, original lettering and frame. No global14 promotion or productionprintapproval.
+        print_approved: false
+    P1W1-empty-tree-layered-10:
+      status: approved
+      canonical: false
+      current_identity_authority: false
+      do_not_use_as_canonical_avatar: true
+      approval:
+        date: '2026-11-29'
+        instruction: Pouzi a pak odstraň funkcionalitu fat a Middle a související “masky”
+        approved: true
+        record: 00_draft/storyplot/P1W1-layered10-activation-2026-11-29-11/approval.json
+        scope: Approve exact last displayed layered P1W1-10 and same THREE independent native placements/rotation,
+          current avatars03, original caption/two dialogues/frame. Activate three native layers, never flat preview
+          as primary. Fat/Middle removal is separately recorded. No global canon or print approval.
+        print_approved: false
+      review:
+        author_drawing_approved: true
+        active_in_pages: true
+        production_print_approved: false
+      referenced_in:
+      - page: 02_pages/page3.xml
+        window: P3W1
+        role: approved-active-independent-native-layer10
+        approval_record: 00_draft/storyplot/P1W1-layered10-activation-2026-11-29-11/approval.json
+      image: 04_objects/backgrounds/foglar/P1W1-empty-tree-layered-10.png
+      sha256: 95f67ed6257047e4d4aecdd162e00bb17c8cae1981bbaff9255af854b6051074
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      name: P1W1 — samostatná prázdná koruna stromu10
+      content: empty-tree-canopy-background
+      members: []
+      description: Prázdná listnatá koruna se silnou diagonální nosnou větví a levou rozsochou. Žádní lidé ani jejich
+        zbytky, samostatný nativní podklad.
+      independent_layer_id: P1W1-tree-empty-layer10
+      layered_scene_manifest: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/assembly10.json
+      provenance:
+        type: builtin-native-independent-background-layer
+        request: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/background-request10.json
+        prompt: prompts/P1W1-layered-empty-tree-background-10.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          role: actual NONCHARACTER pen technique ONLY
+          source: 04_objects/tent/ink/tent_ink.png
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/ORIGINAL-GEOMETRY-ONLY-branch-and-reserved-areas10.png
+          sha256: c7b67173b277467fc299d266f17e7d8614358efbf05ee5a183dec80e5027e38b
+          role: NEW ORIGINAL GEOMETRY-ONLY branches/reserved-area diagram; no people/old scene/candidate pixels
+        native_record: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/background-native10.json
+        creation: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/creation.json
+        native_bytes_alpha_exact: true
+        old_scene_people_or_candidate_input: false
+        source_PNG_resize_retouch_alpha_repair: false
+        not_extracted_from_whole_people_composite: true
+    P9W2-secret-woodland-path-ink-01:
+      image: 04_objects/backgrounds/foglar/P9W2-secret-woodland-path-ink-01.png
+      sha256: 1dc670fd51c72c4e482ed3244624cd118e096b3bd76b6d5f37531c9c8b64c625
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      content: empty-woodland-path-to-secluded-pool
+      status: author-approved-active-secret-path-background
+      description: Prázdná lesní pěšina vedoucí doleva za husté keře ke skryté tůni, žádný tábor/postavy/text. Úsporné
+        proměnlivé kontury actualtent_ink. Model ponechal drobný namodralý náznak vzdálené vody; zdroj nebyl tónově
+        retušován.
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W4
+        object: P10W4-secret-woodland-background-01
+        role: active-author-approved-background
+      provenance:
+        mode: builtin-imagegen-one-call-one-noncharacter-pen-input
+        request: 00_draft/storyplot/P9W2-secret-path-background-2026-11-27-01/request.json
+        actual_inputs:
+        - path: 00_draft/storyplot/P9W2-secret-path-background-2026-11-27-01/tent_ink-noncharacter-pen-native.png
+          role: NON-CHARACTER actual tent_ink PEN TECHNIQUE ONLY
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resized: false
+        prompt: prompts/P9W2-secret-woodland-path-ink-tent-01.md
+        creation: 00_draft/storyplot/P9W2-secret-path-background-2026-11-27-01/creation.json
+        native_source: /Users/landrisek/.codex/generated_images/01a21952-ea84-75e1-a34e-f4461bd16669/exec-24e13eaf-fae7-403c-ad0f-4275e452a367.png
+        source_bytes_exact: true
+        production_retouched_or_resampled: false
+      review:
+        active_in_pages: true
+        author_approved: true
+        effective_ppi: 511.64095371669003
+        reserve600_pending: true
+        production_print_approved: false
+        preview: exports/P9W2-secret-path-background-2026-11-27-01/P9W2-background-proposal.png
+        approval: 00_draft/storyplot/P9W2-secret-path-background-2026-11-27-01/activation/activation.json
+    P9W4-circular-water-ripples-03:
+      image: 04_objects/backgrounds/foglar/P9W4-circular-water-ripples-03.png
+      sha256: 0135d825eb12ac301553600334fbec4a6811990fe8f1727970011366a0b02221
+      native_size:
+      - 2172
+      - 724
+      mode: RGBA
+      alpha_extrema:
+      - 0
+      - 252
+      content: transparent-four-concentric-water-rings-flat-perspective-no-people
+      status: author-selected-active-P9W4-water-ripple-accent
+      description: 'Jeden samostatný nativní průhledný RGBA vodní prvek: čtyři soustředné kruhy v perspektivě jako
+        jemné ploché ovály s přerušovanou linkou. Dvakrát umístěný kolem vlastních boků Adély a Petry; každá instance
+        rozdělená jen disjunktním page clipem na zadní/přední oblouky. Celý původní obrázek dívek i nová otevřená
+        hladina přesně beze změny. Žádná postava ani starší scéna s lidmi nebyla vstupem.'
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-ripples-Adela-back
+        role: active-water-ripple-back
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-ripples-Adela-front
+        role: active-water-ripple-front
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-ripples-Petra-back
+        role: active-water-ripple-back
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-ripples-Petra-front
+        role: active-water-ripple-front
+      provenance:
+        mode: builtin-imagegen-fresh-transparent-water-only
+        request: 00_draft/storyplot/P9W4-circular-water-ripples-2026-11-26-28/request.json
+        actual_inputs:
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: Actual PEN technique ONLY; no people/room/layout transfer
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_size:
+          - 1536
+          - 1024
+        - path: 04_objects/backgrounds/foglar/P9W4-open-water-away-from-rocks-02.png
+          role: 'EMPTY current pond: water perspective/lineweight ONLY, not an edit target; no people present'
+          sha256: e3a1504857d395cce1e9a31360e090f78fef249d743fdf2d64812478b53efb28
+          native_size:
+          - 1869
+          - 842
+        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-369c6ed3-b1c9-4274-8f97-8dd8594e930e.png
+        native_record: 00_draft/storyplot/P9W4-circular-water-ripples-2026-11-26-28/native.json
+        prompt: prompts/P9W4-circular-water-ripples-overlay-03.md
+        change_record: 00_draft/storyplot/P9W4-circular-water-ripples-2026-11-26-28/change.json
+        native_bytes_and_alpha_exact: true
+        production_pixel_edits_resampling_or_alpha_cleanup: false
+        people_input_or_generation: false
+      review:
+        active_in_pages: true
+        author_requested_ripple_addition: true
+        new_drawing_approved_as_result: true
+        production_print_approved: false
+        minimum_effective_ppi: 1129.1666666666665
+        approved_girls_whole_layer_unchanged: true
+        background_and_existing_water_whole_layers_unchanged: true
+        preview: exports/P9-bottom-girls-boys-close-split-2026-11-26-30/P9-bottom-active.png
+        approval_record: 00_draft/storyplot/P10W1-Spike-shoulder-swimming-layers-2026-11-26-29/approval-and-next-window.json
+        approval_scope: Exact displayed active P9W4 water ripple placements only; global canon/print unchanged.
+      current_layout:
+        date: '2026-11-26'
+        author_requested: true
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        placements:
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-ripples-Adela-back
+          active: true
+          effective_ppi: 1181.6860465116279
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-ripples-Adela-front
+          active: true
+          effective_ppi: 1181.6860465116279
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-ripples-Petra-back
+          active: true
+          effective_ppi: 1129.1666666666665
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-ripples-Petra-front
+          active: true
+          effective_ppi: 1129.1666666666665
+        native_source_RGBA_alpha_unchanged: true
+        production_print_approved: false
+    P9W4-open-water-away-from-rocks-02:
+      image: 04_objects/backgrounds/foglar/P9W4-open-water-away-from-rocks-02.png
+      sha256: e3a1504857d395cce1e9a31360e090f78fef249d743fdf2d64812478b53efb28
+      native_size:
+      - 1869
+      - 842
+      mode: RGB
+      content: empty-reverse-view-open-woodland-pool-no-people
+      status: author-selected-active-P9W4-background-reused-working-P10W1
+      description: Pohled od původního kamenitého břehu směrem do otevřené tůně. Kameny jsou za kamerou mimo obraz,
+        před schválenými dívkami klidná volná hladina a nízký vzdálenější protější lesní břeh. Žádný blízký skalní
+        stupeň/strom za zády, tábor, lidé nebo předměty. NativníRGB bez retuše/resamplingu, původní dívky/alpha/transform
+        přesně zachované; stejné novéBG a jeho kopie pro přední vodní průhled.
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-open-water-away-from-rocks-02
+        role: active-working-background
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-open-water-foreground-02
+        role: active-working-water-same-native-and-transform
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W2
+        object: P11W2-pool-bank-background-01
+        role: active-background-reuse
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W2
+        object: P11W2-water-before-ankles-01
+        role: disabled-below-close-crop
+      provenance:
+        mode: builtin-imagegen-fresh-empty-environment-actualpen-only
+        request: 00_draft/storyplot/P9W4-open-water-reverse-background-2026-11-26-27/request.json
+        actual_inputs:
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: Actual selected PEN technique ONLY, no people/room/layout/color transfer
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_size:
+          - 1536
+          - 1024
+        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-ed8d2d6a-0cc4-43c5-acc3-c42f554ad003.png
+        native_record: 00_draft/storyplot/P9W4-open-water-reverse-background-2026-11-26-27/native.json
+        prompt: prompts/P9W4-open-water-away-from-rocks-background-02.md
+        change_record: 00_draft/storyplot/P9W4-open-water-reverse-background-2026-11-26-27/change.json
+        no_previous_scene_people_or_wrong_background_inputs: true
+        native_bytes_exact: true
+        production_pixel_edits_or_resampling: false
+      review:
+        active_in_pages: true
+        author_approved_as_new_result: true
+        production_print_approved: false
+        effective_ppi: 316.0511363636364
+        target600_reserve_pending: true
+        approved_girls_unchanged: true
+        preview: exports/P9-bottom-girls-boys-close-split-2026-11-26-30/P9-bottom-active.png
+        approval_record: 00_draft/storyplot/P10W1-Spike-shoulder-swimming-layers-2026-11-26-29/approval-and-next-window.json
+        approval_scope: Exact displayed P9W4 source/placement selected with ripples; P10W1 reuse is a new working
+          placement, no inherited drawing/print approval.
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-pool-bank-background-01
+          to:
+          - 02_pages/page9.xml
+          - P9W5
+          - P9W5-pool-bank-background-01
+        - from:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-water-before-ankles-01
+          to:
+          - 02_pages/page9.xml
+          - P9W5
+          - P9W5-water-before-ankles-01
+        native_source_approvals_and_frozen_history_exact: true
+      current_layout:
+        date: '2026-11-26'
+        author_requested: true
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        placements:
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-open-water-away-from-rocks-02
+          active: true
+          effective_ppi: 316.0511363636364
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-open-water-foreground-02
+          active: true
+          effective_ppi: 316.0511363636364
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W5
+          object: P11W5-pool-bank-background-01
+          active: true
+          effective_ppi: 333.3333333333333
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W5
+          object: P11W5-water-before-ankles-01
+          active: false
+          effective_ppi: 333.3333333333333
+        native_source_RGBA_alpha_unchanged: true
+        production_print_approved: false
+    P9W4-hidden-pool-background-01:
+      image: 04_objects/backgrounds/foglar/P9W4-hidden-pool-background-01.png
+      sha256: d6554cf1b2145484122eee9306eb40d063b2731ff69cd058ec74c63fca78c8ac
+      native_size:
+      - 1870
+      - 841
+      content: empty-hidden-woodland-pool-no-people-or-camp
+      status: retained-disabled-after-author-camera-direction-correction
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-hidden-pool-background-01
+        role: disabled-render-history-before-reverse-direction
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-water-over-Petra
+        role: disabled-render-proposal
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-water-over-pair
+        role: disabled-render-proposal
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W1
+        object: P11W1-rear-detail-water
+        role: disabled-render-history-before-reverse-direction
+      provenance:
+        mode: builtin-imagegen-new-empty-environment-actual-pen-only
+        request: 00_draft/storyplot/P9W4-swimming-followup-canon-2026-11-26-23/background-request.json
+        native_source: /Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-f831eac0-2c85-4a75-bee9-237328b8dcbc.png
+        native_bytes_exact: true
+        production_pixel_edits_or_resampling: false
+      review:
+        active_in_pages: false
+        author_approved: false
+        production_print_approved: false
+        effective_ppi: 353.8569424964937
+        target600_reserve_pending: true
+        working_context_for_selected_image: 00_draft/storyplot/P9W4-approved-rear-image-no-bubble-2026-11-26-26/approval.json
+        superseded_current_P9W4_background_by: P9W4-open-water-away-from-rocks-02
+      current_layout:
+        date: '2026-11-26'
+        author_requested: true
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        placements:
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-hidden-pool-background-01
+          active: false
+          effective_ppi: 315.9436986575837
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-water-over-Petra
+          active: false
+          effective_ppi: 315.9436986575837
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-water-over-pair
+          active: false
+          effective_ppi: 315.9436986575837
+        - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+          window: P11W4
+          object: P11W4-rear-detail-water
+          active: false
+          effective_ppi: 315.9436986575837
+        native_source_RGBA_alpha_unchanged: true
+        production_print_approved: false
+    P9W2-green-work-surface-01:
+      image: 04_objects/backgrounds/foglar/P9W2-green-work-surface-01.png
+      sha256: fd7ece871616fa49f863a8b9ef1bd79be085ba21b61615268bf5765197f3e18d
+      native_size:
+      - 1516
+      - 1426
+      mode: RGB
+      rgb:
+      - 2
+      - 249
+      - 4
+      type: analytic-technical-solid-color-work-surface
+      not_edit_of_native_people_png: true
+      status: active-technical-green-work-surface
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W4
+        object: P10W4-green-work-surface
+        role: analytic-work-background
+      description: Analytický jednobarevnýRGB obdélník1516x1426, scale0.5. Jen pracovní zelené okraje panelu kolem
+        neměnného čtvercového nativního02; není retuší nebo normalizací jeho zelené.
+      provenance:
+        type: analytic-flat-RGB-geometric-surface-not-ImageGen
+        record: 00_draft/storyplot/P9W2-Adela-leads-Daniel-exit-2026-11-25-14/green-work-surface.json
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P8-fill-P9-free-window-reflow-2026-11-26-82/reflow.json
+        moves:
+        - from_page: 02_pages/page9.xml
+          from_window: P9W2
+          to_page: 02_pages/page9.xml
+          to_window: P9W1
+          whole_layer_translation:
+          - -826
+          - 0
+        source_approval_records_and_generation_names_historical_unchanged: true
+    paper-warm:
+      image: 04_objects/backgrounds/foglar/paper-warm.png
+      description: 'Jemně zažloutlý papír #F4E8D2; souvislá stránková vrstva s multiply nad kresbou.'
+      status: generated
+      content: page-paper-tone
+      native_size:
+      - 3496
+      - 4960
+      sha256: e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169
+      referenced_in:
+      - page: 02_pages/page4.xml
+        object: page2-paper-tone
+        role: active-page-tone
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: P4W5-paper
+        role: active-render-layer
+      - page: 02_pages/page5.xml
+        object: P5W1-paper
+        role: active-render-layer
+        window: P5W1
+      - page: 02_pages/page5.xml
+        object: P5W2-paper
+        role: active-render-layer
+        window: P5W2
+      - page: 02_pages/page5.xml
+        object: page3-paper-tone
+        role: active-render-layer
+      - page: 02_pages/page6.xml
+        object: page4-paper-tone
+        role: active-page-tone
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-paper
+        role: prepared-render-layer
+      - page: 02_pages/page6.xml
+        window: P6W3
+        object: P6W3-paper
+        role: active-render-layer
+      - page: 02_pages/page9.xml
+        object: page6-paper-tone
+        role: active-page-tone
+      - page: 02_pages/page3.xml
+        object: page1-paper-tone
+        role: active-render-layer
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W2
+        object: page8-paper-tone
+        role: active-render-layer
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        object: page10-paper-tone-reflow93
+        role: active-render-layer
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        object: page11-paper-tone-reflow93
+        role: active-render-layer
+      - page: 02_pages/page18.xml
+        object: page17-paper-tone-reflow93
+        role: active-render-layer
+      - page: 02_pages/page17.xml
+        object: page16-paper-tone106
+        role: active-wholepage-final-multiply
+      - page: 02_pages/page13.xml
+        window: P13W2
+        object: P12W2-hat109-paper
+        role: active-render-layer
+      - page: 02_pages/page13.xml
+        window: P13W3
+        object: P12W3-hat109-paper
+        role: active-render-layer
+      - page: 02_pages/page13.xml
+        window: P13W4
+        object: P12W4-hat109-paper
+        role: active-render-layer
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: page15-shoes-view-paper-tone
+        role: clipped-presentation-tone
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: page15-shoes-view-paper-tone
+        role: clipped-presentation-tone
+      - page: 02_pages/page16.xml
+        window: P16W5
+        object: P16W5-rest-paper-tone
+        role: global-render-view-clipped-only-to-new-W5-aperture
+      provenance:
+        type: procedural-constant-color
+        generated_at: '2026-11-20'
+        color: '#F4E8D2'
+        sampling: Native constant fill; no source-image editing, resampling or interpolated illustrative detail.
+        palette_reference: 04_objects/tent/unclassified/generated-image-1795163667633.png
+        palette_reference_sha256: ce0bc7d94f5cdd0056157d5b02c519ee686e2e9e3e0c9c2be968aa46c462b80e
+        approval_scope: Author requested a warm aged-paper direction; the exact working tint is not print approval.
+      layout_use_history:
+      - event: lossless chronological reflow93, uniform existing overlay
+        previous_global_uses:
+        - page: 02_pages/page13.xml
+          object: page9-paper-tone
+          role: active-page-paper-tone
+        - page: 02_pages/page14.xml
+          object: page10-paper-tone
+          role: active-page-paper
+        record: 00_draft/storyplot/Swim-work-reorder-return-2026-12-03-93/reflow-activation-evidence93.json
+      composition_uses:
+      - private_xml: 00_draft/storyplot/P12W2-Petra-leads-Spike-away-2026-12-04-108/private/page12.xml
+        window: P13W2
+        role: existing uniform paper multiply only inside proposedW2; no pixel edit/model input
+        recipe: 00_draft/storyplot/P12W2-Petra-leads-Spike-away-2026-12-04-108/placement108.json
+      - private_xml: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page12.xml
+        windows:
+        - P13W2
+        - P13W3
+        - P13W4
+        role: Existing uniform paper multiply only in proposed new panels, no native pixel edit/model input
+        recipe: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/placements109.json
+    P9W1-backgrounds-01:
+      image: 04_objects/backgrounds/foglar/P9W1-backgrounds-01.png
+      name: P9W1 — Pozadí — zídka, krajina a společný talíř
+      description: 'Celé samostatné rekonstruované pozadí: kamenná zídka, tráva, táborový stan/strom/voda a talíř
+        s dalšími plátky, bez postav a bez jejich držených plátků. Rozšířené boky pro širokýA5panel.'
+      sha256: 8871ca0bcf341cc02cec3e96dfbc12e91ea01d19b6d44b568ed3692c0052b2ff
+      width: 1868
+      height: 842
+      native_size:
+      - 1868
+      - 842
+      mode: RGB
+      alpha_extrema: null
+      status: generated
+      canonical: false
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: background
+        role: frozen-scene-history
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: P11W3-background
+        role: inactive-render-history
+      provenance:
+        type: builtin-imagegen-author-requested-independent-decomposition
+        date: '2026-11-25'
+        builtin_original: /Users/landrisek/.codex/generated_images/01a2137d-501a-7a33-99c2-721121547981/exec-90e9b4ca-2019-4be4-9834-f1b24d976dd7.png
+        direct_parent: 03_composition/foglar/008_009/P9W1.png
+        direct_parent_sha256: 59e407e6ffdac31434bf60a865e45e15e8e13a9d3c96220cced4dec80bd0c784
+        references:
+        - image: 03_composition/foglar/008_009/P9W1.png
+          sha256: 59e407e6ffdac31434bf60a865e45e15e8e13a9d3c96220cced4dec80bd0c784
+          role: Přesná vybraná původní scéna a inventář pozadí
+        - image: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/inputs/background-side-extension-GUIDE-native.png
+          sha256: 31fc8760c85cc75b4f200dd640bce530c68e571bac21db4b2dc81d4b77a8bd52
+          role: 'Technický nativní vstupní průvodce: původní1774x887 nax99,y0 v1972x887; šedé pásy jsou jen místa
+            pro nové pozadí'
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: Pouze skutečná technika pera pro doplnění dosud zakrytých částí a stran
+        prompt: prompts/P9W1-watermelon-separated-01.md
+        exact_submitted_prompt: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/background.prompt.txt
+        request_record: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/background-request.json
+        native_record: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/background-native.json
+        native_bytes_alpha_unchanged: true
+        production_pixel_edit_resampling_or_cleanup: false
+        pixel_identity_to_original_scene_claimed: false
+      review:
+        author_requested: true
+        author_selected_original_scene: true
+        author_use_instruction: samostatné pozadí a nové široké P9W1
+        page_clarification: Nová strana 9, jedno široké okno (P9W1)
+        active_in_pages: false
+        author_derivative_drawing_approved: false
+        status: author-requested-active-working-decomposition
+        effective_ppi_record: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/print-quality.json
+        production_print_approved: false
+        target_ppi: 600
+        record: 00_draft/storyplot/P9W1-watermelon-separated-2026-11-25-58/creation.json
+        current_status: inactive-source-preserved-after-author05B-selection
+        current_record: 00_draft/storyplot/P9W2-05B-key-wall-camp-2026-11-25-64/creation.json
+      current_assignment:
+        page: "02_pages/page13.xml"
+        window: "P13W1"
+        translation:
+        - 0
+        - 0
+        record: 00_draft/storyplot/P9W2-Adela-leads-Daniel-exit-2026-11-25-14/registration.json
+        historical_creation_names_preserved: true
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-background
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-background
+        native_source_approvals_and_frozen_history_exact: true
+    P9W2-backgrounds-01:
+      image: 04_objects/backgrounds/foglar/P9W2-backgrounds-01.png
+      name: P9W2 — nová zídka a tábor
+      description: 'Samostatné prázdné pozadí: souvislá kamenná zídka a travnatá zem pro aktuální05B, strom a dva
+        stany vlevo, voda a lesnatý břeh vpravo. Žádné osoby, anatomie, melouny nebo sdílený talíř.'
+      sha256: 663a717f6f82d70062bbf9f5afd474d4aac1db004ecb2be32d676d3335276d10
+      native_size:
+      - 1866
+      - 843
+      width: 1866
+      height: 843
+      mode: RGB
+      status: generated
+      canonical: false
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: P11W3-backgrounds-01
+        role: inactive-render-history
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: background
+        role: historical-environment-reference
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: P10W5-canon-layers-background
+        role: disabled-render-proposal
+      provenance:
+        type: builtin-imagegen-background-only
+        builtin_original: /Users/landrisek/.codex/generated_images/01a2137d-501a-7a33-99c2-721121547981/exec-3baeb912-314f-4f4e-9217-883d939a8483.png
+        references:
+        - image: 00_draft/storyplot/P9W2-05B-key-wall-camp-2026-11-25-64/inputs/P9W2-05B-registered-figure-guide.png
+          sha256: 924de53deff02d0fbcf5304aba93843168d310289bb663977e94ae4e01a6ad6b
+          role: Binding native registration guide1588x717, whole source05B group at290,-173, adults only position
+            markers, not output
+        - image: 04_objects/backgrounds/foglar/P9W1-backgrounds-01.png
+          sha256: 8871ca0bcf341cc02cec3e96dfbc12e91ea01d19b6d44b568ed3692c0052b2ff
+          role: OLD CAMP/WALL SETTING ONLY, NOT dense rendering or exact geometry
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: ACTUAL selected PEN TECHNIQUE ONLY
+        request: 00_draft/storyplot/P9W2-05B-key-wall-camp-2026-11-25-64/background-request.json
+        prompt: prompts/P9W2-05B-wall-camp-background-01.md
+        native_record: 00_draft/storyplot/P9W2-05B-key-wall-camp-2026-11-25-64/background-native.json
+        native_bytes_unchanged: true
+        production_pixel_edit_resampling: false
+      review:
+        author_requested: true
+        active_in_pages: false
+        status: author-requested-active-working-backdrop
+        specific_artwork_approved: false
+        record: 00_draft/storyplot/P9W2-05B-key-wall-camp-2026-11-25-64/creation.json
+        production_print_approved: false
+        current_status: inactive-history-after-hidden-camp-background
+        current_record: 00_draft/storyplot/P9W3-hidden-from-camp-background-2026-11-26-77/creation.json
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-backgrounds-01
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-backgrounds-01
+        native_source_approvals_and_frozen_history_exact: true
+    P9W3-backgrounds-hidden-02:
+      image: 04_objects/backgrounds/foglar/P9W3-backgrounds-hidden-02.png
+      name: P9W3 — skryté zákoutí za táborem
+      description: 'Prázdné samostatné pozadí pro zachovanou čtveřici05B: stejná nízká kamenná zídka a zem, husté
+        vysoké keře a kmeny clonící tábor, úzká zatočená pěšina. Jen vzdálené části stanových střech prosvítají
+        vlevo mezi listím. Bez postav, lidí, melounů nebo dalšího mobiliáře.'
+      sha256: 39866b6cf8b116de07424f0336ed6d3ea2f1c79f50fc1e9cdbf2083e014604cf
+      native_size:
+      - 1866
+      - 843
+      width: 1866
+      height: 843
+      mode: RGB
+      status: generated
+      canonical: false
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: P11W3-backgrounds-hidden-02
+        role: inactive-render-history
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: background
+        role: historical-environment-reference
+      provenance:
+        type: builtin-imagegen-environment-only-edit
+        builtin_original: /Users/landrisek/.codex/generated_images/01a2137d-501a-7a33-99c2-721121547981/exec-9a8d1e1c-d276-4ce0-ad73-3a0c80612c60.png
+        references:
+        - image: 04_objects/backgrounds/foglar/P9W2-backgrounds-01.png
+          sha256: 663a717f6f82d70062bbf9f5afd474d4aac1db004ecb2be32d676d3335276d10
+          role: 'EMPTY existing environment only: binding camera/wall-seat/ground registration; upper scenery to
+            be replaced'
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: ACTUAL selected pen technique only
+        request: 00_draft/storyplot/P9W3-hidden-from-camp-background-2026-11-26-77/request.json
+        prompt: prompts/P9W3-hidden-camp-background-02.md
+        native_record: 00_draft/storyplot/P9W3-hidden-from-camp-background-2026-11-26-77/native.json
+        native_bytes_unchanged: true
+        character_image_inputs: []
+        character_redraw_calls: 0
+      review:
+        author_requested: true
+        instruction: Zvol jiné pozadí které vyjadřuje že jsou skryty před táborem
+        active_in_pages: false
+        status: author-requested-active-working-hidden-background
+        specific_generated_drawing_approved: false
+        foreground05B_preserved_exactly: true
+        record: 00_draft/storyplot/P9W3-hidden-from-camp-background-2026-11-26-77/creation.json
+        production_print_approved: false
+        current_status: inactive-after-natural-rock-pond-request
+        current_record: 00_draft/storyplot/P9W3-hidden-pond-rocks-2026-11-26-78/creation.json
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-backgrounds-hidden-02
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-backgrounds-hidden-02
+        native_source_approvals_and_frozen_history_exact: true
+    P9W3-backgrounds-pond-03:
+      image: 04_objects/backgrounds/foglar/P9W3-backgrounds-pond-03.png
+      name: P9W3 — přírodní balvany a skrytá lesní tůň
+      description: 'Prázdné samostatné prostředí: nepravidelné přírodní balvany jako místa k sezení, mělká tůň před
+        nohama s kruhy a odrazy, hustý porost/stromy clonící tábor, drobné stanové střechy v dálce vlevo. Žádná
+        zděná zídka, postavy nebo tělesné části. Stejný PNG se používá pod čtveřicí a jeho spodní vodní část v XML
+        jako poloprůhledná hladina přes chodidla.'
+      sha256: 51abb7d8274b1b3a46dce5abf31584261118ff51f5cd039e006fff1daaa543de
+      native_size:
+      - 1866
+      - 843
+      width: 1866
+      height: 843
+      mode: RGB
+      status: generated
+      canonical: false
+      referenced_in:
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: P11W3-backgrounds-pond-03
+        role: active-render-layer
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: P11W3-pond-water-over-feet-03
+        role: active-water-surface-overlay
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        window: P11W3
+        object: background
+        role: scene-reference
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
+        window: P10W5
+        object: P10W5-handoff-water-78
+        role: disabled-water-overlay-proposal
+      provenance:
+        type: builtin-imagegen-environment-only-edit
+        builtin_original: /Users/landrisek/.codex/generated_images/01a2137d-501a-7a33-99c2-721121547981/exec-78663939-9fa0-475c-ba9a-eb77fd0ce345.png
+        references:
+        - image: 04_objects/backgrounds/foglar/P9W3-backgrounds-hidden-02.png
+          sha256: 39866b6cf8b116de07424f0336ed6d3ea2f1c79f50fc1e9cdbf2083e014604cf
+          role: EMPTY environment camera/seated support levels and hidden vegetation only; remove masonry and grassy
+            foot floor
+        - image: 04_objects/tent/ink/tent_ink.png
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          role: ACTUAL selected PEN TECHNIQUE ONLY
+        request: 00_draft/storyplot/P9W3-hidden-pond-rocks-2026-11-26-78/request.json
+        prompt: prompts/P9W3-hidden-pond-rocks-background-03.md
+        native_record: 00_draft/storyplot/P9W3-hidden-pond-rocks-2026-11-26-78/native.json
+        native_bytes_unchanged: true
+        character_image_inputs: []
+        character_redraw_calls: 0
+        water_surface: same native PNG reused with XML opacity0.60 and authored wavy polygon; no source pixel edits
+      review:
+        author_requested: true
+        instruction: zvol i něco jinýho než kamenná zítka, možná nějaký kameny nebo... a nohy by mohly mít namočený
+          v nějakým jezírku třeba.
+        active_in_pages: true
+        status: author-requested-active-working-pond-and-rocks
+        specific_generated_drawing_approved: false
+        foreground05B_native_and_transforms_preserved: true
+        opaque_foreground_pixels_above_water_exact: true
+        feet_render_changed_only_by_requested_water_overlay: true
+        record: 00_draft/storyplot/P9W3-hidden-pond-rocks-2026-11-26-78/creation.json
+        production_print_approved: false
+      latest_window_reflow:
+        date: '2026-11-26'
+        record: 00_draft/storyplot/P9-bottom-girls-boys-close-split-2026-11-26-30/change.json
+        mapping:
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-backgrounds-pond-03
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-backgrounds-pond-03
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - P10W2-pond-water-over-feet-03
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - P10W1-pond-water-over-feet-03
+        - from:
+          - 02_pages/page10.xml
+          - P10W2
+          - background
+          to:
+          - 02_pages/page10.xml
+          - P10W1
+          - background
+        native_source_approvals_and_frozen_history_exact: true
+    P6W3-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P6W3-empty-camp-sparse-ink-native-01.png
+      sha256: d755b1b18fd762409c74f64aaba91b71212431eee2c518cce1bf77b7eb64498c
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-environment-source-scoped-6-7
+      referenced_in:
+      - page: "02_pages/page9.xml"
+        window: "P9W3"
+        object: backgrounds
+        role: active-live-environment-reference-for-approved-overlay
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W3-request.json
+        prompt: prompts/P6W3-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P6W3-02.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: b4479338adb44c476b4fe901ba9b899daf67363eb3eff5f23777ca3b462fb6ac
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W3-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+    P6W3-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P6W3-background-only-overlay-01.png
+      sha256: c05b6552c163c5bcf9df28579674717f964b88c1676cacc8bec993e837c7e9eb
+      native_size:
+      - 1870
+      - 841
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-active-background-only-derivative
+      referenced_in:
+      - page: "02_pages/page9.xml"
+        window: "P9W3"
+        object: P8W3-sparse-ink-background-review-01
+        role: active-author-approved-background-only-overlay
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P6W3-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: d755b1b18fd762409c74f64aaba91b71212431eee2c518cce1bf77b7eb64498c
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W3-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P6W3-02.png
+        original_scene_sha256: b4479338adb44c476b4fe901ba9b899daf67363eb3eff5f23777ca3b462fb6ac
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: true
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 353.8569424964937
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+    P6W4-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P6W4-empty-camp-sparse-ink-native-01.png
+      sha256: da5470223a03a75184a66c4be703440071965639fac952dde13232f457b78cd4
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-inactive-history-replaced-in-P6W4-by-night06
+      referenced_in:
+      - page: "02_pages/page9.xml"
+        window: "P9W4"
+        object: backgrounds
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W4-request.json
+        prompt: prompts/P6W4-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P6W4-04.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: 3a2bdf5cf9cb763097a029bcf35c6dac70bb8b8e9386276fccb56ebe56b0fe58
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W4-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          instruction: Pouzi
+          replacement: 03_composition/foglar/006_007/P6W4-night-fire-original-avatars-06.png
+          record: 00_draft/storyplot/P6W4-night-fire-original-avatars-2026-11-27-05/activation/activation.json
+    P6W4-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P6W4-background-only-overlay-01.png
+      sha256: 06ce0b532d45271396b04ba6a5983c8ee8333f46bb846b4f49dc229737a277a9
+      native_size:
+      - 1870
+      - 841
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-inactive-history-replaced-in-P6W4-by-night06
+      referenced_in:
+      - page: "02_pages/page9.xml"
+        window: "P9W4"
+        object: P8W4-sparse-ink-background-review-01
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P6W4-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: da5470223a03a75184a66c4be703440071965639fac952dde13232f457b78cd4
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P6W4-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P6W4-04.png
+        original_scene_sha256: 3a2bdf5cf9cb763097a029bcf35c6dac70bb8b8e9386276fccb56ebe56b0fe58
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: false
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 353.8569424964937
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          instruction: Pouzi
+          replacement: 03_composition/foglar/006_007/P6W4-night-fire-original-avatars-06.png
+          record: 00_draft/storyplot/P6W4-night-fire-original-avatars-2026-11-27-05/activation/activation.json
+    P7W1-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P7W1-empty-camp-sparse-ink-native-01.png
+      sha256: 0e593c8d65ede89ca1c802bd60d95a7437da3c8c792131fed62288d8f2cd3cde
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W1"
+        object: backgrounds
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W1-request.json
+        prompt: prompts/P7W1-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P7W1-03.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: 9168085e065738dc184c5b9a1faf91fec5c41fa8f0a05ccb83dfdf84ec6fff15
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W1-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W1-night-fire-original-avatars-01.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W1-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P7W1-background-only-overlay-01.png
+      sha256: ddd4df3bda2f99b60807660ca23a08e86741f008c7cd452a0b0ea173f57349c2
+      native_size:
+      - 1870
+      - 841
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W1"
+        object: P9W1-sparse-ink-background-review-01
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P7W1-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: 0e593c8d65ede89ca1c802bd60d95a7437da3c8c792131fed62288d8f2cd3cde
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W1-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P7W1-03.png
+        original_scene_sha256: 9168085e065738dc184c5b9a1faf91fec5c41fa8f0a05ccb83dfdf84ec6fff15
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: false
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 353.8569424964937
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W1-night-fire-original-avatars-01.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W2-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P7W2-empty-camp-sparse-ink-native-01.png
+      sha256: c1937d862f57a712a6d63dc57939a983b1c7644ed6bb96e11690d3fe65ec0198
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W2"
+        object: backgrounds
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W2-request.json
+        prompt: prompts/P7W2-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P7W2.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: bef5f4b98cf152595e20cb4e7dc297866b16474005b3cc016e66a00989c5e928
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W2-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W2-night-fire-original-avatars-01.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W2-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P7W2-background-only-overlay-01.png
+      sha256: ba1b7b69baffd50b7ad7406549d69f3f3ea0756d603e47e28c0babf3080b5ae2
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W2"
+        object: P9W2-sparse-ink-background-review-01
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P7W2-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: c1937d862f57a712a6d63dc57939a983b1c7644ed6bb96e11690d3fe65ec0198
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W2-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P7W2.png
+        original_scene_sha256: bef5f4b98cf152595e20cb4e7dc297866b16474005b3cc016e66a00989c5e928
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: false
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 511.64095371669003
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W2-night-fire-original-avatars-01.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W3-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P7W3-empty-camp-sparse-ink-native-01.png
+      sha256: 12e05ff4f0190c42d28ee8a0b33cb0f2603e1e3e80bec6c4f2bf18c0060e62a5
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W3"
+        object: backgrounds
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W3-request.json
+        prompt: prompts/P7W3-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P7W3-02.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: 5d1871a66ea98d6f07faf7c3419df2c10d77f9ff1adc874d72b9e365530037d0
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W3-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W3-night-fire-original-avatars-02.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W3-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P7W3-background-only-overlay-01.png
+      sha256: 4804fa1c3d57ca3b6e482557140e543fb7b5b1a84a4eddf1aecdd779e2fbbda3
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-inactive-history-replaced-by-whole-night-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W3"
+        object: P9W3-sparse-ink-background-review-01
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P7W3-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: 12e05ff4f0190c42d28ee8a0b33cb0f2603e1e3e80bec6c4f2bf18c0060e62a5
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W3-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P7W3-02.png
+        original_scene_sha256: 5d1871a66ea98d6f07faf7c3419df2c10d77f9ff1adc874d72b9e365530037d0
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: false
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 511.64095371669003
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W3-night-fire-original-avatars-02.png
+          record: 00_draft/storyplot/P7-Petra-waits-simple-fire-2026-11-27-02/activation/activation.json
+    P7W4-empty-camp-sparse-ink-native-01:
+      image: 04_objects/backgrounds/foglar/P7W4-empty-camp-sparse-ink-native-01.png
+      sha256: 472b72aaa67f8b68be479d1cba7f30f67dbc974c0f58f38de5f8dbbaa2312a0f
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-inactive-history-replaced-by-whole-night-waiting-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W4"
+        object: backgrounds
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W4-request.json
+        prompt: prompts/P7W4-empty-camp-sparse-ink-background-01.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P7W4-04.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: 8954a1a8ad5e132af96d2e7d087f0730412f912456dd0ec4a57720283127df57
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W4-native.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W4-Petra-waits-camp-shirt-night-04.png
+          record: 00_draft/storyplot/P7-waiting-fire-approved-2026-11-27-03/activation.json
+    P7W4-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P7W4-background-only-overlay-01.png
+      sha256: 382f35fcefddc80b6d669fe59f9b94be52fbac3c8e0d54fda65a2f02a30d2aaf
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-inactive-history-replaced-by-whole-night-waiting-scene
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W4"
+        object: P9W4-sparse-ink-background-review-01
+        role: inactive-retained-author-approved-background-history
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P7W4-empty-camp-sparse-ink-native-01.png
+        native_parent_sha256: 472b72aaa67f8b68be479d1cba7f30f67dbc974c0f58f38de5f8dbbaa2312a0f
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W4-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P7W4-04.png
+        original_scene_sha256: 8954a1a8ad5e132af96d2e7d087f0730412f912456dd0ec4a57720283127df57
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: false
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 511.64095371669003
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+        superseded_current_use_only:
+          date: '2026-11-27'
+          replacement: 03_composition/foglar/006_007/P7W4-Petra-waits-camp-shirt-night-04.png
+          record: 00_draft/storyplot/P7-waiting-fire-approved-2026-11-27-03/activation.json
+    P7W5-empty-night-camp-sparse-ink-native-02:
+      image: 04_objects/backgrounds/foglar/P7W5-empty-night-camp-sparse-ink-native-02.png
+      sha256: 693556eaa3b36d76f49dc8a6b50bbfa048b44693d9a3259ffe8bfc3508f39712
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      content: empty-environment-no-people-no-held-props
+      status: author-approved-environment-source-scoped-6-7
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W5"
+        object: backgrounds
+        role: active-live-environment-reference-for-approved-overlay
+      provenance:
+        mode: builtin-imagegen-empty-background-only
+        request: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W5-request-02.json
+        prompt: prompts/P7W5-empty-night-camp-sparse-ink-background-02.md
+        actual_inputs:
+        - path: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/inputs/tent-ink-noncharacter-pen-native.png
+          role: ACTUAL pen technique ONLY, NONCHARACTER native crop
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          source: 04_objects/tent/ink/tent_ink.png
+          source_sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          native_crop:
+          - 1170
+          - 25
+          - 1440
+          - 270
+          resampled: false
+        - path: 03_composition/foglar/006_007/P7W5-02.png
+          role: CURRENT SCENE GEOMETRY/BACKGROUND CAMERA ONLY; all people/contacts omitted, NOT figure identity
+            or redraw input
+          sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
+        native_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W5-native-02.json
+        native_bytes_unchanged: true
+        character_generation_requested: false
+      review:
+        author_approved: true
+        active_in_pages: false
+        production_print_approved: false
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+    P7W5-background-only-overlay-01:
+      image: 04_objects/backgrounds/foglar/P7W5-background-only-overlay-01.png
+      sha256: 62c48424060ba9ef383c3feeb2750f98b48a4416f963fed15b8f2c546c6d4895
+      native_size:
+      - 1293
+      - 1216
+      mode: RGBA
+      content: technical-background-only-overlay-alpha0-over-original-foreground-guards
+      status: author-approved-active-background-only-derivative
+      referenced_in:
+      - page: "02_pages/page10.xml"
+        window: "P10W5"
+        object: P9W5-sparse-ink-background-review-01
+        role: active-author-approved-background-only-overlay
+      provenance:
+        mode: registered-empty-background-plus-geometric-alpha-guard-derivative
+        native_parent: 04_objects/backgrounds/foglar/P7W5-empty-night-camp-sparse-ink-native-02.png
+        native_parent_sha256: 693556eaa3b36d76f49dc8a6b50bbfa048b44693d9a3259ffe8bfc3508f39712
+        registration: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/P7W5-registration.json
+        guards: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/foreground-guards.json
+        original_scene_source_unchanged: 03_composition/foglar/006_007/P7W5-02.png
+        original_scene_sha256: d8024aa1d625b2bef4dbf587f0be9ef0e716912d2048de74211e1754effc0754
+        original_figures_not_painted_into_new_overlay: true
+        conservative_guard_retains_some_near_contact_environment: true
+      review:
+        author_approved: true
+        active_in_pages: true
+        all_old_nodes_source_transform_exact: true
+        production_print_approved: false
+        current_grid_ppi_upperbound: 511.64095371669003
+        reserve_600_ppi_pending: true
+        approval_date: '2026-11-27'
+        approval_instruction: Ano
+        approval_scope: Seven displayed outdoor backgrounds of pages6–7 with exact reviewed registrations; not global
+          character or print approval
+        activation_record: 00_draft/storyplot/P6-P7-background-ink-review-2026-11-27-01/activation/activation.json
+    P6W4-empty-night-for-Adela11-native-02:
+      image: 04_objects/backgrounds/foglar/P6W4-empty-night-for-Adela11-native-02.png
+      name: P6W4 — prázdná noc pod novou Adélou11
+      sha256: ebc6727c634994962ef29c0b605e3907ae7bc08eab65e6faa2bcd81975d7a87e
+      native_size:
+      - 1867
+      - 842
+      mode: RGB
+      status: author-approved-local-underlay-use-P6W4-Adela09
+      canonical: false
+      candidate: false
+      content: empty-night-environment
+      description: Nové prázdné noční prostředí z explicitního odstranění všech sedmi lidí/kytary/ohně z celé původní06.
+        Používá se jen místní XML oblast pod původní Adélou; všechny ostatní vrácené pixely mimo tuto oblast se
+        zahazují. Není novou primární scénou ani přegenerováním jiných postav.
+      provenance:
+        type: builtin-background-removal-direct-original06-EDIT-TARGET-and-actual-NONCHARACTER-pen
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 2
+        actual_inputs:
+        - path: 03_composition/foglar/006_007/P6W4-night-fire-original-avatars-06.png
+          role: DIRECT WHOLE original06 environment-removal EDIT TARGET ONLY; old people are not new character references
+          sha256: ee46fbf1b87d0cde914e60adc28b2e74fb64bcb75287778aaf4654ce5e326ed5
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+          role: Actual NONCHARACTER pen technique only
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+        actual_prompt: prompts/P6W4-empty-night-under-current11-Adela-02.md
+        native_original: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-3c891156-495c-4d9e-baec-e3e656ddbe8c.png
+        native_record: 00_draft/storyplot/Adela11-canon-and-P6W4-new-layer-2026-11-29-11/native-background02.json
+        native_byteexact_copy: true
+        production_retouch_resize_alpha_repair: false
+        remote_1px_canvas_width_difference_unused: true
+      review:
+        author_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        approval_record: 00_draft/storyplot/P6W4-Adela09-activation-2026-11-29-13/approval09.json
+        approval_scope: ONLY displayed local geometric footprint under replaced Adela09; other EMPTY02 pixels unused/unapproved.
+      reuse:
+        imagegen_on_render: false
+      review_history:
+      - author_approved: false
+        active_in_pages: false
+        production_print_approved: false
+      approval:
+        date: '2026-11-29'
+        author: Pouzi
+        scope: Reviewed LOCAL underlay in P6W4 with selected Adela09 and exact same polygon/placement, not all native02
+          pixels or other windows.
+        record: 00_draft/storyplot/P6W4-Adela09-activation-2026-11-29-13/approval09.json
+        print_approved: false
+    P1W1-train-prologue-station-native-01:
+      image: 04_objects/backgrounds/foglar/P1W1-train-prologue-station-native-01.png
+      name: Vlakový úvod — P1W1-train-prologue-station-native-01
+      sha256: 0ea6bced5111ba6cf94ceeec5acde21f2d017fc6a4f6101be58d210dd729f0a1
+      native_size:
+      - 1870
+      - 841
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: author-approved-active-P1W1-station-only
+      content: station-environment-with-anonymous-distant-adult-passengers
+      current_global_identity_master: false
+      current_global_body_master: false
+      provenance:
+        type: builtin-fresh-direct-actual-inputs-native-unchanged
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 1
+        actual_inputs:
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          role: Actual NONCHARACTER variable hand ink technique ONLY
+        actual_prompt: prompts/P1W1-station-background01-2026-12-01.md
+        actual_request: 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01/requests/P1W1-station-background01.json
+        native_original: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-ea78138b-c71f-4ccb-80b6-88bf2461f087.png
+        native_record: 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01/P1W1-station-background01-native.json
+        native_byteexact_copy: true
+        production_retouch_resize_alpha_repair: false
+        old_scene_candidate_people_inputs: false
+        headpaste_limbstretch: false
+      review:
+        author_approved: true
+        active_in_pages: true
+        global_master_changed: false
+        production_print_approved: false
+        print_approved: false
+        approval:
+          quote: OK, použij tuto tvář a zapni všechno včetně prvního obrázku s vlkem.
+          scope: existingfirstTRAINstation and currentdate/frame/placement ONLY
+          evidence: 00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12/author-scope12.json
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W1
+        role: disabled independent image proposal;not global identity authority
+      reuse:
+        imagegen_on_render: false
+        page: 02_pages/page1.xml
+        window: P1W1
+    P1W2-train-prologue-empty-compartment-native-01:
+      image: 04_objects/backgrounds/foglar/P1W2-train-prologue-empty-compartment-native-01.png
+      name: Vlakový úvod — P1W2-train-prologue-empty-compartment-native-01
+      sha256: 60b795ab29b279f347d700ffeef6f0f7e2650c6b3f9e6093fc7abb754e2baf15
+      native_size:
+      - 1254
+      - 1254
+      mode: RGB
+      canonical: false
+      candidate: true
+      status: proposed-unapproved-inactive-train-prologue01
+      content: empty-train-compartment
+      current_global_identity_master: false
+      current_global_body_master: false
+      provenance:
+        type: builtin-fresh-direct-actual-inputs-native-unchanged
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 1
+        actual_inputs:
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+          role: Actual NONCHARACTER variable hand ink technique ONLY
+        actual_prompt: prompts/P1W2-empty-compartment01-2026-12-01.md
+        actual_request: 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01/requests/P1W2-empty-compartment01.json
+        native_original: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-b5d5f67d-595f-4d68-94f4-36aa74d2d64e.png
+        native_record: 00_draft/storyplot/Train-prologue-two-pages-2026-12-01-01/P1W2-empty-compartment01-native.json
+        native_byteexact_copy: true
+        production_retouch_resize_alpha_repair: false
+        old_scene_candidate_people_inputs: false
+        headpaste_limbstretch: false
+      review:
+        author_approved: false
+        active_in_pages: false
+        global_master_changed: false
+        production_print_approved: false
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W2
+        role: disabled independent image proposal;not global identity authority
+      reuse:
+        imagegen_on_render: false
+        page: 02_pages/page1.xml
+        window: P1W2
+    P1W2-train-real-empty-compartment-native-02:
+      image: 04_objects/backgrounds/foglar/P1W2-train-real-empty-compartment-native-02.png
+      name: Vlak — dvě dvojice a Adéliny knihy02
+      sha256: 67ccabf1e4ad54a010c3176dc4f490a89b4dc1c53882e5c07aa6ceb0b91d2a9b
+      native_size:
+      - 1254
+      - 1254
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: changes-requested-P1W2-layered02-whole-first-supersedes
+      current_global_identity_master: false
+      current_global_body_master: false
+      provenance:
+        type: actual-builtin-direct-inputs-native-unchanged
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 2
+        actual_inputs:
+        - path: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+          role: actual NONCHARACTER pen only
+          sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+        - path: 00_draft/storyplot/Train-meeting-Adela-books-2026-12-01-02/inputs/original-abstract-compartment-joints02.png
+          role: ORIGINAL geometry only; ignore actor markers for EMPTY output
+          sha256: 4fdab555b2ecec318c824cfd6612e9e38845a24a9900e850d699326b26ce8ee3
+        actual_prompt: prompts/P1W2-real-compartment-empty02-2026-12-01.md
+        native_original: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-99c536ba-8eab-4f2c-994c-b8be6f1cf37b.png
+        native_byteexact_copy: true
+        native_alpha_unchanged: true
+        production_retouch_resize_alpha_repair: false
+        candidate_people_as_inputs: false
+        headpaste_limbstretch: false
+      review:
+        author_approved: false
+        active_in_pages: false
+        print_approved: false
+        current_P1W2_feedback:
+          author_request: generate all four+environment together first; layered02 looks noodle-like, Daniel too
+            young
+          scope: assembled P1W2 proposal02 only; own global master/provenance unchanged
+          record: 00_draft/storyplot/Train-whole-composition-2026-12-01-03/feedback02.json
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W2
+        role: disabled independent native proposal02
+    train-four-closed-backpacks-family-native-01:
+      image: 04_objects/backgrounds/foglar/train-four-closed-backpacks-family-native-01.png
+      name: Zavřené batohy — train-four-closed-backpacks-family-native-01
+      sha256: 81141cc801f27a195e2c4953009b7bc50ab01fb371d694e46012fa04f8f27279
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: noncharacter-prop-family-prompt-support-only
+      current_global_identity_master: false
+      current_global_body_master: false
+      provenance:
+        type: builtin-native-unchanged
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 1
+        actual_inputs:
+        - path: 00_draft/storyplot/Train-whole-composition-2026-12-01-03/inputs/actual-pen-left-no-lantern-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          native_size:
+          - 120
+          - 245
+          role: actual NONCHARACTER hand-ink technique, exact lossless crop0,0–120,245 of actual pen; no lamp/person
+          crop:
+            source: 00_draft/storyplot/P1W1-layered-Daniel03-Spike03-2026-11-28-10/inputs/actual-NONCHARACTER-pen-native.png
+            source_sha256: af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35
+            box:
+            - 0
+            - 0
+            - 120
+            - 245
+            resize: false
+        actual_prompt: prompts/Train-four-closed-canvas-backpacks-family01-2026-12-01.md
+        native_original: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-a8856e2a-c3b7-4ae8-9d24-a3a4ee774239.png
+        native_byteexact_copy: true
+        native_retouch_resize_alpha_repair: false
+        candidate_people_as_inputs: false
+        character_assembly: false
+        decomposition: false
+      review:
+        author_approved: false
+        active_in_pages: false
+        print_approved: false
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W2+P1W3
+        role: noncharacter reference family, NOT page primary
+    train-actual-pen-and-four-pack-reference-board01:
+      image: 00_draft/storyplot/Train-closed-backpacks-continuity-2026-12-01-06/inputs/actual-pen-and-four-pack-native-board01.png
+      sha256: ce610cbcde912182efd785ebb658c7987cc5698c3f79c2281db814cfae1901f2
+      native_size:
+      - 1680
+      - 1024
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: noncharacter-native-reference-assembly-support-only
+      provenance:
+        type: honest noncharacter reference assembly ONLY, never model-native or page primary
+        AI_calls: 0
+        operands:
+        - path: 00_draft/storyplot/Train-whole-composition-2026-12-01-03/inputs/actual-pen-left-no-lantern-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          position:
+          - 0
+          - 0
+          scale: 1
+        - path: 04_objects/backgrounds/foglar/train-four-closed-backpacks-family-native-01.png
+          sha256: 81141cc801f27a195e2c4953009b7bc50ab01fb371d694e46012fa04f8f27279
+          position:
+          - 144
+          - 0
+          scale: 1
+        resize_retouch_alpha_repair: false
+        candidate_people_in_board: false
+        all_source_RGB_exact: true
+      review:
+        author_approved: false
+        active_in_pages: false
+        print_approved: false
+    P1W4-original-abstract-proportions-guide-05:
+      image: 00_draft/storyplot/Train-W4-proportions-correction-2026-12-01-08/inputs/original-medium-two-shot-proportion-zones05.png
+      name: P1W4 původní abstraktní proporční zóny05
+      sha256: 3c7a29dc32dc11b6c1b2b29ecc3ae3b4150080b9fe2c2cc3c8b9638622f87e65
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: support-only-original-abstract-not-model-native
+      provenance:
+        type: local-procedural-original-abstract-geometry
+        actual_builtin_calls: 0
+        character_raster_operands: 0
+        oldcandidate_tracing: false
+        actual_record: 00_draft/storyplot/Train-W4-proportions-correction-2026-12-01-08/original-guide05.json
+        native_retouch_resize_alpha_repair: false
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W4
+        role: actual generation support ONLY; never page-primary/native AI output
+    P1W4-original-abstract-proportions-guide-06:
+      image: 00_draft/storyplot/Train-W4-proportions-correction-2026-12-01-08/inputs/original-small-head-seated-joint-zones06.png
+      name: P1W4 původní abstraktní proporční zóny06
+      sha256: 1bf9ff2136de5f6fa5fbe722a49c663a865083f29556fa88dce8c8dd560c609b
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: support-only-original-abstract-not-model-native
+      provenance:
+        type: local-procedural-original-abstract-geometry
+        actual_builtin_calls: 0
+        character_raster_operands: 0
+        oldcandidate_tracing: false
+        actual_record: 00_draft/storyplot/Train-W4-proportions-correction-2026-12-01-08/original-guide06.json
+        native_retouch_resize_alpha_repair: false
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W4
+        role: actual generation support ONLY; never page-primary/native AI output
+    P1W4-original-abstract-Adela-thigh-zones-07:
+      image: 00_draft/storyplot/Train-W4-Adela-thighs-face-canon-2026-12-01-09/inputs/original-small-head-fuller-Adela-thigh-zones07.png
+      name: P1W4 původní abstraktní proporční/stehenní zóny07
+      sha256: 19fc5d8f18468c9dc0d1920cb8e636a508828379115c2dca37441508b6841d1a
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      canonical: false
+      candidate: false
+      status: support-only-original-abstract-not-model-native
+      provenance:
+        type: local-procedural-original-abstract-geometry
+        actual_builtin_calls: 0
+        character_raster_operands: 0
+        oldcandidate_tracing: false
+        actual_record: 00_draft/storyplot/Train-W4-Adela-thighs-face-canon-2026-12-01-09/original-guide07.json
+      referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W4
+        role: same actual generation support for07+08 ONLY; never page-primary/native AI output
+    Train-departure-empty-perspective-road-layer-02:
+      image: 04_objects/backgrounds/foglar/Train-departure-empty-perspective-road-layer-02.png
+      name: Odjezd — prázdné samostatné pozadí
+      sha256: 51a71d2a5677c833379e148cc411a1976cd562560f9842932f0e7f376ad6fe42
+      native_size:
+      - 1867
+      - 842
+      mode: RGB
+      alpha_extrema: null
+      status: author-approved-active-P2W6
+      candidate: false
+      canonical: false
+      current_global_identity_master: false
+      current_global_body_master: false
+      content: EMPTY perspective countryroad BACKGROUND
+      members: []
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W6
+        object: P2W6-approved-departure12-BG
+        role: active-approved-whole-art-layer
+        approval_record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/approval71.json
+      provenance:
+        tool: builtin image_gen.imagegen
+        actual_builtin_calls: 1
+        actual_direct_input_uses: 3
+        same_single_generation_for_both_paircatalogs: false
+        actual_request: 00_draft/storyplot/Train-departure-road-perspective-layers-2026-12-02-67/request-BG02.json
+        actual_creation: 00_draft/storyplot/Train-departure-road-perspective-layers-2026-12-02-67/creation-BG02.json
+        actual_prompt: prompts/Train-departure-EMPTY-road-vanishing-perspective-background-02.md
+        actual_prompt_sha256: 6d9874f84503280bf5ec8d3208fe330869d37f03dea6b8eb65e6137e8727ff29
+        actual_inputs:
+        - path: 00_draft/storyplot/P5W1-current-Daniel14-cast-2026-12-01-03/inputs/actual-NONCHARACTER-pen-LEFT-native.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W1-current-Daniel14-cast-2026-12-01-03/inputs/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          size:
+          - 120
+          - 245
+          mode: RGB
+          role: actual NONCHARACTER pen only
+        - path: 00_draft/storyplot/Train-departure-separate-background-pairs-2026-12-02-66/inputs/ACTUAL-NONCHAR-station-train-roof-native01.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/Train-departure-separate-background-pairs-2026-12-02-66/inputs/ACTUAL-NONCHAR-station-train-roof-native01.png
+          sha256: 5399b804a7880204a906d85ff543a48537776092bf0e498e9e644b30155cfcb3
+          size:
+          - 1080
+          - 620
+          mode: RGB
+          role: actual NONCHARACTER native station/trainroof architecturecrop only, nopeople/bags
+        - path: 00_draft/storyplot/Train-departure-road-perspective-layers-2026-12-02-67/inputs/NEW-ORIGINAL-shared-road-perspective-map01.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/00_draft/storyplot/Train-departure-road-perspective-layers-2026-12-02-67/inputs/NEW-ORIGINAL-shared-road-perspective-map01.png
+          sha256: 7faa97487eba48f4e3fd0ed465b1b87c844496308514a78134f20cb4baf1cdff
+          size:
+          - 1868
+          - 842
+          mode: RGB
+          role: NEW ORIGINAL analytic sharedvanishingpoint road/emptytyreaxis map, no people orcandidate trace
+        board_recipes: null
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a23650-b85e-7b01-b0ac-07f64546da3e/exec-49585a73-d16a-4189-990c-3dff73df5eb9.png
+        native_bytes_alpha_unchanged: true
+        retouch_resize_alphaedit_headpaste_partstretch: false
+        old_scene_candidate_person_input: false
+      review:
+        record: 00_draft/storyplot/Train-departure-road-perspective-layers-2026-12-02-67/visual-review67.json
+        author_requested: true
+        author_approved: true
+        author_pixel_approved: true
+        active_in_pages: true
+        unplaced: false
+        current_candidate: false
+        internal_QA_not_author_rejected: false
+        local_preview: exports/Train-departure-road-perspective-layers-2026-12-02-67/Train-departure-road-perspective-three-layer-preview01.png
+        global_canon_changed: false
+        production_print_approved: false
+        native_edges: opaque wholeenvironment
+        activation_record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/activation71.json
+        pagefit_separately_pixelapproved: false
+        local_D12_white_anklesocks_approved_not_globalwardrobe_change: false
+      approval:
+        author_exact: pouzi
+        scope: EXACT selectednativeart/relative3layerarrangement in newP2W6; newpagefit requestedworkinglayout
+        record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/approval71.json
+        sha256: 51a71d2a5677c833379e148cc411a1976cd562560f9842932f0e7f376ad6fe42
+        global_canon_change: false
+        print_approved: false
+    P2W6-approved-departure12-LOCAL-three-layer-reference01:
+      image: 03_composition/foglar/002_003/P2W6-approved-departure12-LOCAL-three-layer-reference01.png
+      sha256: d0459a77b4fd84d5b32a7f65156532724449f8a879e902528ff3f73281d07c9e
+      native_size:
+      - 1867
+      - 842
+      mode: RGBA
+      name: P2W6 — schválený odjezd12, LOCAL tři vrstvy
+      content: LOCAL3 actual reusable-art reference; not MODEL/fullscene-native/newavatar/flatprimary
+      canonical: false
+      candidate: false
+      status: author-approved-selected-LOCAL-reference-P2W6
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W6
+        object: backgrounds
+        role: selected-LOCAL-composition-reference-NOT-direct-render-flatlayer
+      provenance:
+        type: LOCAL3 actualXMLassembly, originalpreview reusedBYTEEXACT
+        creation: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/LOCAL-composition-creation71.json
+        actual_art_operands:
+        - role: BG
+          source: 04_objects/backgrounds/foglar/Train-departure-empty-perspective-road-layer-02.png
+          sha256: 51a71d2a5677c833379e148cc411a1976cd562560f9842932f0e7f376ad6fe42
+          x: 0.0
+          y: 0.0
+          scale: 1.0
+          rotation: 0
+          alpha128_bbox:
+          - 0
+          - 0
+          - 1867
+          - 842
+          projected_visible_bbox:
+          - 0.0
+          - 0.0
+          - 1867.0
+          - 842.0
+          nativegrid_PPI_at300previewgrid: 300.0
+          source_native_retouch_or_resample: false
+          whole_XML_transform_only: true
+          perspective_axis_QA: null
+        - role: SP
+          source: 04_objects/spike/foglar/Train-departure-Spike03-Petra03-nearrear-looking-around-pair-05.png
+          sha256: 5e462a4a42e670b81608a04562bcd70e2d26dfdc1fee6e5e1c5461d365c05cf9
+          x: 1104.8518895483699
+          y: 154.468791500664
+          scale: 0.4050464807436919
+          rotation: 0
+          alpha128_bbox:
+          - 199
+          - 27
+          - 810
+          - 1533
+          projected_visible_bbox:
+          - 1185.4561392163646
+          - 165.4050464807437
+          - 1432.9395389507604
+          - 775.4050464807436
+          nativegrid_PPI_at300previewgrid: 740.6557377049181
+          source_native_retouch_or_resample: false
+          whole_XML_transform_only: true
+          perspective_axis_QA:
+            native_rear:
+            - 373.61538461538464
+            - 1532
+            native_front:
+            - 603.0
+            - 1205
+            native_direction:
+            - 229.38461538461536
+            - -327
+            native_angle_deg: 54.951031156347184
+            placed_rear:
+            - 1256.1834862385322
+            - 775.0
+            placed_front:
+            - 1349.094917436816
+            - 642.5498007968126
+            target_shared_VP:
+            - 1548.0
+            - 359.0
+            QA_method: Manually declared tyre-only ROIs/alpha128 bottom3rows barycentre; approximate visual direction
+              proxy, not calibrated3Dcontact or exactellipse tangent. Nativeuncertainty~8px; no inplane rotation/sourcewarping.
+        - role: DA
+          source: 04_objects/daniel/foglar/Train-departure-Daniel15-Adela11-compact-frame-REAR-two-legs-open-spokes-pair-12.png
+          sha256: 8fb7fcfc5ffaf54a22ea6e21f643894c26145a1e31481f5b119b762c5d246c07
+          x: 9.386991870739195
+          y: 197.4807537510078
+          scale: 0.528782572530999
+          rotation: 5.0
+          whole_XML_transform_only: true
+          nativegrid_PPI_at300previewgrid: 567.3409366803838
+        new_modelcalls: 0
+        native_art_sources_edited: false
+      approval:
+        record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/approval71.json
+        author_exact: pouzi
+        scope: Selected LOCALscene and ownsourceart P2W6 only
+        print_approved: false
+        global_canon_change: false
+    P15W2-empty-hop-trellis-painting-native-01:
+      image: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+      name: Prázdná chmelnice pro malování
+      sha256: d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84
+      native_size:
+      - 1642
+      - 958
+      mode: RGB
+      status: active-P16W2-retained-background-source
+      canonical: false
+      candidate: true
+      content: actual whole EMPTY environment native
+      referenced_in:
+      - page: 02_pages/page17.xml
+        window: P17W3
+        object: P16W3-hop-background-native01
+        role: historical-P16W2-render-use
+        active: false
+      - page: 02_pages/page17.xml
+        window: P17W1
+        object: input-4
+        role: live-support-reference-only
+      - page: 02_pages/page17.xml
+        window: P17W2
+        object: P16W2-hop-background-native01
+        role: active-existing-approved-heart-scene-reuse-both-modes
+        active: true
+      provenance:
+        tool: builtin image_gen.imagegen
+        actual_builtin_calls: 1
+        actual_image_input_uses: 1
+        actual_creation: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/creation01.json
+        actual_request: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/request01.json
+        actual_prompt: prompts/P15W2-empty-hop-trellis-background-painting-01.md
+        actual_prompt_sha256: fc670acde7e212e460f08ccae4b28cf8a248ce87cccb7886d851369e96d4a22a
+        actual_inputs:
+        - path: 04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          absolute_path: /Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png
+          sha256: daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41
+          size:
+          - 120
+          - 245
+          role: Actual NONCHARACTER PEN technique only, byteexact alias of existing native pen crop
+        original_builtin_source: /Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-7ec14f40-ba2b-4788-8f00-65c948869987.png
+        native_bytes_unchanged: true
+        native_retouch_resize_alpha_cleanup_headpaste_partstretch: false
+      review:
+        record: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/visual-review106.json
+        author_exact_pixel_approval: false
+        active_in_pages: true
+        global_canon_changed: false
+        print_approved: false
+      generation_uses:
+      - output: 03_composition/foglar/010_011/P15W1-Daniel15-paints-crate-numbers-LEFT-hand-native-02.png
+        request: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/request03.json
+        role: Actual EMPTY hop-background native01 from same task, environment/poles/bines/perspective ONLY, zero people;
+          NOT character/face/pose authority
+      - output: 04_objects/backgrounds/foglar/P16W5-empty-hop-ground-rest-native01.png
+        role: DIRECT NONCHARACTER original EMPTY hop-field environment family
+        request: 00_draft/archive/P16W5-Adela-rest-C09-waist-edge-2026-12-05/request-background01.json
+        actual_direct_files_from_this_source: 1
+    P15W2-approved-pair-hop-background-LOCAL-reference01:
+      image: 03_composition/foglar/010_011/P15W2-approved-pair-hop-background-LOCAL-reference01.png
+      name: P15W2 — skutečný sestavený náhled schválené dvojice v chmelnici
+      sha256: e4a9bbd34d11bf0aa4d65641e9c3e69a07e955ce37ed0277a54ea13e84bd7cae
+      native_size:
+      - 1500
+      - 875
+      mode: RGB
+      status: "active-P16W2-existing-LOCAL-context"
+      canonical: false
+      candidate: false
+      content: HONEST LOCAL5 XML window view; selected context only, NOT MODEL-native and NOT flat primary render layer
+      members:
+      - backgrounds
+      - adela
+      - daniel
+      - frames
+      - paper
+      referenced_in:
+      - page: "02_pages/page17.xml"
+        window: "P17W3"
+        object: selected-composition-context
+        role: historical-selected-LOCAL-context
+        active: false
+      - page: "02_pages/page17.xml"
+        window: "P17W2"
+        object: selected-composition-context
+        role: active-existing-approved-heart-scene-reuse-both-modes
+        active: true
+      provenance:
+        tool: LOCAL existing XML renderer/crop
+        actual_model_calls: 0
+        actual_creation: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/LOCAL5-assembly106.json
+        actual_ordered_raster_operations:
+        - window: P15W2
+          key: P15W2-hop-background-native01
+          source: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
+          sha256: d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84
+          position:
+          - 124.0
+          - 1290.9238733252132
+          uniform_scale: 0.9135200974421437
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1642
+          - 958
+          current_grid_ppi: 328.40000000000003
+        - window: P15W2
+          key: P15W2-Adela-approved102
+          source: 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
+          sha256: 8bc764784c0fb13ef8a412c99f680c0e79e2ec6da2f22a5cc4a06ff69453ab60
+          position:
+          - 249.0
+          - 1357.6666666666667
+          uniform_scale: 0.8333333333333334
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1024
+          - 1536
+          current_grid_ppi: 360.0
+        - window: P15W2
+          key: P15W2-Daniel-approved105
+          source: 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+          sha256: 435e4b2c478ce18de3349c8ea15e47658d9d560fadb3742b4b5bbc1c7237c117
+          position:
+          - 501.4166666666667
+          - 1342.8333333333333
+          uniform_scale: 0.9166666666666667
+          rotation: 0
+          clip:
+          - 124
+          - 1291
+          - 1624
+          - 2166
+          native_size:
+          - 1024
+          - 1536
+          current_grid_ppi: 327.27272727272725
+        - window: P15W2
+          key: P15W2-painting106-frame
+          source: 04_objects/frames/storyboard/rectangle-04.png
+          sha256: d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9
+          position:
+          - 108
+          - 1275
+          uniform_scale: 0.5
+          rotation: 0
+          clip: null
+          native_size:
+          - 3232
+          - 1490
+          current_grid_ppi: 600.0
+        - key: page15-paper-tone106
+          source: 04_objects/backgrounds/foglar/paper-warm.png
+          sha256: e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169
+          position:
+          - 0
+          - 0
+          uniform_scale: 0.5
+          blendMode: multiply
+        source_native_art_bytes_unchanged: true
+      review:
+        exact_approved_art_operands:
+        - 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
+        - 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
+        new_whole_page_author_pixel_approval: false
+        print_approved: false

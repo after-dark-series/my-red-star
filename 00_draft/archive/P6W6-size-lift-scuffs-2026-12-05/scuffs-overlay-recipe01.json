@@ -1,0 +1,36 @@
+{
+  "operation": "LOCAL extraction of existing native cloned dry-scuff pixels into independent registered alpha layer",
+  "source": "03_composition/foglar/006_007/P6W6-right-flank-cloned-scuffs-PythonLOCAL07.png",
+  "source_sha256": "d5eb37e2c347a7e6878d114b7db1e9c378b505d035f4ab65618a0e047e9f331c",
+  "unchanged_base": "04_objects/daniel/foglar/P6W6-approved-cleaned-whole06-native-Layers-view01.png",
+  "base_sha256": "f755b512783043fc0ac61d5b488e565a3a7687f5376e4f755f41b01647085259",
+  "actual_effective_mask": "00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/scuffs-effective-native07.png",
+  "mask_sha256": "eb5ca2995fa2969820fcd06378e2a639dc1661944215395f4895c4a1e078674d",
+  "output": "04_objects/daniel/foglar/P6W6-right-flank-cloned-scuffs-independent-overlay01.png",
+  "output_sha256": "fdb9629fcfe8a67eb658944f6c78df21423568ddbfaf21b51b50134c6bd6d848",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "native_opaque_pixels": 413,
+  "native_bbox": [
+    647,
+    754,
+    678,
+    802
+  ],
+  "RGB_exact_to_donor_at_visible_pixels": true,
+  "alpha_is_exact_existing_effective_mask": true,
+  "native_composite_exact_to_existing_LOCAL07": true,
+  "source_resampled": false,
+  "actual_MODEL_calls": 0,
+  "new_model_input_uses": 0,
+  "new_optical_detail": false,
+  "storage_note": "Unpublished LOCAL alpha-zero hidden RGB cleared to white before registration, preserving all visible native pixels and exact alpha; no full-scene duplicate stored.",
+  "prepublication_storage_optimization": {
+    "before_sha256": "da2adcd992880c42f4d93ede8c420552a89cf39206a3040041125cecba79ee35",
+    "before_bytes": 951345,
+    "final_bytes": 10901,
+    "visible_pixels_and_alpha_exact": true
+  }
+}

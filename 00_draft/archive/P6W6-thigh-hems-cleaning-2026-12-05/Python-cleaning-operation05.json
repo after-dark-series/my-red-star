@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P6W6-white-base-flank-contour-restored-PythonLOCAL04.png",
+  "source_sha256": "efa65343115b978b3945375fb47cdb803d8955aafde7f72b07f947843d866f11",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/thigh-hems-target-native05.png",
+  "mask_input_sha256": "5a73d893eaf66475c9dfce5e97d768c413fbd50ac8f697760bd27b7b09953bc5",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/body-hand-seams-protected-native05.png",
+      "sha256": "e9acb09bf41e2d0c60c581f104764f0d81c0e5cd263cf1979612d82555bbe7bd"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    632,
+    761,
+    774,
+    808
+  ],
+  "changed_pixels": 754,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P6W6-white-base-thigh-hems-cleaned-PythonLOCAL05.png",
+  "output_sha256": "41bfe5fe3290b26618826e1dea6e5d3635594865bcf289aba6ade3b98367de32",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P6W6-thigh-hems-cleaning-2026-12-05/thigh-hems-effective-native05.png",
+  "effective_mask_sha256": "0f20048b684f9ee9f385a69ed563ccce54e540e25ad677c4d714c5b4d957f483",
+  "effective_mask_bbox": [
+    632,
+    758,
+    774,
+    808
+  ]
+}

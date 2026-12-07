@@ -1,0 +1,117 @@
+{
+  "status": "detail-edit-blocked-no-output",
+  "author_request": "P16W2: chybí Adéle pásek na sukni",
+  "scope": "Garment accessory only. Original full scene stays base; only new belt-region pixels shown with original hands retained above it.",
+  "source": "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png",
+  "source_sha256": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+  "actual_input_images": [
+    {
+      "path": "00_draft/archive/P16W2-Adela-belt-2026-12-05/inputs/held-skirt-waist-native-crop01.png",
+      "sha256": "403726c7413909c571cc784cd62d555da16b4abf76f469bf381a6a62b313f053",
+      "role": "Garment-and-hand-edge EDIT TARGET; not character identity",
+      "native_crop": {
+        "parent": "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png",
+        "parent_sha256": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+        "box": [
+          250,
+          728,
+          640,
+          858
+        ],
+        "resampled": false
+      }
+    },
+    {
+      "path": "00_draft/archive/P16W2-Adela-belt-2026-12-05/inputs/Adela11-own-belt-clothing-native-crop01.png",
+      "sha256": "a6c7f1aef7ef2af8ca98af6265c239168ed15e6b272622e1f89a7866308dab9b",
+      "role": "Own canonical BELT design only",
+      "native_crop": {
+        "parent": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+        "parent_sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+        "box": [
+          385,
+          560,
+          615,
+          635
+        ],
+        "resampled": false
+      }
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "NONCHARACTER ink technique only"
+    }
+  ],
+  "prompt": "prompts/P16W2-Adela-held-skirt-belt-object-only01.md",
+  "prompt_sha256": "598973e23cf4a38ce7a18623f92d7cc97dc41a4baccf96bebeccdb3aa0a12513",
+  "page_before_sha256": "11f996469721fa0cf18930d36e97079445289a4c46fccd89c5a1066dcae71c58",
+  "other_pages": {
+    "02_pages/page9.xml": "de0a6a888627d4ce751328d43be2effb3f5c6059dd6f02e5b679821f79032ca5",
+    "02_pages/page8.xml": "c8ef96698a0226f6d71b38d4e405057d576c35328bcd062651c7f45e96d93afa",
+    "02_pages/page18.xml": "fe9c7d2492168b8f8e76e67e2cdbdd2b1477841fbe71613d1573ea883a59822e",
+    "02_pages/page6.xml": "72d632b7dcb7ddefa4c30f8f00c9878847c0280a5bca9acf0d07a92f582764df",
+    "02_pages/page14.xml": "825713579b6e4aaff71a0811b68f78c6b03e7d26b3f4134d68c2bdea89ee1649",
+    "02_pages/page15.xml": "2bb3cae1dfdbed9be82f0b5da4c96884d0a85024c0d2615c9da20ed54e71786b",
+    "02_pages/page7.xml": "474f75fd63c9f40e3ad86a6f08e73cf131cea36490fea851149b39c20d31cb2a",
+    "02_pages/page5.xml": "36e1ed54a8b30315967a302ae5265a4fad8f377448e98ec31e7efc993f05299e",
+    "02_pages/page17.xml": "eca112c60c90f9fb00476c16ba5f5dbdc2847e49e066ed3c5dc7a4d2a378f92e",
+    "02_pages/page4.xml": "e7347b70521409af1ed635d2c3c544aecf71d1090de7dc0870720327f9f9e8e8",
+    "02_pages/page13.xml": "c71f5ff4f9aae4e108ecc4b0396b17c4d72eb8c902f798518fc90a065ce009a0",
+    "02_pages/page1.xml": "3e55b93036e94a00567fc9759148b912b82daa5b0c7dac329b654ccfbf46b962",
+    "02_pages/page3.xml": "91be61bf4264fa7b615882c69ed4871adda700079ef749f25ccf93993a67d2a6",
+    "02_pages/page10.xml": "07b1b7e040d585acc5eafda103a319eb7151148913044c2babba752800271244",
+    "02_pages/page2.xml": "665d463a23c4eef6c4894ce6a0261143e3498a071a130c8ec9b419b3b7f64292"
+  },
+  "planned_native_output": "04_objects/adela/foglar/P16W2-held-skirt-belt-accessory-edit-native01.png",
+  "face_or_body_redraw_requested": false,
+  "first_call": {
+    "method": "builtin image_gen detail edit",
+    "status": "moderation_blocked",
+    "request_id": "5a79a911-573a-4ffa-b256-f3dd22174002",
+    "reported_category": "sexual",
+    "reported_stage": "output",
+    "returned_image": false,
+    "actual_input_images": [
+      {
+        "path": "00_draft/archive/P16W2-Adela-belt-2026-12-05/inputs/held-skirt-waist-native-crop01.png",
+        "sha256": "403726c7413909c571cc784cd62d555da16b4abf76f469bf381a6a62b313f053",
+        "role": "Garment-and-hand-edge EDIT TARGET; not character identity",
+        "native_crop": {
+          "parent": "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png",
+          "parent_sha256": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+          "box": [
+            250,
+            728,
+            640,
+            858
+          ],
+          "resampled": false
+        }
+      },
+      {
+        "path": "00_draft/archive/P16W2-Adela-belt-2026-12-05/inputs/Adela11-own-belt-clothing-native-crop01.png",
+        "sha256": "a6c7f1aef7ef2af8ca98af6265c239168ed15e6b272622e1f89a7866308dab9b",
+        "role": "Own canonical BELT design only",
+        "native_crop": {
+          "parent": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+          "parent_sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+          "box": [
+            385,
+            560,
+            615,
+            635
+          ],
+          "resampled": false
+        }
+      },
+      {
+        "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+        "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+        "role": "NONCHARACTER ink technique only"
+      }
+    ],
+    "prompt": "prompts/P16W2-Adela-held-skirt-belt-object-only01.md"
+  },
+  "failed_usage_recorded": true
+}

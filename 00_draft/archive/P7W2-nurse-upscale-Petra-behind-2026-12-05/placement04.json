@@ -1,0 +1,38 @@
+{
+  "type": "LOCAL whole-layer XML size/position proposal; no native raster edits",
+  "author_request": "Sestru upscale a Petru bych dal spíše za ni",
+  "actual_model_calls": 0,
+  "actual_model_input_uses": 0,
+  "nurse": {
+    "source": "04_objects/nurse/foglar/P7W2-nurse14-kneeling-side-care-independent02.png",
+    "sha256": "5f8e82ba27a4428fabf8c97d9ece2a2777ef5058f76116ee89473db14fe85aad",
+    "previous_proposal_scale": 0.42,
+    "new_scale": 0.504,
+    "factor": 1.2,
+    "effective_native_ppi": 595.2380952380952,
+    "native_tip_approximate": [
+      112,
+      705
+    ],
+    "fixed_contact_page": [
+      1385.5065789473663,
+      477.4037828947375
+    ],
+    "previous_view": "<layer key=\"P7W2-nurse-kneeling02\" id=\"P7W2-nurse-kneeling02\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-nurse14-kneeling-side-care-independent02.png\" x=\"1338.4665789473663\" y=\"181.30378289473754\" scale=\"0.42\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"true\" label=\"Návrh — klečící zdravotnice14\">\n      <nativeSize width=\"1312\" height=\"1199\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"1364.984375\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"659.758223684211\" />\n        <point x=\"1556.72039473684\" y=\"501.444078947368\" />\n        <point x=\"1364.984375\" y=\"501.444078947368\" />\n      </clipPolygon>\n    </layer>\n    ",
+    "new_view": "<layer key=\"P7W2-nurse-kneeling02\" id=\"P7W2-nurse-kneeling02\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7W2-nurse14-kneeling-side-care-independent02.png\" x=\"1329.0585789473662\" y=\"122.08378289473751\" scale=\"0.504\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"true\" label=\"Návrh — klečící zdravotnice14 větší o 20 %\">\n      <nativeSize width=\"1312\" height=\"1199\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"1364.984375\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"659.758223684211\" />\n        <point x=\"1556.72039473684\" y=\"501.444078947368\" />\n        <point x=\"1364.984375\" y=\"501.444078947368\" />\n      </clipPolygon>\n    </layer>"
+  },
+  "petra": {
+    "source": "04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png",
+    "sha256": "42cf23a31e4af9fee0ebd0066715c1175b4f7dbe7ee8fc830d0518a4b34908f6",
+    "scale_unchanged": "0.351809210526316",
+    "old_x": "1094.09128289474",
+    "old_y": "108.590460526316",
+    "new_x": 1420,
+    "new_y": 75,
+    "new_view": "<layer key=\"P7W2-Petra-behind-nurse-proposal04\" id=\"P7W2-Petra-behind-nurse-proposal04\" window=\"P7W2\" image=\"04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png\" x=\"1420\" y=\"75\" scale=\"0.351809210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"true\" label=\"Návrh — Petra za zdravotnicí\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    <clipPolygon><point x=\"908\" y=\"91\" /><point x=\"1666\" y=\"91\" /><point x=\"1666\" y=\"642\" /><point x=\"1494\" y=\"384\" /><point x=\"908\" y=\"384\" /></clipPolygon></layer>",
+    "occlusion": "above far cot end, otherwise to right of cot edge; before Daniel and nurse in paint order",
+    "hidden_feet_and_floor_contact_unassessed": true
+  },
+  "native_bytes_and_alpha_unchanged": true,
+  "proposal_OFF_pending_review": true
+}

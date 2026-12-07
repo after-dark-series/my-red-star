@@ -3,7 +3,7 @@
 Poslední autorovo upřesnění: Petra natočená vpravo do profilu drží dezinfekci a pracuje s jejím uzávěrem. Daniel má poraněnou pravou dlaň na vlastním pravém boku, loket ven; tato póza nahrazuje předchozí pravou paži za zády. Stále neprůhledné bílé slipy, pravé chodidlo na levém okraji lavoru, levé ve vodě. Zdravotnice je blíž vpředu po jeho levici a částečně překrývá jeho levou stranu; vlastní pravou rukou s vlhkou bílou látkou omývá vnitřní poraněné zvednuté pravé stehno nad kolenem, mimo pánev. Vlastní levá dlaň přidržuje spodní/vnitřní okraj stejného pokrčeného kolena. Nezvedá Danielovu paži.
 
 - [Celý návrh15 s původním prostředím a letteringem](../exports/P6W5-Petra-profile-nurse-close-2026-12-01-15/P6W5-busy-hands-disinfectant-inner-thigh15-proposal.png)
-- [Původní nativní PNG15 — celá společně kreslená trojice a vlastní rekvizity](../03_composition/foglar/006_007/P6W5-whole-trio-Petra-disinfectant-nurse-inner-thigh-Daniel-hip-15.png)
+- Původní nativní PNG15 — celá společně kreslená trojice a vlastní rekvizity
 - [Skutečný prompt15](P6W5-whole-trio-Petra-disinfectant-nurse-inner-thigh-Daniel-hand-on-hip-15.md)
 - [Skutečný prompt14 před doplněním nových činností](P6W5-whole-trio-Petra-profile-close-nurse-raised-right-thigh-14.md)
 - [Skutečný prompt13 — interní QA nesprávná noha](P6W5-whole-trio-Petra-profile-nurse-close-13.md)

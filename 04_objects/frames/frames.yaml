@@ -28,8 +28,8 @@ styles:
       resizing: native
       description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W2
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W2
         object: P17W2-frame
         role: active-render-frame
       provenance:
@@ -69,8 +69,8 @@ styles:
       resizing: native
       description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W3
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W3
         object: P17W3-frame
         role: active-render-frame
       provenance:
@@ -99,17 +99,25 @@ styles:
       - 32
       - 32
       resizing: nine-slice
-      description: Nativní čtvercový rám; čára 24 px a odsazení 8 px, při scale 0.5 obvyklá čára 12 px a 600 efektivních
-        PPI.
+      description: Nativní čtvercový rám; čára 24 px a odsazení 8 px, při scale 0.5 obvyklá čára 12 px a 600 efektivních PPI.
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: P7W1-frame
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-frame
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-geometric-rasterization
         created_at: '2026-11-22'
@@ -137,63 +145,90 @@ styles:
       - 32
       - 32
       resizing: nine-slice
-      description: Stejný pravoúhlý černý rám jako rectangle-03, nativně geometricky vykreslený ve dvojnásobném
-        rozlišení pro širokou spodní řadu. Čára 24 px a vnější průhledné odsazení 8 px; při scale=0.5 odpovídá původní
-        čáře 12 px a odsazení 4 px.
+      description: Stejný pravoúhlý černý rám jako rectangle-03, nativně geometricky vykreslený ve dvojnásobném rozlišení
+        pro širokou spodní řadu. Čára 24 px a vnější průhledné odsazení 8 px; při scale=0.5 odpovídá původní čáře 12 px a
+        odsazení 4 px.
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W2
+        object: P7W2-nape-frame
+        role: current-live-standard-frame
+      - page: 02_pages/page7.xml
+        window: P7W6
         object: P7W1-wide-frame-history
         role: historical-render-layer
-      - page: 02_pages/page7.xml
-        window: P7W3
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-frame
         role: active-render-layer
-      - page: 02_pages/page7.xml
-        window: P7W4
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-frame
         role: active-render-layer
-      - page: 02_pages/page7.xml
-        window: P7W5
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W5
         object: P7W5-frame
         role: active-render-layer
-      - page: 02_pages/page8.xml
-        window: P8W2
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W5
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/page9.xml
+        window: P9W2
         object: P8W2-frame
         role: active-render-layer
       - page: 02_pages/page3.xml
         object: P3W1-frame
         role: active-render-layer
         window: P3W1
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-frame
         role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-frame
         role: active-render-frame
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W1
         object: P10W1-frame
         role: active-standard-half-frame
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W5
         object: P10W5-frame
         role: active-render-frame
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: P10W2-frame
         role: active-render-frame
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W3
         object: P10W3-frame
         role: active-render-frame
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W4
         object: P10W4-frame
         role: active-render-frame
-      - page: 02_pages/page11.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
         window: P11W3
         object: P11W3-frame
         role: active-render-frame
@@ -205,90 +240,115 @@ styles:
         window: P2W5
         object: P2W5-frame
         role: new train-prologue planned frame
-      - page: 02_pages/page12.xml
-        window: P12W1
-        object: P12W1-frame
-        role: active-render-layer
-      - page: 02_pages/page12.xml
-        window: P12W2
-        object: P12W2-frame
-        role: active-render-layer
       - page: 02_pages/page13.xml
         window: P13W1
-        object: P13W1-frame
+        object: P12W1-frame
         role: active-render-layer
       - page: 02_pages/page13.xml
         window: P13W2
+        object: P12W2-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: P13W1-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W2
         object: P13W2-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W1
-        object: P14W1-frame
-        role: inactive-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W2
-        object: P14W2-frame
-        role: inactive-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W3
-        object: P14W3-frame
-        role: inactive-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W4
-        object: P14W4-frame
-        role: inactive-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W1
-        object: P14W1-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W2
-        object: P14W2-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W3
-        object: P14W3-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W4
-        object: P14W4-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W5
-        object: P14W5-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W1
-        object: P17W1-return93-frame
         role: active-render-layer
       - page: 02_pages/page15.xml
         window: P15W1
-        object: P15W1-afterkiss94-frame
+        object: P14W1-frame
+        role: inactive-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W2
+        object: P14W2-frame
+        role: inactive-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W3
+        object: P14W3-frame
+        role: inactive-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W4
+        object: P14W4-frame
+        role: inactive-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W1
+        object: P14W1-scarf89-frame
         role: active-render-layer
       - page: 02_pages/page15.xml
         window: P15W2
-        object: P15W2-afterkiss94-frame
+        object: P14W2-scarf89-frame
         role: active-render-layer
       - page: 02_pages/page15.xml
         window: P15W3
-        object: P15W3-afterkiss94-frame
+        object: P14W3-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W4
+        object: P14W4-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page15.xml
+        window: P15W5
+        object: P14W5-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page19.xml
+        window: P19W1
+        object: P17W1-return93-frame
         role: active-render-layer
       - page: 02_pages/page16.xml
         window: P16W1
-        object: P16W1-painting106-frame
+        object: P15W1-afterkiss94-frame
+        role: retained-OFF-history-before-coherent-barefoot-sequence
+      - page: 02_pages/page16.xml
+        window: P16W3
+        object: P15W2-afterkiss94-frame
         role: active-render-layer
       - page: 02_pages/page16.xml
-        window: P16W2
+        window: P16W4
+        object: P15W3-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page17.xml
+        window: P17W1
+        object: P16W1-painting106-frame
+        role: active-render-layer
+      - page: 02_pages/page17.xml
+        window: P17W2
         object: P16W2-painting106-frame
         role: active-render-layer
-      - page: 02_pages/page12.xml
-        window: P12W3
+      - page: 02_pages/page13.xml
+        window: P13W3
         object: P12W3-hat109-frame
         role: active-render-layer
-      - page: 02_pages/page12.xml
-        window: P12W4
+      - page: 02_pages/page13.xml
+        window: P13W4
         object: P12W4-hat109-frame
         role: active-render-layer
+      - page: 02_pages/page16.xml
+        window: P16W1
+        object: P15W1-shoes-off-full-view-frame
+        role: active-frame-uniform-borders
+      - page: 02_pages/deferred/removed-P18W2-2026-12-05/page18.xml
+        window: P18W2
+        object: P17W2-skirt-ON-frame
+        role: author-removed-from-live-P18W2-retained-deferred-use
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: P15W2-skirt-ON-frame
+        role: active-frame
+      - page: 02_pages/page16.xml
+        window: P16W5
+        object: P16W5-rest-frame
+        role: active-nine-slice-frame-758x505-aperture
+      - page: 02_pages/page19.xml
+        window: P19W2
+        object: P19W2-entry-frame
+        active: true
+      - page: 02_pages/page7.xml
+        window: P7W4
+        object: P7W4-joint-calf-care-frame
+        role: active-standard-nineslice-frame
+        active: true
       provenance:
         type: native-geometric-rasterization
         created_at: '2026-11-21'
@@ -313,14 +373,14 @@ styles:
           - 0
           - 255
           outline_width: 24
-        sampling: Drawn directly on native grid; no source-image resizing or generated detail. Reusable frame; 600
-          effective PPI at scale 0.5.
-        reason: Existing 1611 px frame would fall to 299.1 PPI if extended to the 1616 page-pixel outer width; preserve
-          full grid alignment and quality guard.
+        sampling: Drawn directly on native grid; no source-image resizing or generated detail. Reusable frame; 600 effective
+          PPI at scale 0.5.
+        reason: Existing 1611 px frame would fall to 299.1 PPI if extended to the 1616 page-pixel outer width; preserve full
+          grid alignment and quality guard.
       current_page8_assignment:
         windows:
-        - P8W5
-        - P8W6
+        - P9W5
+        - P9W6
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -342,6 +402,13 @@ styles:
         - 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page13.xml
         role: Original frame family, unchanged dimensions for newgrid and lossless originalD/Awindow translations
         evidence: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/page-reflow109.json
+      review:
+        unplaced: false
+        active_in_pages: true
+        author_approved_visible_scene_use: true
+        current_use_approval_record: 00_draft/archive/Barn-tub-entry-before-seated-2026-12-06/approval.json
+        current_use_approval_scope: Visible native fragments in exact approved LOCAL13 composition at P19W2 only; no globalcanon/print
+          approval.
     cut-lower:
       image: 04_objects/frames/storyboard/cut-lower.png
       native_size:
@@ -505,8 +572,8 @@ styles:
       - 16
       - 16
       resizing: nine-slice
-      description: Closed rectangular storyboard frame with 12 px ink, extracted from the supplied Page 7 preview;
-        nine-slice resizing.
+      description: Closed rectangular storyboard frame with 12 px ink, extracted from the supplied Page 7 preview; nine-slice
+        resizing.
       referenced_in: []
       provenance:
         type: imported
@@ -526,8 +593,8 @@ styles:
       - 16
       - 16
       resizing: nine-slice
-      description: Pravoúhlý černý rám, čára 12 px a průhledné odsazení 4 px. Nativně vykreslená geometrie pro otvory
-        do 1611 × 768 px; devítidílné zmenšování zachovává čáru i rohy.
+      description: Pravoúhlý černý rám, čára 12 px a průhledné odsazení 4 px. Nativně vykreslená geometrie pro otvory do 1611
+        × 768 px; devítidílné zmenšování zachovává čáru i rohy.
       referenced_in:
       - page: 02_pages/page4.xml
         window: P4W1
@@ -719,8 +786,8 @@ styles:
       - frames
       - paper
       referenced_in:
-      - page: 02_pages/page16.xml
-        window: P16W2
+      - page: 02_pages/page17.xml
+        window: P17W2
         object: selected-composition-context
         role: historical-selected-LOCAL-context
         active: false

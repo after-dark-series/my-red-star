@@ -1,0 +1,35 @@
+{
+  "author": "Použij",
+  "date": "2026-12-05",
+  "scope": "Exact last-shown P16W2 belt on held skirt, current placement and original figure/hands/background",
+  "page": "02_pages/page16.xml",
+  "window": "P16W2",
+  "approved_LOCAL": {
+    "path": "03_composition/foglar/010_011/P16W2-Adela-belt-art-LOCAL01.png",
+    "sha256": "ccbc6106570e26fa1badc0413c43973549978ae080a4e763bd2e2e59699066cb"
+  },
+  "approved_native_belt": {
+    "path": "04_objects/adela/foglar/P16W2-Adela-belt-standalone-native02.png",
+    "sha256": "941d7b491975cccbdcc654c09f1d6db79fe9c98bcc30a5bc9a17ce50274d6ed2"
+  },
+  "render_layer_sources": {
+    "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+    "04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+    "04_objects/adela/foglar/P16W2-Adela-belt-standalone-native02.png": "941d7b491975cccbdcc654c09f1d6db79fe9c98bcc30a5bc9a17ce50274d6ed2",
+    "03_composition/foglar/010_011/P16W2-Adela-belt-art-LOCAL01.png": "ccbc6106570e26fa1badc0413c43973549978ae080a4e763bd2e2e59699066cb",
+    "04_objects/frames/storyboard/rectangle-04.png": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9"
+  },
+  "render_layers": [
+    "<layer key=\"P15W2-skirt-ON-approved-native-view\" id=\"P15W2-skirt-ON-approved-native-view\" window=\"P16W2\" image=\"03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png\" x=\"908\" y=\"91\" scale=\"0.740234375\" anchor=\"top_left\" disabled=\"true\" layersDisabled=\"true\" kind=\"panel\" label=\"Adéla bosá, sukně u stehen — schválený záběr\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P16W2-original-approved-base\" id=\"P16W2-original-approved-base\" window=\"P16W2\" image=\"04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png\" x=\"908\" y=\"91\" scale=\"0.740234375\" anchor=\"top_left\" disabled=\"true\" layersDisabled=\"false\" kind=\"panel\" label=\"Původní schválená Adéla — beze změny kresby\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P16W2-held-skirt-belt02\" id=\"P16W2-held-skirt-belt02\" window=\"P16W2\" image=\"04_objects/adela/foglar/P16W2-Adela-belt-standalone-native02.png\" x=\"1093.69094643358\" y=\"623.963638067545\" scale=\"0.130287888873318\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"false\" label=\"Černý pásek se sponou na horním lemu sukně\">\n      <nativeSize width=\"2172\" height=\"724\" />\n      <clip x0=\"1113.78515625\" y0=\"644.6953125\" x1=\"1359.54296875\" y1=\"711.31640625\" />\n    </layer>\n    ",
+    "<layer key=\"P16W2-original-hand-retention\" id=\"P16W2-original-hand-retention\" window=\"P16W2\" image=\"04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png\" x=\"908\" y=\"91\" scale=\"0.740234375\" anchor=\"top_left\" disabled=\"true\" layersDisabled=\"false\" kind=\"object\" label=\"Původní prsty nad páskem — výřezy téhož zdroje\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clipRegions>\n        <clip x0=\"1093.05859375\" y0=\"623.96875\" x1=\"1152.27734375\" y1=\"690.58984375\" />\n        <clip x0=\"1316.609375\" y0=\"623.96875\" x1=\"1381.75\" y1=\"690.58984375\" />\n      </clipRegions>\n    </layer>\n    ",
+    "<layer key=\"P16W2-belt-LOCAL-composition01\" id=\"P16W2-belt-LOCAL-composition01\" window=\"P16W2\" image=\"03_composition/foglar/010_011/P16W2-Adela-belt-art-LOCAL01.png\" x=\"908\" y=\"91\" scale=\"1\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"true\" kind=\"panel\" compositionRole=\"foglar\" label=\"Adéla — původní kresba s páskem na sukni (LOCAL)\">\n      <nativeSize width=\"758\" height=\"713\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P15W2-skirt-ON-frame\" id=\"P15W2-skirt-ON-frame\" window=\"P16W2\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"892\" y=\"75\" scale=\".5\" anchor=\"top_left\" label=\"Rám druhého okna převlékání\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"1580\" height=\"1490\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    "
+  ],
+  "exact_new_pixels_author_reviewed": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "new_MODEL_calls": 0,
+  "new_snapshots": 0
+}

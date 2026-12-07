@@ -1,0 +1,40 @@
+{
+  "author_request": "odstran okno",
+  "target_url": "http://my-red-star.localhost/mac/page/18/window/2",
+  "scope": "Remove live P18W2 including its frame/caption/scene/history cards from page18; retain exact whole prior page outside live reader and all source art, preserve P18W1/other uses unchanged.",
+  "removed_window": "P18W2",
+  "removed_render_keys": [
+    "P17W2-approved-skirt-ON-native-view",
+    "P17W2-skirt-ON-frame",
+    "P17W2-after-wash-caption"
+  ],
+  "deferred_full_page": "02_pages/deferred/removed-P18W2-2026-12-05/page18.xml",
+  "before_sha256": "fe9c7d2492168b8f8e76e67e2cdbdd2b1477841fbe71613d1573ea883a59822e",
+  "source_hashes": {
+    "03_composition/foglar/010_011/Adela11-Daniel15-hose-angle02-CANON11-face-WHITE-briefs-BLACK-top-scene04.png": "6c566fe40c094eafa303ed72e392689b66a3d52094c97ebfe435caa9892865cf",
+    "04_objects/backgrounds/foglar/paper-warm.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "04_objects/frames/storyboard/rectangle-04.png": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+    "03_composition/foglar/010_011/Workday-return-before-second-check-Spike04-native-01.png": "7a8d59567d56a32890cba11f303afd2e04903f41bca8a8be979d239db0d81155",
+    "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+    "04_objects/bublina/foglar/P14W1-reflow93-time-caption.png": "126c6cdd9d04d34466f56c93cef1b4ddada45fe921bb73abcfedc8cf2626db86"
+  },
+  "catalog_current_refs_moved": [
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "style": "foglar",
+      "entry": "Adela11-adult-barefoot-putting-dark-skirt-ON-native-01"
+    },
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "style": "foglar",
+      "entry": "P17W2-Adela11-barefoot-skirt-ON-approved-native-view01"
+    },
+    {
+      "catalog": "04_objects/frames/frames.yaml",
+      "style": "storyboard",
+      "entry": "rectangle-04"
+    }
+  ],
+  "new_MODEL_calls": 0,
+  "raster_files_deleted": 0
+}

@@ -1,0 +1,89 @@
+version: 1
+subject: adela
+styles:
+  foglar:
+    P18W1-Adela-briefs-target-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-target-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 66085c80786b9427893acfb29f1fcbcc67473e11070106dbc147db3aba054fb4
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: visible-garment-contour-target
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-briefs-protected-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-protected-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 1611665e6d51a56575430d7c848a424d0e6b48549fef667f15a307225cf965c9
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: body-arm-thigh-hatching-protection
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-briefs-effective-native03:
+      image: 05_masks/adela/foglar/P18W1-Adela-briefs-effective-native03.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: b5cc8e93e5d518abfb51c47d3de6f14fa9ca9cc1f74dc0c52b094b08fe75fcee
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-bathtub-LEFT-anklet-whole-native02.png
+      source_sha256: dbb9ea7e0b749c657392b820352d79c8342fc4f820bc1672ea49d379e4104cf4
+      role: effective-erase-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/mask-spec03.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-arm-contour-restore-native04:
+      image: 05_masks/adela/foglar/P18W1-Adela-arm-contour-restore-native04.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 5e23c8f0908025442b5d3a474da317971d78ec59ce45e6531009127713e738a6
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png
+      source_sha256: 636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b
+      role: original-arm-only-restoration-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/repair-spec04.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay
+    P18W1-Adela-arm-contour-effective-native04:
+      image: 05_masks/adela/foglar/P18W1-Adela-arm-contour-effective-native04.png
+      generated: false
+      native_size:
+      - 1870
+      - 841
+      mode: L
+      sha256: 5e23c8f0908025442b5d3a474da317971d78ec59ce45e6531009127713e738a6
+      source_image: 03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-PythonLOCAL03.png
+      source_sha256: 636d8b3dea11c2104a229730e221bb0899e10f0313be908c2bd186bab901647b
+      role: effective-restoration-mask
+      recipe_record: 00_draft/archive/P18W1-Adela-briefs-cleaning-2026-12-05/repair-spec04.json
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W1
+        object: P18W1-barn-tub-canon12-15-proposal02
+        role: actual-LOCAL-cleaning-geometry-not-render-overlay

@@ -14,6 +14,5 @@ Nativní1293×1216RGB07 bajtově přesný, pouze uniformní XML registrace. Nov�
 - [Skutečný první prompt05](P1W4-new-Daniel-thick-square-sparse-ink-05.md)
 - [Skutečný druhý prompt06](P1W4-new-Daniel-thick-square-sparse-ink-06.md)
 - [Návrh s původním letteringem](../exports/P1W4-new-Daniel-thick-square-sparse-ink-2026-11-27-05/P1W4-proposed07.png)
-- [Nativní PNG07](../03_composition/foglar/001/P1W4-Daniel-thick-square-sparse-ink-07.png)
 - [Skutečná tvorba a kontroly](../00_draft/storyplot/P1W4-new-Daniel-thick-square-sparse-ink-2026-11-27-05/creation.json)
 - [Ruční kontrola proporcí a identity](../00_draft/storyplot/P1W4-new-Daniel-thick-square-sparse-ink-2026-11-27-05/proportion-and-identity-review07.json)

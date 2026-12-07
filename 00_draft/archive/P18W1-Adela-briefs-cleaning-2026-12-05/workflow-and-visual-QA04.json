@@ -1,0 +1,37 @@
+{
+  "skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "skill_sha256": "4d91afc5136eda7ce7cd9433833b29d8075e8d925eecd4e692730956081efdc3",
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "actual_LOCAL_operations": [
+    {
+      "operation": "erase",
+      "source": "original barn MODEL02",
+      "recipe": "Python-cleaning-recipe03.json",
+      "fill_RGB": [
+        253,
+        249,
+        243
+      ],
+      "changed_pixels": 3815
+    },
+    {
+      "operation": "restore",
+      "source": "eraseLOCAL03",
+      "donor": "same registered original barn MODEL02",
+      "recipe": "Python-repair-recipe04.json",
+      "restored_original_arm_RGB_pixels": 163
+    }
+  ],
+  "visual_QA": "Inspected native source, enlarged source/coordinate detail, target/protection overlay, erase03, exact source arm pixel profile, repaired04 detail and full framed XML proof. Visible underwear boundaries removed. Existing raised thigh and natural fold continue to occlude area; no hidden anatomy or new body details drawn. Supporting arm core matches source exactly, body/thigh/hand/hatching protected, Daniel unchanged. Original native color preserved outside bounded effective mask. Existing proposal remains OFF both modes; live hose scene/selection untouched.",
+  "final_delta_vs_original02_pixels": 3652,
+  "final_delta_bbox": [
+    899,
+    328,
+    1025,
+    440
+  ],
+  "native_output": "03_composition/foglar/016_017/P18W1-Adela12-Daniel15-barn-tub-briefs-erased-arm-preserved-PythonLOCAL04.png",
+  "native_sha256": "6dc5d382f1a9d655adb262c524d2eb8a18fbbd488f0330198e25db30707f9c16",
+  "new_MODEL_calls": 0
+}

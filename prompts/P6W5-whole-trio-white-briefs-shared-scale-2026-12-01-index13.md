@@ -3,7 +3,7 @@
 Nový návrh09, zatím vypnutý. Všichni tři a jeden vlastní lavor jsou jedním skutečným modelovým výstupem; původní prostředí je samostatné a neměnné. Uspořádání Petra vlevo zády, Daniel uprostřed se zvednutou pravou paží a pravým chodidlem na levém okraji lavoru, zdravotnice vpravo po jeho anatomické levici. Nový předklon je mírnější než ve starém02B; nejde o přesné převzetí kontur. Daniel má bezpečně oblečené neprůhledné bílé slipy.
 
 - [Celý náhled s prostředím a letteringem](../exports/P6W5-whole-briefs-shared-scale-2026-12-01-13/P6W5-whole-trio09-proposal.png)
-- [Původní nativní PNG09 — společně kreslená trojice a lavor](../03_composition/foglar/006_007/P6W5-whole-trio-current-canons-white-briefs-shared-scale-09.png)
+- Původní nativní PNG09 — společně kreslená trojice a lavor
 - [Skutečný prompt09](P6W5-whole-trio-white-briefs-shared-scale-visible-arm-09.md)
 - [Skutečný prompt08, interní QA](P6W5-whole-trio-white-briefs-shared-human-scale-08.md)
 - [Pět skutečných vstupů09, role a SHA-256](../00_draft/storyplot/P6W5-whole-briefs-shared-scale-2026-12-01-13/request09.json)

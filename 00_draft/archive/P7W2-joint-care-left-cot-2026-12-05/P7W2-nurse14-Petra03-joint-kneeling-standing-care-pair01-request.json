@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "type": "builtin-imagegen-request",
+  "prompt": "prompts/P7W2-nurse14-Petra03-joint-kneeling-standing-care-pair01.md",
+  "submitted_prompt": "Use case: illustration-story.\nAsset: ONE coherent TWO-WOMAN action group on genuine transparent RGBA, to place as a SINGLE layer in a comic panel. Exactly TWO fully clothed established adult women, both exactly18: nurse14 in foreground and Petra03 standing just behind her, to imageRIGHT. No other person.\nCamera: a slightly elevated view from the HEAD END of an offscreen LOW COT, looking along it toward the feet. Both women occupy the RIGHT aisle alongside the cot. Nurse kneels ON BOTH KNEES beside the middle of the cot, gently leaning LEFT to work; Petra stands immediately BEHIND her, a modest step farther down the aisle. They share ONE coherent perspective and floor. Petra is approximately the same adult height when standing: her head should be only about 10-15 percent smaller than the nearer nurse head. Nurse's head is LOWER than standing Petra's head because she kneels. Keep normal adult shoulders, torso, thighs and folded shins; never make either woman tiny, narrow-legged or childlike to fit.\nNurse: three-quarter LEFT profile, low dark bun, smooth young adult aquiline face from own14. Calm concentrated DOWN-LEFT gaze. White below-knee shirt-dress, two flap chest pockets, small medical cross, rolled sleeves, belt, gloves, socks and canvas shoes. On both knees, hips above heels, shins folded back behind to RIGHT. Her RIGHT glove reaches LEFT with a naturally bent elbow and nearly horizontal forearm, holding forceps with a small white cotton tip aimed left/slightly down, approximately at her waist. Isolate that tool tip well to the LEFT of both women's bodies, ready to register to a separate layer later. Nothing is depicted at that point. Her LEFT glove holds ONE shallow metal bowl at abdomen height. Coherent two-arm connections.\nPetra: her own03 soft face/light wavy hair in low ponytail; white rolled-sleeve two-pocket shirt, dark scout scarf, belt, continuous short dark A-line skirt, socks/canvas shoes. She stands behind the nurse, holding ONE small dark disinfectant bottle with her own TWO hands at waist level, looking down attentively toward the nurse's work. Petra's head and torso remain readable above/behind the kneeling nurse; partial natural overlap, no detached floating portrait. Full normal legs to floor, NOT a tiny distant figure at the far end of the bed.\nComposition: nurse is nearer, lower and to LEFT within the GROUP; Petra is higher, behind and to RIGHT. Draw BOTH full coherent bodies including knees and shoes, moderate blank transparent margin all around. A roughly portrait canvas works well. Tool tip extends alone toward the lower LEFT of the group. No lineup of two frontal avatars.\nDirect inputs: 1 WHOLE nurse14, her own identity/BODY/uniform; 2 WHOLE Petra03, her own identity/BODY/wardrobe; 3 native unresampled heads of SAME nurse14 (LEFT) and SAME Petra03 (RIGHT), FACE/HAIR ONLY; 4 EMPTY cot/tent, only head-end camera context and adult furniture scale, do not draw furniture; 5 actual NONCHARACTER pen-only crop, only expressive variable black ink contour/selective solid shadow/quiet opaque white interiors/sparse directional hatching.\nOnly the TWO WOMEN, forceps/cotton, bowl and bottle. Actual transparency around/between them; opaque white uniform/skin interiors. No patient, contact surface, cot, mattress, pillow, floor, ground shadow, background, border, letters or reference board.",
+  "prompt_sha256": "fcbc7212f24d0911282bf49ec744fec56028743bd798821589766da8fd6c95b8",
+  "inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "role": "DIRECT WHOLE original nurse14 identity/BODY/uniform",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "bytes": 1551765
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "role": "DIRECT WHOLE original Petra03 identity/BODY/wardrobe",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "bytes": 1293189
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Nurse14-Petra03-heads-P7W2-native-board01.png",
+      "role": "SAME own native N14 and P03 HEADS only; exact board recipe",
+      "sha256": "e1477e04e6c68d072d4e1a4288e01a9aff2d97ebde1d032a139869d550f804ad",
+      "bytes": 359630
+    },
+    {
+      "path": "04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png",
+      "role": "NONCHARACTER EMPTY room/cot head-end viewpoint and furniture scale only",
+      "sha256": "0f4ad5e5f21d792836eefb04bd0fd7602a39111b02c535a7d61680d3ac527566",
+      "bytes": 2561942
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "NONCHARACTER actual pen only",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "bytes": 49521
+    }
+  ]
+}

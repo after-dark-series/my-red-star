@@ -1,0 +1,31 @@
+{
+  "type": "LOCAL four-raster W2 XML aperture render, not MODEL",
+  "actual_model_calls": 0,
+  "output": "03_composition/foglar/006_007/P7W2-nape-nurse-larger-LOCAL-composition02.png",
+  "sha256": "aa4ff9d5da25c3da81991e2cc8d3b7b5ed3a3dac9e3557bd975a612dd93dcac7",
+  "native_size": [
+    758,
+    713
+  ],
+  "source_grid_ppi": 300,
+  "aperture": [
+    908,
+    91,
+    1666,
+    804
+  ],
+  "ordered_views": [
+    "<layer key=\"P7W2-nape-background-layer01\" id=\"P7W2-nape-background-layer01\" window=\"P7W2\" image=\"04_objects/tent/foglar/P7-nape-approved01-background-extraction01.png\" x=\"907.632401315789\" y=\"91\" scale=\"0.586348684210526\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Kulisa a lehátko — od zátylku\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nape-petra-layer01\" id=\"P7W2-nape-petra-layer01\" window=\"P7W2\" image=\"04_objects/petra/foglar/P7-nape-Petra03-disinfectant-independent01.png\" x=\"1094.09128289474\" y=\"108.590460526316\" scale=\"0.351809210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra — dezinfekce za nohama\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"384.174342105263\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nape-daniel-layer01\" id=\"P7W2-nape-daniel-layer01\" window=\"P7W2\" image=\"04_objects/daniel/foglar/P7-nape-approved01-Daniel-extraction01.png\" x=\"983.271381578947\" y=\"182.470394736842\" scale=\"0.469078947368421\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — samostatná schválená poloha\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    ",
+    "<layer key=\"P7W2-nape-nurse-layer01\" id=\"P7W2-nape-nurse-layer01\" window=\"P7W2\" image=\"04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png\" x=\"1365.073499999998\" y=\"-119.4897960526311\" scale=\"0.619184210526316\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice — péče ze strany\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n      <clipPolygon>\n        <point x=\"1364.984375\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"91\" />\n        <point x=\"1666.36759868421\" y=\"659.758223684211\" />\n        <point x=\"1556.72039473684\" y=\"501.444078947368\" />\n        <point x=\"1364.984375\" y=\"501.444078947368\" />\n      </clipPolygon>\n    </layer>\n    "
+  ],
+  "placement_recipe": "00_draft/archive/P7W2-nurse-scale-2026-12-05/placement-recipe02.json",
+  "previous_context": "/my-red-star/03_composition/foglar/006_007/P7W2-nape-four-independent-care-LOCAL-composition01.png",
+  "source_native_unchanged": {
+    "path": "04_objects/nurse/foglar/P7-nape-nurse14-side-care-independent01.png",
+    "sha256": "93739a3c086fdcd60374d1df694e14363c69595b07b809e5502d37a449cc2bf1"
+  },
+  "paper_frame_excluded_applied_once_outside": true,
+  "new_optical_detail": false
+}

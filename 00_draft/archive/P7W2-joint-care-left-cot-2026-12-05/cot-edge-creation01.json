@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "type": "NONCHARACTER precise object extension",
+  "prompt": "prompts/P7W2-left-cot-missing-right-front-edge-object-edit01.md",
+  "submitted_prompt": "Use case: precise-object-edit. EMPTY ROOM / COT ONLY, no characters.\nImage1 is a NONCHARACTER edit target. A low infirmary cot has been shifted toward LEFT. Its near RIGHT edge is unfinished: from approximately x1021,y926 down to the bottom there is an artificial straight vertical cutoff with a rectangular blank strip of floor instead of the rest of the mattress.\nRepair ONLY this missing LOWER-RIGHT FRONT EXTENSION of the SAME cot. Continue its existing oblique right perimeter naturally from approximately x1019,y920 toward approximately x1240,y1216 at the bottom. Fill the narrow triangular missing mattress area to the LEFT of that slanted outer edge with the same white sheet, sparse flowing hatch and appropriate black outline. Preserve the floor to its RIGHT. The bed stays at its current position and size, still cropped off LEFT; do NOT center, enlarge, rotate or move it. Retain the existing pillow, entire known cot, surrounding tent canvas, lantern, chair and chest/towels. Same camera, geometry and native canvas. Image2 is actual NONCHARACTER pen-only technique. No people, text, frame or tint. The goal is simply a continuous plausible mattress right edge instead of the artificial vertical crop.",
+  "prompt_sha256": "43d0af7311e8a5117140dbc5a203ad63759cd961652061fca588bc08b62dc77f",
+  "inputs": [
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-NONCHARACTER-LOCAL-guide03.png",
+      "role": "NONCHARACTER actual LOCAL cot-left guide EDIT TARGET, no people",
+      "sha256": "cd96912f606935b8389a502ee09b2d7368805174c3b4b7fdeeeaec654bc3be48",
+      "bytes": 2193796
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "NONCHARACTER actual pen only",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "bytes": 49521
+    }
+  ],
+  "character_inputs": 0,
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "actual_builtin_calls": 1,
+  "actual_input_count": 2,
+  "native_output": "04_objects/tent/foglar/P7W2-left-cot-right-front-edge-native01.png",
+  "native_sha256": "292e6501ae45d8d487e4426ffb06a908caef3fc17e5ad376dd3b11dc831136f7",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-3b0b2005-b8a2-4686-95b7-7dc287119de3.png",
+  "native_byteexact_tool_output": true,
+  "exact_new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

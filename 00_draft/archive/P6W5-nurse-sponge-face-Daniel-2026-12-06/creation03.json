@@ -1,0 +1,76 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "direct_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "role": "own original WHOLE nurse14 identity/body/uniform",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "00_draft/archive/P6W6-canon-space-revision-2026-12-05/inputs/nurse-own-head-native.png",
+      "role": "SAME own lossless native head detail",
+      "sha256": "238f489afb03ab3bea4f70a9ac0192ec4145ae206ccc32a22b907bed32a7fa29",
+      "native_size": [
+        345,
+        290
+      ]
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "NONCHARACTER actual pen-technique sample",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "native_size": [
+        120,
+        245
+      ]
+    },
+    {
+      "path": "04_objects/tent/foglar/P2W1-tent-02-white-LOCAL01.png",
+      "role": "NONCHARACTER empty original tent camera only",
+      "sha256": "58c03104d67eef4745e6890ceced57e147d9b9ff6183754c5d7c8eddff7e8fca",
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "00_draft/archive/P6W5-nurse-sponge-face-Daniel-2026-12-06/inputs/geometry-only-head-support-sponge.png",
+      "role": "NEW geometry-only guide, no person pixels",
+      "sha256": "24b02db7e637f8bccad43cf0929d4c3096f05d8d0097af84523f60b191a38fae",
+      "native_size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "prompt": "prompts/P6W5-nurse14-sponge-face-Daniel-independent03.md",
+  "prompt_sha256": "dbe2b41ab4e96dd5fae4828dfb2af14ede22089ea8619085a4cd0d4bf3a1065b",
+  "requested_model_calls": 1,
+  "patient_pixel_inputs": 0,
+  "old_people_scene_inputs": 0,
+  "author_request": "P6W5 potřebujeme novou nurse která omývá houbou bok Daniela v samostatné vrstvě a je k němu natočena na pravé straně / čelem k němu",
+  "planned_native": "04_objects/nurse/foglar/P6W5-nurse14-sponge-facing-Daniel-independent-native03.png",
+  "actual_model_calls": 1,
+  "actual_direct_image_uses": 5,
+  "external_native": "/Users/landrisek/.codex/generated_images/01a24cf3-b185-7bb0-9735-1737951ca3da/exec-2c9bd575-b247-419f-ae55-7346869a2be1.png",
+  "sha256": "ea223904696d05f8605b4fde53254a23b06c2bd272ab7f6daca067a3414b33d7",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_range": [
+    0,
+    255
+  ],
+  "native_bytes_unedited": true,
+  "activation": false,
+  "author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

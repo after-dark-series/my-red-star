@@ -4,6 +4,1178 @@ kind: graphic
 path_base: repository
 styles:
   foglar:
+    P6W5-gentle-wash-compact-balloon08:
+      image: 04_objects/bublina/foglar/P6W5-gentle-wash-compact-balloon08.png
+      sha256: 249840653c98d05001197ac227d85cd930c34eb09e4b46f56159c2abffd3d2c2
+      native_size:
+      - 432
+      - 310
+      mode: RGBA
+      canonical: false
+      status: active-author-requested-LOCAL-procedural
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-nurse-left-flank-bubble34
+        active: true
+      provenance:
+        type: LOCAL-procedural-rounded-balloon-shape-and-tail
+        record: 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/balloon-creation08.json
+        actual_model_calls: 0
+        source_pixel_copy: false
+        native_ppi_at_scale: 600
+      lettering:
+        text: Lehce to umyjeme a pak si lehnete na lůžko.
+        font: LiberationSans-Regular.ttf
+        font_size_native: 50
+        scale: 0.5
+        line_spacing: 6
+        lines: 4
+        text_xy:
+        - 110.5
+        - 1683.75
+        editable: true
+      current_use:
+        active: true
+        author_requested: true
+        exact_new_shape_author_reviewed: false
+        production_print_approved: false
+    P6W5-compact-gentle-wash-balloon-LOCAL12:
+      image: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+      sha256: edadaf2b555ec64c107c75b81093cf531c952b775537bf13363d7aa5f0528736
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/assembly12.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        active: true
+        native_layers_primary: true
+        nurse_independent_layer: true
+        source_art_appearance_approval_retained: true
+        font_size_scale_unchanged: true
+        production_print_approved: false
+    P6W5-gentle-wash-lie-down-dialogue-LOCAL11:
+      image: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+      sha256: 585951cba81d0646ca9f40fbd1b06d3527640e19ea7da656c56fef91703cf21d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-user-requested-lettering-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/assembly11.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        page: 02_pages/page6.xml
+        window: P6W5
+        current_wording: Lehce to umyjeme a pak si lehnete na lůžko.
+        lettering_record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+        source_art_approval_retained: true
+        nurse_separate: true
+        production_print_approved: false
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+    P6W5-approved-raised-rear-nurse-independent-LOCAL10:
+      image: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+      sha256: e046c0a166a57996390a9640a997a4d287d6891dc394d3dea57e87fe0576cc3b
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-approved-raised-rear-nurse-LOCAL10
+        active: false
+        selected_context: false
+        role: retained-approved-prior-wording-context
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+        assembly_record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_approved_exact_last_shown07: true
+        native_layers_primary: true
+        nurse_separate_from_Daniel: true
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+        original_approval_retained: true
+        record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+    P7W3-Daniel-thought600-01:
+      image: 04_objects/bublina/foglar/P7W3-Daniel-thought600-01.png
+      sha256: 643b95679d2896326871d493d7072070652d092baa1b4aa92dd460eee599c662
+      native_size:
+      - 712
+      - 382
+      canonical: false
+      status: active-P7W3-Daniel-inner-thought
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W3
+        active: true
+      provenance:
+        type: LOCAL-procedural-thought-cloud-and-editable-TTF
+        record: 00_draft/archive/P7W3-W4-inner-thoughts-2026-12-06/lettering-creation.json
+        actual_model_calls: 0
+      current_use:
+        text: Hlavně se dívej do stropu.
+        typeset_lines: 'Hlavně se dívej
+
+          do stropu.'
+        speaker: daniel
+        balloon_kind: thought
+        exact_new_pixels_author_reviewed: false
+        production_print_approved: false
+    P7W4-Daniel-thought600-01:
+      image: 04_objects/bublina/foglar/P7W4-Daniel-thought600-01.png
+      sha256: d1f233d6897ee312d6d689fd98acb4f1607ab5cc6f12efe45109cf54c6d92dfd
+      native_size:
+      - 566
+      - 288
+      canonical: false
+      status: active-P7W4-Daniel-inner-thought
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W4
+        active: true
+      provenance:
+        type: LOCAL-procedural-thought-cloud-and-editable-TTF
+        record: 00_draft/archive/P7W3-W4-inner-thoughts-2026-12-06/lettering-creation.json
+        actual_model_calls: 0
+      current_use:
+        text: Sakra.
+        typeset_lines: Sakra.
+        speaker: daniel
+        balloon_kind: thought
+        exact_new_pixels_author_reviewed: false
+        production_print_approved: false
+    P7W1-nurse-nadeleni600-01:
+      image: 04_objects/bublina/foglar/P7W1-nurse-nadeleni600-01.png
+      sha256: 2c9b920c2d3e6f3cc90a1e4b6fb93304bd285932e86a9be602a4e1a6eabefb46
+      native_size:
+      - 737
+      - 578
+      canonical: false
+      status: active-P7W1-nurse-dialogue
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W1
+        object: P7W1-nurse-nadeleni-shape
+        active: true
+      provenance:
+        type: LOCAL-procedural-balloon
+        record: 00_draft/archive/P7W1-nadeleni-dialogue-2026-12-06/lettering-creation.json
+        actual_model_calls: 0
+        native_dpi: 600
+        pixels_per_page_pixel: 2
+        origin_page_px:
+        - 278.0
+        - 151.0
+        ellipse_page_px:
+        - 278
+        - 151
+        - 646
+        - 317
+        tail_upper_cubic_page_px:
+        - - 352
+          - 285
+        - - 285
+          - 323
+        - - 265
+          - 410
+        - - 344
+          - 440
+        tail_lower_cubic_page_px:
+        - - 344
+          - 440
+        - - 267
+          - 405
+        - - 285
+          - 345
+        - - 371
+          - 299
+        tail_segments_per_cubic: 100
+        outline_native_px: 3
+        speaker: nurse
+      lettering:
+        text: No to je teda nadělení. Je tam spousta drobných nečistot a třísek.
+        typeset_lines:
+        - No to je teda nadělení.
+        - Je tam spousta drobných
+        - nečistot a třísek.
+        font: LiberationSans-Regular.ttf
+        font_sha256: f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f
+        font_size_native: 52
+        scale: 0.5
+        line_spacing_native: 10
+        text_xy_page_px:
+        - 317.25
+        - 195.0
+        editable_xml: true
+        shared_across_composition_and_layers: true
+        glyphs_inside_white: true
+      current_use:
+        author_requested_dialogue: true
+        new_global_canon: false
+        production_print_approved: false
+    P7W5-spike-connected-tail600-LOCAL02:
+      image: 04_objects/bublina/foglar/P7W5-spike-connected-tail600-LOCAL02.png
+      sha256: 94892724a05198884930028640817058d9c9dea270cd1deda971c69e47a97640
+      native_size:
+      - 1516
+      - 1426
+      canonical: false
+      status: active-P7W5-connected-tail-LOCAL
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+      provenance:
+        type: LOCAL-procedural-connected-balloon
+        parent_source: 04_objects/bublina/foglar/P7W4-moved-spike-dialogue600-01.png
+        parent_sha256: 4f0ded95a0ccd915d48fc9dd4e7c88ffe61dc1d99f9d23566d4faa6f144879b9
+        record: 00_draft/archive/P7W5-connect-bubble-tails-2026-12-06/balloon-creation.json
+        actual_model_calls: 0
+      current_use:
+        exact_words_font_text_transform_unchanged: true
+        author_requested: true
+        new_pixels_author_reviewed: false
+        production_print_approved: false
+    P7W5-petra-connected-tail600-LOCAL02:
+      image: 04_objects/bublina/foglar/P7W5-petra-connected-tail600-LOCAL02.png
+      sha256: 0d8ef350d5c1bd8c2ac3a923200512aed793e9f74f4b3d46ef9fb274f09fca23
+      native_size:
+      - 1516
+      - 1426
+      canonical: false
+      status: active-P7W5-connected-tail-LOCAL
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+      provenance:
+        type: LOCAL-procedural-connected-balloon
+        parent_source: 04_objects/bublina/foglar/P7W4-moved-petra-dialogue600-01.png
+        parent_sha256: 702dd535e88df7cdd4a41d1cb27242cf8a461c980f0329cd0dfc0e0edbbe85d2
+        record: 00_draft/archive/P7W5-connect-bubble-tails-2026-12-06/balloon-creation.json
+        actual_model_calls: 0
+      current_use:
+        exact_words_font_text_transform_unchanged: true
+        author_requested: true
+        new_pixels_author_reviewed: false
+        production_print_approved: false
+    P7W5-connected-bubble-tails-LOCAL03:
+      image: 03_composition/foglar/006_007/P7W5-connected-bubble-tails-LOCAL03.png
+      sha256: 7177168148b319f70d24d3855d2b0e9d24e48d897bfc9f4700c81f3fd08b82e2
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-connect-bubble-tails-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 8
+        TTF_operations: 2
+    P7W5-Petra-tweezers-speaking-LOCAL02:
+      image: 03_composition/foglar/006_007/P7W5-Petra-tweezers-speaking-LOCAL02.png
+      sha256: ad16b3576b1a4b37912cd526032d718b23be98853afec74f906f4aa8903ba492
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: current-P7W5-working-LOCAL-two-region-edit
+      shared_local_operation_id: P7W5-Petra-tweezers-speaking-20261206
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-Petra-tweezers-speaking-2026-12-06/assembly02.json
+        actual_model_calls: 0
+        raster_views: 8
+        unique_native_rasters: 7
+        TTF_operations: 2
+        frame_paper_excluded: true
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W2-nurse-pinzetu-compact600-02:
+      image: 04_objects/bublina/foglar/P7W2-nurse-pinzetu-compact600-02.png
+      sha256: 3dcc15d015b306e8e5d7d8220cd48f2d55272ce3efafe2ae6e93fe788a840e8a
+      native_size:
+      - 1037
+      - 301
+      canonical: false
+      status: active-P7W2-compact-nurse-dialogue
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W2
+        object: P7W2-nurse-cleaning-practice-shape
+        active: true
+      provenance:
+        type: LOCAL-procedural-balloon
+        record: 00_draft/archive/P7W2-compact-bubble-2026-12-06/balloon-creation.json
+        actual_model_calls: 0
+        native_dpi: 600
+        pixels_per_page_pixel: 2
+        origin_page_px:
+        - 944.0
+        - 131.0
+        ellipse_page_px:
+        - 944
+        - 131
+        - 1270
+        - 281
+        tail_upper_cubic_page_px:
+        - - 1238
+          - 166
+        - - 1333
+          - 120
+        - - 1400
+          - 112
+        - - 1462
+          - 221
+        tail_lower_cubic_page_px:
+        - - 1462
+          - 221
+        - - 1402
+          - 141
+        - - 1340
+          - 145
+        - - 1257
+          - 187
+        tail_segments_per_cubic: 90
+        outline_native_px: 3
+        method: Native2x ellipse union cubic polygon; black fill plus pure-white interior from7x7 square erosion,
+          transparent outside. Tight bbox crop only, no interpolation.
+        speaker: nurse
+      lettering:
+        text: Tak si vem pinzetu a udělej lýtko, ať tady nejsem celý den.
+        typeset_lines:
+        - Tak si vem pinzetu
+        - a udělej lýtko, ať tady
+        - nejsem celý den.
+        font: LiberationSans-Regular.ttf
+        font_sha256: f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f
+        font_size_native: 52
+        scale: 0.5
+        line_spacing_native: 10
+        text_xy_page_px:
+        - 983.75
+        - 164.75
+        editable_xml: true
+        shared_across_composition_and_layers: true
+        glyphs_inside_white: true
+      current_use:
+        author_requested_compact_bubble: true
+        same_wording_and_editable_TTF: true
+        new_global_canon: false
+        production_print_approved: false
+        record: 00_draft/archive/P7W2-compact-bubble-2026-12-06/verification-final.json
+    P7W5-shirt-handoff-no-towel-LOCAL03:
+      image: 03_composition/foglar/006_007/P7W5-shirt-handoff-no-towel-LOCAL03.png
+      sha256: d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: selected-active-no-towel-native-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7W5-remove-towel-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_review:
+        author_requested_local_object_removal: true
+        new_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P7W2-nurse-cleaning-practice600-01:
+      image: 04_objects/bublina/foglar/P7W2-nurse-cleaning-practice600-01.png
+      sha256: 968789ab7ccf076ea3cfd25d32384d5c4f89c42a1da73804b131f7710337853b
+      native_size:
+      - 1104
+      - 432
+      canonical: false
+      status: retained-prior-P7W2-larger-balloon
+      referenced_in: []
+      provenance:
+        type: LOCAL-procedural-balloon
+        actual_model_calls: 0
+        native_dpi: 600
+        pixels_per_page_pixel: 2
+        origin_page_px:
+        - 914
+        - 99
+        ellipse_page_px:
+        - 916
+        - 101
+        - 1298
+        - 311
+        tail_upper_cubic_page_px:
+        - - 1274
+          - 148
+        - - 1333
+          - 120
+        - - 1400
+          - 112
+        - - 1462
+          - 221
+        tail_lower_cubic_page_px:
+        - - 1462
+          - 221
+        - - 1402
+          - 141
+        - - 1340
+          - 145
+        - - 1287
+          - 166
+        tail_segments_per_cubic: 90
+        outline_native_px: 3
+        method: union of filled native ellipse and cubic polygon; black inner outline via 7x7 square erosion, pure-white
+          fill and transparent exterior
+        speaker: nurse
+      lettering:
+        text: Tak si vem pinzetu a udělej lýtko, ať tady nejsem celý den.
+        typeset_lines:
+        - Tak si vem pinzetu
+        - a udělej lýtko, ať tady
+        - nejsem celý den.
+        font: LiberationSans-Regular.ttf
+        font_sha256: f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f
+        font_size_native: 52
+        scale: 0.5
+        line_spacing_native: 10
+        text_xy_page_px:
+        - 983.75
+        - 164.75
+        editable_xml: true
+        shared_across_composition_and_layers: true
+        glyphs_inside_white: true
+      current_use:
+        author_requested_dialogue: true
+        new_global_canon: false
+        production_print_approved: false
+        wording_record: 00_draft/archive/P7W2-pinzetu-lytko-dialogue-2026-12-06/dialogue.json
+        wording_date: '2026-12-06'
+        active: false
+        replaced_by: 04_objects/bublina/foglar/P7W2-nurse-pinzetu-compact600-02.png
+        replacement_record: 00_draft/archive/P7W2-compact-bubble-2026-12-06/balloon-creation.json
+    P7W4-moved-spike-dialogue600-01:
+      image: 04_objects/bublina/foglar/P7W4-moved-spike-dialogue600-01.png
+      sha256: 4f0ded95a0ccd915d48fc9dd4e7c88ffe61dc1d99f9d23566d4faa6f144879b9
+      native_size:
+      - 1516
+      - 1426
+      canonical: false
+      status: active-P7W4-moved-dialogue-shape
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-procedural-balloon
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/moved-dialogue-geometry.json
+        speaker: spike
+        actual_model_calls: 0
+      current_use:
+        exact_original_words_font_preserved: true
+        production_print_approved: false
+    P7W4-moved-petra-dialogue600-01:
+      image: 04_objects/bublina/foglar/P7W4-moved-petra-dialogue600-01.png
+      sha256: 702dd535e88df7cdd4a41d1cb27242cf8a461c980f0329cd0dfc0e0edbbe85d2
+      native_size:
+      - 1516
+      - 1426
+      canonical: false
+      status: active-P7W4-moved-dialogue-shape
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-procedural-balloon
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/moved-dialogue-geometry.json
+        speaker: petra
+        actual_model_calls: 0
+      current_use:
+        exact_original_words_font_preserved: true
+        production_print_approved: false
+    P7W4-moved-Spike-Petra-dialogue-LOCAL05:
+      image: 03_composition/foglar/006_007/P7W4-moved-Spike-Petra-dialogue-LOCAL05.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: selected-active-native-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W4-assembly.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+      current_use:
+        author_requested_existing_art_and_dialogue_relayout: true
+        new_global_canon: false
+        production_print_approved: false
+    P7W5-restored-shirt-handoff-white-LOCAL02:
+      image: 03_composition/foglar/006_007/P7W5-restored-shirt-handoff-white-LOCAL02.png
+      sha256: e68a813e2b6a21f6845e0d781c3838d16df9b1f5b41be956e302163bd5143a17
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-towel-removal-context
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: selected-equal-to-native-stack-card-OFF
+        active: true
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/P7W5-assembly.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 3
+      current_use:
+        author_requested_existing_art_and_dialogue_relayout: true
+        new_global_canon: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        window: P7W5
+        active: false
+        record: 00_draft/archive/P7W5-remove-towel-2026-12-06/assembly03.json
+    P6W5-independent-nurse-right-tail03:
+      image: 04_objects/bublina/foglar/P6W5-independent-nurse-right-tail03.png
+      sha256: 85f2e69ac4891b94de6c53ddca05e943a5211c5656f2c3e2e8898b58e60baf80
+      native_size:
+      - 840
+      - 850
+      canonical: false
+      status: unplaced-independent-nurse-proposal-tail
+      referenced_in: []
+      provenance:
+        type: LOCAL-procedural-balloon-body-copy-new-tail
+        record: 00_draft/archive/P6W5-independent-nurse-right-2026-12-06/bubble-tail03.json
+        actual_model_calls: 0
+      current_review:
+        author_reviewed: false
+        activation: false
+        production_print_approved: false
+    P6W5-profile-balanced-Daniel-nurse-LOCAL09:
+      image: 03_composition/foglar/006_007/P6W5-profile-balanced-Daniel-nurse-LOCAL09.png
+      sha256: b630de620603e7d854adbd8c0a37ba0c3c3886200ea488341eb936a25f8f39ea
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-prior-P6W5-working-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-prior-context
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_layout:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_requested_whole_scale_correction: true
+        native_pixels_alpha_unchanged: true
+        source_appearance_previously_author_approved: true
+        exact_new_layout_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+    P7W5-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W5-moved-from-P8-white-LOCAL01.png
+      sha256: 0d573bf9663f5ac1908586ede9ae70a5bf2bd53335d0c42dc7636446e15096a6
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W5-LOCAL-assembly01.json
+        record_sha256: b51ab77f4a420db36fca76e716435d0eaaecd64e62c01513dfa55d9270da3b71
+        actual_raster_views: 6
+        TTF_operations: 1
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P7W6-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-moved-from-P8-white-LOCAL01.png
+      sha256: 57a58746388288c71b9ec415faea757b16b83ce43786ee7d34f70b99b9dd1ca8
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W6-LOCAL-assembly01.json
+        record_sha256: fc6463483ad64e26affaef65a2560773db064359cfe014b3b02b313efc5ba3c7
+        actual_raster_views: 14
+        TTF_operations: 4
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P6W5-profile-nurse-flank-bubble01:
+      image: 04_objects/bublina/foglar/P6W5-profile-nurse-flank-bubble01.png
+      sha256: 7dde4353739b18754801d07c0dbc8ae4e3202bb360a5eb34e327acfb01f5be80
+      native_size:
+      - 840
+      - 850
+      canonical: false
+      status: active-geometric-profile-nurse-balloon
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-nurse-left-flank-bubble34
+        active: false
+        role: retained-old-P6W5-balloon
+      provenance:
+        type: LOCAL-procedural-600PPI-geometric-balloon
+        recipe: 00_draft/archive/P6W5-profile-nurse-2026-12-06/bubble-geometry01.json
+        actual_model_calls: 0
+        editable_words_and_font_unchanged: true
+    P6W5-approved-profile-independent-nurse-LOCAL08:
+      image: 03_composition/foglar/006_007/P6W5-approved-profile-independent-nurse-LOCAL08.png
+      sha256: 624972007a7881b66b375f2137cc6634e4aed7999584e3865026e74f25309c47
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-profile-nurse-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-reviewed-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-nurse-2026-12-06/assembly08.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_review:
+        Daniel_source_appearance_author_approved: true
+        new_nurse_and_assembly_pixels_author_reviewed: false
+        background_PPI: 211.5702479338843
+        production_print_approved: false
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-nurse-profile-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed independent nurse in current whole placement and visible P6W5 use; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-washing-further-right80-LOCAL07:
+      image: 03_composition/foglar/006_007/P6W5-washing-further-right80-LOCAL07.png
+      sha256: fd8e961a74d47039ff0c21c340fb1cf1524dd40cab753e6a2384c2fbca0bdd2e
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-approved-profile-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-further-2026-12-06/assembly07.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        translation:
+        - 80
+        - 0
+        scale_unchanged: true
+        Daniel_native_right_crop_x: 643.0459770114944
+        background_PPI: 211.5702479338843
+        strict_print_pass: false
+        exact_new_crop_author_reviewed: false
+    P6W5-washing-image-right-crop150-LOCAL06:
+      image: 03_composition/foglar/006_007/P6W5-washing-image-right-crop150-LOCAL06.png
+      sha256: 7797d6e6e06717b431b77a7c9da8a922f653a2f14556d7405b64a82fd1df3368
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-crop-2026-12-06/assembly06.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        record: 00_draft/archive/P6W5-right-crop-2026-12-06/crop-recipe.json
+        zoom: 1.5
+        Daniel_native_right_crop_x: 735
+        author_requested_working_use: true
+        strict_print_minimum_met: false
+        background_minimum_PPI: 211.5702479338843
+        exact_new_crop_author_reviewed: false
+        production_print_approved: false
+    P6W5-original-washing-restored-white-LOCAL05:
+      image: 03_composition/foglar/006_007/P6W5-original-washing-restored-white-LOCAL05.png
+      sha256: 72c9f8cdbfa139403a51b937973f979ffd2bc33ea10bdaa48ce604e4d42cf7b3
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/assembly05.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+    P6W5-slightly-smaller-towel-separate-Petra-white-LOCAL04:
+      image: 03_composition/foglar/006_007/P6W5-slightly-smaller-towel-separate-Petra-white-LOCAL04.png
+      sha256: ac884e647ee3aaf2e20747d8b3f223f4f02b11305bdff655422042a96b66b3a4
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-smaller-towel-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-slightly-smaller-towel-2026-12-06/assembly04.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-smaller-towel-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed smaller towel in current independent Petra layer and placement; no global canon or
+          print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-medium-towel-separate-Petra-white-LOCAL03:
+      image: 03_composition/foglar/006_007/P6W5-medium-towel-separate-Petra-white-LOCAL03.png
+      sha256: 2aeb6184935e0f1b3f6047c81dd5a745f303a3b831bf0cbb481e153c8e3e0ed8
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-medium-towel-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-medium-towel-2026-12-06/assembly03.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-medium-towel-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed medium towel in current independent Petra layer and current placement; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-nurse-hotovo-towel-cot-shape01:
+      image: 04_objects/bublina/foglar/P6W5-nurse-hotovo-towel-cot-shape01.png
+      sha256: cbc92f747ec0ed0fb97896a47abb9560bf307d99628b04218b62e6f04083c45f
+      native_size:
+      - 660
+      - 572
+      mode: RGBA
+      canonical: false
+      status: active-author-requested-P6W5-lettering
+      content: Original geometric speech-balloon shape; editable nurse text is a separate shared XML TTF layer.
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-nurse-hotovo-shape01
+        active: true
+      provenance:
+        type: LOCAL-original-geometric-native600PPI
+        recipe: 00_draft/archive/P6W5-nurse-dialogue-2026-12-06/lettering-layout01.json
+        new_MODEL_calls: 0
+        raster_image_inputs: 0
+      current_lettering:
+        speaker: nurse
+        text: Hotovo, soudružko. Podejte mu ručník a půjdeme to ošetřit na lehátko.
+        editable_text_layer: P6W5-nurse-hotovo-text01
+        shared_between_render_modes: true
+        existing_selected_context_unchanged: 03_composition/foglar/006_007/P6W5-towel-handoff-restored-white-LOCAL01.png
+      review:
+        author_requested_wording: true
+        new_pixels_author_reviewed: false
+        production_print_approved: false
+    P6W5-towel-handoff-restored-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P6W5-towel-handoff-restored-white-LOCAL01.png
+      sha256: 1cd3f8727979a0d20b4e4663b8c288688d56add35c5593bb326586c588d9725a
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-source-after-independent-Petra-larger-towel
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-restored-towel-white-LOCAL01
+        role: retained-superseded-small-towel-pair
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        record: 00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/assembly01.json
+        shared_context_id: P6W5-towel-restore-20261206
+        new_MODEL_calls: 0
+        actual_raster_views: 4
+        TTF_operations: 1
+      review:
+        author_requested_scene_reactivation: true
+        new_profile_pixels_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      use_history: []
+    P6W6-canon-space-nurse-closed-geometric01:
+      image: 04_objects/bublina/foglar/P6W6-canon-space-nurse-closed-geometric01.png
+      sha256: d1810987060361821873217b70a4e194fc888f5b9f9962cf3c74a62bc48380b8
+      native_size:
+      - 1312
+      - 326
+      canonical: false
+      status: retained-inactive-after-author-P6-window-toggle
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-space-nurse-bubble01
+        active: false
+      provenance:
+        type: LOCAL-closed-geometric-shape
+        recipe: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/bubble-geometry01.json
+        placement_record: 00_draft/archive/P6W6-canon-space-revision-2026-12-05/assembly15.json
+        actual_model_calls: 0
+      review:
+        production_print_approved: false
+    P6W6-tent-wall-chest-nurse-bubble03:
+      image: 04_objects/bublina/foglar/P6W6-tent-wall-chest-nurse-bubble03.png
+      sha256: c5c10570d5bb58628a8ae9ae1778153ccca6d1efbe70c83ba7f83538ceb1cc1d
+      native_size:
+      - 1200
+      - 530
+      mode: RGBA
+      status: proposal-original-geometry-OFF
+      canonical: false
+      content: speech-balloon-shape-no-text
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-tent-continuity-bubble03
+        role: proposal-OFF
+        active: false
+      provenance:
+        type: LOCAL-original-native600ppi-geometry
+        record: 00_draft/archive/P6W6-tent-continuity-2026-12-05/lettering-geometry03.json
+        record_sha256: 818ffce183ca6ca4873630c7345f32465c44701847bf4409b8e794ed06b422f2
+        new_MODEL_calls: 0
+      review:
+        author_pixel_approved: false
+        production_print_approved: false
+    P6W6-joined-white-briefs-nurse-bubble01:
+      image: 04_objects/bublina/foglar/P6W6-joined-white-briefs-nurse-bubble01.png
+      sha256: 97e7e4d5d1116bb73db1ee655207f52277b2e64ddf854a03d8dd3f044696eba3
+      native_size:
+      - 1460
+      - 384
+      mode: RGBA
+      status: proposal-original-geometry-OFF
+      canonical: false
+      content: speech-balloon-shape-no-text
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-canon-joined-white-briefs-nurse-bubble01
+        role: proposal-OFF
+        active: false
+      provenance:
+        type: LOCAL-original-native600ppi-geometry
+        record: 00_draft/archive/P6W6-canon-joined-briefs-2026-12-05/lettering-geometry01.json
+        record_sha256: 77273ca4bb568e688077132be38066756ff85cec2f1699971c344955c6f9afad
+        new_MODEL_calls: 0
+      review:
+        author_pixel_approved: false
+        production_print_approved: false
+    P2W5-arrival-chaos-Daniel-ride-offer-geometric01:
+      image: 04_objects/bublina/foglar/P2W5-arrival-chaos-Daniel-ride-offer-geometric01.png
+      sha256: 7c87758f3df84fbb5cd4f0ed7f46a8055d8e98373006ec6bd2fa14eb04f5df57
+      native_size:
+      - 530
+      - 522
+      mode: RGBA
+      canonical: false
+      status: author-approved-active-P2W5-arrival-actions04
+      content: Original native600PPI geometric balloon only, actual editable28pagepx TTF Svezu tě? is separate.
+      provenance:
+        type: LOCAL-original-geometric-native600PPI
+        recipe: 00_draft/archive/P2W5-arrival-chaos-2026-12-05/lettering-recipe.json
+        MODEL_calls: 0
+        raster_image_inputs: 0
+      review:
+        author_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        status: author-approved-exact-P2W5-native04-lettered-use
+        approval: Exact lastshown framed native04+original geometric balloon+editable Svezu tě? approved by author.
+        approval_record: 00_draft/archive/P2W5-arrival-chaos-author-approved-2026-12-05/approval.json
+        global_master_changed: false
+        exact_use_approval:
+          author_quote: Skvělé, použij
+          native_sha256: c1337bb784ee4ed1836eb0f64644e6371e3a62ed5e783d12d65447f17091fd28
+          framed_proof_sha256: 6522391a396aa9cc20e6561433c2a29d9eb073685cf9acb7442a5a5e98088335
+          dialogue: Svezu tě?
+          scope: Exact displayed source/placement/lettering, no unseen native regions or globalcanon/print approval
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W5
+        layer: P2W5-arrival-chaos-ride-offer-bubble01
+        role: author-approved exact use ACTIVE both modes at reviewed standard placement
+      candidate: false
+    P2W4-first-hops-petra-geometric02:
+      image: 04_objects/bublina/foglar/P2W4-first-hops-petra-geometric02.png
+      sha256: 7e8476288295b0859e1f22fc7c6b5fa1097adbf54008d71764a55040ccc1f6c8
+      native_size:
+      - 708
+      - 762
+      mode: RGBA
+      canonical: false
+      status: author-approved-active-P2W4
+      content: Original geometric speech-balloon body/curved tail only, separately editable Petra TTF.
+      provenance:
+        type: LOCAL-original-geometric-native600PPI
+        recipe: 00_draft/archive/P2W4-first-hops-2026-12-05/lettering-recipe02.json
+        MODEL_calls: 0
+        raster_image_inputs: 0
+      review:
+        author_approved: true
+        active_in_pages: true
+        production_print_approved: false
+        status: author-approved-exact-P2W4
+        approval_record: 00_draft/archive/P2W4-author-approved-2026-12-05/approval.json
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W4
+        layer: P2W4-first-hops-petra-bubble01
+        role: author-approved exact source ACTIVE both modes at approved standard placement
+      candidate: false
+    P2W2-studies-adela-question-geometric01:
+      image: 04_objects/bublina/foglar/P2W2-studies-adela-question-geometric01.png
+      sha256: 1ac469dfcf1285213fbb843fb06b81d16bce03618cb75f313a5e4e0c522ab27d
+      native_size:
+      - 536
+      - 460
+      mode: RGBA
+      canonical: false
+      status: approved
+      content: Original geometric speech-balloon body/curved tail, text is separately editable TTF.
+      provenance:
+        type: LOCAL-original-geometric-rasterization-native600PPI-noMODEL
+        record: 00_draft/archive/P2W2-side-conversation-studies-2026-12-05/lettering-geometry.json
+        MODEL_calls: 0
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W2
+        role: author-approved active original geometric shape with separately editable TTF
+      review:
+        author_approved: true
+        print_approved: false
+        active_in_pages: true
+        approval:
+          quote: Použij
+          scope: Exact P2W2 shape/curved tail/placement with separately editable text, no global template approval
+          record: 00_draft/archive/P2W2-studies-author-approved-2026-12-05/approval.json
+          print_approved: false
+    P2W2-studies-daniel-answer-geometric01:
+      image: 04_objects/bublina/foglar/P2W2-studies-daniel-answer-geometric01.png
+      sha256: 42ee872d6f37a479e060a003a2e477ee9a2683a48d73ac3217d70e4752e3dc0d
+      native_size:
+      - 856
+      - 500
+      mode: RGBA
+      canonical: false
+      status: approved
+      content: Original geometric speech-balloon body/curved tail, text is separately editable TTF.
+      provenance:
+        type: LOCAL-original-geometric-rasterization-native600PPI-noMODEL
+        record: 00_draft/archive/P2W2-side-conversation-studies-2026-12-05/lettering-geometry.json
+        MODEL_calls: 0
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W2
+        role: author-approved active original geometric shape with separately editable TTF
+      review:
+        author_approved: true
+        print_approved: false
+        active_in_pages: true
+        approval:
+          quote: Použij
+          scope: Exact P2W2 shape/curved tail/placement with separately editable text, no global template approval
+          record: 00_draft/archive/P2W2-studies-author-approved-2026-12-05/approval.json
+          print_approved: false
+    P2W2-studies-spike-offscreen-geometric01:
+      image: 04_objects/bublina/foglar/P2W2-studies-spike-offscreen-geometric01.png
+      sha256: 9bfb80b27dc342920e32fc8a095092ab09dd9a40a034ea336f7dc1d687f66d44
+      native_size:
+      - 540
+      - 240
+      mode: RGBA
+      canonical: false
+      status: approved
+      content: Original geometric speech-balloon body/curved tail, text is separately editable TTF.
+      provenance:
+        type: LOCAL-original-geometric-rasterization-native600PPI-noMODEL
+        record: 00_draft/archive/P2W2-side-conversation-studies-2026-12-05/lettering-geometry.json
+        MODEL_calls: 0
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W2
+        role: author-approved active original geometric shape with separately editable TTF
+      review:
+        author_approved: true
+        print_approved: false
+        active_in_pages: true
+        approval:
+          quote: Použij
+          scope: Exact P2W2 shape/curved tail/placement with separately editable text, no global template approval
+          record: 00_draft/archive/P2W2-studies-author-approved-2026-12-05/approval.json
+          print_approved: false
+    P2W2-studies-adela-answer-geometric01:
+      image: 04_objects/bublina/foglar/P2W2-studies-adela-answer-geometric01.png
+      sha256: 153ea21cb0301c0da11843724a0a05a045922bdf8b075480f8df5999d5561be3
+      native_size:
+      - 566
+      - 326
+      mode: RGBA
+      canonical: false
+      status: approved
+      content: Original geometric speech-balloon body/curved tail, text is separately editable TTF.
+      provenance:
+        type: LOCAL-original-geometric-rasterization-native600PPI-noMODEL
+        record: 00_draft/archive/P2W2-side-conversation-studies-2026-12-05/lettering-geometry.json
+        MODEL_calls: 0
+      referenced_in:
+      - page: 02_pages/page2.xml
+        window: P2W2
+        role: author-approved active original geometric shape with separately editable TTF
+      review:
+        author_approved: true
+        print_approved: false
+        active_in_pages: true
+        approval:
+          quote: Použij
+          scope: Exact P2W2 shape/curved tail/placement with separately editable text, no global template approval
+          record: 00_draft/archive/P2W2-studies-author-approved-2026-12-05/approval.json
+          print_approved: false
     P6W5-nurse-left-flank-bubble-tail34:
       image: 04_objects/bublina/foglar/P6W5-nurse-left-flank-bubble-tail34.png
       sha256: 7b3e22d85043ed4be88cd16b5c097baa07b55dd400e9bc69774a2dd4e92f44fc
@@ -11,7 +1183,7 @@ styles:
       - 1100
       - 680
       mode: RGBA
-      status: active-author-requested-P6W5-lettering59
+      status: retained-inactive-after-author-P6-window-toggle
       canonical: false
       content: Original procedural body/tail34 unchanged; current P6W5 nurse line is real separately editable TTF59
       referenced_in:
@@ -19,14 +1191,14 @@ styles:
         window: P6W5
         object: P6W5-nurse-left-flank-bubble34
         role: active-original-shape-with-current-TTF59
-        active: true
+        active: false
       provenance:
         type: PROCEDURAL600PPI-geometric-native-noImageGen
         record: 00_draft/storyplot/P6W5-swap-nurse-left-Petra-right-flank-2026-12-01-26/bubble34.json
         native_bytes_alpha_unchanged: true
       review:
         author_requested_speaker_side_swap: true
-        active_in_pages: true
+        active_in_pages: false
         production_print_approved: false
         current_P6W5_activation_record: 00_draft/storyplot/P6W5-soudruzko-towel-line-2026-12-02-59/request59.json
         current_use_superseded_only: false
@@ -60,46 +1232,6 @@ styles:
             current_use_superseded_only: true
         note: Previous metadata preserved; actual shape34 was already active in canonical P6W5 before59, as captured
           in before/page6.xml.
-    P6W5-whole-trio09-nurse-bubble-tail04:
-      image: 04_objects/bublina/foglar/P6W5-whole-trio09-nurse-bubble-tail04.png
-      sha256: 33e284e3519cf3e3f62964903bf3f903eeb0930d3890775e5c5fa0751d25a00a
-      native_size:
-      - 1100
-      - 680
-      status: approved
-      referenced_in:
-      - page: 02_pages/page6.xml
-        window: P6W5
-        object: P6W5-whole-trio09-nurse-bubble-tail-proposal04
-        role: active-author-approved-exact-preview40
-      provenance:
-        type: PROCEDURAL600PPI samebody/newtail, noImageGen
-        record: 00_draft/storyplot/P6W5-whole-briefs-shared-scale-2026-12-01-13/placement09.json
-      review:
-        author_approved: false
-        active_in_pages: true
-        production_print_approved: false
-        current_candidate: false
-        current_P6W5_activation_record: 00_draft/storyplot/P6W5-rear40-author-activation-2026-12-02-32/approval40.json
-        author_pixel_approved: true
-        author_approved_for_P6W5: true
-        approval_record: 00_draft/storyplot/P6W5-rear40-author-activation-2026-12-02-32/approval40.json
-        approval_scope: Exact visible P6W5 preview40 and reviewed whole-source placement only; no global or print
-          approval
-      historical_referenced_in:
-      - page: 02_pages/page6.xml
-        window: P6W5
-        object: P6W5-whole-trio09-nurse-bubble-tail-proposal04
-        role: disabled-procedural600PPI-whole09-balloon
-      use_history:
-      - record: 00_draft/storyplot/P6W5-rear40-author-activation-2026-12-02-32/approval40.json
-        previous_status: inactive-historical-P6W5-superseded-by-left-flank33
-        previous_referenced_in: []
-        previous_review:
-          author_approved: false
-          active_in_pages: false
-          production_print_approved: false
-          current_candidate: false
     P6W5-back-nurse-offer-bubble03:
       image: 04_objects/bublina/foglar/P6W5-back-nurse-offer-bubble03.png
       sha256: 3b94d3647826c268912b51fcaed0d44f80147de519ee8e27f497c154e98dbc58
@@ -112,6 +1244,7 @@ styles:
         window: P6W5
         object: P6W5-back-nurse-bubble-proposal03
         role: disabled-procedural600PPI-proposal
+        active: false
       provenance:
         type: PROCEDURAL600PPI samebody/newtail, noImageGen
         record: 00_draft/storyplot/P6W5-Petra-right-nurse-back-left-thigh-2026-12-01-11/placements04.json
@@ -131,6 +1264,7 @@ styles:
         window: P6W5
         object: P6W5-nurse-compact-bubble-proposal02
         role: author-approved-active-whole-source02
+        active: false
       provenance:
         type: PROCEDURAL600PPIgeometryonly; separateeditableTTF
         record: 00_draft/storyplot/P6W5-standing-nurse-support-enlarged-2026-12-01-10/compact-balloon02.json
@@ -160,10 +1294,16 @@ styles:
       generated: false
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-petra-towel-return-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: direct-native-600PPI-geometric-rasterization
         date: '2026-11-27'
@@ -176,32 +1316,6 @@ styles:
         production_print_approved: false
         current_text: Ručník už můžeme uklidit do prádla.
         hands_and_towel_visible: true
-    P5W4-petra-towel-return-06:
-      image: 04_objects/bublina/foglar/P5W4-petra-towel-return-06.png
-      sha256: f9a2182012de79ef6908bbdcb4f3b622f7ff6bfa4e68d00a3151ddbff4c9d62d
-      native_size:
-      - 504
-      - 314
-      content: shape-only-speech-balloon
-      generated: false
-      status: superseded-author-requested-lower-placement
-      referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
-        object: P7W4-bubble-petra-towel-return-shape
-        role: historical-source-retained-no-live-layer
-      provenance:
-        type: direct-native-600PPI-geometric-rasterization
-        date: '2026-11-27'
-        recipe: 00_draft/storyplot/P5W4-Petra-towel-return-2026-11-27-01/layout.json
-        imagegen_used: false
-        text_in_png: false
-      review:
-        active_in_pages: false
-        effective_ppi: 600
-        production_print_approved: false
-        current_text: Ručník už můžeš vrátit, uklidím ho k prádlu.
-        superseded_by: 04_objects/bublina/foglar/P5W4-petra-towel-lower-07.png
     P5W4-bublina-daniel-tail-clear-04:
       image: 04_objects/bublina/foglar/P5W4-bublina-daniel-tail-clear-04.png
       sha256: e5291b8de4426101a0d66488c12da795e91594ad431a52704febc8e870446333
@@ -212,10 +1326,16 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-tail-correction
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-daniel-shape
         role: disabled-historical-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native600PPI-geometric-distal-tail-retarget
         date: '2026-11-26'
@@ -245,7 +1365,7 @@ styles:
         Žádná AI ani interpolace.
       text: Tak počítám, že dámy rozhodly, takže mi nezbývá než se přidat.
       referenced_in:
-      - page: 02_pages/page11.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
         window: P11W2
         object: P11W2-spike-bubble-shape
         role: active-lettering-shape
@@ -276,7 +1396,7 @@ styles:
       description: Nativní600PPI geometrická bublina, samostatný text v editovatelném LiberationSans28pagepx.
       text: Tak koupání naostro, nenecháme se zahanbit.
       referenced_in:
-      - page: 02_pages/page11.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
         window: P11W3
         object: P11W3-spike-bubble-shape
         role: historical-render-before-P9W5-close-reframe
@@ -302,8 +1422,8 @@ styles:
       description: Nativní600PPI geometrická bublina bez textu, tenký zahnutý ocásek k ústům nakukující zdravotnice.
         Replika samostatným editovatelnýmTTF.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W2
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W2
         object: P17W2-nurse-call-balloon-01
         role: active-lettering-shape
       text: Danieli, můžeš na chvíli?
@@ -333,8 +1453,8 @@ styles:
       description: Nativní600PPI geometrická bublina bez textu, tenký zahnutý ocásek k ústům nakukující zdravotnice.
         Replika samostatným editovatelnýmTTF.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W2
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W2
         object: P17W2-nurse-call-balloon-01
         role: inactive-retained-render-history
       text: Danieli, můžeš na chvíli?
@@ -398,8 +1518,8 @@ styles:
       generated: false
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-bubble-nurse-profile10-03
         role: active-render-layer
       provenance:
@@ -427,7 +1547,7 @@ styles:
       generated: false
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: P10W2-adela-greeting-01-shape
         role: active-render-layer
@@ -467,7 +1587,7 @@ styles:
       generated: false
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W2
         object: P10W2-adela-greeting-02-shape
         role: active-render-layer
@@ -506,8 +1626,8 @@ styles:
       content: shape-only
       status: retained-native-history-after-longer-hour-instruction
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-bubble-nurse-profile10-03
         role: historical-render-shape-before-hour-line
       provenance:
@@ -623,35 +1743,6 @@ styles:
         text_revision: 00_draft/storyplot/P3W5-whole-flank-dialogue-2026-11-27-01/change.json
         effective_ppi: 600
         production_print_approved: false
-    P3W5-bublina-03:
-      image: 04_objects/bublina/foglar/P3W5-bublina-03.png
-      sha256: 13a7d4cc6dd01b0fa5c5441ed597047f8e99fb9ce2c805a3acb1bcc92e38ed88
-      native_size:
-      - 532
-      - 516
-      content: speech-balloon-shape-without-text
-      generated: false
-      status: inactive-lettering-history
-      referenced_in:
-      - page: 02_pages/page5.xml
-        window: P5W5
-        object: P5W5-nurse14-tail-proposal
-        role: prior-source-in-history
-      provenance:
-        type: native600PPI-geometric-rasterization
-        recipe: 00_draft/storyplot/P3-nurse14-migration-2026-11-25-01/tail-proposal.json
-        imagegen_used: false
-      review:
-        active_in_pages: false
-        production_print_approved: false
-        effective_ppi: 600
-        superseded_by: 00_draft/storyplot/P3W5-whole-flank-dialogue-2026-11-27-01/change.json
-      approval:
-        date: '2026-11-25'
-        instruction: Schvaluji všech pět
-        scope: Matching tail in exact approved page3 review
-        record: 00_draft/storyplot/P3-nurse14-migration-2026-11-25-01/activation.json
-        production_print_approved: false
     P8W4-bublina-12:
       image: 04_objects/bublina/foglar/P8W4-bublina-12.png
       sha256: 444adc4c58adb53ce8488c73224f9cbe566ecc4a4b9be1cce3d13b23f3976002
@@ -662,8 +1753,8 @@ styles:
       generated: false
       status: active-author-requested-half-panel-lettering
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-fresh-bubble-nurse-03-shape
         role: active-render-layer
       provenance:
@@ -684,7 +1775,7 @@ styles:
         current_dialogue_context_revision: 00_draft/storyplot/P8W4-brigade-departure-dialogue-2026-11-26-25/change.json
       current_page8_assignment:
         windows:
-        - P8W5
+        - P9W5
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -709,8 +1800,8 @@ styles:
       generated: false
       status: active-author-requested-half-panel-lettering
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-fresh-bubble-daniel-02-shape
         role: active-render-layer
       provenance:
@@ -730,7 +1821,7 @@ styles:
         current_dialogue_context: Spor o odchod Daniela z brigády domů.
       current_page8_assignment:
         windows:
-        - P8W5
+        - P9W5
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -759,8 +1850,8 @@ styles:
         a vlevo od zdravotnického kříže; ocásek ke stejným ústům. Písmo samostatné editable TTF28pagepx, žádný text
         v PNG.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W3
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W3
         object: P17W3-bubble-hurry-01-shape
         role: active-render-layer
       provenance:
@@ -919,8 +2010,8 @@ styles:
       generated: false
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W3
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W3
         object: P17W3-bubble-hurry-01-shape
         role: active-render-layer
       review:
@@ -944,8 +2035,8 @@ styles:
       content: shape-only-speech-balloon
       description: Zcela nové P8W2 — nurse nurse-03, geometrický tvar bez textu, skutečné TTF samostatně.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-fresh-bubble-nurse-03-shape
         role: active-render-layer
       provenance:
@@ -959,7 +2050,7 @@ styles:
         production_print_approved: false
       current_page8_assignment:
         windows:
-        - P8W5
+        - P9W5
         record: 00_draft/storyplot/P8W3-half-width-2026-11-25-74/reflow.json
         historical_creation_names_preserved: true
       latest_window_reflow:
@@ -985,8 +2076,8 @@ styles:
       content: shape-only-speech-balloon
       description: Zcela nové P8W2 — daniel daniel-02, geometrický tvar bez textu, skutečné TTF samostatně.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-fresh-bubble-daniel-02-shape
         role: historical-render-source
       provenance:
@@ -1010,8 +2101,8 @@ styles:
       content: shape-only-speech-balloon
       description: Zcela nové P8W2 — nurse nurse-01, geometrický tvar bez textu, skutečné TTF samostatně.
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W5
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W5
         object: P17W5-fresh-bubble-nurse-01-shape
         role: disabled-render-history
       provenance:
@@ -1039,10 +2130,16 @@ styles:
       content: speech-balloon-shape-without-text
       status: generated-active-approved
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-bubble-petra-knee-04
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric-tail-retarget
         date: '2026-11-24'
@@ -1085,51 +2182,6 @@ styles:
           image: 04_objects/bublina/foglar/P5W3-bublina-04.png
         scope: Exact reviewed joined pair05 and corresponding native tail04; no future drawing or production-print
           approval.
-    P8W1-bublina-02:
-      image: 04_objects/bublina/foglar/P8W1-bublina-02.png
-      sha256: 19de1e853f6454567fcdfb65dc9f0eb3f628687bccbef180c7374cc79a0d8f59
-      native_size:
-      - 788
-      - 364
-      content: speech-balloon-shape-without-text
-      status: inactive-history-old-pair-tail
-      referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
-        object: P17W4-bubble-nurse-shape-02
-        role: disabled-history-layer
-      provenance:
-        type: native-geometric-rasterization
-        date: '2026-11-24'
-        recipe: 00_draft/storyplot/P8W1-tent-orientation-03/lettering-layout.json
-        imagegen_used: false
-      review:
-        active_in_pages: false
-        effective_ppi: 600
-        production_print_approved: false
-    P8W1-bublina:
-      image: 04_objects/bublina/foglar/P8W1-bublina.png
-      sha256: 8ceebcb97800f21856259d30737f575765347e980b6c6cc0dc84f43002b60a07
-      native_size:
-      - 1538
-      - 368
-      content: speech-balloon-shape-without-text
-      status: inactive-camera-history
-      referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
-        object: P17W4-bubble-nurse-shape
-        role: disabled-render-layer
-      provenance:
-        type: native-geometric-rasterization
-        date: '2026-11-24'
-        recipe: 00_draft/storyplot/P8W1-return-examination-01/lettering-layout.json
-        imagegen_used: false
-        speaker: nurse
-      review:
-        active_in_pages: false
-        effective_ppi: 600
-        production_print_approved: false
     P1W1-bublina:
       image: 04_objects/bublina/foglar/P1W1-bublina.png
       sha256: cd8eefc6925f2eb480692168991706b8f3148a9668ac49c4766fbc4072643542
@@ -1284,12 +2336,13 @@ styles:
       - 856
       - 510
       content: speech-balloon-shape-without-text
-      status: active-author-requested-lettering
+      status: retained-inactive-after-author-P6-window-toggle
       referenced_in:
       - page: 02_pages/page6.xml
         window: P6W5
         object: P6W5-bubble-01-shape
         role: active-render-layer
+        active: false
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-24'
@@ -1297,7 +2350,7 @@ styles:
         imagegen_used: false
       review:
         status: author-requested-dialogue-revision
-        active_in_pages: true
+        active_in_pages: false
         effective_ppi: 600
         production_print_approved: false
         current_text: Lehneš si na lehátko. Chceš se zakrýt ručníkem?
@@ -1377,8 +2430,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-bubble-daniel-question-shape
         role: active-render-layer
       provenance:
@@ -1400,8 +2453,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: inactive-author-approved-lettering-history
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-bubble-nurse-infection-shape
         role: disabled-history-layer
       provenance:
@@ -1423,10 +2476,16 @@ styles:
       content: speech-balloon-shape-without-text
       status: inactive-retained-lettering-history
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-daniel-shape
         role: historical-replaced-balloon-shape
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -1445,10 +2504,16 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-01-shape
         role: disabled-historical-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -1469,9 +2534,13 @@ styles:
       status: active-author-requested-lettering
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-bubble-spike-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -1491,11 +2560,15 @@ styles:
       status: active-author-requested-lettering
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-bubble-petra-shape
         role: historical-P7W2-balloon-hidden-palm
         active: false
         superseded_by: 04_objects/bublina/foglar/P7W2-Petra-visible-palm-tail78-02.png
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -1520,10 +2593,23 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W5
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W5
         object: P7W5-bubble-01-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W5
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: P8W1-restored-P7W5-bubble-01-shape
+        role: active-shared-native-balloon-editable-TTF
+        active: true
+        words: Choval jsem se jako blbec.
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/lettering-and-restore.json
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -1541,10 +2627,16 @@ styles:
       - 532
       content: speech-balloon-shape-without-text
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-bubble-01-shape
         role: disabled-history-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric-tail-correction
         date: '2026-11-23'
@@ -1722,31 +2814,6 @@ styles:
         production_print_approved: false
         superseded_by: 00_draft/storyplot/P3W5-whole-flank-dialogue-2026-11-27-01/change.json
       status: inactive-lettering-history
-    P3W4-bublina:
-      image: 04_objects/bublina/foglar/P3W4-bublina.png
-      sha256: d34993228dca28eb03d28f7ea32be7be29247d2b6272f34eaf9206783a28e5de
-      native_size:
-      - 566
-      - 186
-      content: speech-balloon-shape-without-text
-      status: inactive-lettering-history
-      referenced_in: []
-      provenance:
-        type: native-geometric-rasterization
-        date: '2026-11-23'
-        recipe: 00_draft/storyplot/P3W4-looks-bad-lettering-01/lettering.json
-        imagegen_used: false
-      review:
-        status: removed-by-author
-        active_in_pages: false
-        effective_ppi: 600
-        production_print_approved: false
-      usage_history:
-      - date: '2026-11-23'
-        page: 02_pages/page3.xml
-        window: P3W4
-        action: author-requested-removal
-        record: 00_draft/storyplot/P3W4-remove-limited-line-02/removal.json
     P3W4-bublina-02:
       image: 04_objects/bublina/foglar/P3W4-bublina-02.png
       sha256: 80c331e03b42cb188593900634b40239bfc76bcf2125f361db6279a276ad3ab0
@@ -2037,8 +3104,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: inactive-author-approved-lettering-history
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-bubble-nurse-shape
         role: disabled-history-layer
       provenance:
@@ -2140,10 +3207,15 @@ styles:
       - 424
       content: speech-balloon-shape-without-text
       referenced_in:
+      - page: 02_pages/deferred/swimming-invitation/page6.xml
+        window: P6W4
+        object: P6W4-bubble-02-shape
+        role: active-render-layer
       - page: 02_pages/page6.xml
         window: P6W4
         object: P6W4-bubble-02-shape
         role: active-render-layer
+        active: true
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2167,6 +3239,13 @@ styles:
         active_in_pages: true
         effective_ppi: 600
         production_print_approved: false
+      current_use:
+        restored_existing_dialogue: '2026-12-06'
+        speaker: spike
+        text: Hele, šla by ses pak odpo koupat?
+        font_and_geometry_unchanged: true
+        shared_across_composition_and_layers: true
+        production_print_approved: false
     P5W3-bublina-02:
       image: 04_objects/bublina/foglar/P5W3-bublina-02.png
       sha256: b6ea750d9e66fb0cfcc035cc8a0c15cbbf821701f263cc96c4e211bacdb816e6
@@ -2175,10 +3254,16 @@ styles:
       - 538
       content: speech-balloon-shape-without-text
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W3
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W3
         object: P7W3-bubble-02-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W3
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2339,9 +3424,13 @@ styles:
       content: speech-balloon-shape-without-text
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-bubble-01-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2375,9 +3464,13 @@ styles:
       content: speech-balloon-shape-without-text
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-bubble-02-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2411,9 +3504,20 @@ styles:
       content: speech-balloon-shape-without-text
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: P7W1-bubble-01-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
+      - page: 02_pages/page6.xml
+        window: P6W6
+        object: P6W6-from-P7W1-nurse-bubble
+        role: retained-OFF-history-after-approved-LOCAL06
+        active: false
+        visibility_record: 00_draft/archive/P6W6-activate-and-clone-scuffs-2026-12-05/approval06.json
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2429,6 +3533,14 @@ styles:
         text_revision: 00_draft/storyplot/P5W1-until-disinfect-line-2026-11-25-02/change.json
         dialogue_instruction: bude na boku, nez to vydezinfikuji a vyndam drobne necistoty
         dialogue_instruction_date: '2026-11-25'
+      placement_history:
+      - date: '2026-12-05'
+        page: 02_pages/page6.xml
+        window: P6W6
+        record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
+        scope: Author-requested working reuse of historical seated P7W1/current P8W1. Original native pixels/scales
+          and source-page use retained; no new pixel/global-canon/print approval.
+        active: true
     P6W2-bublina:
       image: 04_objects/bublina/foglar/P6W2-bublina.png
       sha256: 1b801f7c1db39be7777dbba318a3dee2d27f8f64179a00f4f35d69f2d279e72e
@@ -2438,8 +3550,8 @@ styles:
       status: inactive-author-approved-lettering-history
       content: two-connected-speech-balloons-without-text
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W2
+      - page: 02_pages/page9.xml
+        window: P9W2
         object: P8W2-bubble-shape
         role: disabled-history-layer
       provenance:
@@ -2546,6 +3658,7 @@ styles:
         window: P6W5
         object: P6W5-bubble-02-shape
         role: disabled-history-layer
+        active: false
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2586,7 +3699,15 @@ styles:
       - page: 02_pages/page6.xml
         window: P6W6
         object: P6W6-bubble-01-shape
-        role: active-render-layer
+        role: author-replaced-inactive-history
+        active: false
+        visibility_record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-restored-towel-Petra-bubble
+        active: true
+        role: active-restored-original-towel-bubble
+        record: 00_draft/archive/P6W5-restore-towel-handoff-2026-12-06/assembly01.json
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2616,44 +3737,14 @@ styles:
         active_in_pages: true
         production_print_approved: false
         effective_ppi: 600
-    P4W4-bublina-03:
-      image: 04_objects/bublina/foglar/P4W4-bublina-03.png
-      sha256: 30ce5275afcc4a1aeddc94668ed560f92172d9bfbaf87769a4ef98b9c8aed59b
-      native_size:
-      - 796
-      - 424
-      content: speech-balloon-shape-without-text
-      referenced_in: []
-      provenance:
-        type: native-geometric-rasterization
-        date: '2026-11-23'
-        recipe:
-          shape: ellipse perimeter plus pointed tail
-          body_page:
-          - 930
-          - 890
-          - 390
-          - 132
-          tail_page:
-          - 1178
-          - 1094
-          angular_tail_half_gap: 0.15
-          ellipse_steps: 180
-          margin: 4
-          raster_scale: 2
-          native_stroke_width: 5
-          rounding: Python round; native integer vertices
-          background: transparent
-          fill: white
-          stroke: black
-        creation_record: 00_draft/storyplot/P4W4-lettering-towel-02/change.json
-        imagegen_used: false
-      review:
-        status: author-requested-dialogue-revision
-        active_in_pages: false
-        production_print_approved: false
-        effective_ppi: 600
-      status: inactive-dialogue-history
+      placement_history:
+      - date: '2026-12-05'
+        page: 02_pages/page6.xml
+        window: P6W6
+        record: 00_draft/archive/P6W6-original-P7W1-seated-reuse-2026-12-05/LOCAL-assembly.json
+        scope: Author-requested working reuse of historical seated P7W1/current P8W1. Original native pixels/scales
+          and source-page use retained; no new pixel/global-canon/print approval.
+        active: false
     P4W1-bublina-02:
       image: 04_objects/bublina/foglar/P4W1-bublina-02.png
       sha256: 494f2ff50a7fba4ad4aacf81ed5e498f664c67ff2154d3e9881c342a676aced7
@@ -2829,12 +3920,18 @@ styles:
       - 316
       content: shape-only-speech-balloon
       generated: false
-      status: active-author-requested-lettering
+      status: retained-deferred-live-P6W4-OFF
       referenced_in:
       - page: 02_pages/page6.xml
         window: P6W4
         object: P6W4-nurse-wash-whole-shape
+        role: disabled-render-layer
+        active: false
+      - page: 02_pages/deferred/swimming-invitation/page6.xml
+        window: P6W4
+        object: P6W4-nurse-wash-whole-shape
         role: active-render-layer
+        active: true
       provenance:
         type: native600PPI-geometric-ellipse-and-cubic-tail
         recipe: 00_draft/storyplot/P4W4-wash-whole-body-2026-11-27-01/geometry.json
@@ -2851,6 +3948,10 @@ styles:
       - text: Musíme tě celého umýt.
         text_revision: 00_draft/storyplot/P4W4-wash-whole-body-2026-11-27-01/change.json
         note: Prior actual wording retained; shape creation/provenance unchanged.
+      current_use:
+        active_in_live_P6W4: false
+        author_omits_nurse_dialogue: '2026-12-06'
+        original_provenance_and_deferred_use_retained: true
     P4W4-bublina-06:
       image: 04_objects/bublina/foglar/P4W4-bublina-06.png
       sha256: ab59f54e6bed119c15bec57e6b78728e95d2c8fecbb87162546987b6364849d4
@@ -2859,10 +3960,15 @@ styles:
       - 314
       content: speech-balloon-shape-without-text
       referenced_in:
+      - page: 02_pages/deferred/swimming-invitation/page6.xml
+        window: P6W4
+        object: P6W4-bubble-01-shape
+        role: active-render-layer
       - page: 02_pages/page6.xml
         window: P6W4
         object: P6W4-bubble-01-shape
         role: active-render-layer
+        active: true
       provenance:
         type: native-geometric-rasterization
         date: '2026-11-23'
@@ -2887,6 +3993,13 @@ styles:
         status: author-requested-placement
         active_in_pages: true
         effective_ppi: 600
+        production_print_approved: false
+      current_use:
+        restored_existing_dialogue: '2026-12-06'
+        speaker: petra
+        text: Až to tedy dokončíme, platí?
+        font_and_geometry_unchanged: true
+        shared_across_composition_and_layers: true
         production_print_approved: false
     P2W3-bublina:
       image: 04_objects/bublina/foglar/P2W3-bublina.png
@@ -3081,8 +4194,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W3
+      - page: 02_pages/page9.xml
+        window: P9W3
         object: P8W3-bubble-spike-shape
         role: active-render-layer
       provenance:
@@ -3103,8 +4216,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W3
+      - page: 02_pages/page9.xml
+        window: P9W3
         object: P8W3-bubble-daniel-shape
         role: active-render-layer
       provenance:
@@ -3125,8 +4238,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W3
+      - page: 02_pages/page9.xml
+        window: P9W3
         object: P8W3-bubble-petra-shape
         role: active-render-layer
       provenance:
@@ -3147,8 +4260,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: inactive-camera-history
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W1
+      - page: 02_pages/page10.xml
+        window: P10W1
         object: P9W1-bubble-spike-shape
         role: disabled-render-layer
       provenance:
@@ -3169,8 +4282,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-working-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W1
+      - page: 02_pages/page10.xml
+        window: P10W1
         object: P9W1-bubble-spike-shape-02
         role: active-render-layer
       provenance:
@@ -3191,8 +4304,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W2
+      - page: 02_pages/page10.xml
+        window: P10W2
         object: P9W2-bubble-petra-shape
         role: active-render-layer
       provenance:
@@ -3213,8 +4326,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W2
+      - page: 02_pages/page10.xml
+        window: P10W2
         object: P9W2-bubble-adela-shape
         role: active-render-layer
       provenance:
@@ -3235,8 +4348,8 @@ styles:
       content: speech-balloon-shape-without-text
       status: active-working-lettering
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W4
+      - page: 02_pages/deferred/second-check/page17.xml
+        window: P18W4
         object: P17W4-bubble-nurse-profile10-03
         role: historical-render-source-before-half-width
       provenance:
@@ -3264,8 +4377,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W3 — spike, samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W3
+      - page: 02_pages/page10.xml
+        window: P10W3
         object: P9W3-bubble-spike-shape
         role: active-render-layer
       provenance:
@@ -3291,8 +4404,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W3 — daniel, samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W3
+      - page: 02_pages/page10.xml
+        window: P10W3
         object: P9W3-bubble-daniel-shape
         role: disabled-history-render-layer
       provenance:
@@ -3319,8 +4432,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 — petra, samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-bubble-petra-shape
         role: inactive-render-layer
       provenance:
@@ -3344,8 +4457,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 — spike, samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-bubble-spike-shape
         role: inactive-render-layer
       provenance:
@@ -3369,8 +4482,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 společná chůze — petra, bez textu; TTF samostatně.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-walking-bubble-03-shape
         role: inactive-retained-original-lettering-layout
       provenance:
@@ -3397,8 +4510,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 společná chůze — spike, bez textu; TTF samostatně.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-walking-bubble-04-shape
         role: inactive-render-layer
       provenance:
@@ -3422,8 +4535,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 společná chůze — petra, bez textu; TTF samostatně.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-walking-bubble-05-shape
         role: inactive-render-layer
       provenance:
@@ -3447,8 +4560,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 schválený hravý dialog — spike, tvar bez textu; TTF samostatně.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-walking-bubble-06-shape
         role: inactive-retained-original-lettering-layout
       provenance:
@@ -3475,8 +4588,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W4 schválený hravý dialog — petra, tvar bez textu; TTF samostatně.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-walking-bubble-07-shape
         role: inactive-retained-original-lettering-layout
       provenance:
@@ -3492,32 +4605,6 @@ styles:
           date: '2026-11-27'
           activation_record: 00_draft/storyplot/P7-waiting-fire-approved-2026-11-27-03/activation.json
       status: inactive-retained-lettering-history-replaced-by-approved-waiting-layout
-    P8W2-bublina-10:
-      image: 04_objects/bublina/foglar/P8W2-bublina-10.png
-      name: P8W2 — geometrická bublina pro vyšší zdravotnici
-      sha256: 095fe0a9f0e4ef7d73e7e978104592c25ca67f6231373ffe5269428d825084e8
-      width: 620
-      height: 356
-      status: inactive-retained-lettering-history
-      description: Stejný samostatný nativní600PPI tvar bez textu, ocásek k ústům vyšší zdravotnice. Aktuální editable
-        TTF replika „Tak pojď, podíváme se na to.“, původní font a velikost zachované, pouze znovu vycentrovaný
-        text.
-      provenance:
-        type: native-geometric-raster
-        record: 00_draft/storyplot/P8-nurse14-appearance-2026-11-25-50/lettering-fit.json
-        no_imagegen_or_resampling: true
-      review:
-        active_in_pages: false
-        author_requested_context: Page8 nurse14 and subsequent taller-body correction
-        production_print_approved: false
-        effective_ppi: 600
-        status: working-fit
-        current_text: Tak pojď, podíváme se na to.
-        text_revision: 00_draft/storyplot/P8W2-look-at-it-line-2026-11-25-03/change.json
-        dialogue_approval_instruction: tak pojd, podivame se na to.
-        dialogue_approval_date: '2026-11-25'
-        superseded_by: 04_objects/bublina/foglar/P8W2-bublina-11.png
-        retained_source_PNG_unchanged: true
     P8W4-bublina-09:
       image: 04_objects/bublina/foglar/P8W4-bublina-09.png
       name: P8W4 — geometrická bublina pro vyšší zdravotnici
@@ -3565,8 +4652,8 @@ styles:
       content: geometric-speech-balloon-shape-without-text
       status: approved
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-nurse14-lettering-main-review
         role: active-render-layer
       provenance:
@@ -3609,8 +4696,8 @@ styles:
       content: geometric-speech-balloon-shape-without-text
       status: approved
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W1
+      - page: 02_pages/page9.xml
+        window: P9W1
         object: P8W1-nurse14-lettering-infection-review
         role: active-render-layer
       provenance:
@@ -3653,8 +4740,8 @@ styles:
       content: geometric-speech-balloon-shape-without-text
       status: approved
       referenced_in:
-      - page: 02_pages/page8.xml
-        window: P8W2
+      - page: 02_pages/page9.xml
+        window: P9W2
         object: P8W2-nurse14-lettering-review
         role: active-render-layer
       provenance:
@@ -3730,8 +4817,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W3 — kamarádská výměna, daniel, pořadí2. Samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W3
+      - page: 02_pages/page10.xml
+        window: P10W3
         object: P9W3-bubble-daniel-shape-03
         role: active-render-layer
       provenance:
@@ -3758,8 +4845,8 @@ styles:
       content: shape-only-speech-balloon
       description: P7W3 — kamarádská výměna, spike, pořadí3. Samostatný geometrický tvar bez textu.
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W3
+      - page: 02_pages/page10.xml
+        window: P10W3
         object: P9W3-bubble-spike-followup-shape
         role: active-render-layer
       provenance:
@@ -3785,10 +4872,25 @@ styles:
       content: native600PPI-geometric-speech-balloon-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-daniel-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W6-Daniel-short-apology-shape
+        role: active-shared-native-balloon-editable-TTF
+        active: false
+        words: Omlouvám se, Petro.
+        record: 00_draft/archive/P7-apology-P8-restore-2026-12-06/lettering-and-restore.json
+        current_use_replaced_by: 04_objects/bublina/foglar/P7W6-Daniel-apology-mouth-tail600-LOCAL02.png
+        replacement_record: 00_draft/archive/P7W6-apology-tail-mouth-2026-12-06/balloon-creation.json
       provenance:
         type: native-geometric600PPI
         recipe: 00_draft/storyplot/P5W4-approved04-layers-and-bubbles-2026-11-26-05/placement.json
@@ -3800,6 +4902,12 @@ styles:
         effective_ppi: 600
         production_print_approved: false
         speaker: daniel
+      current_use_history:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        event: tail moved from glasses to mouth in separate procedural derivative
+        record: 00_draft/archive/P7W6-apology-tail-mouth-2026-12-06/balloon-creation.json
+        original_creation_unchanged: true
     P5W4-approved04-spike-bubble-05:
       image: 04_objects/bublina/foglar/P5W4-approved04-spike-bubble-05.png
       sha256: 6b893b443ee9e9226ce391718a3ae8615fb9f75d9fafcf83ebe729e8a337152d
@@ -3810,10 +4918,16 @@ styles:
       content: native600PPI-geometric-speech-balloon-without-text
       status: active-author-requested-lettering
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-bubble-01-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: native-geometric600PPI
         recipe: 00_draft/storyplot/P5W4-approved04-layers-and-bubbles-2026-11-26-05/placement.json
@@ -3838,7 +4952,7 @@ styles:
       current_text: Tak co, sázka platí, plavky dolů?
       font_page_px: 28
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W5
         object: P10W5-dialogue-spike-08-shape
         role: historical-render-source
@@ -3869,7 +4983,7 @@ styles:
       current_text: Já jsem už připravená.
       font_page_px: 28
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W5
         object: P10W5-dialogue-adela-08-shape
         role: active-render-layer
@@ -3899,7 +5013,7 @@ styles:
       current_text: Tak co, sázka platí, plavky dolů?
       font_page_px: 28
       referenced_in:
-      - page: 02_pages/page10.xml
+      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
         window: P10W5
         object: P10W5-dialogue-spike-08-shape
         role: active-render-layer
@@ -3932,8 +5046,8 @@ styles:
       - 1426
       status: author-approved-active-waiting-scene-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-waiting-lettering-petra-first-04
         role: active-approved-waiting-lettering
       provenance:
@@ -3958,8 +5072,8 @@ styles:
       - 1426
       status: author-approved-active-waiting-scene-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-waiting-lettering-spike-04
         role: active-approved-waiting-lettering
       provenance:
@@ -3984,8 +5098,8 @@ styles:
       - 1426
       status: author-approved-active-waiting-scene-lettering
       referenced_in:
-      - page: 02_pages/page9.xml
-        window: P9W4
+      - page: 02_pages/page10.xml
+        window: P10W4
         object: P9W4-waiting-lettering-petra-last-04
         role: active-approved-waiting-lettering
       provenance:
@@ -4076,130 +5190,6 @@ styles:
       - page: 02_pages/page1.xml
         window: P1W2
         role: disabled shape; editable TTF separate
-    P1W2-train-whole04-Petra-balloon-native:
-      image: 04_objects/bublina/foglar/P1W2-train-whole04-Petra-balloon-native.png
-      name: Vlak — celá04 — petra
-      sha256: 4997517d0015ac8ea42d9a014478de3713f4cec3f1a754dee6d10259910f3e43
-      native_size:
-      - 672
-      - 396
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W2
-        role: disabled shape, editable TTF separate
-    P1W2-train-whole04-Spike-balloon-native:
-      image: 04_objects/bublina/foglar/P1W2-train-whole04-Spike-balloon-native.png
-      name: Vlak — celá04 — spike
-      sha256: 37656ffc0c92a3c692260880408f8b59c7d2097c2c57c2dad9aead59d9164f10
-      native_size:
-      - 472
-      - 412
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W2
-        role: disabled shape, editable TTF separate
-    P1W2-train-whole06-Petra-balloon-native:
-      image: 04_objects/bublina/foglar/P1W2-train-whole06-Petra-balloon-native.png
-      name: Vlak — protější lavice06 — petra
-      sha256: ea86d7c6ff49dc9482d5ac4cae77cdc09a6c5c61f9df1eabf72ee731328343fe
-      native_size:
-      - 632
-      - 392
-      mode: RGBA
-      candidate: false
-      status: author-approved-active-P1W2-only
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W2
-        role: disabled shape, editable TTF separate
-      review:
-        author_approved: true
-        active_in_pages: true
-        print_approved: false
-        approval:
-          quote: OK, použij a poďme na ďalší obrázok.
-          evidence: 00_draft/storyplot/Train-W2-06-activation-W3-books-2026-12-01-05/approval06.json
-          scope: exact last shown whole06/placement/own lettering in P1W2 only
-    P1W2-train-whole06-Spike-balloon-native:
-      image: 04_objects/bublina/foglar/P1W2-train-whole06-Spike-balloon-native.png
-      name: Vlak — protější lavice06 — spike
-      sha256: ce8a15133cdd60b16ed0e9bb46d4cacbc0ca7957159e89d4181e0efe2d8f162b
-      native_size:
-      - 452
-      - 350
-      mode: RGBA
-      candidate: false
-      status: author-approved-active-P1W2-only
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W2
-        role: disabled shape, editable TTF separate
-      review:
-        author_approved: true
-        active_in_pages: true
-        print_approved: false
-        approval:
-          quote: OK, použij a poďme na ďalší obrázok.
-          evidence: 00_draft/storyplot/Train-W2-06-activation-W3-books-2026-12-01-05/approval06.json
-          scope: exact last shown whole06/placement/own lettering in P1W2 only
-    P1W3-train-books01-Daniel-balloon-native:
-      image: 04_objects/bublina/foglar/P1W3-train-books01-Daniel-balloon-native.png
-      name: Vlak P1W3 — daniel
-      sha256: dac10f756b18eec44760c9b6fb6774a599f79f71272e8db1ec84e416af5e3799
-      native_size:
-      - 552
-      - 498
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W3
-        role: disabled shape, editable TTF separate
-    P1W3-train-books01-Adela-balloon-native:
-      image: 04_objects/bublina/foglar/P1W3-train-books01-Adela-balloon-native.png
-      name: Vlak P1W3 — adela
-      sha256: 3eabb03e7efae3a2e6585ef6d5ac7d96300ee4561f4dd5e98fc6f20b0879ffbf
-      native_size:
-      - 392
-      - 436
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W3
-        role: disabled shape, editable TTF separate
     P1W2-closed-backpacks07-Petra-balloon-native:
       image: 04_objects/bublina/foglar/P1W2-closed-backpacks07-Petra-balloon-native.png
       name: Batohy — P1W2 petra
@@ -4308,78 +5298,6 @@ styles:
             bych tam dal dotyk rukou.
           evidence: 00_draft/storyplot/Train-backpacks-activation-W4-book-touch-2026-12-01-07/approval07-02.json
           scope: exact reviewed scene/placement/own lettering only
-    P1W4-train-book-touch04-Adela-balloon-native:
-      image: 04_objects/bublina/foglar/P1W4-train-book-touch04-Adela-balloon-native.png
-      name: Vlak P1W4 — adela
-      sha256: 5211eddc50cd9b557afef5f1d00481f44abba6f67e1eda74d3d08d24dfc86688
-      native_size:
-      - 794
-      - 336
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W4
-        role: disabled shape, editable TTF separate
-    P1W4-train-book-touch04-Daniel-balloon-native:
-      image: 04_objects/bublina/foglar/P1W4-train-book-touch04-Daniel-balloon-native.png
-      name: Vlak P1W4 — daniel
-      sha256: 0309564dac65382df644e0d5aa44c73c90a91f4e6e7a40506f95f5ed103ad274
-      native_size:
-      - 434
-      - 154
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W4
-        role: disabled shape, editable TTF separate
-    P1W4-train-book-touch06-Adela-balloon-native:
-      image: 04_objects/bublina/foglar/P1W4-train-book-touch06-Adela-balloon-native.png
-      name: Vlak P1W4 — adela
-      sha256: 29a1b95080359d4f0dab8ddfd24f9dd2d420d91046bcfef5b68785915bf8587b
-      native_size:
-      - 796
-      - 630
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W4
-        role: disabled shape, editable TTF separate
-    P1W4-train-book-touch06-Daniel-balloon-native:
-      image: 04_objects/bublina/foglar/P1W4-train-book-touch06-Daniel-balloon-native.png
-      name: Vlak P1W4 — daniel
-      sha256: fa4e99cdf6c5bbdcedc4058598d2225da588085d02fdcb3a40e12b99d7b49d7a
-      native_size:
-      - 374
-      - 352
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W4
-        role: disabled shape, editable TTF separate
     P1W4-train-book-touch08-Adela-balloon-native:
       image: 04_objects/bublina/foglar/P1W4-train-book-touch08-Adela-balloon-native.png
       name: Vlak P1W4 — adela
@@ -4454,42 +5372,6 @@ styles:
           quote: OK, použij tuto tvář a zapni všechno včetně prvního obrázku s vlkem.
           evidence: 00_draft/storyplot/Train-first-page-order-all-active-2026-12-02-12/author-scope12.json
           scope: EXACT wholeapproved08/letters visibleframe reused +826X inP1W5; oldactualP1W4approval unchanged
-    P1W5-train-introductions01-Daniel-balloon-native:
-      image: 04_objects/bublina/foglar/P1W5-train-introductions01-Daniel-balloon-native.png
-      name: Vlak P1W5 — daniel
-      sha256: 0035d42e31fb397914504e8899ea96808902157570540a6bae083add575871da
-      native_size:
-      - 628
-      - 562
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W5
-        role: disabledshape, editableTTFseparate
-    P1W5-train-introductions01-Petra-balloon-native:
-      image: 04_objects/bublina/foglar/P1W5-train-introductions01-Petra-balloon-native.png
-      name: Vlak P1W5 — petra
-      sha256: 1be63a4d0ec824dfa3f0cf2d5fc423aa6969de6cf856e8b5d41a2e01b5c5ab91
-      native_size:
-      - 408
-      - 324
-      mode: RGBA
-      candidate: true
-      status: unapproved-inactive-native-geometric-lettering
-      provenance:
-        type: procedural-native-600PPI
-        AI_calls: 0
-        raster_resampling: false
-      referenced_in:
-      - page: 02_pages/page1.xml
-        window: P1W5
-        role: disabledshape, editableTTFseparate
     P1W4-before-loan10-Daniel-balloon-native:
       image: 04_objects/bublina/foglar/P1W4-before-loan10-Daniel-balloon-native.png
       name: P1W4 před půjčením — daniel
@@ -4606,26 +5488,6 @@ styles:
         window: P1W4
         role: ACTIVEnativegeometry/editableTTFseparate
       candidate: false
-    P7W2-Petra-visible-palm-tail78:
-      image: 04_objects/bublina/foglar/P7W2-Petra-visible-palm-tail78.png
-      sha256: d677319689f2265b73b8e6742ae46c311fd96cb15d42718828ad3e5551c0b8ca
-      native_size:
-      - 1080
-      - 670
-      content: speech-balloon-shape-without-text
-      status: internal-lettering-QA-unplaced
-      referenced_in: []
-      provenance:
-        type: native-analytic-ellipse-Bezier-rasterization
-        date: '2026-12-03'
-        recipe: 00_draft/storyplot/P7W2-Petra01-approved-visible-palm-2026-12-03-78/balloon-vector-recipefirst78.json
-        imagegen_used: false
-      review:
-        active_in_pages: false
-        author_rejected: false
-        effective_ppi: null
-        production_print_approved: false
-        record: 00_draft/storyplot/P7W2-Petra01-approved-visible-palm-2026-12-03-78/internal-shape-QA78.json
     P7W2-Petra-visible-palm-tail78-02:
       image: 04_objects/bublina/foglar/P7W2-Petra-visible-palm-tail78-02.png
       sha256: 59ed9ca2e5d807f131b149907f925c88af4dc65b1606799325ef7fe9e42231a7
@@ -4636,9 +5498,13 @@ styles:
       status: active-author-requested-lettering
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-bubble-petra-shape
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: native-analytic-ellipse-Bezier-rasterization
         date: '2026-12-03'
@@ -4660,10 +5526,10 @@ styles:
       status: local-geometric-caption-active
       content: original LOCAL geometric white caption box with separate editable TTF, NOT MODEL artwork
       referenced_in:
-      - page: 02_pages/page12.xml
-        window: P12W1
+      - page: 02_pages/page13.xml
+        window: P13W1
         object: P12W1-time93-box
-        role: active-render-layer
+        role: retained-disabled-history-before-P12-Adela-Daniel-revision
       provenance:
         operation: original LOCAL mathematical rectangle at2xpage, no imagegen call or art retouch
         recipe: 00_draft/storyplot/Swim-work-reorder-return-2026-12-03-93/stage.py
@@ -4679,8 +5545,8 @@ styles:
       status: local-geometric-caption-active
       content: original LOCAL geometric white caption box with separate editable TTF, NOT MODEL artwork
       referenced_in:
-      - page: 02_pages/page17.xml
-        window: P17W1
+      - page: 02_pages/page19.xml
+        window: P19W1
         object: P17W1-time93-box
         role: active-render-layer
       provenance:
@@ -4697,16 +5563,254 @@ styles:
       - 420
       status: author-requested-active-geometric-tail-adjustment
       referenced_in:
-      - page: 02_pages/page12.xml
-        window: P12W4
+      - page: 02_pages/page13.xml
+        window: P13W4
         object: P12W4-cowboy111-bubble
-        role: active-render-layer
+        role: retained-disabled-history-before-P12-Adela-Daniel-revision
       provenance:
         tool: LOCAL new procedural geometric shape from existing ellipse parameters and revised tailcurve
         actual_model_calls: 0
         actual_art_inputs: []
         actual_creation: 00_draft/storyplot/P12-cowboy-hat-object-edit-2026-12-04-111/lettering-tail111.json
         original_native_artwork_edited: false
+    P12W4-adult-Adela-tail-geometric02:
+      image: 04_objects/bublina/foglar/P12W4-adult-Adela-tail-geometric02.png
+      sha256: 6bb3bbf26cfa995a03e6892cd26585da629cfb105dd2eb3f46370223857e1a2b
+      native_size:
+      - 1520
+      - 340
+      mode: RGBA
+      status: working-geometric-tail-new-Adela-position
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W4
+        object: P12W4-adult-Adela-tail02
+        role: active-lettering-outline
+      provenance:
+        type: LOCAL-original-geometry
+        recipe: 00_draft/archive/P12-adult-proportions-canon11-15-2026-12-04/bubble-geometry.json
+        MODEL_calls: 0
+    P7W5-after-calf-insertion-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W5-after-calf-insertion-LOCAL01.png
+      sha256: a43590f389da18f8baffa85720d8fb3c5b396fcb94b746a8f968eed8b8525c2d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-author-requested-whole-window-translation
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W5
+        role: active-LOCAL-context-selected-Layers-native-card-OFF
+        active: true
+      provenance:
+        type: LOCAL-native-XML-translated-window-assembly
+        recipe: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W5-assembly01.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 2
+        frame_paper_excluded: true
+      placement:
+        active: true
+        page: 02_pages/page7.xml
+        window: P7W5
+      review:
+        source_drawings_and_words_unchanged: true
+        translated_art_RGBA_exact: true
+        author_requested_relocation: true
+        production_print_approved: false
+    P7W6-after-calf-insertion-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-after-calf-insertion-LOCAL01.png
+      sha256: d4b2dfb1f9ff9746758525fb009a3c5975237fefaf03b4788c8182a5511c7cdf
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-author-requested-whole-window-translation
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: active-LOCAL-context-selected-Layers-native-card-OFF
+        active: true
+      provenance:
+        type: LOCAL-native-XML-translated-window-assembly
+        recipe: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/P7W6-assembly01.json
+        actual_model_calls: 0
+        raster_views: 5
+        TTF_operations: 1
+        frame_paper_excluded: true
+      placement:
+        active: true
+        page: 02_pages/page7.xml
+        window: P7W6
+      review:
+        source_drawings_and_words_unchanged: true
+        translated_art_RGBA_exact: true
+        author_requested_relocation: true
+        production_print_approved: false
+    P6W5-wider-rear-nurse-tail04:
+      image: 04_objects/bublina/foglar/P6W5-wider-rear-nurse-tail04.png
+      sha256: 896a739d843e2c993d389d21de8b1a7eb7df20b4ea67cbbcd077a678e33366d5
+      native_size:
+      - 840
+      - 850
+      mode: RGBA
+      canonical: false
+      status: unplaced-procedural-rear-nurse-tail04
+      referenced_in: []
+      provenance:
+        type: LOCAL-procedural-balloon-tail
+        parent: 04_objects/bublina/foglar/P6W5-profile-nurse-flank-bubble01.png
+        parent_sha256: 7dde4353739b18754801d07c0dbc8ae4e3202bb360a5eb34e327acfb01f5be80
+        record: 00_draft/archive/P6W5-nurse-back-facing-wider-2026-12-06/bubble-tail04.json
+        actual_model_calls: 0
+        native_ppi_at_proposed_scale: 600
+        upper235_rows_exact: true
+      current_review:
+        author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P6W5-larger-rear-nurse-tail05:
+      image: 04_objects/bublina/foglar/P6W5-larger-rear-nurse-tail05.png
+      sha256: ee3550c4a8f2b57cb20ca19ac027a7f980d279d09055a2865ac7cc67a40d15d4
+      native_size:
+      - 840
+      - 850
+      mode: RGBA
+      canonical: false
+      status: unplaced-procedural-larger-rear-nurse-tail05
+      referenced_in: []
+      provenance:
+        type: LOCAL-procedural-balloon-tail
+        parent: 04_objects/bublina/foglar/P6W5-wider-rear-nurse-tail04.png
+        parent_sha256: 896a739d843e2c993d389d21de8b1a7eb7df20b4ea67cbbcd077a678e33366d5
+        record: 00_draft/archive/P6W5-nurse-scale-correction-2026-12-06/bubble-tail05.json
+        actual_model_calls: 0
+        native_ppi_at_proposed_scale: 600
+        upper235_rows_exact: true
+      current_review:
+        author_reviewed: false
+        activation: false
+        production_print_approved: false
+    P6W5-pair-close-detail-nurse-tail06:
+      image: 04_objects/bublina/foglar/P6W5-pair-close-detail-nurse-tail06.png
+      sha256: c918d9342a8411744d48d49646598c492c708027ae6139a9e03b41297c19f818
+      native_size:
+      - 840
+      - 850
+      mode: RGBA
+      canonical: false
+      status: unplaced-procedural-pair-close-detail-tail06
+      referenced_in: []
+      provenance:
+        type: LOCAL-procedural-balloon-tail
+        parent: 04_objects/bublina/foglar/P6W5-larger-rear-nurse-tail05.png
+        parent_sha256: ee3550c4a8f2b57cb20ca19ac027a7f980d279d09055a2865ac7cc67a40d15d4
+        record: 00_draft/archive/P6W5-pair-close-detail-2026-12-06/bubble-tail06.json
+        actual_model_calls: 0
+        native_ppi_at_proposed_scale: 600
+        upper235_rows_exact: true
+      current_review:
+        author_reviewed: false
+        activation: false
+        production_print_approved: false
+    P6W5-raised-pair-narrow-balloon07:
+      image: 04_objects/bublina/foglar/P6W5-raised-pair-narrow-balloon07.png
+      sha256: a11be764f9f297fe5f581a0097d1c498453123fe9265befabce7515c256c48ef
+      native_size:
+      - 840
+      - 850
+      mode: RGBA
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-nurse-left-flank-bubble34
+        active: false
+      provenance:
+        type: LOCAL-procedural-rounded-balloon-shape-and-tail
+        geometry_reference: 04_objects/bublina/foglar/P6W5-pair-close-detail-nurse-tail06.png
+        geometry_reference_sha256: c918d9342a8411744d48d49646598c492c708027ae6139a9e03b41297c19f818
+        source_pixel_copy: false
+        record: 00_draft/archive/P6W5-pair-raised-more-Daniel-2026-12-06/balloon-creation07.json
+        actual_model_calls: 0
+        native_ppi_at_proposed_scale: 600
+        same_original_words_font_size_scale: true
+      current_review:
+        author_reviewed: false
+        activation: false
+        production_print_approved: false
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+        assembly_record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_approved_exact_last_shown07: true
+        native_layers_primary: true
+        nurse_separate_from_Daniel: true
+        global_canon_promoted: false
+        production_print_approved: false
+      lettering:
+        text: Lehce to umyjeme a pak si lehnete na lůžko.
+        font: LiberationSans-Regular.ttf
+        font_size_native: 50
+        scale: 0.5
+        line_spacing: 6
+        lines: 4
+        text_xy:
+        - 110.5
+        - 1710.75
+        editable: true
+        record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+      lettering_history:
+      - text: Soudružko, podejte panu inženýrovi ručník, aby se mohl zakrýt na lehátku.
+        font: LiberationSans-Regular.ttf
+        font_size_native: 50
+        scale: 0.5
+        line_spacing: 6
+        lines: 6
+        text_xy:
+        - 117.75
+        - 1684.75
+        editable: true
+      current_use_retired_by: 04_objects/bublina/foglar/P6W5-gentle-wash-compact-balloon08.png
+    P7W6-Daniel-apology-mouth-tail600-LOCAL02:
+      image: 04_objects/bublina/foglar/P7W6-Daniel-apology-mouth-tail600-LOCAL02.png
+      sha256: 4dbcf648d6d80d497f2600f77de652c5ce96f83dd140bc36f82350f3e5d77dee
+      native_size:
+      - 856
+      - 480
+      mode: RGBA
+      canonical: false
+      status: active-author-requested-mouth-directed-tail
+      content: procedural-600PPI-balloon-no-text
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W6-Daniel-short-apology-shape
+        role: active-shared-native-balloon
+        active: true
+        words: Omlouvám se, Petro.
+        record: 00_draft/archive/P7W6-apology-tail-mouth-2026-12-06/balloon-creation.json
+      provenance:
+        type: LOCAL-procedural-balloon-tail
+        parent: 04_objects/bublina/foglar/P5W4-approved04-daniel-bubble-05.png
+        parent_sha256: ed5ccb86629f5d0dc54eae8b0e8db189875ba2aa1f020960014d65dc9e52cf55
+        record: 00_draft/archive/P7W6-apology-tail-mouth-2026-12-06/balloon-creation.json
+        actual_MODEL_calls: 0
+        native_oval_attachment_rows_through175_exact: true
+        canvas_extended_without_resampling: true
+      current_review:
+        author_requested: true
+        whole_placement_and_editable_TTF_exact: true
+        tip_page:
+        - 1305
+        - 1898
+        production_print_approved: false
 archived_styles:
   foglar:
     P12W2-Petra-invitation-geometric108:

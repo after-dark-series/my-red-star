@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "shared_actual_call_id": "Barn-tub-background-only01-20261206",
+  "status": "succeeded-background-proposal",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 1,
+  "inputs": [
+    {
+      "path": "03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+      "absolute_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+      "sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2154856,
+      "role": "EXACT EDIT TARGET: existing whole scene; foreground people+tub+water protected, environment only requested. User explicitly requires original people and tub unchanged, no character redraw/current-avatar substitution."
+    }
+  ],
+  "prompt": "prompts/Barn-tub-original-foreground-interior-background-only-01.md",
+  "prompt_sha256": "c175bf76d486d2df112a178879aa86f7e50d3dfe94ac593dfcf48a25840e5492",
+  "expected_output": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-background-edit-native01.png",
+  "scope": "User explicitly requests BACKGROUND ONLY on exact retained outdoor original, no character redrawing. Full unaltered source supplied to tool, no hidden context.",
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "type": "MODEL-background-only-existing-scene-edit",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-392afba7-f40c-4fba-a900-fa6a24bf9451.png",
+  "native_output": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-background-edit-native01.png",
+  "native_sha256": "62d0661ff126e325c6d66aa6091ad9eb74d807bd19d0108aba7f16cd9947a6ca",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "native_retouch_resize_alpha_repair": false,
+  "token_usage_unavailable": true,
+  "actual_model_calls": 1
+}

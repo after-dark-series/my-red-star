@@ -1,0 +1,128 @@
+{
+  "author_request": "Na strane15 bych vytvoril jeste window2, kde si nandava sukni - z hlediska vizuale to ma stejny efekt jako sundavani",
+  "source": "03_composition/foglar/010_011/P17W2-Adela11-barefoot-skirt-ON-approved-native-view01.png",
+  "original_native": "04_objects/adela/foglar/Adela11-adult-barefoot-putting-dark-skirt-ON-native-01.png",
+  "sha256": "ce9fd2ba92c19ca6850e8e0ee89585185e496ba22646e1ce3a2b15ffdadbac09",
+  "source_actual_action": "Author-confirmed original image generation is UPWARD skirt dressing; original prompt and MODEL provenance unchanged, not relabeled as an undressing generation.",
+  "page_function": "Silent clothing-change visual beat; author explicitly accepts equivalent visual effect before work.",
+  "existing_P17_use_retained": true,
+  "old_window_mapping": {
+    "P15W2": "P15W3",
+    "P15W3": "P15W4"
+  },
+  "new_window": "P15W2",
+  "new_top_row": {
+    "P15W1": [
+      82,
+      102,
+      1035,
+      690
+    ],
+    "P15W2": [
+      1206,
+      102,
+      460,
+      690
+    ]
+  },
+  "top_old_nodes": {
+    "P15W1-approved-shoes-off-native-view": "<layer key=\"P15W1-approved-shoes-off-native-view\" id=\"P15W1-approved-shoes-off-native-view\" window=\"P15W1\" image=\"03_composition/foglar/010_011/P15W1-Adela11-shoes-off-approved-native-view01.png\" x=\"340\" y=\"91\" scale=\"0.6953125\" anchor=\"top_left\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"340\" y0=\"91\" x1=\"1408\" y1=\"803\" />\n    </layer>\n    ",
+    "P15W1-shoes-off-full-view-frame": "<layer key=\"P15W1-shoes-off-full-view-frame\" id=\"P15W1-shoes-off-full-view-frame\" window=\"P15W1\" image=\"04_objects/frames/storyboard/rectangle-04.png\" x=\"324\" y=\"75\" scale=\".5\" anchor=\"top_left\" label=\"Rám celého zouvání\" disabled=\"false\">\n      <nativeSize width=\"3232\" height=\"1490\" />\n      <nineSlice width=\"2200\" height=\"1488\" left=\"32\" top=\"32\" right=\"32\" bottom=\"32\" />\n    </layer>\n    ",
+    "P15W1-midday-caption": "<layer key=\"P15W1-midday-caption\" id=\"P15W1-midday-caption\" window=\"P15W1\" x=\"340\" y=\"40\" scale=\".5\" anchor=\"top_left\" group=\"lettering\" label=\"V poledním vedru…\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"40\" fill=\"#000000\" align=\"left\" lineSpacing=\"8\">V poledním vedru…</text>\n    </layer>\n    ",
+    "page15-shoes-view-paper-tone": "<layer key=\"page15-shoes-view-paper-tone\" id=\"page15-shoes-view-paper-tone\" image=\"04_objects/backgrounds/foglar/paper-warm.png\" x=\"0\" y=\"0\" scale=\".5\" anchor=\"top_left\" blendMode=\"multiply\" label=\"Tón papíru záběru zouvání\">\n      <clip x0=\"340\" y0=\"91\" x1=\"1408\" y1=\"803\" />\n    </layer>\n  "
+  },
+  "top_old_geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"340\" y=\"91\" />\n        <size width=\"1068\" height=\"712\" />\n        <clip x0=\"340\" y0=\"91\" x1=\"1408\" y1=\"803\" />\n      </geometry>\n      ",
+  "work_rows_RGBA_exact": true,
+  "source_full_canvas_both_images": true,
+  "source_uniform_scale": 0.44921875,
+  "carried_creation_snapshot": "Existing actual LOCAL native-view alias creation from P17, copied BYTEEXACT; no new native alias operation/modelcall/generation lineage.",
+  "new_MODEL_calls": 0,
+  "new_MODEL_input_uses": 0,
+  "new_LOCAL_raster_operations": 0,
+  "current_catalog_refs_remapped": [
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "locator": "styles/foglar/After-kiss-hop-work-P14W2-light-clothes-native-01/referenced_in/0",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "locator": "styles/foglar/After-kiss-hop-work-P14W3-light-clothes-native-01/referenced_in/0",
+      "before": "P15W3",
+      "after": "P15W4"
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "locator": "styles/foglar/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01/referenced_in/0",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/frames/frames.yaml",
+      "locator": "styles/storyboard/rectangle-04/referenced_in/31",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/frames/frames.yaml",
+      "locator": "styles/storyboard/rectangle-04/referenced_in/32",
+      "before": "P15W3",
+      "after": "P15W4"
+    },
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "locator": "styles/foglar/After-kiss-hop-work-P14W2-light-clothes-native-01/referenced_in/0",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "locator": "styles/foglar/After-kiss-hop-work-P14W3-light-clothes-native-01/referenced_in/0",
+      "before": "P15W3",
+      "after": "P15W4"
+    },
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "locator": "styles/foglar/After-kiss-P14W3-Daniel-carries-heavy-basket-native-01/referenced_in/0",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/actual-NONCHARACTER-pen-LEFT-native/referenced_in/9",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/actual-NONCHARACTER-pen-LEFT-native/referenced_in/10",
+      "before": "P15W3",
+      "after": "P15W4"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/SAME-Daniel-current-native-head/referenced_in/8",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/SAME-Daniel-current-native-head/referenced_in/9",
+      "before": "P15W3",
+      "after": "P15W4"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/SAME-Adela-current-native-head/referenced_in/8",
+      "before": "P15W2",
+      "after": "P15W3"
+    },
+    {
+      "catalog": "04_objects/workday-refs/workday-refs.yaml",
+      "locator": "styles/foglar/SAME-Adela-current-native-head/referenced_in/9",
+      "before": "P15W3",
+      "after": "P15W4"
+    }
+  ]
+}

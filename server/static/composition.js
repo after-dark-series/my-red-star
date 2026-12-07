@@ -81,8 +81,11 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
     status.textContent=text; status.classList.toggle('error',error);
     status.hidden=!error && !running() && !reconnecting && !state?.drawing?.reason && !stale;
   }
+  let nativeDraft = false;
+  document.addEventListener('composition-transform-state', event => { nativeDraft=event.detail.pending; controls(); });
+  document.addEventListener('window-render-saved', () => { if (!busy && !nativeDraft) initialize(); });
   function controls() {
-    const locked = visibility.saving || busy || leaving || reconnecting || !!running() || !state;
+    const locked = nativeDraft || visibility.saving || busy || leaving || reconnecting || !!running() || !state;
     decomposition.update(state?.drawing,locked);
     washType.lock(locked);
     panel.setAttribute('aria-busy',String(busy));
@@ -107,7 +110,7 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
       const latest=state?.jobs.filter(job=>job.component===toggle.dataset.componentVisible && job.status==='ready').at(-1);
       const proposal=latest && !latest.selected;
       toggle.checked=!proposal && enabled;
-      toggle.disabled=visibility.saving || busy || leaving || !!proposal || !visibility.ready || !(value?.keys || []).some(key=>visibility.has(key));
+      toggle.disabled=nativeDraft || visibility.saving || busy || leaving || !!proposal || !visibility.ready || !(value?.keys || []).some(key=>visibility.has(key));
       const label=workspace.querySelector(`[data-component-label="${toggle.dataset.componentVisible}"]`);
       label.textContent=value?.reason ? 'Starší podklad' : value?.available ? enabled ? 'Zapnuto' : 'Vypnuto' : 'Zatím není';
       toggle.closest('label').title=proposal ? 'Nový návrh nejdřív přidej do XML.' : value?.reason
@@ -171,6 +174,7 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
     referenceCount=refs.references.length; fit(); controls();
   }
   async function preview() {
+    if (nativeDraft) return;
     stage.setAttribute('aria-busy','true'); progress.hidden=false; retry.hidden=true; empty.hidden=true;
     progress.querySelector('[data-preview-message]').textContent='Načítám vrstvy náhledu…';
     try {
@@ -189,7 +193,7 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
   function schedule() { clearTimeout(timer); if (!leaving && (running() || reconnecting)) timer=setTimeout(poll,4000); }
   async function poll() {
     if (leaving) return;
-    if (busy) { schedule(); return; }
+    if (busy || nativeDraft) { schedule(); return; }
     busy=true; controls();
     try {
       await load(); await preview();

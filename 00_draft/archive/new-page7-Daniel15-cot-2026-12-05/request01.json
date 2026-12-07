@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "task": "Insert new blank live page7; preserve and shift old7 onward; one new W1 only",
+  "mode": "builtin-imagegen",
+  "intent": "new coherent scene from current canon; no prior person-scene inputs",
+  "prompt": "prompts/P7W1-Daniel15-briefs-cot-bent-knees-whole01.md",
+  "prompt_sha256": "c59fe3d30733705f931dd85174cc64068b2669e43b8df39ce81ac0317feeaf57",
+  "actual_call_status": "prepared-not-called",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "DIRECT current Daniel15 whole: face, square glasses, adult body build and own-right dry scuffs; NOT standing pose or torn briefs"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "role": "DIRECT native crop of SAME Daniel15, face/hair/glasses identity only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P5W4-new-canon-empty-room-04.png",
+      "sha256": "6d034174a290fb5ed5f50347848f37b9cee7c42a5a442ef7de45c5248350495d",
+      "role": "NONCHARACTER empty infirmary-tent architecture and furnishing family only"
+    },
+    {
+      "path": "04_objects/lehatko/foglar/P8W5-lehatko-01.png",
+      "sha256": "77ce7fa7e9e1da417b4b1051df798fb5bf04ecb8e42bd356c1625190b1857057",
+      "role": "NONCHARACTER cot/mattress/pillow construction only; new camera permitted"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "NONCHARACTER ink technique only"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "request": "To je moc, něco středního",
+  "scope": "P6W5 towel size",
+  "native_review": "Medium towel visibly narrower and shorter than large version, both upper grip contacts retained; no scene or person pose change requested. Model editing changes whole-image RGB/alpha subtly; no claim of pixel-identical Petra. Native output preserved unedited.",
+  "approximate_cloth_bounds_native": {
+    "old_small": [
+      282,
+      690,
+      555,
+      852
+    ],
+    "rejected_large": [
+      116,
+      560,
+      597,
+      1240
+    ],
+    "new_medium": [
+      164,
+      560,
+      575,
+      1100
+    ]
+  },
+  "placement_review": "Whole figure and frame reviewed in native source and actual current XML preview; towel now ends at knees, one visible towel, no exposed anatomy. Same whole x341/y1667/scale.46. No body part stretching or head paste.",
+  "figure_review": "Head/body/hips/knees/ankles and two whole arms visually coherent; standing figure and original relative human scale retained visually. Hidden cloth/body contacts and 3D load unassessed.",
+  "white_review": "New raw MODEL output contains small off-white/chromatic raster values, separately normalized once with shared 96/240. This is not a second application to the old normalized source file. Native new alpha and grid exact; neutral dark ink support retained. Shared page paper applies once.",
+  "old_hidden_towel_and_Daniel_hand_coverage": "placement-QA.json; both ROIs min alpha253",
+  "unchanged_dialogue": [
+    "Hotovo, soudružko. Podejte mu ručník a půjdeme to ošetřit na lehátko.",
+    "Tady máš."
+  ],
+  "working_activation_requested": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "actual_model_calls": 1,
+  "actual_direct_image_uses": 1
+}

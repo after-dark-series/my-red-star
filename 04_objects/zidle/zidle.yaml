@@ -4,6 +4,315 @@ kind: prop
 path_base: repository
 styles:
   foglar:
+    P6W5-compact-gentle-wash-balloon-LOCAL12:
+      image: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+      sha256: edadaf2b555ec64c107c75b81093cf531c952b775537bf13363d7aa5f0528736
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/assembly12.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        active: true
+        native_layers_primary: true
+        nurse_independent_layer: true
+        source_art_appearance_approval_retained: true
+        font_size_scale_unchanged: true
+        production_print_approved: false
+    P6W5-gentle-wash-lie-down-dialogue-LOCAL11:
+      image: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+      sha256: 585951cba81d0646ca9f40fbd1b06d3527640e19ea7da656c56fef91703cf21d
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-user-requested-lettering-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/assembly11.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use:
+        page: 02_pages/page6.xml
+        window: P6W5
+        current_wording: Lehce to umyjeme a pak si lehnete na lůžko.
+        lettering_record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+        source_art_approval_retained: true
+        nurse_separate: true
+        production_print_approved: false
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png
+    P6W5-approved-raised-rear-nurse-independent-LOCAL10:
+      image: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+      sha256: e046c0a166a57996390a9640a997a4d287d6891dc394d3dea57e87fe0576cc3b
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-approved-raised-rear-nurse-LOCAL10
+        active: false
+        selected_context: false
+        role: retained-approved-prior-wording-context
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        actual_model_calls: 0
+        raster_views: 7
+        TTF_operations: 1
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+        assembly_record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/assembly10.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_approved_exact_last_shown07: true
+        native_layers_primary: true
+        nurse_separate_from_Daniel: true
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-gentle-wash-lie-down-dialogue-LOCAL11.png
+        original_approval_retained: true
+        record: 00_draft/archive/P6W5-gentle-wash-lie-down-dialogue-2026-12-06/lettering.json
+    P6W5-profile-balanced-Daniel-nurse-LOCAL09:
+      image: 03_composition/foglar/006_007/P6W5-profile-balanced-Daniel-nurse-LOCAL09.png
+      sha256: b630de620603e7d854adbd8c0a37ba0c3c3886200ea488341eb936a25f8f39ea
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-prior-P6W5-working-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-prior-context
+        active: false
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_layout:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-profile-scale-balance-2026-12-06/assembly09.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        author_requested_whole_scale_correction: true
+        native_pixels_alpha_unchanged: true
+        source_appearance_previously_author_approved: true
+        exact_new_layout_author_reviewed: false
+        global_canon_promoted: false
+        production_print_approved: false
+      current_use:
+        active: false
+        superseded_by: 03_composition/foglar/006_007/P6W5-approved-raised-rear-nurse-independent-LOCAL10.png
+        record: 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json
+    P7W6-moved-from-P8-white-LOCAL01:
+      image: 03_composition/foglar/006_007/P7W6-moved-from-P8-white-LOCAL01.png
+      sha256: 57a58746388288c71b9ec415faea757b16b83ce43786ee7d34f70b99b9dd1ca8
+      native_size:
+      - 758
+      - 713
+      mode: RGBA
+      status: retained-disabled-previous-P7-context
+      canonical: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        role: current-source-separated-context
+        render_card_active: false
+      provenance:
+        type: LOCAL-native-XML-move-and-white-working-assembly
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P7W6-LOCAL-assembly01.json
+        record_sha256: fc6463483ad64e26affaef65a2560773db064359cfe014b3b02b313efc5ba3c7
+        actual_raster_views: 14
+        TTF_operations: 4
+        new_MODEL_calls: 0
+      review:
+        author_requested_move: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+      current_visibility:
+        page: 02_pages/page7.xml
+        active: false
+        record: 00_draft/archive/P7-shirt-and-dialogue-2026-12-06/layout-plan.json
+    P4W6-zidle-03-white-base-LOCAL01:
+      image: 04_objects/zidle/foglar/P4W6-zidle-03-white-base-LOCAL01.png
+      sha256: d99f641364f3bae24d478d7d15bac23590f87defa0037831ab07d4381dbf7478
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      status: active-LOCAL-neutral-white-working
+      canonical: false
+      current_identity_authority: false
+      referenced_in:
+      - page: 02_pages/page7.xml
+        window: P7W6
+        object: P7W2-extracted-zidle
+        role: active-neutral-white-native-view
+        active: true
+      provenance:
+        type: LOCAL-installed-cleaning-white-base
+        source: 04_objects/zidle/foglar/P4W6-zidle-03.png
+        source_sha256: 09cc1b16750f61ce91d23cd8c353eb0a53f1b879dd47a8498a17987f66cf07e5
+        recipe: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-zidle-03-white-base01.json
+        recipe_sha256: 2c615963d94d139312e2d406c3e2fe97d668f5e4afbdba1c3e39466c982f5d94
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        keep_dark_up_to: 96
+        white_point: 240
+        native_alpha_grid_dark_ink_support_exact: true
+        resampling: false
+        new_MODEL_calls: 0
+      review:
+        author_requested_global_white_rule: true
+        new_placement_author_pixel_approved: false
+        production_print_approved: false
+    P6W5-approved-profile-independent-nurse-LOCAL08:
+      image: 03_composition/foglar/006_007/P6W5-approved-profile-independent-nurse-LOCAL08.png
+      sha256: 624972007a7881b66b375f2137cc6634e4aed7999584e3865026e74f25309c47
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: approved-retained-profile-nurse-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-reviewed-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-profile-nurse-2026-12-06/assembly08.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_review:
+        Daniel_source_appearance_author_approved: true
+        new_nurse_and_assembly_pixels_author_reviewed: false
+        background_PPI: 211.5702479338843
+        production_print_approved: false
+      current_use_approval:
+        date: '2026-12-06'
+        record: 00_draft/archive/P6W5-nurse-profile-author-approved-2026-12-06/approval.json
+        page: 02_pages/page6.xml
+        window: P6W5
+        scope: Exact reviewed independent nurse in current whole placement and visible P6W5 use; no global canon
+          or print promotion
+        exact_visible_current_use_author_approved: true
+        production_print_approved: false
+    P6W5-washing-further-right80-LOCAL07:
+      image: 03_composition/foglar/006_007/P6W5-washing-further-right80-LOCAL07.png
+      sha256: fd8e961a74d47039ff0c21c340fb1cf1524dd40cab753e6a2384c2fbca0bdd2e
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: retained-before-approved-profile-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: retained-previous-context-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-further-2026-12-06/assembly07.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        translation:
+        - 80
+        - 0
+        scale_unchanged: true
+        Daniel_native_right_crop_x: 643.0459770114944
+        background_PPI: 211.5702479338843
+        strict_print_pass: false
+        exact_new_crop_author_reviewed: false
+    P6W5-washing-image-right-crop150-LOCAL06:
+      image: 03_composition/foglar/006_007/P6W5-washing-image-right-crop150-LOCAL06.png
+      sha256: 7797d6e6e06717b431b77a7c9da8a922f653a2f14556d7405b64a82fd1df3368
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: working-LOCAL-native-transform
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-right-crop-2026-12-06/assembly06.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
+      current_camera:
+        record: 00_draft/archive/P6W5-right-crop-2026-12-06/crop-recipe.json
+        zoom: 1.5
+        Daniel_native_right_crop_x: 735
+        author_requested_working_use: true
+        strict_print_minimum_met: false
+        background_minimum_PPI: 211.5702479338843
+        exact_new_crop_author_reviewed: false
+        production_print_approved: false
+    P2W1-zidle-03-white-LOCAL01:
+      image: 04_objects/zidle/foglar/P2W1-zidle-03-white-LOCAL01.png
+      sha256: d500097868ec6b9ec6728c0e8c6c673ece98b33f45abcd161b7904bba234ea20
+      native_size:
+      - 1536
+      - 1024
+      canonical: false
+      status: active-original-washing-white-working-source
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        object: P6W5-zidle
+        active: true
+      provenance:
+        type: LOCAL-white-base
+        parent: 04_objects/zidle/foglar/P2W1-zidle-03.png
+        parent_sha256: ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de
+        record: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/P2W1-zidle-03-white-base01.json
+        profile: docs/ink-white-base-profile.json
+        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
+        actual_model_calls: 0
+        native_grid_alpha_dark_support_exact: true
+    P6W5-original-washing-restored-white-LOCAL05:
+      image: 03_composition/foglar/006_007/P6W5-original-washing-restored-white-LOCAL05.png
+      sha256: 72c9f8cdbfa139403a51b937973f979ffd2bc33ea10bdaa48ce604e4d42cf7b3
+      native_size:
+      - 758
+      - 713
+      canonical: false
+      status: active-restored-washing-LOCAL-context
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W5
+        role: selected-equal-to-native-stack-card-OFF
+      provenance:
+        type: LOCAL-native-XML-assembly
+        recipe: 00_draft/archive/P6W5-restore-original-washing-2026-12-06/assembly05.json
+        actual_model_calls: 0
+        raster_views: 6
+        TTF_operations: 1
     P3W5-zidle-02:
       image: 04_objects/zidle/foglar/P3W5-zidle-02.png
       sha256: 2692e581af953e24fb98c5f46f3636c01bf888ad7c24975bdb19def026397efe
@@ -345,13 +654,21 @@ styles:
       owned_contact_props: []
       referenced_in:
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: zidle
         role: scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       - page: 02_pages/page7.xml
-        window: P7W2
+        window: P7W6
         object: P7W2-extracted-zidle
         role: active-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W2
       provenance:
         type: built-in-imagegen-decomposition
         generated_at: '2026-11-22'
@@ -372,6 +689,11 @@ styles:
           přes horni stranu spodního ležícího stehna a zakrývá tím Vlastne slipy
         new_visual_approval_inferred: false
         production_print_approved: false
+      use_history:
+      - role: original-source-parent-for-moved-neutral-white-view
+        white_working_variant: 04_objects/zidle/foglar/P4W6-zidle-03-white-base-LOCAL01.png
+        record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/P4W6-zidle-03-white-base01.json
+        new_MODEL_calls: 0
     P4W2-zidle-02:
       image: 04_objects/zidle/foglar/P4W2-zidle-02.png
       description: Židle samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného autorského dělení; vlastní
@@ -522,22 +844,31 @@ styles:
         window: P6W5
         object: zidle
         role: scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W5
         object: P6W5-zidle
         role: active-render-layer
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: zidle
         role: previous-scene-reference
+        active: false
       - page: 02_pages/page6.xml
         window: P6W6
         object: P6W6-zidle
         role: inactive-history-layer
+        active: false
       - page: 02_pages/page7.xml
-        window: P7W1
+        window: P7W6
         object: zidle
         role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
       provenance:
         type: built-in-imagegen-alpha-hole-repair
         generated_at: '2026-11-21'
@@ -888,14 +1219,26 @@ styles:
       owned_contact_props:
       - jedna původní levá židle
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W4
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: zidle
         role: historical-scene-reference
-      - page: 02_pages/page7.xml
-        window: P7W4
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
+      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
+        window: P8W4
         object: P7W4-extracted-zidle
         role: disabled-historical-render-layer
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W4
+        active: false
+        author_hidden_deferred: true
       provenance:
         type: built-in-imagegen-author-requested-decomposition
         generated_at: '2026-11-22'

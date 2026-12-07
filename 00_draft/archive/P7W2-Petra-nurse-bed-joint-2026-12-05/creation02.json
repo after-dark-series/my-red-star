@@ -1,0 +1,62 @@
+{
+  "type": "actual-builtin-fresh-original-canonical-shared-Petra-nurse-bed",
+  "iteration": 2,
+  "date": "2026-12-05",
+  "native": "04_objects/nurse/foglar/P7W2-Petra03-nurse14-bed-hands-right-edge-shared-native02.png",
+  "native_sha256": "c184f7167827de769610592a8f86adbacaf7745c964e608793600aee041b8d14",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-1820562b-efef-4738-85bc-7154ba415784.png",
+  "native_RGBA_alpha_byteexact_to_tool": true,
+  "prompt": "prompts/P7W2-Petra03-nurse14-bed-hands-at-right-edge-joint02.md",
+  "prompt_file_sha256": "7b8ccdbd88316ee3b182deef308b05500e5acdc3e6fb33d33734e70b516acac9",
+  "exact_submitted_prompt": "Use case: illustration-story. Create ONE coherent transparent RGBA black-and-white pen-and-ink asset containing ONLY Petra03, nurse14 and the EMPTY cot/bed together. No Daniel/patient. This is a FRESH drawing directly from the original canonical references.\n\nMAIN CORRECTION: THE NURSE MUST KEEP BOTH HANDS AT THE BED'S LONG RIGHT EDGE, CLOSE TO HER OWN BODY. She prepares the cotton with forceps over her small bowl at that rim. Her elbows are naturally bent, her working forearms stay compact alongside her torso. Her right glove, tweezers and cotton must NOT reach diagonally left across the mattress. Leave the entire left and middle mattress clear for a separate reclining man to be overlaid later. This asset must not put a nurse hand, tool or bowl over that person's later body area.\n\nInput1 WHOLE original nurse14 supplies her own FACE/head/BODY/dark low bun/compact aquiline nose/white collared belted uniform dress with two pockets and cross, rolled sleeves. Input2 WHOLE original Petra03 supplies her own FACE/head/BODY/light wavy low ponytail/white rolled-sleeve two-pocket shirt/dark Pioneer scarf and A-line skirt. Both exactly18, adult, with their own natural young-adult proportions. Input3 native heads of these SAME original women (LEFT nurse14, RIGHT Petra03) is own facial-detail authority, not a head paste. Input4 EMPTY NONCHARACTER cot/room is only original bed/pillow perspective authority, do not draw room. Input5 actual NONCHARACTER ink reference is pen technique only. No previous people scene is supplied.\n\nCOMPOSITION: Match input4's nearly-square1294:1216 head-end view of the bed. The near pillow crosses the lower left foreground, the empty mattress occupies the left/lower area, its long RIGHT edge recedes toward the far upper-middle/right corner. Petra is farther back, to the LEFT of the nurse. Nurse is closer at upper RIGHT, leaning modestly toward the rim, looking down-left at her bowl/bed edge. Preserve their recognizable own faces and ordinary coherent body proportions. Their hips/skirts/lower bodies remain behind the bed; a visible small skirt portion to its outside right is fine. The bed stays in front of lower bodies, while both women's working hands are above its rim.\n\nHAND POSITIONS AND ANTI-OVERLAP: Nurse own LEFT gloved hand holds ONE shallow metal bowl immediately in front of her waist, next to the long RIGHT bed edge, primarily OUTSIDE the mattress silhouette. Nurse own RIGHT gloved hand holds ONE slender forceps with small cotton just over this bowl at the same right rim, not directed toward the empty mattress center. The right elbow stays bent, wrist close to the left-hand bowl, never a long stretched reach to the left. Both gloves and all instruments remain within roughly one hand-width of the right mattress rim. The working glove/forceps/cotton should be in the rightmost quarter of the canvas around the middle-right bed edge, rather than at canvas center. Do not drape either arm across the bed. No instrument extends diagonally into the left/central patient zone. The left/central three-quarters of the mattress must remain unobstructed by the nurse's arms/hands/tools.\nPetra can retain the farther-back concept: she leans gently forward, holds ONE small disinfectant bottle in her own two bare hands close to the FAR/RIGHT bed corner, not over the mattress center. Her hands and bottle are visible at the far rim, body behind the bed. Keep each woman's own two arms, two wrists and two hands anatomically connected and distinct.\n\nOUTPUT: ONE assembled cutout of the TWO fully clothed adult women plus empty mattress/near pillow/visible bed edge. Genuine transparent alpha around the group; white interiors of clothing/skin/linen opaque. Restrained vintage Czech adventure-comic black ink, varied crisp contours, sparse hatching and quiet white space, solid scarf/skirt accents. Full faces, hands, gloves, bowl and forceps fit inside the canvas. No Daniel, patient or body outline; no room, walls, lamp, trunk, chair, floor, ground shadow, speech, text, frame or detached avatar/reference figures. No long arm stretching over the central bed.",
+  "actual_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole own nurse14 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole own Petra03 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7W2-N14-P03-direct-own-heads-reference01.png",
+      "sha256": "a03e798fe5c28bb97f0d8f80464d2d58df54216055163db51dd983653957182e",
+      "role": "SAME own native N14 and P03 head detail pair only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+      "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+      "role": "NONCHARACTER bed/pillow perspective only, no output room"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "actual_builtin_calls": 1,
+  "actual_direct_input_files": 5,
+  "previous_people_scene_inputs": 0,
+  "Daniel_image_input": false,
+  "native_editing_resampling_or_headpaste": false,
+  "status": "QA-notselected-Petra-hands-bottle-occluded-by-current-Daniel",
+  "unplaced": true,
+  "new_page_cards_snapshots": 0,
+  "usage_counted_once_in": "00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/usage-revisions02-06.json",
+  "cumulative_actual_calls01_to06": 6,
+  "cumulative_true_file_uses01_to06": 30,
+  "new_pixel_author_approval": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

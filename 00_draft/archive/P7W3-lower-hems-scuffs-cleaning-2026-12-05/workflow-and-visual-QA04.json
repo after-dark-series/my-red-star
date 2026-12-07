@@ -1,0 +1,12 @@
+{
+  "skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "skill_sha256": "4d91afc5136eda7ce7cd9433833b29d8075e8d925eecd4e692730956081efdc3",
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "actual_erase_operations": 2,
+  "actual_parent_each": "03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png",
+  "final_operation": "erase --mask 05_masks/daniel/foglar/P7W3-lower-hems-target-native03.png --protect 05_masks/daniel/foglar/P7W3-lower-hems-protected-native04.png --effective-mask 05_masks/daniel/foglar/P7W3-lower-hems-effective-native04.png --fill #fdfaf6",
+  "manual_QA": "Inspected source and enlarged native coordinate detail, masks, internal03, source scuff-hem junction at10x, final04 detail and full framed XML proof. Final removes the leg opening hems, retains shared original scuff ink and complete exterior/body/inner-thigh contacts. All protected scuff-region RGB pixels exactly equal untouchedLOCAL02; no anatomy drawing, whole-scene recolor or MODEL. Original upper-waist cleanup retained. Same OFF flags.",
+  "native04_sha256": "2d24cc14fda2e40c78a108c8ad1ccf8b78eb417c2ad369ed7766d58679da19dd",
+  "new_MODEL_calls": 0
+}

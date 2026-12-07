@@ -1,0 +1,62 @@
+{
+  "type": "actual-builtin-fresh-original-canonical-shared-Petra-nurse-bed",
+  "iteration": 6,
+  "date": "2026-12-05",
+  "native": "04_objects/nurse/foglar/P7W2-Petra-nurse14-far-right-clearance-shared-native06.png",
+  "native_sha256": "42140c47a78d0451fdd4223abe4b36046ed12c0a989d901a336e290efebac20f",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-750cc6d9-3554-4c35-9bab-77f4e6bef09e.png",
+  "native_RGBA_alpha_byteexact_to_tool": true,
+  "prompt": "prompts/P7W2-Petra-nurse14-far-right-hands-clearance-joint06.md",
+  "prompt_file_sha256": "997be93cbf09ec4cac32821f5e12a6c86c72ef9ef7d334d3ed867d4e60dc774e",
+  "exact_submitted_prompt": "Create ONE transparent RGBA black-ink comic cutout, ONLY an EMPTY BED plus Petra03 and nurse14. Fresh from original canonical references, no previous people scene.\n\nCOMPOSITION RULE: reserve the LEFT70% of the canvas for the EMPTY MATTRESS/pillow. Put BOTH WOMEN in the FAR-RIGHT30%. The ENTIRE nurse's arm/hand/bowl/tool silhouettes must stay in the RIGHTMOST30% (x>=910 on a1294-wide canvas). Do NOT let a glove, elbow, bowl edge or cotton cross left of this line. Do not draw the line. This clearance is essential for a separately composited reclining person.\n\nNURSE at far RIGHT, closer than Petra. Compact natural adult head/body scale. Her shoulders, BOTH elbows, BOTH gloved hands, shallow bowl, forceps and cotton remain far RIGHT, close to her own waist and immediately outside/above the long right bed edge. Own LEFT glove holds ONE shallow bowl; own RIGHT glove holds forceps with small cotton just over THIS BOWL. Both elbows bent naturally, no horizontal outstretched arm. Put the complete bowl+gloves+forceps in x950..1250,y610..810. No reaching toward mattress center. White belted collared two-pocket uniform dress/cross/rolled sleeves, own compact aquiline nose/dark low bun, calm face looking at bowl.\nPETRA is farther BACK and RIGHT of nurse, face above nurse's right shoulder, NOT spread left toward mattress. Smaller in depth, normal adult proportions. Her whole visible upper body stays in the far-right strip. Holds ONE small disinfectant bottle HIGH at her own chest in her own TWO bare hands, x1100..1270,y250..470. Face and both hands remain visible above/beside nurse, no fusion. She has her own light wavy low ponytail/side curl, white two-pocket rolled-sleeve shirt/dark Pioneer scarf/A-line skirt. All faces/hands/bottle fit inside canvas; lower bodies occluded by bed or outside bottom/right crop.\n\nBED CAMERA: nearly-square1294:1216, original head-end perspective from NONCHARACTER reference, near pillow across lower-left foreground, long mattress RIGHT edge recedes from lower-right foreground toward upper-middle. Preserve the recognizable simple cot/linen/pillow; NO patient. Far top mattress edge around y500, near edge around bottom. Left/central bed completely unobstructed. Women stand physically behind/right of rim, hands visible just above/outside right edge. One coherent perspective, natural connected arms/wrists/hands, one bowl and one bottle.\n\nInputs:1 DIRECT WHOLE original nurse14 face/head/BODY/uniform;2 DIRECT WHOLE original Petra03 face/head/BODY/clothes;3 SAME native original head pair (LEFT nurse14, RIGHT Petra03) facial detail only;4 EMPTY NONCHARACTER room ONLY bed perspective, do not draw room;5 actual NONCHARACTER pen only. Both exactly18 adult. No earlier candidate or Daniel is supplied. Sparse varied black contour/hatching, quiet opaque white skin/linen/clothing and dark scarf/skirt accents. Genuine transparency outside ONE combined two-woman-and-bed group. No Daniel/patient/outline, extra person, room, wall, lamp, trunk, chair, floor, ground shadow, speech, text, frame or diagram. Most important: ALL FOUR hands and every tool at far RIGHT, the whole left/central mattress empty.",
+  "actual_inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "role": "DIRECT whole own nurse14 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "DIRECT whole own Petra03 face/body/wardrobe"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P7W2-N14-P03-direct-own-heads-reference01.png",
+      "sha256": "a03e798fe5c28bb97f0d8f80464d2d58df54216055163db51dd983653957182e",
+      "role": "SAME own native N14 and P03 head detail pair only"
+    },
+    {
+      "path": "04_objects/tent/foglar/P7W2-cot-left-completed-LOCAL-background04.png",
+      "sha256": "f8d08c38610289b1594f275dcbd465035b3fa3fca8c7f3e37bd8b3d8fb1525b0",
+      "role": "NONCHARACTER bed/pillow perspective only, no output room"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "actual_builtin_calls": 1,
+  "actual_direct_input_files": 5,
+  "previous_people_scene_inputs": 0,
+  "Daniel_image_input": false,
+  "native_editing_resampling_or_headpaste": false,
+  "status": "current-unplaced-proposal-all-hand-tool-boxes-clear",
+  "unplaced": true,
+  "new_page_cards_snapshots": 0,
+  "usage_counted_once_in": "00_draft/archive/P7W2-Petra-nurse-bed-joint-2026-12-05/usage-revisions02-06.json",
+  "cumulative_actual_calls01_to06": 6,
+  "cumulative_true_file_uses01_to06": 30,
+  "new_pixel_author_approval": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

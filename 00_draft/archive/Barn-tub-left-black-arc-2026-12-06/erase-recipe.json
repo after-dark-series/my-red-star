@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-left-seam-erased-PythonLOCAL08b.png",
+  "source_sha256": "7a679418629ff0c58d985d91218dbbe680bc73058d5a13e95bd597d41364d09e",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-black-arc-2026-12-06/target-mask.png",
+  "mask_input_sha256": "abda775c112ed1110aa294d7fcfaecf881934b7742fd61a696a0e9f2331c7907",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-black-arc-2026-12-06/protect-contours-mask.png",
+      "sha256": "927d3fe15bbf6f95153ab778070dd8df870d1a64a377edae3ccefd1d5307c46e"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    991,
+    436,
+    1086,
+    549
+  ],
+  "changed_pixels": 543,
+  "output": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/018_019/Barn-tub-original-foreground-left-black-arc-erased-PythonLOCAL10.png",
+  "output_sha256": "b2915dc197d7aeb8829e0327d1dfff5f7fc7577375e928f70990796ec3972f5f",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/00_draft/archive/Barn-tub-left-black-arc-2026-12-06/effective-mask.png",
+  "effective_mask_sha256": "78e70ffcbfc8ec8a74e4345e207ebce9e7153d91ce19a9ce8ce9331433a64e08",
+  "effective_mask_bbox": [
+    991,
+    435,
+    1086,
+    549
+  ]
+}

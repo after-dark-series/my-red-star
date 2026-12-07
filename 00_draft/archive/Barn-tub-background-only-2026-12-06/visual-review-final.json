@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "review_type": "assistant-visual-QA-not-author-approval",
+  "source": "03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+  "raw_model": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-background-edit-native01.png",
+  "final": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-LOCAL03.png",
+  "observations": [
+    "Barn wall/rafters/plank floor replace yard/hop field; small open door at left, pair and tub clearly inside.",
+    "MODEL01 kept poses/registration visually but changed foreground RGB/ink, measured in foreground-ROI-comparison.json; do not claim raw MODEL pixel identity.",
+    "Final03 restores original source-pixel views for Daniel, Adela, tub/feet/water, in original grid/uniform1. No fresh character identity input or canonical redraw.",
+    "Native-coordinate geometry clips/openings checked at face, hat, limbs and tub, source cores compare byteexact. White underpaint provides small background clearance around clip contours.",
+    "Initial mask QA had outdoor residue at D flank/lower shorts; final geometry narrowed it. Initial geometry retained only as metadata."
+  ],
+  "limitations": [
+    "Mask boundaries are manually reviewed geometry, not an independently certified semantic segmentation. Protected mask and six source core ROIs are pixel exact.",
+    "Do not promote old Adela12 scene appearance to current global main11; this is the exact retained source requested by the author."
+  ],
+  "unplaced": true,
+  "author_approved_exact_new_pixels": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

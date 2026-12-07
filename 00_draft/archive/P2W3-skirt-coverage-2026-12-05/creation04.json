@@ -1,0 +1,52 @@
+{
+  "author_request": "Uff, Ona ma staženou sukni ?",
+  "scope": "P2W3 only; correct skirt continuity/normal waist-to-knee drape, hand on fabric and same-direction seated geometry. Fresh proposal OFF both modes.",
+  "tool": "builtin image_gen",
+  "intent": "fresh-character-scene-revision-from-original-canons",
+  "prompt": "prompts/P2W3-Daniel15-book-POV-Adela11-normal-skirt-whole04.md",
+  "actual_prompt_text": "Use case: illustration-story. Fresh original BLACK INK comic panel P2W3 in a Czechoslovak train,1964. Tight downward subjective view from seated Daniel's eyes onto his open book and lap, with the adjacent edge of seated Adela at his LEFT. Both are exactly18 adult university students, seated UPRIGHT SIDE BY SIDE on the SAME bench, facing the SAME direction. No faces, heads, necks or upper torsos in this crop. Near-square landscape758:713 aspect, about1293x1216 native, no border.\nPRIMARY CORRECTION: Adela is wearing her ordinary DARK SKIRT normally FASTENED AT HER WAIST, unaltered and properly draped across BOTH seated thighs. In this crop show only her RIGHT skirt-covered thigh at far LEFT. A continuous broad dark plane of skirt cloth extends from her offscreen pelvis at LOWER LEFT toward her knee at UPPER LEFT. The proper straight curved hem is at knee level toward UPPER LEFT; only a small portion of bare knee may emerge beyond it toward the TOP LEFT. No bare upper thigh, no side opening, no fold of skirt around the shin, no waistband in the crop, no pulled-down or lifted garment. Her own RIGHT HAND rests gently ON TOP OF THE DARK SKIRT over her own thigh near the knee. Fingers rest on fabric, not skin. Her attached wrist/forearm approaches from the LOWER LEFT edge toward that hand; it belongs to her unseen upright body at lower left. No hand grabs or adjusts clothing. Keep her hand separated from the book.\nDANIEL AT CENTER/RIGHT: his offscreen pelvis is below the BOTTOM edge, his two dark-shorts-covered thighs run from bottom toward his TWO knees near the TOP. One ordinary small dark-cloth hardback is OPEN over his thighs. His own clean left hand and forearm enter from BOTTOM LEFT-OF-CENTER and support the left board/page block; his right hand and forearm enter from BOTTOM RIGHT and turn ONE thin right page toward left with thumb/index. One coherent spine/double-page spread, tiny unreadable print marks only. Healthy uninjured hands and legs. ExactlyTHREE hands total: Daniel2 at book, Adela1 on skirt. ExactlyTWO visible Daniel knees and ONE small Adela knee portion. The book stays central, Adela's clothed leg/hand occupies only the left20percent. Neither handover nor dialogue.\nCamera/geometry: ALL thighs point from the same lower-edge pelvis side toward upper-edge knees. Adela's skirt is at the LEFT beside Daniel's LEFT leg, not a garment wrapped around a lower leg. Ordinary adult body scale, coherent foreshortening and connected limbs. Both bodies remain upright, cropped above the lap, nobody lying on the seat. The only environment is a small neutral upholstered seat cushion/gap around their knees. No wall, ceiling, luggage rack, lantern, room portrait or high window view.\nActual inputs:1 original WHOLE Daniel15 BODY/limb/hand proportions only, with scene override healthy and dark travel SHORTS;2 original WHOLE Adela11 BODY/hand and dark-skirt identity only, with scene skirt drape explicitly covering her seated thighs to knees;3 original NONCHARACTER PEN-only LEFT native crop for sparse hand-ink technique only;4 original EMPTY seat-cushion native crop for upholstery texture only. Previous scene/candidate images are NOT inputs. Recompose freshly from these originals. Do not copy their standing poses, injuries, underwear, backgrounds or faces into this tight clothed seated view. Do not paste body parts or stretch limbs.\nStyle: variable black hand-drawn contours, quiet WHITE paper planes, selective black clothing/shadows, sparse directional hatching. No color/sepia/airbrush or dense texture covering every surface. No text balloons, readable title, caption, extra people, extra hands, duplicate book, clothing manipulation, undressing or exposure. The scene is a quiet ordinary first leaf-through beside a fully clothed companion.",
+  "actual_prompt_sent_sha256": "d05bcce127ff22b0bbfdef6c6e09a42ea173f59d221c34902f2762a88101c757",
+  "prompt_file_sha256": "e0455b6eea23adb23ae84e95703224b907bf4c329e7ee922f53dbf35ac699b0e",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "role": "DIRECT WHOLE D15 body/arms/hands/legs only; no head visible, healthy clean travel clothes",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "role": "DIRECT WHOLE A11 ordinary adult BODY/own arm/hand/right leg/own dark skirt; NO face/head in this camera",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "role": "Actual native pen-ONLY LEFT crop without lamp, technique only",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P2W3-empty-train-seat-cushion-native-crop01.png",
+      "role": "Exact original EMPTY train seat-cushion texture crop only, no wall/ceiling/door/rack/people",
+      "sha256": "e8b1cd1560b72e345deb35f83c65bb2344ed2017c456b433c85936c3728fc07b"
+    }
+  ],
+  "true_direct_image_inputs": 4,
+  "previous_character_scene_inputs": false,
+  "target_aperture": [
+    82,
+    871,
+    840,
+    1584
+  ],
+  "planned_status": "proposal-unapproved-OFF-both-modes",
+  "native_source": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-59214bbe-47ff-49a3-835d-31c00e3ed10b.png",
+  "project_copy": "03_composition/foglar/002_003/P2W3-Daniel15-book-POV-Adela11-normal-skirt-whole-native-04.png",
+  "sha256": "c82a0a7916af3b2b5c1158ea3f231d9379c3fdc52bc7fe6cf61a759ee33a131d",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "mode": "RGB",
+  "native_byteexact": true,
+  "actual_builtin_calls": 1,
+  "native_editing": false
+}
