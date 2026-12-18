@@ -1,0 +1,28 @@
+{
+  "scope": "Final disk/source verification after authorized cleanup, official history deletion, SQLite maintenance and removal of own disposable test helpers.",
+  "projects": {
+    "my-red-star": {
+      "baseline_files": 1545,
+      "unchanged_baseline_files": 1545,
+      "concurrent_changes": [],
+      "baseline_native_image_changes": []
+    },
+    "graphic-novel": {
+      "baseline_files": 2729,
+      "unchanged_baseline_files": 2724,
+      "concurrent_changes": [
+        "02_pages/page34.xml",
+        "04_objects/kurt/kurt.yaml",
+        "04_objects/kurt/generations.xml",
+        "04_objects/eli/eli.yaml",
+        "04_objects/eli/generations.xml"
+      ],
+      "baseline_native_image_changes": []
+    }
+  },
+  "free_bytes": 68427411456,
+  "remaining_codex_threads": 22,
+  "codex_history_database_bytes": 909963264,
+  "my_red_star_pushed_commit": "7f35e9804e208e5ac5b3a699213aacc4da0d2eb4",
+  "graphic_novel_pre_commit_check": "Blocked by preexisting P9W4 coverage: 162 newly uncovered pixels relative to HEAD. Exact page and artwork preserved. Author choice requested before exception or placement edit."
+}
