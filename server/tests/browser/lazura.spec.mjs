@@ -4,7 +4,7 @@ async function saved(request){return (await (await request.get('/__test__/state'
 async function setChecked(toggle,enabled){await expect(toggle).toBeEnabled();await toggle.setChecked(enabled);await expect(toggle).toBeEnabled();}
 async function switchMode(page,mode){
   await page.getByRole('link',{name:'Vybrat režim okna',exact:true}).click();
-  await page.getByRole('link',{name:mode==='composition' ? /^Composition/ : /^Layers/}).click();
+  await page.getByRole('link',{name:mode==='composition' ? /^Composition/ : /^Foglar/}).click();
 }
 async function pixel(page,ratio=.75){
   return page.locator('.sheet image').evaluate(async(image,ratio)=>{

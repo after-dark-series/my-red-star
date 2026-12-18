@@ -13,6 +13,7 @@ for (const workspace of document.querySelectorAll('[data-objects-workspace]')) {
   const original=workspace.querySelector('[data-object-original]');
   const result=workspace.querySelector('[data-object-result]');
   const close=workspace.querySelector('[data-object-close]');
+  const genealogy=workspace.querySelector('[data-object-genealogy]');
   let current, preview, path='', busy=false, version=0, browsing=0;
   function message(text,error=false) {operation.textContent=text;operation.classList.toggle('error',error);}
   async function read(response) {
@@ -61,11 +62,14 @@ for (const workspace of document.querySelectorAll('[data-objects-workspace]')) {
   }
   async function browse(folder,keepSelection=false) {
     const request=++browsing;status.textContent='Načítám Objects…';status.classList.remove('error');
+    genealogy.hidden=true;genealogy.removeAttribute('href');
     if(!keepSelection)deselect();
     try {
       const data=await read(await fetch('/objects/library?'+new URLSearchParams({path:folder})));
       if(request!==browsing)return;
       path=data.path;remember();folders.replaceChildren();grid.replaceChildren();
+      genealogy.hidden=!data.lineage_subject;
+      if(data.lineage_subject)genealogy.href='/'+(document.body.dataset.profile||'mac')+'/objects/genealogy?'+new URLSearchParams({subject:data.lineage_subject});
       workspace.querySelector('[data-objects-path]').textContent='04_objects'+(path ? '/'+path : '');
       const crumbs=[['Objects','']];let target='';
       for(const part of path.split('/').filter(Boolean)){target+=(target ? '/' : '')+part;crumbs.push([part,target]);}
@@ -119,6 +123,3 @@ for (const workspace of document.querySelectorAll('[data-objects-workspace]')) {
   controls();browse(start).then(()=>{if(selected)openObject(selected);});
 }
 
-// The book currently has one published character genealogy.
-function updateDanielGenealogyLink(){const link=document.querySelector('[data-object-genealogy]');if(!link)return;const path=new URLSearchParams(location.search).get('path')||'';link.hidden=path.split('/')[0]!=='daniel';link.href='/'+(document.body.dataset.profile||'mac')+'/objects/genealogy?subject=daniel';}
-updateDanielGenealogyLink();new MutationObserver(updateDanielGenealogyLink).observe(document.querySelector('[data-objects-path]'),{childList:true,subtree:true});

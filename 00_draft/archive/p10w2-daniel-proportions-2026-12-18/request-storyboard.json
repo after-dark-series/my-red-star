@@ -1,0 +1,53 @@
+{
+  "task": "p10w2-daniel-proportions-2026-12-18",
+  "stage": "illustrated-storyboard-preparation",
+  "draft": "Daniel, dospělý18, sedí bez košile v tmavých kraťasech s páskem a obou plátěnkách, hledí doleva. Přirozené dospělé proporce: kompaktnější trup, dostatečně dlouhá stehna a holeně i v sedu. Pravá poraněná paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá paže dozadu dolů, levá dlaň na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky pouze vpravo. Brýle, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.",
+  "page": 10,
+  "window": 2,
+  "layer_key": "P10W2-daniel20-current",
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p10w2-daniel.png",
+  "actual_parent_sha256": "f3671dbb880e379f2f3641469446a6637720903b8ca56651a01af81d359ead7d",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p10w2-daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p10w2-daniel-proportions-2026-12-18/inputs/board-01-p10w2-daniel.png",
+      "role": "EDIT TARGET: actual OWN simplified seated storyboard; correct adult leg/torso proportions, preserve hand routes",
+      "sha256": "f3671dbb880e379f2f3641469446a6637720903b8ca56651a01af81d359ead7d",
+      "bytes": 1141762,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p10w2-daniel-proportions-2026-12-18/inputs/board-02-Canon-Daniel-shirtless.png",
+      "role": "OWN exact approved20 adult likeness and natural proportions only, do not copy standing pose",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p10w2-daniel-proportions-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink pen family only; this output is a simplified illustrated storyboard, no foreign identity/scene/tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: correct the proportions of an existing ILLUSTRATED STORYBOARD. Image1 is Daniel's own actual simplified seated storyboard to edit, not a finished scene. Image2 is his OWN exact approved20 whole avatar for identity and realistic ADULT18 proportions. Image3 is FULL original tent_ink pen family only.\nThe author finds his seated legs unnaturally short. Correct the whole coherent drawing so the torso is less elongated and the thighs AND shins read as naturally long adult limbs, consistent with his own standing avatar after allowing for seated foreshortening. Keep a seated pose with knees bent near right angles, natural femur/shin relationship, ordinary slim soft body. Do not solve this by large feet, stretched knees, tiny head or childlike proportions. Head and shoulders should remain approximately in the same upper-canvas region; belt/hip joints may move higher to give natural room for thighs and shins. If necessary use a taller portrait canvas to show the full corrected figure; keep entire hair and BOTH complete canvas shoes inside, no cropping. Draw whole anatomically coherent figure rather than stretching pieces.\nKeep his own face looking imageLEFT, thick black rectangular glasses, dark loose waves. RIGHT upper arm is imageLEFT with old dry scuffs; RIGHT elbow beside waist, RIGHT forearm diagonally UP across chest, RIGHT palm just BELOW his LEFT collarbone on imageRIGHT upper chest. His clean LEFT arm on imageRIGHT runs DOWN/BACK, LEFT palm braces on an unseen seat beside the hip. TWO complete own arms and TWO hands with ordinary connected fingers. Preserve chest-hand/support-hand gesture and seated silhouette; do not put a hand on lap or cradle the elbow.\nSame opaque dark shorts, belt and BOTH canvas shoes ON. Old dry scuffs only on anatomical RIGHT shoulder/arm/flank/front knee/shin; LEFT clean. Fine BLACK hairs mainly at sternum and close to both nipples, broad pectoral planes mostly white. Small unobtrusive flat nipple marks.\nReal simplified Graphic Novel/Foglar storyboard: complete precise contours, very sparse interior hatching, broad white planes, quiet black hair/shorts with white cuts; no geometry/sticks/construction marks, no regular mesh, no photorealism. ONE adult Daniel ONLY, WHITE neutral background, no seat, room, other people, text, frame or paper tint.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p10w2-daniel-02.png",
+  "final_generation_must_NOT_attach_old_finished_person": true
+}

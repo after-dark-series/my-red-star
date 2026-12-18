@@ -1,0 +1,32 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "explicit own-avatar edit",
+  "prompt": "01-hair20.txt",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-sternum-periareolar-hair20-2026-12-18/inputs/01-daniel-shirtless.png",
+      "role": "ACTUAL author-approved OWN19 whole avatar EDIT TARGET and own identity/pose/wardrobe/ink authority; change only chest-hair distribution and excessive density",
+      "sha256": "b964bf6ef199e59ac87e4653512e8a94a5fe22f4269f967509618c8eef269bf4",
+      "bytes": 1470055,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-sternum-periareolar-hair20-2026-12-18/inputs/02-tent_ink.png",
+      "role": "FULL original tent_ink: pen technique ONLY, no identity, scene, clothing or paper-tint borrowing",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "output": "04_objects/daniel/_proposals/foglar/daniel-shirtless-hair20.png"
+}

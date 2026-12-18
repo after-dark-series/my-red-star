@@ -1,0 +1,63 @@
+{
+  "author_exact": "Obě nohy ve vaně",
+  "operation": "MODEL correction: Daniel BOTH legs/feet inside tub, natural side-profile lowering beside Adela; remove outside leg/foot and restore wall/floor",
+  "prompt": "prompts/Bath-Daniel-both-legs-inside-profile-2026-12-15/edit04.txt",
+  "prompt_sha256": "ed9608b72f687b8cca55d396bb80ef15245c2377a43692d1ae8c869a4076b04b",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/Bath-next-Daniel-natural-side-profile-entry-native03.png",
+      "role": "exact last-shown whole03 actual EDIT parent; both legs must be inside, retain natural side profile",
+      "sha256": "b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT approved own Daniel FIRST/Adela THIRD whole visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Daniel head/glasses/hair",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Adela head/face/hair",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+      "size": [
+        192,
+        182
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "requested_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "actual03_EDIT_parent": true,
+  "previous_calls_not_recounted": true,
+  "unplaced_review": true
+}

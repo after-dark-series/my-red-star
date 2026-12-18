@@ -1,0 +1,163 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "operation": "LOCAL06 whole nurse translation LEFT200px only to cover central groin",
+  "created_at_utc": "2026-12-14T09:36:22.476111+00:00",
+  "author_request": "A ještě víc do leva, tak aby mu zakrála rozkrok.",
+  "scope_disclosed": "Move whole nurse left to cover groin; existing right flank partly remains visible; her head will overlap more of Daniel face",
+  "parent_placement": "00_draft/archive/P9W5-Daniel04-with-foreground-nurse-2026-12-14/placement-LOCAL05.json",
+  "parent_ORA": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-right-flank-visible-nurse-left-two-art-layers-LOCAL05.ora",
+  "parent_ORA_sha256": "5ab122d67cbb6508bba91e672e92743c7416f8b43959f7240917b2342353b99f",
+  "canvas": [
+    1400,
+    1479
+  ],
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+    "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+    "whole_position": [
+      0,
+      0
+    ],
+    "whole_scale": 1,
+    "rotation_degrees": 0,
+    "full_native_PNG_member_byteexact": true,
+    "all_source_rows_and_canvas_retained": true
+  },
+  "nurse": {
+    "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "whole_uniform_scale": 1.25,
+    "whole_position": [
+      -80,
+      7
+    ],
+    "rotation_degrees": 0,
+    "rendering_size": [
+      1568,
+      1568
+    ],
+    "rendering": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-equal-height-whole-RENDERING-LOCAL02.png",
+    "rendering_sha256": "3c5f9b9fee66b80a0310c52fc43f56dad6d94c2d204e425ca24e7fc9502e9049",
+    "native_pixels_alpha_hiddenRGB_unchanged": true,
+    "sampling": "Existing shared renderer whole-layer LANCZOS only; no source pixel/alpha edits"
+  },
+  "nurse_from": [
+    120,
+    7
+  ],
+  "nurse_to": [
+    -80,
+    7
+  ],
+  "delta": [
+    -200,
+    0
+  ],
+  "both_original_art_PNG_and_paper_members_byteexact": true,
+  "Daniel_and_paper_XML_subtrees_byteexact": true,
+  "nurse_XML_changes_only_x": true,
+  "nurse_uniform_scale_Y_rotation_and_canvas_unchanged": true,
+  "height_placement_QA": {
+    "goal": "Comparable head size, same crown level and similar shoulder level; nurse laterally offset to keep Daniel face readable",
+    "Daniel_dark_head_top_y": 12,
+    "nurse_owned_alpha32_crown_top_y": 16,
+    "nurse_rendered_full_owned_alpha32_bbox": [
+      454,
+      9,
+      1148,
+      1568
+    ],
+    "manual_approximate_head_landmarks": {
+      "Daniel_head_ROI": [
+        440,
+        0,
+        850,
+        430
+      ],
+      "nurse_original_head_ROI": [
+        470,
+        0,
+        790,
+        330
+      ]
+    },
+    "physical_height_not_calibrated": "No shared visible footline/full figures; equal apparent height is a 2D qualitative correction, not a stature measurement"
+  },
+  "manual_visibility_QA": {
+    "central_groin_cover": {
+      "manual_polygon": [
+        [
+          462,
+          1230
+        ],
+        [
+          587,
+          1230
+        ],
+        [
+          591,
+          1280
+        ],
+        [
+          565,
+          1318
+        ],
+        [
+          521,
+          1340
+        ],
+        [
+          480,
+          1318
+        ],
+        [
+          448,
+          1270
+        ]
+      ],
+      "QA_ROI": [
+        435,
+        1215,
+        605,
+        1350
+      ],
+      "margin_px": 4,
+      "target_mask_pixels": 14153,
+      "minimum_foreground_alpha": 252,
+      "foreground_alpha_threshold": 245,
+      "zero_pixels_below_threshold": true,
+      "scope": "Central groin area, not entire upper briefs/pelvic panel; manual scene-space QA, not anatomical segmentation"
+    },
+    "anatomical_RIGHT_flank_image_LEFT_manual": {
+      "ROI": [
+        330,
+        720,
+        515,
+        980
+      ],
+      "fraction_not_occluded_at_alpha32": 0.5857380457380458,
+      "partly_visible_only": true
+    },
+    "Daniel_face_glasses_manual": {
+      "ROI": [
+        565,
+        230,
+        800,
+        430
+      ],
+      "fraction_occluded_at_alpha32": 0.8717446808510638,
+      "not_claimed_fully_visible_or_pixel_exact": true
+    },
+    "outside_nurse_actual_alpha_original_Daniel_area_exact": true
+  },
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "new_whitebases_erases_native_edits_or_resampling": 0,
+  "ORA_art_layers": 2,
+  "ORA_background_layers": 1,
+  "ORA_merged_reconstructed_RGBA_exact": true,
+  "activation": false,
+  "review": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-covers-groin-review-LOCAL06.png",
+  "ORA": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-covers-groin-two-art-layers-LOCAL06.ora",
+  "status": "UNPLACED LOCAL06 central groin covered by nurse, exact author review pending"
+}

@@ -1,0 +1,53 @@
+{
+  "old_default": {
+    "image": "04_objects/petra/foglar/canon-petra.png",
+    "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+    "native_size": [
+      295,
+      874
+    ],
+    "mode": "RGBA",
+    "generated": false,
+    "canonical": true,
+    "current_global_identity_master": true,
+    "status": "author-requested-single-whole-figure-native-cut",
+    "download_name": "canon-petra.png",
+    "members": [
+      "petra"
+    ],
+    "referenced_in": [],
+    "storage_pin": true,
+    "provenance": {
+      "type": "LOCAL native crop and geometric alpha clipping of foreign margin only",
+      "parent_image": "04_objects/petra/foglar/p21w1-petra.png",
+      "parent_sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "source_crop": [
+        20,
+        65,
+        315,
+        939
+      ],
+      "excluded_margin_rectangle": [
+        0,
+        295,
+        16,
+        500
+      ],
+      "resampling": false,
+      "rgb_changed": false,
+      "alpha_changed_only_in_excluded_margin": true,
+      "actual_model_calls": 0,
+      "record": "00_draft/archive/petra-single-figure-cleanup-2026-12-18/verification-final.json"
+    },
+    "selection": {
+      "date": "2026-12-18",
+      "record": "00_draft/archive/petra-single-figure-cleanup-2026-12-18/verification-final.json",
+      "scope": "Author requested one cropped figure, short lowercase name and unused-scheme cleanup; no new drawing.",
+      "upstream_approval_record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+      "production_print_approval": false
+    }
+  },
+  "old_sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+  "old_native_bytes_retained": false,
+  "reason": "Author explicitly replaces facial-shadow canon; no new raster history."
+}

@@ -1,0 +1,2874 @@
+{
+  "page": "page4",
+  "source": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/stage/page4.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "a6d70cb6e6bd116a4a2ebe522f4157cc9400de1c08254798151d461cc308d4d8",
+  "layers": [
+    {
+      "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-story-white-ground",
+      "object": "P4W1-story-white-ground",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        66,
+        66,
+        1682,
+        1298
+      ],
+      "visible_alpha_sha256": "d4aa4ce5a6c7407786b6efeb8fe9b9d3a908549e0051226a90084244c58f2d81",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/P4W1-background-sparse-decomposed-native01.png",
+      "sha256": "6085082ca2defe7ed8f9f1e497c7bf97cba4ca0bf3c5b5e57f5ba8d4e6f48979",
+      "native_px": [
+        1442,
+        1091
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1442,
+        1091
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/P4W1-background-sparse-decomposed-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P4W1-background.json",
+        "output_px": [
+          1442,
+          1091
+        ],
+        "returned_px": [
+          1442,
+          1091
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-background-decomposed",
+      "object": "P4W1-background-decomposed",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        153,
+        136,
+        1595,
+        1227
+      ],
+      "visible_alpha_sha256": "dd5c4a37617b89115d311538cebdbb5dd61351d220bee84385961b58c1db6f25",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1442,
+        1091
+      ],
+      "required_native_px_at_target": [
+        2884,
+        2182
+      ]
+    },
+    {
+      "path": "04_objects/petra/foglar/P4W1-petra-own-canon-independent-native02.png",
+      "sha256": "0c4cfc2a25a6dcc739148b59b8abcb8bf81bdf0bc68072255f9351849d3d6894",
+      "native_px": [
+        1488,
+        1057
+      ],
+      "alpha_bounds": [
+        73,
+        64,
+        1470,
+        1010
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/petra/foglar/P4W1-petra-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W1-petra-own-canon02.json",
+        "output_px": [
+          1488,
+          1057
+        ],
+        "returned_px": [
+          1488,
+          1057
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-petra-own-canon02-independent",
+      "object": "P4W1-petra-own-canon02-independent",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        608,
+        207,
+        1559,
+        964
+      ],
+      "visible_alpha_sha256": "0ce722c64f66b29aaf59cb0663660b258e54833d8827c39c3f236ace9e1648b0",
+      "effective_ppi": [
+        375.1260504201681,
+        374.822695035461
+      ],
+      "minimum_effective_ppi": 374.822695035461,
+      "enlargement_headroom_at_300": 1.2494089834515365,
+      "required_native_px_at_minimum": [
+        1190,
+        846
+      ],
+      "required_native_px_at_target": [
+        2380,
+        1692
+      ]
+    },
+    {
+      "path": "04_objects/spike/foglar/P4W1-spike-bike-own-canon-independent-native02.png",
+      "sha256": "1d01b1463e392848b556523310d7b63fe83f138ea46ffd9f5994ade44663181d",
+      "native_px": [
+        1488,
+        1057
+      ],
+      "alpha_bounds": [
+        53,
+        87,
+        1472,
+        1057
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/spike/foglar/P4W1-spike-bike-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W1-spike-own-canon02.json",
+        "output_px": [
+          1488,
+          1057
+        ],
+        "returned_px": [
+          1488,
+          1057
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-spike-own-canon02-independent",
+      "object": "P4W1-spike-own-canon02-independent",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        467,
+        466,
+        1600,
+        1242
+      ],
+      "visible_alpha_sha256": "8dcfcc97c1e08c0cfa1439675c9ec6825f61a810a4b6d9bf1387166b8ed4d7ac",
+      "effective_ppi": [
+        375.1260504201681,
+        374.822695035461
+      ],
+      "minimum_effective_ppi": 374.822695035461,
+      "enlargement_headroom_at_300": 1.2494089834515365,
+      "required_native_px_at_minimum": [
+        1190,
+        846
+      ],
+      "required_native_px_at_target": [
+        2380,
+        1692
+      ]
+    },
+    {
+      "path": "04_objects/daniel/foglar/P4W1-daniel-bike-sparse-decomposed-native01.png",
+      "sha256": "fb6b93e077eab37719f81af6b45c7feeb7b78127009d021923d87fa13dfe7ed9",
+      "native_px": [
+        1442,
+        1091
+      ],
+      "alpha_bounds": [
+        0,
+        9,
+        1406,
+        1091
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/daniel/foglar/P4W1-daniel-bike-sparse-decomposed-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P4W1-daniel-bike.json",
+        "output_px": [
+          1442,
+          1091
+        ],
+        "returned_px": [
+          1442,
+          1091
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-daniel-bike-decomposed",
+      "object": "P4W1-daniel-bike-decomposed",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        188,
+        383,
+        1313,
+        1249
+      ],
+      "visible_alpha_sha256": "64347d7ed756138b83be0023f73afdaae45b4d56dc5f0b699cd2b4356ffee42b",
+      "effective_ppi": [
+        374.87001733102255,
+        374.914089347079
+      ],
+      "minimum_effective_ppi": 374.87001733102255,
+      "enlargement_headroom_at_300": 1.2495667244367419,
+      "required_native_px_at_minimum": [
+        1154,
+        873
+      ],
+      "required_native_px_at_target": [
+        2308,
+        1746
+      ]
+    },
+    {
+      "path": "04_objects/adela/foglar/P4W1-adela-sparse-decomposed-native01.png",
+      "sha256": "5e595b61f172b7a895986715131a77bc21cc06e013b86c685c96fbd3027841e7",
+      "native_px": [
+        1442,
+        1091
+      ],
+      "alpha_bounds": [
+        57,
+        46,
+        1396,
+        1067
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/adela/foglar/P4W1-adela-sparse-decomposed-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P4W1-adela.json",
+        "output_px": [
+          1442,
+          1091
+        ],
+        "returned_px": [
+          1442,
+          1091
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-adela-decomposed",
+      "object": "P4W1-adela-decomposed",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        210,
+        242,
+        1549,
+        1263
+      ],
+      "visible_alpha_sha256": "758ffe926edc583ff11d8658b6d46692b0d5766332b74cd47c7c116dd6786b38",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1442,
+        1091
+      ],
+      "required_native_px_at_target": [
+        2884,
+        2182
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-story-white-ground",
+      "object": "P4W2-story-white-ground",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        66,
+        1350,
+        1682,
+        2414
+      ],
+      "visible_alpha_sha256": "0aae3d4e3416a4f8cc7701d7d887e0c52a4971afba8a9f79f2b462437a5f584d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/P4W2-background-sparse-decomposed-native01.png",
+      "sha256": "2a88033743ba06b3a4955cf1995daad84dc4cfef6fd9fd980ff9a8ec2f2915d9",
+      "native_px": [
+        1552,
+        1013
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1552,
+        1013
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/P4W2-background-sparse-decomposed-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P4W2-background.json",
+        "output_px": [
+          1552,
+          1013
+        ],
+        "returned_px": [
+          1552,
+          1013
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-background-decomposed",
+      "object": "P4W2-background-decomposed",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        98,
+        1376,
+        1650,
+        2389
+      ],
+      "visible_alpha_sha256": "02f1a322833a9d0237830b6fa1f914a1e56a846443b900a4e321501e0955d908",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1552,
+        1013
+      ],
+      "required_native_px_at_target": [
+        3104,
+        2026
+      ]
+    },
+    {
+      "path": "04_objects/spike/foglar/P4W2-spike-bike-own-canon-independent-native02.png",
+      "sha256": "f2550d06cadd270a6a2e2bf856439995da80c6854b6a36f5f5e65f4e8c986e25",
+      "native_px": [
+        1540,
+        1021
+      ],
+      "alpha_bounds": [
+        627,
+        84,
+        1388,
+        994
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/spike/foglar/P4W2-spike-bike-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W2-spike-own-canon02.json",
+        "output_px": [
+          1540,
+          1021
+        ],
+        "returned_px": [
+          1540,
+          1021
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-spike-own-canon02-independent",
+      "object": "P4W2-spike-own-canon02-independent",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        852,
+        1491,
+        1410,
+        2158
+      ],
+      "visible_alpha_sha256": "b2f07bab2042cff6177807f411e4e1f1fcca90ecef251078380ad4176d3168bc",
+      "effective_ppi": [
+        409.9378881987578,
+        410.0401606425703
+      ],
+      "minimum_effective_ppi": 409.9378881987578,
+      "enlargement_headroom_at_300": 1.3664596273291927,
+      "required_native_px_at_minimum": [
+        1127,
+        747
+      ],
+      "required_native_px_at_target": [
+        2254,
+        1494
+      ]
+    },
+    {
+      "path": "04_objects/petra/foglar/P4W2-petra-own-canon-independent-native02.png",
+      "sha256": "82745868039fb3692a779acf2182154ef4dcb099a8ff1b7ebccc045a45155aa7",
+      "native_px": [
+        1540,
+        1021
+      ],
+      "alpha_bounds": [
+        145,
+        66,
+        1410,
+        938
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/petra/foglar/P4W2-petra-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W2-petra-own-canon02.json",
+        "output_px": [
+          1540,
+          1021
+        ],
+        "returned_px": [
+          1540,
+          1021
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-petra-own-canon02-independent",
+      "object": "P4W2-petra-own-canon02-independent",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        716,
+        1478,
+        1425,
+        2116
+      ],
+      "visible_alpha_sha256": "fc4b315fa6c4881ad46a35cc8c018979ccc2253dbb2c27b147ae3b0491579fd5",
+      "effective_ppi": [
+        409.9378881987578,
+        410.0401606425703
+      ],
+      "minimum_effective_ppi": 409.9378881987578,
+      "enlargement_headroom_at_300": 1.3664596273291927,
+      "required_native_px_at_minimum": [
+        1127,
+        747
+      ],
+      "required_native_px_at_target": [
+        2254,
+        1494
+      ]
+    },
+    {
+      "path": "04_objects/daniel/foglar/P4W2-daniel-bike-own-canon-independent-native02.png",
+      "sha256": "1d07589aab9501454ff5c8d9037e234cf1136948d8f4bdbf8ecd2ae405c90135",
+      "native_px": [
+        1553,
+        1013
+      ],
+      "alpha_bounds": [
+        81,
+        35,
+        1355,
+        1013
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/daniel/foglar/P4W2-daniel-bike-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W2-daniel-own-canon02.json",
+        "output_px": [
+          1553,
+          1013
+        ],
+        "returned_px": [
+          1553,
+          1013
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-daniel-own-canon02-independent",
+      "object": "P4W2-daniel-own-canon02-independent",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        179,
+        1411,
+        1452,
+        2388
+      ],
+      "visible_alpha_sha256": "8943d6846c7c95989302679a26c34cd42f84ea98de17ad441bdd7eab2062d8c2",
+      "effective_ppi": [
+        300.19329896907215,
+        300.29644268774706
+      ],
+      "minimum_effective_ppi": 300.19329896907215,
+      "enlargement_headroom_at_300": 1.0006443298969072,
+      "required_native_px_at_minimum": [
+        1552,
+        1012
+      ],
+      "required_native_px_at_target": [
+        3104,
+        2024
+      ]
+    },
+    {
+      "path": "04_objects/adela/foglar/P4W2-adela-own-canon-independent-native02.png",
+      "sha256": "796d3f32c8b989dbe0d0cca5296649c847fae6209ff0724e7e680cd80f05c878",
+      "native_px": [
+        1552,
+        1013
+      ],
+      "alpha_bounds": [
+        41,
+        128,
+        1514,
+        997
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/adela/foglar/P4W2-adela-own-canon-independent-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P4W2-adela-own-canon02.json",
+        "output_px": [
+          1552,
+          1013
+        ],
+        "returned_px": [
+          1552,
+          1013
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-adela-own-canon02-independent",
+      "object": "P4W2-adela-own-canon02-independent",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        139,
+        1504,
+        1612,
+        2373
+      ],
+      "visible_alpha_sha256": "03da98dd5cadac6b5df1194067d22a684491df3bab79412f1dc79aa63c3f856e",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1552,
+        1013
+      ],
+      "required_native_px_at_target": [
+        3104,
+        2026
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P2W5-arrival-chaos-Daniel-ride-offer-geometric01.png",
+      "sha256": "7c87758f3df84fbb5cd4f0ed7f46a8055d8e98373006ec6bd2fa14eb04f5df57",
+      "native_px": [
+        530,
+        522
+      ],
+      "alpha_bounds": [
+        20,
+        20,
+        511,
+        503
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P2W5-arrival-chaos-Daniel-ride-offer-geometric01.png",
+        "operation": "observed",
+        "evidence": "Original native600PPI geometric shape only; recipe00_draft/archive/P2W5-arrival-chaos-2026-12-05/lettering-recipe.json. ZERO MODEL call/input images.",
+        "output_px": [
+          530,
+          522
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-arrival-chaos-ride-offer-bubble01",
+      "object": "P4W1-arrival-chaos-ride-offer-bubble01",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        300,
+        230,
+        624,
+        549
+      ],
+      "visible_alpha_sha256": "e8dfa80bfa7e8c60ee58f903151f53f1f3f473e57aa4a9d36f093ae90b3a6962",
+      "effective_ppi": [
+        462.2093023255814,
+        461.94690265486724
+      ],
+      "minimum_effective_ppi": 461.94690265486724,
+      "enlargement_headroom_at_300": 1.5398230088495575,
+      "required_native_px_at_minimum": [
+        344,
+        339
+      ],
+      "required_native_px_at_target": [
+        688,
+        678
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-border-600.png",
+      "sha256": "a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d",
+      "native_px": [
+        3216,
+        2496
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3216,
+        2496
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-border-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          3216,
+          2496
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-frame",
+      "object": "P4W1-film-C-frame",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        70,
+        54,
+        1678,
+        1310
+      ],
+      "visible_alpha_sha256": "a11001c730fc0dcff19556b48f67e859f552d5ee686d3ea90985ef0a1e8a704e",
+      "effective_ppi": [
+        600.0,
+        595.9999999999999
+      ],
+      "minimum_effective_ppi": 595.9999999999999,
+      "enlargement_headroom_at_300": 1.9866666666666664,
+      "required_native_px_at_minimum": [
+        1608,
+        1257
+      ],
+      "required_native_px_at_target": [
+        3216,
+        2513
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-0",
+      "object": "P4W1-film-C-top-0",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        169,
+        62,
+        193,
+        74
+      ],
+      "visible_alpha_sha256": "b5a859d8626f92fbf53fa1accc0ea0b43fd47e1bdcc82a34af85e6d4059a5716",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-1",
+      "object": "P4W1-film-C-top-1",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        367,
+        62,
+        391,
+        74
+      ],
+      "visible_alpha_sha256": "dab1b1e0cf54b2480444cbf8adac3650585b98de29ec900c950e4c25d4b831ff",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-2",
+      "object": "P4W1-film-C-top-2",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        565,
+        62,
+        589,
+        74
+      ],
+      "visible_alpha_sha256": "6fb03830729dcb5619007e41dd6619ba827e0a3da5f0189a7646415af35a39c6",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-3",
+      "object": "P4W1-film-C-top-3",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        763,
+        62,
+        787,
+        74
+      ],
+      "visible_alpha_sha256": "4417318978e9c8ebbc0aef90420641370def5afeaede3f356a0a7ecb1d109a62",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-4",
+      "object": "P4W1-film-C-top-4",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        961,
+        62,
+        985,
+        74
+      ],
+      "visible_alpha_sha256": "367e381257e56156627bbdbc134ea9a7d70b8a8cbd2a9ea15b6451840ffb0ecf",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-5",
+      "object": "P4W1-film-C-top-5",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1159,
+        62,
+        1183,
+        74
+      ],
+      "visible_alpha_sha256": "ed148c6d6b974d5eae6eff6f2dd8254a90c99eab4200fa8363df3c736ab106af",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-6",
+      "object": "P4W1-film-C-top-6",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1357,
+        62,
+        1381,
+        74
+      ],
+      "visible_alpha_sha256": "ed6dcab4a5074408c422ec18127782e0124af51666e1337321e36f343c93b576",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-top-7",
+      "object": "P4W1-film-C-top-7",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1555,
+        62,
+        1579,
+        74
+      ],
+      "visible_alpha_sha256": "3cc0f055f773061fbddd62d838bdd45f1424a0323fa400966828f1c2d94c4c57",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-0",
+      "object": "P4W1-film-C-bottom-0",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        169,
+        1290,
+        193,
+        1302
+      ],
+      "visible_alpha_sha256": "1ad82b2cb5bdff87bc657b10f71372acb7b8d6e3e186e1dfec71cff1ee8ba491",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-1",
+      "object": "P4W1-film-C-bottom-1",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        367,
+        1290,
+        391,
+        1302
+      ],
+      "visible_alpha_sha256": "05ab4c68f47908c9eaf15d7a698bc99b4f1ea9e8bf559df91b949f33791d306b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-2",
+      "object": "P4W1-film-C-bottom-2",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        565,
+        1290,
+        589,
+        1302
+      ],
+      "visible_alpha_sha256": "8f9c833b5aec3b744c60aac984a099294a01f774ac42c863b8beac3038326517",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-3",
+      "object": "P4W1-film-C-bottom-3",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        763,
+        1290,
+        787,
+        1302
+      ],
+      "visible_alpha_sha256": "866d653525791e0f6030080084a54a7f10d1bd0976ab1e7906aaad7e89b0a936",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-4",
+      "object": "P4W1-film-C-bottom-4",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        961,
+        1290,
+        985,
+        1302
+      ],
+      "visible_alpha_sha256": "7d05a7fd06ad33499c1dc77d83b19bc61cc8f54d9371bde47ce609b2b83c3f1c",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-5",
+      "object": "P4W1-film-C-bottom-5",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1159,
+        1290,
+        1183,
+        1302
+      ],
+      "visible_alpha_sha256": "9adeeaa347800c408920fdf6fada84a6a12343504102a5af0c6189953065f809",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-6",
+      "object": "P4W1-film-C-bottom-6",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1357,
+        1290,
+        1381,
+        1302
+      ],
+      "visible_alpha_sha256": "19fefb4c0a6ed648b6734b6c6b95a1a5b7c47157e0bb9bd15f550ef0c039da8b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W1-film-C-bottom-7",
+      "object": "P4W1-film-C-bottom-7",
+      "window": "P4W1",
+      "visible_bounds_px": [
+        1555,
+        1290,
+        1579,
+        1302
+      ],
+      "visible_alpha_sha256": "4ce81000fdc9d935bdb46610d39f3b48fdd2b8f5e0d6e855f6b1050b5a623683",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-border-600.png",
+      "sha256": "a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d",
+      "native_px": [
+        3216,
+        2496
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3216,
+        2496
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-border-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          3216,
+          2496
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-frame",
+      "object": "P4W2-film-C-frame",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        70,
+        1338,
+        1678,
+        2426
+      ],
+      "visible_alpha_sha256": "fe6380fa39dde1e700775ec780b0c6e860dcaf2934a49d6ba88c002168c48c6d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1608,
+        1248
+      ],
+      "required_native_px_at_target": [
+        3216,
+        2496
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-0",
+      "object": "P4W2-film-C-top-0",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        169,
+        1346,
+        193,
+        1358
+      ],
+      "visible_alpha_sha256": "2e8ce6332f105c57cc23150bc63563b759a4fa4b9ca1a7fbeae945990f60ad0c",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-1",
+      "object": "P4W2-film-C-top-1",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        367,
+        1346,
+        391,
+        1358
+      ],
+      "visible_alpha_sha256": "16f4872d210917941170c370ff7c7c6f6ac9cd35fa5a462c6b8529e29b6f51d4",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-2",
+      "object": "P4W2-film-C-top-2",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        565,
+        1346,
+        589,
+        1358
+      ],
+      "visible_alpha_sha256": "8b238c7e1c1b51e5bc92ad88a2e33655a03b7ec3662a5c4b3b0c16b4be6e76ed",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-3",
+      "object": "P4W2-film-C-top-3",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        763,
+        1346,
+        787,
+        1358
+      ],
+      "visible_alpha_sha256": "63dc27fb76d7158df18b9db344d7ba4d6c3626d8f4a69bb1b609535da275a9e4",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-4",
+      "object": "P4W2-film-C-top-4",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        961,
+        1346,
+        985,
+        1358
+      ],
+      "visible_alpha_sha256": "1cf5999ab2f943b61ecfa309c69dea98f79b87b173aca75e54760edd20e70863",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-5",
+      "object": "P4W2-film-C-top-5",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1159,
+        1346,
+        1183,
+        1358
+      ],
+      "visible_alpha_sha256": "1c542a56cfcecfe3fa865594fe974e342422f09f1c0d2aff6b608558a5f5772c",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-6",
+      "object": "P4W2-film-C-top-6",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1357,
+        1346,
+        1381,
+        1358
+      ],
+      "visible_alpha_sha256": "09b2dcc25d2d236b1b94f8cfbe6aeb907fae41fb53a9a48535fee90043d890aa",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-top-7",
+      "object": "P4W2-film-C-top-7",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1555,
+        1346,
+        1579,
+        1358
+      ],
+      "visible_alpha_sha256": "530c60eaf02c41e6f803ba1778aa29397414ed4cf8ad2483185a2fbd4ef0b619",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-0",
+      "object": "P4W2-film-C-bottom-0",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        169,
+        2406,
+        193,
+        2418
+      ],
+      "visible_alpha_sha256": "9fb8e0c736e0a8b6a8af4309e65a0843291ac48bd0a1a629ed02d42046ae250e",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-1",
+      "object": "P4W2-film-C-bottom-1",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        367,
+        2406,
+        391,
+        2418
+      ],
+      "visible_alpha_sha256": "defe53b82ebfcc273fd10e4944694f4252a4d0ab9f350ea60054cc0e7ff0a567",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-2",
+      "object": "P4W2-film-C-bottom-2",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        565,
+        2406,
+        589,
+        2418
+      ],
+      "visible_alpha_sha256": "a4b70840b100078ec4f863d4d1e4e28a83923366415b79a157d5f8e7abecb652",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-3",
+      "object": "P4W2-film-C-bottom-3",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        763,
+        2406,
+        787,
+        2418
+      ],
+      "visible_alpha_sha256": "7c788be62d5616d32693d274e9f5bf54a3997a712ed22623a0bcfffca3e42305",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-4",
+      "object": "P4W2-film-C-bottom-4",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        961,
+        2406,
+        985,
+        2418
+      ],
+      "visible_alpha_sha256": "0b218102955f5e1c71884d6fcaa6dbe51aa8064a4ce2a23d13931dbac38e03fd",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-5",
+      "object": "P4W2-film-C-bottom-5",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1159,
+        2406,
+        1183,
+        2418
+      ],
+      "visible_alpha_sha256": "3e4f4a9a6421007ead6e3706a4e43fd7b18149c4cb3976bb48fc4b37f7b181e5",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-6",
+      "object": "P4W2-film-C-bottom-6",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1357,
+        2406,
+        1381,
+        2418
+      ],
+      "visible_alpha_sha256": "f29d9c1d299c83c7041c54e0e5fffa1cefebeb6f7233cb15b1383d3e0bab8e46",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-perforation-600.png",
+        "operation": "observed",
+        "evidence": "procedural-vector-frame-raster-grid-600ppi",
+        "output_px": [
+          48,
+          24
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P4W2-film-C-bottom-7",
+      "object": "P4W2-film-C-bottom-7",
+      "window": "P4W2",
+      "visible_bounds_px": [
+        1555,
+        2406,
+        1579,
+        2418
+      ],
+      "visible_alpha_sha256": "e1f4d550eaaca2744545e5ceb7260c94223f23fe5e42ef019a0c59d1d2d34f9f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page2-paper-tone",
+      "object": "page2-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P4W2-film-C-bottom-7",
+    "P4W2-film-C-bottom-6",
+    "P4W2-film-C-bottom-5",
+    "P4W2-film-C-bottom-4",
+    "P4W2-film-C-bottom-3",
+    "P4W2-film-C-bottom-2",
+    "P4W2-film-C-bottom-1",
+    "P4W2-film-C-bottom-0",
+    "P4W2-film-C-top-7",
+    "P4W2-film-C-top-6",
+    "P4W2-film-C-top-5",
+    "P4W2-film-C-top-4",
+    "P4W2-film-C-top-3",
+    "P4W2-film-C-top-2",
+    "P4W2-film-C-top-1",
+    "P4W2-film-C-top-0",
+    "P4W2-film-C-frame",
+    "P4W1-film-C-bottom-7",
+    "P4W1-film-C-bottom-6",
+    "P4W1-film-C-bottom-5",
+    "P4W1-film-C-bottom-4",
+    "P4W1-film-C-bottom-3",
+    "P4W1-film-C-bottom-2",
+    "P4W1-film-C-bottom-1",
+    "P4W1-film-C-bottom-0",
+    "P4W1-film-C-top-7",
+    "P4W1-film-C-top-6",
+    "P4W1-film-C-top-5",
+    "P4W1-film-C-top-4",
+    "P4W1-film-C-top-3",
+    "P4W1-film-C-top-2",
+    "P4W1-film-C-top-1",
+    "P4W1-film-C-top-0",
+    "P4W1-film-C-frame",
+    "P4W1-arrival-chaos-ride-offer-bubble01",
+    "P4W2-adela-own-canon02-independent",
+    "P4W2-daniel-own-canon02-independent",
+    "P4W2-petra-own-canon02-independent",
+    "P4W2-spike-own-canon02-independent",
+    "P4W2-background-decomposed",
+    "P4W1-adela-decomposed",
+    "P4W1-daniel-bike-decomposed",
+    "P4W1-spike-own-canon02-independent",
+    "P4W1-petra-own-canon02-independent",
+    "P4W1-background-decomposed"
+  ],
+  "reserve_shortfalls": [
+    "P4W1-film-C-frame",
+    "P4W1-arrival-chaos-ride-offer-bubble01",
+    "P4W2-adela-own-canon02-independent",
+    "P4W2-daniel-own-canon02-independent",
+    "P4W2-petra-own-canon02-independent",
+    "P4W2-spike-own-canon02-independent",
+    "P4W2-background-decomposed",
+    "P4W1-adela-decomposed",
+    "P4W1-daniel-bike-decomposed",
+    "P4W1-spike-own-canon02-independent",
+    "P4W1-petra-own-canon02-independent",
+    "P4W1-background-decomposed"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

@@ -44,6 +44,9 @@ class Composition:
 
     def get(self, page, window, max_size=1000, style=None, format=None, image=None):
         from . import web, web_views
+        # A window has one current composition. Explicit historical PNG reviews
+        # can still identify their original medium without changing that choice.
+        if image is None:style=None
         if web.wants_html(format, 'image/png'):
             info = self.service.workspace_window(page, window)
             if style is not None:

@@ -1,0 +1,60 @@
+{
+  "actual_new_hash_rows": 3,
+  "entries": [
+    {
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "record": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "operation": "observed",
+        "samples_per_output_pixel": [
+          1,
+          1
+        ],
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a"
+      }
+    },
+    {
+      "sha256": "75c1b417e9f8ee5b86170f57d33c95f758d704c2c4b72ace896cbeaf8c89c332",
+      "record": {
+        "path": "04_objects/backgrounds/foglar/p56w2-hug-empty-shed.png",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "operation": "observed",
+        "samples_per_output_pixel": [
+          1,
+          1
+        ],
+        "evidence": "actual built-in EMPTY environment native return; 00_draft/archive/p56w2-approved-hug-background-2026-12-18/creation-background01.json",
+        "returned_px": [
+          1536,
+          1024
+        ]
+      }
+    },
+    {
+      "sha256": "bb4e0a7b9a6d82811e700bf65675bc500656cc75bc8d3558bf003e708693aae8",
+      "record": {
+        "path": "03_composition/foglar/056/p56w2-approved-hug-context-LOCAL.png",
+        "output_px": [
+          1530,
+          1019
+        ],
+        "operation": "observed",
+        "samples_per_output_pixel": [
+          1,
+          1
+        ],
+        "evidence": "LOCAL technical shared-engine assembly of two immutable native units; assembly-recipe.json"
+      }
+    }
+  ],
+  "old_unrelated_rows_semantically_exact": true,
+  "new_MODEL_calls_for_registration": 0
+}

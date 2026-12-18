@@ -1,0 +1,176 @@
+{
+  "canvas": [
+    900,
+    1100
+  ],
+  "viewport": "close heads-to-nurse-waist crop; full two source layers retained in ORA",
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+    "sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "whole_translation": [
+      -470,
+      0
+    ],
+    "scale": 1,
+    "rotation_degrees": 0,
+    "source_bytes_exact": true
+  },
+  "nurse": {
+    "native": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-foreshortened-arms-native05.png",
+    "native_sha256": "ccffd2e0f02441401571bca9c4451fc915ce04328730a336e055912ee6a2d367",
+    "white_source": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-white-LOCAL05.png",
+    "white_sha256": "8a010a9ae768f24a23667e56563e9567054479cbdf2f59a31d37dc29fa034fd8",
+    "white_helper": "white-base 96/240, preserves full original alpha",
+    "whole_uniform_scale": 0.85,
+    "whole_image_plane_clockwise_rotation_degrees": 28,
+    "translation": [
+      224.03142021909696,
+      241.570384935412
+    ],
+    "source_anchor": [
+      350,
+      518
+    ],
+    "canvas_anchor": [
+      280,
+      770
+    ],
+    "rendering": "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-nurse-BACK-whole-transform-RENDERING05.png",
+    "rendering_size": [
+      1443,
+      1443
+    ],
+    "rendering_offset": [
+      -277,
+      241
+    ],
+    "sampling": "one whole-layer inverse affine BICUBIC, rendering-only; no part deformation/body/head paste/native edits"
+  },
+  "contacts": [
+    {
+      "label": "sponge-owned-lower",
+      "nurse_source": [
+        364,
+        500
+      ],
+      "canvas": [
+        297.6899912656454,
+        762.0776134264105
+      ],
+      "Daniel_source": [
+        768,
+        762
+      ],
+      "nurse_RGBA": [
+        253,
+        253,
+        253,
+        253
+      ],
+      "Daniel_RGBA": [
+        237,
+        237,
+        237,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    },
+    {
+      "label": "upper-support-glove",
+      "nurse_source": [
+        430,
+        414
+      ],
+      "canvas": [
+        381.54172246467976,
+        723.8714990607115
+      ],
+      "Daniel_source": [
+        852,
+        724
+      ],
+      "nurse_RGBA": [
+        255,
+        255,
+        255,
+        253
+      ],
+      "Daniel_RGBA": [
+        255,
+        255,
+        255,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    }
+  ],
+  "cloth_QA": {
+    "method": "manual conservative source cloth polygon, expanded4px; QA only, not a local editing mask or exact segmentation claim",
+    "source_polygon": [
+      [
+        998,
+        865
+      ],
+      [
+        943,
+        879
+      ],
+      [
+        855,
+        898
+      ],
+      [
+        804,
+        913
+      ],
+      [
+        753,
+        903
+      ],
+      [
+        740,
+        1010
+      ],
+      [
+        719,
+        1167
+      ],
+      [
+        798,
+        1188
+      ],
+      [
+        865,
+        1210
+      ],
+      [
+        978,
+        1218
+      ],
+      [
+        1035,
+        1208
+      ],
+      [
+        1040,
+        1110
+      ],
+      [
+        1046,
+        1044
+      ],
+      [
+        1023,
+        962
+      ],
+      [
+        1016,
+        912
+      ]
+    ],
+    "minimum_foreground_nurse_alpha_in_visible_ROI": 251,
+    "pixels_below_alpha245": 0,
+    "visual_QA": "rear head/neck/uniform, two gloves and one sponge, right-side abrasion washing, no visible towel edge in final close viewport; lower portion of scene outside viewport",
+    "coverage_scope": "within 900x1100 viewport; selected complete covered Daniel source retained behind nurse"
+  }
+}

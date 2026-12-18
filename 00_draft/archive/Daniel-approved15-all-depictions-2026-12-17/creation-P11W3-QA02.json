@@ -1,0 +1,135 @@
+{
+  "key": "P11W3-QA02",
+  "window": "P11W3",
+  "page": 11,
+  "parent": "03_composition/foglar/010_011/P10W3-current-canonA-upper-body-native01.png",
+  "parent_sha256": "30baa274681924b26976d45104d63857d7563068ac3370f88a017c425fc38a34",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "transparent": false,
+  "bbox": [
+    0,
+    0,
+    1293,
+    1216
+  ],
+  "old_layer": {
+    "key": "P10W3-current-canonA-whole-proposal01",
+    "id": "P10W3-current-canonA-whole-proposal01",
+    "window": "P11W3",
+    "image": "03_composition/foglar/010_011/P10W3-current-canonA-upper-body-native01.png",
+    "x": "81.92557565789474",
+    "y": "871.0",
+    "scale": "0.5863486842105263",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Návrh — Daniel podle uloženého A, celé ošetřovací okno",
+    "group": "Kánon A · návrh W3"
+  },
+  "layer_XML": "<layer key=\"P10W3-current-canonA-whole-proposal01\" id=\"P10W3-current-canonA-whole-proposal01\" window=\"P11W3\" image=\"03_composition/foglar/010_011/P10W3-current-canonA-upper-body-native01.png\" x=\"81.92557565789474\" y=\"871.0\" scale=\"0.5863486842105263\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Návrh — Daniel podle uloženého A, celé ošetřovací okno\" group=\"Kánon A · návrh W3\"><nativeSize width=\"1293\" height=\"1216\" /><clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" /></layer>\n    ",
+  "geometry_XML": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"82\" y=\"871\" />\n        <size width=\"758\" height=\"713\" />\n        <clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" />\n      </geometry>\n      ",
+  "description": "2026-12-15 — AUTOREM SCHVÁLENÁ KONTINUITA KÁNONU A, ZAPNUTÁ OBA POHLEDY. Kolmý pohled shora na Danielovu hlavu vlevo na polštáři, horní polovinu trupu a paže, tělo vede doprava mimo záběr u břicha. Danielova vlastní tvář, hranaté brýle a volné nepravidelné vlny podle uloženého společného A, žádná změna globální identity. Anatomicky pravé suché oděrky zůstávají na bližším rameni/paži/boku, levá strana čistá. Zdravotnice15 zezadu vlevo ošetřuje pravé rameno kleštičkami s vatou a druhou rukou podpírá jeho paži; Petra A zezadu vpravo natahuje bílou ochrannou rukavici. Tři fiktivní dospělí přesně18letí. Bez domýšlení spodního těla mimo záběr. Původní editovatelná Danielova myšlenka a PRÁSK se zachovávají zvlášť. Celé nové MODEL okno je kvalitativní návrh; není tvrzena pixelová shoda původního okolí nebo ostatních osob. Původní skladba zůstává uložená vypnutá.",
+  "whole": true,
+  "owners": [
+    {
+      "owner": "nurse",
+      "key": "P10W3-current-canonA-upper-body-native01",
+      "members": []
+    },
+    {
+      "owner": "daniel",
+      "key": "P10W3-current-canonA-upper-body-native01",
+      "members": []
+    },
+    {
+      "owner": "petra",
+      "key": "P10W3-current-canonA-upper-body-native01",
+      "members": []
+    }
+  ],
+  "members": [
+    "daniel"
+  ],
+  "status": "PENDING",
+  "operation": "builtin whole native unit EDIT to exact author-approved own Daniel15",
+  "actual_MODEL_parent": "03_composition/foglar/010_011/P10W3-current-canonA-upper-body-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/010_011/P10W3-current-canonA-upper-body-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P11W3-1-P10W3-current-canonA-upper-body-native01.png",
+      "sha256": "30baa274681924b26976d45104d63857d7563068ac3370f88a017c425fc38a34",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "bytes": 2829521,
+      "role": "ACTUAL WHOLE TARGET / immutable current native object or fused scene; source pose, crop, contacts and wardrobe",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P11W3-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "native_size": [
+        1344,
+        1536
+      ],
+      "bytes": 1405290,
+      "role": "EXACT author-approved15 own Daniel WHOLE+SAME HEAD, two unscaled native views; identity/proportions/chest-hair only, NOT standing pose or injuries/outfit",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P11W3-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "bytes": 1962154,
+      "role": "Own existing Petra/Spike identities only; old Daniel here NEVER overrides new15; existing4 native components",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P11W3-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, medium only; never its characters, poses or tent scene",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 8,
+  "prompt": "prompts/Daniel-approved15-all-depictions-2026-12-17/P11W3-QA02-EDIT-whole-specific.txt",
+  "prompt_sha256": "56b7be45bcc017157065272cd739a26934d6f4efe7b79cfee95ee8ae88c8e805",
+  "new_pixels_author_approved": false,
+  "working_activation_authorized": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "scene_context_policy": "actual visible whole target only, historical descriptions excluded to avoid scene transfer",
+  "output": "03_composition/foglar/010_011/P11W3-QA02-Daniel-approved15-migration-native01.png",
+  "sha256": "df7f8f59c7d2dece4c836696391ba9718f863a55979c1c129cd8084c29818042",
+  "output_bbox": [
+    0,
+    0,
+    1294,
+    1216
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-7941fe47-3172-4e0b-8a7f-d9aad67d5d22.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false
+}

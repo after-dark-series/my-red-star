@@ -1,0 +1,43 @@
+{
+  "author_request": "tady má být spike karovana košile a ocásek bubliny mimo hlavu",
+  "operation": "builtin isolated current Daniel wardrobe edit, not whole-scene generation",
+  "actual_model_calls_planned": 1,
+  "actual_image_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03.png",
+      "resolved": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03.png",
+      "sha256": "12fcff8efd60d952285f0778ea19eb3cdd3a4a8482819d330077232e6a00528b",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/inputs/Spike03-shirt-only-headless-native.png",
+      "resolved": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/inputs/Spike03-shirt-only-headless-native.png",
+      "sha256": "c0b68c2fc67412dd3c954b82d8ad2bbbb4ab7e71c3d835ae17c49505e5806cdf",
+      "native_size": [
+        510,
+        520
+      ]
+    }
+  ],
+  "prompt": "prompts/P7W6-Daniel-borrowed-Spike-check-shirt-edit01.md",
+  "prompt_sha256": "3530a46955cb7bd10efec87e6652bd24c62286e9c7a9e06900717fb9f6f529b6",
+  "scope": "P7W6 only, same drawing and pose, garment pattern replacement and independent geometric tail correction",
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "actual_model_calls": 1,
+  "actual_image_input_count": 2,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-dffae177-4fa2-4838-bf93-ac6c3cbd8f0e.png",
+  "output": "04_objects/daniel/foglar/P7W6-Daniel-borrowed-Spike-check-shirt-edit-native01.png",
+  "output_sha256": "8b770c8cba927948acdfea2bf80d998908e929b1668cca69c1780d3a21dd5c24",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "native_bytes_and_alpha_immutable": true,
+  "method": "builtin imagegen isolated-character wardrobe edit",
+  "blocked": false
+}

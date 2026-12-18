@@ -1,0 +1,276 @@
+{
+  "task": "P11-canon-correction-20261215",
+  "actual_builtin_attempts": 11,
+  "actual_direct_input_file_uses": 55,
+  "returned_images": 9,
+  "usable_candidates": 6,
+  "technical_QA_output_not_used": 2,
+  "moderation_blocked_no_image": 2,
+  "new_cards": [
+    {
+      "key": "P11W1-canon-20261215-petra-proposal01",
+      "old_key": "P10W6-Petra03-canonical-skirt-empty-hands-native01",
+      "window": "P11W1",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W1-petra.png",
+      "sha256": "61fd562723e1c0dbe008b17d06ea72f5ec82f23db1cdb24f7d79869560c56792",
+      "effective_ppi": 461.53846153846155,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/09-P11W1-Petra-fill/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/09-P11W1-Petra-fill.txt"
+    },
+    {
+      "key": "P11W2-canon-20261215-petra-proposal01",
+      "old_key": "P11W1-Petra03-canonical-skirt-laugh-no-towel-native01",
+      "window": "P11W2",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W2-petra.png",
+      "sha256": "cb372ba94aed53c7fd2f5b6ec61d0e61755545f5f1751f144581292a427e7e78",
+      "effective_ppi": 381.1090732549359,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/03-P11W2-Petra/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/03-P11W2-Petra.txt"
+    },
+    {
+      "key": "P11W3-canon-20261215-daniel-proposal01",
+      "old_key": "P11W2-Daniel15-buttoning-Spike-check-shirt-native01",
+      "window": "P11W3",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W3-daniel.png",
+      "sha256": "22766d15406003d2b1ee8f2bc8e80a4c3f3da5b6fc832f156d4f7e40bdaa22ad",
+      "effective_ppi": 461.5450668345877,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/06-P11W3-Daniel/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/06-P11W3-Daniel.txt"
+    },
+    {
+      "key": "P11W3-canon-20261215-petra-proposal01",
+      "old_key": "P11W2-Petra03-canonical-skirt-empty-hands-native01",
+      "window": "P11W3",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W3-petra.png",
+      "sha256": "e2e89273069c1a468be31d0f2728ea90225853e4234831fe313c0ea21753f454",
+      "effective_ppi": 411.19469590717847,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/05-P11W3-Petra/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/05-P11W3-Petra.txt"
+    },
+    {
+      "key": "P11W4-canon-20261215-joined-proposal02",
+      "old_key": "P11W3-retained-camp-Spike-Daniel-native-view01",
+      "extra_old_keys": [
+        "P11W3-sparse-ink-background-review-01",
+        "P11W3-existing-empty-camp-Petra-aperture01",
+        "P11W3-Petra03-canonical-skirt-walking-shoes-no-towel-native01"
+      ],
+      "window": "P11W4",
+      "subject": "backgrounds",
+      "image": "04_objects/backgrounds/foglar/P11W4-backgrounds-02.png",
+      "sha256": "8a8f4742628d2bcd8bf82868e9ee00eb367a07a7cb3ec04602212f720b0492c6",
+      "effective_ppi": 353.9772727272727,
+      "native_size": [
+        1869,
+        842
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/11-P11W4-joined/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/11-P11W4-joined.txt"
+    }
+  ],
+  "old_current_canons_preserved": true,
+  "graph_acyclic": true,
+  "all_old_render_layers_unchanged": true,
+  "all_original_window_XML_and_snapshots_preserved": true,
+  "candidate_native_bytes_unchanged": true,
+  "author_approval_required_before_activation": true,
+  "canonical_page_sha256": "5ccee589228de2eccf0f93a7fd54b17c3f8777252c20b1f045c1ebe36c41f90d",
+  "staged_page_sha256": "2624e9f334e7110f0ccb83b5a415988d42557ca9b1608314fe71f299c6cf8af9",
+  "staged_proof": "exports/P11-canon-correction-20261215/proposal/page11.png",
+  "live_page_RGBA_unchanged": true,
+  "pending_corrections": [
+    "P11W1 Daniel",
+    "P11W2 Daniel"
+  ],
+  "approval_rule": "AGENTS.md Artwork and naming: activate a replacement only after the author's approval of that candidate.",
+  "generation_method": "built-in image_gen",
+  "successful_prompt_files": [
+    "prompts/P11-canon-correction-20261215/09-P11W1-Petra-fill.txt",
+    "prompts/P11-canon-correction-20261215/03-P11W2-Petra.txt",
+    "prompts/P11-canon-correction-20261215/06-P11W3-Daniel.txt",
+    "prompts/P11-canon-correction-20261215/05-P11W3-Petra.txt",
+    "prompts/P11-canon-correction-20261215/11-P11W4-joined.txt"
+  ],
+  "selected_proposal_layers": 5,
+  "combined_registration_QA_not_used": 1,
+  "all_candidates": [
+    {
+      "key": "P11W1-canon-20261215-petra-proposal01",
+      "old_key": "P10W6-Petra03-canonical-skirt-empty-hands-native01",
+      "window": "P11W1",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W1-petra.png",
+      "sha256": "61fd562723e1c0dbe008b17d06ea72f5ec82f23db1cdb24f7d79869560c56792",
+      "effective_ppi": 461.53846153846155,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/09-P11W1-Petra-fill/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/09-P11W1-Petra-fill.txt"
+    },
+    {
+      "key": "P11W2-canon-20261215-petra-proposal01",
+      "old_key": "P11W1-Petra03-canonical-skirt-laugh-no-towel-native01",
+      "window": "P11W2",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W2-petra.png",
+      "sha256": "cb372ba94aed53c7fd2f5b6ec61d0e61755545f5f1751f144581292a427e7e78",
+      "effective_ppi": 381.1090732549359,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/03-P11W2-Petra/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/03-P11W2-Petra.txt"
+    },
+    {
+      "key": "P11W3-canon-20261215-daniel-proposal01",
+      "old_key": "P11W2-Daniel15-buttoning-Spike-check-shirt-native01",
+      "window": "P11W3",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W3-daniel.png",
+      "sha256": "22766d15406003d2b1ee8f2bc8e80a4c3f3da5b6fc832f156d4f7e40bdaa22ad",
+      "effective_ppi": 461.5450668345877,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/06-P11W3-Daniel/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/06-P11W3-Daniel.txt"
+    },
+    {
+      "key": "P11W3-canon-20261215-petra-proposal01",
+      "old_key": "P11W2-Petra03-canonical-skirt-empty-hands-native01",
+      "window": "P11W3",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W3-petra.png",
+      "sha256": "e2e89273069c1a468be31d0f2728ea90225853e4234831fe313c0ea21753f454",
+      "effective_ppi": 411.19469590717847,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/05-P11W3-Petra/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/05-P11W3-Petra.txt"
+    },
+    {
+      "key": "P11W4-canon-20261215-backgrounds-proposal01",
+      "old_key": "P11W3-retained-camp-Spike-Daniel-native-view01",
+      "window": "P11W4",
+      "subject": "backgrounds",
+      "image": "04_objects/backgrounds/foglar/P11W4-backgrounds.png",
+      "sha256": "7acefdad026120606e24be82d6bf24cd3118de9da5574a39c0f8b6b9c33120c6",
+      "effective_ppi": 353.8569424964937,
+      "native_size": [
+        1870,
+        841
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/07-P11W4-Daniel-camp/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/07-P11W4-Daniel-camp.txt"
+    },
+    {
+      "key": "P11W4-canon-20261215-petra-proposal01",
+      "old_key": "P11W3-Petra03-canonical-skirt-walking-shoes-no-towel-native01",
+      "window": "P11W4",
+      "subject": "petra",
+      "image": "04_objects/petra/foglar/P11W4-petra.png",
+      "sha256": "d0f14a70273629ce7d314b5644e61778418edb1a77ba537afa47bfd5d501a870",
+      "effective_ppi": 1111.111111111111,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/08-P11W4-Petra/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/08-P11W4-Petra.txt"
+    },
+    {
+      "key": "P11W4-canon-20261215-joined-proposal02",
+      "old_key": "P11W3-retained-camp-Spike-Daniel-native-view01",
+      "extra_old_keys": [
+        "P11W3-sparse-ink-background-review-01",
+        "P11W3-existing-empty-camp-Petra-aperture01",
+        "P11W3-Petra03-canonical-skirt-walking-shoes-no-towel-native01"
+      ],
+      "window": "P11W4",
+      "subject": "backgrounds",
+      "image": "04_objects/backgrounds/foglar/P11W4-backgrounds-02.png",
+      "sha256": "8a8f4742628d2bcd8bf82868e9ee00eb367a07a7cb3ec04602212f720b0492c6",
+      "effective_ppi": 353.9772727272727,
+      "native_size": [
+        1869,
+        842
+      ],
+      "creation_record": "00_draft/archive/P11-canon-correction-20261215/11-P11W4-joined/creation.json",
+      "prompt": "prompts/P11-canon-correction-20261215/11-P11W4-joined.txt"
+    }
+  ],
+  "wide_QA": {
+    "first_candidate": "04_objects/backgrounds/foglar/P11W4-backgrounds.png",
+    "status": "failed-tonal-transitions-with-historical-overlays",
+    "proof": "exports/P11-canon-correction-20261215/QA-first-wide-tonal-transitions.png",
+    "replacement": "One complete new scene from ORIGINAL current window, both own heads and shared canon; no failed candidate input or AI tile assembly."
+  },
+  "alternate_independent_PetraW4": "04_objects/petra/foglar/P11W4-petra.png",
+  "proposed_changes_only_in_windows": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "clip_antialias_fringe": {
+    "pixels_outside_geometric_aperture": 272,
+    "maximum_distance_px": 1,
+    "beyond_fringe_RGBA_unchanged": true
+  },
+  "current_canon_contracts_unchanged": true,
+  "visual_review": {
+    "status": "reviewed-working-proposals-awaiting-author",
+    "proof_sha256": "b79767e6d5079d9967fc62b38efbecf86cef39232542212db6e4e9fda75b40ad",
+    "candidate_sha256": {
+      "04_objects/petra/foglar/P11W1-petra.png": "61fd562723e1c0dbe008b17d06ea72f5ec82f23db1cdb24f7d79869560c56792",
+      "04_objects/petra/foglar/P11W2-petra.png": "cb372ba94aed53c7fd2f5b6ec61d0e61755545f5f1751f144581292a427e7e78",
+      "04_objects/daniel/foglar/P11W3-daniel.png": "22766d15406003d2b1ee8f2bc8e80a4c3f3da5b6fc832f156d4f7e40bdaa22ad",
+      "04_objects/petra/foglar/P11W3-petra.png": "e2e89273069c1a468be31d0f2728ea90225853e4234831fe313c0ea21753f454",
+      "04_objects/backgrounds/foglar/P11W4-backgrounds-02.png": "8a8f4742628d2bcd8bf82868e9ee00eb367a07a7cb3ec04602212f720b0492c6"
+    },
+    "selected_layer_keys": [
+      "P11W1-canon-20261215-petra-proposal01",
+      "P11W2-canon-20261215-petra-proposal01",
+      "P11W3-canon-20261215-daniel-proposal01",
+      "P11W3-canon-20261215-petra-proposal01",
+      "P11W4-canon-20261215-joined-proposal02"
+    ],
+    "reviewed": [
+      "complete final staged page proof",
+      "all returned native images",
+      "first wide candidate rejected for tonal transitions; complete replacement reviewed"
+    ],
+    "P11W1": "Own Petra identity revised; joined empty hands and gaze retained. Original Daniel remains after blocked technical retry.",
+    "P11W2": "Own Petra identity revised; laugh with right hand over mouth and rightward gaze retained. Original Daniel remains after blocked edit.",
+    "P11W3": "Both own identities revised; Daniel looks at fingers fastening one shirt button, nurse hand overlap retained; Petra hand on hip and upward-right gaze retained.",
+    "P11W4": "One native complete scene; no AI repair-crop assembly or visible tonal seams. Daniel has black rectangular glasses and borrowed check shirt. Petra carries two shoes in own right hand, wears own shoes and skirt; walking order and gestures retained. Surrounding linework is also part of this exact full-scene proposal.",
+    "author_approval": false,
+    "print_limitation": "Five selected working layers measure354–462 effective PPI, above300 minimum and below600 reserve. Exact native output bytes retained; no upscaling or production print approval."
+  }
+}

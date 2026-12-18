@@ -1,5 +1,13 @@
 # Shared object library
 
+## Vlastník každého obrázku
+
+Každý objekt má jednu vlastní složku. Celá spojená kresba, referenční list nebo podklad patří dominantní postavě či předmětu. Připojené rekvizity a vedlejší postavy zůstávají součástí tohoto obrázku. Při shodném zastoupení zvol jednoho vlastníka; není třeba vytvářet kopii pro každou postavu.
+
+`workday-refs` byla 17. 12. 2026 zrušena a všech 83 nativních PNG přemístěno beze změny bajtů. Vlastní referenční listy jsou u jednotlivých postav; společný čtyřčlenný kánon má zvoleného vlastníka Daniela. Technika původního pera patří stanu, vlak a batohy mají vlastní objekty. Tato organizace nemění schválení, identitu ani požadované samostatné vrstvy postav.
+
+Staré cesty v neměnných záznamech tvorby překládá `render.assets.resolve` podle `orchestrator/asset_relocations.json`. Přesný přesun a hash každého souboru je v `00_draft/archive/Workday-references-object-ownership-2026-12-17/relocations.json`. Nové zápisy používají současnou cestu vlastníka.
+
 On 2026-12-01 the author authorized deleting all disposable exports and the
 955 reviewed duplicate outputs, while retaining original and used artwork.
 Original RGB/native/pose source files from `exports/sources` and specifically

@@ -1,0 +1,86 @@
+{
+  "id": "02-P9W2-Petra",
+  "window": "P9W2",
+  "subject": "petra",
+  "members": [
+    "petra"
+  ],
+  "target_layer": "P9W2-approved-separated-petra01",
+  "target_image": "04_objects/petra/foglar/P9W2-departing-two-garments-separated-native01.png",
+  "target_transform": {
+    "key": "P9W2-approved-separated-petra01",
+    "id": "P9W2-approved-separated-petra01",
+    "window": "P9W2",
+    "image": "04_objects/petra/foglar/P9W2-departing-two-garments-separated-native01.png",
+    "x": "904.97767145135572",
+    "y": "156.0289734745059",
+    "scale": "0.4968729760651425",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "label": "Schváleno — Petra odchází s oběma kusy oděvu",
+    "layersDisabled": "false"
+  },
+  "output": "04_objects/petra/foglar/P9W2-petra.png",
+  "arguments": "cache/codex/P9-canon-correction-20261215/02-P9W2-Petra/arguments.json",
+  "prompt_file": "prompts/P9-canon-correction-20261215/02-P9W2-Petra.txt",
+  "prompt_sha256": "3e1c2fb539671026d3fc334644d0cc2b4af4ce9aa4d1a8e6e9ae8601b14dade4",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/P9W2-departing-two-garments-separated-native01.png",
+      "sha256": "04db0f5479ced6112f66b797581fc3aacc54b8f336d2fd141c2c9b52ab0e57b0",
+      "size": [
+        1254,
+        1254
+      ],
+      "bytes": 914425
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "size": [
+        166,
+        184
+      ],
+      "bytes": 47032
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "status": "returned-unapproved-candidate",
+  "attempt_counted": true,
+  "submitted_utc": "2026-12-15T11:14:01.731506+00:00",
+  "returned_utc": "2026-12-15T11:15:02.557408+00:00",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-aa54b3f9-7715-43eb-82aa-ebcd01bf0579.png",
+  "native_output": "04_objects/petra/foglar/P9W2-petra.png",
+  "native_sha256": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false,
+  "activated": false,
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ]
+}

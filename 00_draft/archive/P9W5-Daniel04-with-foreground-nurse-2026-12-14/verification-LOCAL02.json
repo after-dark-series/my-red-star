@@ -1,0 +1,123 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "operation": "LOCAL02 equal apparent standing height correction",
+  "status": "UNPLACED LOCAL02, exact author review pending",
+  "author_request": "Ano ale mají být stejně vysoký",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "actual_LOCAL_whitebases_or_erases": 0,
+  "actual_local_art_source_operands": 2,
+  "source_operands": [
+    {
+      "role": "Daniel",
+      "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "expected": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "exact": true
+    },
+    {
+      "role": "nurse",
+      "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+      "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+      "expected": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+      "exact": true
+    }
+  ],
+  "composition_canvas": [
+    1064,
+    1479
+  ],
+  "Daniel_native_PNG_member_byteexact": true,
+  "Daniel_full_canvas_all_rows_retained_at_scale1": true,
+  "nurse_whole_uniform_RENDERING_only": {
+    "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "whole_uniform_scale": 1.25,
+    "whole_position": [
+      -425,
+      7
+    ],
+    "rotation_degrees": 0,
+    "rendering_size": [
+      1568,
+      1568
+    ],
+    "rendering": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-equal-height-whole-RENDERING-LOCAL02.png",
+    "rendering_sha256": "3c5f9b9fee66b80a0310c52fc43f56dad6d94c2d204e425ca24e7fc9502e9049",
+    "native_pixels_alpha_hiddenRGB_unchanged": true,
+    "sampling": "Existing shared renderer whole-layer LANCZOS only; no source pixel/alpha edits"
+  },
+  "nurse_full_render_canvas_retained_in_ORA_even_beyond_viewport": true,
+  "two_independent_editable_art_layers": true,
+  "merged_reconstructed_RGBA_exact": true,
+  "outside_nurse_actual_alpha_pixels_exact_Daniel": true,
+  "height_placement_QA": {
+    "goal": "Comparable head size, same crown level and similar shoulder level; nurse laterally offset to keep Daniel face readable",
+    "Daniel_dark_head_top_y": 12,
+    "nurse_owned_alpha32_crown_top_y": 16,
+    "nurse_rendered_full_owned_alpha32_bbox": [
+      454,
+      9,
+      1148,
+      1568
+    ],
+    "manual_approximate_head_landmarks": {
+      "Daniel_head_ROI": [
+        440,
+        0,
+        850,
+        430
+      ],
+      "nurse_original_head_ROI": [
+        470,
+        0,
+        790,
+        330
+      ]
+    },
+    "physical_height_not_calibrated": "No shared visible footline/full figures; equal apparent height is a 2D qualitative correction, not a stature measurement"
+  },
+  "Daniel_face_ROI": [
+    565,
+    230,
+    800,
+    430
+  ],
+  "Daniel_face_ROI_changed_pixels": 1,
+  "Daniel_face_ROI_max_RGB_component_difference": 1,
+  "face_readability": "Visible and unobstructed qualitatively; one low-level overlay pixel in selected face ROI, so exact ROI identity is not claimed",
+  "visual_review": {
+    "final_review_actually_inspected": true,
+    "heads_at_same_approximate_level": true,
+    "head_sizes_comparable_qualitatively": true,
+    "same_whole_nurse_rear_to_reader_stands_foreground_left": true,
+    "Daniel_face_and_glasses_readable": true,
+    "nurse_partly_occludes_Daniel_rear_hair_and_raised_arm": true,
+    "previous_most_flank_visible_claim_not_carried_forward": "Upright foreground nurse now covers more of Daniel torso/right-flank injury; original full patient source remains exact behind her",
+    "working_hand_and_sponge_remain_hidden": "No visible contact or calibrated anatomical interaction claim"
+  },
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "prior_LOCAL01_exports_preserved_byteexact": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-foreground-review-LOCAL01.png": true,
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-two-editable-layers-LOCAL01.ora": true,
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-whole-uniform-RENDERING-LOCAL01.png": true
+  },
+  "no_native_pixel_alpha_hiddenRGB_edits_or_body_head_paste": true,
+  "no_activation_page_frozen_snapshot_catalog_lineage_plot_usage_globalcanon_or_print_writes": true,
+  "no_cleanup_removed_rasters_restored": true,
+  "previous_MODEL_creation_histories_retained_not_recounted": true,
+  "no_effective_PPI_physical_stature_or_print_certification": true,
+  "exports": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-equal-height-review-LOCAL02.png": "060270f88a2d44f8f7eb0446b6a34f10a2ac8433b60b1adf19a2ec911be16d48",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-equal-height-two-editable-layers-LOCAL02.ora": "55c9c1298e52191982673d508d62c3726b93d78071bf6324e30a8b948c7984f1",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-equal-height-whole-RENDERING-LOCAL02.png": "3c5f9b9fee66b80a0310c52fc43f56dad6d94c2d204e425ca24e7fc9502e9049"
+  }
+}

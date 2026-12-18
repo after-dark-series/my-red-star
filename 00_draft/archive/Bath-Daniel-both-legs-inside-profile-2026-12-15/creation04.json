@@ -1,0 +1,78 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "MODEL correction: Daniel BOTH legs/feet inside tub, natural side-profile lowering beside Adela; remove outside leg/foot and restore wall/floor",
+  "output": "03_composition/foglar/020_021/Bath-next-Daniel-side-profile-both-legs-inside-native04.png",
+  "sha256": "638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-cd1b8039-ac88-477e-8d71-9141d2186b4d.png",
+  "prompt": "prompts/Bath-Daniel-both-legs-inside-profile-2026-12-15/edit04.txt",
+  "prompt_sha256": "ed9608b72f687b8cca55d396bb80ef15245c2377a43692d1ae8c869a4076b04b",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/Bath-next-Daniel-natural-side-profile-entry-native03.png",
+      "role": "exact last-shown whole03 actual EDIT parent; both legs must be inside, retain natural side profile",
+      "sha256": "b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT approved own Daniel FIRST/Adela THIRD whole visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Daniel head/glasses/hair",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Adela head/face/hair",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+      "size": [
+        192,
+        182
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "actual_edit_parent": "03_composition/foglar/020_021/Bath-next-Daniel-natural-side-profile-entry-native03.png",
+  "actual_edit_parent_sha256": "b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "prior_calls_not_recounted": true,
+  "native_bytes_alpha_hiddenRGB_exact_to_returned": true,
+  "native_pixel_resampling_alpha_edit_head_paste": false,
+  "unplaced": true,
+  "author_exact_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "visual_QA": "Daniel clear side profile lowered inside tub beside Adela, lower body fully occluded by opaque water and near wall with both legs intended inside. No outside floor foot or leg crossing near wall; near hand rests lightly on rim, no two-arm spider dip. Hidden feet/knee geometry is not calibrated or directly visible. Adela rim-resting elbows/black opaque top, Daniel dark opaque shorts/soft torso/right superficial scuffs and own square glasses. Whole MODEL redraw, likeness/pose/perspective qualitative; no other-person pixel identity or calibrated anatomy claim."
+}

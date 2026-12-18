@@ -1,0 +1,117 @@
+{
+  "key": "P4W2-spike-petra-bike",
+  "window": "P4W2",
+  "page": 4,
+  "unit": {
+    "id": "spike-petra-bike",
+    "owner": "spike",
+    "members": [
+      "spike",
+      "petra",
+      "second-shared-bicycle",
+      "own-packs"
+    ],
+    "instruction": "JEN pravá VZDÁLENĚJŠÍ společná cyklistická skupina SPIKE+PETRA a JEDNO jejich celé kolo s vlastními dvěma batohy. Přesná původní jízda do hloubky, Petra sedí před ním na horní trubce rámu. Všechny jejich vlastní končetiny, boty a ruce patřící do skutečné skupiny, společný rám/řídítka/pedály/obě kola a otevřené výplety zachovej v plném původním výřezu. Není to nová dvojice a nepřidávej Daniela/Adélu nebo kus cesty.",
+    "transparent": true
+  },
+  "z": 1,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png",
+  "parent_sha256": "d26bc10b16eefc831fd3d0b631135157572cb4cc901291781f0a31a67a68a518",
+  "parent_native_size": [
+    1552,
+    1013
+  ],
+  "old_layer": {
+    "key": "P4W2-economical-Daniel-active",
+    "id": "P4W2-economical-Daniel-active",
+    "window": "P4W2",
+    "image": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png",
+    "x": "98",
+    "y": "1375.5",
+    "scale": "1",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P4W2-1-P4W2-economical-own-Daniel-native01.png",
+      "sha256": "d26bc10b16eefc831fd3d0b631135157572cb4cc901291781f0a31a67a68a518",
+      "bytes": 3205741,
+      "native_size": [
+        1552,
+        1013
+      ],
+      "role": "SKUTEČNÝ celý aktuální MODEL rodič: absolutní plátno, pózy, polohy a skutečně viditelné části",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P4W2-2-daniel-tent-ink-economical-canon-proposal-native01.png",
+      "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+      "bytes": 1509789,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "Přijatý nový vlastní zdravý Daniel: celá postava/tvář/brýle/tělesnost, ne stojící póza",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P4W2-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P4W2-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P4W2-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W2-spike-petra-bike.txt",
+  "prompt_sha256": "5a87f4aedb9c8fc80e69e58ace1e0d7cdb54c2236630021d3889908853e033f5",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

@@ -1,0 +1,11 @@
+$kind: http-request
+name: 145 watercolor-add
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor'
+method: POST
+order: 145000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"image\": \"04_objects/eli/watercolor/P12W1-eli.png\"\
+    \n}"
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

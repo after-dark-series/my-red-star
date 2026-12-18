@@ -1,0 +1,87 @@
+{
+  "task": "p16w1-daniel20-2026-12-18",
+  "stage": "independent-final-from-actual-illustrated-storyboard",
+  "subject": "petra",
+  "kind": "character",
+  "page": 16,
+  "window": 1,
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra (18 let) stojí vpravo za zdravotnicí. Hlavu a otevřené oči sklání doleva k ošetřování, mírný soustředěný výraz. Obě vlastní holé ruce u pasu drží jednu tmavou lahvičku: pravá u hrdla, levá pod dnem. Světlá košile se dvěma kapsami a vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé paže a ruce, obě nohy. Vlastní světlé vlny s přední loknou a nízkým culíkem, přirozené dospělé proporce. Bez dalších postav a pozadí ve vrstvě.",
+    "storyboard": {
+      "width": 1293,
+      "height": 1216,
+      "image": "04_objects/petra/storyboard/p16w1-petra.png",
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1293,
+          "height": 1216,
+          "pose": "standing",
+          "facing": "left"
+        }
+      ]
+    }
+  },
+  "actual_MODEL_parent": "04_objects/petra/storyboard/p16w1-petra.png",
+  "actual_parent_sha256": "287e399318458d60dacbb84f964524660c6b087fc96c532c073a0d0cffcc1b6b",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/432c89c121f843c7b8daff570bc8ce8863d17871be17353bab33f0335f4d1cd0/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/petra-final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "287e399318458d60dacbb84f964524660c6b087fc96c532c073a0d0cffcc1b6b",
+      "bytes": 1352480,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/petra-final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/petra-final-03-canon-petra.png",
+      "role": "avatar:petra",
+      "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+      "bytes": 382297,
+      "native_size": [
+        295,
+        874
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku petra (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1293 × 1216 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2376 × 2233 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPetra (18 let) stojí vpravo za zdravotnicí. Hlavu a otevřené oči sklání doleva k ošetřování, mírný soustředěný výraz. Obě vlastní holé ruce u pasu drží jednu tmavou lahvičku: pravá u hrdla, levá pod dnem. Světlá košile se dvěma kapsami a vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé paže a ruce, obě nohy. Vlastní světlé vlny s přední loknou a nízkým culíkem, přirozené dospělé proporce. Bez dalších postav a pozadí ve vrstvě.\nPŘÍLOHY:\n1. petra-final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. petra-final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. petra-final-03-canon-petra.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT LAYER: follow Image1 actual illustrated storyboard as the sole pose/layout drawing. Preserve its coherent complete shapes and owned props; all other unit descriptions below describe intended placement only, do not add another person. FULL original tent_ink is the pen family, OWN avatar identity/ordinary adult proportions only. Do not copy avatar pose/gaze or wardrobe when draft differs. No old finished scene or history is attached. No headpaste, part stretching, production resampling or invented source detail. Large quiet white planes, selective short directional hatches and lively BLACK pen, no photographic gradients, dense engraving, repeated mesh/honeycomb, lettering, frame, watermark or cream paper tint. Requested pixel/print contract above is a requirement, actual returned native dimensions are verified separately and never faked by upscaling.\nGenuine TRANSPARENT surroundings and gaps, NO white rectangle, matte halo, scene, furniture, floor shadow or other person. Skin and clothes interiors are OPAQUE WHITE/BLACK. Exactly ONE complete clothed adult18 person and only their own held props. Entire own limbs/hair/shoes or bare feet stay inside native canvas.\nONE complete fully clothed ADULT18 Petra standing at FAR RIGHT in three-quarter turn to LEFT, watching offscreen first-aid work down-left. Own oval face, light waves/front loose curl/LOW PONYTAIL; not the nurse's smooth bun. Eyes open looking DOWN-LEFT toward (450,740), small restrained concerned/attentive expression and closed mouth. Natural slim ordinary adult proportions, no giant head, muscular idealization or short legs.\nIn storyboard coords1294x1216: whole figure x990..1280,y55..1150, hair top around (1125,60), face around (1100,165), shoulders (1120,315), waist (1125,470), skirt hem around y720, both shoes at (1050,1130) and (1210,1140). Leave almost the entire LEFT area blank, keep complete hair/fingers/shoes INSIDE right edge.\nExactly TWO own bare hands in front of her waist holding ONE small dark medicine bottle upright, near (1080,470). Her own anatomical RIGHT hand on imageLEFT lightly holds the bottle neck/stopper; her LEFT palm on imageRIGHT supports the bottle base. Two connected forearms and hands, no gloves, third hand, extra bottle, cloth, curtain, bag or basket. Small quiet bottle, no readable label.\nLight opaque TWO-pocket button shirt with sleeves rolled to elbows, dark neckerchief with two tails, dark belt with rectangular buckle, plain dark skirt, white canvas lace-up shoes. No glasses, watch, nurse cross, neckcloth duplicated or extra ornament. No room, floor, cot, other person or shadow.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "requested_resolution": {
+    "output_px": [
+      2376,
+      2233
+    ],
+    "achieved_ppi": 600.0,
+    "target_ppi": 600.0,
+    "page_dpi": 300.0,
+    "factor": 2
+  },
+  "output": "04_objects/petra/foglar/p16w1-petra.png",
+  "finished_scene_or_history_attached": false
+}

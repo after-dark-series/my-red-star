@@ -34,7 +34,7 @@ test('Mac opens facing pages, turns by spread and keeps window links on their ow
   }
   await page.locator(`a[href="/${profile}/page/3/window/1"]`).click();
   await expect(page).toHaveURL(new RegExp(`/${profile}/page/3/window/1$`));
-  await expect(page.getByRole('link',{name:/^Layers/})).toBeVisible();
+  await expect(page.getByRole('link',{name:/^Foglar/})).toBeVisible();
   expect(await (await request.get('/__test__/state')).json()).toEqual(before);
 });
 

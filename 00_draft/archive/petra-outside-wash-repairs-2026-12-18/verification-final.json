@@ -1,0 +1,212 @@
+{
+  "request": "Oprav kromě umývárnu",
+  "status": "applied",
+  "excluded": "Main P7W1 outdoor washing-trough scene",
+  "excluded_page7_XML_exact": true,
+  "changes": [
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "windows": [
+        "P8W2",
+        "P8W3"
+      ],
+      "before_sha256": "e41cd1d501215311ed836752af5114c4d4f8e0c3d3c9a85eab0aa60171d52eb3",
+      "after_sha256": "6d4d36bbd116f5a9230a73ea16896d15c2b67d57b47bf865a47000700c5242cf",
+      "outside_target_windows_RGBA_exact": true,
+      "lettering_frames_other_window_nodes_exact": true,
+      "guard": "PASS",
+      "changed_bbox": [
+        903,
+        307,
+        1124,
+        1558
+      ]
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "windows": [
+        "P8W3"
+      ],
+      "before_sha256": "a7db34572e51bb2d7fc8d906fb52b1a082cdecce9ca9c3d45c5a7cf6056281c0",
+      "after_sha256": "6c0b9de30ac06c17f9c1a0ff74455ee55902701663968176aa1f8797eaba9704",
+      "outside_target_windows_RGBA_exact": true,
+      "lettering_frames_other_window_nodes_exact": true,
+      "guard": "PASS",
+      "changed_bbox": [
+        219,
+        1088,
+        420,
+        1404
+      ]
+    }
+  ],
+  "current_selected_Petra_natives": [
+    {
+      "image": "04_objects/petra/foglar/p8w2-petra-190.png",
+      "sha256": "b7be3642d7819c58ff7be6b4a4480be4a90fdd4cbb8f2dee322edf747867f617",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "image": "04_objects/petra/foglar/p8w3-petra-181.png",
+      "sha256": "b6ad24f6e267ab1397b20d3d4e2c48f36b3ba1beb651fca215736d5cb40133cd",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "image": "04_objects/petra/foglar/p8w3-petra-170.png",
+      "sha256": "6823b4c6aa1a452546c3f690ad428306e75bb88ed8b540a5fee4c7a4068503fb",
+      "size": [
+        1086,
+        1448
+      ]
+    }
+  ],
+  "MODEL_calls": 7,
+  "direct_native_file_uses": 19,
+  "MODEL_failures": 0,
+  "LOCAL_illustration_edits": 0,
+  "LOCAL_technical_assembly_boards": 3,
+  "protected_unlocks": 0,
+  "main_page_XML_writes": 0,
+  "other_pages_exact_at_publication": true,
+  "concurrent_prior_other_pages_preserved": [
+    "02_pages/page18.xml"
+  ],
+  "old_native_bytes_alpha_exact": true,
+  "new_native_bytes_alpha_immutable": true,
+  "frames_lettering_original": true,
+  "new_window_board_and_concise_draft": true,
+  "old_shared_sources_retained": true,
+  "decomposition": "Partial: genuine new independent Petra, actual original shared remainder via registered views; no fictitious independent other people.",
+  "native_registry_and_usage": "Actual native evidence and seven calls counted once; requested pixels not falsely claimed as returned.",
+  "new_global_canon_or_pixel_print_approval": false,
+  "no_new_XML_snapshots_or_archived_XML": true,
+  "review": "exports/reviews/petra-outside-wash-repairs-2026-12-18/index.html",
+  "saved_render_checks": [
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "window": "P8W2",
+      "saved_XML_and_fresh_render_exact_to_review": true
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "window": "P8W3",
+      "saved_XML_and_fresh_render_exact_to_review": true
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "window": "P8W3",
+      "saved_XML_and_fresh_render_exact_to_review": true
+    }
+  ],
+  "protected_manifest_checks": [
+    {
+      "page": "02_pages/page18.xml",
+      "window": "P18W1",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 10
+    },
+    {
+      "page": "02_pages/page56.xml",
+      "window": "P56W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 6
+    },
+    {
+      "page": "02_pages/page55.xml",
+      "window": "P55W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 5
+    },
+    {
+      "page": "02_pages/page15.xml",
+      "window": "P15W1",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 11
+    },
+    {
+      "page": "02_pages/page15.xml",
+      "window": "P15W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 11
+    },
+    {
+      "page": "02_pages/page17.xml",
+      "window": "P17W1",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 5
+    },
+    {
+      "page": "02_pages/page17.xml",
+      "window": "P17W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 9
+    },
+    {
+      "page": "02_pages/page16.xml",
+      "window": "P16W1",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 9
+    },
+    {
+      "page": "02_pages/page16.xml",
+      "window": "P16W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 7
+    },
+    {
+      "page": "02_pages/page13.xml",
+      "window": "P13W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 10
+    },
+    {
+      "page": "02_pages/deferred/swimming-before-Spike-disappearance/page11.xml",
+      "window": "P11W3",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 5
+    },
+    {
+      "page": "02_pages/deferred/second-check/page17.xml",
+      "window": "P17W4",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 8
+    },
+    {
+      "page": "02_pages/deferred/second-check/page17.xml",
+      "window": "P17W5",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 8
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "window": "P6W2",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 10
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "window": "P6W4",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 20
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "window": "P6W5",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 9
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "window": "P6W6",
+      "all_manifest_native_SHA256_exact": true,
+      "native_count": 7
+    }
+  ],
+  "protected_windows_checked": 17
+}

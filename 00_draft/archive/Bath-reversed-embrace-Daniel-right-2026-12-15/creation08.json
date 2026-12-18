@@ -1,0 +1,119 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "MODEL edit: turned alternative Daniel RIGHT / Adela LEFT, closed clasp/no eye contact/D slightly higher, same bath and anatomical RIGHT scuffs",
+  "output": "03_composition/foglar/020_021/Bath-next-reversed-embrace-Daniel-right-Adela-left-QA-native08.png",
+  "sha256": "86500f0c1d8991140d80048eacee4cda26cb432c985ca15e1640242b9853b616",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-a6695bcb-00c8-4b48-83a7-d6dd32fe634e.png",
+  "prompt": "prompts/Bath-reversed-embrace-Daniel-right-2026-12-15/edit08.txt",
+  "prompt_sha256": "97255cb08c74f06ca12d42885e671c2d93348a70369bef263da9bd7c3cac4997",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07.png",
+      "role": "exact last-shown whole07 actual EDIT parent, reversed relative layout only; Daniel RIGHT/Adela LEFT, closed clasp/no eye contact/D slightly higher",
+      "sha256": "db9d7bfeef741203db4d55e5f2b22df95f5d75cd718a73f01bb0fce0546cd460",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "role": "SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling; two original native components",
+      "sha256": "e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb",
+      "size": [
+        440,
+        240
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "role": "actual adult metal tub shape/proportions ONLY, larger interpretation requested",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "size": [
+        891,
+        900
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "actual_edit_parent": "03_composition/foglar/020_021/Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07.png",
+  "actual_edit_parent_sha256": "db9d7bfeef741203db4d55e5f2b22df95f5d75cd718a73f01bb0fce0546cd460",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "native_component_sources": 6,
+  "head_board_recipe": "00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json",
+  "head_board_reused_byteexact": true,
+  "actual_tool_physical_inputs": [
+    {
+      "logical_source": "03_composition/foglar/020_021/Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/020_021/Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-reversed-embrace-Daniel-right-2026-12-15/inputs/01-Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07.png",
+      "sha256": "db9d7bfeef741203db4d55e5f2b22df95f5d75cd718a73f01bb0fce0546cd460",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-reversed-embrace-Daniel-right-2026-12-15/inputs/02-Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-reversed-embrace-Daniel-right-2026-12-15/inputs/03-Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "sha256": "e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/tent/ink/tent_ink.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-reversed-embrace-Daniel-right-2026-12-15/inputs/04-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-reversed-embrace-Daniel-right-2026-12-15/inputs/05-stara-stodola-171x70x40-b3299.jpg",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "byteexact": true
+    }
+  ],
+  "MODEL_preprocessing_calls": 0,
+  "prior_calls_not_recounted": true,
+  "native_bytes_alpha_hiddenRGB_exact_to_returned": true,
+  "native_pixel_resampling_alpha_edit_head_paste": false,
+  "unplaced": true,
+  "author_exact_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "visual_QA": "Daniel RIGHT / Adela LEFT, tight clasp/no eye contact/D slightly higher and same long bath/barn geography achieved. Internal QA: small dark abrasion drawn on camera-near anatomical LEFT forearm, contrary to right-only injury continuity. Retain as internal QA intermediate, not author rejected and never active; targeted MODEL correction09 needed."
+}

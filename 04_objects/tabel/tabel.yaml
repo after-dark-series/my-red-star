@@ -1,0 +1,300 @@
+version: 2
+name: tabel
+kind: prop
+path_base: repository
+styles:
+  foglar:
+    P5W4-pripravny-stolek-08:
+      image: 04_objects/tabel/foglar/p19w2-tabel.png
+      sha256: b2181634c3869009d488ae10199cbbb3b1a6be731297e2e461f808d2a8964b40
+      native_size:
+      - 1294
+      - 1216
+      alpha_bounds:
+      - 33
+      - 19
+      - 1294
+      - 1216
+      visible_alpha_bounds:
+      - 899
+      - 985
+      - 1294
+      - 1216
+      alpha_extrema:
+      - 0
+      - 255
+      status: generated
+      content: scenery-layer
+      description: tabel — bez misky a pinzety
+      native_bytes_alpha_unchanged: true
+      owned_contact_props: []
+      referenced_in:
+      - page: 02_pages/page19.xml
+        window: P19W2
+        object: tabel
+        role: scene-reference
+        active: true
+      - page: 02_pages/page19.xml
+        window: P19W2
+        object: P11W1-extracted-pripravny-stolek
+        role: active-render-layer
+        active: true
+      - page: 02_pages/page8.xml
+        window: P8W2
+        object: tabel
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-author-requested-independent-decomposition
+        generated_at: '2026-11-22'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a203a9-9f3b-7c73-a014-5a0777a0cc56/exec-2547f954-c39e-4b41-88b8-38841276e9e4.png
+        parent_image: 03_composition/foglar/004_005/P5W4-07.png
+        parent_sha256: a4aa08be4da6fe80709e791ff041fe5e4698bd7094a863344265788e386d1474
+        prompt: prompts/P5W4-decomposition-08.md
+        prompt_section: pripravny-stolek
+        prompt_sha256: 08c4aface3fe48c4bd15446a6e9c85dd62ec3b0ee29cdb8d914bddd9b492b82a
+        creation_record: 00_draft/storyplot/P5W4-decomposition-08/creation.json
+        author_subdivision: 00_draft/storyplot/P5W4-decomposition-08/author-subdivision.json
+        page_registration:
+          key: P5W4-extracted-pripravny-stolek
+          id: P5W4-extracted-pripravny-stolek
+          window: P5W4
+          image: 04_objects/pripravny-stolek/foglar/P5W4-pripravny-stolek-08.png
+          x: '-42.49523026315785'
+          y: '1534.2800000000002'
+          anchor: top_left
+          scale: '0.6839802631578947'
+          kind: object
+          disabled: 'false'
+          layersDisabled: 'false'
+          label: Přípravný stolek — bez misky a pinzety
+        limits: Native bytes and alpha preserved; minor generative contour changes,
+          hidden parts reconstructed; no pixel-identity claim.
+        clip:
+          x0: '80'
+          y0: '1649'
+          x1: '842'
+          y1: '2366'
+        placement_revision: 00_draft/storyplot/P5W4-nurse-scale-11/working-use.json
+      approval:
+        status: author-requested-working-use
+        instruction: dekompozice na vrstvy myslím že může být každá postava samostane
+        source_composition_07_author_approved: true
+        new_visual_approval_inferred: false
+        production_print_approved: false
+      review:
+        active_working_use: true
+        effective_source_bound_ppi: 438.6091473091906
+        target_ppi: 600
+        production_print_approved: false
+        placement_instruction: to same pro P5W4
+      current_use:
+        page: 02_pages/page8.xml
+        window: P8W1
+        active: true
+        layer: P8W1-extracted-pripravny-stolek
+        disabled_both_modes: false
+        xy:
+        - -42.49523026315785
+        - -25.7199999999998
+        scale: 0.6839802631578947
+        clip:
+        - 80.0
+        - 89.0
+        - 842.0
+        - 804.0
+        record: 00_draft/archive/P8W1-standard-skirt-2026-12-08/placement18.json
+        native_layers_primary: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P4W2-pripravny-stolek-02:
+      image: 04_objects/tabel/foglar/p14w2-tabel.png
+      description: tabel samostatně vyjmuté z vybrané kompozice P4W2-03 podle výslovného
+        autorského dělení; vlastní poloha a kontakty obnovené jen v XML.
+      status: generated
+      content: object-layer
+      sha256: a095ac51dc391b6312402652cc51e8964d4c83b17c11c6e2be778e3a09f380cb
+      native_size:
+      - 1409
+      - 1116
+      alpha_bounds:
+      - 87
+      - 85
+      - 1409
+      - 1116
+      alpha_extrema:
+      - 0
+      - 255
+      referenced_in:
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: tabel
+        role: scene-reference
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: P9W4-extracted-pripravny-stolek
+        role: active-render-layer
+      provenance:
+        type: built-in-imagegen-explicit-independent-decomposition
+        generated_at: '2026-11-21'
+        source_composition: 03_composition/foglar/004_005/P4W2-03.png
+        source_composition_sha256: 73e31b79a306670835408cd772999125d0a84084ac3aadb97c9a17d68c47a5f5
+        source_canvas:
+        - 1293
+        - 1216
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1ffc7-0198-7d22-a8d1-6a713975a526/exec-525ed672-fbaa-4105-85b4-0f8caf551da2.png
+        returned_canvas:
+        - 1409
+        - 1116
+        prompt: prompts/P4W2-decomposition-03.md
+        prompt_sha256: 03316e136d921591a97cea421e53c1441ba38aac1172a6dca9b2404a20baffd5
+        prompt_section: pripravny-stolek
+        generation_prompt_sha256: 5697bab7cde65cb3be6da8554400e23df76cfe12d9fd58a664d736efe67f24e9
+        original_snapshot_member: pripravny-stolek
+        author_split: Every figure independently, furniture and tent separately; author
+          explicitly requested for P4W2 only.
+        registration:
+          scale: 0.982
+          tx: -13
+          ty: 131
+          match_score: 2652
+          source_roi:
+          - 225
+          - 1000
+          - 600
+          - 1216
+        sampling: Native returned bytes and alpha preserved; no crop, resampling,
+          interpolation or pixel editing. Actual return canvas recorded; page-level
+          projection only.
+        print_role: Working extraction; 600 effective PPI target and print approval
+          remain pending.
+      review:
+        status: working-layers-visual-check-complete
+        active_in_pages: true
+        comparison: 00_draft/storyplot/P4W2-decomposition-03/comparison-first.jpg
+        frame_check: passed
+        scope: Original poses, contact props and camera retained; minor redrawn contours
+          and hatching differ. Original composition preserved.
+    P2W1-pripravny-stolek:
+      image: 04_objects/tabel/foglar/p8w1-tabel-02.png
+      description: tabel s vybavením — boční kamera. Registrované celé plátno stejné
+        projekce; průhledné okolí, zachované bílé vnitřní plochy.
+      status: generated
+      content: object-layer
+      view: interior
+      native_size:
+      - 1536
+      - 1024
+      sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+      alpha_bounds:
+      - 445
+      - 224
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-pripravny-stolek
+        role: inactive-render-history
+      - page: 02_pages/page4.xml
+        window: P4W5
+        object: tabel
+        role: historical-scene-reference
+      - page: 02_pages/page5.xml
+        window: P5W1
+        object: tabel
+        role: scene-reference
+      provenance:
+        type: built-in-imagegen-registered-layer-extraction
+        generated_at: '2026-11-20'
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-c1f26b5b-e9a4-4eee-807b-7ad419ac0f4b.png
+        source_at_creation: 04_objects/tent/corbusier/tent-interior-03.png
+        source: 04_objects/tent/foglar/tent-interior-03.png
+        source_sha256: 8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf
+        target: interior-table
+        full_canvas:
+        - 1536
+        - 1024
+        background: transparent
+        white_interiors: opaque
+        prompt_file: prompts/tent-layers-04.md
+        prompt_variant: interior-table
+        prompt_file_sha256: 3522a69c2a885289df9e0f156ec39154e7b165a1559bdcce8c36071fd5f4f80b
+        generation_prompt_sha256: a836e1b52567ad771d955d8a3085be6da3d386575a170c33f9e6e28e10cc7b10
+        sampling: Copied byte-for-byte from the native built-in ImageGen output; same
+          full canvas, no resizing or interpolation.
+        print_role: Editable working layer; no print approval. Page placement and
+          visibility belong to canonical XML.
+        image_at_creation: 04_objects/pripravny-stolek/corbusier/P2W1-pripravny-stolek.png
+      contents: Visible table and the supplies resting on it are one group; exterior
+        projection also retains the bucket below.
+      path_history:
+      - image: 04_objects/pripravny-stolek/corbusier/P2W1-pripravny-stolek.png
+        sha256: 8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361
+        moved_to: 04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png
+        date: '2026-11-20'
+        reason: Author renamed the project drawing folder from corbusier to foglar;
+          image bytes unchanged.
+    P3W2-pripravny-stolek-03:
+      image: 04_objects/tabel/foglar/p11w1-tabel.png
+      description: Původní tabel z P2W4 v přesné registraci, bez velkého lavoru a
+        bez džbánu, který právě používá Petra. Kufřík, malá lahvička a látky zůstávají.
+      status: generated
+      content: object-layer
+      native_size:
+      - 1536
+      - 1024
+      sha256: 89df0adee8db1a3481e3a1799442ffe89145259d71920af0115feaff2d6e5284
+      alpha_bounds:
+      - 0
+      - 21
+      - 1536
+      - 1024
+      alpha_extrema:
+      - 0
+      - 254
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: tabel
+        role: previous-scene-reference
+      - page: 02_pages/page5.xml
+        object: P5W2-pripravny-stolek
+        role: inactive-render-history
+        window: P5W2
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: tabel
+        role: previous-scene-reference
+      - page: 02_pages/page6.xml
+        window: P6W4
+        object: P6W4-pripravny-stolek
+        role: prepared-render-layer
+      - page: 02_pages/page7.xml
+        window: P7W5
+        object: tabel
+        role: previous-scene-reference
+        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
+        previous_live_location:
+          page: 02_pages/page8.xml
+          window: P8W1
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
+      provenance:
+        type: built-in-imagegen-object-layer
+        generated_at: '2026-11-21'
+        prompt_file: prompts/P3W2-p2w4-camera-layers-03.md
+        prompt_file_sha256: 741d0955a2b63968db15c3e7a5c6d026e0475ec2b68033e0922cffd28f122c5c
+        sampling: Native ImageGen PNG copied byte-for-byte; no resizing or interpolation.
+          Placement belongs to page XML.
+        original_source_image: /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-0f6e65f1-796a-4f16-9493-16dacf5ebd60.png
+        generation_prompt_sha256: 54aa7a8beccec0da82305c422aa1a22111f24244f18eb89b587b2ac939402d62
+        references:
+        - source: 04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek.png
+          sha256: 3c02d547dd48780b5dacf44a9da49a3261a5dce714518b7da0fe4582b082b7ad
+style_reference: 04_objects/tent/ink/tent_ink.png

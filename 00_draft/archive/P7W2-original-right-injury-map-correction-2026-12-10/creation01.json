@@ -1,0 +1,76 @@
+{
+  "attempt": 1,
+  "status": "successful-unplaced-preview",
+  "prompt": "prompts/P7W2-original-right-injury-map-correction-2026-12-10/01-restore-original-right-flank-and-leg-map.txt",
+  "submitted_prompt_sha256": "70b61035842aa92f4799376bffed976fdefb7d03373adafa889f6f57390376d3",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P7W2-single-shirt-sleeve-correction-2026-12-10/P7W2-single-short-sleeve-native01.png",
+      "role": "EDIT target exact latest single-sleeve own four-person scene",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-single-shirt-sleeve-correction-2026-12-10/P7W2-single-short-sleeve-native01.png",
+      "sha256": "ed3d37549ad3084888b421768da1b59b991424b466b4ddaecea22a4b0a9a4393",
+      "native_size": [
+        1294,
+        1216
+      ]
+    },
+    {
+      "source": "04_objects/daniel/foglar/daniel-injured-avatar-01.png",
+      "source_sha256": "fd210ac6eda175e5f56edd2ec89c5bb00148a846ee82ef2b59f97d71936cf801",
+      "crop_box": [
+        255,
+        280,
+        570,
+        735
+      ],
+      "path": "cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/LOCAL-original-HEADLESS-right-torso-injury-only.png",
+      "sha256": "a99f3343298b7a37d8b577279f789bdfd8dcfc91feacb9eb2e357596289a53ef",
+      "native_size": [
+        315,
+        455
+      ],
+      "mode": "RGBA",
+      "role": "Original right shoulder/arm/lateral flank injury extent only; no head/identity/clothing transfer",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/LOCAL-original-HEADLESS-right-torso-injury-only.png"
+    },
+    {
+      "source": "04_objects/daniel/foglar/daniel-injured-avatar-01.png",
+      "source_sha256": "fd210ac6eda175e5f56edd2ec89c5bb00148a846ee82ef2b59f97d71936cf801",
+      "crop_box": [
+        300,
+        820,
+        510,
+        1400
+      ],
+      "path": "cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/LOCAL-original-HEADLESS-right-leg-injury-only.png",
+      "sha256": "b9320a955f904cf68c8e9546aa6a82d25584b97299780f7997d5e27cfa83319c",
+      "native_size": [
+        210,
+        580
+      ],
+      "mode": "RGBA",
+      "role": "Original right thigh/knee/shin/lateral calf injury extent only; no head/identity/clothing/pose transfer",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/LOCAL-original-HEADLESS-right-leg-injury-only.png"
+    },
+    {
+      "path": "03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+      "role": "Approved previous-window PEN and same damaged garment continuity only",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+      "sha256": "60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b",
+      "native_size": [
+        1294,
+        1216
+      ]
+    }
+  ],
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-7decc766-0694-4c2a-9fa2-714c5141ba55.png",
+  "native_output": "cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/P7W2-original-right-injuries-native01.png",
+  "native_sha256": "416065f8a735b8e8b1d67b217fa3e39756a2f86d30981a412a92424f46c66cf0",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "Broad dry right lateral flank below ribs to waist, naturally occluded partly by own resting right arm. Dry right shoulder/arm/outer thigh/knee/shin scrapes on IMAGE LEFT, other side healthy. One left short sleeve and Spike grips preserved qualitatively. Other regenerated pixels not claimed identical."
+}

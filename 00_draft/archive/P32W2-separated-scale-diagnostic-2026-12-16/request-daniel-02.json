@@ -1,0 +1,66 @@
+{
+  "task": "P32W2-separated-scale-diagnostic-2026-12-16",
+  "subject": "daniel",
+  "operation": "MODEL whole Daniel pose correction for below-knee low-tub support; actual parent diagnostic Daniel01; no headpaste",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native01.png",
+  "prompt": "prompts/P32W2-separated-scale-diagnostic-2026-12-16/02-daniel.txt",
+  "prompt_sha256": "05c5536b81840c755c965479f86b209e34b23c4c11fda02e9ae16378e223fa5e",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-02-1-P32W2-separated-scale-daniel-native01.png",
+      "sha256": "19b0c5b3c78970f0e0a978f07b13b679c3c249b12a569de8be405be1496eddc2",
+      "native_size": [
+        973,
+        1616
+      ],
+      "bytes": 1281162,
+      "role": "EDIT TARGET: actual full diagnostic Daniel01 native, including completed legs; preserve body scale and own appearance while redrawing connected whole pose"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-02-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "DIRECT current OWN Daniel whole and SAME head; two native components"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/vana/foglar/P20W2-long-adult-tub-photo-informed-native03.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-02-3-P20W2-long-adult-tub-photo-informed-native03.png",
+      "sha256": "356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 1172527,
+      "role": "Existing independent long tub, height/perspective context ONLY, no output tub"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-02-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL original PEN TECHNIQUE ONLY"
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 5,
+  "author_scope": "separate layers and correct tub/person physical scale after author rejected whole01 relation",
+  "hidden_parts_reconstructed": true,
+  "production_activation": false,
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

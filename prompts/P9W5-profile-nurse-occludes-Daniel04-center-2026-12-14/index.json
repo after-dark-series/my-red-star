@@ -1,0 +1,226 @@
+{
+  "task": "P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14",
+  "mode": "built-in image_gen independent nurse then native whole-layer composition",
+  "latest_author_request": "Já jsem to myslel tak, že by jakoby levou rukou něco ošetřovala a nakláněla se možná lehce doprava a mluvila na Petru, jo, aby byly v nějakým... Takhle jsou jako dvě sochy vedle sebe, jako aby měla nějaká interakce.",
+  "actual_builtin_requests": 4,
+  "actual_direct_file_uses": 19,
+  "successful_available_outputs": 4,
+  "blocked_requests": 0,
+  "current_native_attempt": 4,
+  "calls": [
+    {
+      "attempt": 1,
+      "request": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/request01.json",
+      "prompt": "prompts/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/01-own-nurse15-true-left-profile-independent.txt",
+      "prompt_sha256": "4ac90a1adcc19ec88481f6ec5b91085bb8cbc389ae183d37d6891c73683d17e8",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original pen technique only"
+        },
+        {
+          "path": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+          "sha256": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+          "role": "actual existing rear nurse pose edit target; change to true side profile"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "role": "direct own whole nurse15 identity and uniform"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "role": "same own approved nurse15 head"
+        }
+      ],
+      "status": "successful independent profile; whole-layer placement QA in progress",
+      "native_output": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-independent-native01.png",
+      "native_sha256": "4c5eeda0ba6c66c73b3e1f4734662c3757675c690e790c2a9d23dcfe1e6e8044"
+    },
+    {
+      "attempt": 2,
+      "request": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/request02.json",
+      "prompt": "prompts/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/02-own-nurse15-profile-small-natural-forward-inclination.txt",
+      "prompt_sha256": "798bb4e401edb1ae7510332ab991715faf1406f8d6e16565a04bca2bbca3ec3d",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original pen technique only"
+        },
+        {
+          "path": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-independent-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-independent-native01.png",
+          "sha256": "4c5eeda0ba6c66c73b3e1f4734662c3757675c690e790c2a9d23dcfe1e6e8044",
+          "role": "actual successful independent profile01 edit target, pose refinement only"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "role": "direct own whole nurse15 identity and uniform"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "role": "same own approved nurse15 head"
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "exact current Daniel04 layout CONTEXT ONLY; no patient output or pixel edit"
+        }
+      ],
+      "status": "successful independent profile; subsequent author requests active LEFT-hand treatment and conversation with Petra",
+      "native_output": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-inclination-independent-native02.png",
+      "native_sha256": "59865e765d8cc224651f591c297d9870e9eb7d8ffd03aaa6b97af829023bec07"
+    },
+    {
+      "attempt": 3,
+      "request": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/request03.json",
+      "prompt": "prompts/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/03-own-nurse15-LEFT-treatment-speaks-Petra-lean-RIGHT.txt",
+      "prompt_sha256": "ca404a4d176890b17f3af6f0ac58b7b928b8514d75814577424a8975743aee1c",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original pen technique only"
+        },
+        {
+          "path": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-inclination-independent-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-inclination-independent-native02.png",
+          "sha256": "59865e765d8cc224651f591c297d9870e9eb7d8ffd03aaa6b97af829023bec07",
+          "role": "exact last-shown nurse profile02 pose EDIT TARGET; author clarifies active interaction"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "role": "direct own whole nurse15 identity and uniform"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "role": "same own approved nurse15 head"
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "exact current Daniel04 layout CONTEXT ONLY; no patient output or pixel edit"
+        }
+      ],
+      "status": "successful internal interaction parent; working-side correction required before final placement",
+      "native_output": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-speaking-interaction-internal-native03.png",
+      "native_sha256": "c76050eb9ef500c4adbda1044952c3f6d70d2f2a86fe33dac34e7b3f2e355713"
+    },
+    {
+      "attempt": 4,
+      "request": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/request04.json",
+      "prompt": "prompts/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/04-own-nurse15-ANATOMICAL-LEFT-cross-body-treatment.txt",
+      "prompt_sha256": "85b8ef9fd4605dd0699e1e07751d403d5da81178703e17f3ddeb4ff6a0e490af",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original pen technique only"
+        },
+        {
+          "path": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-speaking-interaction-internal-native03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-speaking-interaction-internal-native03.png",
+          "sha256": "c76050eb9ef500c4adbda1044952c3f6d70d2f2a86fe33dac34e7b3f2e355713",
+          "role": "actual successful speaking pose03 edit target; correct working arm anatomy"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "role": "direct own whole nurse15 identity and uniform"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "role": "same own approved nurse15 head"
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "exact current Daniel04 layout CONTEXT ONLY; no patient output or pixel edit"
+        }
+      ],
+      "status": "successful-UNPLACED final active interaction proposal, exact author review pending",
+      "native_output": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-LEFT-treatment-speaks-Petra-native04.png",
+      "native_sha256": "6e019354b3c8bb9fa39a63cc7962948c7709234c2fbb3314b2451cc04a26cab0"
+    }
+  ],
+  "outputs": [
+    {
+      "attempt": 1,
+      "native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-independent-native01.png",
+      "sha256": "4c5eeda0ba6c66c73b3e1f4734662c3757675c690e790c2a9d23dcfe1e6e8044",
+      "native_exact": true,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "attempt": 2,
+      "native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-inclination-independent-native02.png",
+      "sha256": "59865e765d8cc224651f591c297d9870e9eb7d8ffd03aaa6b97af829023bec07",
+      "native_exact": true,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "attempt": 3,
+      "native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-speaking-interaction-internal-native03.png",
+      "sha256": "c76050eb9ef500c4adbda1044952c3f6d70d2f2a86fe33dac34e7b3f2e355713",
+      "native_exact": true,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "attempt": 4,
+      "native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-LEFT-treatment-speaks-Petra-native04.png",
+      "sha256": "6e019354b3c8bb9fa39a63cc7962948c7709234c2fbb3314b2451cc04a26cab0",
+      "native_exact": true,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "placement": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/placement-LOCAL01.json",
+  "final_review": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-Daniel04-nurse-LEFT-care-speaks-Petra-review-LOCAL01.png",
+  "final_ORA": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-Daniel04-nurse-LEFT-care-speaks-Petra-two-art-layers-LOCAL01.ora",
+  "final_nurse_native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-LEFT-treatment-speaks-Petra-native04.png",
+  "verification": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/verification-final.json",
+  "activation": false,
+  "final_status": "UNPLACED active anatomical LEFT-hand care + conversation with offscreen Petra, exact author review pending",
+  "subsequent_author_feedback": "To je úplně mimo, zkus společnou kompozici",
+  "current_review_status": "Author rejects assembled interaction proposal and requests a genuinely joint scene; actual creation history retained",
+  "new_generation_input_policy": "Rejected assembled scene and nurse04 trial will NOT be used as new model inputs; approved own identity masters remain valid"
+}

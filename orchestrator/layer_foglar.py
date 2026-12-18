@@ -27,6 +27,10 @@ from .object_style import ObjectStyleService, safe_path
 
 def eligible(node):
     source = node.get('image', '')
+    from render.creation import read as read_creation
+    recipe = read_creation(node)
+    if recipe is not None and recipe['kind'] in ('character','background','prop') and re.fullmatch(r'04_objects/(?!frames/)[a-z][a-z0-9-]*/(?:storyboard|foglar|watercolor|realistic)/[^/]+\.png', source):
+        return all(node.find(tag) is None for tag in ('nineSlice','effects')) and 'scaleX' not in node.attrib and 'scaleY' not in node.attrib
     return bool(re.fullmatch(r'04_objects/(?!frames/)[a-z][a-z0-9-]*/storyboard/[^/]+\.png', source)
                 and node.get('description') != 'true' and node.get('silhouetteFill') is None
                 and all(node.find(tag) is None for tag in ('nineSlice', 'effects'))
@@ -67,6 +71,8 @@ def jobs(root, page, window):
 
 def selected(root, page, window, key, expected=None):
     path, before, doc = load(root, page, window)
+    from render.protection import assert_unlocked
+    assert_unlocked(doc, f'P{page}W{window}')
     if expected is not None and revision(before) != expected:
         raise planning.ResourceConflict('page_changed', 'Stránka se změnila. Obnov vrstvy.', [page])
     node = next((n for n in doc.findall('render/layer')
@@ -94,7 +100,8 @@ def start(root, env, page, window, body):
         with planning.locked(root):
             _, before, doc, node = selected(root, page, window, body['key'], body['revision'])
             source = node.get('image')
-            asset = safe_path(root, source)
+            from render.assets import resolve
+            asset = resolve(root, safe_path(root, source))
             _, subject, style, name = Path(source).parts
             catalog = safe_path(root, f'04_objects/{subject}/{subject}.yaml')
             try:
@@ -123,7 +130,13 @@ def start(root, env, page, window, body):
             folder = directory(root)/job['id']
             folder.mkdir()
             geometry = doc.find(f"windows/window[@id='P{page}W{window}']/geometry")
-            if geometry is not None:
+            from .creation_inputs import enabled
+            if enabled(root):
+                from render.creation import read as read_creation
+                job['creation'] = read_creation(node)
+                if job['creation'] is None:
+                    raise ValueError('Vrstva vyžaduje draft a storyboard.')
+            if geometry is not None and not enabled(root):
                 position, size = geometry.find('position'), geometry.find('size')
                 if position is not None and size is not None:
                     x, y = float(position.get('x')), float(position.get('y'))
@@ -175,14 +188,15 @@ def apply(root, page, window, identifier, body):
         path, before, doc, node = selected(root, page, window, job['key'], body['revision'])
         if json.dumps(signature(node)) != json.dumps(job['layer_signature']):
             raise planning.ResourceConflict('layer_changed', 'Vrstva se od zadání převodu změnila. Návrh zůstal v knihovně.', [page])
-        source = safe_path(root, job['source'])
+        from render.assets import resolve
+        source = resolve(root, safe_path(root, job['source']))
         if revision(source.read_bytes()) != job['source_sha256']:
             raise planning.ResourceConflict('source_changed', 'Zdrojový PNG se změnil. Návrh nebyl použit.', [page])
         result = json.loads((job_path.parent/'result.json').read_text())['result']
         output = result['output']
         if not output.startswith(f'04_objects/{job["subject"]}/foglar/'):
             raise ValueError('Výstup nepatří k převáděnému objektu.')
-        target = safe_path(root, output)
+        target = resolve(root, safe_path(root, output))
         if revision(target.read_bytes()) != result['sha256']:
             raise ValueError('Výsledný PNG se změnil; nelze ho bezpečně použít.')
         with Image.open(source) as original, Image.open(target) as converted:
@@ -212,7 +226,7 @@ def apply(root, page, window, identifier, body):
                 entry['referenced_in'] = uses + ([usage] if entry.get('image') == output else [])
         catalog_after = yaml.safe_dump(catalog, allow_unicode=True, sort_keys=False, width=110).encode()
         update_page(doc, root, only=[output])
-        proposed = xml.serialize(doc).encode()
+        proposed = xml.serialize_preserving_snapshots(doc,before).encode()
         proof = render_preview(root, path, proposed)
         print_path = xml.confined(root, f'06_print/page{page}.png')
         if print_path != root/f'06_print/page{page}.png':
@@ -252,17 +266,22 @@ def run(root, identifier, env, *, converter=None):
             # Validate the frozen input again before any paid call. Other page edits
             # are allowed; activation separately checks the selected layer/revision.
             _, _, _, node = selected(root, job['page'], job['window'], job['key'])
-            if json.dumps(signature(node)) != json.dumps(job['layer_signature']) or revision(safe_path(root, job['source']).read_bytes()) != job['source_sha256']:
+            from render.assets import resolve
+            if json.dumps(signature(node)) != json.dumps(job['layer_signature']) or revision(resolve(root, safe_path(root, job['source'])).read_bytes()) != job['source_sha256']:
                 raise ValueError('Zdrojová vrstva se změnila před spuštěním převodu.')
             service = converter or ObjectStyleService(root, env)
             context = job.get('context_image')
-            if context and revision(safe_path(root, context).read_bytes()) != job['context_sha256']:
+            if context and revision(resolve(root, safe_path(root, context)).read_bytes()) != job['context_sha256']:
                 raise ValueError('Uložený kontext okna se změnil před převodem.')
-            result = service.convert(job['subject'], job['body'], variant=True, generation_ppi=job['generation_ppi'], expected_source=job['source_sha256'], context_image=context)
+            extra = {'creation':job['creation']} if job.get('creation') is not None else {}
+            result = service.convert(job['subject'], job['body'], variant=True, generation_ppi=job['generation_ppi'], expected_source=job['source_sha256'], context_image=context, **extra)
             record = {'result': result}
         except Exception as exc:
             record = {'error': {'message': str(exc) if isinstance(exc, (ValueError, FileNotFoundError)) else 'Převod vrstvy selhal; zkontroluj audit.'}}
         write(folder/'result.json', record)
+    from .asset_storage import synchronize
+    with planning.locked(root):
+        synchronize(root)
 
 
 if __name__ == '__main__':

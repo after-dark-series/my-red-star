@@ -1,0 +1,374 @@
+{
+  "result": "PASS",
+  "author_instruction": "Muzeme prejmenovat pripravny stolek na tabel, pokud tam neni jiny?",
+  "name_collision_check": "no existing tabel folder, catalog or current object identifier; author exact spelling retained",
+  "from": "pripravny-stolek",
+  "to": "tabel",
+  "display_name": "tabel",
+  "native_asset_moves": [
+    {
+      "from": "04_objects/pripravny-stolek/foglar/p11w1-pripravny-stolek.png",
+      "to": "04_objects/tabel/foglar/p11w1-tabel.png",
+      "sha256": "89df0adee8db1a3481e3a1799442ffe89145259d71920af0115feaff2d6e5284",
+      "bytes": 2113608
+    },
+    {
+      "from": "04_objects/pripravny-stolek/foglar/p14w2-pripravny-stolek.png",
+      "to": "04_objects/tabel/foglar/p14w2-tabel.png",
+      "sha256": "a095ac51dc391b6312402652cc51e8964d4c83b17c11c6e2be778e3a09f380cb",
+      "bytes": 687066
+    },
+    {
+      "from": "04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "to": "04_objects/tabel/foglar/p19w2-tabel.png",
+      "sha256": "b2181634c3869009d488ae10199cbbb3b1a6be731297e2e461f808d2a8964b40",
+      "bytes": 149229
+    },
+    {
+      "from": "04_objects/pripravny-stolek/foglar/p7w5-pripravny-stolek.png",
+      "to": "04_objects/tabel/foglar/p7w5-tabel.png",
+      "sha256": "8a550fb58d4ebad0b5a6812a8e76cbf2e28cf4804b4ed53fe04780294c3d4b4f",
+      "bytes": 606165
+    },
+    {
+      "from": "04_objects/pripravny-stolek/foglar/p8w1-pripravny-stolek-02.png",
+      "to": "04_objects/tabel/foglar/p8w1-tabel-02.png",
+      "sha256": "8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361",
+      "bytes": 1235227
+    }
+  ],
+  "native_bytes_alpha_canvases_exact": true,
+  "catalog_moves_and_updates": [
+    {
+      "from": "04_objects/nurse/nurse.yaml",
+      "to": "04_objects/nurse/nurse.yaml"
+    },
+    {
+      "from": "04_objects/tent/tent.yaml",
+      "to": "04_objects/tent/tent.yaml"
+    },
+    {
+      "from": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+      "to": "04_objects/tabel/tabel.yaml"
+    }
+  ],
+  "historical_provenance_approval_and_archived_metadata_values_exact": true,
+  "all_lineage_graphs_byteexact": true,
+  "stable_existing_composite_render_keys_and_ids_preserved": true,
+  "current_semantic_identifiers_updated": [
+    {
+      "page": "02_pages/page20.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/page19.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/page14.xml",
+      "tag": "layer",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/page14.xml",
+      "tag": "member",
+      "attr": "ref",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "object",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "layer",
+      "attr": "id",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "member",
+      "attr": "ref",
+      "from": "pripravny-stolek",
+      "to": "tabel"
+    }
+  ],
+  "current_UI_layer_labels_updated": [
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "key": "P8W1-extracted-pripravny-stolek",
+      "from": "Přípravný stolek — bez misky a pinzety",
+      "to": "tabel — bez misky a pinzety"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "key": "P6W4-extracted-pripravny-stolek",
+      "from": "Přípravný stolek — samostatně",
+      "to": "tabel — samostatně"
+    }
+  ],
+  "current_asset_references_updated": [
+    {
+      "page": "02_pages/page20.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/page19.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/page14.xml",
+      "tag": "layer",
+      "attr": "output",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p14w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p14w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P4W6-pripravny-stolek-03.png",
+      "to": "04_objects/tabel/foglar/p7w5-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p7w5-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p7w5-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml",
+      "tag": "layer",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P4W6-pripravny-stolek-03.png",
+      "to": "04_objects/tabel/foglar/p7w5-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P5W4-pripravny-stolek-08.png",
+      "to": "04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-ban/page8.xml",
+      "tag": "layer",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P5W4-pripravny-stolek-08.png",
+      "to": "04_objects/tabel/foglar/p19w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png",
+      "to": "04_objects/tabel/foglar/p11w1-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png",
+      "to": "04_objects/tabel/foglar/p14w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "object",
+      "attr": "source",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/p14w2-pripravny-stolek.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p14w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "layer",
+      "attr": "output",
+      "from": "/my-red-star/04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png",
+      "to": "/my-red-star/04_objects/tabel/foglar/p14w2-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "layer",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png",
+      "to": "04_objects/tabel/foglar/p11w1-tabel.png"
+    },
+    {
+      "page": "02_pages/deferred/swimming-invitation/page6.xml",
+      "tag": "layer",
+      "attr": "image",
+      "from": "04_objects/pripravny-stolek/foglar/P4W2-pripravny-stolek-02.png",
+      "to": "04_objects/tabel/foglar/p14w2-tabel.png"
+    }
+  ],
+  "new_asset_alias_count": 5,
+  "all_existing_relocation_records_exact": true,
+  "previously_missing_old_native_alias_count_preserved": 10,
+  "old_main_and_local_object_folders_absent": true,
+  "new_object_main_and_local_combined_PNG_count": 5,
+  "page_count_changed": 6,
+  "full_page_RGBA_exact": {
+    "02_pages/page20.xml": {
+      "sha256": "134d701c20cbf29a881374d749980f7421e4e90fcd462fc284f21de6b9169957",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/page19.xml": {
+      "sha256": "a58b7de32bdc81867e99fd2347fe0a8178f5b328b8edcd339b3c8c055e627045",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/page14.xml": {
+      "sha256": "91bb18d1e871f97e06506d711c0a459378f18f7487f3210ab53606264263ebf3",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml": {
+      "sha256": "49b10e889b925326410ee4a0de25c30478b8378305d546e781b2f0cc9b856126",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/deferred/swimming-ban/page8.xml": {
+      "sha256": "f07f6ef181218c5e0879a1b344307c77a1946666c4fd294cb45df52ab4f13d92",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/deferred/swimming-invitation/page6.xml": {
+      "sha256": "8b9c1a3ecf2256b1290d09d6d5c7a15054d934e534b05bd145c612dfbf4160be",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "all_other_page_XML_byteexact_count": 60,
+  "current_catalog_name_and_allocator_verified": true,
+  "final_API_checks": [
+    {
+      "current": "04_objects/tabel/foglar/p11w1-tabel.png",
+      "historical_alias": "04_objects/pripravny-stolek/foglar/p11w1-pripravny-stolek.png",
+      "HTTP": 200,
+      "sha256": "89df0adee8db1a3481e3a1799442ffe89145259d71920af0115feaff2d6e5284",
+      "native_bytes_exact": true
+    },
+    {
+      "current": "04_objects/tabel/foglar/p14w2-tabel.png",
+      "historical_alias": "04_objects/pripravny-stolek/foglar/p14w2-pripravny-stolek.png",
+      "HTTP": 200,
+      "sha256": "a095ac51dc391b6312402652cc51e8964d4c83b17c11c6e2be778e3a09f380cb",
+      "native_bytes_exact": true
+    },
+    {
+      "current": "04_objects/tabel/foglar/p19w2-tabel.png",
+      "historical_alias": "04_objects/pripravny-stolek/foglar/p19w2-pripravny-stolek.png",
+      "HTTP": 200,
+      "sha256": "b2181634c3869009d488ae10199cbbb3b1a6be731297e2e461f808d2a8964b40",
+      "native_bytes_exact": true
+    },
+    {
+      "current": "04_objects/tabel/foglar/p7w5-tabel.png",
+      "historical_alias": "04_objects/pripravny-stolek/foglar/p7w5-pripravny-stolek.png",
+      "HTTP": 200,
+      "sha256": "8a550fb58d4ebad0b5a6812a8e76cbf2e28cf4804b4ed53fe04780294c3d4b4f",
+      "native_bytes_exact": true
+    },
+    {
+      "current": "04_objects/tabel/foglar/p8w1-tabel-02.png",
+      "historical_alias": "04_objects/pripravny-stolek/foglar/p8w1-pripravny-stolek-02.png",
+      "HTTP": 200,
+      "sha256": "8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361",
+      "native_bytes_exact": true
+    }
+  ],
+  "final_read_only_audit": {
+    "summary": {
+      "preserve": 5,
+      "logical_PNGs": 5,
+      "physical_PNGs": 5,
+      "physical_logical_bytes": 4791295
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "policy_paper_and_all_graphs_unchanged": true,
+  "registry_and_usage_not_written": true,
+  "concurrent_global_updates_preserved": true,
+  "new_MODEL_calls": 0,
+  "new_local_art_operations": 0,
+  "new_snapshots": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "new_canon_or_pixel_or_print_approval": false,
+  "temporary_helpers_removed": true,
+  "final_verification": "PASS"
+}

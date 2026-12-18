@@ -1,0 +1,114 @@
+{
+  "status": "AUTHOR-APPROVED ACTIVE exact P9W4 native05",
+  "activation": {
+    "status": "author-approved-active",
+    "page_sha256": "51d91dfba8deafdbb52eb02e3976101408a8c8c73a92944d004ea0462a221915",
+    "source": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+    "primary_mode": "layers",
+    "source_native_byteexact": true,
+    "approved_window_RGBA_exact": true,
+    "Layers_equals_actual_Composition": true,
+    "outside_P9W4_aperture_pixels_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "new_snapshots": 0,
+    "frame_and_both_saveguards": "PASS",
+    "art_effective_ppi": 511.64095371669003,
+    "global_character_canons_changed": false,
+    "production_print_approved": false
+  },
+  "registration": {
+    "status": "PASS",
+    "catalogs": [
+      {
+        "path": "04_objects/tent/tent.yaml",
+        "added_shared_entry": "P9W4-Petra-own-canon-three-quarter-held-curtain-native05",
+        "retired_current_use_flags": []
+      },
+      {
+        "path": "04_objects/petra/petra.yaml",
+        "added_shared_entry": "P9W4-Petra-own-canon-three-quarter-held-curtain-native05",
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P6W4-Petra03-bulk-canonical-independent-white-LOCAL01"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/bublina/bublina.yaml",
+        "added_shared_entry": null,
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P4W4-bublina-05"
+          ],
+          [
+            "foglar",
+            "P4W4-bublina-06"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/spike/spike.yaml",
+        "added_shared_entry": "P9W4-Petra-own-canon-three-quarter-held-curtain-native05",
+        "retired_current_use_flags": []
+      }
+    ],
+    "new_lettering_sources": 3,
+    "original_P9W4_dialogue_sources_published": true,
+    "global_catalog_fields_and_character_masters_exact": true,
+    "actual_upstream_calls_registered": 5,
+    "cumulative_task_calls_recorded": 5,
+    "cumulative_task_direct_inputs_recorded": 25,
+    "lineage_added": {
+      "evidence": 3,
+      "nodes": 11,
+      "edges": 32
+    },
+    "lineage_warnings": [],
+    "old_lineage_roots_and_policy_exact": true,
+    "new_model_calls": 0,
+    "new_image_input_uses": 0,
+    "global_usage_recounted": false
+  },
+  "lettering_registration": {
+    "new_lettering_catalog_entries": [
+      "P9W4-original-dialogue-spike-body-600",
+      "P9W4-Petra-curtain-reply-body-600-native03",
+      "P9W4-own-Petra-two-mouth-tails-600-native05"
+    ],
+    "retired_lettering_usage_flags": [],
+    "actual_new_model_calls": 0,
+    "all_global_fields_and_prior_creation_provenance_exact": true
+  },
+  "HTTP": [
+    {
+      "url": "http://127.0.0.1:8770/page/9?format=png&max_size=0",
+      "status": 200,
+      "content_type": "image/png",
+      "sha256": "dd9f21082089f4ce028c0f141eac5393000d9e1c72224b819244d0f87f322716",
+      "print_RGBA_exact": true
+    },
+    {
+      "url": "http://127.0.0.1:8770/mac/page/9/window/4",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "28f0044184e79782e56c209d9f57b2a78293c419bcaada8ce2bae3d8cacc0cdb"
+    }
+  ],
+  "frame_check": "PASS",
+  "print_check": "PASS — 0 resolution/layout failures,0 XML metadata failures;18 history warnings",
+  "all_old_frozen_RAW_exact": true,
+  "new_snapshots": 0,
+  "all_other_windows_and_old_render_sources_exact": true,
+  "all_other_live_pages_and_layout_exact": true,
+  "current_P9W2_approved_A_LOCAL06d_preserved": true,
+  "current_P9W3_restored_original_dialogue_preserved": true,
+  "actual_upstream_creation_calls_registered_once": 5,
+  "actual_upstream_direct_inputs_registered_once": 25,
+  "activation_model_calls": 0,
+  "activation_direct_input_uses": 0,
+  "usage_recounted": false,
+  "global_masters_changed": false,
+  "production_print_approved": false
+}

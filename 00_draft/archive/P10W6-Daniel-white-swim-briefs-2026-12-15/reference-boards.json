@@ -1,0 +1,130 @@
+{
+  "boards": [
+    {
+      "member": "daniel-petra-spike",
+      "output": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "mode": "RGB",
+      "operation": "existing Dec10 native shared-WHOLE plus SAME own D/P/S heads board REUSED, no new board or MODEL",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "role": "existing approved shared A whole: Daniel FIRST, Petra SECOND, Spike FOURTH; Adela THIRD unused"
+        },
+        {
+          "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "crop": [
+            0,
+            0,
+            155,
+            183
+          ],
+          "xy": [
+            0,
+            1048
+          ],
+          "role": "SAME own approved daniel head/face/hair, native unscaled"
+        },
+        {
+          "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "crop": [
+            0,
+            0,
+            166,
+            184
+          ],
+          "xy": [
+            179,
+            1048
+          ],
+          "role": "SAME own approved petra head/face/hair, native unscaled"
+        },
+        {
+          "source": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+          "crop": [
+            0,
+            0,
+            185,
+            201
+          ],
+          "xy": [
+            369,
+            1048
+          ],
+          "role": "SAME own approved spike head/face/hair, native unscaled"
+        }
+      ]
+    },
+    {
+      "member": "nurse",
+      "output": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "native_size": [
+        1352,
+        1616
+      ],
+      "mode": "RGBA",
+      "operation": "lossless unscaled same-own whole/head technical reference only",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "source": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "source_sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "crop": [
+            0,
+            0,
+            1024,
+            1536
+          ],
+          "xy": [
+            20,
+            50
+          ]
+        },
+        {
+          "source": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "source_sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "crop": [
+            0,
+            0,
+            248,
+            260
+          ],
+          "xy": [
+            1074,
+            50
+          ]
+        }
+      ]
+    }
+  ],
+  "both_existing_boards_reused_byteexact": true,
+  "native_components": {
+    "shared_whole_A_plus_D_P_S_heads": 4,
+    "nurse_whole_and_SAME_head": 2,
+    "actual_whole_context": 1,
+    "original_pen": 1
+  },
+  "MODEL_calls": 0,
+  "new_board_preprocessing_MODEL_calls": 0,
+  "no_production_head_paste": true
+}

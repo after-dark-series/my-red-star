@@ -1,0 +1,116 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "operation": "LOCAL04 whole nurse translation RIGHT545px to reveal image-left flank, with wider white review canvas",
+  "status": "UNPLACED LOCAL04 image-left flank revealed, exact author review pending",
+  "author_request": "Posuň ji doprava tak, aby byl vidět jeho levý bok.",
+  "interpretation_disclosed": "Bok vlevo v obraze, matching rightward foreground displacement; anatomically this is the existing RIGHT injured flank",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "new_figure_whitebases_erases_native_pixel_alpha_edits_or_resampling": 0,
+  "source_art_operands": [
+    {
+      "role": "Daniel04 native rear art layer",
+      "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "exact": true
+    },
+    {
+      "role": "existing whole nurse rendering02 foreground art layer",
+      "source": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-equal-height-whole-RENDERING-LOCAL02.png",
+      "sha256": "3c5f9b9fee66b80a0310c52fc43f56dad6d94c2d204e425ca24e7fc9502e9049",
+      "exact": true
+    }
+  ],
+  "parent_ORA": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-shift-right-two-editable-layers-LOCAL03.ora",
+  "parent_ORA_sha256": "c926a1efe0c18175fb57bd4bd39a7cfa05d70c1fd1c5b5e8abd1fc2066981785",
+  "canvas": [
+    1400,
+    1479
+  ],
+  "prior_canvas": [
+    1064,
+    1479
+  ],
+  "right_white_canvas_extension_px": 336,
+  "new_background": "ONE plain white geometric paper layer, no source-figure alteration",
+  "nurse_from": [
+    -345,
+    7
+  ],
+  "nurse_to": [
+    200,
+    7
+  ],
+  "delta": [
+    545,
+    0
+  ],
+  "both_original_art_PNG_members_byteexact": true,
+  "Daniel_XML_subtree_byteexact": true,
+  "nurse_XML_changes_only_x": true,
+  "nurse_scale_Y_rotation_and_apparent_height_unchanged": true,
+  "all_source_canvases_retained_in_full_ORA_members": true,
+  "two_independent_editable_art_layers_plus_one_paper": true,
+  "merged_reconstructed_RGBA_exact": true,
+  "original_Daniel_area_outside_nurse_actual_alpha_pixels_exact": true,
+  "manual_visibility_QA": {
+    "image_left_flank_manual": {
+      "ROI": [
+        330,
+        720,
+        515,
+        980
+      ],
+      "foreground_alpha_extrema": [
+        0,
+        0
+      ],
+      "pixels_exact_to_Daniel": true,
+      "max_component_difference": 0
+    },
+    "Daniel_face_glasses_manual": {
+      "ROI": [
+        565,
+        230,
+        800,
+        430
+      ],
+      "foreground_alpha_extrema": [
+        0,
+        0
+      ],
+      "pixels_exact_to_Daniel": true,
+      "max_component_difference": 0
+    }
+  },
+  "visual_review": {
+    "final_review_actually_inspected": true,
+    "image_left_existing_injured_flank_clearly_visible": true,
+    "Daniel_face_and_glasses_readable": true,
+    "same_whole_nurse_rear_to_reader_in_right_foreground": true,
+    "heads_remain_same_approximate_level": true,
+    "no_new_lateral_cut_of_either_owned_figure": "Wider white canvas keeps lateral figure contours inside viewport; original lower framing unchanged",
+    "new_calibrated_anatomy_or_contact_claim": false
+  },
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "prior_LOCAL03_exports_preserved_byteexact": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-shift-right-review-LOCAL03.png": true,
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-shift-right-two-editable-layers-LOCAL03.ora": true
+  },
+  "no_activation_page_frozen_snapshot_catalog_lineage_plot_usage_globalcanon_or_print_writes": true,
+  "no_cleanup_removed_rasters_restored": true,
+  "previous_MODEL_creation_histories_retained_not_recounted": true,
+  "no_effective_PPI_physical_stature_or_print_certification": true,
+  "exports": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-flank-visible-nurse-right-review-LOCAL04.png": "b3d56aaafd6e6779763c34ff95398bc1250b408c45b2a4c7c9c0276b1ec66a58",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-flank-visible-nurse-right-two-art-layers-LOCAL04.ora": "c6323aa2fd209e5a985b57c46a4583fa7c7e967abaa2619b5a761a2b58fa8770"
+  }
+}

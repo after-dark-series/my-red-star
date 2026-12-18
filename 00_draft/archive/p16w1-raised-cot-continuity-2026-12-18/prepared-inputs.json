@@ -1,0 +1,97 @@
+{
+  "task": "p16w1-raised-cot-continuity-2026-12-18",
+  "status": "READY_INPUTS_ONLY_BLOCKED_BY_PROTECTED_TRUE",
+  "page": 16,
+  "window": 1,
+  "author_request": "Zvedni lehátko v16/1podle16/2; zachovat schválenou Petru/krátkou sukni a sestru, každou postavu+ENVzvlášť vLayers; ukázat celé okno.",
+  "target_protected": true,
+  "explicit_unlock_received": false,
+  "planned_change": "New independent EMPTY environment with raised mattress/frame and longer legs at same floor; approved P100/N100 bytes immutable, existing D60 reused unchanged; only whole-object XML placement.",
+  "native_inputs": [
+    {
+      "source": "04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+      "sha256": "9f13202c4bd98ed3a312f704ce1fae0f58562087e94eef0bd12281053e821b83",
+      "bytes": 1931441,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "OWN actual EMPTY illustrated environment storyboard; camera and room/furniture authority"
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original tent_ink; sparse black pen style ONLY"
+    }
+  ],
+  "outputs_planned_only": {
+    "storyboard": "04_objects/backgrounds/storyboard/p16w1-backgrounds-120.png",
+    "foglar": "04_objects/backgrounds/foglar/p16w1-backgrounds-120.png"
+  },
+  "draft": "Prázdný zdravotnický stan, stejné lehátko napříč obrazem a stejná kamera. Zvýšená vodorovná matrace, polštář a přední dřevěný rám; delší svislé dřevěné nohy zůstávají na stejné podlaze. Výška ošetřovacího lehátka pod pas stojící postavy. Bedny za levým čelem, lavor pod ním, stejné plátno, tyče, lampa a prkna. Žádné osoby, části těl ani držené rekvizity. Úsporný černý tent_ink na neutrální bílé.",
+  "prompt": "Use case: precise-object-edit. Edit ONLY the EMPTY illustrated environment Image1, with Image2 FULL original tent_ink for sparse black pen style only. No person reference or old finished shared scene attached.\nRaise the existing field cot into a HIGHER medical examination cot matching the adjacent scene. Keep camera, native planning frame1293x1216, full width, horizontal mattress, low pillow and wooden construction. Move the COMPLETE mattress/pillow/upper wood frame UP by190 planning pixels: rear mattress edge from y807 toabout617, mattress/front wood rail from y940–990 toabout750–800. LENGTHEN the existing straight wooden legs down to the SAME original floor contact near y1140; do not move the floor upward or float the legs. Retain all room geometry, tent pole/canvas/lamp, crates and floor basin, reconstruct neutral floor behind the former low bed area. Keep flat mattress, not a raised hospital backrest. No added chair/stool/drape/props, no people or body parts.\nRequest native 2372x2232px WIDTHxHEIGHT at600PPI target for actual window placement; coordinates above scale coherently to requested size. Actual return dimensions measured; no later raster upscaling. Same returned illustrated pen native serves real environment storyboard and working ink role, no second redraw. Opaque neutral WHITE room/bed planes, BLACK sparse directional pen hatching, no photorealism/gradients/dense engraving/cream/paper tint/frame/lettering.\nConcise draft: Prázdný zdravotnický stan, stejné lehátko napříč obrazem a stejná kamera. Zvýšená vodorovná matrace, polštář a přední dřevěný rám; delší svislé dřevěné nohy zůstávají na stejné podlaze. Výška ošetřovacího lehátka pod pas stojící postavy. Bedny za levým čelem, lavor pod ním, stejné plátno, tyče, lampa a prkna. Žádné osoby, části těl ani držené rekvizity. Úsporný černý tent_ink na neutrální bílé.",
+  "requested_resolution": {
+    "page_dpi": 300.0,
+    "target_ppi": 600.0,
+    "achieved_ppi": 600.0,
+    "factor": 2,
+    "output_px": [
+      2372,
+      2232
+    ],
+    "style": "foglar"
+  },
+  "actual_MODEL_calls": 0,
+  "usage_changes": 0,
+  "production_page_writes": 0,
+  "native_asset_edits": 0,
+  "global_canon_changes": 0,
+  "protection_manifest": [
+    {
+      "image": "03_composition/foglar/016/p16w1-daniel-petra-nurse-80.png",
+      "sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea"
+    },
+    {
+      "image": "04_objects/backgrounds/foglar/p10w1-pozadi-02.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169"
+    },
+    {
+      "image": "04_objects/backgrounds/foglar/p16w1-backgrounds-80.png",
+      "sha256": "9f13202c4bd98ed3a312f704ce1fae0f58562087e94eef0bd12281053e821b83"
+    },
+    {
+      "image": "04_objects/bublina/foglar/p16w1-bublina-81.png",
+      "sha256": "cf3f1fd42f92fc43db7ad1ddc845feb56f05abe2f28cffd8d722e54482edfffa"
+    },
+    {
+      "image": "04_objects/daniel/foglar/p16w1-daniel-60.png",
+      "sha256": "9d4898f71c9eabca9aabeb9084372b8d4835d668a0a798a5938e5825f244650e"
+    },
+    {
+      "image": "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png",
+      "sha256": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0"
+    },
+    {
+      "image": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5"
+    },
+    {
+      "image": "04_objects/nurse/foglar/p16w1-nurse-100.png",
+      "sha256": "c8abfac2ee392da709fec8e04f5b8192d4ea721499552db153aae56c546342b2"
+    },
+    {
+      "image": "04_objects/petra/foglar/p16w1-petra-100.png",
+      "sha256": "a063ea1663a2cdd0423ec80a447dfcffe61f840d835940e6bfaafebca603e132"
+    }
+  ],
+  "page16_before_sha256": "cbaf5e4c615ca09ac8d38102c60dac8ed4e310525974d862e77ae2f1944a98b0",
+  "separate_unlock_required_by": "docs/skills/my-red-star-generation/SKILL.md",
+  "after_author_unlock": "Use documented separate protection API; regenerate ONLY empty ENV; preserve exact approved people, arrange four independent Layers; verify W2/outsideW1/sourceSHA; relock only if explicitly authorized."
+}

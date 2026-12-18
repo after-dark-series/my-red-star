@@ -1,0 +1,100 @@
+{
+  "task": "P11-Daniel-canonA-W1-W2-20261215",
+  "actual_builtin_attempts": 2,
+  "actual_direct_input_file_uses": 10,
+  "native_components_per_request": 8,
+  "MODEL_reference_preprocessing_calls": 0,
+  "returned_images": 2,
+  "usable_candidates": 2,
+  "new_cards": [
+    {
+      "key": "P11W1-Daniel-canonA-whole-proposal02",
+      "old_key": "P8W1-restored-P7W5-extracted-tent",
+      "extra_old_keys": [
+        "P10W6-Daniel-Spike-check-shirt-edit01",
+        "P11W1-canon-20261215-petra-proposal01",
+        "P8W1-restored-P7W5-nurse14-review"
+      ],
+      "window": "P11W1",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W1-daniel-02.png",
+      "sha256": "96ad662fe10ba1058566b76894353cd0678168cb5de2f9071065c2fc6c25bf2d",
+      "effective_ppi": 496.30606860158315,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "creation_record": "00_draft/archive/P11-Daniel-canonA-W1-W2-20261215/01-P11W1/creation.json",
+      "prompt": "prompts/P11-Daniel-canonA-W1-W2-20261215/01-P11W1.txt"
+    },
+    {
+      "key": "P11W2-Daniel-canonA-whole-proposal02",
+      "old_key": "P11W1-extracted-paper",
+      "extra_old_keys": [
+        "P11W1-extracted-tent",
+        "P11W1-extracted-pripravny-stolek",
+        "P11W1-Daniel11-brief-lines-erased-PythonLOCAL18",
+        "P11W1-dense-irregular-short-hairs-root02",
+        "P11W1-nurse14-review",
+        "P11W2-canon-20261215-petra-proposal01",
+        "P11W1-Petra-old-source-right-alpha-support01"
+      ],
+      "window": "P11W2",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W2-daniel-02.png",
+      "sha256": "4a33cfe3f3261f8432358baca9a206a5d2e2ba997ad89ed86d1b860c8911a799",
+      "effective_ppi": 511.64095371669003,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "creation_record": "00_draft/archive/P11-Daniel-canonA-W1-W2-20261215/02-P11W2/creation.json",
+      "prompt": "prompts/P11-Daniel-canonA-W1-W2-20261215/02-P11W2.txt"
+    }
+  ],
+  "old_current_canons_preserved": true,
+  "graph_acyclic": true,
+  "all_old_render_layers_unchanged": true,
+  "all_original_window_XML_and_snapshots_preserved": true,
+  "candidate_native_bytes_unchanged": true,
+  "author_approval_required_before_activation": true,
+  "canonical_page_sha256": "8ecaa7f3e336bcae5c9955085a1540591a3b67a4b89e3acdcd6468f2595e0262",
+  "staged_page_sha256": "649084b09898b5309b7a63c66415f8e002b5adc054dc564750ea6519ba8f1130",
+  "staged_proof": "exports/P11-Daniel-canonA-W1-W2-20261215/proposal/page11.png",
+  "live_page_RGBA_unchanged": true,
+  "generation_method": "built-in image_gen",
+  "successful_prompt_files": [
+    "prompts/P11-Daniel-canonA-W1-W2-20261215/01-P11W1.txt",
+    "prompts/P11-Daniel-canonA-W1-W2-20261215/02-P11W2.txt"
+  ],
+  "approval_rule": "AGENTS.md Artwork and naming: activate a replacement only after the author's approval of that candidate.",
+  "production_print_approved": false,
+  "proposed_changes_only_in_windows": [
+    1,
+    2
+  ],
+  "normal_clip_antialias_fringe_px": 1,
+  "P11W3_and_P11W4_RGBA_unchanged": true,
+  "current_canon_contracts_unchanged": true,
+  "comparison": "exports/P11-Daniel-canonA-W1-W2-20261215/comparison.png",
+  "visual_review": {
+    "status": "reviewed-working-proposals-awaiting-author",
+    "proof_sha256": "994b02dbb5b16993fa837a7ddb2fde7878c873a4ad5aec367b6440c74eb52ca1",
+    "candidate_sha256": {
+      "04_objects/daniel/foglar/P11W1-daniel-02.png": "96ad662fe10ba1058566b76894353cd0678168cb5de2f9071065c2fc6c25bf2d",
+      "04_objects/daniel/foglar/P11W2-daniel-02.png": "4a33cfe3f3261f8432358baca9a206a5d2e2ba997ad89ed86d1b860c8911a799"
+    },
+    "selected_layer_keys": [
+      "P11W1-Daniel-canonA-whole-proposal02",
+      "P11W2-Daniel-canonA-whole-proposal02"
+    ],
+    "reviewed": [
+      "both exact native returned images",
+      "complete final staged page proof with original balloons and frames"
+    ],
+    "P11W1": "Daniel own face and glasses, broader irregular dark waves, collar grip and leftward speaking gaze retained. Petra joined empty hands and nurse tweezers/bowl contacts retained. Whole-scene linework was regenerated, other-person pixel identity is not claimed.",
+    "P11W2": "Daniel own face, rectangular glasses and broad waves revised; fingers contact own head, elbows raised, surprised speech and rightward gaze retained. Petra hand over mouth and nurse speaking direction retained. Original lettering remains legible and does not cover faces.",
+    "author_approval": false,
+    "print_limitation": "Native1254square and1293x1216 yield496.3 and511.6 effective PPI. Both exceed300 minimum and remain below600 reserve; no upscaling or production print approval."
+  }
+}

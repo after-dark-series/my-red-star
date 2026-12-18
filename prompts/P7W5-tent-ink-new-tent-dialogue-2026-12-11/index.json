@@ -1,0 +1,97 @@
+{
+  "task": "P7W5-tent-ink-new-tent-dialogue-2026-12-11",
+  "mode": "built-in image_gen",
+  "intent": "Next wide P7W5 same tent_ink/current tent/own nurse15 and current cast. Artwork contains no drawn balloons/text. Original three spoken turns separate editable lettering.",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful-final-unplaced-preview",
+      "prompt": "prompts/P7W5-tent-ink-new-tent-dialogue-2026-12-11/01-wide-dialogue-scene-no-balloons.txt",
+      "submitted_prompt_sha256": "0d48458f9fa4e559cf9fe184f3fa57529b76e80d35c0402b814a938eeeec7640",
+      "direct_inputs": [
+        {
+          "path": "03_composition/foglar/004_005/P7W4-return-call-new-tent-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W4-return-call-new-tent-native02.png",
+          "sha256": "bfdc22978c5a02ddc92de5ff6860e1bf263e915ed0683ad1753b1e9596d89938",
+          "native_size": [
+            1295,
+            1215
+          ],
+          "role": "Exact ACTIVE author-approved P7W4 previous-moment continuity only"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "OWN approved nurse15 WHOLE identity, not standing pose"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "Exact SAME own approved nurse15 head/nose/hair"
+        },
+        {
+          "path": "cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/LOCAL-own-cast-LEFT-room-TOPRIGHT-wide-guide-BOTTOMRIGHT-board01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/LOCAL-own-cast-LEFT-room-TOPRIGHT-wide-guide-BOTTOMRIGHT-board01.png",
+          "sha256": "0a28a30d8b956fb8e4399ed3774456fd4b458736908bf2653ec24fa860399f27",
+          "native_size": [
+            3336,
+            1837
+          ],
+          "role": "LEFT own current DPS whole/SAME heads; TOPRIGHT current empty tent; BOTTOMRIGHT new wide next-scene depth/gesture guide"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-3b7e17d5-0d60-4d15-8ab1-99b08c1273de.png",
+      "native_output": "cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/P7W5-wide-dialogue-no-balloons-native01.png",
+      "native_sha256": "ddf0738d703cc3b42e22198e94137e0718bc5596343705c564304cbab1683ce7",
+      "native_size": [
+        1844,
+        853
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "One wide whole native scene, NO generated balloons/tails/words/frame. Own nurse15 LEFT speaking profile/two gloved low gestures, own Petra short skirt/two bare hands/rightward speech, Daniel seated same stool/own low arms/right dry injury map, smaller relaxed Spike at actual left entry with empty shirt on partial outside bench. One prep table/basin/trunks/towels/lamp/no cot. Whole scene coherently regenerated; other native pixels NOT claimed identical. All THREE original spoken turns editable and separate from artwork. Pending author review, no global canon promotion."
+    }
+  ],
+  "actual_calls": 1,
+  "actual_direct_image_uses": 5,
+  "LOCAL_geometry_and_board_model_calls": 0,
+  "activation": false,
+  "final_artwork_only_preview": "cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/P7W5-artwork-only-no-balloons-preview.png",
+  "final_original_lettered_preview": "cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/P7W5-original-separate-balloons-new-tent-preview.png",
+  "review_status": "changes-requested-proportions",
+  "author_feedback": [
+    {
+      "date": "2026-12-11",
+      "text": "Nema Petra zkraceny trup a nurse nefyziologicky velkou hlavu? Premyslim, ze bychom presli nejdriv na storyboard typ, ktery je v repu graphic-novel, ale nevim jestli by to ty problemy vyresili. Jinak i tak je to 1000x lepsi nez to co je tam ted",
+      "evidence": "00_draft/archive/P7W5-tent-ink-new-tent-dialogue-2026-12-11/review-proportions-2026-12-11.json",
+      "activation_approved": false
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Oprav",
+      "scope": "Authorizes P7W5 local whole proportion correction/new draft, not activation/global migration",
+      "correction_task": "prompts/P7W5-proportions-construction-ink-correction-2026-12-12/index.json",
+      "activation_approved": false
+    }
+  ]
+}

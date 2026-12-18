@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "command": "make print PRINT_PAGE=32",
+      "exit_code": 0,
+      "log": "cache/codex/P32W2-shoulder-bra-remnant-local-2026-12-17/render.log"
+    },
+    {
+      "command": "make frame-check FRAME_PAGE=32",
+      "exit_code": 0,
+      "log": "cache/codex/P32W2-shoulder-bra-remnant-local-2026-12-17/frame-check.log"
+    },
+    {
+      "command": "make print-check PRINT_PAGE=32",
+      "exit_code": 0,
+      "log": "cache/codex/P32W2-shoulder-bra-remnant-local-2026-12-17/print-check.log"
+    }
+  ],
+  "verification": "00_draft/archive/P32W2-shoulder-bra-remnant-local-2026-12-17/verification-final.json"
+}

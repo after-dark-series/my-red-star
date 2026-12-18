@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from PIL import Image
 from render import xml
 from render import composition_snapshot
+from render.composition import scene_basename
 from . import layer_editor, planning
 
 
@@ -23,6 +24,28 @@ def prepare(root, page, window, request, style, gen):
     if request['revision'] != layer_editor.revision(before):
         raise planning.ResourceConflict('page_changed', 'Stránka se změnila. Obnov ji před generováním.', [page])
     identifier = f'P{page}W{window}'
+    from .creation_inputs import enabled
+    if enabled(root):
+        from render.creation import read as read_creation
+        panel = doc.find(f"windows/window[@id='{identifier}']")
+        if read_creation(panel) is None:
+            raise ValueError('Kompozice vyžaduje vlastní stručný draft a storyboard.')
+        raw = xml.window_manifest(panel)[identifier]
+        entry = gen.validate_entry(path, identifier, raw, root=root, composition_style=style)
+        if not entry.output_path.is_relative_to(root/'03_composition'):
+            raise ValueError('Kompozice musí být v 03_composition.')
+        from render.assets import occupied
+        reserved = {n.get(k, '').removeprefix('/my-red-star/') for n in doc.iter() for k in ('image','output')}
+        number = 2
+        basename = scene_basename(identifier, entry.raw)
+        output = entry.output_path.parent / f'{basename}-{number:02d}.png'
+        while occupied(root, output) or output.is_symlink() or output.relative_to(root).as_posix() in reserved:
+            number += 1
+            output = entry.output_path.parent / f'{basename}-{number:02d}.png'
+        raw = copy.deepcopy(entry.raw)
+        raw['Output'] = '/my-red-star/' + output.relative_to(root).as_posix()
+        frozen = composition_snapshot.capture(root, doc, identifier, raw, output)
+        return path, before, doc, replace(entry, raw=raw, output_path=output, scene_context=None, composition_inputs=frozen)
     from .composition_drafts import reset_missing
     reset_missing(root, doc, identifier)
     from .composition_references import items
@@ -63,12 +86,13 @@ def prepare(root, page, window, request, style, gen):
         current = display_drawing(root,doc,identifier)
         if current is None or current.get('image') != source['image']:
             raise planning.ResourceConflict('composition_changed','Vybraná kompozice v XML se změnila. Obnov detail.',[page])
-        if layer_editor.revision(safe_path(root,source['image']).read_bytes()) != source['sha256']:
+        from render.assets import resolve
+        if layer_editor.revision(resolve(root, safe_path(root,source['image'])).read_bytes()) != source['sha256']:
             raise planning.ResourceConflict('composition_changed','Obrázek kompozice se změnil. Obnov detail.',[page])
         context = gen.inspect_reference('/my-red-star/'+source['image'], 'existing-composition', 'composition', root=root)
         references = [context]
         inherited = composition_snapshot.find(doc.find(f"windows/window[@id='{identifier}']"),
-                                               source['image'], context.sha256)
+                                               source['image'], context.sha256, root=root)
         if inherited and inherited['Entry'] is not None:
             raw = inherited['Entry']
     entry = gen.validate_entry(path, identifier, raw, resolve_sources=False,
@@ -77,13 +101,15 @@ def prepare(root, page, window, request, style, gen):
         raise ValueError('Kompozice musí být v 03_composition.')
     directory = entry.output_path.parent
     number = 2
-    output = directory / f'{identifier}-{number:02d}.png'
+    basename = scene_basename(identifier, entry.raw)
+    output = directory / f'{basename}-{number:02d}.png'
     # Keep even unrendered files and reserved XML output paths intact.
     reserved = {n.get('image', '').removeprefix('/my-red-star/') for n in doc.iter()}
     reserved.update(n.get('output', '').removeprefix('/my-red-star/') for n in doc.iter())
-    while output.exists() or output.is_symlink() or output.relative_to(root).as_posix() in reserved:
+    from render.assets import occupied
+    while occupied(root, output) or output.is_symlink() or output.relative_to(root).as_posix() in reserved:
         number += 1
-        output = directory / f'{identifier}-{number:02d}.png'
+        output = directory / f'{basename}-{number:02d}.png'
     frozen = (composition_snapshot.capture(root, doc, identifier, entry.raw, output)
               if not direct or (inherited and inherited['Entry'] is not None) else None)
     raw = copy.deepcopy(entry.raw)
@@ -154,6 +180,9 @@ def generate(root, page, window, request, style, dry_run, gen):
                            image=result['output'], disabled='true', anchor='top_left',
                            x=position.get('x'), y=position.get('y'), scale=format(1/factor, '.15g'))
         ET.SubElement(layer, 'nativeSize', width=str(width), height=str(height))
+        if entry.raw.get('Creation'):
+            from render.creation import write as write_creation
+            write_creation(layer,entry.raw['Creation'])
         for tag in ('clip', 'clipPolygon'):
             if geometry.find(tag) is not None:
                 layer.append(copy.deepcopy(geometry.find(tag)))

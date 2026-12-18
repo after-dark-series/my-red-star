@@ -1,0 +1,991 @@
+{
+  "page": "page18",
+  "source": "02_pages/page18.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "b89a5273585f937112fe2fdac5965c5469659d65d2430690bb5eb8bb7ee5d9b0",
+  "layers": [
+    {
+      "path": "03_composition/foglar/020_021/P21W1-approved-regulars-white-LOCAL04.png",
+      "sha256": "e328b1dbdede639b7dfa3413e068e24e7300185cb1dd6826813c470baecbf003",
+      "native_px": [
+        1866,
+        843
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1866,
+        843
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/020_021/P21W1-approved-regulars-white-LOCAL04.png",
+        "operation": "fit",
+        "evidence": "native-size-identity-transform, one-time color-only96/240 whitening; 00_draft/archive/Stamgasti-approved-production-2026-12-07/P21W1-white-creation.json",
+        "parent_sha256": "f9bdc192e148eaa39155205341ce92afee7868b7e01af5f791c7c21cabd00e27",
+        "output_px": [
+          1866,
+          843
+        ],
+        "returned_px": [
+          1866,
+          843
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W1-approved-regulars-production-candidate",
+      "object": "P21W1-approved-regulars-production-candidate",
+      "window": "P18W1",
+      "visible_bounds_px": [
+        82,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "9f4b405931aa4861bbffdb9f9b224f024ab97cc98209760a37855f6049ab3e51",
+      "effective_ppi": [
+        353.40909090909093,
+        353.2122905027933
+      ],
+      "minimum_effective_ppi": 353.2122905027933,
+      "enlargement_headroom_at_300": 1.1773743016759777,
+      "required_native_px_at_minimum": [
+        1584,
+        716
+      ],
+      "required_native_px_at_target": [
+        3168,
+        1432
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W1-frame",
+      "object": "P21W1-frame",
+      "window": "P18W1",
+      "visible_bounds_px": [
+        67,
+        76,
+        1681,
+        819
+      ],
+      "visible_alpha_sha256": "3fc5a7fb36e64f6491cbe97d3a6395e7718c13a3c38fcdb5a4c3e890ee6b1efb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/020_021/P21W2-triangle-staging-canon-whole-white-LOCAL04.png",
+      "sha256": "65a64252e8c85a234767572f3e932006a093781ad63b757e8d705c6bc1c03681",
+      "native_px": [
+        1292,
+        1218
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1292,
+        1218
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/020_021/P21W2-triangle-staging-canon-whole-white-LOCAL04.png",
+        "operation": "fit",
+        "evidence": "native-size-identity-transform, one-time color-only96/240 whitening; 00_draft/archive/P21W2-no-queue-2026-12-08/white-creation04.json",
+        "parent_sha256": "d7e72ff7ca68a071372f32a50e9936e6ff27e41dc34619c0b042266c9f3c22f8",
+        "output_px": [
+          1292,
+          1218
+        ],
+        "returned_px": [
+          1292,
+          1218
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W2-no-queue-proposal03",
+      "object": "P21W2-no-queue-proposal03",
+      "window": "P18W2",
+      "visible_bounds_px": [
+        82,
+        871,
+        840,
+        1584
+      ],
+      "visible_alpha_sha256": "3b9df5a42a9f876bbc0caec472df434e54fe33e69c7c05f079be2a9b5620f952",
+      "effective_ppi": [
+        511.34564643799473,
+        511.04895104895104
+      ],
+      "minimum_effective_ppi": 511.04895104895104,
+      "enlargement_headroom_at_300": 1.7034965034965035,
+      "required_native_px_at_minimum": [
+        758,
+        715
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1430
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P18-pub-lettering-W2-A-shape03.png",
+      "sha256": "61ba54e9a825f092eb2964a35fdf73c683f75f0bad35cd92f2812d77576d78dd",
+      "native_px": [
+        706,
+        648
+      ],
+      "alpha_bounds": [
+        71,
+        21,
+        685,
+        627
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P18-pub-lettering-W2-A-shape03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18-pub-lettering-W2-A-shape03.json",
+        "output_px": [
+          706,
+          648
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18-pub-lettering-W2-A-shape03",
+      "object": "P18-pub-lettering-W2-A-shape03",
+      "window": "P18W2",
+      "visible_bounds_px": [
+        512,
+        882,
+        822,
+        1187
+      ],
+      "visible_alpha_sha256": "8adc4df43c6b76a6d88da6951ffa94e6b464dec1bbd02f1856d7e5b7f6629ad3",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        353,
+        324
+      ],
+      "required_native_px_at_target": [
+        706,
+        648
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P18-pub-lettering-W2-Petra-shape03.png",
+      "sha256": "824434cd1a849d7ffec5f0c3b79b0d1d0c238ee915d980f98f32ada2e533227b",
+      "native_px": [
+        470,
+        346
+      ],
+      "alpha_bounds": [
+        21,
+        21,
+        449,
+        325
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P18-pub-lettering-W2-Petra-shape03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18-pub-lettering-W2-Petra-shape03.json",
+        "output_px": [
+          470,
+          346
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18-pub-lettering-W2-Petra-shape03",
+      "object": "P18-pub-lettering-W2-Petra-shape03",
+      "window": "P18W2",
+      "visible_bounds_px": [
+        92,
+        985,
+        309,
+        1139
+      ],
+      "visible_alpha_sha256": "9cbb0973166eada43b8bef49ae6f51a950357a7aa9e8d843dec5e5f3aee5e957",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        235,
+        173
+      ],
+      "required_native_px_at_target": [
+        470,
+        346
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W2-frame",
+      "object": "P21W2-frame",
+      "window": "P18W2",
+      "visible_bounds_px": [
+        67,
+        856,
+        855,
+        1599
+      ],
+      "visible_alpha_sha256": "586f0e626493e9a3f86d402dc7bb22c1057f67fb73c20135400739c50136950d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/018_019/P18W3-pub-whole-white-LOCAL02.png",
+      "sha256": "d4c023bd38b2fc99efa8ee3f93afb7cb7f526fcee00b7ee3757a0bee9d363445",
+      "native_px": [
+        1294,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1294,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/018_019/P18W3-pub-whole-white-LOCAL02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18W3-white-creation02.json",
+        "parent_sha256": "ff7ed7a47cd3af14ceabba82775b3e5c47289ff0168ab03d05504f988dc47a6d",
+        "output_px": [
+          1294,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18W3-pub-whole-proposal01",
+      "object": "P18W3-pub-whole-proposal01",
+      "window": "P18W3",
+      "visible_bounds_px": [
+        908,
+        871,
+        1666,
+        1584
+      ],
+      "visible_alpha_sha256": "6cc4751733206da985fa2b286a341f23ba0c7be9104ede5c5440b877b203099a",
+      "effective_ppi": [
+        511.4624505928853,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.4624505928853,
+      "enlargement_headroom_at_300": 1.7048748353096177,
+      "required_native_px_at_minimum": [
+        760,
+        713
+      ],
+      "required_native_px_at_target": [
+        1519,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P18-pub-lettering-W3-Adela-shape03.png",
+      "sha256": "62bb2884e15abb87e830f66caa8d0322e1ae2f03e5ad0453024453f2f9b09d44",
+      "native_px": [
+        644,
+        402
+      ],
+      "alpha_bounds": [
+        22,
+        21,
+        623,
+        381
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P18-pub-lettering-W3-Adela-shape03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18-pub-lettering-W3-Adela-shape03.json",
+        "output_px": [
+          644,
+          402
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18-pub-lettering-W3-Adela-shape03",
+      "object": "P18-pub-lettering-W3-Adela-shape03",
+      "window": "P18W3",
+      "visible_bounds_px": [
+        1062,
+        884,
+        1365,
+        1065
+      ],
+      "visible_alpha_sha256": "34b813d8f43f090c90c8c31638792f765d23fa6abc22de4bfac305503e946c69",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        322,
+        201
+      ],
+      "required_native_px_at_target": [
+        644,
+        402
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W3-frame",
+      "object": "P21W3-frame",
+      "window": "P18W3",
+      "visible_bounds_px": [
+        893,
+        856,
+        1681,
+        1599
+      ],
+      "visible_alpha_sha256": "e1f2d4b0b19b0b6232572537da5bb1b62d31ed3ceebdefce64388db595138394",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/018_019/P18W4-pub-whole-white-LOCAL02.png",
+      "sha256": "3577c87c8aa857e7650a007cb67c1c8f908a82fea531ec24bc5fd5d400882cdc",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/018_019/P18W4-pub-whole-white-LOCAL02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18W4-white-creation02.json",
+        "parent_sha256": "cdd4ad4c7645752f02cdf3b9a7a7cd978b91858491b82e7793b2944ec2c92bb6",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18W4-pub-whole-proposal01",
+      "object": "P18W4-pub-whole-proposal01",
+      "window": "P18W4",
+      "visible_bounds_px": [
+        82,
+        1651,
+        840,
+        2364
+      ],
+      "visible_alpha_sha256": "6990ba541d898fc3021b6e78a0cb4d2a498d71356e58a1f2c59e62b46eb19697",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P18-pub-lettering-W4-A-shape03.png",
+      "sha256": "3e49ae65ca063b733f14976b810eb2a87311edf59987c360be372d0dceef8e4d",
+      "native_px": [
+        810,
+        952
+      ],
+      "alpha_bounds": [
+        21,
+        21,
+        669,
+        929
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P18-pub-lettering-W4-A-shape03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18-pub-lettering-W4-A-shape03.json",
+        "output_px": [
+          810,
+          952
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18-pub-lettering-W4-A-shape03",
+      "object": "P18-pub-lettering-W4-A-shape03",
+      "window": "P18W4",
+      "visible_bounds_px": [
+        386,
+        1660,
+        712,
+        2116
+      ],
+      "visible_alpha_sha256": "88a84ce235c585a75f1ad53c238f2ef7bfe7f2cbffe3355daaa779fb2a9455b0",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        405,
+        476
+      ],
+      "required_native_px_at_target": [
+        810,
+        952
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W4-frame",
+      "object": "P21W4-frame",
+      "window": "P18W4",
+      "visible_bounds_px": [
+        67,
+        1636,
+        855,
+        2379
+      ],
+      "visible_alpha_sha256": "5145a0f93821790fbe9134e77a707179f13b583eb7e107781ffa09446119a4bd",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/018_019/P18W5-pub-whole-white-LOCAL02.png",
+      "sha256": "41784ec8b58d48ef51212b11d41eb90c21c9795728516c21ce6e726e3859297a",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/018_019/P18W5-pub-whole-white-LOCAL02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18W5-white-creation02.json",
+        "parent_sha256": "a59bca4adbe08215e8f399609d378d06d82df50c4d126fa04a2b2e10811ccc1f",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18W5-pub-whole-proposal01",
+      "object": "P18W5-pub-whole-proposal01",
+      "window": "P18W5",
+      "visible_bounds_px": [
+        908,
+        1651,
+        1666,
+        2364
+      ],
+      "visible_alpha_sha256": "17d704df5ac81ad0bbc233c57d5f0c72eede42a63e0766989b9a1935d6b66d5d",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P18-pub-lettering-W5-Adela-shape03.png",
+      "sha256": "aa093d2a50948192c9e442bd6e874eca9ce1d498049bc52f18352e5e3efb0bfb",
+      "native_px": [
+        566,
+        456
+      ],
+      "alpha_bounds": [
+        78,
+        21,
+        545,
+        435
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P18-pub-lettering-W5-Adela-shape03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P18-pub-development-2026-12-08/P18-pub-lettering-W5-Adela-shape03.json",
+        "output_px": [
+          566,
+          456
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P18-pub-lettering-W5-Adela-shape03",
+      "object": "P18-pub-lettering-W5-Adela-shape03",
+      "window": "P18W5",
+      "visible_bounds_px": [
+        1226,
+        1663,
+        1462,
+        1872
+      ],
+      "visible_alpha_sha256": "04ec1228bc4b50c7ae3972d031043b21bc9cf54a20cd892768a2fd45ff19fb79",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        283,
+        228
+      ],
+      "required_native_px_at_target": [
+        566,
+        456
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P21W5-frame",
+      "object": "P21W5-frame",
+      "window": "P18W5",
+      "visible_bounds_px": [
+        893,
+        1636,
+        1681,
+        2379
+      ],
+      "visible_alpha_sha256": "9b18303292be33f0642522af9c4686e149728aac76fdbfd29a074efe9631805a",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page21-paper-tone",
+      "object": "page21-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P18-pub-lettering-W5-Adela-shape03",
+    "P18W5-pub-whole-proposal01",
+    "P18-pub-lettering-W4-A-shape03",
+    "P18W4-pub-whole-proposal01",
+    "P18-pub-lettering-W3-Adela-shape03",
+    "P18W3-pub-whole-proposal01",
+    "P18-pub-lettering-W2-Petra-shape03",
+    "P18-pub-lettering-W2-A-shape03"
+  ],
+  "reserve_shortfalls": [
+    "P18W5-pub-whole-proposal01",
+    "P18W4-pub-whole-proposal01",
+    "P18W3-pub-whole-proposal01",
+    "P21W2-no-queue-proposal03",
+    "P21W1-approved-regulars-production-candidate"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

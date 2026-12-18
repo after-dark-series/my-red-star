@@ -1,0 +1,63 @@
+{
+  "task": "Daniel-mid-ink-solid-black-cloth-2026-12-17",
+  "variant": "mid-ink-solid-black-cloth18",
+  "author_exact": "A Ted vytvoř třetí návrh neco mezi, u foglar mi jde o odstranění problematické struktury černé latky",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+  "actual_parent_sha256": "5863e1f7d5e20d860219d03579bfd1963d3faf392d56e72f33a9f07adc759797",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-mid-ink-solid-black-cloth-2026-12-17/inputs/01-Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+      "role": "ACTUAL OWN Foglar16 whole MODEL edit parent: sole figure, same pose/wardrobe/old right scuffs and new irregular chest hair",
+      "sha256": "5863e1f7d5e20d860219d03579bfd1963d3faf392d56e72f33a9f07adc759797",
+      "bytes": 1498744,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/storyboard/Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-mid-ink-solid-black-cloth-2026-12-17/inputs/02-Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "role": "OWN simplified17 comparator: use its coherent flat BLACK CLOTH and white fold cuts; this is the lower-detail boundary, not the target thick outline",
+      "sha256": "8d1e66b93ddd5dca35e412da598ab45f52302b05ec8c01f0e1e3a9e44f02aa84",
+      "bytes": 1006022,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-mid-ink-solid-black-cloth-2026-12-17/inputs/03-Daniel-own-avatar-softened-sternum-only-native15.png",
+      "role": "OWN approved15 identity/face/glasses/proportions reference only; do not restore old chest hair or cloth patterns",
+      "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+      "bytes": 1532201,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-mid-ink-solid-black-cloth-2026-12-17/inputs/04-tent_ink.png",
+      "role": "FULL original pen technique only, not subject, scene or cream paper",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: identity-preserve / style-transfer. Make ONE THIRD INTERMEDIATE pen-drawing proposal of the SAME OWN fictional ADULT male Daniel, aged18. Portrait, same complete standing figure from hair to both shoes, plain neutral WHITE background.\nImage1 = actual OWN Foglar16 edit target, sole subject/pose/wardrobe/injury and new irregular chest-hair authority. Image2 = OWN simplified storyboard17, lower-detail comparison and BLACK CLOTH method only. Image3 = OWN approved15 face/glasses/proportions identity only; ignore its old cloth/hair pattern. Image4 = full original tent_ink pen technique only, never its scene or paper tint.\nMAIN CORRECTION IS THE BLACK FABRIC OF HIS SHORTS: remove the noisy dense crosshatching, repeated diagonal scratch pattern, mesh/cellular/honeycomb texture, speckling and scattered gray/white scratches from the cloth. Draw the SAME opaque shorts as coherent solid BLACK ink shapes, with just a FEW deliberate WHITE tapered fold cuts and necessary seam/hem/waistband marks, like the cloth treatment in image2. The black fabric must read as continuous, quiet and opaque, never etched or patterned. Keep belt/buckle, garment shape, length and existing folds structurally natural.\nMake the overall drawing genuinely BETWEEN image1 and image2: retain the finer lively variable Foglar contour, recognizable OWN face, glasses and natural anatomy of image1; keep some selective short hatching at real overlaps, neck, inner arms, flanks and knees. Fewer quieter inner hatches than image1, a little more subtle modeling than image2. Avoid the uniformly heavy cartoon outline of image2, dense engraving, gray airbrush or photorealism.\nPreserve the new irregular BLACK chest hair tufts/white gaps of image1, lighter centre and soft stronger regions near both nipples. Do not redesign hair density or revert to repetitive C/U loops, rows, scales, rings or a honeycomb. Small unobtrusive flat nipple marks, no bright circular rims or projecting knobs.\nKeep the SAME own adult face/head size, strong black rectangular glasses, loose dark head waves, ordinary slim soft-bodied build, relaxed stance, both complete OWN arms/hands/legs/feet and canvas shoes. SAME old dry scuffs only on anatomical RIGHT shoulder/arm/outer side/right front knee-shin; LEFT clean. No added wounds, blood, muscles, exposure, props, other people, text, frame or comparison panels. One whole coherent native figure, no pasted parts. Neutral BLACK/WHITE only, white planes #FFFFFF, no cream/sepia. Unplaced review proposal only, not a new canon activation.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "new_pixels_author_approved": false,
+  "status": "dispatch-pending",
+  "output": "04_objects/daniel/foglar/Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png"
+}

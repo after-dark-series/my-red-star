@@ -1,0 +1,15 @@
+{
+  "frame_check": {
+    "command": "make frame-check FRAME_PAGE=32",
+    "exit_code": 0
+  },
+  "print_check": {
+    "command": "make print-check PRINT_PAGE=32",
+    "exit_code": 0
+  },
+  "make_print": "two planning_busy exits/zero canonical writes; no lock removed",
+  "render_validation": "render-validation.json: task-scoped render from byte-stable current XML passed full-page RGBA exact",
+  "verification": "verification-final.json",
+  "new_imagegen_calls": 1,
+  "prior_failed_calls_NOT_recounted": true
+}

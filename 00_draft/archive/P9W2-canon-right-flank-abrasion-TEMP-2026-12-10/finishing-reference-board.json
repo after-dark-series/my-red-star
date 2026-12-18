@@ -1,0 +1,41 @@
+{
+  "operation": "LOCAL exact native own garment/head crops, no resampling/model/production pixel edit",
+  "output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/LOCAL-own-single-rim-garment-and-speaking-nurse-crops.png",
+  "sha256": "9edc88bd3614b2cafae1833ec6cb6116e77811bc4caf3ec45a5d70c399f72a63",
+  "native_size": [
+    513,
+    280
+  ],
+  "operations": [
+    {
+      "source": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-snug-single-line-fabric-shading-native02.png",
+      "source_sha256": "db21b7fe038f63791d23504a907a3b8b3434bcc604a3bbc9d5fe5287a8de9f33",
+      "crop_box": [
+        500,
+        640,
+        735,
+        825
+      ],
+      "position": [
+        0,
+        30
+      ],
+      "role": "Own latest OPAQUE worn briefs, exact requested ONE upper-rim contour"
+    },
+    {
+      "source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+      "source_sha256": "4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8",
+      "crop_box": [
+        1000,
+        390,
+        1254,
+        640
+      ],
+      "position": [
+        259,
+        30
+      ],
+      "role": "Own approved nurse15 head, NATURAL nose and visibly open speaking mouth"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "key": "P5W1-worker-right-independent02",
+  "window": "P5W1",
+  "page": 5,
+  "owner": "workday-refs",
+  "subject": "worker-right",
+  "unit": "worker-right",
+  "sourcekey": "P5W1-distant-workers",
+  "source": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+  "instruction": "JEN původní PRAVÝ z dvojice anonymních DOSPĚLÝCH brigádníků, vlastní připojené končetiny, původní košile/kalhoty a vlastní jeden nesený srolovaný balík. Druhého celého brigádníka i jeho balík VYNECH. Původní malinké měřítko a skutečné pixelové místo na celém širokém plátně zachovej. Žádné nové detaily obličeje, lidé nebo podlaha.",
+  "old_layer_key": "P5W1-distant-workers-decomposed",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+  "parent_sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+  "parent_native_size": [
+    1850,
+    850
+  ],
+  "output": "04_objects/workday-refs/foglar/P5W1-worker-right-own-canon-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-right-independent02.txt",
+  "prompt_sha256": "72ae0a4030d78cac214cb94b3abea4e355eb06ce540f119b54540eb89b3d149d",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P5W1-worker-right-independent02-1-P5W1-distant-workers-sparse-decomposed-native01.png",
+      "sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+      "bytes": 140344,
+      "native_size": [
+        1850,
+        850
+      ],
+      "role": "Actual EDIT parent: isolated one-person or explicitly split connected group, pose/grid/contacts ONLY",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P5W1-worker-right-independent02-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+  "native_size": [
+    1850,
+    850
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-e44c5dbc-783d-442a-b5aa-b05ce76eaae8.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

@@ -1,0 +1,53 @@
+{
+  "task": "p16w2-generated-hair-overlay-2026-12-18",
+  "prompt": "Use case: precise-object-edit / transparent comic ink texture asset.\nCreate ONLY isolated fine BLACK chest-body-hair ink strokes for an existing adult comic character. Output a genuine transparent PNG containing only the hairs. NO body, skin, anatomy, nipples, silhouette, torso contours, face, head hair, people, clothing, props, background, checkerboard, lettering or frame. Empty spaces BETWEEN hairs must be fully transparent too.\nINPUT ROLES: Image1 is a WHITE-BACKED native-grid preview of the existing hair-only position/layout reference for this exact panel. Its white paper is ONLY a legibility backing for this input and must NOT appear in the output. Use its three patch locations, original canvas registration and perspective; it is NOT a person or a body drawing. Replace the mechanical comma-like strokes with more natural irregular hand-drawn fine hair tufts. Image2 is Daniel's CURRENT OWN canonical adult18 drawing, ONLY to observe the character's chest-hair type/distribution and drawing character. Do not depict or copy ANY skin/body features from it. Image3 is FULL original tent_ink, only for irregular black pen technique; do not copy any depicted person or scene.\nHair style: fine individual BLACK gently curling strands, with varied lengths, direction, curvature and pressure. Natural small irregular loose groups with plenty of transparent gaps, a bit denser near the center and in the two side clusters as in the actual canon. Around60-90 visible small hairs total. Visibly readable at comic print scale, still light, not a dense fur mat, not flat uniform dashes or regular rows. No gray wash, brown fibers, photorealistic hair texture, solid dark blobs or scalp-hair curls.\nSTRICT REGISTRATION: Preserve the exact full canvas/aspect of Image1: requested native PNG2586x2432px (width x height), same1293:1216aspect. The HAIR AREAS ONLY are a left cluster around x310..520,y1320..1515; a small upper middle cluster around x600..735,y1295..1350; a smaller right cluster around x1020..1160,y1360..1505. These coordinates refer to the full2586x2432 output canvas. Keep all other canvas areas completely transparent. Do not recenter or enlarge the patch to fill the canvas; the large empty transparent margins are intentional and are the registration space. Do not connect the patches with a horizontal strip. Keep the broad central lower empty area transparent: it is an occlusion already present in the target composition, not a place to invent extra hair.\nThe original comic panel will stay unmodified beneath this hair-only layer; therefore only black hairs may be present in the result. Preserve the reference1 patch arrangement and foreshortening. This request is for an independent hair texture, not an image of a person.\nPIXEL AND PRINT CONTRACT: requested native2586x2432px, target600 effectivePPI at the retained original whole-layer placement. Required detail must be generated natively; no bitmap enlargement/upscale, no added borders or cropped canvas. Actual returned dimensions/alpha will be verified separately; requested pixels or PNG DPI metadata do not prove the actual result. GENUINE transparent background and gaps, BLACK ink strokes only.\n",
+  "inputs": [
+    {
+      "source": "cache/codex/p16w2-generated-hair-overlay-2026-12-18/hair-layout-white-reference.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w2-generated-hair-overlay-2026-12-18/hair-layout-white-reference.png",
+      "role": "hair-only-layout-reference-on-white-for-legibility",
+      "sha256": "5611e8f4126c06c14b7b8be53622a8167ffe2cd31513ee45cb14c1f49a5b5394",
+      "bytes": 30380,
+      "native_size": [
+        2586,
+        2432
+      ],
+      "source_native": "05_masks/daniel/foglar/p16w2-chest-hair-python-02.png",
+      "source_native_sha256": "7c90b40f86d79bff9f4b94f672f3c29c501c20da931fc41603d3de30d7c5292a",
+      "preprocessing": "native-grid alpha-over-white reference packaging only; no source resampling or production pixel changes"
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "role": "current-own-canon-hair-type-reference-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full-original-pen-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2586,
+    2432
+  ],
+  "requested_print_ppi": 600,
+  "source_page_sha256": "631322d7783e73c7124ab5ff03b02fcea5943e2e8096809bc93bad0a157410ed",
+  "W2_render_signature": "dfb38c19ce85d9c517ac5d520b930a8e1a5d4139cdc57396696a301fdc7ead03",
+  "whole_scene_attached": false,
+  "hair_only_asset": true,
+  "author_explicit_generation_request": true
+}

@@ -1,0 +1,115 @@
+{
+  "task": "P9W3-approved-Petra-partial-entry-canvas-2026-12-14",
+  "attempt": 1,
+  "author_request": "Ok zapni a vpravo od Petry bych dal ještě kus celty nedokonale uzavírající stan",
+  "prompt": "prompts/P9W3-approved-Petra-partial-entry-canvas-2026-12-14/01-independent-loose-canvas.txt",
+  "prompt_sha256": "c1f10a1d69396cc1e6cfb8f32dbe0bac95b1911553c9d89375bfc5d7cf5a8ed8",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+      "role": "exact AUTHOR-APPROVED current background PLACEMENT/ARCHITECTURE CONTEXT only, no character generation"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "role": "direct approved empty environment canvas material/attachment only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W3-approved-Petra-partial-entry-canvas-2026-12-14/canvas-footprint-GEOMETRY-ONLY01.png",
+      "sha256": "11b1ed821f9b7e5c9cf98e79369d42ef20dc9ddaa0ad1b6b75eb8e580c25e79c",
+      "role": "original PURE GEOMETRY placement guide; zero people pixels and zero MODEL preprocessing"
+    }
+  ],
+  "transparent_background": true,
+  "operation": "NEW independent canvas cutout; approved Petra/background stays exact underneath",
+  "previous_people_scene_inputs": true,
+  "previous_people_scene_role": "Exact newly AUTHOR-APPROVED current background is geometry/context ONLY, not edit parent or identity input; no people generated",
+  "other_people_trial_inputs": false,
+  "foreground_input": false,
+  "status": "successful builtin independent canvas cutout returned; staged review pending",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "created_at_utc": "2026-12-14T15:09:17.319480+00:00",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a274bd-33e9-75e0-a597-d57e4ef3a2f4/exec-71850ef5-faf6-4e58-b1f2-9ac2b79e977a.png",
+  "project_native": "04_objects/tent/foglar/P9W3-loose-entry-canvas-partial-closure-native01.png",
+  "native_export": "exports/P9W3-approved-Petra-partial-entry-canvas-2026-12-14/P9W3-loose-partial-entry-canvas-native01.png",
+  "native_sha256": "439805313d9d32b5bfb94c8337e6a22e885157cc8f5f257c5f89190149abfb45",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "native_byteexact": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "alpha_nonzero_bbox": [
+    97,
+    0,
+    1123,
+    1230
+  ],
+  "new_Petra_or_foreground_pixels_generated": false,
+  "approved_background_is_edit_parent": false,
+  "approved_background_role": "placement/architecture context ONLY",
+  "visual_review": {
+    "one_loose_hanging_canvas_only": true,
+    "opaque_white_cloth_with_black_ink": true,
+    "irregular_free_edge_and_uneven_hem": true,
+    "no_people_or_foreground_or_room_generated": true,
+    "full_registered_canvas_kept": true,
+    "surroundings_visually_transparent": true,
+    "native_alpha_including_faint_outliers_retained": true,
+    "Petra_crossed_legs_remain_legible_in_reviewed_stage": true,
+    "irregular_gap_beside_Petra_and_under_hem_visible": true,
+    "approved_Petra_background_not_regenerated": true
+  },
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "placement": {
+    "x": 80.7872,
+    "y": 847.2872,
+    "scale": 0.6064,
+    "rotation": 0
+  },
+  "alpha_bboxes_by_threshold": {
+    "1": [
+      97,
+      0,
+      1123,
+      1230
+    ],
+    "8": [
+      286,
+      0,
+      660,
+      942
+    ],
+    "32": [
+      288,
+      0,
+      660,
+      942
+    ],
+    "128": [
+      288,
+      0,
+      659,
+      941
+    ],
+    "250": [
+      289,
+      1,
+      658,
+      940
+    ]
+  }
+}

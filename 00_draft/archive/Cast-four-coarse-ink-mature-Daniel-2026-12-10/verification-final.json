@@ -1,0 +1,90 @@
+{
+  "task": "Cast-four-coarse-ink-mature-Daniel-2026-12-10",
+  "status": "joint-four-canon-proposal-unplaced-author-review-pending",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "original_component_sources": 8,
+  "argument_validation_failures_before_backend": 1,
+  "failed_validation_model_calls": 0,
+  "local_native_reference_boards": 1,
+  "native_sha256": "792c3b474aeeab691ee347e10eecb62b665b63220497908a3288e75fb9420919",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "native_byteexact_to_builtin": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "all_direct_and_original_component_hashes_preserved": true,
+  "catalogs": {
+    "daniel": {
+      "added_entries": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01",
+        "Cast-four-original-pen-Petra03-Adela11-Daniel-HEADLESS-clothes-native-board01"
+      ],
+      "feedback_updated": [
+        "daniel-head01-coarse-ink-frontal-canon-draft-native01"
+      ],
+      "old_other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "petra": {
+      "added_entries": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "feedback_updated": [],
+      "old_other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "adela": {
+      "added_entries": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "feedback_updated": [],
+      "old_other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "spike": {
+      "added_entries": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "feedback_updated": [],
+      "old_other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    }
+  },
+  "lineage_added_nodes": 3,
+  "lineage_added_edges": 10,
+  "lineage_added_evidence": 3,
+  "old_graph_elements_policy_scope_references_construction_preserved": true,
+  "lineage_validation_before": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "lineage_validation_after": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "page_writes": 0,
+  "page_xml_unchanged_during_registration": true,
+  "page_xml_changes_since_request_baseline": [],
+  "new_snapshots": 0,
+  "activation": false,
+  "global_master_promotion": false,
+  "production_print_approval": false,
+  "output": "_local_assets/04_objects/workday-refs/foglar/Cast-four-coarse-ink-mature-Daniel-proposal-native01.png",
+  "prompt": "prompts/Cast-four-coarse-ink-mature-Daniel-2026-12-10/02-four-canon-lineup-five-inputs.txt",
+  "style_draft": "prompts/Daniel-coarse-ink-canon-draft-2026-12-10/style-draft.txt",
+  "assistant_review": {
+    "subject": "Four complete clothed adult figures, left-to-right Daniel/Petra/Adela/Spike, own named references, labels visible, Adela barefoot with own-left anklet. Daniel has smaller adult eyes and a more defined jaw.",
+    "style": "Shared coarse ink and simplified shadow direction. Qualitative likeness/apparent age only; all exactly18 unchanged.",
+    "limits": "Spike is visibly taller but the output does not fully realize the approximate one-head height difference. No exact geometry/style/likeness guarantee.",
+    "author_approval": "New joint proposal pending review; current head/body/wardrobe masters unchanged."
+  }
+}

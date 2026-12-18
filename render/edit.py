@@ -29,13 +29,17 @@ def signature(node):
             (node.text or '').strip(), tuple(signature(child) for child in node))
 
 
-def layer_signature(node):
+def layer_signature(node, *, root=None):
     """Remembered visibility, groups and labels do not change painted content."""
     if node is None:
         return None
     metadata = {'layersDisabled', 'group', 'label', 'lazuraType', 'compositionRole', 'compositionJob', 'compositionSource', 'compositionSourceHash'}
-    return (node.tag, tuple(sorted((k, v) for k, v in node.attrib.items() if k not in metadata)),
-            (node.text or '').strip(), tuple(signature(child) for child in node))
+    attributes = dict(node.attrib)
+    if root is not None and attributes.get('image'):
+        from .assets import relocated
+        attributes['image'] = relocated(root, attributes['image']).as_posix()
+    return (node.tag, tuple(sorted((k, v) for k, v in attributes.items() if k not in metadata)),
+            (node.text or '').strip(), tuple(signature(child) for child in node if child.tag != 'creation'))
 
 
 def render_signature(page):
@@ -86,8 +90,9 @@ def staged_root(root, path, proposed, files):
         target.write_bytes(proposed.encode() if isinstance(proposed, str) else proposed)
         refs = {n.get('image') for n in page.findall('render/layer') if n.get('image')}
         for name in refs:
+            from .assets import resolve
             source = xml.confined(root, name)
-            destination = stage / source.relative_to(root)
+            destination = stage / name
             destination.parent.mkdir(parents=True, exist_ok=True)
             if source in files:
                 if files[source] is not None:
@@ -96,12 +101,13 @@ def staged_root(root, path, proposed, files):
                 if not source.is_file() and name.startswith('05_masks/'):
                     from .masks import ensure
                     ensure(root, name)
-                if source.is_file():
-                    shutil.copyfile(source, destination)
+                available = resolve(root, source)
+                if available.is_file():
+                    shutil.copyfile(available, destination)
         yield stage, target
 
 
-def validate_page_change(root, path, proposed, *, before=None, files=None, working_approvals=None):
+def validate_page_change(root, path, proposed, *, before=None, files=None, working_approvals=None, unprotect_window=None):
     """Raise a readable 422 error before any XML/PNG publication.
 
     Unchanged low-resolution legacy layers may remain. A changed, newly visible
@@ -120,8 +126,13 @@ def validate_page_change(root, path, proposed, *, before=None, files=None, worki
         if old is not None and old.get('version') == '2':
             raise PrintQualityError('Změnu nelze uložit: stránka musí zůstat v XML verze 2. XML zůstalo beze změny.')
         return
+    from .composition_snapshot import retained
+    if not retained(root) and next(page.iter('snapshot'), None) is not None:
+        raise ValueError('Historie snapshotů je v tomto projektu vypnutá. Stránka ukládá současný draft, storyboard a kresby; staré snapshoty se neukládají.')
     xml.page_windows(page)
     files = {Path(p).resolve(): data for p, data in (files or {}).items() if Path(p).suffix.lower() == '.png'}
+    from .protection import validate_change
+    validate_change(root, old, page, files, unprotect=unprotect_window)
     if old is not None and render_signature(old) == render_signature(page) and not files:
         return
     policy = read_policy(page)
@@ -132,7 +143,7 @@ def validate_page_change(root, path, proposed, *, before=None, files=None, worki
                                 f'Minimum je {minimum:g} DPI. XML zůstalo beze změny.')
     old_nodes = {n.get('key'): n for n in old.findall('render/layer')} if old is not None else {}
     new_nodes = {n.get('key'): n for n in page.findall('render/layer')}
-    changed = {key for key, node in new_nodes.items() if layer_signature(node) != layer_signature(old_nodes.get(key))}
+    changed = {key for key, node in new_nodes.items() if layer_signature(node, root=root) != layer_signature(old_nodes.get(key), root=root)}
     for key, node in new_nodes.items():
         if key in changed and node.get('disabled') != 'true' and node.find('effects') is not None:
             raise PrintQualityError(f'Změnu vrstvy „{node.get("id", key)}“ nelze uložit: '
@@ -144,7 +155,8 @@ def validate_page_change(root, path, proposed, *, before=None, files=None, worki
             baseline_page = xml.parse(previous)
             for node in baseline_page.findall('render/layer'):
                 source = node.get('image', '')
-                if source.startswith(('03_composition/', '04_objects/')) and not xml.confined(root, source).is_file():
+                from .assets import resolve
+                if source.startswith(('03_composition/', '04_objects/')) and not resolve(root, source).is_file():
                     # An externally deleted raster has no pixels to measure.
                     # The candidate still undergoes the full source/DPI check.
                     node.set('disabled', 'true')
@@ -179,22 +191,45 @@ def validate_page_change(root, path, proposed, *, before=None, files=None, worki
         raise PrintQualityError('Změnu nelze uložit. ' + ' '.join(errors) + ' XML zůstalo beze změny.')
 
 
-def save_page(root, path, proposed, *, before, working_approvals=None):
+def save_page(root, path, proposed, *, before, working_approvals=None, sync_assets=True, unprotect_window=None):
     """Public Python write API, including optimistic conflict detection."""
     path = Path(path).resolve()
-    validate_page_change(root, path, proposed, before=before, working_approvals=working_approvals)
+    validate_page_change(root, path, proposed, before=before, working_approvals=working_approvals, unprotect_window=unprotect_window)
+    if not sync_assets and (before is None or render_signature(xml.parse(before)) != render_signature(xml.parse(proposed))):
+        raise ValueError('Bez synchronizace lze uložit pouze změnu, která nemění malovanou skladbu.')
     if (path.read_bytes() if path.exists() else None) != before:
         raise ValueError('Stránka se mezitím změnila. Načti ji znovu; nic nebylo uloženo.')
     data = proposed.encode() if isinstance(proposed, str) else proposed
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, name = tempfile.mkstemp(prefix='.page-', dir=path.parent)
+    rollback = None
     try:
         with os.fdopen(fd, 'wb') as stream:
             stream.write(data)
         if path.exists():
             os.chmod(name, path.stat().st_mode)
+        from orchestrator.asset_storage import enabled
+        if before is not None and sync_assets and enabled(root):
+            old_fd, rollback = tempfile.mkstemp(prefix='.page-rollback-', dir=path.parent)
+            with os.fdopen(old_fd, 'wb') as stream:
+                stream.write(before)
+            os.chmod(rollback, path.stat().st_mode)
         if (path.read_bytes() if path.exists() else None) != before:
             raise ValueError('Stránka se mezitím změnila. Načti ji znovu; nic nebylo uloženo.')
         os.replace(name, path)
+        try:
+            from orchestrator.asset_storage import synchronize
+            if sync_assets:
+                synchronize(root)
+        except Exception:
+            # Storage moves are transactional; restore the XML belonging to this save.
+            if path.read_bytes() == data:
+                if before is None:
+                    path.unlink()
+                else:
+                    os.replace(rollback, path)
+            raise
     finally:
         Path(name).unlink(missing_ok=True)
+        if rollback:
+            Path(rollback).unlink(missing_ok=True)

@@ -1,0 +1,92 @@
+{
+  "author_request": "Hele, když se podíváš na předchozí okna, tak aby to nebylo pořád tak, že ona pořád někam jako odchází a otáčí hlavu, tak jestli by neměla být trochu jako držet tu plachtu a už ji jako zakrývat, jako kdyby se to tím trošku jako zamotávalo a koukat směrem k Spikeovi, takže trochu víc může otevřej ten interiér toho stanu",
+  "scope": "Latest steering replaces in-progress walk/lookback correction02 with stationary threshold/curtain hold and partial occlusion, slightly wider interior glimpse. No art approval/activation inferred.",
+  "intent": "Petra at actual single threshold, one own bare hand holds actual entry flap, its folds partially overlap her clothed body, gaze toward Spike without walking/cranked-back neck. A modest wedge of same real interior visible, no people. Right bench/Spike/unheld grounded sack and original actualP9W4 words retained.",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original PRIMARY PEN only"
+    },
+    {
+      "path": "cache/codex/P9W4-relaxed-outside-sack-at-feet-2026-12-12/P9W4-Petra-halfway-back-subtle-entrance-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W4-relaxed-outside-sack-at-feet-2026-12-12/P9W4-Petra-halfway-back-subtle-entrance-native02.png",
+      "sha256": "9399343430910efc510eed904da1cfc02949d97f429f9d175894ce773f60536b",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "role": "Actual prior02 whole EDIT TARGET: retain right bench/Spike/sack/same tent/camera, replace repeat walk-lookback with Petra standing in threshold holding actual entry curtain partly across own clothed body; modestly wider interior glimpse"
+    },
+    {
+      "path": "cache/codex/P9W4-relaxed-outside-sack-at-feet-2026-12-12/LOCAL-own-WHOLE-cast-LEFT-current-empty-room-RIGHT-native03.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W4-relaxed-outside-sack-at-feet-2026-12-12/LOCAL-own-WHOLE-cast-LEFT-current-empty-room-RIGHT-native03.png",
+      "sha256": "e9c534b03bd7380357fa0608290ceff8b96cc912a87e6ccc921814c3bca5b734",
+      "native_size": [
+        3072,
+        1024
+      ],
+      "role": "LEFT current own WHOLE Petra/Spike proportions/wardrobe only; RIGHT exact current empty no-cot tent interior anchors for partial glimpse. Lossless board0MODEL, not output layout. Daniel/Adela/nurse absent."
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "DIRECT exact SAME own Petra head, alert calm gaze toward Spike without over-shoulder walking twist"
+    },
+    {
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "DIRECT exact SAME own Spike head"
+    }
+  ],
+  "board": {
+    "path": "cache/codex/P9W4-relaxed-outside-sack-at-feet-2026-12-12/LOCAL-own-WHOLE-cast-LEFT-current-empty-room-RIGHT-native03.png",
+    "sources": [
+      {
+        "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+        "position": [
+          0,
+          0
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+        "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+        "position": [
+          1536,
+          0
+        ]
+      }
+    ],
+    "model_calls": 0,
+    "resampling": false,
+    "decoded_pixels_exact": true
+  },
+  "dialogue_unchanged": [
+    {
+      "speaker": "spike",
+      "text": "Hele, šla by ses pak odpo koupat?"
+    },
+    {
+      "speaker": "petra",
+      "text": "Až to tedy dokončíme, platí?"
+    }
+  ],
+  "activation": false
+}

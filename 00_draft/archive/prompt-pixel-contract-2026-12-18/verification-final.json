@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "task": "Pixel/print dimensions in storyboard Foglar prompts; read-only comparison with graphic-novel",
+  "tests_passed": 57,
+  "real_live_api": {
+    "path": "/page/11/window/2/creation/inputs",
+    "key": "P11W2-daniel20-current",
+    "raster_resolution": {
+      "output_px": [
+        2022,
+        1897
+      ],
+      "achieved_ppi": 600.0,
+      "target_ppi": 600.0,
+      "page_dpi": 300.0,
+      "factor": 2
+    },
+    "pixel_contract_present": true
+  },
+  "page31w1_requested_resolution": {
+    "page_dpi": 300.0,
+    "target_ppi": 600.0,
+    "achieved_ppi": 600.0,
+    "factor": 2,
+    "output_px": [
+      3168,
+      1426
+    ],
+    "style": "foglar"
+  },
+  "graphic_novel_page31": {
+    "snapshots": 14,
+    "creation_nodes": 0,
+    "modified": false
+  },
+  "new_model_calls": 0,
+  "artwork_regenerated": false
+}

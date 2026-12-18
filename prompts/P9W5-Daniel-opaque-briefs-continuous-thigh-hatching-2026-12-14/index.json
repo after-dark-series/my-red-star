@@ -1,0 +1,172 @@
+{
+  "task": "P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14",
+  "mode": "built-in image_gen",
+  "actual_builtin_requests": 4,
+  "actual_direct_file_uses": 16,
+  "successful_available_outputs": 4,
+  "blocked_requests": 0,
+  "current_review_attempt": 4,
+  "activation": false,
+  "calls": [
+    {
+      "attempt": 1,
+      "request": "00_draft/archive/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/request01.json",
+      "prompt": "prompts/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/01-Daniel-opaque-briefs-continuous-hatching.txt",
+      "prompt_sha256": "5a5b34d4eba511155d897e6dfaa36c90b4c9231a09574080c32c6cccfddc9501",
+      "direct_inputs": [
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "pen technique only"
+        },
+        {
+          "actual_path": "/tmp/codex-remote-attachments/01a27368-2178-7ae0-af2c-0b90d03d1c9a/35AB158B-5A5B-401D-96E9-BEA6E3E87B50/1-Vložený-obrázek-1.jpg",
+          "sha256": "7e8c5db9acef8170e5d0edf7693612ad64821ea3fa18dd1a4075c3461b2c8593",
+          "role": "exact current author JPEG edit target"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "role": "direct own whole Daniel, first man at far left only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "role": "same own approved head"
+        }
+      ],
+      "status": "successful; author requests shading correction, not final approved",
+      "native_output": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-opaque-briefs-native01.png",
+      "native_sha256": "5372b95a9efabbbc7f1af03e0dba6207d41a52a2f38b380f8c602d535dde96c6"
+    },
+    {
+      "attempt": 2,
+      "request": "00_draft/archive/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/request02.json",
+      "prompt": "prompts/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/02-Daniel-lateral-thigh-hatching-through-briefs.txt",
+      "prompt_sha256": "deebca1ff0d2ec2eb28aeac08fde32ddd62d552c057634f9610a312f3370ab8f",
+      "direct_inputs": [
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "pen technique only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-opaque-briefs-native01.png",
+          "sha256": "5372b95a9efabbbc7f1af03e0dba6207d41a52a2f38b380f8c602d535dde96c6",
+          "role": "exact last-shown successful briefs01 edit target; author corrected fabric/shading, not identity"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "role": "direct own whole Daniel, first man at far left only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "role": "same own approved head"
+        }
+      ],
+      "status": "successful-UNPLACED-awaiting-author-pixel-review",
+      "native_output": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-lateral-thigh-hatching-native02.png",
+      "native_sha256": "eded8bb6fcce225beb6e801d47920295899147bd5996293604af64c2c39aee35"
+    },
+    {
+      "attempt": 3,
+      "request": "00_draft/archive/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/request03.json",
+      "prompt": "prompts/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/03-Daniel-remove-broad-top-waistband.txt",
+      "prompt_sha256": "98fff494100b8c9ab4020880ec60a97eab1a0a852aa39cc2b25d680f9e9c926f",
+      "direct_inputs": [
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "pen technique only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-lateral-thigh-hatching-native02.png",
+          "sha256": "eded8bb6fcce225beb6e801d47920295899147bd5996293604af64c2c39aee35",
+          "role": "exact last-shown successful briefs02 edit target; remove broad top waistband only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "role": "direct own whole Daniel, first man at far left only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "role": "same own approved head"
+        }
+      ],
+      "status": "successful-UNPLACED-awaiting-author-pixel-review",
+      "native_output": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-broad-top-waistband-native03.png",
+      "native_sha256": "c2b4ea68612d3990842f7166d7c80f6eddefb5ee19bb7ab185885127e5a4e41b"
+    },
+    {
+      "attempt": 4,
+      "request": "00_draft/archive/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/request04.json",
+      "prompt": "prompts/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/04-Daniel-remove-upper-and-lower-briefs-contours.txt",
+      "prompt_sha256": "7b761fd515bc75b50fc3b694ad4504dc3e71542a29262ab73c8aca94b20908d7",
+      "direct_inputs": [
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "pen technique only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-broad-top-waistband-native03.png",
+          "sha256": "c2b4ea68612d3990842f7166d7c80f6eddefb5ee19bb7ab185885127e5a4e41b",
+          "role": "exact last-shown successful briefs03 edit target; remove upper and lower garment contour lines only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "role": "direct own whole Daniel, first man at far left only"
+        },
+        {
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "role": "same own approved head"
+        }
+      ],
+      "status": "successful-UNPLACED-awaiting-author-pixel-review",
+      "native_output": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "native_sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815"
+    }
+  ],
+  "outputs": [
+    {
+      "attempt": 1,
+      "native": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-opaque-briefs-native01.png",
+      "sha256": "5372b95a9efabbbc7f1af03e0dba6207d41a52a2f38b380f8c602d535dde96c6",
+      "native_exact": true,
+      "ORA": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-opaque-briefs-ONE-layer01.ora",
+      "ORA_layer_and_merged_PNG_byteexact_native": true
+    },
+    {
+      "attempt": 2,
+      "native": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-lateral-thigh-hatching-native02.png",
+      "sha256": "eded8bb6fcce225beb6e801d47920295899147bd5996293604af64c2c39aee35",
+      "native_exact": true,
+      "ORA": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-lateral-thigh-hatching-ONE-layer02.ora",
+      "ORA_layer_and_merged_PNG_byteexact_native": true
+    },
+    {
+      "attempt": 3,
+      "native": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-broad-top-waistband-native03.png",
+      "sha256": "c2b4ea68612d3990842f7166d7c80f6eddefb5ee19bb7ab185885127e5a4e41b",
+      "native_exact": true,
+      "ORA": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-broad-top-waistband-ONE-layer03.ora",
+      "ORA_layer_and_merged_PNG_byteexact_native": true
+    },
+    {
+      "attempt": 4,
+      "native": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "native_exact": true,
+      "ORA": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-ONE-layer04.ora",
+      "ORA_layer_and_merged_PNG_byteexact_native": true
+    }
+  ],
+  "verification": "00_draft/archive/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/verification-final.json",
+  "final_status": "Latest04 UNPLACED, exact author review pending"
+}

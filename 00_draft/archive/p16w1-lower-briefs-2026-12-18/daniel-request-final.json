@@ -1,0 +1,82 @@
+{
+  "task": "p16w1-lower-briefs-2026-12-18",
+  "stage": "final",
+  "subject": "daniel",
+  "page": 16,
+  "window": 1,
+  "output": "04_objects/daniel/foglar/p16w1-daniel-30.png",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy stažené níž na boky, přední a zadní díl zakrývají pánev, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.",
+    "storyboard": {
+      "width": 1409,
+      "height": 1117,
+      "image": "04_objects/daniel/storyboard/p16w1-daniel-30.png",
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1409,
+          "height": 1117,
+          "pose": "none",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1409 × 1117 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 1409 × 1116 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nDaniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy stažené níž na boky, přední a zadní díl zakrývají pánev, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-canon-daniel-underwear.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nUse case: identity-preserve / ONE independent transparent character from actual illustrated storyboard. Image1 is the ONLY pose/layout/gaze and clothing placement drawing. Image2 FULL original tent_ink STYLE ONLY, Image3 OWN canonical Daniel IDENTITY/proportions/basic opaque white briefs only. Follow Image1 LOWER waist position, NOT the avatar's higher waistband.\nOnly requested change from the current drawing: the white briefs are pulled DOWN onto lower hips by approx4cm, below the hip crests, revealing a little more lower abdomen. The diagonal waistband is visibly nearer the thighs/feet in this reclining view. Maintain full opaque WHITE front/seat coverage and broad brief side panels, intact waistband/leg openings and modest folds. Not a thong, no removed garment, no intimate anatomy. Exactly as new actual storyboard. No standing-avatar pose or high waistband substitution.\nPreserve the actual storyboard ENTIRE coherent reclining pose, framing and relative native landmarks: head left, two complete bent knees/long shins/barefeet, closerRIGHTemptyarm hanging over front edge, farLEFTarm along farbody partly occluded by ownbody. Head and pupil gaze RIGHT/slightlyDOWN on nativeboard, for existing12degree XML rotation/reciprocal nurse gaze. Own20 mature face, BLACK rectangular glasses, loose dark waves, natural slimsoft adult18body and fine BLACK sternum/periareolarhair, dry oldRIGHTscuffs only. Do not shift body or gaze to lower the garment.\nGENUINE transparent surrounding canvas and gaps, opaque WHITE skin/clothing interiors, no matte or white rectangle. No cot/pillow/nurse/environment, other people, text, frame or watermark. Keep broad quiet white planes, sparse BLACK contours and selective short directional tent_ink hatches. No photorealistic gray modeling, dense engraving, honeycomb or paper tint. Requested native1409x1116px/600PPI in physical placement are requirements, actual returned dimensions measured separately. No upscaling, native alpha/pixels remain unedited after return.\n",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/dcf3ddfbbac1f593b8e7e80fd7e3a4e681b3869d03b118dbc40c8905b6d22f56/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "a0593838264123bb00aebf353a3365e490717d20d1cdd2e5acb0d75902211927",
+      "bytes": 1032072,
+      "native_size": [
+        1409,
+        1117
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/final-03-canon-daniel-underwear.png",
+      "role": "avatar:daniel",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p16w1-daniel-30.png",
+  "actual_parent_sha256": "a0593838264123bb00aebf353a3365e490717d20d1cdd2e5acb0d75902211927",
+  "requested_resolution": {
+    "output_px": [
+      1409,
+      1116
+    ],
+    "achieved_ppi": 600
+  },
+  "actual_model_calls": 1,
+  "transparent_background": true,
+  "old_finished_scene_attached": false,
+  "scene_local_wardrobe_avatar": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+  "global_creation_policy_unchanged": true
+}

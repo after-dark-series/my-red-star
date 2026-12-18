@@ -1,0 +1,60 @@
+{
+  "task": "p18w2-covered-shirt-fronts-2026-12-18",
+  "stage": "storyboard",
+  "prompt": "Use case: precise-object-edit. Correct ONLY the construction of the lower front of an ordinary plaid shirt in image1, the actual illustrated storyboard. Image2 is full original tent_ink black-pen style. Image3 is the OWN adult18 character identity reference, not a wardrobe or pose reference.\nThe current garment wrongly has a round horizontal bib/apron sewn across the lap. Redraw it as TWO ORDINARY SHIRT FRONT HALVES, each with its OWN continuous button placket and its OWN pointed shirttail corner. The two fronts OVERLAP NATURALLY ON THE LAP UNDER THE EXISTING LEFT HAND, like normal shirt fabric. Their two separate front edges and a diagonal overlap/fold must read clearly. Left button placket continues from upper chest to its lower left-panel tip; right placket independently continues to its right-panel tip. Replace the single continuous bowl-shaped lower outline with two distinct natural pointed front corners, never a third middle panel. There must be no detached bib, oval flap, separate apron, horizontal connecting strap or extra garment.\nRETAIN ALL EXISTING OPAQUE CLOTHING COVERAGE: the overlapping shirt fronts cover exactly the current lap region and remain under the same left hand. No removal of coverage, no undressing, no exposed anatomy beneath clothing, no new body details. The correction concerns seams, front-panel boundaries, pattern direction, folded overlap and two shirt corners. The shirt is open over the existing upper torso and naturally overlaps at the seated lower front. Keep all existing body pixels/landmarks conceptually unchanged: face, glasses, loose dark waves, speaking mouth, chest, abdomen, BOTH owned hands/arms, thighs, knees, calves and bare feet. Same adult natural seated pose and relative full-canvas registration. Right hand stays extended low left, left hand stays resting over the same lap area. Old dry right scuffs unchanged. ONE adult Daniel only, no scene, furniture, text or balloons. Sparse BLACK pen, opaque white figure interiors and WHITE background, broad white planes.\nPIXEL CONTRACT: logical reference canvas1254x1254px. Requested actual native PNG2508x2508px, square1:1,600PPI in planned placement; required native detail generated directly, no upscaling/crop/resample. Keep full canvas/figure registration and no new margins. Actual return dimensions/PPI verified separately.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-20.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-covered-shirt-fronts-2026-12-18/inputs/541c3cca1888-p18w2-daniel-20.png",
+      "role": "actual-edit-target-storyboard",
+      "sha256": "541c3cca18883d4f6afe3d17ed37a4dac6dc92319e09dc854febe8c12b1b10c1",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1716740
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-covered-shirt-fronts-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-covered-shirt-fronts-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "own-adult-canon",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": false,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "clarified_author_scope": "Retain all lap coverage; ordinary overlapping shirt fronts. Generator requested again explicitly.",
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p18w2-daniel-40.png",
+  "native_sha256": "c888194736dccf1773ea55be870126eed314ed2a5d185c58a3f1cf400d7beee9",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "actual_native_file_uses": 3,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-d7237758-d38a-4f11-808b-cbf157213165.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false
+}

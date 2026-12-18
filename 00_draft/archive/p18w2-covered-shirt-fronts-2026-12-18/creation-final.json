@@ -1,0 +1,52 @@
+{
+  "task": "p18w2-covered-shirt-fronts-2026-12-18",
+  "stage": "final",
+  "prompt": "Use case: precise-object-edit. Produce ONLY A SHIRT GARMENT REPAIR LAYER, transparent outside the cloth. Image1 is the real corrected illustrated storyboard and determines exact canvas registration, cloth construction and pose. Image2 is full original tent_ink BLACK pen style only.\nExtract/redraw the COMPLETE PLAID SHIRT ONLY as worn in that exact seated pose: two pockets, rolled sleeves, upper open shirt, and TWO ordinary front halves with independent continuous button plackets and two separate pointed shirttail corners. The lower fronts overlap naturally over the lap beneath the position of the offscreen left hand, preserving ALL existing opaque clothing coverage. The separate diagonal front-panel overlap and two front edges must read clearly, NO extra bib/apron/oval central third piece, no horizontal fabric bridge. This is a clothing-construction repair, not removal of clothing coverage. No anatomy beneath clothing is exposed, added or drawn.\nDO NOT include ANY body pixels: no face, hair, neck, chest, abdomen, arms, hands, thighs, legs or feet. Areas occupied by body/hand in storyboard are transparent holes; the original unchanged figure remains in the scene beneath this clothing layer. Transparent surroundings, transparent open shirt center above lap, opaque neutral white/black cloth interiors. All garment edge positions retain exact storyboard-relative registration; do not center/zoom the shirt alone or spread it into a flat-lay. In the logical1254-square reference the figure hair starts near(640,20), hands near(260,660) and(690,790), garment lower front is around x460..920/y650..865. Those coordinates fix the worn shirt position even though the body is omitted.\nSparse real black tent_ink pen and plaid pattern, broad white planes, no cream paper or gray airbrush. No scene, prop, text or balloon. PIXEL CONTRACT: requested actual native PNG2508x2508px, square1:1/600PPI; logical storyboard1254square differs from actual returned pixels. Preserve full canvas and exact worn-shirt registration, no crop, margin, scale normalization, upscaling or resampling. Actual returned dimensions/PPI measured separately.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-40.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-covered-shirt-fronts-2026-12-18/inputs/c888194736dc-p18w2-daniel-40.png",
+      "role": "corrected-real-illustrated-storyboard",
+      "sha256": "c888194736dccf1773ea55be870126eed314ed2a5d185c58a3f1cf400d7beee9",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1683193
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-covered-shirt-fronts-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "clarified_author_scope": "Retain all lap coverage; ordinary overlapping shirt fronts. Generator requested again explicitly.",
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/foglar/p18w2-kosile-40.png",
+  "native_sha256": "1f7c721bd329ff12f8cdec7887962d13d585711993f61d894d1fc1cfd030cf6b",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "actual_native_file_uses": 2,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-d8ad60c8-fe61-4078-98b6-b3dff14932a2.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false
+}

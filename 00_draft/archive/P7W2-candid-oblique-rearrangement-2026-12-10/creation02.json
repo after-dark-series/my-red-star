@@ -1,0 +1,39 @@
+{
+  "attempt": 3,
+  "status": "successful-final-unplaced-preview",
+  "prompt": "prompts/P7W2-candid-oblique-rearrangement-2026-12-10/03-remove-extra-background-counter-only.txt",
+  "submitted_prompt_sha256": "66c3f2850f1e9583bea34aad7415cf5c0d6f3b800489c09408876c2f4b63c854",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/P7W2-oblique-candid-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/P7W2-oblique-candid-native01.png",
+      "sha256": "c0413ea84092e1df69a0baf551a4bdb448633f77a6a4d5f36b412d7a592cb55c",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "EDIT target actual new oblique composition; all people/action/injuries kept"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original pen only"
+    }
+  ],
+  "actual_model_call": true,
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-daa10797-a9a3-4f24-af28-5c53394a60fb.png",
+  "native_output": "cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/P7W2-oblique-candid-one-table-native02.png",
+  "native_sha256": "cef2d380d6b61cdcbb40d01ade5fa1eb2c20918c14ecfaa936bfbb51fea41fba",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "New near-Petra partial profile/back, smaller nurse far-left preparing bottle/cloth in own hands with extra counter removed, overlapping D/Spike. Same correct right injuries, one left short sleeve/two grips and own identities qualitatively. Other regenerated pixels not claimed identical."
+}

@@ -351,3 +351,18 @@ body.window-desktop .carousel-compose{grid-column:2;grid-row:2}
 @media(max-width:600px){.masthead .brand span{display:none}.masthead .project-links{gap:10px;font-size:12px}.masthead{padding-left:12px;padding-right:12px}}
 
 @media(max-width:350px){.masthead .project-links{gap:6px}.masthead .header-export{padding:8px 8px}}
+
+.creation-dialog { width:min(1100px,94vw); max-height:92vh; overflow:auto; }
+.creation-dialog label { display:block; }
+.creation-dialog textarea { display:block; width:100%; box-sizing:border-box; }
+.creation-dialog img { display:block; width:min(600px,100%); max-height:360px; object-fit:contain; background:white; margin:1rem auto; }
+.creation-dialog table { width:100%; font-size:.8rem; }
+.creation-dialog input,.creation-dialog select { width:100%; min-width:52px; box-sizing:border-box; }
+.creation-dialog pre { white-space:pre-wrap; max-height:300px; overflow:auto; }
+.creation-dialog button { margin:.6rem .5rem .3rem 0; }
+
+.paper-filter-control{display:flex;align-items:center;gap:.35rem;white-space:nowrap;font-size:.85rem}.paper-filter-control[hidden],.paper-filter-status[hidden]{display:none}.paper-filter-control input{width:auto;margin:0}.paper-filter-status{font-size:.75rem;max-width:22em}
+.layer-order-toolbar{display:grid;grid-template-columns:88px minmax(0,1fr) 88px;gap:4px;position:sticky;top:0;z-index:3;background:var(--paper);width:100%;margin-bottom:6px}
+.layer-order-toolbar>span{grid-column:1/-1;font-size:12px;font-weight:600}
+.layer-order-toolbar button,.layer-order-toolbar select{width:100%;min-width:0;min-height:44px;margin:0;padding:6px;font-size:13px}
+.layer-order-toolbar select{font-size:16px;text-overflow:ellipsis}

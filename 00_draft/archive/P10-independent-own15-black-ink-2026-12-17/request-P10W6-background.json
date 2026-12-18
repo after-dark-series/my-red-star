@@ -1,0 +1,65 @@
+{
+  "key": "P10W6-background",
+  "window": "P10W6",
+  "page": 10,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "ONLY empty SAME source medical tent interior, entry/fixed curtain/poles, lamp/chests/towels/floor according to actual source. REMOVE the ONE Petra at far LEFT entry AND her own limbs. Preserve original curtain edge she held for an independent hand to meet later; no people, no nurse, no Daniel or body reconstruction. Do not add people mentioned in any narrative.",
+  "old_layer_key": "P9W5-Petra-outward-speaking-joint-approved",
+  "old_layer": {
+    "key": "P9W5-Petra-outward-speaking-joint-approved",
+    "id": "P9W5-Petra-outward-speaking-joint-approved",
+    "window": "P10W6",
+    "image": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+    "x": "738",
+    "y": "1651",
+    "scale": "0.6962890625",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Petra hledí ven a mluví ke Spikeovi — společná kompozice se stanem"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+  "parent_sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+  "parent_native_size": [
+    1536,
+    1024
+  ],
+  "output": "04_objects/backgrounds/foglar/P10W6-background-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W6-background-EDIT01.txt",
+  "prompt_sha256": "36b05d6f7eeb22221504424cec23106733db1b462e84f3258a3a9f2e948a062c",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-background-1-P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+      "bytes": 907996,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-background-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false
+}

@@ -1,0 +1,121 @@
+{
+  "key": "P2W2-daniel-adela-book-QA02",
+  "window": "P2W2",
+  "page": 2,
+  "unit": {
+    "id": "daniel-adela-book",
+    "owner": "daniel",
+    "members": [
+      "daniel",
+      "adela",
+      "one-shared-book"
+    ],
+    "instruction": "JEN SPOJENÁ DVOJICE DANIEL VLEVO A ADÉLA VPRAVO na původní vlakové lavici a JEDNA právě PŘEDÁVANÁ ZAVŘENÁ kniha, v původní přesné fázi podávání. Zachovej společně všechny jejich čtyři vlastní paže/ruce, dvě ruce při společném kontaktu s knihou a vlastní oděvy. Sedací lavici a celé prostředí úplně vynech, ale těla/ruce mají PŘESNÉ původní polohy a původní ořezy. Zachovej vlastní celý skutečně viditelný trup, klíny a kolena, zdravou kůži a běžné neprůhledné oděvy. Žádné nové části těla pod původním výřezem. Knihu nevyděluj od rukou a nerozdvojuj ji. Jedna společná skutečná kontaktní skupina, žádný nový člověk.",
+    "transparent": true
+  },
+  "z": 1,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native01.png",
+  "parent_sha256": "9755db57ff22e52eb09196aaf9af2937a89c6f51ec28eee596824f6be9f098b9",
+  "parent_native_size": [
+    1120,
+    1405
+  ],
+  "old_layer": {
+    "key": "P2W2-economical-Daniel-active",
+    "id": "P2W2-economical-Daniel-active",
+    "window": "P2W2",
+    "image": "03_composition/foglar/002_003/P2W2-economical-own-Daniel-native01.png",
+    "x": "81.8967971530249",
+    "y": "1206",
+    "scale": "0.848398576512456",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P2W2-daniel-adela-book-QA02-1-P2W2-daniel-adela-book-sparse-decomposed-native01.png",
+      "sha256": "9755db57ff22e52eb09196aaf9af2937a89c6f51ec28eee596824f6be9f098b9",
+      "bytes": 1733207,
+      "native_size": [
+        1071,
+        1469
+      ],
+      "role": "SKUTEČNÝ nový RGBA native01 MODEL rodič, pouze jemnější pero/látka a návrat k původnímu celému plátnu",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "03_composition/foglar/002_003/P2W2-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P2W2-daniel-adela-book-QA02-2-P2W2-economical-own-Daniel-native01.png",
+      "sha256": "79e5a3c0b74b26c5951f99976c8435338f4c155820545c2a466c730517ef99c9",
+      "bytes": 3320157,
+      "native_size": [
+        1120,
+        1405
+      ],
+      "role": "Původní celá kompozice1120x1405 pouze pro PŘESNOU registraci/původní výřez, NENÍ MODEL rodičem",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P2W2-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P2W2-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P2W2-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W2-daniel-adela-book-QA02.txt",
+  "prompt_sha256": "4ea6482d45f421a680cdde00ff99d5a285cfa8c618413c09237628b1b9e25790",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "exact_pixel_extraction_claim": false,
+  "new_pixels_author_approved": false,
+  "internal_QA_reason": "Native01 overly regular grey/black cloth bands and changed canvas aspect; refine hand pen and original framing, not author rejection"
+}

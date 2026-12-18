@@ -1,0 +1,70 @@
+{
+  "operation": "LOCAL exact own nurse15 same-head mirror/lossless boards plus newly drawn geometry; no resampling/zero MODEL",
+  "nurse_board": {
+    "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+    "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+    "size": [
+      1272,
+      1536
+    ],
+    "sources": [
+      {
+        "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+        "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+        "placement": [
+          0,
+          0
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+        "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+        "placement": [
+          1024,
+          0
+        ]
+      },
+      {
+        "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-exact-SAME-nurse15-head-mirrored-RIGHT.png",
+        "sha256": "2f1387b398c74ffd26b406ad57bc070212b0daa99b70c3272f57bdf82a4f0676",
+        "placement": [
+          1024,
+          300
+        ]
+      }
+    ]
+  },
+  "mirror": {
+    "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-exact-SAME-nurse15-head-mirrored-RIGHT.png",
+    "sha256": "2f1387b398c74ffd26b406ad57bc070212b0daa99b70c3272f57bdf82a4f0676",
+    "source": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+    "source_sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+    "roundtrip_pixel_equality": true
+  },
+  "room_guide_board": {
+    "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-current-empty-room-LEFT-new-contact-guide-RIGHT-board.png",
+    "sha256": "c8849ce53abda3246f2777ff03445df18943f65667d3517be083e14470aaae5e",
+    "size": [
+      3380,
+      1024
+    ],
+    "sources": [
+      {
+        "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+        "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+        "placement": [
+          0,
+          0
+        ]
+      },
+      {
+        "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-new-P8W1-contact-and-bottle-and-curtain-guide.png",
+        "sha256": "62c7e710da4932b15b64d7476890f2e09cf3bc0719c8aa78465092c8d3ee2624",
+        "placement": [
+          1536,
+          0
+        ]
+      }
+    ]
+  }
+}

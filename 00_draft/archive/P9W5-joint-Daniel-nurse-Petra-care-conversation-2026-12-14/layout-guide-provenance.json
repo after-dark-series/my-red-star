@@ -1,0 +1,90 @@
+{
+  "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/layout-occlusion-guide-GEOMETRY-ONLY.png",
+  "sha256": "192f15fec0f8809f8018d6281d1e2933cbf350da03b596f15cfb282fbb8fd4fb",
+  "size": [
+    1536,
+    1024
+  ],
+  "kind": "Pure geometric staging/occlusion reference; zero source/person pixels, zero model calls",
+  "regions": {
+    "Petra_midground_body": [
+      160,
+      360,
+      470,
+      960
+    ],
+    "Petra_head": [
+      220,
+      190,
+      420,
+      390
+    ],
+    "Daniel_head": [
+      1230,
+      20,
+      1505,
+      290
+    ],
+    "Daniel_torso_behind_nurse": [
+      1000,
+      290,
+      1450,
+      700
+    ],
+    "Daniel_hidden_pelvis": [
+      1130,
+      700,
+      1390,
+      1020
+    ],
+    "nurse_head_foreground": [
+      1040,
+      55,
+      1310,
+      320
+    ],
+    "nurse_upper_body_foreground": [
+      1060,
+      320,
+      1390,
+      650
+    ]
+  },
+  "foreground_nurse_skirt_polygon": [
+    [
+      1060,
+      650
+    ],
+    [
+      1380,
+      650
+    ],
+    [
+      1450,
+      1024
+    ],
+    [
+      850,
+      1024
+    ]
+  ],
+  "LEFT_working_arm_schematic_path": [
+    [
+      1340,
+      405
+    ],
+    [
+      1365,
+      600
+    ],
+    [
+      1045,
+      550
+    ]
+  ],
+  "RIGHT_flank_contact_marker": [
+    1045,
+    550
+  ],
+  "not_physical_anatomy_or_output_art": true
+}

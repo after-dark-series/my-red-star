@@ -1,0 +1,122 @@
+{
+  "status": "PUBLISHED",
+  "keys": [
+    "P1W2-QA02",
+    "P1W3-QA02",
+    "P2W1-QA02",
+    "P2W2"
+  ],
+  "windows": [
+    "P1W2",
+    "P1W3",
+    "P2W1",
+    "P2W2"
+  ],
+  "files": {
+    "02_pages/page1.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/02_pages/page1.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/02_pages/page1.xml",
+      "sha256_before": "c74e5bbd95eb99469f3e2a3c6f6b2257f1901abc988144d0143f5af91153f84b",
+      "sha256_after": "17942d3af857d70ba7f663c0723228de4ca819977f77457b09bb8fe72d9274a0"
+    },
+    "02_pages/page2.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/02_pages/page2.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/02_pages/page2.xml",
+      "sha256_before": "e8c7fffcd09b92b4e3051b48d38fc2c584849b948cb04935dc8c1ec5395e12fb",
+      "sha256_after": "ff4ba230e859d8b42f3b5d23dbf37d754c26b0a35bfe1fcfce4a733e5a13459c"
+    },
+    "04_objects/daniel/daniel.yaml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/04_objects/daniel/daniel.yaml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/04_objects/daniel/daniel.yaml",
+      "sha256_before": "8a8e6b561b9874c34bd001aa22cc60dedd75e68c866f135643537c861f707433",
+      "sha256_after": "a74eb76bc3381f0118b424a450d55d90dd4f54fc31bf80d87feea8e940fb7f82"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/04_objects/backgrounds/backgrounds.yaml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/04_objects/backgrounds/backgrounds.yaml",
+      "sha256_before": "7aa72ab47c6bbb7f45e08c1e41a65fc6ab2b3b13e10e72a1eac5f57f420c9967",
+      "sha256_after": "93b27edfa6994842b8ad43e5ab989b65c446ec196367297979cfff218c99f568"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/04_objects/backgrounds/lineage.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/04_objects/backgrounds/lineage.xml",
+      "sha256_before": "584c232709cccc1e149cef1f4fb968cb68b3d636619bacb4d9426a3fb50617d6",
+      "sha256_after": "c16eb046542fcfeb542b65677a5eaca18fb3763ea60acacda71ae9d30a262a7e"
+    },
+    "orchestrator/raster_provenance.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/before/orchestrator/raster_provenance.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-002/after/orchestrator/raster_provenance.xml",
+      "sha256_before": "49b41609c93d84f95b9271be9074e8ec2d86db78f3864a4b33b26f2a3405290e",
+      "sha256_after": "58f84abb7ce2be9df45a754d6d7f60173c3222404ff2191134e39d52ed6220c1"
+    }
+  },
+  "placements": {
+    "P1W2": {
+      "key": "P1W2-Daniel-approved15-active",
+      "old_key": "P1W2-daniel-decomposed",
+      "output": "04_objects/daniel/foglar/P1W2-QA02-Daniel-approved15-migration-native01.png",
+      "scale": 0.887394957983193,
+      "x": 82.0,
+      "y": 878.5806845022448,
+      "effective_ppi": 338.0681818181819,
+      "window": "P1W2",
+      "page": 1,
+      "creation": "P1W2-QA02"
+    },
+    "P1W3": {
+      "key": "P1W3-Daniel-approved15-active",
+      "old_key": "P1W3-daniel-decomposed",
+      "output": "04_objects/daniel/foglar/P1W3-QA02-Daniel-approved15-migration-native01.png",
+      "scale": 0.891389983117614,
+      "x": 82.0,
+      "y": 1609.3380876630754,
+      "effective_ppi": 336.5530303030303,
+      "window": "P1W3",
+      "page": 1,
+      "creation": "P1W3-QA02"
+    },
+    "P2W1": {
+      "key": "P2W1-Daniel-approved15-active",
+      "old_key": "P2W1-daniel-decomposed",
+      "output": "04_objects/daniel/foglar/P2W1-QA02-Daniel-approved15-migration-native01.png",
+      "scale": 1.0,
+      "x": 101.5,
+      "y": 93.0,
+      "effective_ppi": 300.0,
+      "window": "P2W1",
+      "page": 2,
+      "creation": "P2W1-QA02"
+    },
+    "P2W2": {
+      "key": "P2W2-Daniel-approved15-active",
+      "old_key": "P2W2-daniel-own-canon02-independent",
+      "output": "04_objects/daniel/foglar/P2W2-Daniel-approved15-migration-native01.png",
+      "scale": 0.72751564208127,
+      "x": 10.9196613402181,
+      "y": 1354.35330402623,
+      "effective_ppi": 412.3622677606804,
+      "window": "P2W2",
+      "page": 2,
+      "creation": "P2W2"
+    }
+  },
+  "page_checks": {
+    "1": {
+      "old_frozen_RAW_exact": true,
+      "all_old_rendernodes_exact_except_selected_visibility": true,
+      "all_lettering_frames_exact": true,
+      "outside_windows_RGBA_exact": true,
+      "full_rollback_RGBA_exact": true,
+      "minimum300PPI": true
+    },
+    "2": {
+      "old_frozen_RAW_exact": true,
+      "all_old_rendernodes_exact_except_selected_visibility": true,
+      "all_lettering_frames_exact": true,
+      "outside_windows_RGBA_exact": true,
+      "full_rollback_RGBA_exact": true,
+      "minimum300PPI": true
+    }
+  },
+  "review_dir": "exports/Daniel-approved15-all-depictions-2026-12-17/after/batch-002"
+}

@@ -1,0 +1,51 @@
+{
+  "task": "Daniel-observed-ink-frontal-2026-12-09",
+  "status": "new-rendering-proposal-unplaced-author-review-pending",
+  "actual_builtin_calls": 1,
+  "direct_input_uses": 4,
+  "native_sha256": "040ff74800b590ffbf7f7ca515329ed3e4bb23facca2cf0ad7edc4d075384d5d",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "native_byteexact_to_builtin": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "input_hashes_preserved": true,
+  "prior_frontal_feedback_entries_updated": [
+    "daniel-approved-head01-frontal-whole-proposal-native01",
+    "daniel-approved-head01-frontal-whole-proposal-white-LOCAL02"
+  ],
+  "new_catalog_entries": 1,
+  "old_catalog_entries_preserved_except_explicit_feedback": true,
+  "top_catalog_master_fields_unchanged_during_task": true,
+  "top_catalog_fields_match_request_baseline": true,
+  "lineage_added_nodes": 2,
+  "lineage_added_edges": 5,
+  "lineage_added_evidence": 2,
+  "old_graph_elements_policy_scope_references_construction_preserved": true,
+  "lineage_validation_before": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "lineage_validation_after": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "page_writes": 0,
+  "page_xml_unchanged_during_registration": true,
+  "page_xml_changes_since_request_baseline": [],
+  "new_snapshots": 0,
+  "activation": false,
+  "global_master_promotion": false,
+  "production_print_approval": false,
+  "output": "_local_assets/04_objects/daniel/foglar/daniel-head01-observed-ink-frontal-proposal-native01.png",
+  "prompt": "prompts/Daniel-observed-ink-frontal-2026-12-09/01-observed-ink-frontal.txt",
+  "assistant_review": {
+    "observed_improvement": "Finer broken pen contours, less uniform silhouette, more observed facial and bodily volume, fabric folds and physical shadow relationships.",
+    "remaining_limits": "Denser scratch hatching than original tent_ink; frontal face looks slightly longer and more mature than selected head01. Qualitative candidate only, author review pending.",
+    "exact_style_match_claimed": false
+  }
+}

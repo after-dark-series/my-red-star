@@ -1,0 +1,182 @@
+{
+  "task": "P8W2-leg-proportions-whole-correction-2026-12-12",
+  "mode": "built-in image_gen",
+  "author_request": "oprav",
+  "intent": "Whole connected Daniel/Petra leg-proportion correction, same original wordless scene/current tent/own identities/original pen; proposal only.",
+  "calls": [
+    {
+      "attempt": 1,
+      "stage": "whole-connected-adult-leg-proportion-correction",
+      "status": "successful-native-internal-QA-Petra-refinement-needed",
+      "prompt": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/01-whole-connected-adult-leg-proportion-correction.txt",
+      "submitted_prompt_sha256": "a0d4ae0c8b212cb6345ed5b626fa081882e7c2fb2e16c15d6f7d671fa0c4a652",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png",
+          "sha256": "c295d70b096edead88cef826f9681a32fa2c6e4df2b8ce39c6f4dbc0ce55c49b",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "Exact prior UNPLACED whole scene/edit target; short legs NOT geometry authority"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P proportions/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head and exact RIGHT mirror"
+        },
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-adult-seated-and-kneeling-whole-pose-guide.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-adult-seated-and-kneeling-whole-pose-guide.png",
+          "sha256": "1cf08fa3dbbae621535c488794d811ee8c399e6eebf3cb164a561e18aa806ce3",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "New original abstract whole-pose geometry only; no identity or final contours"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-e7e887fc-55e6-482a-b7a8-fc9657cbc819.png",
+      "native_output": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+      "native_sha256": "42d10f0f93edb776b096530f14dcdd8f1b6a50278ec314210c00cea94d3c7106",
+      "native_size": [
+        1296,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Daniel longer knee-to-ankle axes/seated lower-body reading succeeds qualitatively. Petra head/torso changes modestly, but pelvis-to-knee folded leg reading changes insufficiently in side-by-side review. Keep whole native as actual parent; second whole-Petra correction needed before final author preview. No author rejection or approval inferred. All 5 actual inputs/usage remain recorded once."
+    },
+    {
+      "attempt": 2,
+      "stage": "whole-Petra-higher-kneel-retain-corrected-Daniel",
+      "status": "successful-final-whole-proportions-correction-unplaced",
+      "prompt": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/02-whole-Petra-higher-kneel-retain-corrected-Daniel.txt",
+      "submitted_prompt_sha256": "77a0f3360c06d6e85411e4cbd240cc504ea0b2d3ce5b480831d2413a57de2604",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+          "sha256": "42d10f0f93edb776b096530f14dcdd8f1b6a50278ec314210c00cea94d3c7106",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "Actual whole correction01 edit target; keep corrected Daniel leg proportions"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P proportions/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head and exact RIGHT mirror"
+        },
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-whole-Petra-higher-kneel-adult-thighs-and-shins-guide02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-whole-Petra-higher-kneel-adult-thighs-and-shins-guide02.png",
+          "sha256": "e199450268143f48ad6ef08337cdabc75538d874888c5ce465963535c1a1ec48",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "New whole-Petra higher-kneel connected geometry only; no identity or final contours"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-a09635e8-1fba-4e2a-9e40-b150f23f6157.png",
+      "native_output": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native02.png",
+      "native_sha256": "6aebe4460c5d560170dcbbe7d6c46ad2beceffc8e476185ae3426d7ac594bcdc",
+      "native_size": [
+        1296,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Whole Petra head/neck/chest/abdomen/pelvis connection reads longer and more balanced; folded knees/shins remain continuous and gain space. Corrected Daniel longer knee-to-ankle axes/seated adult lower-body reading retained qualitatively. Three own18-year-old adults/current clothes/6 own hands retained, jug handle/base and one stream into one floor basin, small gloved dish/gauze contacts distinct, both Daniel shoes dry behind basin, closed entry/no Spike/no cot/no baked lettering/frame. Whole connected regenerated scene, other native pixels NOT identical. The abstract guide was a suggestion, not exact joint or pixel-position compliance. Qualitative perspective-sensitive assessment; pending exact author review."
+    }
+  ],
+  "actual_calls": 2,
+  "actual_direct_image_uses": 10,
+  "activation": true,
+  "visible_members": [
+    "daniel",
+    "petra",
+    "nurse",
+    "tent"
+  ],
+  "offstage_members": [
+    "spike"
+  ],
+  "spoken_turns": 0,
+  "review_status": "author-approved-active",
+  "native_pixel_alpha_operations": 0,
+  "final_native": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native02.png",
+  "final_preview": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-corrected-proportions-framed-preview.png",
+  "comparison": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-before-after-leg-proportions.png",
+  "guide_author_approved": false,
+  "author_art_approval": true,
+  "production_print_approval": false,
+  "review_history": [
+    {
+      "previous_status": "whole-leg-proportion-correction02-pending-exact-author-review",
+      "new_status": "author-approved-active",
+      "date": "2026-12-12",
+      "author_instruction": "Daniel ma takhle kudrnate vlasy v kanonu? Jinak nasad"
+    }
+  ],
+  "author_approval": {
+    "date": "2026-12-12",
+    "request": "Daniel ma takhle kudrnate vlasy v kanonu? Jinak nasad",
+    "source_sha256": "6aebe4460c5d560170dcbbe7d6c46ad2beceffc8e476185ae3426d7ac594bcdc",
+    "evidence": "00_draft/archive/P8W2-leg-proportions-author-approved-2026-12-12/approval.json",
+    "hair_canon_changed": false
+  }
+}

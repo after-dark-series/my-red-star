@@ -1,0 +1,82 @@
+{
+  "planning_canvas_px": [
+    1186,
+    1116
+  ],
+  "world_units": "meters",
+  "camera_world": [
+    0,
+    -3,
+    1.25
+  ],
+  "focal_length_planning_px": 2400,
+  "principal_point_px": [
+    520,
+    260
+  ],
+  "equivalent_sensor_width_mm": 36,
+  "approx_horizontal_focal_mm": 72.84991568296796,
+  "projection": "x=cx+f*(X-camX)/(Y-camY), y=cy-f*(Z-camZ)/(Y-camY)",
+  "subjects": {
+    "daniel": {
+      "world_eye": [
+        -0.45,
+        0,
+        0.85
+      ],
+      "projected_eye": [
+        160.0,
+        580.0
+      ],
+      "reference_adult_head_height_m": 0.235,
+      "expected_head_height_px": 188.0,
+      "depth_m": 3,
+      "gaze_target": "nurse",
+      "screen_gaze_vector": [
+        317.1428571428571,
+        -105.71428571428567
+      ],
+      "screen_angle_deg": -18.434948822922003
+    },
+    "nurse": {
+      "world_eye": [
+        -0.05,
+        -0.2,
+        1.0
+      ],
+      "projected_eye": [
+        477.1428571428571,
+        474.28571428571433
+      ],
+      "reference_adult_head_height_m": 0.235,
+      "expected_head_height_px": 201.42857142857144,
+      "depth_m": 2.8,
+      "gaze_target": "daniel",
+      "screen_gaze_vector": [
+        -317.1428571428571,
+        105.71428571428567
+      ],
+      "screen_angle_deg": 161.565051177078
+    },
+    "petra": {
+      "world_eye": [
+        0.35,
+        0.15,
+        1.2
+      ],
+      "projected_eye": [
+        786.6666666666667,
+        298.09523809523813
+      ],
+      "reference_adult_head_height_m": 0.235,
+      "expected_head_height_px": 179.04761904761907,
+      "depth_m": 3.15,
+      "gaze_target": "daniel",
+      "screen_gaze_vector": [
+        -626.6666666666667,
+        281.90476190476187
+      ],
+      "screen_angle_deg": 155.7794963123805
+    }
+  }
+}

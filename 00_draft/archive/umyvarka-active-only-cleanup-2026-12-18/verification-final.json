@@ -1,0 +1,596 @@
+{
+  "result": "PASS",
+  "final_verification": "PASS",
+  "skill_used": "purge",
+  "author_instruction": "Teď stejně přes purge vyčisti umyvarka/foglar. Nech aktuální kánon a používané kresby, staré odkazy přepoj a nepoužívané varianty i history smaž.",
+  "retained_reference": {
+    "path": "04_objects/umyvarka/foglar/p6w2-umyvarka-02.png",
+    "sha256": "be6979da6e6e6f24dc13a0e92ac4a940a196581ce2344725ecc113e95e479e2d",
+    "bytes": 1451925,
+    "native_size": [
+      1294,
+      1216
+    ],
+    "mode": "RGB"
+  },
+  "reference_role": "Existing approved first whole independent environment retained; no standalone global canon/default was defined, none invented. Current shared pages remain whole.",
+  "retained_PNG_count": 1,
+  "new_native_unique_count_deleted": 3,
+  "physical_PNG_files_deleted": 3,
+  "removed_PNG_logical_bytes": 4587985,
+  "all_removed_files": [
+    {
+      "path": "04_objects/umyvarka/foglar/p6w2-umyvarka-03.png",
+      "sha256": "7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df",
+      "bytes": 1588624,
+      "reason": "unused alternative, OFF in both modes, no live or mask dependency"
+    },
+    {
+      "path": "04_objects/umyvarka/foglar/p6w2-umyvarka.png",
+      "sha256": "6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723",
+      "bytes": 1487025,
+      "reason": "unused alternative, OFF in both modes, no live or mask dependency"
+    },
+    {
+      "path": "04_objects/umyvarka/foglar/p7w1-umyvarka.png",
+      "sha256": "6b7cf08a237219510b06fd5412982a3c77525cff27f89240e23cc87e3eec3b9d",
+      "bytes": 1512336,
+      "reason": "unused alternative, OFF in both modes, no live or mask dependency"
+    }
+  ],
+  "catalog_cards_removed": [
+    {
+      "catalog": "04_objects/umyvarka/umyvarka.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P1W3-layered-clean-background-01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/umyvarka/foglar/p7w1-umyvarka.png",
+        "name": "P1W3 — Pozadí + žlab + prověšená sukně",
+        "sha256": "6b7cf08a237219510b06fd5412982a3c77525cff27f89240e23cc87e3eec3b9d",
+        "native_size": [
+          1294,
+          1216
+        ],
+        "mode": "RGB",
+        "status": "author-selected-active-independent-scene-layer",
+        "canonical": false,
+        "content": "environment-with-contact-skirt",
+        "members": [
+          "umyvarka"
+        ],
+        "do_not_use_as_global_identity_or_body_master": true,
+        "description": "Pozadí + žlab + prověšená sukně. Samostatná uložená vrstva rozdělené scény, nikoli nový avatar.",
+        "provenance": {
+          "type": "builtin-imagegen-explicit-scene-decomposition",
+          "actual_request": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-request.json",
+          "actual_inputs": [
+            {
+              "path": "03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-08.png",
+              "sha256": "6b1de2fed76fe5644f03240ada55b7aab54e7f9e29ef157648ac63b2158d6e13",
+              "native_size": [
+                1293,
+                1216
+              ],
+              "mode": "RGB",
+              "role": "Exact existing scene EDIT TARGET for decomposition, NOT identity/pose-redraw master",
+              "resampled": false
+            },
+            {
+              "path": "04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png",
+              "sha256": "7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df",
+              "native_size": [
+                1293,
+                1217
+              ],
+              "mode": "RGB",
+              "role": "EMPTY NONCHARACTER hidden-construction reference ONLY; no duplicate folded shirt",
+              "resampled": false
+            }
+          ],
+          "actual_prompt": "prompts/P1W3-independent-background-21.md",
+          "actual_builtin_calls": 1,
+          "native_original": "/Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-5ff7cf57-13ed-497a-bd86-e20b6fc51554.png",
+          "native_byteexact_copy": true,
+          "source_retouch_resize_alpha_repair": false,
+          "parent_scene_edit_target": "03_composition/foglar/001/P1W3-current-avatars-Adela-standing-midriff-08.png",
+          "canonical_avatars_directly_attached_to_this_call": false
+        },
+        "review": {
+          "author_approved": true,
+          "active_in_pages": true,
+          "approval": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/approval.json",
+          "global_identity_or_body_master_changed": false,
+          "production_print_approved": false
+        },
+        "referenced_in": [
+          {
+            "page": "02_pages/page7.xml",
+            "window": "P7W1",
+            "object": "umyvarka",
+            "key": "P3W3-independent-background21",
+            "role": "active-independent-native-scene-layer"
+          }
+        ],
+        "reuse": {
+          "imagegen_on_render": false,
+          "standalone_source": "04_objects/umyvarka/foglar/p7w1-umyvarka.png",
+          "recipe": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-layer-manifest.json"
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/umyvarka/umyvarka.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P1W2-whole-background-draped-skirt-14",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/umyvarka/foglar/p6w2-umyvarka-03.png",
+        "sha256": "7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df",
+        "native_size": [
+          1293,
+          1217
+        ],
+        "mode": "RGB",
+        "status": "historical-author-approved-P1W2-layer-retained-disabled",
+        "content": "one-whole-environment-and-physically-draped-skirt-contact-object",
+        "canonical": false,
+        "description": "Nové celé pozadí14 s umývárkou a krátkou tmavou sukní fyzicky prověšenou přes přední kovový lem: pas a část látky uvnitř, přirozený ohyb přes hranu a volně visící spodní panel vysoko nad zemí. Jeden společný kontaktní objekt, žádná nalepená samostatná sukně a žádné osoby.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W2",
+            "object": "empty-washstand",
+            "role": "actual-direct-input-of-unapproved-two-girls-proposal",
+            "via": "03_composition/foglar/001/p6w2-petra-adela-04.png",
+            "request": "00_draft/storyplot/P1W2-P1W3-current-avatars-two-girls-2026-11-28-19/P1W2-request.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W3",
+            "object": "empty-washstand",
+            "role": "actual-direct-input-of-unapproved-two-girls-proposal",
+            "via": "03_composition/foglar/001/p7w1-petra-adela-05.png",
+            "request": "00_draft/storyplot/P1W2-P1W3-current-avatars-two-girls-2026-11-28-19/P1W3-request.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W2",
+            "object": "empty-washstand",
+            "role": "actual-direct-input-of-unapproved-two-girls-proposal",
+            "via": "03_composition/foglar/001/p6w2-petra-adela-03.png",
+            "request": "00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W2-request.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W3",
+            "object": "empty-washstand",
+            "role": "actual-direct-input-of-unapproved-two-girls-proposal",
+            "via": "03_composition/foglar/001/p7w1-petra-adela-04.png",
+            "request": "00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W3-request08.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W3",
+            "object": "empty-washstand",
+            "role": "actual-direct-input-of-internal-wide-composition07-QA",
+            "via": "03_composition/foglar/001/p7w1-petra-adela-08.png",
+            "request": "00_draft/storyplot/P1W2-P1W3-crouch-stand-current-avatars-2026-11-28-20/P1W3-request.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W2",
+            "object": "empty-washstand",
+            "role": "actual-direct-noncharacter-input-of-background-restoration",
+            "via": "04_objects/umyvarka/foglar/p6w2-umyvarka-02.png",
+            "record": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W2-background-request.json"
+          },
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W3",
+            "object": "empty-washstand",
+            "role": "actual-direct-noncharacter-input-of-background-restoration",
+            "via": "04_objects/umyvarka/foglar/p7w1-umyvarka.png",
+            "record": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-request.json"
+          }
+        ],
+        "provenance": {
+          "type": "builtin-imagegen-whole-background-and-skirt-together",
+          "actual_direct_inputs": [
+            {
+              "path": "/Users/landrisek/workspace/my-red-star/04_objects/umyvarka/foglar/P1W2-empty-washstand-edit-native-09.png",
+              "role": "Whole EMPTY environment layout/camera/scale reference, regenerate whole background with integrated drape",
+              "sha256": "6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723",
+              "native_size": [
+                1293,
+                1216
+              ],
+              "mode": "RGB"
+            },
+            {
+              "path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P8W3-Adela-standing-mouth-2026-11-26-01/inputs/tent-ink-NONCHARACTER-pen-native.png",
+              "role": "Actual NONCHARACTER pen technique ONLY",
+              "sha256": "af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35",
+              "native_size": [
+                270,
+                245
+              ],
+              "mode": "RGB"
+            },
+            {
+              "path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P1W2-readable-dark-skirt-2026-11-28-06/inputs/Petra03-GARMENT-ONLY-tight-waist-dark-skirt-native.png",
+              "role": "Tight GARMENT ONLY black fabric/waist/hem construction; no character identity/body authority",
+              "sha256": "0017c51bf4e49bcfcabc6466ff2f6403e124643e9c6efac8ab62c383270b559d",
+              "native_size": [
+                198,
+                325
+              ],
+              "mode": "RGBA"
+            }
+          ],
+          "actual_request": "00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/request14.json",
+          "actual_prompt": "/Users/landrisek/workspace/my-red-star/prompts/P1W2-whole-background-short-draped-skirt-14.md",
+          "native_original": "/Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-02775937-562a-4bd5-bd63-d42490b7203a.png",
+          "native_bytes_unchanged": true,
+          "first13_internal_QA_not_input": true,
+          "people_or_standalone_garment_inputs": false
+        },
+        "reuse": {
+          "imagegen_on_render": false,
+          "persistent_input_manifest": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json",
+          "keep_skirt_and_basin_contact_together": true,
+          "current_persistent_input_manifest": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json",
+          "prior15_manifest_retained": "00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers.json",
+          "prior_input_manifests": [
+            "00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers.json",
+            "00_draft/storyplot/P1W2-whole-background-draped-skirt-2026-11-28-07/persistent-input-layers16.json"
+          ],
+          "input_manifest": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json",
+          "active_input_manifest": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/active-input-layers.json"
+        },
+        "review": {
+          "author_approved": true,
+          "active_in_pages": false,
+          "global_canon_changed": false,
+          "production_print_approved": false,
+          "record": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/activation.json"
+        },
+        "status_history": [
+          {
+            "status": "stored-inactive-P1W2-proposal15-whole-background",
+            "before_approval": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/approval.json"
+          }
+        ],
+        "historical_referenced_in": [
+          {
+            "page": "02_pages/page1.xml",
+            "window": "P1W2",
+            "object": "P1W2-proposal15-whole-background-skirt14",
+            "role": "disabled-proposal-and-reusable-whole-background-input"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "window": "P1W2",
+            "object": "P1W2-whole-background-current04-proposal16",
+            "role": "latest-disabled-proposal-with-current-author-approved-Adela04"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "window": "P1W2",
+            "object": "P1W2-proposal15-whole-background-skirt14",
+            "role": "author-approved-active-reusable-background-and-draped-skirt",
+            "via": "03_composition/foglar/001/P1W2-whole-background-current-Adela04-proposal-16.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "window": "P1W2",
+            "object": "umyvarka",
+            "role": "current-approved-background-input"
+          }
+        ],
+        "approval": {
+          "date": "2026-11-28",
+          "instruction": "Pouzi",
+          "record": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/approval.json",
+          "scope": "Exact displayed whole P1W2 scene16 and reviewed placement; not global canon or production print approval."
+        },
+        "historical_use_states": [
+          {
+            "status": "author-approved-active-P1W2-whole-background14",
+            "review": {
+              "author_approved": true,
+              "active_in_pages": true,
+              "global_canon_changed": false,
+              "production_print_approved": false,
+              "record": "00_draft/storyplot/P1W2-whole-background16-activation-2026-11-28-10/activation.json"
+            },
+            "retired_from_current_use": "2026-11-29",
+            "replacement": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/activation.json"
+          }
+        ]
+      }
+    },
+    {
+      "catalog": "04_objects/umyvarka/umyvarka.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P1W2-empty-washstand-09",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/umyvarka/foglar/p6w2-umyvarka.png",
+        "sha256": "6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "mode": "RGB",
+        "status": "stored-inactive-P1W2-review-component",
+        "canonical": false,
+        "description": "Trvale čistá táborová umývárka bez osob: dva kohoutky, jeden odtok, zástěny, levá polička s Petřinou složenou košilí, ručník a mýdlo. Přímý nativní opaque podklad pro opakované skládání samostatných postav.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page3.xml",
+            "window": "P3W2",
+            "object": "P3W2-proposal10-empty-washstand",
+            "role": "disabled-proposal-and-persistent-reusable-input"
+          }
+        ],
+        "review": {
+          "author_approved": false,
+          "active_in_pages": false,
+          "global_identity_changed": false,
+          "production_print_approved": false
+        },
+        "reuse": {
+          "imagegen_on_render": false,
+          "input_manifest": "00_draft/storyplot/P1W2-reusable-layers-barefeet-pioneer-2026-11-28-04/persistent-input-layers.json"
+        },
+        "content": "noncharacter-empty-environment",
+        "provenance": {
+          "type": "builtin-imagegen",
+          "actual_request": "00_draft/storyplot/P1W2-reusable-layers-barefeet-pioneer-2026-11-28-04/background09-request.json",
+          "actual_direct_inputs": [
+            {
+              "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P1W2-Petra-washstand-without-Adela-07.png",
+              "role": "Background-only EDITTARGET remove embedded old Petra; no new people",
+              "sha256": "dac758382405233593cad007b3b0581b1e2fbc03a043f133745fec09f6dae120",
+              "native_size": [
+                1293,
+                1217
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P8W3-Adela-standing-mouth-2026-11-26-01/inputs/tent-ink-NONCHARACTER-pen-native.png",
+              "role": "Actual NONCHARACTER pen ONLY",
+              "sha256": "af4841f05a8cdfbb76bb6326aba34d135b6c5b10cd8a8f7d7294071ae74c9b35",
+              "native_size": [
+                270,
+                245
+              ],
+              "mode": "RGB"
+            }
+          ],
+          "actual_prompt": "/Users/landrisek/workspace/my-red-star/prompts/P1W2-remove-old-Petra-clean-background-09.md",
+          "native_original": "/Users/landrisek/.codex/generated_images/01a22229-7002-7a91-b375-a5e27f478a01/exec-39cad470-383b-4948-a144-41d494f88aa6.png",
+          "native_bytes_and_alpha_unchanged": true
+        },
+        "generation_role": "Environment ONLY; never a character identity or pose authority."
+      }
+    }
+  ],
+  "retained_card_prior_current_use_metadata": {
+    "status": "author-selected-active-independent-scene-layer",
+    "referenced_in": [
+      {
+        "page": "02_pages/page6.xml",
+        "window": "P6W2",
+        "object": "umyvarka",
+        "key": "P3W2-independent-background21",
+        "role": "active-independent-native-scene-layer"
+      }
+    ],
+    "review": {
+      "author_approved": true,
+      "active_in_pages": true,
+      "approval": "00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/approval.json",
+      "global_identity_or_body_master_changed": false,
+      "production_print_approved": false
+    }
+  },
+  "retained_provenance_and_actual_approval_exact": true,
+  "current_status_corrected_to_reference_not_active_page_layer": true,
+  "removed_OFF_BOTH_nodes": [
+    {
+      "page": "02_pages/page6.xml",
+      "key": "P5W2-proposal10-empty-washstand",
+      "actual_retired_node": "<layer key=\"P5W2-proposal10-empty-washstand\" id=\"P5W2-proposal10-empty-washstand\" window=\"P6W2\" image=\"04_objects/umyvarka/foglar/p6w2-umyvarka.png\" x=\"81.68832236842105\" y=\"870.7768754833719\" scale=\"0.5867156653234014\" anchor=\"top_left\" kind=\"panel\" disabled=\"true\" layersDisabled=\"true\" group=\"P1W2 — nový návrh10, uložené vstupní vrstvy\" label=\"Čistá umývárka bez osob09\" notes=\"Nový neaktivní návrh k autorskému posouzení. Samostatné trvalé PNG; render jen načítá a uniformně umístí tyto vstupy, nespouští ImageGen. Skutečné vstupy a lokální recept v evidenci04.\">\n      <nativeSize width=\"1293\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"umyvarka\" state=\"derived\">\n        <draft>Samostatná rekvizita: Čistá umývárka bez osob09.</draft>\n        <storyboard width=\"1293\" height=\"1216\">\n          <entity id=\"umyvarka\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1293\" height=\"1216\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    },
+    {
+      "page": "02_pages/page6.xml",
+      "key": "P5W2-proposal15-whole-background-skirt14",
+      "actual_retired_node": "<layer key=\"P5W2-proposal15-whole-background-skirt14\" id=\"P5W2-proposal15-whole-background-skirt14\" window=\"P6W2\" image=\"04_objects/umyvarka/foglar/p6w2-umyvarka-03.png\" x=\"82.0\" y=\"870.7768754833719\" scale=\"0.5862335653518949\" anchor=\"top_left\" disabled=\"true\" layersDisabled=\"true\" kind=\"panel\" group=\"P1W2 — schválená umývárka, sukně a samostatné postavy\" label=\"Umývárka14 — schválené celé pozadí s prověšenou sukní\" notes=\"Autor2026-11-28 „Pouzi“ použil přesný poslední zobrazený celek16 a tyto tři uložené zdroje v posouzeném uniformním umístění. Žádný nový ImageGen nebo změna zdrojových PNG/alphy. Pozadí a sukně jeden kontaktní objekt14; Adéla04 a Petra01 samostatné. Původní tvorba a schválení zůstávají v metadatech. Aktivní vstupy v evidenci P1W2-whole-background16-activation-2026-11-28-10.\">\n      <nativeSize width=\"1293\" height=\"1217\" />\n      <clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"umyvarka\" state=\"derived\">\n        <draft>Samostatná rekvizita: Umývárka14.</draft>\n        <storyboard width=\"1293\" height=\"1217\">\n          <entity id=\"umyvarka\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1293\" height=\"1217\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    },
+    {
+      "page": "02_pages/page6.xml",
+      "key": "P5W2-independent-background21",
+      "actual_retired_node": "<layer key=\"P5W2-independent-background21\" id=\"P5W2-independent-background21\" window=\"P6W2\" image=\"04_objects/umyvarka/foglar/p6w2-umyvarka-02.png\" x=\"59.4950657895\" y=\"866\" scale=\"1.25986842105\" anchor=\"top_left\" kind=\"panel\" disabled=\"true\" layersDisabled=\"true\" group=\"P1W2 — samostatné vrstvy21\" label=\"Pozadí + žlab + prověšená sukně\" notes=\"Author requested independent layers and selected use with “pouyi”,2026-11-29. Built-in decomposition/restoration of parent scene as explicit EDIT TARGET; no new global character canon. Native PNG/alpha byteexact. Preview/render reads stored PNG only; edit this component independently. 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W2-background-request.json\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"866\" x1=\"1666\" y1=\"2398\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"umyvarka\" state=\"derived\">\n        <draft>Samostatná rekvizita: Pozadí + žlab + prověšená sukně.</draft>\n        <storyboard width=\"1294\" height=\"1216\">\n          <entity id=\"umyvarka\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1294\" height=\"1216\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    },
+    {
+      "page": "02_pages/page7.xml",
+      "key": "P6W1-independent-background21",
+      "actual_retired_node": "<layer key=\"P6W1-independent-background21\" id=\"P6W1-independent-background21\" window=\"P7W1\" image=\"04_objects/umyvarka/foglar/p7w1-umyvarka.png\" x=\"81.6949013158\" y=\"82\" scale=\"0.735197368421\" anchor=\"top_left\" kind=\"panel\" disabled=\"true\" layersDisabled=\"true\" group=\"P1W3 — samostatné vrstvy21\" label=\"Pozadí + žlab + prověšená sukně\" notes=\"Author requested independent layers and selected use with “pouyi”,2026-11-29. Built-in decomposition/restoration of parent scene as explicit EDIT TARGET; no new global character canon. Native PNG/alpha byteexact. Preview/render reads stored PNG only; edit this component independently. 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-request.json\">\n      <nativeSize width=\"1294\" height=\"1216\" />\n      <clip x0=\"82\" y0=\"82\" x1=\"1032\" y1=\"976\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"umyvarka\" state=\"derived\">\n        <draft>Samostatná rekvizita: Pozadí + žlab + prověšená sukně.</draft>\n        <storyboard width=\"1294\" height=\"1216\">\n          <entity id=\"umyvarka\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1294\" height=\"1216\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    }
+  ],
+  "removed_quality_declarations": [
+    {
+      "page": "02_pages/page6.xml",
+      "image": "04_objects/umyvarka/foglar/P1W2-empty-washstand-edit-native-09.png",
+      "sha256": "6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723",
+      "operation": "fit",
+      "width": "1293",
+      "height": "1216",
+      "samplesX": "1",
+      "samplesY": "1",
+      "evidence": "builtin-native-byteexact; actual request captured before call",
+      "returnedWidth": "1293",
+      "returnedHeight": "1216"
+    },
+    {
+      "page": "02_pages/page6.xml",
+      "image": "04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png",
+      "sha256": "7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df",
+      "operation": "fit",
+      "width": "1293",
+      "height": "1217",
+      "samplesX": "1",
+      "samplesY": "1",
+      "evidence": "builtin-native whole background+skirt14 byteexact, THREE noncharacter references, evidence07",
+      "returnedWidth": "1293",
+      "returnedHeight": "1217"
+    },
+    {
+      "page": "02_pages/page6.xml",
+      "sha256": "6b7cf08a237219510b06fd5412982a3c77525cff27f89240e23cc87e3eec3b9d",
+      "image": "04_objects/umyvarka/foglar/P1W3-layered-clean-background-01.png",
+      "operation": "fit",
+      "evidence": "builtin-native-byteexact-scene-decomposition; 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-native.json",
+      "width": "1294",
+      "height": "1216",
+      "returnedWidth": "1294",
+      "returnedHeight": "1216",
+      "samplesX": "1",
+      "samplesY": "1"
+    },
+    {
+      "page": "02_pages/page7.xml",
+      "image": "04_objects/umyvarka/foglar/P1W2-empty-washstand-edit-native-09.png",
+      "sha256": "6a762269bb5f0d22ffe963436850ee2e534074d133ba0637074aa2e6e6dd6723",
+      "operation": "fit",
+      "width": "1293",
+      "height": "1216",
+      "samplesX": "1",
+      "samplesY": "1",
+      "evidence": "builtin-native-byteexact; actual request captured before call",
+      "returnedWidth": "1293",
+      "returnedHeight": "1216"
+    },
+    {
+      "page": "02_pages/page7.xml",
+      "image": "04_objects/umyvarka/foglar/P1W2-whole-background-draped-skirt-14.png",
+      "sha256": "7171bab2d1d7543f03eccc1190232f2af00808da7131398e7737840b47eff5df",
+      "operation": "fit",
+      "width": "1293",
+      "height": "1217",
+      "samplesX": "1",
+      "samplesY": "1",
+      "evidence": "builtin-native whole background+skirt14 byteexact, THREE noncharacter references, evidence07",
+      "returnedWidth": "1293",
+      "returnedHeight": "1217"
+    },
+    {
+      "page": "02_pages/page7.xml",
+      "sha256": "6b7cf08a237219510b06fd5412982a3c77525cff27f89240e23cc87e3eec3b9d",
+      "image": "04_objects/umyvarka/foglar/P1W3-layered-clean-background-01.png",
+      "operation": "fit",
+      "evidence": "builtin-native-byteexact-scene-decomposition; 00_draft/storyplot/P1W2-P1W3-independent-layers-2026-11-28-21/P1W3-background-native.json",
+      "width": "1294",
+      "height": "1216",
+      "returnedWidth": "1294",
+      "returnedHeight": "1216",
+      "samplesX": "1",
+      "samplesY": "1"
+    }
+  ],
+  "same_SHA_locator_rebindings": [
+    {
+      "page": "02_pages/page6.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/umyvarka/foglar/P1W2-layered-clean-background-15.png",
+      "to": "04_objects/umyvarka/foglar/p6w2-umyvarka-02.png",
+      "same_sha256": "be6979da6e6e6f24dc13a0e92ac4a940a196581ce2344725ecc113e95e479e2d"
+    },
+    {
+      "page": "02_pages/page7.xml",
+      "tag": "asset",
+      "attr": "image",
+      "from": "04_objects/umyvarka/foglar/P1W2-layered-clean-background-15.png",
+      "to": "04_objects/umyvarka/foglar/p6w2-umyvarka-02.png",
+      "same_sha256": "be6979da6e6e6f24dc13a0e92ac4a940a196581ce2344725ecc113e95e479e2d"
+    }
+  ],
+  "old_live_identity_references_found": 0,
+  "standing_or_reference_image_never_substituted_for_rendered_scene": true,
+  "all_remaining_render_nodes_geometry_creation_order_visibility_selection_exact": true,
+  "lineage_nodes_retired": {
+    "04_objects/adela/lineage.xml": 1,
+    "04_objects/backgrounds/lineage.xml": 1
+  },
+  "actual_lineage_sources_SHA_edges_evidence_exact": true,
+  "local_asset_index_rows_removed": [],
+  "full_page_RGBA_dimensions_DPI_exact": {
+    "02_pages/page6.xml": {
+      "sha256": "e7e2a11aecc520d9eae2730a1c5df900062f7c680574b32c57a491611524fe5b",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/page7.xml": {
+      "sha256": "53e9856ec46765acf28db93d2b63048a640e1ba1ea33e3031a7f4a56a3173760",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "other_page_XML_byteexact_count": 64,
+  "protected_current_native_hashes": {
+    "04_objects/frames/storyboard/film-c-perforation-600.png": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+    "03_composition/foglar/006_007/p6w2-petra-adela.png": "69df9d3acef0d05dad49e83c11c87f75645bfaacf39919b24311b71aa7180289",
+    "04_objects/bublina/foglar/p6w1-bublina-07.png": "cd8eefc6925f2eb480692168991706b8f3148a9668ac49c4766fbc4072643542",
+    "04_objects/backgrounds/foglar/p10w1-pozadi-02.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "04_objects/backgrounds/foglar/p6w1-pozadi.png": "65ca106a2e643ab3052c5565a36c86e21433c781cfa7021c0142c78c5e31aabe",
+    "04_objects/bublina/foglar/p7w1-bublina-03.png": "72f3804f2460a428d93a406ebc26b583f99b99abc60d1ce2d3643b08d595a982",
+    "04_objects/backgrounds/foglar/chapter-story-canon-fix-white-ground-native600.png": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+    "03_composition/foglar/006_007/p7w3-daniel-petra.png": "1e1fba413fa60dd9f1fa8c5b52a7176ff85e0a3969367b5ae829528d955d4a9f",
+    "04_objects/bublina/foglar/p7w2-bublina.png": "76aa9c53d044005a772633818535dec4245b9cf6b542a5fbcbe90a4dee23bdc2",
+    "03_composition/foglar/006_007/p7w2-daniel.png": "eabcfa8f24e6005e84d20d3dd03b765e5d4c8717c34b5be587df1ea991756933",
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "04_objects/bublina/foglar/p6w1-bublina-06.png": "88301be0c169774ad369314292ac89e6504c8c9294b4edb83152911199154bd7",
+    "04_objects/spike/foglar/p6w1-spike.png": "7df21fa44898e02d6ad592fe21920e330a7b404c9034bd67260bd65f6d9feda9",
+    "03_composition/foglar/006_007/p7w1-petra-adela.png": "7135023acfd2a63b6155f760b85bc354a4e4eb2d6e8cd1a34b997ee67a39ab3d",
+    "04_objects/umyvarka/foglar/p6w2-umyvarka-02.png": "be6979da6e6e6f24dc13a0e92ac4a940a196581ce2344725ecc113e95e479e2d",
+    "03_composition/foglar/006_007/p6w1-daniel-spike.png": "ff5710cbed877eb41b46c703ff6b4364bc869ba1691aeaecb54be542a5bb6050",
+    "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0",
+    "04_objects/daniel/foglar/p6w1-daniel.png": "ead21d513c2a4f689511561af8f2f30b10d421bd1d97e538f604e7d5fa2ecfbc"
+  },
+  "other_catalogs_policies_paper_pins_relocations_exact": true,
+  "registry_and_usage_not_written": true,
+  "existing_registry_and_usage_evidence_preserved": true,
+  "history_preexisting_PNG_count": 0,
+  "history_directories_absent": true,
+  "final_bundled_audit": {
+    "summary": {
+      "preserve": 1,
+      "logical_PNGs": 1,
+      "physical_PNGs": 1,
+      "physical_logical_bytes": 1451925
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "Objects_API_PNG_count": 1,
+  "native_API_HTTP": 200,
+  "native_API_exact": true,
+  "semantic_default": "absent, no global default invented",
+  "new_MODEL_calls": 0,
+  "new_LOCAL_art_operations": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "snapshots_reintroduced": 0,
+  "temporary_helpers_removed": true,
+  "documentation_updated": true
+}

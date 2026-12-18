@@ -79,6 +79,9 @@ def run(root, page, window, body):
     complete(root, folder, {'result': {k:v for k,v in generated.items() if k not in ('job', 'status')}})
     from .lazura_store import cleanup
     cleanup(root, folder)
+    from .asset_storage import synchronize
+    with planning.locked(root):
+        synchronize(root)
     return {'status':'generated', 'job':generated['job'], **read(folder/'result.json')['result']}
 
 

@@ -1,0 +1,64 @@
+{
+  "task": "p18w2-long-shirt-composition-decomposition-2026-12-18",
+  "stage": "petra",
+  "prompt": "Use case: sketch-to-render. Render ONE TRUE INDEPENDENT LAYER from the actual NEW shared illustrated storyboard image1. Image2 is full original tent_ink BLACK pen style only. Image3 is ONLY this depicted unit's OWN canonical identity (or empty environment structure for background), not its clothing/standing pose. The shared storyboard gives concrete pose/camera/garments/owned hands and exact scene registration.\nUNIT PETRA ONLY. Concise draft: Petra18 stojí vlevo, hlavu a otevřené oči obrací doprava na Danielovu tvář. Vlastní čistá pravá tvář, vlnité světlé vlasy v nízkém ohonu, světlá košile se šátkem, tmavá kánonická sukně a plátěnky. Obě vlastní celé paže volně dolů, obě prázdné holé ruce přirozeně vedle boků. Obě celé nohy stojí na podlaze. Přirozené dospělé proporce, tiché naslouchání.\nONE whole adult18 PETRA ONLY in own canonical blouse/scarf/dark skirt/canvas shoes, clean face/low light wavy ponytail, eyes/head RIGHT to offscreen Daniel face. Two complete own empty bare hands relaxed down, arms/fingers/shoes complete, same registration. No extra props, shorts, background, other body, text or floor shadow. Genuine transparent surroundings/gaps, opaque white figure/cloth interiors.\nCRITICAL CANVAS REGISTRATION: keep this subject in EXACT same RELATIVE POSITION/SIZE and full square canvas as shared storyboard. Do not zoom/center the isolated subject, crop to alpha bounds, spread it as flat-lay, change pose or normalize figure size. Source canvas logical1254square layout; actual returned canvas may differ but keep relative scene coordinates. Sparse BLACK pen/large white planes/selective hatching, no gray airbrush, cream paper or halos. PIXEL CONTRACT: requested actual native PNG2508x2508px/square1:1/600PPI, native detail generated directly; logical shared board coordinates are distinct from returned native size. Actual return dimensions/PPI measured separately; no upscaling/native resampling/cropping/alpha cleanup/headpaste. No added margins, text or border.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/ac1871f94639-p18w2-daniel-spike-shirt-100.png",
+      "role": "actual-NEW-shared-illustrated-storyboard-target-registration",
+      "sha256": "ac1871f946390a24c60550fea2c92b7c85c75fe413fa65a7a808f9220369f8fe",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 3094761
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-tent_ink-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/f22f27a0007d-canon-petra.png",
+      "role": "OWN-petra-canon-identity-only",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "native_size": [
+        728,
+        2159
+      ],
+      "bytes": 1702107
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 1,
+  "protected_checked_false": true,
+  "output": "04_objects/petra/storyboard/p18w2-petra-100.png",
+  "same_byte_render_locator": "04_objects/petra/foglar/p18w2-petra-100.png",
+  "native_sha256": "ad1dfd8a2eb361c16d1f2c5127a83df24bd19f9b21989bd9477fa394c75282f3",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-037393d9-03ea-459d-82e5-cac367a3c7fe.png",
+  "actual_native_file_uses": 3,
+  "native_pixel_alpha_edits": 0,
+  "exact_new_pixels_author_approved": false
+}

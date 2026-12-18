@@ -1,0 +1,88 @@
+{
+  "id": "05-P9W6-fill-revision",
+  "window": "P9W6",
+  "subject": "daniel",
+  "members": [
+    "daniel"
+  ],
+  "target_layer": "P9W5-approved-three-layer-D",
+  "target_image": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+  "target_transform": {
+    "key": "P9W5-approved-three-layer-D",
+    "id": "P9W5-approved-three-layer-D",
+    "window": "P9W6",
+    "image": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+    "x": "730.666015625",
+    "y": "1651",
+    "scale": "0.6962890625",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Daniel — hotová samostatná tříčtvrteční vrstva"
+  },
+  "output": "04_objects/daniel/foglar/P9W6-daniel.png",
+  "arguments": "cache/codex/P9-canon-correction-20261215/05-P9W6-fill-revision/arguments.json",
+  "prompt_file": "prompts/P9-canon-correction-20261215/05-P9W6-fill-revision.txt",
+  "prompt_sha256": "1477e9714ea0fb9718af837860073dd8e754270c31c380694bb77a501a617a76",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+      "sha256": "754e811c889799e9d4f9fa8501abbf68fd4d32e08dcb20ae6641adb693f93bc9",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 792873
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "bytes": 44080
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "status": "returned-unapproved-candidate",
+  "revision_of": "04-P9W6",
+  "rejected_output_attached": false,
+  "attempt_counted": true,
+  "submitted_utc": "2026-12-15T11:18:09.133368+00:00",
+  "returned_utc": "2026-12-15T11:19:25.275145+00:00",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-30a26c28-f71e-4483-bef6-f04228da4c19.png",
+  "native_output": "04_objects/daniel/foglar/P9W6-daniel.png",
+  "native_sha256": "cfed0521cbc4c15117eed34494efe927909a3592eacff8ca1fab5c38d0baa8c7",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false,
+  "activated": false,
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ]
+}

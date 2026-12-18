@@ -71,6 +71,26 @@ class PageReaderTests(unittest.TestCase):
         self.assertIn('href="/mac/page/12" rel="next"', html)
         self.assertNotIn('/page/11?', html)
 
+    def test_authored_first_spread_pairs_one_two_and_then_three_four(self):
+        (self.root/'02_pages/layout.xml').write_text(
+            '<layout version="1" firstSpread="1" targetWindowsPerPage="3" frame="film-C" approvedThroughPage="2"/>')
+        html = self.html(1)
+        self.assertEqual(html, self.html(2))
+        self.assertIn('aria-label="Dvojstrana 1–2"', html)
+        self.assertLess(html.index('data-reader-page="1"'), html.index('data-reader-page="2"'))
+        self.assertIn('href="/mac/page/3" rel="next"', html)
+        following = self.html(3)
+        self.assertEqual(following, self.html(4))
+        self.assertIn('aria-label="Dvojstrana 3–4"', following)
+        self.assertIn('href="/mac/page/1" rel="prev"', following)
+
+    def test_authored_first_spread_preserves_missing_left_partner_position(self):
+        (self.root/'02_pages/layout.xml').write_text('<layout version="1" firstSpread="1"/>')
+        html = self.html(8)
+        self.assertIn('aria-label="Stránka 7"', html)
+        self.assertIn('data-reader-page="8"', html)
+        self.assertIn('x="100" y="0" width="100" height="140"', html)
+
     def test_cover_opening_and_missing_partner_keep_their_artwork_whole(self):
         for n in (0, 1):
             html = self.html(n)

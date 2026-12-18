@@ -1,0 +1,47 @@
+{
+  "window": "P22W1",
+  "operation": "builtin whole-scene EDIT to restore existing dry anatomical-RIGHT abrasions continuity",
+  "output": "03_composition/foglar/022_023/P22W1-Tak-jdeme-Daniel-RIGHT-dry-abrasions-native03.png",
+  "sha256": "327b428fa5c252b086b8743d552995e6e5a383ce3c7ed415d02b6cfb993fc71c",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a274bd-33e9-75e0-a597-d57e4ef3a2f4/exec-aa2e5478-6497-4bf3-9bf5-41e1e33516e6.png",
+  "prompt": "prompts/P22W1-Daniel-RIGHT-abrasions-correction-2026-12-14/01-existing-dry-right-abrasions.md",
+  "prompt_sha256": "cacc56c651cb190234344adde5639144879f5ec9f1875753e96283bbdccde7a2",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/022_023/P22W1-Tak-jdeme-fixed-seats-whole-native02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/022_023/P22W1-Tak-jdeme-fixed-seats-whole-native02.png",
+      "role": "actual whole current wordless EDIT TARGET/model parent; current scene authority",
+      "sha256": "8a8465aa66ec2cf42452a2593ee5a7628957be5a1bc5806e22ec3f005aea8662"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "DIRECT own Daniel15 WHOLE plus SAME own head; existing RIGHT dry-abrasion map, not clothing authority",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "role": "own ROOM architecture and actual NONCHARACTER pen context",
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9"
+    }
+  ],
+  "actual_MODEL_calls": 1,
+  "actual_input_files": 3,
+  "previous_native02_IS_actual_MODEL_parent": true,
+  "previous_QA01_NOT_used": true,
+  "whole_MODEL_output_returned_not_pixel_identical_outside_scuffs_claimed": true,
+  "native_pixels_alpha_hiddenRGB_byte_exact_to_returned": true,
+  "native_pixel_edit_resampling_white_base_head_paste": false,
+  "author_requested_working_correction": true,
+  "new_exact_pixels_author_reviewed": false,
+  "activation": false,
+  "global_canon_promotion": false,
+  "production_print_approval": false
+}

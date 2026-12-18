@@ -1,0 +1,422 @@
+version: 1
+name: Štamgast A
+kind: character
+path_base: repository
+story_role: mistni-a
+adult: true
+identity_status: author-approved-current-reference-card
+description: Zavalitější mladý dospělý pracovník kolem28let, široká hranatá tvář,
+  silnější kratší nos, husté krátké rozcuchané tmavé vlasy. Podsaditá pevná pracovní
+  postava, široká ramena a silná předloktí. Světlá kostkovaná košile s vyhrnutými
+  rukávy, tmavě šedé kalhoty, pásek a tmavé nízké pracovní boty. Bez kníru.
+styles:
+  foglar:
+    P18W1-room-canon-corner-white-LOCAL10:
+      image: 03_composition/foglar/018_019/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png
+      sha256: d3e80c0aa52c3f54e4580123daace21c23d01aca8a4cf66c030a30b153451b63
+      native_size:
+      - 1866
+      - 843
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page31.xml
+        window: P31W1
+        active: true
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-room-canon-regeneration-2026-12-08/P18W1-white-creation10.json
+        shared_creation_id: P18-room-canon-regeneration-2026-12-08-P18W1-white-creation10
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/018_019/P18W1-room-canon-corner-edit-native09.png
+      review:
+        author_requested_room_canon_regeneration: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P18-room-canon-approved-2026-12-08/approval.json
+        evidence_sha256: 76bc7b53ed4715bff51f7074a855d009811d7db1440511b56a7ada1735bfb5db
+        page: 02_pages/page18.xml
+        window: P18W1
+        preview_sha256: b6731f5c8ce399cf3401623ffcf7cbe9a408700472978f6bb472c1e798ad0801
+        global_canon_promoted: false
+    P18W2-room-canon-rear-bar-white-LOCAL10:
+      image: 03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c.png
+      sha256: 472b7d54b4abac6cc2b81bfa501d31c353d384adce1e1c5a48f45bbd2dacb84d
+      native_size:
+      - 1292
+      - 1218
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page31.xml
+        window: P31W2
+        active: true
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-room-canon-regeneration-2026-12-08/P18W2-white-creation10.json
+        shared_creation_id: P18-room-canon-regeneration-2026-12-08-P18W2-white-creation10
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/018_019/P18W2-room-canon-rear-bar-edit-native09.png
+      review:
+        author_requested_room_canon_regeneration: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P18-room-canon-approved-2026-12-08/approval.json
+        evidence_sha256: 76bc7b53ed4715bff51f7074a855d009811d7db1440511b56a7ada1735bfb5db
+        page: 02_pages/page18.xml
+        window: P18W2
+        preview_sha256: b6731f5c8ce399cf3401623ffcf7cbe9a408700472978f6bb472c1e798ad0801
+        global_canon_promoted: false
+    P18W3-room-canon-whole-white-LOCAL08:
+      image: 03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-03.png
+      sha256: 050665beb83c15c88975d04c69ad7adfa92a4c6f2aeb1e38de03543f34679a17
+      native_size:
+      - 1294
+      - 1216
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page32.xml
+        window: P32W1
+        active: true
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-room-canon-regeneration-2026-12-08/P18W3-white-creation08.json
+        shared_creation_id: P18-room-canon-regeneration-2026-12-08-P18W3-white-creation08
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/018_019/P18W3-room-canon-whole-edit-native07.png
+      review:
+        author_requested_room_canon_regeneration: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P18-room-canon-approved-2026-12-08/approval.json
+        evidence_sha256: 76bc7b53ed4715bff51f7074a855d009811d7db1440511b56a7ada1735bfb5db
+        page: 02_pages/page18.xml
+        window: P18W3
+        preview_sha256: b6731f5c8ce399cf3401623ffcf7cbe9a408700472978f6bb472c1e798ad0801
+        global_canon_promoted: false
+    P18W4-room-canon-whole-white-LOCAL08:
+      image: 03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-03.png
+      sha256: d8085ceeb213c4c1072243d4c4f3155d1615710b022bf9c69de97ca65a6b4df2
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page32.xml
+        window: P32W2
+        active: true
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-room-canon-regeneration-2026-12-08/P18W4-white-creation08.json
+        shared_creation_id: P18-room-canon-regeneration-2026-12-08-P18W4-white-creation08
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/018_019/P18W4-room-canon-whole-edit-native07.png
+      review:
+        author_requested_room_canon_regeneration: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P18-room-canon-approved-2026-12-08/approval.json
+        evidence_sha256: 76bc7b53ed4715bff51f7074a855d009811d7db1440511b56a7ada1735bfb5db
+        page: 02_pages/page18.xml
+        window: P18W4
+        preview_sha256: b6731f5c8ce399cf3401623ffcf7cbe9a408700472978f6bb472c1e798ad0801
+        global_canon_promoted: false
+    P18W5-room-canon-whole-white-LOCAL08:
+      image: 03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png
+      sha256: 0c7c44f32fee03ccf2fae8d22306dbb5ea1cb52a6e287511af6c1a252e54a3ae
+      native_size:
+      - 1294
+      - 1216
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page33.xml
+        window: P33W1
+        active: true
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-room-canon-regeneration-2026-12-08/P18W5-white-creation08.json
+        shared_creation_id: P18-room-canon-regeneration-2026-12-08-P18W5-white-creation08
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/018_019/P18W5-room-canon-whole-edit-native07.png
+      review:
+        author_requested_room_canon_regeneration: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P18-room-canon-approved-2026-12-08/approval.json
+        evidence_sha256: 76bc7b53ed4715bff51f7074a855d009811d7db1440511b56a7ada1735bfb5db
+        page: 02_pages/page18.xml
+        window: P18W5
+        preview_sha256: b6731f5c8ce399cf3401623ffcf7cbe9a408700472978f6bb472c1e798ad0801
+        global_canon_promoted: false
+    P18W2-straight-table-edit-white-LOCAL06:
+      image: 03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-02.png
+      sha256: 9a34e171d84d236a74844858a02507c896c3756449f98044f0d1bab93bf2aebf
+      native_size:
+      - 1292
+      - 1218
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W2
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-pub-blocking-revision-2026-12-08/P18W2-white-creation06.json
+        shared_creation_id: P18-pub-blocking-revision-2026-12-08-P18W2-white-creation06
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W2-straight-table-edit-native05.png
+      review:
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W3-fixed-seats-blocking-whole-white-LOCAL06:
+      image: 03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c.png
+      sha256: c4fa3797f815ef2a82e9ff60bdd4504ae179c57949e3d90e6f114caeba4f8a5f
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W3
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-pub-blocking-revision-2026-12-08/P18W3-white-creation06.json
+        shared_creation_id: P18-pub-blocking-revision-2026-12-08-P18W3-white-creation06
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W3-fixed-seats-blocking-whole-native05.png
+      review:
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W4-fixed-seats-blocking-whole-white-LOCAL06:
+      image: 03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b.png
+      sha256: a44f39a666db545d6e180e03a681eff4ddd6a08217c88056bc41ecd55a06eb55
+      native_size:
+      - 1294
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W4
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-pub-blocking-revision-2026-12-08/P18W4-white-creation06.json
+        shared_creation_id: P18-pub-blocking-revision-2026-12-08-P18W4-white-creation06
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W4-fixed-seats-blocking-whole-native05.png
+      review:
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W5-fixed-seats-blocking-whole-white-LOCAL06:
+      image: 03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png
+      sha256: 74cf2acb9affa5661b8cc7bfe3c1e02f2cd5e3bb9b8effac7e8bbc9f9ef3889f
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W5
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base
+        record: 00_draft/archive/P18-pub-blocking-revision-2026-12-08/P18W5-white-creation06.json
+        shared_creation_id: P18-pub-blocking-revision-2026-12-08-P18W5-white-creation06
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W5-fixed-seats-blocking-whole-native05.png
+      review:
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W3-pub-whole-white-LOCAL02:
+      image: 03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-02.png
+      sha256: d4c023bd38b2fc99efa8ee3f93afb7cb7f526fcee00b7ee3757a0bee9d363445
+      native_size:
+      - 1294
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W3
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base derivative
+        record: 00_draft/archive/P18-pub-development-2026-12-08/P18W3-white-creation02.json
+        shared_creation_id: P18-pub-development-2026-12-08-P18W3
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W3-pub-whole-native01.png
+      review:
+        author_requested_development: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W4-pub-whole-white-LOCAL02:
+      image: 03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-02.png
+      sha256: 3577c87c8aa857e7650a007cb67c1c8f908a82fea531ec24bc5fd5d400882cdc
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W4
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base derivative
+        record: 00_draft/archive/P18-pub-development-2026-12-08/P18W4-white-creation02.json
+        shared_creation_id: P18-pub-development-2026-12-08-P18W4
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W4-pub-whole-native01.png
+      review:
+        author_requested_development: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    P18W5-pub-whole-white-LOCAL02:
+      image: 03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png
+      sha256: 41784ec8b58d48ef51212b11d41eb90c21c9795728516c21ce6e726e3859297a
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: working-proposal-awaiting-author-selection
+      referenced_in:
+      - page: 02_pages/page18.xml
+        window: P18W5
+        active: false
+        role: whole-scene-candidate
+      provenance:
+        type: LOCAL once-only96/240 white-base derivative
+        record: 00_draft/archive/P18-pub-development-2026-12-08/P18W5-white-creation02.json
+        shared_creation_id: P18-pub-development-2026-12-08-P18W5
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_image: 03_composition/foglar/018_019/P18W5-pub-whole-native01.png
+      review:
+        author_requested_development: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_canon_promoted: false
+        production_print_approved: false
+    mistni-a-young-adult-canon-proposal-white-LOCAL06:
+      native_size:
+      - 1024
+      - 1536
+      mode: RGB
+      members:
+      - mistni-a
+      status: approved
+      canonical: true
+      author_approved: true
+      activated: false
+      referenced_in: []
+      requested_age: 28
+      age_range:
+      - 26
+      - 29
+      description: 'A má jasně působit na 28 let, tedy mladý dospělý pracovník ke
+        konci dvacítky. Odstraň dojem třicátníka až čtyřicátníka: mladé pevné líce
+        a kůže bez hlubokých rýh, krátké husté tmavé vlasy s jen malými přirozenými
+        kouty. Zachovej vlastní silnější nos, hranatou bradu a širší kratší krk, ale
+        tvář bude výrazně mladší v celém obličeji, ne pouze kosmeticky vyhlazené vrásky.
+        Pevná podsaditá pracovní postava, široká ramena, silné paže a předloktí, pevný
+        trup s přirozenou hmotností. Na studenty působí těžší a silnější, přirozeně
+        mužný, bez kulturistického přehánění. Zachovej širokou jednoduchou kostku
+        světlé košile, vyhrnuté rukávy k loktům, tmavě šedé pracovní kalhoty, kožený
+        pásek, tmavé nízké pracovní boty. Bez kníru, vesty a jakékoliv nové rekvizity.'
+      image: 04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-local06.png
+      sha256: bda91e19badc88611ffa3b0ed89fd253d8c86d165904e9bfc49a6cd150c0d2a4
+      provenance:
+        type: LOCAL-native-color-only-white-base
+        source: 04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-native05.png
+        source_sha256: f4854205d904744d69962726788474aa3b310626d11527e076032bc5bfde7c74
+        record: 00_draft/archive/Stamgasti-young-adults-2026-12-07/mistni-a-white-creation06.json
+        resampled: false
+        alpha_exact: true
+        actual_MODEL_calls: 0
+      review_scope: Autorem schválená jediná aktuální referenční karta tváře, proporcí
+        a oděvu; nikoli samostatný render stránky.
+      approval:
+        record: 00_draft/archive/Stamgasti-approved-production-2026-12-07/approval.json
+        date: '2026-12-07'
+        scope: exact selected reference card and current canon
+      generation_uses:
+      - output: 03_composition/foglar/020_021/P21W1-approved-regulars-whole-edit-native03.png
+        record: 00_draft/archive/Stamgasti-approved-production-2026-12-07/P21W1-creation.json
+        call_id: P21W1-approved-regulars-production-20261207
+        role: actual direct approved own canon card, one file within five
+        one_shared_call_not_per_catalog: true
+      - output: 03_composition/foglar/020_021/P21W2-uninvited-company-canon-whole-native01.png
+        record: 00_draft/archive/Stamgasti-approved-production-2026-12-07/P21W2-creation.json
+        call_id: P21W2-approved-regulars-production-20261207
+        role: actual direct approved own canon card, one file within five
+        one_shared_call_not_per_catalog: true
+identity_reference: 04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-local06.png
+identity_notes: Jediný platný kánon této postavy. Celá postava a dva vlastní portréty
+  na stejné schválené kartě; starší návrhy již nejsou součástí obrazové knihovny.

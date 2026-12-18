@@ -1,0 +1,58 @@
+{
+  "task": "P9W3-Petra-only-rear-legs-2026-12-14",
+  "attempt": 1,
+  "author_request": "z Petry by měli být vidět jenom nohy a je natočená zády ke čtenáři",
+  "prompt": "prompts/P9W3-Petra-only-rear-legs-2026-12-14/01-background.txt",
+  "prompt_sha256": "3dfb356f12300f65d97644e0b8f7cd4e9bc132a75bf79658ad95a4029cc90448",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/P9W3-empty-tent-close-background-native01.png",
+      "sha256": "68af196e26faaec5e0838ca7620925f0af2ca7c4d6eca592e29e562fa06d5883",
+      "role": "exact empty close background EDIT TARGET"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "direct own whole Petra only, lower-leg build and shoes"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "role": "direct approved empty environment, material and architecture only"
+    }
+  ],
+  "transparent_background": false,
+  "previous_people_scene_inputs": false,
+  "foreground_input": false,
+  "status": "successful builtin native returned; staged review pending",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "created_at_utc": "2026-12-14T13:33:54.526692+00:00",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a274bd-33e9-75e0-a597-d57e4ef3a2f4/exec-488b60b8-3671-4033-b207-88f490f9560e.png",
+  "project_native": "04_objects/tent/foglar/P9W3-Petra-only-rear-legs-behind-canvas-background-native01.png",
+  "native_export": "exports/P9W3-Petra-only-rear-legs-2026-12-14/P9W3-Petra-rear-legs-background-native01.png",
+  "native_sha256": "84f37c3a5863852e4bfe5064bb8ac4274d3c1d91004ac4716a3c0536bd322962",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "native_byteexact": true,
+  "visual_review": {
+    "only_two_lower_legs_and_shoe_heels_visible": true,
+    "back_to_reader": true,
+    "upper_body_and_skirt_hidden_behind_attached_canvas": true,
+    "background_scale": true,
+    "no_new_foreground_people_or_props": true,
+    "no_face_drawn_or_head_reference_needed": true,
+    "geometry_and_identity_qualitative_not_calibrated": true
+  },
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

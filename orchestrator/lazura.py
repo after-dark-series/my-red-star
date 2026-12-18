@@ -112,7 +112,8 @@ def prepare(root, page, window, body, env):
         if 'image' not in body:
             raise ValueError('Zadej image vybrané kompozice.')
         find(root, doc, identifier, body['image'])
-        source = safe_path(root, body['image'])
+        from render.assets import resolve
+        source = resolve(root, safe_path(root, body['image']))
         raw = source.read_bytes()
         source_name = body['image']
         image = png(raw)
@@ -165,7 +166,9 @@ def start(root, env, page, window, body):
     root = Path(root).resolve()
     wash_type = lazura_types.validate(body.get('washType', 'soft'))
     with planning.locked(root):
-        load(root, page, window)
+        _, _, document = load(root, page, window)
+        from render.protection import assert_unlocked
+        assert_unlocked(document, f'P{page}W{window}')
         running = next((j for j in jobs(root, page, window) if j['status'] == 'running'), None)
         if running:
             previous = body.get('image', f'layers:P{page}W{window}')
@@ -343,7 +346,8 @@ def source_input(root, folder, request):
     if cached.exists():
         raw = cached.read_bytes()
     elif request.get('source_mode', 'composition') == 'composition':
-        raw = xml.confined(root, request['source']).read_bytes()
+        from render.assets import resolve
+        raw = resolve(root, request['source']).read_bytes()
     else:
         job = read(Path(folder) / 'job.json')
         _, _, doc = load(root, job['page'], job['window'])
@@ -454,6 +458,9 @@ def main():
         complete(args.root, folder, result)
     from .lazura_store import cleanup
     cleanup(args.root, folder)
+    from .asset_storage import synchronize
+    with planning.locked(args.root):
+        synchronize(args.root)
 
 
 if __name__ == '__main__':

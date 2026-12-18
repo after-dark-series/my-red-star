@@ -1,0 +1,81 @@
+{
+  "task": "P32W2-separated-scale-diagnostic-2026-12-16",
+  "subject": "daniel",
+  "operation": "MODEL connected whole-pose deeper hip hinge correction, actual parent Daniel02 and original geometry0MODEL",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native02.png",
+  "prompt": "prompts/P32W2-separated-scale-diagnostic-2026-12-16/03-daniel-deeper-hip-hinge.txt",
+  "prompt_sha256": "2662482b8a991f6ccb824c78623a9d1ec93f41e406b638b4b35115f87e75315a",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native02.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-03-1-P32W2-separated-scale-daniel-native02.png",
+      "sha256": "b396a9dd8bf53ffe56145728acf9e28a68a861be6d3743fcedae0edbb71c460c",
+      "bytes": 1317919,
+      "native_size": [
+        973,
+        1617
+      ],
+      "role": "Actual EDIT target Daniel02; own appearance/body/long legs, current shallow lean is insufficient"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/P32W2-original-low-tub-hip-hinge-geometry01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-03-2-P32W2-original-low-tub-hip-hinge-geometry01.png",
+      "sha256": "c206616feaba296cc24ffed46d4cbb4fdf0739d42141106902645cbd37be9f63",
+      "bytes": 30475,
+      "native_size": [
+        973,
+        1616
+      ],
+      "role": "Original nonidentity stick-joint POSE GEOMETRY ONLY, zero model/raster-input diagram; floor/palm relationship"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-03-3-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ],
+      "role": "DIRECT current OWN Daniel whole and SAME head; two native components, anatomy and identity"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-03-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original PEN technique only"
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 5,
+  "author_scope": "separate layers and correct tub/person physical scale after author rejected whole01 relation",
+  "hidden_parts_reconstructed": true,
+  "production_activation": false,
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native03.png",
+  "sha256": "34673a499ea393753b1c48653dbd78509876d4170fbcadcfcbaf67999d08b0f2",
+  "native_size": [
+    973,
+    1616
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-7841e1e5-b77e-438f-a4ed-cd88f30ecc08.png",
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "actual_MODEL_calls_this_native": 1
+}

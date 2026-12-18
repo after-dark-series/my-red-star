@@ -1,0 +1,150 @@
+{
+  "reason": "A newer author-approved concurrent P13W2 independently used the exact clean-face canon f22; this already satisfies this unit. Preserve its native, pose/gaze/briefs+shorts, board, XML geometry and exact author approval. Do not recount its MODEL calls as ours.",
+  "initial_unit_plan": {
+    "id": "p13w2-petra",
+    "source": "04_objects/petra/foglar/p13w2-petra.png",
+    "source_sha256": "7bb997432c501a5a1d4f0cc673174beaeb710cb94d672d4b7cb764b8bddc4d2c",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_bbox": [
+      23,
+      66,
+      650,
+      1193
+    ],
+    "uses": [
+      {
+        "page": "02_pages/page13.xml",
+        "window": "P13W2",
+        "key": "P10W2-petra-own-ink-independent-active",
+        "attr": "image",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "role": "active-or-remembered-render"
+      }
+    ],
+    "old_creation": {
+      "version": 1,
+      "kind": "character",
+      "subject": "petra",
+      "state": "derived",
+      "draft": "Petra vlevo jde ke vstupu, v každé vlastní holé ruce nese jeden původní prázdný potrhaný kus oděvu.",
+      "storyboard": {
+        "width": 1254.0,
+        "height": 1254.0,
+        "entities": [
+          {
+            "id": "petra",
+            "kind": "character",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1254.0,
+            "height": 1254.0,
+            "pose": "walking",
+            "facing": "front"
+          }
+        ]
+      }
+    },
+    "illustrated_storyboard": null,
+    "pose": "Full walking figure toward imageLEFT, looking LEFT, skirt and white shoes. Each own bare hand carries ONE empty torn garment, two hands/two garments in total: light shirt in imageLEFT hand and dark torn shorts in imageRIGHT hand. No other person. No watch or unrelated accessory.",
+    "output": "04_objects/petra/foglar/p13w2-petra-03.png",
+    "board_output": "04_objects/petra/storyboard/p13w2-petra-02.png",
+    "new_draft": "Full walking figure toward imageLEFT, looking LEFT, skirt and white shoes. Each own bare hand carries ONE empty torn garment, two hands/two garments in total: light shirt in imageLEFT hand and dark torn shorts in imageRIGHT hand. No other person. No watch or unrelated accessory. Clean right cheek/upper lip, no facial hair-like hatch.",
+    "requested_native_px": [
+      2508,
+      2508
+    ],
+    "requested_ppi": 600
+  },
+  "current_catalog_entry": {
+    "image": "04_objects/petra/foglar/p13w2-petra-10.png",
+    "sha256": "8ad16560ef53b7c8a67fb4f60576946d46d12d2eff09cde6207781e616c9d992",
+    "native_size": [
+      887,
+      1774
+    ],
+    "mode": "RGBA",
+    "canonical": false,
+    "status": "author-approved-active-page13",
+    "age_years": 18,
+    "provenance": {
+      "type": "actual-builtin-imagegen",
+      "record": "00_draft/archive/p13w2-crop-gaze-2026-12-18/creation-final.json",
+      "actual_MODEL_calls": 1,
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/76f5955df3f18232cf236c75de73aa96d8f493f52cc558d6b35fbadb99334985/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/creation-inputs/76f5955df3f18232cf236c75de73aa96d8f493f52cc558d6b35fbadb99334985/storyboard.png",
+          "sha256": "8eac5d59322bd3b90a896911e59d35b5c5408ee276e0f18fa8ab79bd031a5e28",
+          "bytes": 1915697,
+          "native_size": [
+            887,
+            1774
+          ],
+          "role": "storyboard",
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "style",
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ],
+          "role": "avatar:petra",
+          "native_components": 1
+        }
+      ],
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku petra (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 887 × 1774 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 1024 × 2048 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPetra, dospělá18, vlevo odchází krokem doleva a otáčí vlastní hlavu a otevřené oči doprava zpět na zdravotnici. Zavřená ústa, pozorný neutrální výraz. Světlé vlny v nízkém culíku, přirozené dospělé proporce. Světlá košile se dvěma kapsami a vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé vlastní paže a holé ruce nízko: vlevo v obraze jedny prázdné potrhané bílé slipy, vpravo jedny prázdné tmavé kraťasy s páskem. Obě celé nohy a boty, úsporný tent_ink.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-petra.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL ASSET: one whole independent ADULT18 Petra on genuine TRANSPARENT background. The actual illustrated storyboard is the pose/action/gaze/held-garment target. Preserve its LEFT walking stride and head turned BACK RIGHT, both open eyes looking RIGHT approximately level at the offscreen standing nurse. No viewer gaze, no gaze left or down at clothing. Same own canonical light waves/low ponytail/oval face, natural adult body. Two complete own bare hands hold exactly TWO EMPTY garments: imageLEFT one torn WHITE pair of briefs with waistband and two empty leg openings; imageRIGHT torn dark shorts with belt. No button shirt replacing the briefs. Keep the opaque dark skirt and light rolled-sleeve two-pocket blouse/scarf/belt/canvas shoes. Entire hair and both whole shoes, fingers and both detached clothes inside canvas. Sparse true black pen, broad neutral opaque white skin/blouse planes, selective short hatching; no dense repeated texture, gray wash, paper, halo, environment, floor shadow, other person, lettering, frame or anatomy outside this fully clothed person.\nRequested native PNG 1024 x 2048 px, requested 600 PPI, portrait canvas aspect 1:2. Storyboard actual native 887 x 1774 px is a separate measured input. Do not upscale or resample, crop, stretch, normalize or paste parts. Returned native pixels/alpha remain immutable and their effective placement PPI is checked separately.\n",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "global_canon_promoted": false,
+      "production_print_approved": false
+    },
+    "review": {
+      "exact_visible_page_use_author_approved": true,
+      "author_quote": "Takhle je to dobrý, stranu 13 schvaluju.",
+      "author_approval_record": "00_draft/archive/page13-author-approved-2026-12-18/author-approval-page13.json",
+      "approved_page": 13,
+      "approved_window": "P13W2",
+      "approved_native_sha256": "8ad16560ef53b7c8a67fb4f60576946d46d12d2eff09cde6207781e616c9d992",
+      "scope": "Visible use in exact author-approved page13; original generation/provenance unchanged.",
+      "global_canon_promoted": false,
+      "production_print_approved": false,
+      "exact_new_pixels_author_approved": true
+    }
+  },
+  "current_source_sha256": "8ad16560ef53b7c8a67fb4f60576946d46d12d2eff09cde6207781e616c9d992",
+  "current_XML_layer_sha256": "78e1b0b3fd66cc43632455ef0cb20dbf9317e5efcdb345c9ccfd6fb8acea725f",
+  "our_obsolete_outputs": [
+    {
+      "path": "04_objects/petra/storyboard/p13w2-petra-02.png",
+      "sha256": "4adc6090fc70a4cc8c817d6d63209059add973f3222f9a8eb54527f059fa5c15",
+      "stage": "board",
+      "actual_call_preserved": true
+    },
+    {
+      "path": "04_objects/petra/foglar/p13w2-petra-03.png",
+      "sha256": "640002d5e1d83992a4c877f15ed10c3c319fbb39b7750aee1216b80955f3fcf7",
+      "stage": "final",
+      "actual_call_preserved": true
+    }
+  ]
+}

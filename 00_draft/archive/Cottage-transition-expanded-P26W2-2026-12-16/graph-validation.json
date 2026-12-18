@@ -1,0 +1,30 @@
+{
+  "status": "PASS_WITH_PRESERVED_BASELINE_ERROR",
+  "graphs": {
+    "04_objects/adela/lineage.xml": {
+      "status": "PASS",
+      "nodes": 344,
+      "edges": 644,
+      "warnings": [
+        "image-143: obrázek není registrován v katalogu.",
+        "image-148: obrázek není registrován v katalogu.",
+        "image-196: obrázek není registrován v katalogu.",
+        "image-197: obrázek není registrován v katalogu.",
+        "p20w2-daniel-adela-briefs-20261215-image2: obrázek není registrován v katalogu.",
+        "p20w2-daniel-adela-briefs-20261215-image3: obrázek není registrován v katalogu."
+      ]
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "status": "PASS",
+      "nodes": 21,
+      "edges": 21,
+      "warnings": []
+    },
+    "04_objects/daniel/lineage.xml": {
+      "status": "PRESERVED_PRE_EXISTING_VALIDATION_ERROR",
+      "error": "Duplicitní note v image",
+      "same_baseline_error": true,
+      "all_non_scope_bytes_exact": true
+    }
+  }
+}

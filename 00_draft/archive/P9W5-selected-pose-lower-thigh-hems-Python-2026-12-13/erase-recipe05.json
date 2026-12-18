@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/P9W5-selected-pose-upper-brief-edge-cleaned-PythonLOCAL04.png",
+  "source_sha256": "2566005d8fc08e7f06213e4cccd7e57e96531e28c7c376af8e26a71aaac01f13",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-lower-thigh-hems-Python-2026-12-13/lower-thigh-hems-target-native-L.png",
+  "mask_input_sha256": "8063735f36aa58b83420e797397954028a923b840d61ba0703249632b11c400a",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-lower-thigh-hems-Python-2026-12-13/body-thigh-outline-folds-protect-native-L.png",
+      "sha256": "dbcc55f3909060c08261ab2c8cf72b42e704e91d2e3cb3ee077d697145ba9d4f"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    982,
+    805,
+    1293,
+    914
+  ],
+  "changed_pixels": 1427,
+  "output": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-lower-thigh-hems-Python-2026-12-13/P9W5-selected-pose-lower-thigh-hems-cleaned-PythonLOCAL05.png",
+  "output_sha256": "1b0b69b51770ad797537baf35fa7e4ed7f1a6ad7563c4ac0c33be95fed5c89a9",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-lower-thigh-hems-Python-2026-12-13/lower-thigh-hems-effective-native-L.png",
+  "effective_mask_sha256": "778e8a7f24b7992789cee9a5c642b86e1bef853812908702cd24286a6e5f3cf6",
+  "effective_mask_bbox": [
+    982,
+    805,
+    1293,
+    914
+  ]
+}

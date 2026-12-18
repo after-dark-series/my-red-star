@@ -1,0 +1,58 @@
+{
+  "task": "p16w1-approved71-decomposition-2026-12-18",
+  "stage": "independent-illustrated-unit-from-approved-shared-board",
+  "subject": "backgrounds",
+  "kind": "background",
+  "page": 16,
+  "window": 1,
+  "draft": "Prázdný zdravotnický stan ve stejné perspektivě a záběru jako kompozice71. Rovné dřevěné lehátko napříč obrazem s úzkou vodorovnou matrací a nízkým polštářem vlevo, přední hrana a nohy, lavor vlevo pod ním, dvě bedny za čelem, celta, tyče, lampa a prkenná podlaha. Žádní lidé, části těl ani jejich držené nástroje, miska či lahvička. Dokreslit celé prázdné lehátko a prostředí i tam, kde je lidé zakrývali; úsporný tent_ink.",
+  "prompt": "Use case: identity-preserve / DECOMPOSE ONE requested independent illustrated unit from the AUTHOR-APPROVED actual storyboard Image1, maintaining its exact layout. This is not a new composition or a stylistic redesign.\nPIXEL AND PRINT CONTRACT: requested native PNG2372x2232px WIDTHxHEIGHT, requested600PPI at planned window print size. Preserve aspect2372:2232, full shared canvas, NO added margins/frame/borders and NO tight crop. Source71 planning canvas1293x1216px; all source positions below must scale coherently to requested size. Do not upscale a smaller raster to fake pixels. Actual returned dimensions will be measured and retained unchanged.\nImage1 fixes the shared camera, framing, every pose, relative body/head scale, gaze, contact and existing wardrobe. Image2 FULL original tent_ink is STYLE ONLY. Keep the source71 sparse BLACK pen/WHITE planes drawing level EXACTLY, not more photorealistic or more detailed. Do not borrow the style-reference cast or avatar pose. No old finished scene/history attached, only the approved ACTUAL illustrated storyboard and own canonical references.\nCRITICAL REGISTRATION: FULL near-square source canvas with ALL originally empty areas retained EMPTY. Keep the requested subject at the SAME IMAGE COORDINATES and SAME APPARENT SCALE as Image1. Do not center, enlarge, shrink, straighten or reposition the unit to fill blank regions. Preserve the source71 shared frame and natural boundary crop. ONE requested unit ONLY; all other figures/environment are excluded. This independent illustrated PNG is the working ink layer itself and its actual illustrated pose input, avoiding a second redraw. It must remain recognizable concrete adult anatomy, not a skeleton, joints or geometric diagram.\nRemove ALL THREE people and ALL their body parts/clothes/hair/held props, while retaining the exact source71 camera, cot/pillow/rail/crates/lamp/basin/floor canvas positions. Reconstruct the COMPLETE EMPTY field cot/mattress/pillow behind former Daniel and room/bed/floor behind former nurse and Petra. Flat cot, no adjustable back or modern hospital bed, no person-shaped holes/white silhouettes/remnants. The basin ON FLOOR is an environment prop and stays; nurse HELD bowl/forceps/cotton and Petra HELD bottle must disappear. No heads/eyes/hair/hands/legs/feet/clothing. Neutral WHITE ground, opaque complete background. Do NOT shift/reframe/zoom furniture to fill vacated space.\nCONCISE UNIT DRAFT: Prázdný zdravotnický stan ve stejné perspektivě a záběru jako kompozice71. Rovné dřevěné lehátko napříč obrazem s úzkou vodorovnou matrací a nízkým polštářem vlevo, přední hrana a nohy, lavor vlevo pod ním, dvě bedny za čelem, celta, tyče, lampa a prkenná podlaha. Žádní lidé, části těl ani jejich držené nástroje, miska či lahvička. Dokreslit celé prázdné lehátko a prostředí i tam, kde je lidé zakrývali; úsporný tent_ink.\nOPAQUE WHITE neutral complete EMPTY environment, all room/furniture surfaces complete under former people. No words/labels/arrows/frame/watermark/signature/cream/sepia/paper tint; common paper is applied separately. No dense engraving, repeated mesh/honeycomb, gray photographic gradients or disproportionate childlike head. Native pixels/alpha will remain immutable, no later headpaste or resampling.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/backgrounds-01-p16w1-daniel-petra-nurse-71.png",
+      "role": "AUTHOR-APPROVED actual shared illustrated storyboard: sole camera/pose/gaze/wardrobe/frame authority",
+      "sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+      "bytes": 2922148,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/backgrounds-02-tent_ink.png",
+      "role": "FULL original tent_ink STYLE ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "actual_MODEL_parent": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+  "actual_parent_sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+  "output": "04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+  "working_ink_same_native_output": "04_objects/backgrounds/foglar/p16w1-backgrounds-80.png",
+  "requested_resolution": {
+    "page_dpi": 300.0,
+    "target_ppi": 600.0,
+    "achieved_ppi": 600.0,
+    "factor": 2,
+    "output_px": [
+      2372,
+      2232
+    ],
+    "style": "foglar"
+  },
+  "actual_model_calls": 1,
+  "direct_file_uses": 2,
+  "transparent_background": false,
+  "actual_style_and_geometry_authority": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+  "Petra_skirt_length_deferred": true,
+  "old_finished_scene_attached": false,
+  "second_native_redraw_calls": 0
+}

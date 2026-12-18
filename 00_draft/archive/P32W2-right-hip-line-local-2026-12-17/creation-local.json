@@ -1,0 +1,83 @@
+{
+  "task": "P32W2-right-hip-line-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "No ještě na pravým boku jeho jako tam ještě zůstala troška jemná linka",
+  "interpretation": "Erase remaining short diagonal brief-edge fragment on Daniel anatomical RIGHT hip. Source LOCAL17 already neutral-white, no further color normalization; true trunk/hip contact contour and Adela bikini waist protected. New18 UNPLACED/current06 exact, no invented author pixel approval.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py, white255 thin continuous strokes, protected original contours",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+  "actual_LOCAL_parent_sha256": "8774070f13ba826450638039af25716689e0ce4f66a5a5ebc836737669a1c72b",
+  "output": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+  "sha256": "1d8c3d8f8745038feb26b0641c42f7fc34a6603db8281dce9a6b52664c6443af",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-right-hip-line-local-2026-12-17/output-LOCAL18-final03.png",
+  "recipe": "00_draft/archive/P32W2-right-hip-line-local-2026-12-17/recipe03.json",
+  "effective_mask": "00_draft/archive/P32W2-right-hip-line-local-2026-12-17/effective03-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+      "sha256": "8774070f13ba826450638039af25716689e0ce4f66a5a5ebc836737669a1c72b",
+      "role": "actual LOCAL parent/render view: one immutable neutral-white whole LOCAL17, native1:1, no other figure/style boards used by erasure"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-right-hip-line-local-2026-12-17/target03-L.png",
+      "sha256": "3a03492722c54fc493f8619dd052d4d0e5e6cf97f952acf1a8a68d8b2666e742",
+      "role": "native continuous thin white-stroke target geometry"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-right-hip-line-local-2026-12-17/protect-L.png",
+      "sha256": "f4a1957763da29564760a4f8a36e59b943a113a41bb03fe17ab7259428aa4dd1",
+      "role": "native body-contour/contact-shadow protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+      "sha256": "8774070f13ba826450638039af25716689e0ce4f66a5a5ebc836737669a1c72b",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 3,
+  "internal_QA_outputs": [
+    "output-LOCAL18.png",
+    "output-LOCAL18-final02.png"
+  ],
+  "selected_final_operation": "recipe03.json from immutable LOCAL17 again, not from already edited QA outputs",
+  "changed_pixels": 162,
+  "changed_bbox": [
+    748,
+    540,
+    780,
+    563
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_already_neutral_white": true,
+  "new_global_color_operation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "visual_QA": "Native enlarged hip detail viewed: diagonal old brief edge erased left of junction; actual Daniel trunk/body contact edge, hatching and Adela bikini waist to right preserved. Source17 already neutral white; no new tone/LUT conversion or new imagegen. 162changedpixels bbox748,540–780,563; all RGBA outside effective mask exact to17, all alpha/protected pixels exact."
+}

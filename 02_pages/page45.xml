@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='utf-8'?>
+<page id="page45" version="2" width="1748" height="2480" dpi="300" status="generated">
+  <printQuality minimumPpi="300" reservePpi="600" generationPpi="600">
+    <asset sha256="3106deb351d537007b3e2db7d6364951fc18e09f9bd778a6b71dc5f59232084e" image="03_composition/foglar/026_027/P26W4-Daniel-Adela-wordless-road-canon-map-native02.png" operation="observed" evidence="00_draft/archive/P26W4-wordless-road-2026-12-16/creation-W4-02.json" width="1295" height="1215" returnedWidth="1295" returnedHeight="1215" samplesX="1" samplesY="1" />
+    <asset sha256="a7c9b98a339653a5a17a5f4b9c0092c4c29327ad6d5ba57451dcd5f97acf5fe3" image="03_composition/foglar/026_027/P26W4-Daniel-approved15-migration-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/8c9113f6162f332eeade6ef770014e3fa8471b550a93e0746239b64c645077c7.json; inherited source sampling, no new MODEL" parentSha256="8c9113f6162f332eeade6ef770014e3fa8471b550a93e0746239b64c645077c7" width="1295" height="1215" samplesX="1" samplesY="1" />
+    <asset sha256="4e00254d9e24390db0502647cdf902ed7a6a1fca51becdfd08cf6c9160093f5a" image="03_composition/foglar/026_027/P26W5-Daniel-approved15-migration-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/65eaed1548b5c5eb962e41c9eb94e94a32fe2d449bbbcfb11da98b6e892502ef.json; inherited source sampling, no new MODEL" parentSha256="65eaed1548b5c5eb962e41c9eb94e94a32fe2d449bbbcfb11da98b6e892502ef" width="1866" height="843" samplesX="1" samplesY="1" />
+    <asset sha256="3be71fb17cc03e786a4e81512b90ddbeb8373657d7b22f9e6886d6e1c87d2106" image="03_composition/foglar/026_027/P26W5-chapter-completion-native02.png" operation="observed" evidence="00_draft/archive/Chapter-completion-2026-12-16/creation-P26W5-02.json" width="1867" height="842" returnedWidth="1867" returnedHeight="842" samplesX="1" samplesY="1" />
+    <asset sha256="e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169" image="04_objects/backgrounds/foglar/paper-warm.png" operation="fit" evidence="procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail" width="3496" height="4960" returnedWidth="3496" returnedHeight="4960" samplesX="1" samplesY="1" />
+    <asset sha256="340f6b6582109239a1a1eb7c229711c9d2af31189ec08cf2c4ed1acf7fd7e0fc" image="04_objects/bublina/foglar/Chapter-completion-2026-12-16-P26W5-daniel-connected-600-native01.png" operation="fit" evidence="00_draft/archive/Chapter-completion-2026-12-16/lettering-P26W5-daniel-01.json" width="993" height="488" returnedWidth="993" returnedHeight="488" samplesX="1" samplesY="1" />
+    <asset sha256="b7baf546eea04397bdc1d744b6bb1f7d79766a0b10206eca25a214207583499b" image="04_objects/bublina/foglar/Chapter-completion-2026-12-16-P26W5-mistni-connected-600-native01.png" operation="fit" evidence="00_draft/archive/Chapter-completion-2026-12-16/lettering-P26W5-mistni-01.json" width="1146" height="569" returnedWidth="1146" returnedHeight="569" samplesX="1" samplesY="1" />
+    <asset sha256="cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0" image="04_objects/frames/storyboard/film-C-border-600-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d.json; inherited source sampling, no new MODEL" parentSha256="a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d" width="3216" height="2496" samplesX="1" samplesY="1" />
+    <asset image="04_objects/frames/storyboard/film-C-perforation-600.png" sha256="d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5" width="48" height="24" samplesX="1" samplesY="1" operation="observed" evidence="procedural-vector-frame-raster-grid-600ppi" />
+    <asset sha256="d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9" image="04_objects/frames/storyboard/rectangle-04.png" operation="fit" evidence="native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation" width="3232" height="1490" returnedWidth="3232" returnedHeight="1490" samplesX="1" samplesY="1" />
+  </printQuality>
+  <story format="markdown" />
+  <windows>
+    <window id="P45W1" version="1" renderMode="layers">
+      <geometry type="rectangle" anchor="top_left">
+        <position x="231.43292763158" y="237.08004934211" />
+        <size width="1285.1341447368" height="1208.8399013158" />
+        <clip x0="231.43292763158" y0="237.08004934211" x1="1516.5670723684" y1="1445.9199506579" />
+      </geometry>
+      <scene>
+        <object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png" />
+        <object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/canon-adela.png" />
+        <object id="ves" type="background" />
+      </scene>
+      <generation output="/my-red-star/03_composition/foglar/026_027/p45w1-daniel-adela.png">
+        <composition status="generated">
+          <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
+          <selected style="foglar" source="/my-red-star/03_composition/foglar/026_027/p45w1-daniel-adela.png" />
+        </composition>
+        <bubbles />
+      </generation>
+      <creation version="1" kind="composition" subject="P45W1" state="derived">
+        <draft>Tiché okno na cestě, beze slov. Oba už jdou směrem k vesnici, každý se SVÝM batohem. Daniel se při chůzi krátce obrátí přes rameno, Adéla ho dojde; dál pokračují vedle sebe. Po hovorných detailech je prostor pro krajinu, nohy v pohybu, cestu a přirozené těžiště. Žádné táborníky, jiný osud Spika nebo nový incident nevkládat.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+          <entity id="adela" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+        </storyboard>
+      </creation>
+    </window>
+    <window id="P45W2" version="1" renderMode="layers">
+      <geometry type="rectangle" anchor="top_left">
+        <position x="82" y="1529.9199506579" />
+        <size width="1584" height="713" />
+        <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      </geometry>
+      <scene>
+        <object id="daniel" type="character" source="/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png" />
+        <object id="adela" type="character" source="/my-red-star/04_objects/adela/foglar/canon-adela.png" />
+        <object id="chalupa" type="background" source="/my-red-star/04_objects/backgrounds/foglar/chapter-completion-env-native01.png" />
+      </scene>
+      <generation output="/my-red-star/03_composition/foglar/026_027/p45w2-daniel-adela.png">
+        <composition status="generated">
+          <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
+          <selected style="foglar" source="/my-red-star/03_composition/foglar/026_027/p45w2-daniel-adela.png" />
+        </composition>
+        <bubbles>
+          <bubble speaker="daniel" placement="Přijatý scénový návrh; sazba až podle nové kresby" tail="k mluvčímu">
+            <text>Nevíte o něčem k pronajmutí? Na pár týdnů.</text>
+          </bubble>
+          <bubble speaker="mistni-zena" placement="Přijatý scénový návrh; sazba až podle nové kresby" tail="k mluvčímu">
+            <text>Zkuste se zeptat u toho domku za potokem.</text>
+          </bubble>
+        </bubbles>
+      </generation>
+      <creation version="1" kind="composition" subject="P45W2" state="derived">
+        <draft>U vesnického obchodu se Daniel ptá místní ženy na pronájem. Adéla poslouchá s vlastním batohem. Žena s košíkem ukazuje cestu k domku za potokem. Oba stále v denním oblečení; Danielovy staré pravé oděrky pokračují. Místní žena není pozdější šedovlasá majitelka.</draft>
+        <storyboard width="1584" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="1584" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+          <entity id="adela" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </window>
+  </windows>
+  <render>
+    <layer layersDisabled="true" disabled="true" key="P26W4-description" window="P45W1" id="P26W4-composition" description="true" label="Směrem ke vsi" x="-1308.0153618421" y="-1239.6374177632" scale="1.6954276315789">
+      <clip x0="231.43292763158" y0="237.08004934211" x1="1516.5670723684" y1="1445.9199506579" />
+      <creation version="1" kind="layout" subject="smerem-ke-vsi" state="derived">
+        <draft>Textová osnova okna. Tiché okno na cestě, beze slov. Oba už jdou směrem k vesnici, každý se SVÝM batohem. Daniel se při chůzi krátce obrátí přes rameno, Adéla ho dojde; dál pokračují vedle sebe. Po hovorných detailech je prostor pro krajinu, nohy v pohybu, cestu a přirozené těžiště. Žádné táborníky, jiný osud Spika nebo nový incident nevkládat.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="smerem-ke-vsi" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W4-wordless-road02" id="P26W4-wordless-road02" window="P45W1" image="03_composition/foglar/026_027/p45w1-daniel-adela-02.png" x="229.78285094488" y="237.08004934211" scale="0.99492995993069" anchor="top_left" kind="panel" disabled="true" layersDisabled="true" label="Směrem ke vsi — beze slov, návrh02">
+      <nativeSize width="1295" height="1215" />
+      <clip x0="231.43292763158" y0="237.08004934211" x1="1516.5670723684" y1="1445.9199506579" />
+      <creation version="1" kind="composition" subject="smerem-ke-vsi-beze-slov-navrh02" state="derived">
+        <draft>Tiché okno na cestě, beze slov. Oba už jdou směrem k vesnici, každý se SVÝM batohem. Daniel se při chůzi krátce obrátí přes rameno, Adéla ho dojde; dál pokračují vedle sebe. Po hovorných detailech je prostor pro krajinu, nohy v pohybu, cestu a přirozené těžiště. Žádné táborníky, jiný osud Spika nebo nový incident nevkládat.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+          <entity id="adela" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W4-Daniel-approved15-active" id="P26W4-Daniel-approved15-active" window="P45W1" image="03_composition/foglar/026_027/p45w1-daniel-adela.png" x="229.78285094488" y="237.08004934211" scale="0.99492995993069" anchor="top_left" kind="panel" disabled="false" layersDisabled="false" label="Daniel — schválený vlastní avatar15" notes="Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené.">
+      <nativeSize width="1295" height="1215" />
+      <clip x0="231.43292763158" y0="237.08004934211" x1="1516.5670723684" y1="1445.9199506579" />
+      <creation version="1" kind="composition" subject="daniel-schvaleny-vlastni-avatar15" state="derived">
+        <draft>Tiché okno na cestě, beze slov. Oba už jdou směrem k vesnici, každý se SVÝM batohem. Daniel se při chůzi krátce obrátí přes rameno, Adéla ho dojde; dál pokračují vedle sebe. Po hovorných detailech je prostor pro krajinu, nohy v pohybu, cestu a přirozené těžiště. Žádné táborníky, jiný osud Spika nebo nový incident nevkládat.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+          <entity id="adela" kind="character" x="227.4" y="85.56" width="227.4" height="570.4" pose="walking" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W4-frame" window="P45W1" id="P26W4-frame" image="04_objects/frames/storyboard/rectangle-04.png" x="204.30608552632" y="209.95320723684" scale="0.84771381578947" anchor="top_left" label="Rám — Směrem ke vsi" disabled="true">
+      <nativeSize width="3232" height="1490" />
+      <nineSlice width="1580" height="1490" left="32" top="32" right="32" bottom="32" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Rám — Směrem ke vsi.</draft>
+        <storyboard width="3232" height="1490">
+          <entity id="frames" kind="layout" x="0" y="0" width="3232" height="1490" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-frame" id="P45W1-repagination-film-C-frame" window="P45W1" image="04_objects/frames/storyboard/film-c-border-600-white-base-local01.png" anchor="top_left" x="220" y="210" scale=".5">
+      <nineSlice width="2616" height="2526" left="24" top="56" right="24" bottom="56" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Společný filmový rám C kolem celého původního okna.</draft>
+        <storyboard width="3216" height="2496">
+          <entity id="frames" kind="layout" x="0" y="0" width="3216" height="2496" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-0" id="P45W1-repagination-film-C-top-0" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="326.52743969298" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-1" id="P45W1-repagination-film-C-top-1" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="540.71646381579" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-2" id="P45W1-repagination-film-C-top-2" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="754.9054879386" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-3" id="P45W1-repagination-film-C-top-3" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="969.0945120614" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-4" id="P45W1-repagination-film-C-top-4" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1183.2835361842" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-top-5" id="P45W1-repagination-film-C-top-5" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1397.472560307" y="217.08004934211" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-0" id="P45W1-repagination-film-C-bottom-0" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="326.52743969298" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-1" id="P45W1-repagination-film-C-bottom-1" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="540.71646381579" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-2" id="P45W1-repagination-film-C-bottom-2" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="754.9054879386" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-3" id="P45W1-repagination-film-C-bottom-3" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="969.0945120614" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-4" id="P45W1-repagination-film-C-bottom-4" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1183.2835361842" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W1-repagination-film-C-bottom-5" id="P45W1-repagination-film-C-bottom-5" window="P45W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1397.472560307" y="1453.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer layersDisabled="true" disabled="true" key="P26W5-description" window="P45W2" id="P26W5-composition" description="true" label="U obchodu" x="0" y="-121.08004934211" scale="1">
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="layout" subject="u-obchodu" state="derived">
+        <draft>Textová osnova okna. U vesnického obchodu se Daniel ptá místní ženy na pronájem. Adéla poslouchá s vlastním batohem. Žena s košíkem ukazuje cestu k domku za potokem. Oba stále v denním oblečení; Danielovy staré pravé oděrky pokračují. Místní žena není pozdější šedovlasá majitelka.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="u-obchodu" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-chapter-completion-native02" id="P26W5-chapter-completion-native02" window="P45W2" image="03_composition/foglar/026_027/p45w2-daniel-adela-02.png" x="82" y="1529.2351622273" scale="0.84841992501339" anchor="top_left" kind="panel" disabled="true" layersDisabled="true" label="Dokončená kapitola — pracovní celá kresba">
+      <nativeSize width="1867" height="842" />
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="composition" subject="dokoncena-kapitola-pracovni-cela-kresba" state="derived">
+        <draft>U vesnického obchodu se Daniel ptá místní ženy na pronájem. Adéla poslouchá s vlastním batohem. Žena s košíkem ukazuje cestu k domku za potokem. Oba stále v denním oblečení; Danielovy staré pravé oděrky pokračují. Místní žena není pozdější šedovlasá majitelka.</draft>
+        <storyboard width="1584" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="1584" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+          <entity id="adela" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-Daniel-approved15-active" id="P26W5-Daniel-approved15-active" window="P45W2" image="03_composition/foglar/026_027/p45w2-daniel-adela.png" x="82" y="1528.6193075711" scale="0.84887459807074" anchor="top_left" kind="panel" disabled="false" layersDisabled="false" label="Daniel — schválený vlastní avatar15" notes="Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené.">
+      <nativeSize width="1866" height="843" />
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="composition" subject="daniel-schvaleny-vlastni-avatar15" state="derived">
+        <draft>U vesnického obchodu se Daniel ptá místní ženy na pronájem. Adéla poslouchá s vlastním batohem. Žena s košíkem ukazuje cestu k domku za potokem. Oba stále v denním oblečení; Danielovy staré pravé oděrky pokračují. Místní žena není pozdější šedovlasá majitelka.</draft>
+        <storyboard width="1584" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="1584" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+          <entity id="adela" kind="character" x="475.2" y="85.56" width="475.2" height="570.4" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-chapter-daniel-balloon01" id="P26W5-chapter-daniel-balloon01" window="P45W2" image="04_objects/bublina/foglar/p45w2-bublina.png" x="491" y="1530.9199506579" scale="0.5" anchor="top_left" group="lettering" disabled="false" layersDisabled="false" label="daniel — propojená bublina600PPI">
+      <nativeSize width="993" height="488" />
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: daniel — propojená bublina600PPI.</draft>
+        <storyboard width="993" height="488">
+          <entity id="bublina" kind="layout" x="0" y="0" width="993" height="488" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-chapter-daniel-text01" id="P26W5-chapter-daniel-text01" window="P45W2" x="571.01754151044" y="1590.1982045411" scale="0.5" anchor="top_left" group="lettering" disabled="false" layersDisabled="false" label="daniel — upravitelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="52" fill="#000000" align="center" lineSpacing="6">Nevíte o něčem k pronajmutí?
+Na pár týdnů.</text>
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="lettering" subject="daniel-upravitelny-text" state="derived">
+        <draft>Text: Nevíte o něčem k pronajmutí? Na pár týdnů.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="daniel-upravitelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-chapter-mistni-balloon01" id="P26W5-chapter-mistni-balloon01" window="P45W2" image="04_objects/bublina/foglar/p45w2-bublina-02.png" x="1085" y="1530.9199506579" scale="0.5" anchor="top_left" group="lettering" disabled="false" layersDisabled="false" label="mistni-zena — propojená bublina600PPI">
+      <nativeSize width="1146" height="569" />
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: mistni-zena — propojená bublina600PPI.</draft>
+        <storyboard width="1146" height="569">
+          <entity id="bublina" kind="layout" x="0" y="0" width="1146" height="569" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-chapter-mistni-text01" id="P26W5-chapter-mistni-text01" window="P45W2" x="1265.7613818961" y="1596.8113539787" scale="0.5" anchor="top_left" group="lettering" disabled="false" layersDisabled="false" label="mistni-zena — upravitelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="52" fill="#000000" align="center" lineSpacing="6">Zkuste se zeptat
+u toho domku za potokem.</text>
+      <clip x0="82" y0="1529.9199506579" x1="1666" y1="2242.9199506579" />
+      <creation version="1" kind="lettering" subject="mistni-zena-upravitelny-text" state="derived">
+        <draft>Text: Zkuste se zeptat u toho domku za potokem.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="mistni-zena-upravitelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P26W5-frame" window="P45W2" id="P26W5-frame" image="04_objects/frames/storyboard/rectangle-04.png" x="66" y="1513.9199506579" scale="0.5" anchor="top_left" label="Rám — U obchodu" disabled="true">
+      <nativeSize width="3232" height="1490" />
+      <nineSlice width="3232" height="1490" left="32" top="32" right="32" bottom="32" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Rám — U obchodu.</draft>
+        <storyboard width="3232" height="1490">
+          <entity id="frames" kind="layout" x="0" y="0" width="3232" height="1490" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-frame" id="P45W2-repagination-film-C-frame" window="P45W2" image="04_objects/frames/storyboard/film-c-border-600-white-base-local01.png" anchor="top_left" x="71" y="1503" scale=".5">
+      <nineSlice width="3212" height="1534" left="24" top="56" right="24" bottom="56" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Společný filmový rám C kolem celého původního okna.</draft>
+        <storyboard width="3216" height="2496">
+          <entity id="frames" kind="layout" x="0" y="0" width="3216" height="2496" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-0" id="P45W2-repagination-film-C-top-0" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="169" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-1" id="P45W2-repagination-film-C-top-1" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-2" id="P45W2-repagination-film-C-top-2" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-3" id="P45W2-repagination-film-C-top-3" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-4" id="P45W2-repagination-film-C-top-4" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="961" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-5" id="P45W2-repagination-film-C-top-5" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1159" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-6" id="P45W2-repagination-film-C-top-6" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1357" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-top-7" id="P45W2-repagination-film-C-top-7" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1555" y="1509.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-0" id="P45W2-repagination-film-C-bottom-0" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="169" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-1" id="P45W2-repagination-film-C-bottom-1" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-2" id="P45W2-repagination-film-C-bottom-2" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-3" id="P45W2-repagination-film-C-bottom-3" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-4" id="P45W2-repagination-film-C-bottom-4" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="961" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-5" id="P45W2-repagination-film-C-bottom-5" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1159" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-6" id="P45W2-repagination-film-C-bottom-6" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1357" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P45W2-repagination-film-C-bottom-7" id="P45W2-repagination-film-C-bottom-7" window="P45W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1555" y="2250.9199506579" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="page45-shared-paper-filter" id="paper-filter" image="04_objects/backgrounds/foglar/p10w1-pozadi-02.png" x="0" y="0" scale="0.5" anchor="top_left" blendMode="multiply" disabled="false" label="Společný žlutý filtr">
+      <nativeSize width="3496" height="4960" />
+      <creation version="1" kind="layout" subject="paper-filter" state="authored">
+        <draft>Jediný společný žlutý filtr celé sestavené stránky. Multiply nad kresbou, rámy a písmem; vypnutím zobrazit neutrální černobílý základ.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="paper-filter" kind="layout" x="0" y="0" width="1748" height="2480" />
+        </storyboard>
+      </creation>
+    </layer>
+  </render>
+</page>

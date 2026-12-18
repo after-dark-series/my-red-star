@@ -1,0 +1,69 @@
+{
+  "attempt": 2,
+  "stage": "own-nurse15-level-LEFT-gaze-to-Petra",
+  "status": "successful-correction-unplaced",
+  "prompt": "prompts/P9W2-Petra-departs-both-garments-2026-12-12/02-own-nurse15-level-LEFT-gaze-to-departing-Petra.txt",
+  "submitted_prompt_sha256": "1bdc8b6f0ff04c31cd020f37a3a077c776207bea14f0ab60a7facf8d6a766a01",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png",
+      "sha256": "f0d22c1bf3ed46e59767861bb2cf0b43354b37ce4e265d08b111b0bdf9613ae9",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Actual native01 whole EDIT TARGET/internal-QA parent; correct only own nurse head/eye address to farther-left Petra"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original PRIMARY PEN only"
+    },
+    {
+      "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+      "native_size": [
+        1272,
+        1536
+      ],
+      "role": "OWN nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own original LEFT"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "native_size": [
+        248,
+        260
+      ],
+      "role": "Exact SAME own LEFT head15; primary identity and near-level face axis; native crop of own whole15"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+    }
+  ],
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-5b6b1cde-8585-4b92-b336-d191c7607823.png",
+  "native_output": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-nurse-to-Petra-native02.png",
+  "native_sha256": "625fa0938745af2782ffe17e0b0264abbff4099ff443566895ae4afe999d2252",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "Whole scene corrected from actual01 with original pen and own nurse15 LEFT head/whole board. Petra carries both empty garments/departure step, Daniel hands front/own wrist contact/intact opaque briefs fully worn, own nurse speaks toward farther-left Petra with near-level gaze rather than up toward nearby Daniel; both gloves on own lap. Final qualitative likeness/geometry review only, no global canon promotion, no native pixel-alpha/head/body edit. Other model regenerated pixels not identical."
+}

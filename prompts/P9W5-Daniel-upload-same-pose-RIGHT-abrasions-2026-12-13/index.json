@@ -1,0 +1,69 @@
+{
+  "task": "P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13",
+  "mode": "built-in image_gen",
+  "author_request": "Zkus tuhle verzi ale oděrky na pravé straně",
+  "author_attachment_original": "/tmp/codex-remote-attachments/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/E3C20B8A-2DF6-4A84-B201-4F5DB6A08B9B/1-Vložený-obrázek-1.jpg",
+  "author_attachment_archive": "cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/author-upload-EXACT-target.jpg",
+  "author_attachment_sha256": "24b87cad80c60a641b903ebf973defee8667280c49db08cac7250938987eba1b",
+  "scope": "Exact author-selected pose/head remains primary; only injury side changes. Current instruction supersedes previous pose correction for this proposal only.",
+  "calls": [
+    {
+      "attempt": 1,
+      "prompt": "prompts/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/01-exact-author-upload-move-abrasions-to-anatomical-RIGHT-only.txt",
+      "prompt_file_sha256": "92fde3a77102b6a92594ee243468da0c484ecd81a97d3c9962a41f5f5595d4a0",
+      "submitted_prompt_sha256": "587d1341765891f64bc2df412f714ab6ac3072baca37f2a71e03cfbbc228bd58",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/author-upload-EXACT-target.jpg",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/author-upload-EXACT-target.jpg",
+          "sha256": "24b87cad80c60a641b903ebf973defee8667280c49db08cac7250938987eba1b",
+          "role": "author-selected EDIT TARGET"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "PEN only"
+        }
+      ],
+      "status": "successful-unplaced",
+      "native_output": "cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/P9W5-Daniel-exact-selected-pose-RIGHT-flank-abrasions-native01.png",
+      "native_sha256": "57865447649251f0c89a31fd397dca911e919ff2d05e36e46b77dc787b6fb46f",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-79776d84-a5f9-4beb-ab5c-a2e43b5b9902.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Selected attachment pose/head preserved qualitatively; wound fields now anatomical RIGHT/imageRIGHT under raised arm and above waistband. Former imageLEFT lower-back field removed; normal arm/back shading retained. Fully opaque classic white briefs and white background. Whole generated image re-inked: no outside-wound or calibrated likeness/anatomy pixel-identity claim. Tool returned1536x1024 rather than1280x853, kept exact with no resize repair."
+    }
+  ],
+  "actual_calls": 1,
+  "actual_direct_image_uses": 2,
+  "activation": false,
+  "author_new_pixel_approval": false,
+  "global_canon_changed": false,
+  "production_print_approval": false,
+  "final_native": "cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/P9W5-Daniel-exact-selected-pose-RIGHT-flank-abrasions-native01.png",
+  "native_export": "exports/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/P9W5-Daniel-exact-selected-pose-RIGHT-flank-abrasions-native01.png",
+  "review_status": "UNPLACED exact author-selected rear-pose variant with corrected RIGHT flank abrasions",
+  "new_snapshots": 0,
+  "source_native_pixel_alpha_operations": 0,
+  "requested_size": [
+    1280,
+    853
+  ],
+  "actual_returned_size": [
+    1536,
+    1024
+  ],
+  "effective_ppi": null,
+  "page_placement_selected": false,
+  "output_has_white_background": true,
+  "transparent_cutout_claimed": false,
+  "one_layer_ORA": "exports/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/P9W5-selected-pose-RIGHT-abrasions-ONE-native-layer-WHITE-background.ora",
+  "verification": "00_draft/archive/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/verification-final.json",
+  "subsequent_upper_brief_edge_LOCAL_cleaning": "prompts/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/index.json",
+  "original_native_and_creation_counts_unchanged": true
+}

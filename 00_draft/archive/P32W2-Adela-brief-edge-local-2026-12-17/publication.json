@@ -1,0 +1,59 @@
+{
+  "status": "DISABLED_REVIEW_SAVED",
+  "candidate": "03_composition/foglar/032_033/P32W2-next-Adela-brief-edge-clean-LOCAL19.png",
+  "layer_key": "P32W2-next-Adela-brief-edge-clean-review-LOCAL19",
+  "actual_MODEL_calls": 0,
+  "new_MODEL_snapshots": 0,
+  "new_LOCAL_snapshots": 1,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+      "sha256": "1d8c3d8f8745038feb26b0641c42f7fc34a6603db8281dce9a6b52664c6443af",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "live_selection_unchanged": true,
+  "new_native_resampling_or_anatomy": false,
+  "changed_pixels": 848,
+  "changed_bbox": [
+    789,
+    535,
+    938,
+    559
+  ],
+  "changes": {
+    "orchestrator/raster_provenance.xml": {
+      "before_sha256": "fa905b494b52cebaabc99247cdc3d377afc8c85a68dbcc09916d8a0d22fa6524",
+      "after_sha256": "4743e4600662b5573b3d84e8c753e4737e73530d354af0b61e1e338275c9dc8a"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before_sha256": "39609bf5495a0c23632a2d068c76d4d271ad529dcb9060387884af518a657630",
+      "after_sha256": "3e28fb5b1db6bb8872b6ec9725452f3b8394cca72bb3058f2655e334b98b3e59"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before_sha256": "93c98810ed0e4371ee9b3635edaf1f34fe22088a9af432bbdfc68cfc5936914a",
+      "after_sha256": "8c5f219e5ba47b06c703301116ed866a956f9d23f0b38ba629cffc8da213f75f"
+    },
+    "02_pages/page32.xml": {
+      "before_sha256": "dbae69941154e3a054ef3210f56b5df0880d13b83fc346f39c75b0a27041b2f2",
+      "after_sha256": "d34ea842ade7ec176b08c6d0cbaa7178be8269cd8470ed4f110b78f36e115a0b"
+    }
+  }
+}

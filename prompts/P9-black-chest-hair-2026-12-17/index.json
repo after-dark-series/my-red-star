@@ -1,0 +1,315 @@
+{
+  "method": "builtin image_gen",
+  "actual_calls": 5,
+  "direct_input_files": 20,
+  "native_components": 25,
+  "prompts": [
+    {
+      "window": "P9W1",
+      "prompt": "prompts/P9-black-chest-hair-2026-12-17/P9W1-Daniel-black-chest-hair-native05.txt",
+      "output": "04_objects/daniel/foglar/P9W1-daniel-black-chest-hair-native05.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W1-daniel-own15-sparse-ink-native04.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W1-daniel-own15-sparse-ink-native04.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W1-1-P9W1-daniel-own15-sparse-ink-native04.png",
+          "sha256": "63655e7fe6effcfa88f8f04b64a7e3282793dab4e75abf5d0511dd9cedd91544",
+          "bytes": 1920144,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "Actual CURRENT immutable independent Daniel native04 EDIT TARGET; preserve whole pose, identity, facial angle, expression, contour, canvas, garment, hands/feet, scuffs and sparse hair placement. Only strengthen chest-hair black ink.",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W1-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN approved Daniel15 WHOLE+SAME HEAD board:2 unscaled existing native components; own identity and black individual chest-hair ink, NOT new pose or clothes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W1-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique: crisp black ink and open white planes, natural adult proportions",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W1-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved15 native head, identity invariant only; do not paste or turn the face frontally",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W2",
+      "prompt": "prompts/P9-black-chest-hair-2026-12-17/P9W2-Daniel-black-chest-hair-native05.txt",
+      "output": "04_objects/daniel/foglar/P9W2-daniel-black-chest-hair-native05.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W2-daniel-own15-sparse-ink-native04.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W2-daniel-own15-sparse-ink-native04.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W2-1-P9W2-daniel-own15-sparse-ink-native04.png",
+          "sha256": "988ccd3f7347dcdfbdfa00c4ced8dee81b6a2dc22e6a2cf39b6af2061e7e7716",
+          "bytes": 1946221,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "Actual CURRENT immutable independent Daniel native04 EDIT TARGET; preserve whole pose, identity, facial angle, expression, contour, canvas, garment, hands/feet, scuffs and sparse hair placement. Only strengthen chest-hair black ink.",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W2-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN approved Daniel15 WHOLE+SAME HEAD board:2 unscaled existing native components; own identity and black individual chest-hair ink, NOT new pose or clothes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W2-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique: crisp black ink and open white planes, natural adult proportions",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W2-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved15 native head, identity invariant only; do not paste or turn the face frontally",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W3",
+      "prompt": "prompts/P9-black-chest-hair-2026-12-17/P9W3-Daniel-black-chest-hair-native05.txt",
+      "output": "04_objects/daniel/foglar/P9W3-daniel-black-chest-hair-native05.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W3-daniel-own15-sparse-ink-native04.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W3-daniel-own15-sparse-ink-native04.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W3-1-P9W3-daniel-own15-sparse-ink-native04.png",
+          "sha256": "5c2faedc9f76f239eadb9d9908acb13e48f22697d846d97cfe0ca0fad95726e5",
+          "bytes": 1025525,
+          "native_size": [
+            1295,
+            1215
+          ],
+          "role": "Actual CURRENT immutable independent Daniel native04 EDIT TARGET; preserve whole pose, identity, facial angle, expression, contour, canvas, garment, hands/feet, scuffs and sparse hair placement. Only strengthen chest-hair black ink.",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W3-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN approved Daniel15 WHOLE+SAME HEAD board:2 unscaled existing native components; own identity and black individual chest-hair ink, NOT new pose or clothes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W3-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique: crisp black ink and open white planes, natural adult proportions",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W3-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved15 native head, identity invariant only; do not paste or turn the face frontally",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W4",
+      "prompt": "prompts/P9-black-chest-hair-2026-12-17/P9W4-Daniel-black-chest-hair-native05.txt",
+      "output": "04_objects/daniel/foglar/P9W4-daniel-black-chest-hair-native05.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W4-1-P9W4-daniel-own15-sparse-ink-native04.png",
+          "sha256": "1d5f5f4d99b966e4b0b5001d4fc68de60323a7e7f2acbd8a05b2b70a08e866d6",
+          "bytes": 867559,
+          "native_size": [
+            1086,
+            1449
+          ],
+          "role": "Actual CURRENT immutable independent Daniel native04 EDIT TARGET; preserve whole pose, identity, facial angle, expression, contour, canvas, garment, hands/feet, scuffs and sparse hair placement. Only strengthen chest-hair black ink.",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W4-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN approved Daniel15 WHOLE+SAME HEAD board:2 unscaled existing native components; own identity and black individual chest-hair ink, NOT new pose or clothes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W4-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique: crisp black ink and open white planes, natural adult proportions",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W4-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved15 native head, identity invariant only; do not paste or turn the face frontally",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W5",
+      "prompt": "prompts/P9-black-chest-hair-2026-12-17/P9W5-Daniel-black-chest-hair-native05.txt",
+      "output": "04_objects/daniel/foglar/P9W5-daniel-black-chest-hair-native05.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W5-daniel-own15-sparse-ink-native04.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W5-daniel-own15-sparse-ink-native04.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W5-1-P9W5-daniel-own15-sparse-ink-native04.png",
+          "sha256": "bc93477a48d79b363d60e2ec1ee993d56727281ad6bc2cc07c3b1504e99ce4ce",
+          "bytes": 874412,
+          "native_size": [
+            1086,
+            1448
+          ],
+          "role": "Actual CURRENT immutable independent Daniel native04 EDIT TARGET; preserve whole pose, identity, facial angle, expression, contour, canvas, garment, hands/feet, scuffs and sparse hair placement. Only strengthen chest-hair black ink.",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W5-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN approved Daniel15 WHOLE+SAME HEAD board:2 unscaled existing native components; own identity and black individual chest-hair ink, NOT new pose or clothes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W5-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique: crisp black ink and open white planes, natural adult proportions",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-black-chest-hair-2026-12-17/inputs/P9W5-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved15 native head, identity invariant only; do not paste or turn the face frontally",
+          "native_components": 1
+        }
+      ]
+    }
+  ],
+  "all_five_active_saved_paths": [
+    "04_objects/daniel/foglar/P9W1-daniel-black-chest-hair-native05.png",
+    "04_objects/daniel/foglar/P9W2-daniel-black-chest-hair-native05.png",
+    "04_objects/daniel/foglar/P9W3-daniel-black-chest-hair-native05.png",
+    "04_objects/daniel/foglar/P9W4-daniel-black-chest-hair-native05.png",
+    "04_objects/daniel/foglar/P9W5-daniel-black-chest-hair-native05.png"
+  ]
+}

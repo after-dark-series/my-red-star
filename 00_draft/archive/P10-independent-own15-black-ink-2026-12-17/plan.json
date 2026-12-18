@@ -1,0 +1,1694 @@
+{
+  "author_exact": "Dobrý, pokračuj stejně na straně 10. Drž Danielovu podobu, černé chlupy a jednoduchý tent_ink styl, každou postavu a pozadí zvlášť v Layers.",
+  "units": [
+    {
+      "key": "P10W1-background",
+      "window": "P10W1",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "background",
+      "unit": "background",
+      "instruction": "Empty SAME tent interior, original tent poles/folds, hanging lamp, medicine table/containers/medical box, basin, folded towels/chests, bench and floor. Remove ALL three people and their personally held clothes. Reconstruct only obscured surroundings simply. Do not retain shadow/person-shaped silhouettes.",
+      "old_layer_key": "P10W1-Daniel-approved15-active",
+      "old_layer": {
+        "key": "P10W1-Daniel-approved15-active",
+        "id": "P10W1-Daniel-approved15-active",
+        "window": "P10W1",
+        "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+        "x": "17.0285714285714",
+        "y": "181.511836734694",
+        "scale": "0.618775510204082",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Daniel — schválený vlastní avatar15",
+        "layersDisabled": "false",
+        "group": "Kánon 2026-12-15 · schváleno",
+        "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+      },
+      "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W1-background-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-background-EDIT01.txt",
+      "prompt_sha256": "968effdf0ed636d1786914c041c7eb711aeae4b5c5c04dda8e70c7d64e12c1c3",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-background-1-P10W1-Daniel-approved15-migration-native01.png",
+          "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+          "bytes": 2484006,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-background-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": false,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W1-daniel",
+      "window": "P10W1",
+      "page": 10,
+      "owner": "daniel",
+      "subject": "daniel",
+      "unit": "daniel",
+      "instruction": "ONLY Daniel on IMAGE LEFT, same slight forward lean/bent knees, lowered head looking to the nurse, own black glasses/waves/natural adult soft body. BOTH own hands grip the original waistband at OWN hips and pull the SAME opaque WHITE BRIEFS UP at upper thighs in the original moment. Preserve original central cloth coverage and small anatomical RIGHT OUTER HIP tear, no added exposure or underwear removal. Both OWN arms/hands/visible legs connected, old RIGHT dry scuffs/LEFTclean. Keep exact source crop, no added feet below it. CHEST HAIR BLACK short thin curves, sparse white gaps and lighter sternum by spacing, stronger near both nipples. No nurse/Petra hand, basin, stool or garment held by Petra.",
+      "old_layer_key": "P10W1-Daniel-approved15-active",
+      "old_layer": {
+        "key": "P10W1-Daniel-approved15-active",
+        "id": "P10W1-Daniel-approved15-active",
+        "window": "P10W1",
+        "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+        "x": "17.0285714285714",
+        "y": "181.511836734694",
+        "scale": "0.618775510204082",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Daniel — schválený vlastní avatar15",
+        "layersDisabled": "false",
+        "group": "Kánon 2026-12-15 · schváleno",
+        "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+      },
+      "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/daniel/foglar/P10W1-daniel-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-daniel-EDIT01.txt",
+      "prompt_sha256": "9eb551c8c5cb0c9643ea5f4449683bfd78c50ab5ca812a2d273bbfe6dc09e904",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-daniel-1-P10W1-Daniel-approved15-migration-native01.png",
+          "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+          "bytes": 2484006,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-daniel-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN daniel WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-daniel-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-daniel-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W1-nurse",
+      "window": "P10W1",
+      "page": 10,
+      "owner": "nurse",
+      "subject": "nurse",
+      "unit": "nurse",
+      "instruction": "ONLY seated nurse in CENTRE foreground, own nurse15 face/dark low bun, SAME light long opaque belted shirt-dress/cross, speaks up toward Daniel on IMAGE LEFT. BOTH OWN gloved hands rest on OWN lap in the exact source position. Keep her whole visible body, cropped shoes if source, no new hidden lower body. No bench/stool, basin, Daniel body or cloth held by Petra.",
+      "old_layer_key": "P10W1-Daniel-approved15-active",
+      "old_layer": {
+        "key": "P10W1-Daniel-approved15-active",
+        "id": "P10W1-Daniel-approved15-active",
+        "window": "P10W1",
+        "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+        "x": "17.0285714285714",
+        "y": "181.511836734694",
+        "scale": "0.618775510204082",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Daniel — schválený vlastní avatar15",
+        "layersDisabled": "false",
+        "group": "Kánon 2026-12-15 · schváleno",
+        "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+      },
+      "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/nurse/foglar/P10W1-nurse-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-nurse-EDIT01.txt",
+      "prompt_sha256": "6d76e2bf9f392b331a40c35e0d7b32c8d5f842e0600e226d208cc0cf2a92fa67",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-nurse-1-P10W1-Daniel-approved15-migration-native01.png",
+          "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+          "bytes": 2484006,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-nurse-2-Nurse15-own-whole-SAME-head-native-board01.png",
+          "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+          "bytes": 1566387,
+          "native_size": [
+            1352,
+            1616
+          ],
+          "role": "CURRENT OWN nurse WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-nurse-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-nurse-4-nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "bytes": 96362,
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W1-petra",
+      "window": "P10W1",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY standing Petra on IMAGE RIGHT, own light low ponytail and own approved face, original white rolled 2pocket blouse/scarf/belt/dark A-line skirt. Own raised hand touches near OWN ear, other OWN hand low holds ONE original pair of torn DARK shorts. Include those held shorts with her unit, no extra pair or white briefs. Keep original gaze/stance/body crop, no additional feet below source.",
+      "old_layer_key": "P10W1-Daniel-approved15-active",
+      "old_layer": {
+        "key": "P10W1-Daniel-approved15-active",
+        "id": "P10W1-Daniel-approved15-active",
+        "window": "P10W1",
+        "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+        "x": "17.0285714285714",
+        "y": "181.511836734694",
+        "scale": "0.618775510204082",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Daniel — schválený vlastní avatar15",
+        "layersDisabled": "false",
+        "group": "Kánon 2026-12-15 · schváleno",
+        "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+      },
+      "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/petra/foglar/P10W1-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-petra-EDIT01.txt",
+      "prompt_sha256": "a723a3fcd2e6e1f68a50e2e2fe463b0cb7e8d1f56b16494af22a3800794a11e1",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-1-P10W1-Daniel-approved15-migration-native01.png",
+          "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+          "bytes": 2484006,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W3-background",
+      "window": "P10W3",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "background",
+      "unit": "background",
+      "instruction": "Empty SAME exterior medical A-frame tent: cross and original entrance/pole on LEFT, original TWO-PLANK bench on RIGHT, earth/grass, original trees/distant tent. Remove BOTH people, held laundry and the sack they hold. Retain the original empty bench perspective/height, no extra entrance or architecture.",
+      "old_layer_key": "P9W3-approved-right-bench-helped-sack-whole03",
+      "old_layer": {
+        "key": "P9W3-approved-right-bench-helped-sack-whole03",
+        "id": "P9W3-approved-right-bench-helped-sack-whole03",
+        "window": "P10W3",
+        "image": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+        "x": "81.9255756578948",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — původní pravá lavička, Spike přidržuje pytel, Petra vkládá prádlo",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+      "parent_sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W3-background-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W3-background-EDIT01.txt",
+      "prompt_sha256": "715f8d04afac4bddf4d860fd8aae1cd21b499434dc7cc2e4e7401cf83e59fa99",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-background-1-P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+          "bytes": 2624638,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-background-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": false,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W3-petra",
+      "window": "P10W3",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY Petra on LEFT, forward lean toward the open sack at lower centre, own approved light low ponytail/face, white rolled 2pocket blouse/scarf/belt/dark A-line skirt/canvas shoes. BOTH OWN BARE connected hands hold the original THREE EMPTY TORN GARMENTS at original source positions and lower them into the OMITTED sack. Include her held garment bundle only. NO Spike arms/hands, NO sack/rim, bench or scenery. Preserve her own head angle/mouth for existing speech and both grounded feet.",
+      "old_layer_key": "P9W3-approved-right-bench-helped-sack-whole03",
+      "old_layer": {
+        "key": "P9W3-approved-right-bench-helped-sack-whole03",
+        "id": "P9W3-approved-right-bench-helped-sack-whole03",
+        "window": "P10W3",
+        "image": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+        "x": "81.9255756578948",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — původní pravá lavička, Spike přidržuje pytel, Petra vkládá prádlo",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+      "parent_sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/petra/foglar/P10W3-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W3-petra-EDIT01.txt",
+      "prompt_sha256": "7cb17e706161ce6ba7c5d21ea6abdc215b34d49fdf9a9f1a185c92412ced5bda",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-petra-1-P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+          "bytes": 2624638,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W3-spike",
+      "window": "P10W3",
+      "page": 10,
+      "owner": "spike",
+      "subject": "spike",
+      "unit": "spike",
+      "instruction": "ONLY Spike seated on RIGHT, own short curls/light black stubble, original checked shirt/light shorts/canvas shoes. BOTH OWN BARE hands hold the TWO original rim points of ONE OPEN SOFT CANVAS SACK at lower centre. Include this ONE held sack with Spike. OMIT Petra and her hands/held laundry, no second sack or hand inside sack. Keep original seated legs/feet, face looking up LEFT and mouth for existing speech. OMIT bench/floor.",
+      "old_layer_key": "P9W3-approved-right-bench-helped-sack-whole03",
+      "old_layer": {
+        "key": "P9W3-approved-right-bench-helped-sack-whole03",
+        "id": "P9W3-approved-right-bench-helped-sack-whole03",
+        "window": "P10W3",
+        "image": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+        "x": "81.9255756578948",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — původní pravá lavička, Spike přidržuje pytel, Petra vkládá prádlo",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+      "parent_sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/spike/foglar/P10W3-spike-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W3-spike-EDIT01.txt",
+      "prompt_sha256": "d6faa02b2e39610f130c823e38df8535cb0f4188e97c111a81c3c3deb3bf43d5",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-spike-1-P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+          "sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+          "bytes": 2624638,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-spike-2-Spike-own-approved-WHOLE-native-crop.png",
+          "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+          "bytes": 474834,
+          "native_size": [
+            345,
+            977
+          ],
+          "role": "CURRENT OWN spike WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 1
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-spike-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W3-spike-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+          "bytes": 54263,
+          "native_size": [
+            185,
+            201
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 4,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W4-background",
+      "window": "P10W4",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "background",
+      "unit": "background",
+      "instruction": "Empty SAME exterior tent, cross/roof/entrance pole on LEFT, same visible interior chest/towels, original TWO-PLANK bench on RIGHT, grass/earth/trees. ONE original laundry sack on the ground at original centre-bottom with existing THREE empty torn garments inside stays a stationary background prop. Remove BOTH people and ONLY the hanging curtain section physically HELD by Petra at LEFT; that held section will belong to her independent unit. Retain fixed roof/other tent walls. Do not add people, a second sack or extra door.",
+      "old_layer_key": "P9W4-approved-own-Petra-held-curtain-whole05",
+      "old_layer": {
+        "key": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "id": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "window": "P10W4",
+        "image": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+        "x": "907.925575657894797",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — vlastní Petra drží závěs u vstupu, Spike sedí vpravo, pytel u nohou",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "parent_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W4-background-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W4-background-EDIT01.txt",
+      "prompt_sha256": "32e1ecad35d020f8d66751974aae568ed4cb92259ff721f4c3be13f3b6277852",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-background-1-P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+          "bytes": 2657377,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-background-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": false,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W4-petra",
+      "window": "P10W4",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY Petra on LEFT in source entrance, standing in original three-quarter pose, own light low ponytail/approved face, white rolled2pocket blouse/scarf/belt/darkA-line skirt/canvas shoes. SAME OWN hand holds the source curtain at chest level, other OWN hand low as source. Include ONLY the actual curtain section she directly HOLDS, with its source folds and original occlusion over her side/skirt/leg; it is her held prop. No full tent/roof/doorpole/bench/floor/Spike/sack. Preserve this entrance curtain action and original mouth/face to RIGHT, not a new walk or frontal pose.",
+      "old_layer_key": "P9W4-approved-own-Petra-held-curtain-whole05",
+      "old_layer": {
+        "key": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "id": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "window": "P10W4",
+        "image": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+        "x": "907.925575657894797",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — vlastní Petra drží závěs u vstupu, Spike sedí vpravo, pytel u nohou",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "parent_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/petra/foglar/P10W4-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W4-petra-EDIT01.txt",
+      "prompt_sha256": "1233e7db8782eeb5d17ea8b67711d800ecb2424d913f24a149eff7cc76aaa53b",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-petra-1-P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+          "bytes": 2657377,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W4-spike",
+      "window": "P10W4",
+      "page": 10,
+      "owner": "spike",
+      "subject": "spike",
+      "unit": "spike",
+      "instruction": "ONLY Spike seated on RIGHT on omitted same bench, original checked shirt/light shorts/canvas shoes, short curls/light stubble. ONE own empty bare hand gestures low toward Petra at LEFT, OTHER OWN hand rests on OWN thigh exactly as source. Keep original mouth/face angle, knees/feet and support height. Do not include sack, bench, curtain, floor or another person.",
+      "old_layer_key": "P9W4-approved-own-Petra-held-curtain-whole05",
+      "old_layer": {
+        "key": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "id": "P9W4-approved-own-Petra-held-curtain-whole05",
+        "window": "P10W4",
+        "image": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+        "x": "907.925575657894797",
+        "y": "871",
+        "scale": "0.5863486842105263",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "label": "Schváleno — vlastní Petra drží závěs u vstupu, Spike sedí vpravo, pytel u nohou",
+        "layersDisabled": "false",
+        "compositionRole": "foglar"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "parent_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+      "parent_native_size": [
+        1293,
+        1216
+      ],
+      "output": "04_objects/spike/foglar/P10W4-spike-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W4-spike-EDIT01.txt",
+      "prompt_sha256": "c5b1e725b4bb2cbb5e9c7d40c5a87fa9977c5704f94911f911c513d41735b980",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-spike-1-P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+          "bytes": 2657377,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-spike-2-Spike-own-approved-WHOLE-native-crop.png",
+          "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+          "bytes": 474834,
+          "native_size": [
+            345,
+            977
+          ],
+          "role": "CURRENT OWN spike WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 1
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-spike-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-spike-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+          "bytes": 54263,
+          "native_size": [
+            185,
+            201
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 4,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W5-background",
+      "window": "P10W5",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "background",
+      "unit": "background",
+      "instruction": "ONLY empty SAME source interior background: tent fabric/entry pole and tied canvas, original right-side chests/towels, wooden floor and distant exterior trees/tent. Remove ONLY Petra visible cropped skirt/legs/shoes on LEFT and reconstruct the former leg area from surrounding floor/entry. Do not add a basin (it has its own independent unit), other person, nurse or Daniel. Preserve original entrance geometry and crop.",
+      "old_layer_key": "P9W3-Petra-crossed-legs-turned-left-background01",
+      "old_layer": {
+        "key": "P9W3-Petra-crossed-legs-turned-left-background01",
+        "id": "P9W3-Petra-crossed-legs-turned-left-background01",
+        "window": "P10W5",
+        "anchor": "top_left",
+        "image": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+        "x": "80.7872",
+        "y": "1627.2872",
+        "scale": "0.6064",
+        "kind": "panel",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Pozadí — Petra opřená, noha přes nohu, pootočená doleva"
+      },
+      "actual_MODEL_parent": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "parent_sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W5-background-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-background-EDIT01.txt",
+      "prompt_sha256": "7c75fa0e9f040f686530fccc4505d88c7f90bfce508eba2960b456ca80647b5a",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-background-1-P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+          "sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+          "bytes": 2215353,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-background-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": false,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W5-petra",
+      "window": "P10W5",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY source Petra cropped lower skirt and BOTH crossed legs/canvas shoes on LEFT at source entrance. Her head/upper torso/arms are OUTSIDE the original top crop: do NOT invent or draw them. Same original ankle/foot ground contacts and own dark skirt edge/ordinary adult leg proportions. No tent/pole/curtain/floor/trees, Daniel or nurse; only this ONE actual visible cropped person.",
+      "old_layer_key": "P9W3-Petra-crossed-legs-turned-left-background01",
+      "old_layer": {
+        "key": "P9W3-Petra-crossed-legs-turned-left-background01",
+        "id": "P9W3-Petra-crossed-legs-turned-left-background01",
+        "window": "P10W5",
+        "anchor": "top_left",
+        "image": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+        "x": "80.7872",
+        "y": "1627.2872",
+        "scale": "0.6064",
+        "kind": "panel",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Pozadí — Petra opřená, noha přes nohu, pootočená doleva"
+      },
+      "actual_MODEL_parent": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "parent_sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/petra/foglar/P10W5-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-petra-EDIT01.txt",
+      "prompt_sha256": "65bd599cc7b2bbf36a7a8176977aba4e809727932c379afedad8c4a4694a3bc3",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-petra-1-P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+          "sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+          "bytes": 2215353,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W5-daniel",
+      "window": "P10W5",
+      "page": 10,
+      "owner": "daniel",
+      "subject": "daniel",
+      "unit": "daniel",
+      "instruction": "ONLY Daniel source waist-down REAR VIEW on LEFT. Same nonsexual clinical rear crop, own connected hips/legs/two bare feet at EXACT source locations, only old anatomical RIGHT dry scuffs/LEFTclean. Source head/chest/arms are OUTSIDE the top crop: do NOT add them or chest hair on back. Keep original neutral ordinary adult body, existing visibility/coverage, no turn to frontal view or extra exposure. OMIT nurse and her WHOLE gloved hand/sponge touching right hip (those belong to nurse), OMIT the entire basin/water and floor. The two feet will align with a separate native basin at unchanged position.",
+      "old_layer_key": "P9W3-approved-waist-detail-native01",
+      "old_layer": {
+        "key": "P9W3-approved-waist-detail-native01",
+        "id": "P9W3-approved-waist-detail-native01",
+        "window": "P10W5",
+        "anchor": "top_left",
+        "image": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+        "x": "184.5",
+        "y": "1651",
+        "scale": "0.56858054226475274",
+        "kind": "object",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Schváleno — Daniel od pasu, kotníky v lavoru, sestra myje bok"
+      },
+      "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "parent_sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/daniel/foglar/P10W5-daniel-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-daniel-EDIT01.txt",
+      "prompt_sha256": "9b6377c34d7226108ce88f67514e70d4999be80a64ecf3a27e3a50491a8c95b9",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-daniel-1-P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+          "bytes": 2278798,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-daniel-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN daniel WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-daniel-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-daniel-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W5-nurse",
+      "window": "P10W5",
+      "page": 10,
+      "owner": "nurse",
+      "subject": "nurse",
+      "unit": "nurse",
+      "instruction": "ONLY seated nurse on RIGHT, own approved nurse15 face/dark low bun, same opaque long shirt-dress/cross/belt/canvas shoes. Same face/profile looking up LEFT, ONE OWN connected gloved hand raised and holding ONE sponge at source Daniel hip-contact point; OTHER OWN gloved hand rests on OWN lap. Include sponge with nurse. OMIT ALL Daniel hips/legs/body and basin/water/stool/floor, no borrowed skin or hand. Preserve full source figure crop and own two arms/hands.",
+      "old_layer_key": "P9W3-approved-waist-detail-native01",
+      "old_layer": {
+        "key": "P9W3-approved-waist-detail-native01",
+        "id": "P9W3-approved-waist-detail-native01",
+        "window": "P10W5",
+        "anchor": "top_left",
+        "image": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+        "x": "184.5",
+        "y": "1651",
+        "scale": "0.56858054226475274",
+        "kind": "object",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Schváleno — Daniel od pasu, kotníky v lavoru, sestra myje bok"
+      },
+      "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "parent_sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/nurse/foglar/P10W5-nurse-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-nurse-EDIT01.txt",
+      "prompt_sha256": "f22971f3910459e4f9a6175a85a6d1585af3229394793b0de8df0019c2eaeb0c",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-1-P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+          "bytes": 2278798,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-2-Nurse15-own-whole-SAME-head-native-board01.png",
+          "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+          "bytes": 1566387,
+          "native_size": [
+            1352,
+            1616
+          ],
+          "role": "CURRENT OWN nurse WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-4-nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "bytes": 96362,
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W5-basin",
+      "window": "P10W5",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "basin",
+      "unit": "basin",
+      "instruction": "ONLY the original ONE wide low circular metal BASIN and its visible WATER at source bottom-left. NO people/body parts/legs/feet/gloves/sponge/shoes, no floor or stool. Preserve EXACT source basin outer elliptical rim and water level/position/perspective. Naturally fill the two places where Daniel feet occluded water with simple matching water; those feet will be a separate foreground layer. Transparent surrounding and water/metal interior fully opaque white/black. Keep full original canvas/margins.",
+      "old_layer_key": "P9W3-approved-waist-detail-native01",
+      "old_layer": {
+        "key": "P9W3-approved-waist-detail-native01",
+        "id": "P9W3-approved-waist-detail-native01",
+        "window": "P10W5",
+        "anchor": "top_left",
+        "image": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+        "x": "184.5",
+        "y": "1651",
+        "scale": "0.56858054226475274",
+        "kind": "object",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Schváleno — Daniel od pasu, kotníky v lavoru, sestra myje bok"
+      },
+      "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "parent_sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W5-basin-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-basin-EDIT01.txt",
+      "prompt_sha256": "ff4d3b59ac5e30c35683a04029d8f4e1856cb162be726d6f1a7603c64c76e47d",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-basin-1-P9W3-waist-down-basin-nurse-sponge-native01.png",
+          "sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+          "bytes": 2278798,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-basin-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W6-background",
+      "window": "P10W6",
+      "page": 10,
+      "owner": "backgrounds",
+      "subject": "background",
+      "unit": "background",
+      "instruction": "ONLY empty SAME source medical tent interior, entry/fixed curtain/poles, lamp/chests/towels/floor according to actual source. REMOVE the ONE Petra at far LEFT entry AND her own limbs. Preserve original curtain edge she held for an independent hand to meet later; no people, no nurse, no Daniel or body reconstruction. Do not add people mentioned in any narrative.",
+      "old_layer_key": "P9W5-Petra-outward-speaking-joint-approved",
+      "old_layer": {
+        "key": "P9W5-Petra-outward-speaking-joint-approved",
+        "id": "P9W5-Petra-outward-speaking-joint-approved",
+        "window": "P10W6",
+        "image": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+        "x": "738",
+        "y": "1651",
+        "scale": "0.6962890625",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Schváleno — Petra hledí ven a mluví ke Spikeovi — společná kompozice se stanem"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "parent_sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/backgrounds/foglar/P10W6-background-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W6-background-EDIT01.txt",
+      "prompt_sha256": "36b05d6f7eeb22221504424cec23106733db1b462e84f3258a3a9f2e948a062c",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-background-1-P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+          "sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+          "bytes": 907996,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-background-2-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 2,
+      "native_components": 2,
+      "transparent_background": false,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W6-petra",
+      "window": "P10W6",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY source Petra at far LEFT in depth at real tent entry, own light low ponytail/approved face, white rolled blouse/scarf/belt/darkA-line skirt and original actually visible limbs/crop. Same head looks OUTWARD to IMAGE LEFT with speaking mouth, not toward inside. Own hand at original curtain-grip point, only her owned fingers/arm; OMIT whole curtain/tent/doorpole/background, nurse and Daniel. Keep original small subject size and left position, no added feet below crop.",
+      "old_layer_key": "P9W5-Petra-outward-speaking-joint-approved",
+      "old_layer": {
+        "key": "P9W5-Petra-outward-speaking-joint-approved",
+        "id": "P9W5-Petra-outward-speaking-joint-approved",
+        "window": "P10W6",
+        "image": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+        "x": "738",
+        "y": "1651",
+        "scale": "0.6962890625",
+        "anchor": "top_left",
+        "kind": "panel",
+        "disabled": "false",
+        "layersDisabled": "false",
+        "label": "Schváleno — Petra hledí ven a mluví ke Spikeovi — společná kompozice se stanem"
+      },
+      "actual_MODEL_parent": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "parent_sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+      "parent_native_size": [
+        1536,
+        1024
+      ],
+      "output": "04_objects/petra/foglar/P10W6-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W6-petra-EDIT01.txt",
+      "prompt_sha256": "67dc576fcb61637bc5d830c998e56048e8499f28d5c9fd0d4839abad1dc68f1d",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-1-P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+          "sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+          "bytes": 907996,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W2-daniel",
+      "window": "P10W2",
+      "page": 10,
+      "owner": "daniel",
+      "subject": "daniel",
+      "unit": "daniel",
+      "instruction": "ONLY actual existing whole Daniel in SAME REAR view/head looking RIGHT, own two hands low in front of own abdomen. Preserve current own15 waves/glasses side glimpse, adult head size/body, old RIGHTdryscuffs/LEFTclean and existing nonsexual rear visibility. Head orientation, hips/legs and bare feet remain exact source pose, no frontal turn or new body below crop. NO chest hair on his back, no added garments, no new wounds. Simplify only excessive body hatching to sparse original PEN, no other person or scenery.",
+      "old_layer_key": "P10W2-Daniel-approved15-active",
+      "old_layer": {
+        "key": "P10W2-Daniel-approved15-active",
+        "id": "P10W2-Daniel-approved15-active",
+        "window": "P10W2",
+        "image": "04_objects/daniel/foglar/P10W2-Daniel-approved15-migration-native01.png",
+        "x": "1048.49875962842",
+        "y": "123.158698333186",
+        "scale": "0.474928744984147",
+        "anchor": "top_left",
+        "kind": "object",
+        "disabled": "false",
+        "label": "Daniel — schválený vlastní avatar15",
+        "layersDisabled": "false",
+        "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+      },
+      "actual_MODEL_parent": "04_objects/daniel/foglar/P10W2-Daniel-approved15-migration-native01.png",
+      "parent_sha256": "7a61fba6e6004c73cb74c0d84237f67dde259b81b130f45956366466835f1e6b",
+      "parent_native_size": [
+        1050,
+        1498
+      ],
+      "output": "04_objects/daniel/foglar/P10W2-daniel-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W2-daniel-EDIT01.txt",
+      "prompt_sha256": "de8997b4c1e3fa551a6aad58a2ff41667c562f652a6e3817727cfd945e1002e8",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P10W2-Daniel-approved15-migration-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-daniel-1-P10W2-Daniel-approved15-migration-native01.png",
+          "sha256": "7a61fba6e6004c73cb74c0d84237f67dde259b81b130f45956366466835f1e6b",
+          "bytes": 784841,
+          "native_size": [
+            1050,
+            1498
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-daniel-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN daniel WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-daniel-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-daniel-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W2-petra",
+      "window": "P10W2",
+      "page": 10,
+      "owner": "petra",
+      "subject": "petra",
+      "unit": "petra",
+      "instruction": "ONLY actual existing Petra walking LEFT to entry, same source pose/head angle/ordinary adult proportions. Own light low ponytail/approved face/white rolled2pocket blouse/scarf/belt/darkA-line skirt/canvas shoes. OWN TWO BARE hands each hold ONE original empty torn garment (one torn white briefs, one dark shorts) at original source locations. No gloves, extra garments, tent or other person. Keep current feet/canvas/shoe positions; sparse originalPEN.",
+      "old_layer_key": "P9W2-canon-20261215-petra-proposal01",
+      "old_layer": {
+        "key": "P9W2-canon-20261215-petra-proposal01",
+        "id": "P9W2-canon-20261215-petra-proposal01",
+        "window": "P10W2",
+        "image": "04_objects/petra/foglar/P9W2-petra.png",
+        "x": "904.97767145135572",
+        "y": "156.0289734745059",
+        "scale": "0.4968729760651425",
+        "anchor": "top_left",
+        "kind": "object",
+        "disabled": "false",
+        "label": "Schváleno — petra podle současného vlastního kánonu",
+        "layersDisabled": "false",
+        "group": "Kánon 2026-12-15 · schváleno"
+      },
+      "actual_MODEL_parent": "04_objects/petra/foglar/P9W2-petra.png",
+      "parent_sha256": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+      "parent_native_size": [
+        1254,
+        1254
+      ],
+      "output": "04_objects/petra/foglar/P10W2-petra-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W2-petra-EDIT01.txt",
+      "prompt_sha256": "c5b469c389e8069814697df802040e6ac6735755fa361d9989c72e68460d3a52",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/petra/foglar/P9W2-petra.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-1-P9W2-petra.png",
+          "sha256": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+          "bytes": 918819,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+          "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+          "bytes": 454730,
+          "native_size": [
+            541,
+            1000
+          ],
+          "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "bytes": 47032,
+          "native_size": [
+            166,
+            184
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    },
+    {
+      "key": "P10W2-nurse",
+      "window": "P10W2",
+      "page": 10,
+      "owner": "nurse",
+      "subject": "nurse",
+      "unit": "nurse",
+      "instruction": "ONLY existing standing own nurse15 facing LEFT, same dark low bun/source speaking mouth, light opaque shirt-dress/cross/belt/canvas shoes. ONE own gloved hand holds SAME ONE sponge low toward Daniel, other own hand low as source. Both owned complete arms/hands. Preserve all original source positions/crop. SparsePEN white skin/dress planes; no other people/props/floor.",
+      "old_layer_key": "P9W2-approved-separated-nurse01",
+      "old_layer": {
+        "key": "P9W2-approved-separated-nurse01",
+        "id": "P9W2-approved-separated-nurse01",
+        "window": "P10W2",
+        "image": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+        "x": "1100.22009569378",
+        "y": "144.5120698510529",
+        "scale": "0.4712783499581002",
+        "anchor": "top_left",
+        "kind": "object",
+        "disabled": "false",
+        "label": "Schváleno — zdravotnice15 stojí s houbou",
+        "layersDisabled": "false"
+      },
+      "actual_MODEL_parent": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+      "parent_sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52",
+      "parent_native_size": [
+        1133,
+        1388
+      ],
+      "output": "04_objects/nurse/foglar/P10W2-nurse-own-canon-sparse-independent-native01.png",
+      "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W2-nurse-EDIT01.txt",
+      "prompt_sha256": "09c1f21f6ce6ac5899ea574e96433fbcbfb73f535dac11aa8179cbae81619103",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-1-P9W2-standing-sponge-separated-native01.png",
+          "sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52",
+          "bytes": 656373,
+          "native_size": [
+            1133,
+            1388
+          ],
+          "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-2-Nurse15-own-whole-SAME-head-native-board01.png",
+          "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+          "bytes": 1566387,
+          "native_size": [
+            1352,
+            1616
+          ],
+          "role": "CURRENT OWN nurse WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-4-nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "bytes": 96362,
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "SAME OWN approved native head, facial identity only, never head paste",
+          "native_components": 1
+        }
+      ],
+      "direct_input_files": 4,
+      "native_components": 5,
+      "transparent_background": true,
+      "new_global_master": false
+    }
+  ],
+  "new_whole_scene_MODEL_calls": 0,
+  "all_calls_single_unit_only": true,
+  "blocked_Daniel_P10W6": "Existing original standalone Daniel retained exact; two prior builtin output moderation blocks documented by own15 migration. NO new retry/alternate backend/local pixel work.",
+  "reuse": [
+    "P10W2 empty background",
+    "P10W5 original separate partial entry canvas",
+    "P10W6 standalone Daniel original (known blocked own15 update)",
+    "P10W6 standalone nurse exact"
+  ]
+}

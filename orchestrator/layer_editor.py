@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 from PIL import Image
 from render import xml
+from render import assets
 from render.edit import save_page
 from . import planning
 from .composition import render_preview, atomic_bytes
@@ -43,7 +44,7 @@ def scene_references(root, doc, identifier):
                 or source.startswith('04_objects/frames/') or not source.endswith('.png')):
             continue
         path = xml.confined(root, source)
-        if not path.is_file():
+        if not assets.resolve(root, path).is_file():
             continue
         key = 'scene:' + obj.get('id')
         while key in used:
@@ -86,23 +87,24 @@ def thumbnail(root, page, window, key, image=None, *, image_format='PNG', max_si
 
 def choices(root, source, identifier):
     """Only same-subject artwork or this window's compositions, never arbitrary paths."""
+    root = Path(root).resolve()
     if not source:
         return []
     path = xml.confined(root, source)
     parts = Path(source).parts
-    paths = [path] if path.is_file() else []
+    paths = [path] if assets.resolve(root, path).is_file() else []
     if len(parts) == 4 and parts[0] == '04_objects' and parts[1] != 'frames':
-        paths += list((root/'04_objects'/parts[1]).glob('*/*.png'))
+        paths += assets.paths(root, f'04_objects/{parts[1]}/*/*.png')
     elif len(parts) == 4 and parts[0] == '05_masks':
-        paths += list((root/'05_masks'/parts[1]).glob('*/*.png'))
+        paths += assets.paths(root, f'05_masks/{parts[1]}/*/*.png')
     elif len(parts) == 4 and parts[0] == '03_composition' and parts[1] != 'lazura':
-        paths += [p for p in (root/'03_composition').glob(f'*/{parts[2]}/*.png')
+        paths += [p for p in assets.paths(root, f'03_composition/*/{parts[2]}/*.png')
                   if p.parts[-3] != 'lazura'
-                  and re.fullmatch(re.escape(identifier) + r'(?:[-_].*)?\.png', p.name)]
+                  and re.fullmatch(re.escape(identifier) + r'(?:[-_].*)?\.png', p.name, re.IGNORECASE)]
     result = []
     for p in sorted(set(paths)):
         relative = p.relative_to(root).as_posix()
-        if p.is_symlink() or xml.confined(root, relative) != p or not p.is_file():
+        if p.is_symlink() or xml.confined(root, relative) != p or not assets.resolve(root, p).is_file():
             continue
         style = p.parts[-2] if parts[0] in ('04_objects', '05_masks') else p.parts[-3]
         result.append({'image': relative, 'style': style, 'name': p.name})
@@ -112,6 +114,7 @@ def choices(root, source, identifier):
 def state(root, page, window, *, composition=False, style=None):
     from render.lazura_source import is_wash, is_legacy_wash
     from .layer_foglar import eligible
+    from render.creation import read as read_creation
     if composition:
         from .composition_references import state as references_state
         return references_state(root, page, window, style)
@@ -122,25 +125,34 @@ def state(root, page, window, *, composition=False, style=None):
     for node in doc.findall('render/layer'):
         if node.get('window') != identifier:
             continue
+        from .window_styles import accepts
+        if not accepts(node,style):
+            continue
         source = node.get('image', '')
         layers.append({'key': node.get('key'), 'name': node.get('label', node.get('id')), 'image': source,
                        'group': node.get('group', ''),
                        'artwork': artwork(node),
                        'lazura':is_wash(node),
                        'legacy_lazura':is_legacy_wash(node),
-                       'foglar_conversion': eligible(node),
+                       'foglar_conversion': eligible(node) and style in (None,'foglar'),
+                       **({'creation':read_creation(node)} if node.find('creation') is not None else {}),
                        'x': float(node.get('x', 0)), 'y': float(node.get('y', 0)),
                        'scale': float(node.get('scale', 1)),
                        'rotation': float(node.get('rotation', 0)),
                        'brightness': float(node.get('brightness', 0)),
                        'uniform': 'scaleX' not in node.attrib and 'scaleY' not in node.attrib,
                        'disabled': node.get('disabled') == 'true',
+                       'layers_disabled': node.get('layersDisabled') == 'true',
                        'description': node.get('description') == 'true',
-                       'choices': choices(root, source, identifier)})
-    return {'revision': revision(before), 'layers': layers}
+                       'choices': [c for c in choices(root, source, identifier)
+                                   if style is None or not artwork(node) or c['style'] in (style,'neutral')]})
+    from render.protection import locked as artwork_locked
+    return {'revision': revision(before), 'layers': layers,
+            'protected': artwork_locked(doc.find(f"windows/window[@id='{identifier}']")),
+            **({'style':style,'style_artwork_count':sum(n['artwork'] and f'/{style}/' in n['image'] for n in layers)} if style else {})}
 
 
-def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800, image_format='PNG'):
+def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800, image_format='PNG', style=None):
     root = Path(root).resolve()
     if crop not in ('page', 'window') or type(max_size) is not int or not 64 <= max_size <= 1800:
         raise ValueError('Neplatný výřez nebo velikost náhledu (64–1800 px).')
@@ -156,22 +168,26 @@ def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800,
             raise planning.ResourceConflict('page_changed', 'Stránka se mezitím změnila. Obnov ji před další úpravou.', [page])
         identifier = f'P{page}W{window}'
         layers = {n.get('key'): n for n in doc.findall('render/layer') if n.get('window') == identifier}
+        from .window_styles import accepts
+        editable={key:node for key,node in layers.items() if accepts(node,style)}
         if 'order' in body:
             order = body['order']
-            if (not isinstance(order, list) or len(order) != len(layers)
+            if (not isinstance(order, list) or len(order) != len(editable)
                     or any(not isinstance(key, str) for key in order)
-                    or len(set(order)) != len(order) or set(order) != set(layers)):
+                    or len(set(order)) != len(order) or set(order) != set(editable)):
                 raise ValueError('Pořadí musí obsahovat každou vrstvu tohoto okna právě jednou.')
             # Reuse only this window's slots in the page-wide paint list.
             # Other windows retain their nodes, absolute slots and relative order.
             render = doc.find('render')
-            replacements = iter(layers[key] for key in order)
-            render[:] = [next(replacements) if node.get('key') in layers else node for node in render]
+            replacements = iter(editable[key] for key in order)
+            render[:] = [next(replacements) if node.get('key') in editable else node for node in render]
         seen = set()
         for change in changes:
             if not isinstance(change, dict) or set(change) - {'key', 'image', 'x', 'y', 'scale', 'rotation', 'disabled', 'brightness'}:
                 raise ValueError('Neplatná změna vrstvy.')
             key = change.get('key')
+            if not isinstance(key,str) or key not in editable:
+                raise ValueError('Vrstva nepatří vybranému stylu tohoto okna.')
             if not isinstance(key, str) or key not in layers or key in seen:
                 raise ValueError('Vrstva nepatří do tohoto okna nebo je uvedena vícekrát.')
             seen.add(key)
@@ -206,20 +222,26 @@ def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800,
                 if change['image'] not in allowed or node.get('description') == 'true':
                     raise ValueError('Vyber existující obrázek ze seznamu variant této vrstvy.')
                 node.set('image', change['image'])
+                if not accepts(node,style):
+                    raise ValueError('Obrázek nepatří vybranému stylu.')
                 # nativeSize describes this PNG, not the desired on-page size.
                 native = node.find('nativeSize')
                 if native is not None:
-                    with Image.open(xml.confined(root, change['image'])) as source:
+                    with Image.open(assets.resolve(root, change['image'])) as source:
                         native.set('width', str(source.width))
                         native.set('height', str(source.height))
         # Explicit visibility edits in Layers define the next locally restorable stack.
         if any('disabled' in change for change in changes):
             from .window_render import mode, remember_layers
-            selected_mode = mode(doc, identifier)
+            selected_mode = 'layers' if style else mode(doc, identifier)
             doc.find(f"windows/window[@id='{identifier}']").set('renderMode', selected_mode)
             if selected_mode == 'layers':
-                remember_layers(doc, identifier)
-        proposed = xml.serialize(doc).encode()
+                if style is None:remember_layers(doc, identifier)
+                else:
+                    from .window_render import managed
+                    for node in managed(doc,identifier):
+                        if node.get('key') in editable:node.set('layersDisabled',node.get('disabled','false'))
+        proposed = xml.serialize_preserving_snapshots(doc, before).encode()
         bounds = None
         if preview and crop == 'window':
             from .workspace import window_shape
@@ -227,7 +249,9 @@ def edit(root, page, window, body, *, preview=False, crop='page', max_size=1800,
             x0, y0, x1, y1 = shape['bounds']
             bounds = (math.floor(x0), math.floor(y0), math.ceil(x1), math.ceil(y1))
         # Same raster engine as print, including clipping and global paint order.
-        png = render_preview(root, path, proposed, max_size=max_size if preview else 0, crop=bounds,
+        from .window_styles import view
+        preview_document=xml.serialize(view(xml.parse(proposed),identifier,style)) if preview else proposed
+        png = render_preview(root, path, preview_document, max_size=max_size if preview else 0, crop=bounds,
                              image_format=image_format if preview else 'PNG')
         if path.read_bytes() != before:
             raise planning.ResourceConflict('page_changed', 'Stránka se během náhledu změnila. Obnov ji.', [page])
@@ -287,10 +311,14 @@ def add(root, page, window, body):
                         and (is_wash(n) or n.get('image', '').startswith('04_objects/frames/'))), None)
         node = xml.write_layer(render, {'key':key, 'id':key, 'png':body['image'], 'disabled':False, 'metadata':metadata})
         node.attrib.update(window=identifier, layersDisabled='false')
+        from .creation_inputs import enabled,added_asset_recipe
+        if enabled(root):
+            from render.creation import write as write_creation
+            write_creation(node,added_asset_recipe(root,doc,identifier,body['image'],width,height))
         if barrier is not None:
             render.remove(node); render.insert(list(render).index(barrier), node)
         update_page(doc, root, only=[body['image']])
-        proposed = xml.serialize(doc).encode()
+        proposed = xml.serialize_preserving_snapshots(doc, before).encode()
         proof = render_preview(root, path, proposed)
         output = xml.confined(root, f'06_print/page{page}.png')
         if output != root/f'06_print/page{page}.png':

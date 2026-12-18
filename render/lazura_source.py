@@ -93,7 +93,8 @@ def layers_hash(root, page, identifier, *, allow_empty=False):
     selected = layers(page, identifier)
     if not allow_empty and (not selected or not any(n.get('image') for n in selected)):
         raise ValueError('Pro lazuru zapni alespoň jednu objektovou vrstvu. Pozadí a existující lazury se jako podklad nepoužívají.')
-    inputs = [[signature(n), digest(xml.confined(root, n.get('image')).read_bytes()) if n.get('image') else None]
+    from .assets import resolve
+    inputs = [[signature(n), digest(resolve(root, n.get('image')).read_bytes()) if n.get('image') else None]
               for n in selected]
     data = ['layers', page.get('width'), page.get('height'), page.get('dpi', '300'),
             signature(page.find(f"windows/window[@id='{identifier}']/geometry")), inputs]
@@ -107,7 +108,8 @@ def composition_hash(root, page, identifier, source):
     metadata = xml.layer_object(node).to_metadata() if node is not None else None
     if metadata:
         metadata = {k: v for k, v in metadata.items() if k not in {'notes', 'blend_mode', 'opacity', 'brightness'}}
-    data = ['composition', source, digest(xml.confined(root, source).read_bytes()), metadata,
+    from .assets import resolve
+    data = ['composition', source, digest(resolve(root, source).read_bytes()), metadata,
             signature(page.find(f"windows/window[@id='{identifier}']/geometry"))]
     return digest(json.dumps(data, ensure_ascii=False, sort_keys=True).encode())
 

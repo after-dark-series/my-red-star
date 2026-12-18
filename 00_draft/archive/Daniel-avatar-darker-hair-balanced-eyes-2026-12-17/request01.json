@@ -1,0 +1,66 @@
+{
+  "task": "Daniel-avatar-darker-hair-balanced-eyes-2026-12-17",
+  "author_exact": "A ty to pořád, já nevím, prostě je to takový, nevím jestli jsem to já, nebo, ale asi, asi jo, nebo zkus to udělat, můžeš to udělat víc tmavý, že? Oni jsou nějaký takový moc jemný ty chloupky, že by mohly být hustší a no mám pocit, že jeho oči jsou možná asymetrický trochu. A kolem těch bradavek, jestli to může být jako výraznější",
+  "operation": "builtin Imagegen whole EDIT actual13; darker denser periareolar/sternum hair and subtle own-reference eye balance",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own-avatar-finer-nipple-sternum-chest-hair-native13.png",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/Daniel-own-avatar-finer-nipple-sternum-chest-hair-native13.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-darker-hair-balanced-eyes-2026-12-17/inputs/01-Daniel-own-avatar-finer-nipple-sternum-chest-hair-native13.png",
+      "sha256": "7096de607416eafb8e92bebf7b655cdaf7deaea264e641ab06bac3f445751412",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1492423,
+      "role": "ACTUAL MODEL EDIT PARENT whole own avatar13,1 native component"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-darker-hair-balanced-eyes-2026-12-17/inputs/02-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "current own WHOLE+SAME HEAD identity context,2 existing native components"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-darker-hair-balanced-eyes-2026-12-17/inputs/03-daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "native_size": [
+        155,
+        183
+      ],
+      "bytes": 44080,
+      "role": "EXACT OWN AUTHOR-APPROVED head crop, eye/face identity only,1 component"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-darker-hair-balanced-eyes-2026-12-17/inputs/04-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique,1 component"
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 5,
+  "prompt": "prompts/Daniel-avatar-darker-hair-balanced-eyes-2026-12-17/01-darker-denser-nipple-sternum-hair-subtle-eye-balance.txt",
+  "prompt_sha256": "87242110cb9e8b2700106e1922cda07e98c03d6cac114371da772df61b0667aa",
+  "before_comparison": "04_objects/daniel/foglar/Daniel-own-avatar-finer-nipple-sternum-chest-hair-native13.png",
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "scope": "one avatar review, explicit eye refinement authorized; no page/canon replacement inferred"
+}

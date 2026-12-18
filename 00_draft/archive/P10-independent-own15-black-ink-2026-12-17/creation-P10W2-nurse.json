@@ -1,0 +1,103 @@
+{
+  "key": "P10W2-nurse",
+  "window": "P10W2",
+  "page": 10,
+  "owner": "nurse",
+  "subject": "nurse",
+  "unit": "nurse",
+  "instruction": "ONLY existing standing own nurse15 facing LEFT, same dark low bun/source speaking mouth, light opaque shirt-dress/cross/belt/canvas shoes. ONE own gloved hand holds SAME ONE sponge low toward Daniel, other own hand low as source. Both owned complete arms/hands. Preserve all original source positions/crop. SparsePEN white skin/dress planes; no other people/props/floor.",
+  "old_layer_key": "P9W2-approved-separated-nurse01",
+  "old_layer": {
+    "key": "P9W2-approved-separated-nurse01",
+    "id": "P9W2-approved-separated-nurse01",
+    "window": "P10W2",
+    "image": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+    "x": "1100.22009569378",
+    "y": "144.5120698510529",
+    "scale": "0.4712783499581002",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "label": "Schváleno — zdravotnice15 stojí s houbou",
+    "layersDisabled": "false"
+  },
+  "actual_MODEL_parent": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+  "parent_sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52",
+  "parent_native_size": [
+    1133,
+    1388
+  ],
+  "output": "04_objects/nurse/foglar/P10W2-nurse-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W2-nurse-EDIT01.txt",
+  "prompt_sha256": "09c1f21f6ce6ac5899ea574e96433fbcbfb73f535dac11aa8179cbae81619103",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-1-P9W2-standing-sponge-separated-native01.png",
+      "sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52",
+      "bytes": 656373,
+      "native_size": [
+        1133,
+        1388
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-2-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "bytes": 1566387,
+      "native_size": [
+        1352,
+        1616
+      ],
+      "role": "CURRENT OWN nurse WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-nurse-4-nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "bytes": 96362,
+      "native_size": [
+        248,
+        260
+      ],
+      "role": "SAME OWN approved native head, facial identity only, never head paste",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "7fedde5b2f7ab57b428651ed97977f4f762972d6de9e93230249df01441260e3",
+  "native_size": [
+    1077,
+    1460
+  ],
+  "mode": "RGBA",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-b01c4d95-0183-4ef5-aefc-a0fda5578369.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

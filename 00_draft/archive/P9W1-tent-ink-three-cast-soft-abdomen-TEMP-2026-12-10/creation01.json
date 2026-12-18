@@ -1,0 +1,89 @@
+{
+  "task": "P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10",
+  "status": "succeeded",
+  "call_id": "P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10-call01",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "cache/codex/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/tent-ink-original-composition-current-cast-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/tent-ink-original-composition-current-cast-native01.png",
+      "sha256": "51673bed1f9d1b10099670efefaf2eea6c9af87310d3b6389d5e92b5ccc03ff8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3487584,
+      "role": "EDIT TARGET: last shown reverse TEMP; original tent_ink room/camera retained"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Original pen/environment/camera authority only; ignore old people/old treatment"
+    },
+    {
+      "path": "cache/codex/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/current-Daniel-Petra-whole-and-SAME-heads-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/current-Daniel-Petra-whole-and-SAME-heads-lossless-board.png",
+      "sha256": "b41cd1c3994ad64a5a627fee88c65e9de11a71a3389b8226559c3cf7117a2049",
+      "native_size": [
+        1014,
+        965
+      ],
+      "mode": "RGB",
+      "bytes": 747814,
+      "role": "Only current own Daniel/Petra whole-member and SAME head identity; explicitly soften Daniel abdominal modelling"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1323941,
+      "role": "Current own approved nurse15 whole+SAME head identity and uniform"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-current-corrected-right-briefs-GARMENT-ONLY-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-current-corrected-right-briefs-GARMENT-ONLY-native02.png",
+      "sha256": "dd1b03f7e1f2eb644b3518574d173c3aa752f0b155580c6806ca7d6ff630aaf6",
+      "native_size": [
+        315,
+        225
+      ],
+      "mode": "RGB",
+      "bytes": 108513,
+      "role": "HEADLESS garment-only continuity: fully worn opaque white briefs with ragged anatomical-right outer-hip tear and hanging flap"
+    }
+  ],
+  "prompt": "prompts/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/01-content-adaptation.txt",
+  "prompt_file_sha256": "cdffe776dc6f95159aa52fe4b4193aca2b2e74057f1a030959c0bf72ff1a1be0",
+  "submitted_prompt_sha256": "bdfa1820363463d4c49ed9f0c0d20e2e5b218a9d0d0b6106aa1fdee3d87b19a1",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "author_instruction": "Ještě odeber Danielovi bříšaky, Spike pryč a zkusme to napasovat na P9W1 obsahově",
+  "expected_output": "cache/codex/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/P9W1-tent-ink-three-cast-native01.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-d88068ac-6ec4-4680-9da7-36e8f5ee7838.png",
+  "native_output": "cache/codex/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/P9W1-tent-ink-three-cast-native01.png",
+  "native_sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "post_tool_pixel_operations": 0,
+  "token_usage_unavailable": true,
+  "assistant_review": "Three principal own characters; Spike removed; ordinary soft abdomen without six-pack. Daniel grips opaque worn torn briefs, nurse15 speaks with empty gloved hands together in lap, neutral Petra at right holds empty dark shorts and touches hair. Original room/camera close; local contours/paper/details redrawn, not pixel-exact. Petra head sits higher than requested lettering reserve, so lettering must adapt to actual output."
+}

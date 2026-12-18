@@ -1,0 +1,56 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "environment",
+  "stage": "illustrated-storyboard",
+  "page": 18,
+  "window": 2,
+  "owner": "backgrounds",
+  "draft": "Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.",
+  "prompt": "Create a real simplified illustrated storyboard for ONE independent environment unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nEMPTY infirmary tent interior, eye-level square camera. Close tent canvas walls, wood plank floor, roof poles/ropes and one hanging lamp. Stacked wooden crates and folded white towels in LEFT middle distance around x80..600,y430..880; low simple examination cot/bench seat for a seated person centered around x570..900,y890..950 with legs reaching floor y1220; empty work table in RIGHT foreground x900..1254,y1030..1254, one rolled white towel on its far-right edge. Empty LEFT area remains floor and canvas. No people, silhouettes, body parts, clothing, bowls, forceps or held props. Canonical EMPTY tent is architecture/style guidance; preserve this requested square camera, no outdoor view.\nConcise draft: Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+  "inputs": [
+    {
+      "source": "04_objects/tent/foglar/p9w1-tent-02.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/p9w1-tent-02.png",
+      "role": "OWN canonical EMPTY tent architecture",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "bytes": 3005358,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+      "role": "FULL original tent_ink pen technique only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false,
+  "output": "04_objects/backgrounds/storyboard/p18w2-pozadi-10.png",
+  "native_sha256": "2c9fab52dc121d7676e2285657e2d845f95f88571f25b91578de6d5a820a2ed6",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-382f77db-9c95-43f4-b562-cc3eb021950b.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false,
+  "status": "generated-for-visual-review"
+}

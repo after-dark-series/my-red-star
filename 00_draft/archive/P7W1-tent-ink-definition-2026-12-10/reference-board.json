@@ -1,0 +1,37 @@
+{
+  "operation": "LOCAL whole native side-by-side placement; zero MODEL and zero resampling",
+  "output": "cache/codex/P7W1-tent-ink-definition-2026-12-10/original-tent-ink-LEFT-photo-study-RIGHT-native-board01.png",
+  "sha256": "7c9c88edc1dc2d04c605333b072035f8a98699459058207559473a0d3765ecad",
+  "native_size": [
+    2830,
+    1216
+  ],
+  "sources": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "placement": [
+        0,
+        0
+      ],
+      "role": "LEFT actual original pen ONLY"
+    },
+    {
+      "path": "cache/codex/Tent-observed-ink-bench-P7W1-2026-12-10/P7W1-working-photo-study-native01.png",
+      "sha256": "72b74c3f0b5e0d04c988a49e63c9bd54dc190fb79419653ba3ae6fa0c88ff805",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "placement": [
+        1536,
+        0
+      ],
+      "role": "RIGHT same new generated photo study, composition/action/light/bench only"
+    }
+  ]
+}

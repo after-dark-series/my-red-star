@@ -1,0 +1,50 @@
+{
+  "task": "P20W2-Adela-smaller-towel-natural-drying-2026-12-13",
+  "requested": "Smaller ordinary towel, same seated pose, actual drying and modest coverage, no toga",
+  "actual_builtin_requests_this_task": 2,
+  "actual_direct_file_uses_this_task": 8,
+  "actual_family_total_requests": 7,
+  "actual_family_direct_file_uses": 24,
+  "family_successful_natives": 4,
+  "family_blocked_requests": [
+    2,
+    6,
+    7
+  ],
+  "returned_images_this_task": 0,
+  "delivered_requested_smaller_towel": false,
+  "06_result": {
+    "actual_request_number": 6,
+    "actual_direct_file_inputs": 4,
+    "prompt": "prompts/P20W2-Adela-smaller-towel-natural-drying-2026-12-13/06-smaller-working-towel-modest-seated-pose.txt",
+    "result": "output moderation blocked",
+    "category": "sexual",
+    "request_id": "3fafe33d-ffbe-4d69-ac3b-8521f5095727",
+    "returned_image": false,
+    "native_or_billing_claim": false,
+    "source05_preserved": true,
+    "materially_safer_next_alternative": "Different rear-side seated upper-body composition; no front chest shown; opaque foreground tub occludes lower torso and lap; small ordinary towel at shoulder. Original crossed-leg frontal composition will not be claimed delivered."
+  },
+  "07_result": {
+    "actual_request_number": 7,
+    "actual_direct_file_inputs": 4,
+    "prompt": "prompts/P20W2-Adela-smaller-towel-natural-drying-2026-12-13/07-rear-side-small-hand-towel-tub-occlusion-alternative.txt",
+    "result": "output moderation blocked",
+    "category": "sexual",
+    "request_id": "38783e2e-2339-45f0-b87e-82a7a6f5526d",
+    "returned_image": false,
+    "native_or_billing_claim": false,
+    "material_change": "Disclosed rear-side upper-body view, opaque foreground tub occludes lower torso/lap, front chest out of view, small shoulder towel; also blocked.",
+    "further_attempts_this_task": false
+  },
+  "source05_native_byteexact": true,
+  "controlled_drift_observed": {},
+  "page_catalog_lineage_plot_usage_writes": false,
+  "activation": false,
+  "new_snapshot": false,
+  "new_native_or_ORA": false,
+  "resampling_local_body_edit": false,
+  "model_name_or_billing_claim": false,
+  "production_print_approved": false,
+  "current_state": "Existing live03 and earlier native04/05 retained unchanged.05 cloth volume rejected by author; smaller towel request remains undelivered. No further fallback or attempt."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "catalogs": [
+    {
+      "path": "04_objects/nurse/nurse.yaml",
+      "before_sha256": "6fb85f3313838c31f16b5457d3f39a62bb119e8e8653101808bb929440de1237",
+      "after_sha256": "061b85e9c952c8e17975cd7066bd02905c216bec7898973344b6ea8f61430f83",
+      "changed_current_uses": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "added_entries": [
+        "P9W1-approved-tight-open-shirt-framing-LOCAL07"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "before_sha256": "97514645d953677d9b9cbd259b8ac684dd1673ef1994735789807464f3850bfb",
+      "after_sha256": "e4a85aa75dcf7889bc67e7493f88cb6cd3728fc6f4dd8732f26cf8647ff87d7d",
+      "changed_current_uses": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06",
+        "P9W1-Daniel15-hands-head-open-Spike-shirt-covered-independent-white-LOCAL02"
+      ],
+      "added_entries": [
+        "P9W1-approved-tight-open-shirt-framing-LOCAL07"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/tent/tent.yaml",
+      "before_sha256": "d814947afe255e887c8c897bf270ebf081cd79dbc43b5625675036cb88f5a19f",
+      "after_sha256": "65b7884693dfc496734e92959816487d1d71e768883e98f8c2b304cc32da7cb0",
+      "changed_current_uses": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "added_entries": [
+        "P9W1-approved-tight-open-shirt-framing-LOCAL07"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "before_sha256": "8bbdcb41e235a35ca03c0db511d173d7639129d117f8db74c4a1f10f1435d0df",
+      "after_sha256": "80f42c1673c50bd7ce7af22a137f92d8ec863ff209d5deb44e1e12c20a093f1a",
+      "changed_current_uses": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "added_entries": [
+        "P9W1-approved-tight-open-shirt-framing-LOCAL07"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    }
+  ],
+  "old_actual_creation_provenance_reviews_preserved": true,
+  "global_master_roots_unchanged": true,
+  "graph": "04_objects/daniel/lineage.xml",
+  "graph_before_sha256": "95f71b4e2a35137415f8015a715803bfd2cc532aee1d5ada28c08c2c120a5e36",
+  "graph_after_sha256": "4e7c9708278161baf30eeab2022b1418cdb86eca3ce7a05445551181f5028f89",
+  "evidence_added": 4,
+  "nodes_added": 1,
+  "true_edges_added": 10,
+  "old_graph_nodes_edges_reference_policy_exact": true,
+  "new_ids_unique_endpoints_valid": true,
+  "new_model_calls": 0,
+  "new_model_input_uses": 0,
+  "new_full_native_approval": false,
+  "exact_displayed_framed_crop_approved": true
+}

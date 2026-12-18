@@ -1,0 +1,39 @@
+{
+  "task": "P23W5-approved-next-pub-departure-2026-12-15",
+  "method": "builtin image_gen",
+  "calls": 2,
+  "direct_files_total": 9,
+  "calls_detail": [
+    {
+      "operation": "FRESH01",
+      "files": 4,
+      "components": 13,
+      "actual_parent": null
+    },
+    {
+      "operation": "EDIT02",
+      "files": 5,
+      "components": 14,
+      "actual_parent": "03_composition/foglar/022_023/Hospoda-next-departure-current-own-A-original-pen-native01.png"
+    }
+  ],
+  "requests": [
+    "00_draft/archive/P23W5-approved-next-pub-departure-2026-12-15/departure-request01.json",
+    "00_draft/archive/P23W5-approved-next-pub-departure-2026-12-15/departure-request02.json"
+  ],
+  "prompts": [
+    "prompts/P23W5-approved-next-pub-departure-2026-12-15/Hospoda-next-wordless-departure-current-own-A-FRESH-native01.md",
+    "prompts/P23W5-approved-next-pub-departure-2026-12-15/Hospoda-next-wordless-departure-remove-floor-bottle-EDIT-native02.md"
+  ],
+  "outputs": [
+    "03_composition/foglar/022_023/Hospoda-next-departure-current-own-A-original-pen-native01.png",
+    "03_composition/foglar/022_023/Hospoda-next-departure-current-own-A-original-pen-native02.png"
+  ],
+  "selected_review_output": "03_composition/foglar/022_023/Hospoda-next-departure-current-own-A-original-pen-native02.png",
+  "unplaced": true,
+  "page_or_window_assignment": null,
+  "activation": false,
+  "exact_new_pixels_author_reviewed": false,
+  "P23W5_accepted_exact04": true,
+  "approval_MODEL_calls": 0
+}

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "status": "succeeded",
+  "call_id": "P16-17-postcard-tent-ink-pilot-2026-12-09-call03",
+  "actual_builtin_calls": 1,
+  "prompt": "prompts/P16-17-postcard-tent-ink-pilot-2026-12-09/03-back-water-style-transfer.txt",
+  "prompt_sha256": "d7dc51e9b121e0856225e577bfdcf7db2d1c5cda1379e322b5b6f082964a6c68",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink primary DRAWING HAND ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "03_composition/foglar/018_019/P20W1-complete-barn-wall-protected-foreground-LOCAL04b.png",
+      "role": "existing whole scene content EDIT target",
+      "sha256": "fa0cda5e4f76149a84614873efa08af56847d7fd93f2e87a4e72ce37e1bdd880",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 1095708
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Daniel15 whole/same head identity/body",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c",
+      "size": [
+        1418,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1332769
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Adela11 whole/same head identity/body",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "size": [
+        1448,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1514230
+    },
+    {
+      "path": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-style-native01.png",
+      "role": "new unapproved style trial01 consistency ONLY; no identity/master authority",
+      "sha256": "bfd38754b1110e81e81ecc8357babceab84bfe07fcfc6635b44645d501547d9d",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2721162
+    }
+  ],
+  "expected_output": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-style-native01.png",
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-4200af8e-e9bb-452b-86fe-e7e7f9014c0a.png",
+  "native_output": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-style-native01.png",
+  "native_sha256": "c582ffdc5a653cb5ae7fc061c836f01243c8c4b1f807471116a3f5e134d7a7d2",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "bytes": 2330966,
+  "native_byteexact_copy": true,
+  "native_retouch_resize_alpha_repair": false,
+  "token_usage_unavailable": true,
+  "actual_direct_input_uses": 5
+}

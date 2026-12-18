@@ -1,0 +1,95 @@
+{
+  "key": "P2W2-adela-own-canon02",
+  "window": "P2W2",
+  "page": 2,
+  "owner": "adela",
+  "subject": "adela",
+  "unit": "adela-book",
+  "sourcekey": "P2W2-daniel-adela-book",
+  "source": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+  "instruction": "JEN Adéla, její celý skutečně viditelný vlastní trup, neprůhledné oděvy, vlastní hlava a připojené paže/ruce/nohy v přesné původní póze a výřezu. Zachovej u ní JEDNU právě podávanou ZAVŘENOU KNIHU a její vlastní ruku na ní, žádná Danielova ruka, stehno nebo košile do této vrstvy nepatří. Kniha patří pouze do této vrstvy, Daniel bude samostatně.",
+  "old_layer_key": "P2W2-daniel-adela-book-decomposed",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+  "parent_sha256": "e6ce72360485ab6cd6f88296c97e7aa9f4592fbfd2f06a8f48ec477ff7abc218",
+  "parent_native_size": [
+    1071,
+    1469
+  ],
+  "output": "04_objects/adela/foglar/P2W2-adela-book-own-canon-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P2W2-adela-own-canon02.txt",
+  "prompt_sha256": "b5f672419f55bc1d2b7a21315fdc91862000cf94109f960578df8e8ff87af598",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P2W2-adela-own-canon02-1-P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+      "sha256": "e6ce72360485ab6cd6f88296c97e7aa9f4592fbfd2f06a8f48ec477ff7abc218",
+      "bytes": 2171556,
+      "native_size": [
+        1071,
+        1469
+      ],
+      "role": "Actual EDIT parent: isolated one-person or explicitly split connected group, pose/grid/contacts ONLY",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P2W2-adela-own-canon02-2-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "OWN approved whole reference: own identity/proportions/hairstyle, not pose",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P2W2-adela-own-canon02-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN only, no its people or setting",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P2W2-adela-own-canon02-4-adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+      "bytes": 48366,
+      "native_size": [
+        192,
+        182
+      ],
+      "role": "OWN exact approved native HEAD emphasis only, not a head-paste insert",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "40219597aa0f2bf2ad87697ad90655df9c27459b96ee7c6072be5f605597b60b",
+  "native_size": [
+    1071,
+    1469
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-9444e4ca-a4c1-456e-9ec3-ec7d846eef2d.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

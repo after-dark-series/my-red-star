@@ -1,0 +1,56 @@
+{
+  "stages": [
+    {
+      "output": "04_objects/daniel/storyboard/p10w1-daniel.png",
+      "actual_request": "request-storyboard.json",
+      "actual_creation": "creation-storyboard.json"
+    },
+    {
+      "output": "04_objects/daniel/foglar/p10w1-daniel-02.png",
+      "actual_request": "request-final.json",
+      "actual_creation": "creation-final.json",
+      "actual_inputs": [
+        {
+          "source": "cache/creation-inputs/8871253d1167008aeaa92fe45e09092fb0adf7f134993592459f611d174f9803/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-01-storyboard.png",
+          "role": "storyboard",
+          "sha256": "025f0b507f865f255eefd14cbe3b544538af378029530a0c3dff207f6cb34689",
+          "bytes": 1091463,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-03-Canon-Daniel-shirtless.png",
+          "role": "avatar:daniel",
+          "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+          "bytes": 1427347,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        }
+      ]
+    }
+  ],
+  "new_model_calls": 2,
+  "direct_input_file_uses": 6,
+  "whole_scene_calls": 0,
+  "global_graphs_untouched": true
+}

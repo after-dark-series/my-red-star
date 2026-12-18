@@ -1,0 +1,10 @@
+$kind: http-request
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"creation\": {{creation}}\n}"
+description: GET creation vrací revision a creation. Do proměnné creation vlož celý
+  upravený JSON objekt; historické frozen vstupy nepřepisuj.
+name: 147 layers-creation-save
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/creation'
+method: PUT
+order: 147000

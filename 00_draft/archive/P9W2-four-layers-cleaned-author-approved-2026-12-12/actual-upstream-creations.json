@@ -1,0 +1,579 @@
+{
+  "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-background-separated-native01.png": {
+    "call": {
+      "attempt": 4,
+      "member": "background",
+      "status": "successful-four-layer-decomposition-native-visually-reviewed-unplaced",
+      "transparent_background": false,
+      "prompt": "prompts/P9W2-four-separated-layers-2026-12-12/04-background-registered-layer.txt",
+      "submitted_prompt_sha256": "64b4a8bb222cdb0bf0e1a4dfa779ee7390bc2fd040f671b2178eb8c9e0f564c1",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact approved native02 sole EDIT TARGET/geometry/identity/prop ownership"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN ONLY for any concealed-area fill; no scene or identity replacement"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-206dd43e-528d-45fb-af9e-9368b4295e75.png",
+      "native_output": "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-background-separated-native01.png",
+      "native_sha256": "baf67e723e800037629b36c95ada26efcdb4e825e464c7637c6496e369f391cb",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "occupied_alpha_bbox": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "native_pixel_alpha_operations": 0,
+      "exact_requested_full_canvas_registration_returned": true,
+      "qa": "Actual built-in extraction/inpaint. Whole native/alpha preserved byteexact; generated silhouette/ink may differ from approved whole parent. Uniform whole-object registration in XML only; no local head/body surgery. Original whole parent remains immutable."
+    },
+    "index": "prompts/P9W2-four-separated-layers-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png": {
+    "call": {
+      "attempt": 2,
+      "stage": "same-whole-scene-white-paper-no-outer-frame",
+      "status": "successful-correction-unplaced",
+      "prompt": "prompts/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/02-same-whole-scene-white-paper-no-outer-frame.txt",
+      "submitted_prompt_sha256": "f82eb46d4284e3d6fbbffb949230f37ab6a1650e29741a45ab48fc6f8caeceff",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-native01.png",
+          "sha256": "0b0485290426c6734e63875f2312e07802936d225b1125b860acaad203c00c7c",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual native01 whole EDIT TARGET/internal-QA parent; remove only added outer frame/warm source paper"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only, NOT original source paper or border"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN STANDING nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own original LEFT"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "Exact SAME own LEFT head15; primary identity and near-level face axis; native crop of own whole15"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-d62c3404-43d5-470d-a641-3f10b5a77583.png",
+      "native_output": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+      "native_sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Paper/frame correction of actual01 whole scene. Own nurse15 STANDS/one washing sponge/other glove empty; ONE basin on floor IN FRONT of Daniel/dry feet floor behind it. Petra carries both empty garments/departure step; Daniel hands in front/intact opaque briefs fully worn; nurse LEFT speaking toward departing Petra. No native pixel-alpha/head/body surgery/global canon promotion; regenerated pixels not identical. Separate original text/shape/tail follows in renderer."
+    },
+    "index": "prompts/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-native01.png": {
+    "call": {
+      "attempt": 1,
+      "stage": "standing-own-nurse15-one-sponge-front-floor-basin",
+      "status": "successful-internal-QA-parent",
+      "prompt": "prompts/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/01-standing-own-nurse15-one-sponge-front-floor-basin.txt",
+      "submitted_prompt_sha256": "c3136b27ac79ce6795b6ec4f7977608f33dc7c0dfbb3d65556d37d04b56feb06",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-nurse-to-Petra-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-nurse-to-Petra-native02.png",
+          "sha256": "625fa0938745af2782ffe17e0b0264abbff4099ff443566895ae4afe999d2252",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact latest UNPLACED P9W2 native02 whole EDIT TARGET; author now requests standing nurse/sponge/basin in FRONT of Daniel"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN STANDING nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own original LEFT, balanced whole standing body"
+        },
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/LOCAL-current-room-LEFT-standing-nurse-floor-basin-guide-RIGHT-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/LOCAL-current-room-LEFT-standing-nurse-floor-basin-guide-RIGHT-board.png",
+          "sha256": "4f89557d1214f5ff1509f78114e1a4189277a2a80d0a0a11c5406ec4217abe37",
+          "native_size": [
+            2790,
+            1254
+          ],
+          "role": "LEFT actual empty current tent / RIGHT new whole standing-nurse/sponge/front-floor-basin guide only"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-a9fa4678-2221-40c1-8b97-ffebbe95695f.png",
+      "native_output": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-native01.png",
+      "native_sha256": "0b0485290426c6734e63875f2312e07802936d225b1125b860acaad203c00c7c",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Own nurse15 STANDS, one gloved hand holds ONE porous washing sponge/other glove empty at own hip. ONE original basin moved from left prep place to floor IN FRONT of Daniel, feet dry floor behind basin. Petra departure/two empty garments and Daniel hands in front/intact opaque briefs preserved. Tool added thin outer frame and warm textured source paper despite no-frame/white request; internal-QA parent for paper/frame-only model correction, not author-rejected."
+    },
+    "index": "prompts/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-nurse-to-Petra-native02.png": {
+    "call": {
+      "attempt": 2,
+      "stage": "own-nurse15-level-LEFT-gaze-to-Petra",
+      "status": "successful-correction-unplaced",
+      "prompt": "prompts/P9W2-Petra-departs-both-garments-2026-12-12/02-own-nurse15-level-LEFT-gaze-to-departing-Petra.txt",
+      "submitted_prompt_sha256": "1bdc8b6f0ff04c31cd020f37a3a077c776207bea14f0ab60a7facf8d6a766a01",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png",
+          "sha256": "f0d22c1bf3ed46e59767861bb2cf0b43354b37ce4e265d08b111b0bdf9613ae9",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Actual native01 whole EDIT TARGET/internal-QA parent; correct only own nurse head/eye address to farther-left Petra"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own original LEFT"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "native_size": [
+            248,
+            260
+          ],
+          "role": "Exact SAME own LEFT head15; primary identity and near-level face axis; native crop of own whole15"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-5b6b1cde-8585-4b92-b336-d191c7607823.png",
+      "native_output": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-nurse-to-Petra-native02.png",
+      "native_sha256": "625fa0938745af2782ffe17e0b0264abbff4099ff443566895ae4afe999d2252",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Whole scene corrected from actual01 with original pen and own nurse15 LEFT head/whole board. Petra carries both empty garments/departure step, Daniel hands front/own wrist contact/intact opaque briefs fully worn, own nurse speaks toward farther-left Petra with near-level gaze rather than up toward nearby Daniel; both gloves on own lap. Final qualitative likeness/geometry review only, no global canon promotion, no native pixel-alpha/head/body edit. Other model regenerated pixels not identical."
+    },
+    "index": "prompts/P9W2-Petra-departs-both-garments-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png": {
+    "call": {
+      "attempt": 1,
+      "stage": "Petra-departs-both-garments-Daniel-hands-front",
+      "status": "successful-internal-QA-parent",
+      "prompt": "prompts/P9W2-Petra-departs-both-garments-2026-12-12/01-after-transfer-Petra-departs-Daniel-hands-front.txt",
+      "submitted_prompt_sha256": "00d7e56ab3c2b362668edd48bd0de695263ebca856d97ea97f66dcb21d32321c",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/P9W2-original-handoff-closed-tent-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/P9W2-original-handoff-closed-tent-native01.png",
+          "sha256": "bff6022c363eafed799d74e5ac6ff5038d06359be497f87f3e256696228d33f5",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact latest UNPLACED P9W2 native01 whole EDIT TARGET; author changes handoff to completed departure and nurse gaze/Daniel arms"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own LEFT speaking orientation, no14/16"
+        },
+        {
+          "path": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/LOCAL-current-empty-room-LEFT-new-after-transfer-guide-RIGHT-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/LOCAL-current-empty-room-LEFT-new-after-transfer-guide-RIGHT-board.png",
+          "sha256": "b1ca3b0b70e6c9aa13de557534d0dd803db90394213c1ee3b601a102901e2e69",
+          "native_size": [
+            2790,
+            1254
+          ],
+          "role": "LEFT actual empty current tent / RIGHT new after-transfer whole-pose/ownership/gaze guide only"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-65509a8a-c6bd-4137-90cf-df720e8f6698.png",
+      "native_output": "cache/codex/P9W2-Petra-departs-both-garments-2026-12-12/P9W2-Petra-departs-both-garments-native01.png",
+      "native_sha256": "f0d22c1bf3ed46e59767861bb2cf0b43354b37ce4e265d08b111b0bdf9613ae9",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Petra now alone carries two separate empty garments and steps toward actual closed entry; Daniel faces nurse with two empty hands at own abdomen/wrist contact. Both own nurse gloves on own lap. Nurse gaze still reads toward nearby Daniel, so retained internal-QA parent for targeted whole-scene head/eye correction, not an author rejection."
+    },
+    "index": "prompts/P9W2-Petra-departs-both-garments-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/P9W2-original-handoff-closed-tent-native01.png": {
+    "call": {
+      "attempt": 1,
+      "stage": "original-rear-handoff-closed-current-tent",
+      "status": "successful-next-scene-unplaced",
+      "prompt": "prompts/P9W2-closed-tent-original-handoff-2026-12-12/01-original-rear-handoff-closed-current-tent.txt",
+      "submitted_prompt_sha256": "a72dd4cc1eba16a033f75ecefb2b8b3a795c5bbdcb79060b2c2b1058f63551a7",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+          "sha256": "4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact ACTIVE author-approved original MODEL P9W2 whole EDIT TARGET/blocking/shared-empty-pair/intact worn briefs; no unplaced LOCAL cleaning variant"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME LEFT head/exact RIGHT mirror; use own LEFT speaking orientation, no14/16"
+        },
+        {
+          "path": "cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/LOCAL-current-empty-room-LEFT-new-square-handoff-guide-RIGHT-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/LOCAL-current-empty-room-LEFT-new-square-handoff-guide-RIGHT-board.png",
+          "sha256": "e5fdd7fd946f1fb1e52a5c22a05ca4c1980fdde8527e0950d3d6a37dfe422275",
+          "native_size": [
+            2790,
+            1254
+          ],
+          "role": "LEFT actual empty current tent / RIGHT new square rear-view/shared-empty-pair guide only"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-d89f225a-c33f-4c1e-88b9-131f9f1bdd9d.png",
+      "native_output": "cache/codex/P9W2-closed-tent-original-handoff-2026-12-12/P9W2-original-handoff-closed-tent-native01.png",
+      "native_sha256": "bff6022c363eafed799d74e5ac6ff5038d06359be497f87f3e256696228d33f5",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Actual original approved P9W2 whole MODEL edit; closed entrance/no outside figures, original rear-view handoff and original square camera. Daniel LEFT hand/Petra RIGHT bare hand share opposite corners of ONE old empty torn white pair, intact opaque white briefs fully worn at waist, own RIGHT injury side predominantly imageRIGHT; Petra LEFT bare hand holds one separate empty dark torn outer shorts, own short A-line skirt stays on body. Own nurse15 seated RIGHT/LEFT speaking with both empty gloves on OWN lap. Three own18-year-old adults/6 own hands/current one-seat no-cot tent/chests/towels/single lamp/one left preparation place. Larger tousled wavy masses present, a few tighter tips remain; no global hair/likeness promotion. Whole regenerated scene/other pixels not identical/no native pixel-alpha/body/head edits. One original independent nurse reply remains separate. Pending exact author review; live original MODEL, unplaced cleaning alternatives and global canons untouched.",
+      "tool_result_delivery": "functions result exceeded context; actual generated PNG recovered and visually inspected at original built-in saved path; no repeated generation"
+    },
+    "index": "prompts/P9W2-closed-tent-original-handoff-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-petra-separated-native01.png": {
+    "call": {
+      "attempt": 1,
+      "member": "petra",
+      "status": "successful-four-layer-decomposition-native-visually-reviewed-unplaced",
+      "transparent_background": true,
+      "prompt": "prompts/P9W2-four-separated-layers-2026-12-12/01-petra-registered-layer.txt",
+      "submitted_prompt_sha256": "ba41a55ddb10dc31a846abd320cd0623783389f5efbf98724501fed086d714b7",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact approved native02 sole EDIT TARGET/geometry/identity/prop ownership"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN ONLY for any concealed-area fill; no scene or identity replacement"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-b1b9648f-8054-4ef2-8775-79946e05e63e.png",
+      "native_output": "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-petra-separated-native01.png",
+      "native_sha256": "04db0f5479ced6112f66b797581fc3aacc54b8f336d2fd141c2c9b52ab0e57b0",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "occupied_alpha_bbox": [
+        0,
+        17,
+        1230,
+        1218
+      ],
+      "native_pixel_alpha_operations": 0,
+      "exact_requested_full_canvas_registration_returned": true,
+      "qa": "Actual built-in extraction/inpaint. Whole native/alpha preserved byteexact; generated silhouette/ink may differ from approved whole parent. Uniform whole-object registration in XML only; no local head/body surgery. Original whole parent remains immutable."
+    },
+    "index": "prompts/P9W2-four-separated-layers-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-nurse-separated-native01.png": {
+    "call": {
+      "attempt": 3,
+      "member": "nurse",
+      "status": "successful-four-layer-decomposition-native-visually-reviewed-unplaced",
+      "transparent_background": true,
+      "prompt": "prompts/P9W2-four-separated-layers-2026-12-12/03-nurse-registered-layer.txt",
+      "submitted_prompt_sha256": "112b3b1ab36932e2f6c4f330ee49d8f03758fe9a6f6efd467b1d4f9ea36cebcd",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact approved native02 sole EDIT TARGET/geometry/identity/prop ownership"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN ONLY for any concealed-area fill; no scene or identity replacement"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-fc367082-7032-41e1-a111-db137d060f6b.png",
+      "native_output": "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-nurse-separated-native01.png",
+      "native_sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52",
+      "native_size": [
+        1133,
+        1388
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "occupied_alpha_bbox": [
+        213,
+        122,
+        1116,
+        1370
+      ],
+      "native_pixel_alpha_operations": 0,
+      "exact_requested_full_canvas_registration_returned": false,
+      "qa": "Actual built-in extraction/inpaint. Whole native/alpha preserved byteexact; generated silhouette/ink may differ from approved whole parent. Uniform whole-object registration in XML only; no local head/body surgery. Original whole parent remains immutable."
+    },
+    "index": "prompts/P9W2-four-separated-layers-2026-12-12/index.json"
+  },
+  "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-daniel-separated-native01.png": {
+    "call": {
+      "attempt": 2,
+      "member": "daniel",
+      "status": "successful-four-layer-decomposition-native-visually-reviewed-unplaced",
+      "transparent_background": true,
+      "prompt": "prompts/P9W2-four-separated-layers-2026-12-12/02-daniel-registered-layer.txt",
+      "submitted_prompt_sha256": "459765bbf621af13cffdcde7869e92f445f4838a84d95281afbbd48bf6111657",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+          "sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "role": "Exact approved native02 sole EDIT TARGET/geometry/identity/prop ownership"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN ONLY for any concealed-area fill; no scene or identity replacement"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-d56da0e6-e1ae-4a60-a8f4-9d45ef6ac949.png",
+      "native_output": "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-daniel-separated-native01.png",
+      "native_sha256": "784003f665ee19ae5fe74e4f212e654535ae1519d200df1f46f0886d9b8ad68a",
+      "native_size": [
+        1133,
+        1388
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "occupied_alpha_bbox": [
+        0,
+        21,
+        1105,
+        1371
+      ],
+      "native_pixel_alpha_operations": 0,
+      "exact_requested_full_canvas_registration_returned": false,
+      "qa": "Actual built-in extraction/inpaint. Whole native/alpha preserved byteexact; generated silhouette/ink may differ from approved whole parent. Uniform whole-object registration in XML only; no local head/body surgery. Original whole parent remains immutable."
+    },
+    "index": "prompts/P9W2-four-separated-layers-2026-12-12/index.json"
+  }
+}

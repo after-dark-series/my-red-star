@@ -4,6 +4,7 @@ from pathlib import Path
 
 from PIL import Image
 from render import xml
+from render import assets
 from .composition import render_preview, atomic_bytes
 from . import lazura_types
 
@@ -18,6 +19,8 @@ def install(root, page, window, raw, source_mode, *, python=False, wash_type='so
         suffix = '' if variant == 1 else f'-{variant:02d}'
         relative = f'03_composition/lazura/{spread}/{prefix}{suffix}-{source_mode}.png'
         target = xml.confined(root, relative)
+        if assets.occupied(root, target):
+            continue
         target.parent.mkdir(parents=True, exist_ok=True)
         try:
             with target.open('xb') as out:
@@ -32,7 +35,7 @@ def existing_or_install(root, page, window, raw, source_mode, result, *, python=
     """A completed worker already owns one canonical PNG; imports must reuse it."""
     output = result.get('output', '')
     if output.startswith('03_composition/lazura/'):
-        path = xml.confined(root, output)
+        path = assets.resolve(root, output)
         if path.read_bytes() != raw:
             raise ValueError('Kanonický PNG lazury se změnil.')
         return output

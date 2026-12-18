@@ -1,0 +1,158 @@
+{
+  "status": "UNPLACED own nurse15 independent02 matched to exact stronger-abrasion Daniel04 in TWO separately editable native layers, no page placement/art approval",
+  "actual_builtin_calls": 2,
+  "actual_direct_image_uses": 9,
+  "actual01_internal_QA_parent_not_author_rejected": true,
+  "actual01_foreign_patient_calf_fragment_preserved_in_parent_only": true,
+  "actual02_model_alpha_repair": true,
+  "native": {
+    "path": "cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-own-nurse15-rear-kneeling-washes-ONLY-native02.png",
+    "sha256": "6ac1de4c7b917d0f0365a568ef82c4ebb5716b317e4abff2da84e417a425b893",
+    "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-436d7adf-c923-4715-8b08-f98818e3dbfe.png",
+    "byteexact_copy": true,
+    "native_size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "alpha_zero_pixels": 793773,
+    "alpha_nearopaque_pixels": 726952,
+    "native_pixel_alpha_operations": 0,
+    "exact_opaque255_claimed": false
+  },
+  "foreign_strip_actual_alpha_sample": {
+    "native_point": [
+      870,
+      700
+    ],
+    "before01_alpha": 253,
+    "after02_alpha": 0
+  },
+  "visual_review": {
+    "OWN_nurse15_rear_kneeling": true,
+    "whole_own_head_low_bun_uniform_folded_legs_two_boots": true,
+    "two_own_gloves_one_owned_porous_sponge": true,
+    "no_patient_or_basin_in_nurse_sprite": true,
+    "sponge_contacts_Daniel_RIGHT_outer_calf_abrasion": true,
+    "other_glove_supports_same_leg_lower": true,
+    "other_regenerated_pixels_not_identical": true,
+    "no_headpaste_or_native_pixel_alpha_cleanup": true,
+    "no_calibrated_likeness_anatomy_or_exact_contact_geometry_claim": true
+  },
+  "placement": {
+    "canvas_size": [
+      1800,
+      1700
+    ],
+    "native_sources_untouched": true,
+    "part_deformation": false,
+    "scale_or_rotation": false,
+    "layers_bottom_to_top": [
+      {
+        "name": "Daniel04",
+        "source": "cache/codex/P9W5-Daniel-front-leg-basin-independent-2026-12-13/P9W5-Daniel-BOTH-front-legs-STRONGER-RIGHT-ABRASIONS-native04.png",
+        "sha256": "2a8534e427357a6e5dcb2c5edcc1708302276a7e0992927b40e23e921867d8f3",
+        "native_size": [
+          1024,
+          1536
+        ],
+        "whole_uniform_transform": {
+          "x": 750,
+          "y": 0,
+          "scale": 1
+        }
+      },
+      {
+        "name": "nurse02",
+        "source": "cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-own-nurse15-rear-kneeling-washes-ONLY-native02.png",
+        "sha256": "6ac1de4c7b917d0f0365a568ef82c4ebb5716b317e4abff2da84e417a425b893",
+        "native_size": [
+          1024,
+          1536
+        ],
+        "whole_uniform_transform": {
+          "x": 100,
+          "y": 110,
+          "scale": 1
+        }
+      }
+    ],
+    "contact_samples": [
+      {
+        "kind": "sponge",
+        "nurse_native": [
+          930,
+          623
+        ],
+        "study_canvas": [
+          1030,
+          733
+        ],
+        "Daniel_native": [
+          280,
+          733
+        ],
+        "nurse_alpha": 251,
+        "Daniel_alpha": 253
+      },
+      {
+        "kind": "support-glove",
+        "nurse_native": [
+          905,
+          773
+        ],
+        "study_canvas": [
+          1005,
+          883
+        ],
+        "Daniel_native": [
+          255,
+          883
+        ],
+        "nurse_alpha": 250,
+        "Daniel_alpha": 253
+      }
+    ],
+    "manual_contact_alignment_visual_QA": true,
+    "no_exact_anatomy_or_contact_calibration_claim": true,
+    "nurse_foreign_patient_strip_removed_by_actual_second_model_call": true,
+    "ORA_layer_count": 2,
+    "ORA_embedded_natives_byteexact": true,
+    "ORA_merged_RGBA_exact": true,
+    "ORA": "exports/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-Daniel04-and-kneeling-nurse02-TWO-native-layers.ora",
+    "preview": "cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-Daniel04-nurse02-TWO-layer-final-white.png",
+    "no_page_placement": true,
+    "no_paper_frame_lettering_background_layers": true
+  },
+  "two_layer_ORA": {
+    "path": "exports/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-Daniel04-and-kneeling-nurse02-TWO-native-layers.ora",
+    "sha256": "253eb55ed550dda084af3d36d478038426b3fc70e40439321e8ba3b8bd112c9e",
+    "layer_count": 2,
+    "embedded_both_natives_byteexact": true,
+    "merged_RGBA_verified": true,
+    "transforms_translation_only": true,
+    "Daniel_native_unchanged_after_nurse_creation": true,
+    "no_frame_paper_lettering_background_layers": true
+  },
+  "native_export": "exports/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-own-nurse15-rear-kneeling-washes-ONLY-native02.png",
+  "preview": "cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-Daniel04-nurse02-TWO-layer-final-white.png",
+  "Daniel_creation_index": "prompts/P9W5-Daniel-front-leg-basin-independent-2026-12-13/index.json",
+  "this_author_turn_new_model_calls": 3,
+  "this_author_turn_direct_uses": 14,
+  "guide_model_calls": 0,
+  "all_prior_real_creations_and_immutable_native_sources_preserved": true,
+  "controlled_files_checked": 662,
+  "controlled_files_exact": true,
+  "external_drift_preserved_without_rewrite": [],
+  "activation": false,
+  "new_snapshots": 0,
+  "live_XML_catalog_lineage_globalcanon_task_writes": 0,
+  "usage_file_task_writes": 0,
+  "page_placement_selected": false,
+  "effective_ppi_unassigned": true,
+  "production_print_approved": false
+}

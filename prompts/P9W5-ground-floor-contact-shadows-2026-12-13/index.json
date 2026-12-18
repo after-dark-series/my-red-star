@@ -1,0 +1,94 @@
+{
+  "task": "P9W5-ground-floor-contact-shadows-2026-12-13",
+  "mode": "built-in image_gen",
+  "author_request": "Ten lavor se vznáší ? Nebo doplň podlahu",
+  "calls": [
+    {
+      "prompt": "prompts/P9W5-ground-floor-contact-shadows-2026-12-13/01-floor-only-grounded-basin-and-nurse.txt",
+      "submitted_prompt_sha256": "a50defa6ee762aa535bc340f96a5a593c7827f87bc85e800396c05eb9e031ef5",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-perspective-foreground1p5-review1100.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-nurse-kneeling-washes-independent-2026-12-13/P9W5-perspective-foreground1p5-review1100.png",
+          "sha256": "b324e235b2a734144199ffa931546e7ce63aa4ed739fb2dc96bdbdc9841abb73"
+        },
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd"
+        }
+      ],
+      "attempt": 1,
+      "status": "successful-internal-QA",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-c98624c5-a832-497d-8bf6-2bf7895987c2.png",
+      "native_output": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native01.png",
+      "native_sha256": "cb39533c4d0dfc3ca3eda7e30a82810ed7ff683041ceec0da4c70d2e9829886b",
+      "native_size": [
+        1272,
+        1237
+      ],
+      "mode": "RGBA",
+      "native_pixel_alpha_operations": 0,
+      "transparent_background_requested": true,
+      "qa": "Actual successful floor-only parent, thin basin contact shadow is about39 review px below true metal bottom, creates floating white gap; correct with next actual model call. Native parent retained unmodified, not author-rejected.",
+      "prompt_file_sha256": "df59d9e4ad364fec5c3215eb0ea475c710fac74ff75dc1767f41ed8573f767f8"
+    },
+    {
+      "prompt": "prompts/P9W5-ground-floor-contact-shadows-2026-12-13/02-basin-shadow-direct-under-bottom.txt",
+      "submitted_prompt_sha256": "66a35066a85cef78f5edd01533d6153cb6f306ea376476c1368570a27aeab7c9",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native01.png",
+          "sha256": "cb39533c4d0dfc3ca3eda7e30a82810ed7ff683041ceec0da4c70d2e9829886b"
+        },
+        {
+          "path": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-under-exact-two-layers-review1100.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-under-exact-two-layers-review1100.png",
+          "sha256": "f16acb6dd74a4f22cba77f8102b99af35a364c7c7bfe97adc8f721154bbcd1b3"
+        }
+      ],
+      "attempt": 2,
+      "status": "successful-unplaced",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-cff36209-e030-44ad-94ee-6f7ecc8d1c0c.png",
+      "native_output": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native02.png",
+      "native_sha256": "547ecf9b55e84af7f1682d59c88de697172bab557f558a2121f2f36b13268965",
+      "native_size": [
+        1272,
+        1236
+      ],
+      "mode": "RGBA",
+      "native_pixel_alpha_operations": 0,
+      "transparent_background_requested": true,
+      "prompt_file_sha256": "d3bcd83f51912e586657092fed6d445f25b174185bbf5896b6ebb2bc417dcffb",
+      "qa": "Floor-only native02 successful. Actual returned1272x1236, not requested1272x1237; no resize repair. Model did not move basin shadow enough. Entire uniform floor layer translated0,-95 on study canvas to register shadow directly under unchanged basin; no local pixel-alpha edits or part movement. Nurse-side prior shadow mostly occluded by unchanged foreground. Other regenerated floor pixels are not bit-identical."
+    }
+  ],
+  "activation": false,
+  "author_art_approval": false,
+  "production_print_approval": false,
+  "actual_calls": 2,
+  "actual_direct_image_uses": 6,
+  "final_native": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native02.png",
+  "review_status": "UNPLACED grounded floor02 independent third layer, pending author review",
+  "native_export": "exports/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-floor-contact-shadows-native02.png",
+  "final_preview": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-grounded-floor-final-white02.png",
+  "review_preview": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-grounded-floor-final-review1100.png",
+  "checker_preview": "cache/codex/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-grounded-floor-final-checker02.png",
+  "three_layer_ORA": "exports/P9W5-ground-floor-contact-shadows-2026-12-13/P9W5-Daniel04-nurse02-floor02-THREE-editable-layers.ora",
+  "placement": "00_draft/archive/P9W5-ground-floor-contact-shadows-2026-12-13/placement-final02.json",
+  "native_pixel_alpha_operations": 0,
+  "new_snapshots": 0,
+  "live_XML_catalog_lineage_globalcanon_task_writes": 0,
+  "usage_file_task_writes": 0
+}

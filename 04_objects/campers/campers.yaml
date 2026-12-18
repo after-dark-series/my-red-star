@@ -1,0 +1,38 @@
+version: 2
+name: Ostatní brigádníci
+kind: object
+path_base: repository
+styles:
+  foglar:
+    P5W1-worker-left-own-canon-independent-native02-white-base-LOCAL01:
+      image: 04_objects/campers/foglar/p5w1-campers.png
+      description: LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky, kresby a alfa.
+      status: generated
+      canonical: false
+      provenance:
+        operation: LOCAL white-base
+        task: Neutral-white-sources-shared-paper-filter-2026-12-17
+        actual_LOCAL_parent: 04_objects/campers/foglar/P5W1-worker-left-own-canon-independent-native02.png
+        parent_sha256: 9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77
+        output_sha256: bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da
+        recipe: 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77.json
+        profile: docs/ink-white-base-profile.json
+        new_MODEL_calls: 0
+        actual_LOCAL_parent_available: false
+        actual_LOCAL_parent_cleanup_record: 00_draft/archive/campers-active-only-cleanup-2026-12-18/verification-final.json
+    P5W1-worker-right-own-canon-independent-native02-white-base-LOCAL01:
+      image: 04_objects/campers/foglar/p5w1-campers-02.png
+      description: LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky, kresby a alfa.
+      status: generated
+      canonical: false
+      provenance:
+        operation: LOCAL white-base
+        task: Neutral-white-sources-shared-paper-filter-2026-12-17
+        actual_LOCAL_parent: 04_objects/campers/foglar/P5W1-worker-right-own-canon-independent-native02.png
+        parent_sha256: 947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22
+        output_sha256: 934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f
+        recipe: 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22.json
+        profile: docs/ink-white-base-profile.json
+        new_MODEL_calls: 0
+        actual_LOCAL_parent_available: false
+        actual_LOCAL_parent_cleanup_record: 00_draft/archive/campers-active-only-cleanup-2026-12-18/verification-final.json

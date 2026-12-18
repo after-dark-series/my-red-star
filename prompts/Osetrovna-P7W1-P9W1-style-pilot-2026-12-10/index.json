@@ -1,0 +1,142 @@
+{
+  "task": "Osetrovna-P7W1-P9W1-style-pilot-2026-12-10",
+  "mode": "built-in image_gen",
+  "scope": "First medical-scene pilot P7W1; existing P9W1 approved/style direction; all active pages kept until exact image review",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W1-current-art-neutral.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W1-current-art-neutral.png",
+          "sha256": "136d67fb85a1bc98ba70de2711be244f40a672acb5dcaebdff4cfd09bb48760d",
+          "native_size": [
+            758,
+            713
+          ],
+          "mode": "RGBA",
+          "role": "EDIT TARGET / composition-camera-action-clothes only; old likeness and old uniform pen are replaced"
+        },
+        {
+          "path": "03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "role": "Author-approved PRIMARY style / current Daniel and Petra face continuity / ink / paper only; do not copy this later scene or undressing"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "role": "Original selective rough pen and black shadow masses ONLY; ignore old identities, poses and medical action"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "mode": "RGB",
+          "role": "Current own D/P/Spike whole-members plus SAME native own-head identity board. Adela is not cast."
+        }
+      ],
+      "prompt": "prompts/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/01-P7W1-arrival-style-transfer.txt",
+      "native_output": "cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W1-P9W1-ink-native01.png",
+      "sha256": "522af0a456b46bd16dc23c4dc490c48e5d0b71d60ef3a8e6f35b7165ef33042b",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-b1c81260-f594-4aed-b080-615d23742da1.png",
+      "native_pixel_alpha_operations": 0
+    },
+    {
+      "attempt": 2,
+      "status": "successful",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W2-current-art-neutral.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W2-current-art-neutral.png",
+          "sha256": "1b0cf52c3c1051c65f63b19109153b550b6aaf27063950aafa230a9d8c399d72",
+          "native_size": [
+            758,
+            713
+          ],
+          "mode": "RGBA",
+          "role": "EDIT target: original action/camera/clothes only"
+        },
+        {
+          "path": "03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "role": "PRIMARY author-approved pen/paper/identity continuity; no later action transfer"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "role": "Original ink technique only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "mode": "RGB",
+          "role": "Current own D/P/Spike whole and SAME-head identity board"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+          "native_size": [
+            1296,
+            1536
+          ],
+          "mode": "RGB",
+          "role": "Current own nurse15 whole and SAME-head identity"
+        }
+      ],
+      "prompt": "prompts/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/02-P7W2-first-conversation-style-transfer.txt",
+      "native_output": "cache/codex/Osetrovna-P7W1-P9W1-style-pilot-2026-12-10/P7W2-P9W1-ink-native01.png",
+      "sha256": "4dff8669b04dd9466cd5fcc35684e072eaa4f9a8a86d1f1796873f1b215e471e",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-1951df2a-b92e-4753-bdc0-cebd2aa3be64.png"
+    }
+  ],
+  "actual_calls": 2,
+  "actual_direct_image_uses": 9,
+  "successful_outputs": 2,
+  "canonical_writes": false
+}

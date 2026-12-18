@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8770/page/9?format=png&max_size=0",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 4788408,
+      "sha256": "db99e2803daabdf5ff59dc9f89742fa76adedb22f8e5afef80785c88b4510031",
+      "equals_current_print_RGBA": true
+    },
+    {
+      "url": "http://127.0.0.1:8770/mac/page/9/window/2",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1789,
+      "sha256": "ffacd354df2b3f11319a33516f46eb8294ea7e8acf10786e34a029330e36c26f"
+    }
+  ],
+  "print_png_sha256": "db99e2803daabdf5ff59dc9f89742fa76adedb22f8e5afef80785c88b4510031",
+  "live_page9_sha256": "7ac286250f202f13056cf9c4ac1089a5c5e656f3ff09b11a45d383381892082e"
+}

@@ -1,0 +1,35 @@
+{
+  "operation": "LOCAL renderer assembly of FOUR actual native/LOCAL views on original300-grid aperture",
+  "output": "03_composition/foglar/008_009/P9W2-four-independent-shading-A-cleaned-layers-LOCAL02.png",
+  "sha256": "b0297a021ed2aed1e604c2d20c0a29cd297ab96a6b327fbe4c83d854ae4753f7",
+  "size": [
+    758,
+    713
+  ],
+  "source_views": [
+    "<?xml version='1.0' encoding='utf-8'?>\n<layer key=\"P9W2-approved-separated-background01\" id=\"P9W2-approved-separated-background01\" window=\"P9W2\" image=\"04_objects/tent/foglar/P9W2-closed-tent-basin-separated-native01.png\" x=\"908.0\" y=\"83.0\" scale=\"0.6044657097288676\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" label=\"Schváleno — pozadí stanu a lavor\" layersDisabled=\"false\">\n  <nativeSize width=\"1254\" height=\"1254\" />\n  <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n</layer>\n    \n",
+    "<?xml version='1.0' encoding='utf-8'?>\n<layer key=\"P9W2-approved-separated-petra01\" id=\"P9W2-approved-separated-petra01\" window=\"P9W2\" image=\"04_objects/petra/foglar/P9W2-departing-two-garments-separated-native01.png\" x=\"904.9776714513557\" y=\"156.0289734745059\" scale=\"0.4968729760651425\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" label=\"Schváleno — Petra odchází s oběma kusy oděvu\" layersDisabled=\"false\">\n  <nativeSize width=\"1254\" height=\"1254\" />\n  <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n  <clipPolygon>\n    <point x=\"914.4182579965934\" y=\"189.31946287087044\" />\n    <point x=\"1217.5107733963305\" y=\"189.31946287087044\" />\n    <point x=\"1217.5107733963305\" y=\"751.7796717766118\" />\n    <point x=\"914.4182579965934\" y=\"751.7796717766118\" />\n  </clipPolygon>\n</layer>\n    \n",
+    "<?xml version='1.0' encoding='utf-8'?>\n<layer key=\"P9W2-approved-separated-daniel01\" id=\"P9W2-approved-separated-daniel01\" window=\"P9W2\" image=\"04_objects/daniel/foglar/P9W2-separated-upper-long-shading-A-cleaned-PythonLOCAL06d.png\" x=\"1004.11004784689\" y=\"99.94509323718603\" scale=\"0.5142255682290603\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" label=\"LOCAL — Daniel, odstraněné horní dlouhé šrafy A\" layersDisabled=\"false\">\n  <nativeSize width=\"1133\" height=\"1388\" />\n  <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n  <clipPolygon>\n    <point x=\"1220.0847865030953\" y=\"145.7111688095724\" />\n    <point x=\"1371.7813291306682\" y=\"145.7111688095724\" />\n    <point x=\"1371.7813291306682\" y=\"802.3772194380824\" />\n    <point x=\"1220.0847865030953\" y=\"802.3772194380824\" />\n  </clipPolygon>\n</layer>\n    \n",
+    "<?xml version='1.0' encoding='utf-8'?>\n<layer key=\"P9W2-approved-separated-nurse01\" id=\"P9W2-approved-separated-nurse01\" window=\"P9W2\" image=\"04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png\" x=\"1100.22009569378\" y=\"144.5120698510529\" scale=\"0.4712783499581002\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" label=\"Schváleno — zdravotnice15 stojí s houbou\" layersDisabled=\"false\">\n  <nativeSize width=\"1133\" height=\"1388\" />\n  <clip x0=\"908\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n  <clipPolygon>\n    <point x=\"1418.8042602654557\" y=\"201.53675019598302\" />\n    <point x=\"1626.638012596978\" y=\"201.53675019598302\" />\n    <point x=\"1626.638012596978\" y=\"790.6346876436082\" />\n    <point x=\"1418.8042602654557\" y=\"790.6346876436082\" />\n  </clipPolygon>\n</layer>\n    \n"
+  ],
+  "source_files": [
+    {
+      "path": "04_objects/tent/foglar/P9W2-closed-tent-basin-separated-native01.png",
+      "sha256": "baf67e723e800037629b36c95ada26efcdb4e825e464c7637c6496e369f391cb"
+    },
+    {
+      "path": "04_objects/petra/foglar/P9W2-departing-two-garments-separated-native01.png",
+      "sha256": "04db0f5479ced6112f66b797581fc3aacc54b8f336d2fd141c2c9b52ab0e57b0"
+    },
+    {
+      "path": "04_objects/daniel/foglar/P9W2-separated-upper-long-shading-A-cleaned-PythonLOCAL06d.png",
+      "sha256": "ba7e492d43cfe990a0fe98d2a1be8c741a4136ed32001f533ddd43b1dd6e3dc2"
+    },
+    {
+      "path": "04_objects/nurse/foglar/P9W2-standing-sponge-separated-native01.png",
+      "sha256": "7d0948ec28579573030ef831e345dd3da9690336570000bb0fad3be65dc2ec52"
+    }
+  ],
+  "frame_paper_lettering_excluded": true,
+  "new_MODEL_calls": 0
+}

@@ -1,0 +1,90 @@
+{
+  "kind": "LOCAL deterministic Python native-grid clothing-line erasure",
+  "author_request": "Odmaz pythonem skill opatrně kalhotky",
+  "source": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+  "source_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-09-LOCAL.png",
+  "sha256": "81b8f7f4f3208af191947009cd530df08cfc2ff353fc0f4a749c153edab29ad8",
+  "selected_actual_helper_result": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v4.png",
+  "selected_actual_helper_result_sha256": "81b8f7f4f3208af191947009cd530df08cfc2ff353fc0f4a749c153edab29ad8",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_exact": true,
+  "all_changed_pixels_RGB": [
+    255,
+    255,
+    255
+  ],
+  "source_resampled": false,
+  "new_anatomy_drawn": false,
+  "head_or_body_pasted": false,
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "actual_local_cleanup_executions": [
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v2.png",
+      "sha256": "a33f71d3c3b28fc97b9d38bae3ce612d9ef83fa639307eec34ad12bf4a7e8534",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v2.json",
+      "recipe_sha256": "bf2234490d207a7cde9309e0cb51d37bf5535f489e4ae6e5e20ef9d8032ea308",
+      "selected_working": false,
+      "review": "intermediate cleanup QA",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v3.png",
+      "sha256": "9cfb28836384c433177acd76d663f9c47e7791e87d9a677e2281095489c523f8",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v3.json",
+      "recipe_sha256": "e736aab28c6a804997e334e6a0ffc96394648a11967ed5591094297bdb90f5da",
+      "selected_working": false,
+      "review": "intermediate cleanup QA",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v4.png",
+      "sha256": "81b8f7f4f3208af191947009cd530df08cfc2ff353fc0f4a749c153edab29ad8",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v4.json",
+      "recipe_sha256": "aa3fa866e84abf03bbd15c166d9ab81bc3ca49f70b7f471e1d2d06dce880dd1e",
+      "selected_working": true,
+      "review": "v2 visible residual gray edges; v3 clean but anatomical AA protection strengthened in v4; v4 selected",
+      "actual_MODEL_calls": 0
+    }
+  ],
+  "actual_LOCAL_executions": 3,
+  "published_final_LOCAL_variant": 1,
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_file_uses": 0,
+  "mask": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/target-mask-v4.png",
+  "mask_sha256": "4b806750e345d5a995ea78d0d4db3285b188c7de09028e19650ccc257ffa111b",
+  "protection_mask": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/protect-mask-v4.png",
+  "protection_mask_sha256": "35dff229fa19476722e8235754a4cb36072d4a81b7a632ba0ff46794e0d35608",
+  "effective_mask": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/effective-mask-v4.png",
+  "effective_mask_sha256": "60a4b1c99051ff1862770ce3fc05dc963053581e23594f784757a8b40a1eac13",
+  "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v4.json",
+  "changed_pixels": 11914,
+  "changed_bbox": [
+    543,
+    570,
+    782,
+    749
+  ],
+  "outside_effective_mask_RGB_exact": true,
+  "all_protected_anatomical_pixels_exact": true,
+  "target_window": null,
+  "page_placement": false,
+  "new_pixel_global_canon_print_approval": false
+}

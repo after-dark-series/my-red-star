@@ -1,0 +1,69 @@
+{
+  "attempt": 2,
+  "stage": "whole-contact-refinement-to-original-tent-ink",
+  "status": "successful-ink-internal-QA-wrist-strip-not-fixed",
+  "prompt": "prompts/P8W1-new-tent-preparation-and-waist-check-2026-12-12/02-contact-refined-original-tent-ink.txt",
+  "submitted_prompt_sha256": "6e788065b028968d7908fee297f853baf852b60cd8c598c18c3f0a44f3f151a5",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-contact-construction-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-contact-construction-native01.png",
+      "sha256": "a56021ca3f2bb79bb56d96cf0a190ba2f8e9184bad4f46a9d329784831e5c4d9",
+      "native_size": [
+        1844,
+        853
+      ],
+      "role": "Actual whole construction geometry; remove erroneous waistband-to-wrist strip/contact during final"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original PRIMARY PEN only"
+    },
+    {
+      "path": "03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+      "sha256": "dad0cd5b82643ecb8a91f553c8d564fb04d3e23b4fc855ea2c5fbabe931b247b",
+      "native_size": [
+        1843,
+        853
+      ],
+      "role": "Exact ACTIVE P7W5 corrected own proportions/room/injuries/dark wardrobe continuity"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "OWN DPS whole/SAME heads identity/body only"
+    },
+    {
+      "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+      "native_size": [
+        1272,
+        1536
+      ],
+      "role": "OWN nurse15 whole/original SAME head plus exact SAME native RIGHT mirror"
+    }
+  ],
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-88fd1f18-ca0e-4ee1-9e61-9b00be21ed18.png",
+  "native_output": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-original-ink-native02.png",
+  "native_sha256": "93fdd5168d0cab926a13da81f7bf6baea47395097dd6043c7af7d80070c89280",
+  "native_size": [
+    1844,
+    853
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "Original economical pen/dark wardrobe/right injury map/three actions retained qualitatively, but erroneous waistband-to-wrist strip persists. Retained actual internalQA parent, not final or author-rejected. Next whole-scene edit changes Daniel own RIGHT forearm upward across upper chest to clear the lateral waist completely and separates gloved fingertips at actual side seam."
+}

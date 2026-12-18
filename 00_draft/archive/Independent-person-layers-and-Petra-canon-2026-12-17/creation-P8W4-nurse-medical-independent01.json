@@ -1,0 +1,109 @@
+{
+  "key": "P8W4-nurse-medical-independent01",
+  "window": "P8W4",
+  "page": 8,
+  "owner": "nurse",
+  "subject": "nurse",
+  "unit": "nurse",
+  "instruction": "VPŘEDU VLEVO stojí a obrací hlavu doleva k Petře, obě vlastní připojené paže nízko/u zápěstí podle původního zdroje; vlastní tmavý nízký drdol a světlé košilové šaty s křížem. Bez stolu/umyvadla.",
+  "sourcekey": "P8W4",
+  "old_layer_key": "P8W4-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W4-economical-Daniel-active",
+    "id": "P8W4-economical-Daniel-active",
+    "window": "P8W4",
+    "image": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png",
+    "x": "907.026748971193",
+    "y": "871",
+    "scale": "0.586831275720165",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png",
+  "parent_sha256": "fa172e545c95df3e202131a832408c94a0e9df14fe8a6d8b5e7cc1aa7d107731",
+  "parent_native_size": [
+    1295,
+    1215
+  ],
+  "output": "04_objects/nurse/foglar/P8W4-nurse-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-nurse-medical-independent01.txt",
+  "prompt_sha256": "5df9d7abc7c7e333f95a01212d0bdbf3b10f37ecb96c7b7257951ccf8a2917dd",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W4-nurse-medical-independent01-1-P8W4-economical-own-Daniel-native01.png",
+      "sha256": "fa172e545c95df3e202131a832408c94a0e9df14fe8a6d8b5e7cc1aa7d107731",
+      "bytes": 2761315,
+      "native_size": [
+        1295,
+        1215
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W4-nurse-medical-independent01-2-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "bytes": 1566387,
+      "native_size": [
+        1352,
+        1616
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W4-nurse-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W4-nurse-medical-independent01-4-nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "bytes": 96362,
+      "native_size": [
+        248,
+        260
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "eeb415ac0a0b550a8a8fcfcd386f673a06d27eedf1cf9a6ef2c60add87d3b87e",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-2e3b32da-88bd-4fbb-b7d9-82317539f6d0.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

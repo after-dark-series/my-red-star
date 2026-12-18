@@ -1,0 +1,7 @@
+$kind: http-request
+name: 124 watercolor-get
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor'
+method: GET
+order: 124000
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

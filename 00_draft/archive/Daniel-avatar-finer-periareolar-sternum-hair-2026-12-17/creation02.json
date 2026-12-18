@@ -1,0 +1,71 @@
+{
+  "task": "Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17",
+  "author_exact": "Ale mně na tom něco nesedí. Já bych zkusil ještě jednou toho avatara s tím, že to ochlupení je jemnější a spíš silnější kolem bradavek. A kolem prostředku hrudě. A na hrudí jemnější. Takže teď je naopak jako úplně vynechaný kolem bradavek, což podle mě neodpovídá reálné fyziologii",
+  "operation": "builtin Imagegen whole EDIT actual12; keep new periareolar/sternum density and refine only very thin black-ink hair legibility",
+  "actual_MODEL_parent": "cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/native12-QA.png",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/native12-QA.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/native12-QA.png",
+      "sha256": "e3597543d19dcab18f6da4872732d21f108e1401db5426001b5aed1c1ddd4901",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1467800,
+      "role": "ACTUAL MODEL EDIT PARENT new whole avatar12,1 native component"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/inputs/02-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "current own WHOLE+SAME HEAD identity only,2 native components"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/inputs/03-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN,1 native component"
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 4,
+  "prompt": "prompts/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/02-fine-black-ink-legibility-same-density-map.txt",
+  "prompt_sha256": "3f50a2fe4d96923c2cbfef2a8d30936a2bae43a88cf019a46a6f56fa42f8fac6",
+  "previous10_before_comparison_only": "04_objects/daniel/foglar/daniel-canon-chest-hair-scuffs-shorts-native10.png",
+  "previous10_and11_NOT_parent_or_input": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "scope": "one avatar review TRY, no new page replacements or automatic master adoption",
+  "output": "04_objects/daniel/foglar/Daniel-own-avatar-finer-nipple-sternum-chest-hair-native13.png",
+  "sha256": "7096de607416eafb8e92bebf7b655cdaf7deaea264e641ab06bac3f445751412",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-4fbf49a8-18b3-428f-ac15-00c95a47447d.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "finer-periareolar-sternum-chest-hair-avatar-proposal",
+    "qualitative": "Overall finer and sparser chest hair, soft local concentrations near both nipples and center sternum, lighter across broad pectoral surfaces; no broad empty nipple halos. Black-line legibility refined on actual12, density and preservation qualitative rather than measured. Whole own avatar/pose/glasses/head hair/clothes/shoes/right dry abrasions retained qualitatively.",
+    "limits": "Entire MODEL image edit, not pixel-exact outside-patch retention or calibrated physiology. One avatar review TRY, no master/page/print approval inferred."
+  }
+}

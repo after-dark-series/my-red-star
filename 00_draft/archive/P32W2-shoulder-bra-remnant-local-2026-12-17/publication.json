@@ -1,0 +1,59 @@
+{
+  "status": "DISABLED_REVIEW_SAVED",
+  "candidate": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+  "layer_key": "P32W2-next-shoulder-bra-remnant-clean-review-LOCAL23",
+  "actual_MODEL_calls": 0,
+  "new_MODEL_snapshots": 0,
+  "new_LOCAL_snapshots": 1,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+      "sha256": "91c60caa71d83bc986d9a1bf432ee56b2dcf41f3e8b14bcb321c353b79305ae5",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "live_selection_unchanged": true,
+  "new_native_resampling_or_anatomy": false,
+  "changed_pixels": 65,
+  "changed_bbox": [
+    805,
+    403,
+    819,
+    422
+  ],
+  "changes": {
+    "orchestrator/raster_provenance.xml": {
+      "before_sha256": "094f72dd3ce00891e72a5ce32d9423b3b626380c2d2ee767502ba2f30d0097af",
+      "after_sha256": "07db1cb4ea93b0d13e4d2401d515d775fae1222ee3102cdee67a7510a6f241e5"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before_sha256": "cd3ae37e2413852c7aa9c63dd83568fd5d831ee6b1bf2c2e71b1d7941e0c08ce",
+      "after_sha256": "92ba49d249aa6cbacbc815aae303395e11a559ab229ca66b1bd2fab5520e4a2b"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before_sha256": "030b81e7f09069773eea2bc3d94393ae161adc9f55e0bce1c2b5766078a8f4b2",
+      "after_sha256": "57d7540ff58b912119fafd6903a1fd6e035c7a460bd36d26b8348c33b3bd0bb2"
+    },
+    "02_pages/page32.xml": {
+      "before_sha256": "eb734227a8ac9ddcabdd512d069c01aefc1d49b9b963aaf6f1c8b63730e48c73",
+      "after_sha256": "fc5f78c45ee46a5c278e69e2508041a5eb28693ae152127aa46ccd38e52cc345"
+    }
+  }
+}

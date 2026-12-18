@@ -1,0 +1,60 @@
+{
+  "operation": "MODEL",
+  "tool": "builtin image_gen",
+  "actual_direct_files": [
+    {
+      "image": "cache/creation-inputs/b324cda9c8fc90a1172e8718ee0ce1e4a359f8645dede9789ff8430564b12343/storyboard.png",
+      "sha256": "1da7195b1eb15e061b9e8b97cd27e5975b819d461c8d8db18610dc796f862a85"
+    },
+    {
+      "image": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    },
+    {
+      "image": "04_objects/petra/foglar/canon-petra.png",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625"
+    }
+  ],
+  "actual_creation_input": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra18 stojí v mírném natočení doprava, tvář zvedá nahoru doprava a přirozeně se usmívá. Levá ruka vpravo drží JEDEN bílý ručník u boku, pravá paže vlevo volně visí s prázdnou rukou. Světlé vlny v nízkém culíku, čistá vlastní tvář. Bílá dvoukapsová košile s rukávy ohrnutými k loktům, tmavý šátek, pásek a souvislá tmavá mírně rozšířená sukně nad koleny. Pohled od hlavy nad kolena, obě celé vlastní ruce a celý ručník ve výřezu. Bez osob a prostředí.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "image": "04_objects/petra/storyboard/p6w2-petra-60.png",
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536,
+          "pose": "standing",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "output": "04_objects/petra/foglar/p8w2-petra-180.png",
+  "storyboard_locator_same_native": "04_objects/petra/storyboard/p8w2-petra-180.png",
+  "same_return_two_roles_not_two_calls": true,
+  "sha256": "87a972aec84e85a7f9ef0c6e87089fe0d9684bb4b63c0a86c58ceca4959587ef",
+  "native_size": [
+    1086,
+    1448
+  ],
+  "mode": "RGBA",
+  "native_bytes_alpha_immutable": true,
+  "requested_size": [
+    1536,
+    2048
+  ],
+  "prompt": "cache/codex/petra-outside-wash-repairs-2026-12-18/p8w2-petra-180-prompt.txt",
+  "paid_model_calls": 1,
+  "file_uses": 3,
+  "selected": true
+}

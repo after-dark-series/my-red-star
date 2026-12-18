@@ -1,0 +1,789 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "actual_stages": [
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "environment",
+      "stage": "illustrated-storyboard",
+      "page": 18,
+      "window": 2,
+      "owner": "backgrounds",
+      "draft": "Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.",
+      "prompt": "Create a real simplified illustrated storyboard for ONE independent environment unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nEMPTY infirmary tent interior, eye-level square camera. Close tent canvas walls, wood plank floor, roof poles/ropes and one hanging lamp. Stacked wooden crates and folded white towels in LEFT middle distance around x80..600,y430..880; low simple examination cot/bench seat for a seated person centered around x570..900,y890..950 with legs reaching floor y1220; empty work table in RIGHT foreground x900..1254,y1030..1254, one rolled white towel on its far-right edge. Empty LEFT area remains floor and canvas. No people, silhouettes, body parts, clothing, bowls, forceps or held props. Canonical EMPTY tent is architecture/style guidance; preserve this requested square camera, no outdoor view.\nConcise draft: Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+      "inputs": [
+        {
+          "source": "04_objects/tent/foglar/p9w1-tent-02.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/p9w1-tent-02.png",
+          "role": "OWN canonical EMPTY tent architecture",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "bytes": 3005358,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+          "role": "FULL original tent_ink pen technique only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/backgrounds/storyboard/p18w2-pozadi-10.png",
+      "native_sha256": "2c9fab52dc121d7676e2285657e2d845f95f88571f25b91578de6d5a820a2ed6",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-382f77db-9c95-43f4-b562-cc3eb021950b.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "environment",
+      "stage": "final",
+      "page": 18,
+      "window": 2,
+      "owner": "backgrounds",
+      "creation": {
+        "version": 1,
+        "kind": "background",
+        "subject": "backgrounds",
+        "state": "authored",
+        "draft": "Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.",
+        "storyboard": {
+          "width": 1254,
+          "height": 1254,
+          "image": "04_objects/backgrounds/storyboard/p18w2-pozadi-10.png",
+          "entities": [
+            {
+              "id": "environment",
+              "kind": "background",
+              "x": 0,
+              "y": 0,
+              "width": 1254,
+              "height": 1254,
+              "pose": "none",
+              "facing": "front"
+            }
+          ]
+        }
+      },
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku backgrounds (background); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPrázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT ENVIRONMENT: EMPTY infirmary tent interior, eye-level square camera. Close tent canvas walls, wood plank floor, roof poles/ropes and one hanging lamp. Stacked wooden crates and folded white towels in LEFT middle distance around x80..600,y430..880; low simple examination cot/bench seat for a seated person centered around x570..900,y890..950 with legs reaching floor y1220; empty work table in RIGHT foreground x900..1254,y1030..1254, one rolled white towel on its far-right edge. Empty LEFT area remains floor and canvas. No people, silhouettes, body parts, clothing, bowls, forceps or held props. Canonical EMPTY tent is architecture/style guidance; preserve this requested square camera, no outdoor view.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Opaque WHITE background; EMPTY room only. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/bd888c1dfb2c5fd7d755095a293a03405cb2ee9e3331135c3c4705ccbee085f3/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/2c9fab52dc12-storyboard.png",
+          "role": "storyboard",
+          "sha256": "2c9fab52dc121d7676e2285657e2d845f95f88571f25b91578de6d5a820a2ed6",
+          "bytes": 2219300,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/backgrounds/foglar/p18w2-pozadi-10.png",
+      "native_sha256": "f87270a64d17f71bb633a2798398e5a1ff521086ab09a0862cc20916fd40b0f7",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-6893e788-7d90-42bc-8653-9e8d2c823463.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "petra",
+      "stage": "illustrated-storyboard",
+      "page": 18,
+      "window": 2,
+      "owner": "petra",
+      "draft": "Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.",
+      "prompt": "Create a real simplified illustrated storyboard for ONE independent petra unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE complete adult18 Petra standing on LEFT, three-quarter/profile facing RIGHT toward an offscreen seated man. Own light waves, front curl and LOW ponytail, own clean smooth oval face without beard-like marks. White two-pocket blouse with rolled sleeves, dark neckerchief with two tails, dark belt and opaque A-line skirt, white canvas lace-up shoes. TWO own complete arms and bare hands relaxed empty at sides; no held garment or other props. Closed mouth, restrained attentive expression, eyes RIGHT slightly down. Layout on logical1254 square: hair top around(240,200), eyes(270,280), skirt hem around y850, feet(200,1210) and(310,1210). Figure mainly x140..355. Do not copy avatar front-facing pose.\nConcise draft: Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+      "inputs": [
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-petra.png",
+          "role": "OWN current canonical identity/body only",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+          "role": "FULL original tent_ink pen technique only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/petra/storyboard/p18w2-petra-10.png",
+      "native_sha256": "e76d345c9f340fe5695a982c3e748f8540294594cd99196a83eaee591c372c0d",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-9d0930a8-4e0f-46a2-9bdf-5fa37d922279.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "petra",
+      "stage": "final",
+      "page": 18,
+      "window": 2,
+      "owner": "petra",
+      "creation": {
+        "version": 1,
+        "kind": "character",
+        "subject": "petra",
+        "state": "authored",
+        "draft": "Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.",
+        "storyboard": {
+          "width": 1254,
+          "height": 1254,
+          "image": "04_objects/petra/storyboard/p18w2-petra-10.png",
+          "entities": [
+            {
+              "id": "petra",
+              "kind": "character",
+              "x": 0,
+              "y": 0,
+              "width": 1254,
+              "height": 1254,
+              "pose": "standing",
+              "facing": "right"
+            }
+          ]
+        }
+      },
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku petra (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPetra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-petra.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT PETRA: ONE complete adult18 Petra standing on LEFT, three-quarter/profile facing RIGHT toward an offscreen seated man. Own light waves, front curl and LOW ponytail, own clean smooth oval face without beard-like marks. White two-pocket blouse with rolled sleeves, dark neckerchief with two tails, dark belt and opaque A-line skirt, white canvas lace-up shoes. TWO own complete arms and bare hands relaxed empty at sides; no held garment or other props. Closed mouth, restrained attentive expression, eyes RIGHT slightly down. Layout on logical1254 square: hair top around(240,200), eyes(270,280), skirt hem around y850, feet(200,1210) and(310,1210). Figure mainly x140..355. Do not copy avatar front-facing pose.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/0e80f101fca4e85f16eeae6994ac5744727925cecddcab2e319b15431a8a8fb7/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/e76d345c9f34-storyboard.png",
+          "role": "storyboard",
+          "sha256": "e76d345c9f340fe5695a982c3e748f8540294594cd99196a83eaee591c372c0d",
+          "bytes": 1406566,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/f22f27a0007d-canon-petra.png",
+          "role": "avatar:petra",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": true,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/petra/foglar/p18w2-petra-10.png",
+      "native_sha256": "9d853a272d2c240d91228edc024f8d66e50fe9a1c59f809919b63f4ee25e066c",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-2a4a435d-0519-4c30-9733-795f68b0d9ba.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "spike",
+      "stage": "illustrated-storyboard",
+      "page": 18,
+      "window": 2,
+      "owner": "spike",
+      "draft": "Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.",
+      "prompt": "Create a real simplified illustrated storyboard for ONE independent spike unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE adult18 Spike standing behind/LEFT of an offscreen seated man; OWN exact canonical face, SHORT tight dense curls, distinctive nose/jaw and fine dark-dot stubble, NO glasses, ordinary lean natural adult torso. Shirtless because his ONE plaid shirt is already worn by the offscreen man; retain light drawstring short trousers and white canvas shoes. Both complete own arms reach gently FORWARD-RIGHT, each own hand rests on an imaginary shoulder at the stated positions. No shirt or partner is drawn in Spike layer. Small open speaking mouth, eyes DOWN-RIGHT attentive. Logical1254 square: hair top(490,110), chin(490,300), shoulders roughly(390,330) and(620,330), waist y600, shorts hem y790, shoes(430,1205) and(565,1205). Own RIGHT palm on imageLEFT reaches(605,515); own LEFT palm on imageRIGHT reaches(840,515). Fingers gently curved over unseen shoulder edges, not clenched fists. Preserve complete own arms and both five-finger hands, natural shoulder/elbow/wrist construction. No muscle exaggeration, no Daniel waves or glasses, no new wounds.\nConcise draft: Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+      "inputs": [
+        {
+          "source": "04_objects/spike/foglar/canon-spike.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-spike.png",
+          "role": "OWN current canonical identity/body only",
+          "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+          "bytes": 474834,
+          "native_size": [
+            345,
+            977
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+          "role": "FULL original tent_ink pen technique only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/spike/storyboard/p18w2-spike-10.png",
+      "native_sha256": "ffe1b5c9786e4da99563f75e208a2e225597adc10cbc622584b321ed7c997770",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-055570a1-47d7-49ef-9eb2-eba9d91bea52.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "spike",
+      "stage": "final",
+      "page": 18,
+      "window": 2,
+      "owner": "spike",
+      "creation": {
+        "version": 1,
+        "kind": "character",
+        "subject": "spike",
+        "state": "authored",
+        "draft": "Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.",
+        "storyboard": {
+          "width": 1254,
+          "height": 1254,
+          "image": "04_objects/spike/storyboard/p18w2-spike-10.png",
+          "entities": [
+            {
+              "id": "spike",
+              "kind": "character",
+              "x": 0,
+              "y": 0,
+              "width": 1254,
+              "height": 1254,
+              "pose": "standing",
+              "facing": "right"
+            }
+          ]
+        }
+      },
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku spike (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nSpike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-spike.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT SPIKE: ONE adult18 Spike standing behind/LEFT of an offscreen seated man; OWN exact canonical face, SHORT tight dense curls, distinctive nose/jaw and fine dark-dot stubble, NO glasses, ordinary lean natural adult torso. Shirtless because his ONE plaid shirt is already worn by the offscreen man; retain light drawstring short trousers and white canvas shoes. Both complete own arms reach gently FORWARD-RIGHT, each own hand rests on an imaginary shoulder at the stated positions. No shirt or partner is drawn in Spike layer. Small open speaking mouth, eyes DOWN-RIGHT attentive. Logical1254 square: hair top(490,110), chin(490,300), shoulders roughly(390,330) and(620,330), waist y600, shorts hem y790, shoes(430,1205) and(565,1205). Own RIGHT palm on imageLEFT reaches(605,515); own LEFT palm on imageRIGHT reaches(840,515). Fingers gently curved over unseen shoulder edges, not clenched fists. Preserve complete own arms and both five-finger hands, natural shoulder/elbow/wrist construction. No muscle exaggeration, no Daniel waves or glasses, no new wounds.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/46d21bb36f9a54005ec4a6898f0c8319c29c91372c297347fc0f6f24b222e8ca/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/ffe1b5c9786e-storyboard.png",
+          "role": "storyboard",
+          "sha256": "ffe1b5c9786e4da99563f75e208a2e225597adc10cbc622584b321ed7c997770",
+          "bytes": 1402474,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/spike/foglar/canon-spike.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/8dd49ab1b8fb-canon-spike.png",
+          "role": "avatar:spike",
+          "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+          "bytes": 474834,
+          "native_size": [
+            345,
+            977
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": true,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/spike/foglar/p18w2-spike-10.png",
+      "native_sha256": "90570a6635e1f5e30ffc8ded4ab6a141a5cfd42646e7f4135c04991a584443f7",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-203fa22f-bdc4-4044-9528-0ccb7af7f5a7.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "daniel",
+      "stage": "illustrated-storyboard",
+      "page": 18,
+      "window": 2,
+      "owner": "daniel",
+      "draft": "Daniel18 sedí uprostřed v jediné dlouhé rozepnuté kostkované košili půjčené od Spika. Vlastní tvář20, hranaté brýle a volné tmavé vlny, obyčejné měkčí dospělé tělo a jemné černé ochlupení hrudi. Mluví doleva k Petře, pravá dlaň nízko vzhůru. Levá ruka kryje klín přes souvislý neprůhledný střední cíp téže košile. Ostatní stehna jsou holá bez zbytků látky; obě bosé nohy na podlaze. Staré suché oděrky jen na pravém předloktí, koleni a holeni.",
+      "prompt": "Create a real simplified illustrated storyboard for ONE independent daniel unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE adult18 Daniel seated in center-right, three-quarter facing LEFT, speaking apologetically to an offscreen woman. OWN canonical20 face, strong rectangular black glasses, loose dark WAVES distinct from Spike tight curls, smooth face, ordinary slim soft adult build. Fine BLACK individual chest hairs mainly center/periareolar; broad white pectoral planes, sparse hair, no gray wash or decorative arcs. Wears ONE borrowed LONG open black/white PLAID button shirt, two chest pockets and rolled sleeves. Bare chest/abdomen visible above the lap. The SAME continuous shirt has a single natural long center front hem draped OPAQUELY across the entire seated lap, and own clean LEFT hand rests palm-down over that fabric. Full ordinary clothing coverage of lap; no anatomy underneath is depicted. The shirt cloth must connect naturally to the shirt body and fall as ONE fabric hem, not tiny detached patches, shorts legs, briefs, thigh bands or separate towels. Both upper thighs visible to either side of the covered center lap are bare, with no scraps or garment outlines across them. RIGHT forearm and RIGHT front knee/shin have old dry non-graphic scuffs; LEFT arm/leg and torso otherwise clean. Own RIGHT arm extends low LEFT with open upward palm. BOTH feet BARE on floor, no stool/cot drawn in this layer. Logical1254 square: hair top(735,315), glasses/eyes around(720,405), speaking mouth near(690,440), shoulders(600,520)/(835,525), waist(710,790), central lap fabric/LEFT hand(710,885), right palm(435,675), bare knees(580,940)/(785,945), bare feet(535,1220)/(745,1220). Natural seated limb proportions and complete own arms/hands/feet. Do not copy canonical standing pose or dark shorts.\nConcise draft: Daniel18 sedí uprostřed v jediné dlouhé rozepnuté kostkované košili půjčené od Spika. Vlastní tvář20, hranaté brýle a volné tmavé vlny, obyčejné měkčí dospělé tělo a jemné černé ochlupení hrudi. Mluví doleva k Petře, pravá dlaň nízko vzhůru. Levá ruka kryje klín přes souvislý neprůhledný střední cíp téže košile. Ostatní stehna jsou holá bez zbytků látky; obě bosé nohy na podlaze. Staré suché oděrky jen na pravém předloktí, koleni a holeni.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+      "inputs": [
+        {
+          "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-daniel-shirtless.png",
+          "role": "OWN current canonical identity/body only",
+          "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+          "bytes": 1427347,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+          "role": "FULL original tent_ink pen technique only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/daniel/storyboard/p18w2-daniel-10.png",
+      "native_sha256": "d330377c9826d358f6fec662cd89af19ca6119ad823ec14b0d48e71a1f415c6a",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-543775fb-2118-47ea-ab7d-f0a6a188b6ce.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "daniel",
+      "stage": "final",
+      "page": 18,
+      "window": 2,
+      "owner": "daniel",
+      "creation": {
+        "version": 1,
+        "kind": "character",
+        "subject": "daniel",
+        "state": "authored",
+        "draft": "Daniel18 sedí uprostřed v jediné dlouhé rozepnuté kostkované košili půjčené od Spika. Vlastní tvář20, hranaté brýle a volné tmavé vlny, obyčejné měkčí dospělé tělo a jemné černé ochlupení hrudi. Mluví doleva k Petře, pravá dlaň nízko vzhůru. Levá ruka kryje klín přes souvislý neprůhledný střední cíp téže košile. Ostatní stehna jsou holá bez zbytků látky; obě bosé nohy na podlaze. Staré suché oděrky jen na pravém předloktí, koleni a holeni.",
+        "storyboard": {
+          "width": 1254,
+          "height": 1254,
+          "image": "04_objects/daniel/storyboard/p18w2-daniel-10.png",
+          "entities": [
+            {
+              "id": "daniel",
+              "kind": "character",
+              "x": 0,
+              "y": 0,
+              "width": 1254,
+              "height": 1254,
+              "pose": "seated",
+              "facing": "left"
+            }
+          ]
+        }
+      },
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nDaniel18 sedí uprostřed v jediné dlouhé rozepnuté kostkované košili půjčené od Spika. Vlastní tvář20, hranaté brýle a volné tmavé vlny, obyčejné měkčí dospělé tělo a jemné černé ochlupení hrudi. Mluví doleva k Petře, pravá dlaň nízko vzhůru. Levá ruka kryje klín přes souvislý neprůhledný střední cíp téže košile. Ostatní stehna jsou holá bez zbytků látky; obě bosé nohy na podlaze. Staré suché oděrky jen na pravém předloktí, koleni a holeni.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT DANIEL: ONE adult18 Daniel seated in center-right, three-quarter facing LEFT, speaking apologetically to an offscreen woman. OWN canonical20 face, strong rectangular black glasses, loose dark WAVES distinct from Spike tight curls, smooth face, ordinary slim soft adult build. Fine BLACK individual chest hairs mainly center/periareolar; broad white pectoral planes, sparse hair, no gray wash or decorative arcs. Wears ONE borrowed LONG open black/white PLAID button shirt, two chest pockets and rolled sleeves. Bare chest/abdomen visible above the lap. The SAME continuous shirt has a single natural long center front hem draped OPAQUELY across the entire seated lap, and own clean LEFT hand rests palm-down over that fabric. Full ordinary clothing coverage of lap; no anatomy underneath is depicted. The shirt cloth must connect naturally to the shirt body and fall as ONE fabric hem, not tiny detached patches, shorts legs, briefs, thigh bands or separate towels. Both upper thighs visible to either side of the covered center lap are bare, with no scraps or garment outlines across them. RIGHT forearm and RIGHT front knee/shin have old dry non-graphic scuffs; LEFT arm/leg and torso otherwise clean. Own RIGHT arm extends low LEFT with open upward palm. BOTH feet BARE on floor, no stool/cot drawn in this layer. Logical1254 square: hair top(735,315), glasses/eyes around(720,405), speaking mouth near(690,440), shoulders(600,520)/(835,525), waist(710,790), central lap fabric/LEFT hand(710,885), right palm(435,675), bare knees(580,940)/(785,945), bare feet(535,1220)/(745,1220). Natural seated limb proportions and complete own arms/hands/feet. Do not copy canonical standing pose or dark shorts.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/5925b4dbef35703fbe076dda6f98274da040744271c0de05b016680c0d61c72f/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/d330377c9826-storyboard.png",
+          "role": "storyboard",
+          "sha256": "d330377c9826d358f6fec662cd89af19ca6119ad823ec14b0d48e71a1f415c6a",
+          "bytes": 1834111,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+          "role": "avatar:daniel",
+          "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+          "bytes": 1427347,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": true,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/daniel/foglar/p18w2-daniel-10.png",
+      "native_sha256": "350e66e011cb947791491b2fe2a59864741cbff30aa81df6bb9d5e7e4f10d23a",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-6575e56f-c8af-4809-988a-e7640444a850.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "nurse",
+      "stage": "illustrated-storyboard",
+      "page": 18,
+      "window": 2,
+      "owner": "nurse",
+      "draft": "Zdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.",
+      "prompt": "Create a real simplified illustrated storyboard for ONE independent nurse unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE adult18 nurse in RIGHT foreground, leaning slightly over an unseen worktable to imageRIGHT. Own canonical face/nose, dark smooth hair in LOW bun, white uniform dress with two pockets and medical cross, rolled sleeves and belt. Eyes DOWN-RIGHT at work, closed mouth. TWO complete own visible arms and gloved hands: RIGHT hand on imageLEFT holds ONE slim forceps angled into ONE shallow metal bowl, LEFT hand on imageRIGHT steadies that SAME bowl at its rim. Bowl/forceps belong to nurse layer. No table, other person, extra basin, clothing or background drawn. Logical1254 square: hair top(1110,375), face/nose(1190,500), torso across x970..1254,y550..1020, right hand(1070,1080), left hand(1215,1020), metal bowl centered(1135,1120), forceps tip(1130,1110). Her lower dress and legs naturally continue beyond RIGHT/BOTTOM canvas edges, as a foreground crop; head and both visible hands/arms are complete within view. No new hat or costume changes.\nConcise draft: Zdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+      "inputs": [
+        {
+          "source": "04_objects/nurse/foglar/canon-nurse.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-nurse.png",
+          "role": "OWN current canonical identity/body only",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "bytes": 1531714,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+          "role": "FULL original tent_ink pen technique only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": false,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/nurse/storyboard/p18w2-nurse-10.png",
+      "native_sha256": "c0423d2192f5d8745d0d1cb1e7f3a487c263c0a51f8352f78ba73222fc39eda0",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-9629ff09-71d3-4eb2-8ba6-41110dcb0d37.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    },
+    {
+      "task": "p18w2-canon-cloth-2026-12-18",
+      "unit": "nurse",
+      "stage": "final",
+      "page": 18,
+      "window": 2,
+      "owner": "nurse",
+      "creation": {
+        "version": 1,
+        "kind": "character",
+        "subject": "nurse",
+        "state": "authored",
+        "draft": "Zdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.",
+        "storyboard": {
+          "width": 1254,
+          "height": 1254,
+          "image": "04_objects/nurse/storyboard/p18w2-nurse-10.png",
+          "entities": [
+            {
+              "id": "nurse",
+              "kind": "character",
+              "x": 0,
+              "y": 0,
+              "width": 1254,
+              "height": 1254,
+              "pose": "none",
+              "facing": "right"
+            }
+          ]
+        }
+      },
+      "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku nurse (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nZdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-nurse.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT NURSE: ONE adult18 nurse in RIGHT foreground, leaning slightly over an unseen worktable to imageRIGHT. Own canonical face/nose, dark smooth hair in LOW bun, white uniform dress with two pockets and medical cross, rolled sleeves and belt. Eyes DOWN-RIGHT at work, closed mouth. TWO complete own visible arms and gloved hands: RIGHT hand on imageLEFT holds ONE slim forceps angled into ONE shallow metal bowl, LEFT hand on imageRIGHT steadies that SAME bowl at its rim. Bowl/forceps belong to nurse layer. No table, other person, extra basin, clothing or background drawn. Logical1254 square: hair top(1110,375), face/nose(1190,500), torso across x970..1254,y550..1020, right hand(1070,1080), left hand(1215,1020), metal bowl centered(1135,1120), forceps tip(1130,1110). Her lower dress and legs naturally continue beyond RIGHT/BOTTOM canvas edges, as a foreground crop; head and both visible hands/arms are complete within view. No new hat or costume changes.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\nNURSE COMPOSITION: preserve the actual storyboard pose and owned hands/bowl, but frame her at the RIGHT in this square as a foreground character, with blank space LEFT and ABOVE. Do not enlarge her head to fill the canvas. Natural ADULT proportions: head including hair about180px tall on the logical1254 grid, hair TOP around y375, hands/bowl around y1080..1140. Continue the long dress naturally below the hands through the BOTTOM edge; do not end her dress at her hands or add a horizontal cut at waist height. No table in her transparent asset. The actual draft layout coordinates specify final registration.\n",
+      "inputs": [
+        {
+          "source": "cache/creation-inputs/f80565093d113ad6171a6b64913eba802bb432882badb7cb265703a5bd3e4707/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/c0423d2192f5-storyboard.png",
+          "role": "storyboard",
+          "sha256": "c0423d2192f5d8745d0d1cb1e7f3a487c263c0a51f8352f78ba73222fc39eda0",
+          "bytes": 1980614,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/nurse/foglar/canon-nurse.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/d79b0a01049d-canon-nurse.png",
+          "role": "avatar:nurse",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "bytes": 1531714,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        }
+      ],
+      "transparent_background": true,
+      "actual_model_calls": 1,
+      "requested_native_px": [
+        2428,
+        2428
+      ],
+      "requested_ppi": 600,
+      "finished_scene_attached": false,
+      "output": "04_objects/nurse/foglar/p18w2-nurse-10.png",
+      "native_sha256": "65eec61e4cc902280185b82e88663cbe63ebf1dd0b034f92a2b5c5a400fe58cf",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-6db4fe49-767d-4d3a-9689-132b16a9d7d7.png",
+      "native_bytes_alpha_immutable": true,
+      "exact_new_pixels_author_approved": false,
+      "status": "generated-for-visual-review"
+    }
+  ],
+  "technical_lettering": {
+    "output": "04_objects/bublina/foglar/p18w2-bublina-50.png",
+    "sha256": "3fab9cdb5b13e6d721c17cf54747bd6d0212df6c631adbabb6f47f9c50b299ef",
+    "native_size": [
+      1340,
+      850
+    ],
+    "mode": "RGBA",
+    "operation": "LOCAL analytic connected ellipse and cubic speech tail, native600 grid",
+    "model_calls": 0,
+    "source_raster_inputs": 0,
+    "position": [
+      281.77868711155,
+      1225.4237840464
+    ],
+    "scale": 0.5,
+    "tip": [
+      937,
+      1630
+    ],
+    "body_center": [
+      468.30104471764696,
+      1296.2702589311193
+    ],
+    "body_radii": [
+      183.32025704633557,
+      67.6443743249579
+    ],
+    "curve_controls": [
+      [
+        645,
+        1520
+      ],
+      [
+        825,
+        1645
+      ],
+      [
+        835,
+        1635
+      ],
+      [
+        660,
+        1510
+      ]
+    ],
+    "native_bytes_alpha_immutable_after_creation": true
+  },
+  "no_old_finished_art_attached": true
+}

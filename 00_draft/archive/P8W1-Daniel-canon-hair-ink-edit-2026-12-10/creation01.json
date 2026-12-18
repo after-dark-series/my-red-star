@@ -1,0 +1,84 @@
+{
+  "task": "P8W1-Daniel-canon-hair-ink-edit-2026-12-10",
+  "date": "2026-12-10",
+  "status": "succeeded",
+  "use_case": "precise-object-edit",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 3,
+  "call_id": "P8W1-Daniel-canon-hair-ink-edit-2026-12-10-call01",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-tear-edit-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-tear-edit-proposal-native02.png",
+      "role": "Exact active complete actor EDIT TARGET; preserve silhouette/pose/face/body/garment tears; change hair drawing only",
+      "sha256": "3b514b9ce8ee35d88db8bfc31d688dd51e0ca976180eaa1f3870b38fc9182d81",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1381705
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "Own author-approved current head, actual sparse ink/black-white hair rendering authority",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "native_size": [
+        155,
+        183
+      ],
+      "mode": "RGB",
+      "bytes": 44080
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "Actual original pen technique only; no character identity or layout use",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    }
+  ],
+  "prompt": "prompts/P8W1-Daniel-canon-hair-ink-edit-2026-12-10/01-hair-only-ink.txt",
+  "prompt_file_sha256": "aa4c2edd7df3744178b408d9e9678ec5bd209e591a9740c51c427046417ba4d0",
+  "submitted_prompt_sha256": "5087076da2e1c42aa5ba1b42c882b7647c133a4976f17a3e5a62cbe0e013801d",
+  "expected_output": "04_objects/daniel/foglar/P8W1-Daniel-canon-hair-coarse-ink-edit-native03.png",
+  "transparent_background": true,
+  "author_request_verbatim": "oproti kanonu mi prijdou Danielove vlasy prilis fotorealisticke: http://my-red-star.localhost/mac/page/8/window/1",
+  "scope": "Hair drawing simplification on same complete adult actor; unplaced preview only; no automatic page or global head activation",
+  "author_approved_new_pixels": false,
+  "page_activation": false,
+  "native_output": "04_objects/daniel/foglar/P8W1-Daniel-canon-hair-coarse-ink-edit-native03.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-403f7f76-27ee-44d7-a886-cffaab8d9101.png",
+  "native_sha256": "f402873ffb6d6fc5f34f17e3fcd73a65c473e88ae0ad254b3ac6fc6a36f97b17",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "native_byteexact_copy": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "token_usage_unavailable": true,
+  "edit_scope_QA": {
+    "same_grid": true,
+    "exact_other_pixels_claimed": false,
+    "actual_any_channel_difference_bbox": [
+      0,
+      0,
+      1222,
+      1254
+    ]
+  },
+  "assistant_review": "Hair now reads as solid ink masses, fewer broad white cuts and much less grey/fine highlight texture; pose/own face/glasses/opaque briefs/tear/abrasions qualitatively retained, no exact other-pixel claim. New pixels pending author review.",
+  "unplaced": true
+}

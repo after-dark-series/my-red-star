@@ -1,0 +1,363 @@
+{
+  "author_exact": "Ok, cool zapracuj - mel by teda odhodit ten pullitr. A pak dopracuj scenar, kde Daniel bude vyhozeny kvuli tomu z chmlove brigady a na zbytek prazdnin si s nim Adela pronajme malou chaloupku - tam presuneme sceny s vanou a sceny v kalhotkach",
+  "fixed_author_decisions": [
+    "Přijmout a zapracovat přesnou odchodovou kresbu02",
+    "Daniel venku odhodí tentýž zbytek půllitru",
+    "Kvůli hospodskému incidentu je vyhozen z chmelové brigády",
+    "Adéla s ním na zbytek prázdnin pronajme malou chalupu",
+    "Vana a soukromé scény Adély v kalhotkách následují v chalupě"
+  ],
+  "working_local_choices": [
+    "Adéla odejde z brigády dobrovolně, vyhozen je Daniel",
+    "O incidentu řekne vedoucímu hostinský následující ráno",
+    "Nové dialogy jsou pracovní realizace, ne vymyšlené doslovné autorské citace",
+    "Soukromé činnosti nahradí veřejnou práci v kalhotkách",
+    "Kůlna u chalupy zachová výtvarnou návaznost hotové vany"
+  ],
+  "routes": {
+    "16": 27,
+    "17": 28,
+    "18": 29,
+    "19": 30,
+    "20": 31
+  },
+  "new_pages": {
+    "24": [
+      {
+        "title": "Odchod",
+        "description": "Beze slov. Přesná přijatá kresba odchodu02: Adéla jde první s kabelkou, Petra se při kroku přes práh ohlíží, Daniel kryje jejich odchod. Levou drží dveře a pravou má nízko tentýž ostrý zbytek půllitru. B pomáhá A na podlaze, C je mimo průchod. Žádné triumfální gesto.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "petra",
+          "adela",
+          "mistni-a",
+          "mistni-b",
+          "mistni-c"
+        ],
+        "place": "hospoda"
+      },
+      {
+        "title": "Pár kroků od dveří",
+        "description": "Večer před hospodou, několik kroků od skutečného vchodu. Daniel se otočí k dívkám, ale nedokončí otázku. Adéla sleduje jeho pravou ruku se sklem; Petra zůstává o krok blíž dveřím a hlídá, zda někdo nevychází. Všichni mají stejné oblečení a vlastní podoby.",
+        "dialogue": [
+          {
+            "speaker": "daniel",
+            "text": "Jste…"
+          },
+          {
+            "speaker": "adela",
+            "text": "Danieli. Ten půllitr."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "petra",
+          "adela"
+        ],
+        "place": "pred-hospodou"
+      },
+      {
+        "title": "Odhození",
+        "description": "Těsný detail vlastní PRAVÉ ruky vedle tmavých kraťasů: Daniel krátkým pohybem OD SEBE ODHODÍ zbytek půllitru směrem k holé zdi, mimo cestu trojice. Prsty už jsou otevřené, ucho a zubaté dno jsou zřetelně oddělené od dlaně. Nejde o nový útok ani o Aovo jiné celé pivo. Žádný člověk v dráze; žádný nový celý půllitr. Beze slov.",
+        "dialogue": [],
+        "characters": [
+          "daniel"
+        ],
+        "place": "pred-hospodou"
+      },
+      {
+        "title": "Prázdná ruka",
+        "description": "Po odhození stejná ruka prázdná a zřetelně se třese. Detail zápěstí a konečků prstů, jedna skutečná ruka, střídmé pohybové čárky. Daniel se pokouší prsty sevřít, teprve teď povolí ramena. Sklo už nedrží nikdo. Beze slov.",
+        "dialogue": [],
+        "characters": [
+          "daniel"
+        ],
+        "place": "pred-hospodou"
+      },
+      {
+        "title": "Dozvuk",
+        "description": "Široké tiché okno u venkovní zdi. Daniel se o ni opře, prázdné ruce nízko, snaží se srovnat dech. Adéla u něj zůstane; Petra ještě jednou zkontroluje dveře a pak pokyne k odchodu. Není z toho vítězná romantická póza. Tato noc končí společným návratem do tábora, bez další rvačky.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "petra",
+          "adela"
+        ],
+        "place": "pred-hospodou"
+      }
+    ],
+    "25": [
+      {
+        "title": "Ranní předvolání",
+        "description": "Následující ráno. Vedoucí brigády si Daniela zavolá stranou k prostému stolu u ubytování. Na stole obyčejný seznam brigádníků. Vedoucí se o incidentu dozvěděl od hostinského; neukazovat policejní vyšetřování ani vymýšlet další útok. Daniel je oblečený a unavený, vlastní pravé oděrky zůstávají staré.",
+        "dialogue": [
+          {
+            "speaker": "vedouci",
+            "text": "Hostinský mi ráno řekl, co se stalo."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "vedouci"
+        ],
+        "place": "tabor"
+      },
+      {
+        "title": "Důvod",
+        "description": "Blíž na Daniela a vedoucího, bez opakovaného vyprávění celé rvačky. Daniel řekne jedinou podstatnou věc: dívkám bránili odejít. Jeho vysvětlení nezmění fakt, že udeřil půllitrem.",
+        "dialogue": [
+          {
+            "speaker": "daniel",
+            "text": "Nenechali holky odejít."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "vedouci"
+        ],
+        "place": "tabor"
+      },
+      {
+        "title": "Konec brigády",
+        "description": "Vedoucí ho ze směny i z brigády skutečně vyřadí KVŮLI HOSPODSKÉMU INCIDENTU. Nejde o nové zdravotní rozhodnutí sestry. Úsporná pevná replika, žádné dlouhé moralizování. Jeho vyhazov nemá zpochybnit, že dívky byly blokované; ukazuje důsledek násilného zásahu.",
+        "dialogue": [
+          {
+            "speaker": "vedouci",
+            "text": "Proč ses jich zastal, chápu. Ale praštil jsi člověka půllitrem. Na brigádě pro tebe končí místo."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "vedouci"
+        ],
+        "place": "tabor"
+      },
+      {
+        "title": "Sbalení",
+        "description": "Daniel balí svůj batoh a knihu u táborového lůžka. Adéla už ví, co se stalo. Daniel předpokládá, že odjede domů sám; ona se rozhoduje sama, nikdo ji nevyhazuje a její odchod není podmínkou jeho vyhazovu.",
+        "dialogue": [
+          {
+            "speaker": "daniel",
+            "text": "Sbalím se a pojedu domů."
+          },
+          {
+            "speaker": "adela",
+            "text": "Ještě chvíli počkej."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "tabor"
+      },
+      {
+        "title": "Adéla odchází dobrovolně",
+        "description": "Adéla zavře svůj batoh a stručně oznámí, že na brigádě končí také. Petra ji nechá mluvit, nepřebírá její rozhodnutí. Petra a Spike zůstávají v dosavadní táborové lince; tato změna jim nepřipisuje nové zmizení ani osud.",
+        "dialogue": [
+          {
+            "speaker": "adela",
+            "text": "Já tu zůstávat nechci. Odjedu s tebou."
+          },
+          {
+            "speaker": "daniel",
+            "text": "Nemusíš kvůli mně."
+          },
+          {
+            "speaker": "adela",
+            "text": "Já vím."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "petra",
+          "adela"
+        ],
+        "place": "tabor"
+      }
+    ],
+    "26": [
+      {
+        "title": "Nedojet rovnou domů",
+        "description": "Mimo tábor, na cestě směrem k vsi. Dva batohy, stejná kniha, odpočinkové místo ve stínu. Daniel a Adéla mají za sebou vzájemný první polibek ze chmelnice; teď zkoušejí, zda chtějí být spolu i bez tábora a práce. Návrh pobytu vzejde od Adély a Daniel jej výslovně přijme.",
+        "dialogue": [
+          {
+            "speaker": "adela",
+            "text": "Prázdniny ještě neskončily. Nemusíme hned domů."
+          },
+          {
+            "speaker": "daniel",
+            "text": "A kam bychom šli?"
+          }
+        ],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "ves"
+      },
+      {
+        "title": "Společný plán",
+        "description": "Adéla si všimne jednoduché nabídky pronájmu malé chalupy ve vsi, případně místní vývěsky; žádný moderní inzerát nebo telefon v ruce. Dvojice se rozhodne podívat se na ni a spočítá si společné peníze z odpracovaných dnů a vlastních úspor, bez přesné vymyšlené ceny.",
+        "dialogue": [
+          {
+            "speaker": "adela",
+            "text": "Zkusíme si něco malého pronajmout. Pro nás dva."
+          },
+          {
+            "speaker": "daniel",
+            "text": "Do konce prázdnin?"
+          },
+          {
+            "speaker": "adela",
+            "text": "Jestli chceš."
+          },
+          {
+            "speaker": "daniel",
+            "text": "Chci."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "ves"
+      },
+      {
+        "title": "Prohlídka chalupy",
+        "description": "Malá obyčejná chalupa: světnice s plotnou, místo na spaní, stůl, uzavřený dvorek a stará dřevěná kůlna. Majitelka ukáže, co mohou používat. Není to vybavená moderní koupelna ani nové luxusní bydlení. Dvůr a kůlna vytvoří soukromé místo pro pozdější vanu.",
+        "dialogue": [
+          {
+            "speaker": "majitelka",
+            "text": "Je to malé. Dvůr i kůlnu můžete používat."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "adela",
+          "majitelka"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Klíč",
+        "description": "U stolu dohodnou pronájem NA ZBYTEK PRÁZDNIN. Oba se domluvy účastní, společné peníze položí na stůl, převezmou jeden klíč. Žádná bezpracná náhoda, že se prostě ocitli v cizím domě.",
+        "dialogue": [
+          {
+            "speaker": "majitelka",
+            "text": "Tak tedy do konce prázdnin."
+          },
+          {
+            "speaker": "adela",
+            "text": "Pro oba."
+          },
+          {
+            "speaker": "daniel",
+            "text": "Děkujeme."
+          }
+        ],
+        "characters": [
+          "daniel",
+          "adela",
+          "majitelka"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Zůstat",
+        "description": "Široké tiché zakončení. Jsou poprvé sami v pronajaté chalupě, odloží batohy, otevřenými dveřmi je vidět jejich uzavřený dvorek a kůlna. Daniel položí knihu na stůl; Adéla nechá klíč vedle ní. Je to začátek společného obyčejného času, ne odměna za rvačku. Teprve odtud následují přesunuté soukromé scény.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      }
+    ]
+  },
+  "private_pages": {
+    "27": [
+      {
+        "title": "Boty na zápraží",
+        "description": "První horké odpoledne v pronajaté chalupě. Adéla si sedne na obyčejnou stoličku na uzavřeném zápraží a zuje bílé plátěnky. Daniel vybalí poslední věci. Převzít herecký okamžik původního P16W1, ale prostředí je SOUKROMÁ CHALUPA, nikoli česací místo na brigádě.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Odložená sukně",
+        "description": "Uvnitř jejich chalupy Adéla při převlékání odloží tmavou sukni s páskem na opěradlo židle. Zůstane v obyčejných NEPRŮHLEDNÝCH bílých kalhotkách a světlé košili. Oba jsou dospělí18letí; civilní soukromé převlékání, nikoli převlékání před brigádníky. Původní P16W2 je podklad pózy, nová celá scéna vyžaduje prostředí chalupy.",
+        "dialogue": [],
+        "characters": [
+          "adela"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Zabydlování",
+        "description": "Ve stínu soukromého dvorku uklízejí stůl a lavici, oplachují nádobí a přenášejí koš se dřevem. Adéla bosá ve stejné košili a neprůhledných bílých kalhotkách, Daniel v tmavých kraťasech. Nahrazuje sběr chmele z původního P16W3; po vyhazovu se nevracejí na brigádnickou směnu.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Ruce vedle sebe",
+        "description": "Bližší civilní detail: společně vyždímají mokrý hadr a předají si jej přes hranu dvorního stolu. Vlastní ruce přirozeně navazují na vlastní paže; krátký pohled a pokračování v práci. Nahrazuje ruce při trhání šištic z původního P16W4.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Kniha pod stromem",
+        "description": "Po práci odpočívají na dece ve stínu stromu v uzavřené zahradě. Daniel otevře stejnou knihu, Adéla si lehne vedle něj v civilním letním soukromí, stejná neprůhledná látka a přirozené plnější nohy. Žádná chmelová řada nebo brigádníci v pozadí; původní P16W5 zachován jako obrazový podklad čtenářské situace.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      }
+    ],
+    "28": [
+      {
+        "title": "Bedýnky v kůlně",
+        "description": "Při srovnávání věcí u kůlny Daniel levou rukou označuje dvě staré bedýnky, horní sedmičkou a spodní osmičkou. Jsou na jejich dřevo a věci, nikoli na povinný brigádnický sběr chmele. Pravá starší odřená paže nízko s malou plechovkou omyvatelné černé barvy. Původní časový popisek Ke konci směny odstranit z aktuální verze; beze slov.",
+        "dialogue": [],
+        "characters": [
+          "daniel"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Hvězda",
+        "description": "Ze stejného malířského náčiní vznikne jejich drobná hra: Daniel stejnou levou rukou domaluje černou pěticípou hvězdu na odkryté kůži Adély u pasu. Adéla se ohlédne a pobaveně se na něj podívá, vlastní bílá košile a neprůhledné bílé kalhotky. Zachovat motiv hvězdy a civilní chemii; nové celé prostředí kůlny/dvorku, žádný brigádní kolektiv. Beze slov.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      },
+      {
+        "title": "Prádlo na šňůře",
+        "description": "Adéla zvedá pravou paži a věší jejich vyprané oblečení na šňůru v uzavřeném dvorku, levou drží další kus. Černý civilní plavkový top a neprůhledné bílé kalhotky, vlastní účes a přirozené detaily; Daniel jí přidržuje koš na bedýnkách. Původní trhání chmelového štoku z P17W3 nahradit soukromou činností, ne tvrdit, že chmelnice je nově hotová chalupa.",
+        "dialogue": [],
+        "characters": [
+          "daniel",
+          "adela"
+        ],
+        "place": "chalupa"
+      }
+    ]
+  }
+}

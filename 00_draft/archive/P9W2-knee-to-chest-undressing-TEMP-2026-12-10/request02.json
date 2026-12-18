@@ -1,0 +1,65 @@
+{
+  "task": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10",
+  "status": "requested",
+  "call_id": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-own-current-Daniel-whole-and-SAME-head.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-own-current-Daniel-whole-and-SAME-head.png",
+      "sha256": "34d061d44d26c64756fbe356d8f0bfa56f4435b118b1cf9eee920fdcbf82eb4e",
+      "native_size": [
+        461,
+        917
+      ],
+      "mode": "RGB",
+      "bytes": 377990,
+      "role": "OWN current D whole-member and SAME head; lossless board"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "sha256": "add918ae3be349e14a7bfaf0b62101b30b9ebc740a171475e7a09898aba41af4",
+      "native_size": [
+        1024,
+        1206
+      ],
+      "mode": "RGBA",
+      "bytes": 1147679,
+      "role": "HEADLESS actual approved camp-clothing construction only"
+    },
+    {
+      "path": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-fully-clothed-high-knee-geometry.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-fully-clothed-high-knee-geometry.png",
+      "sha256": "793af0566e1d1685486c648fbe430c26df0709b960274f02387515cad322dd86",
+      "native_size": [
+        1000,
+        1300
+      ],
+      "mode": "RGB",
+      "bytes": 25617,
+      "role": "LOCAL fully clothed exercise pose joint map only"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/02-fully-clothed-standalone-high-knee-study.txt",
+  "prompt_file_sha256": "4de67238bbd4b7e22e80259b2c9cc0b882766b51f81b4b9b2d13ed12dc835e0c",
+  "submitted_prompt_sha256": "5136f996ccf0b0b93dc2734b017086c37dd532bd922e17b338da607341e9791d",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "scope": "DISTINCT safe alternative: fully clothed standalone exercise-pose study, no undressing/medical scene and no blocked scene as input",
+  "expected_output": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/Daniel-fully-clothed-high-knee-study-native02.png"
+}

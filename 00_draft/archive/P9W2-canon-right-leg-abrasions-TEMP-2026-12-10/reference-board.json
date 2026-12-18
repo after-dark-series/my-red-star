@@ -1,0 +1,69 @@
+{
+  "operation": "LOCAL exact native crops/placements, no resampling/no model, identity-free original leg crop only",
+  "output": "cache/codex/P9W2-canon-right-leg-abrasions-TEMP-2026-12-10/LOCAL-original-right-leg-injury-and-own-preserved-details-board.png",
+  "sha256": "5566ff4692e8599cb45217b31158a528dc07c41a9b78bba60a2797a44eb9e045",
+  "native_size": [
+    747,
+    608
+  ],
+  "operations": [
+    {
+      "source": "04_objects/daniel/foglar/daniel-injured-avatar-01.png",
+      "source_sha256": "fd210ac6eda175e5f56edd2ec89c5bb00148a846ee82ef2b59f97d71936cf801",
+      "crop_box": [
+        300,
+        820,
+        510,
+        1400
+      ],
+      "position": [
+        0,
+        28
+      ],
+      "native_size": [
+        210,
+        580
+      ],
+      "role": "A: original anatomical RIGHT thigh/knee/shin abrasion map only; no clothes/pose/old identity transfer"
+    },
+    {
+      "source": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+      "source_sha256": "caae60c954dcb3d611aa4dcb641cd3822d668838d5aedd0cd7dad002e8ed2171",
+      "crop_box": [
+        500,
+        640,
+        735,
+        825
+      ],
+      "position": [
+        234,
+        28
+      ],
+      "native_size": [
+        235,
+        185
+      ],
+      "role": "B: current own worn opaque briefs, preserve SINGLE upper-rim line and snug cloth shading"
+    },
+    {
+      "source": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+      "source_sha256": "caae60c954dcb3d611aa4dcb641cd3822d668838d5aedd0cd7dad002e8ed2171",
+      "crop_box": [
+        1000,
+        390,
+        1254,
+        640
+      ],
+      "position": [
+        493,
+        28
+      ],
+      "native_size": [
+        254,
+        250
+      ],
+      "role": "C: current own nurse15 head, preserve natural nose and visibly open speaking mouth"
+    }
+  ],
+  "missing_historical_briefs_source_not_restored": true
+}

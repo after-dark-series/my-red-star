@@ -1,0 +1,44 @@
+{
+  "task": "P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10",
+  "type": "LOCAL deterministic Python cleaning, not MODEL",
+  "source_parent": "cache/codex/P9W2-canon-right-leg-abrasions-TEMP-2026-12-10/P9W2-canon-right-thigh-knee-calf-native01.png",
+  "source_parent_sha256": "433186a84841a5638c7fefbb602492c1c9d67f53d9c9751c952f85456a540fec",
+  "source_creation_record": "00_draft/archive/P9W2-canon-right-leg-abrasions-TEMP-2026-12-10/creation01.json",
+  "output": "cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-leg-canon-upper-rim-erased-PythonLOCAL02.png",
+  "output_sha256": "a44d897d2f3b4eb14ef9d78fb8f104b8c93c223355b1bb42413b5797125411f6",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "source_grid_and_alpha_exact": true,
+  "source_resampled": false,
+  "actual_model_calls": 0,
+  "actual_model_input_images": 0,
+  "actual_LOCAL_erase_operations": 2,
+  "final_parent": "original unmodified native01, NOT first QA LOCAL01",
+  "recipes": [
+    "00_draft/archive/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/cleaning-recipe01.json",
+    "00_draft/archive/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/cleaning-recipe02.json"
+  ],
+  "target_mask": "cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-ink-target-native02.png",
+  "protection_mask": "cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-protect-native01.png",
+  "effective_mask": "cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-effective-native02.png",
+  "skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "skill_sha256": "5c65963ce2b2c883241d64cc3c4ebeabc0922ed33f7289642819da4915fb9e64",
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "new_anatomy_or_global_white_base": false,
+  "changed_pixels": 808,
+  "changed_bbox": [
+    539,
+    664,
+    702,
+    685
+  ],
+  "outside_effective_native_mask_exact": true,
+  "all_protected_original_pixels_exact": true,
+  "preview_only": true,
+  "activation": false,
+  "global_canon_promotion": false
+}

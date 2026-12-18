@@ -1,0 +1,50 @@
+{
+  "task": "p18w2-two-marked-slip-lines-2026-12-18",
+  "prompt": "Use case: precise-object-edit. Make a very small INK LINE CLEANUP on image1, the actual selected OWN simplified illustrated seated Daniel board. Image2 FULL original tent_ink is STYLE ONLY. Image3 OWN canonical adult18 Daniel is IDENTITY ONLY. Preserve image1 exactly as the edit target, not the avatar standing pose or clothing.\nRemove ONLY these two already-author-marked garment line details:\n1. The TWO parallel curved black WAISTBAND/elastic seam lines of the white briefs, directly BELOW HIS NAVEL and ABOVE the relaxed covering LEFT hand. In logical1254-square native coordinates they lie within ellipse bbox(529,688)-(718,739).\n2. The SINGLE curved INTERNAL LEG-OPENING SEAM of the same white briefs on IMAGE-LEFT of the covering hand, inside ellipse bbox(525,729)-(615,827). It curves down from the left waistband edge toward the wrist/hand. This is a garment seam, NOT his thigh/body silhouette or arm contour.\nReplace ONLY those ink seam strokes with the SAME smooth opaque WHITE CLOTHING plane already surrounding them. The briefs remain intact and opaque beneath the unchanged hand. Keep exactly the current clothing coverage and neutral white plane; NO anatomy beneath clothing, new skin detail or added contour is drawn. This is only seam-line simplification, not a wardrobe change.\nAbsolutely preserve the complete relaxed LEFT hand/wrist/fingers/forearm and its position hanging IN FRONT of the lap, not pressing the garment. Preserve its clean white skin and sparse black hatches, no honeycomb/mesh/mottling/gray texture. Preserve the NAVEL and all belly hatches, every body/thigh/arm outline and alpha silhouette, long plaid shirt fronts/cuffs/buttons/checks, RIGHT open palm, face/nose/glasses/loosewaves, chest hair, old right scuffs, both knees and both bare feet. No red annotation, no replacement lines/folds/stubble. Keep broad white planes and clean black contours. No other person, scene, furniture, prop, text or bubble.\nEXACT same full square canvas, figure size, registration and transparent background/gaps; opaque figure interiors. DO NOT zoom, crop, rotate, resize, recenter or redraw the rest of the figure. Requested native2508x2508px/600PPI, source logical1254square; actual return measured separately. No local bitmap retouching or headpaste.",
+  "draft": "Daniel18 sedí vlevo v dlouhé rozepnuté Spikeově kostkované košili a hladkých bílých neprůhledných slipech bez dvojité linky pasu a bez vnitřního oblouku lemu vlevo. Levá vlastní ruka volně visí před klínem, měkké zápěstí a mírně pokrčené přiložené prsty zakrývají přední střed; netlačí na látku. Pravá dlaň nízko vzhůru doleva. Vlastní tvář20, brýle a volné vlny, obě bosé nohy na podlaze, staré oděrky jen vpravo. Bílé plochy a jednoduché černé šrafy.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-150.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-two-marked-slip-lines-2026-12-18/inputs/3e7dfad6ff3c-p18w2-daniel-150.png",
+      "role": "actual-selected-OWN-illustrated-board-small-line-edit-target",
+      "sha256": "3e7dfad6ff3cf5e19edd72f8e9a1eacfe512fe74da7fb7e4fe2e0a7831e6cee0",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 997193
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-two-marked-slip-lines-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "FULL-original-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-two-marked-slip-lines-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "OWN-original20-identity-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "protected_checked_false": true,
+  "author_marked_annotation": "exports/reviews/p18w2-slip-lines-marked-2026-12-18/annotation.json",
+  "author_exact_confirmation": "Ano opatrně pryc",
+  "coverage_unchanged": true
+}

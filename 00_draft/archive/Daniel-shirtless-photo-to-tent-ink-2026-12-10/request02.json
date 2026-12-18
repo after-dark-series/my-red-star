@@ -1,0 +1,84 @@
+{
+  "task": "Daniel-shirtless-photo-to-tent-ink-2026-12-10",
+  "date": "2026-12-10",
+  "phase": "tent-ink-from-actual-photo-study",
+  "status": "requested",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "call_id": "Daniel-shirtless-photo-to-tent-ink-2026-12-10-call02",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink pen/contour/hatch/shadow authority only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-head01-shirtless-photographic-study-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/daniel/foglar/daniel-head01-shirtless-photographic-study-native01.png",
+      "role": "Actual new photographic study from call01: observed anatomy/light/weight/camera",
+      "sha256": "4cb17c0efeb19c3016e0e4c77d4755914ae3d09968917931f15182cc23e4abd0",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1888014
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "role": "EXACT selected HEAD01 likeness/hair/glasses, adult rendering",
+      "sha256": "0fbb8456acc9ca1419c25f7e509c00ac7518ced5df63928edf8346e07a2fa3ec",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1486527
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "role": "native HEADLESS approved BODY15 proportions only",
+      "sha256": "d9f701e1bf2905ce9f54c61cba0bb5937c9d269d10a0fb9fe47e8bd94c6e30b9",
+      "native_size": [
+        1024,
+        1236
+      ],
+      "mode": "RGBA",
+      "bytes": 1028836
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "role": "native HEADLESS approved CLOTHED15 shorts/belt/shoes only, shirt omitted",
+      "sha256": "add918ae3be349e14a7bfaf0b62101b30b9ebc740a171475e7a09898aba41af4",
+      "native_size": [
+        1024,
+        1206
+      ],
+      "mode": "RGBA",
+      "bytes": 1147679
+    }
+  ],
+  "prompt": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/02-tent-ink-from-photographic-study.txt",
+  "prompt_file_sha256": "ff1813c6e14db16dbf7c47b23f415031d06974de3e588bcd4b0b2e9bbe2d32a5",
+  "submitted_prompt_sha256": "34c53d8590bc67d4681170c7c29246c85a577eac2cdeafebd00828f40250a2d4",
+  "style_draft": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/style-draft02.txt",
+  "style_sentences": 3,
+  "expected_output": "04_objects/daniel/foglar/daniel-head01-shirtless-tent-ink-proposal-native02.png",
+  "transparent_background": false,
+  "author_feedback_verbatim": "a kdyz se podivas na tent ink, tak to nesedi (pripadne klidne zkus Daniela bez tricka, ale neco mi tam nesedi",
+  "purpose": "Separate fine broken contour from coarse grouped shading; photographic anatomy translated through actual original tent_ink. Photo01 is intentionally a real intermediate input, not a fictional ancestry.",
+  "age_years": 18,
+  "master_changes": false,
+  "author_approved_new_pixels": false,
+  "unplaced": true
+}

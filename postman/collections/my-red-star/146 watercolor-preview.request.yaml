@@ -1,0 +1,16 @@
+$kind: http-request
+name: 146 watercolor-preview
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor/preview'
+method: POST
+order: 146000
+queryParams:
+- key: crop
+  value: window
+- key: max_size
+  value: '800'
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"changes\": [{\"key\": \"{{layerKey}}\"\
+    , \"x\": 100, \"y\": 100}]\n}"

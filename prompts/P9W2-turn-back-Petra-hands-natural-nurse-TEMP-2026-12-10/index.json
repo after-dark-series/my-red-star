@@ -1,0 +1,46 @@
+{
+  "task": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10",
+  "tool_mode": "builtin-imagegen",
+  "actual_builtin_calls": 3,
+  "actual_direct_input_file_uses": 13,
+  "failed_calls": 0,
+  "counts_once": true,
+  "token_usage_available": false,
+  "calls": [
+    {
+      "call_id": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10-call01",
+      "prompt": "prompts/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/01-turn-hands-natural-nurse.txt",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 5,
+      "creation": "00_draft/archive/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/creation01.json",
+      "native_output": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-turn-back-hands-natural-nurse-native01.png",
+      "native_sha256": "0e5295094f33d71d4b172bb4524ca4576703c07de191925bc4a645dde8c42572",
+      "status": "internal anatomy/pose QA; actual history preserved"
+    },
+    {
+      "call_id": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10-call02",
+      "prompt": "prompts/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/02-remove-extra-floating-hand.txt",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 3,
+      "creation": "00_draft/archive/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/creation02.json",
+      "native_output": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-turn-back-two-hands-natural-nurse-native02.png",
+      "native_sha256": "fc264880252cffdd3ed251a13a9a9521ce193b61a1ddbd57f31ebb336c82163b",
+      "status": "internal anatomy/pose QA; actual history preserved"
+    },
+    {
+      "call_id": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10-call03",
+      "prompt": "prompts/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/03-face-nurse-rear-threequarter-direct-Petra-raised-calf.txt",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 5,
+      "creation": "00_draft/archive/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/creation03.json",
+      "native_output": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-face-nurse-two-arms-raised-calf-native03.png",
+      "native_sha256": "d845972dc9889f2c30023bfbbbe365c38e3113324168ae4d69dd838116620f9d",
+      "status": "final unplaced proposal"
+    }
+  ],
+  "final_prompt": "prompts/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/03-face-nurse-rear-threequarter-direct-Petra-raised-calf.txt",
+  "final_native": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-face-nurse-two-arms-raised-calf-native03.png",
+  "final_preview": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-continuation-preview.png",
+  "page_activation": false,
+  "style_or_likeness_approved": false
+}

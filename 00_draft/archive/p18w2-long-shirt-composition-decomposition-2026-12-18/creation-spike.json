@@ -1,0 +1,64 @@
+{
+  "task": "p18w2-long-shirt-composition-decomposition-2026-12-18",
+  "stage": "spike",
+  "prompt": "Use case: sketch-to-render. Render ONE TRUE INDEPENDENT LAYER from the actual NEW shared illustrated storyboard image1. Image2 is full original tent_ink BLACK pen style only. Image3 is ONLY this depicted unit's OWN canonical identity (or empty environment structure for background), not its clothing/standing pose. The shared storyboard gives concrete pose/camera/garments/owned hands and exact scene registration.\nUNIT SPIKE ONLY. Concise draft: Spike18 stojí za sedícím Danielem, hlavu a oči sklání doprava k němu. Vlastní krátké těsné kadeře a tečkové strniště, žádné brýle. Je bez košile, protože svou kostkovanou půjčil Danielovi; vlastní světlé kraťasy a plátěnky. Obě vlastní paže vedou dopředu, obě ruce lehce upravují košili na Danielových ramenou. Každá celá ruka patří Spikeovi; žádná část Daniela se nekreslí. Přirozené dospělé proporce a obě nohy na podlaze.\nONE whole adult18 SPIKE ONLY, bare torso/light shorts/canvas shoes, short tight curls/dot stubble/NO glasses. TWO whole own arms and hands reach forward to the positions where they adjust the offscreen Daniel shoulder shirt. Draw complete Spike hands even where the shared board occludes them; do NOT draw any Daniel pixels or even shirt scraps held separately. His own wrists attach naturally to own forearms/shoulders. Same DOWNRIGHT gaze, ordinary natural body/head scale, complete own feet. NO other figure, furniture, scene, text or floor shadow. Genuine transparent surroundings/gaps, opaque white figure interiors.\nCRITICAL CANVAS REGISTRATION: keep this subject in EXACT same RELATIVE POSITION/SIZE and full square canvas as shared storyboard. Do not zoom/center the isolated subject, crop to alpha bounds, spread it as flat-lay, change pose or normalize figure size. Source canvas logical1254square layout; actual returned canvas may differ but keep relative scene coordinates. Sparse BLACK pen/large white planes/selective hatching, no gray airbrush, cream paper or halos. PIXEL CONTRACT: requested actual native PNG2508x2508px/square1:1/600PPI, native detail generated directly; logical shared board coordinates are distinct from returned native size. Actual return dimensions/PPI measured separately; no upscaling/native resampling/cropping/alpha cleanup/headpaste. No added margins, text or border.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/ac1871f94639-p18w2-daniel-spike-shirt-100.png",
+      "role": "actual-NEW-shared-illustrated-storyboard-target-registration",
+      "sha256": "ac1871f946390a24c60550fea2c92b7c85c75fe413fa65a7a808f9220369f8fe",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 3094761
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-tent_ink-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/spike/foglar/canon-spike.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/8dd49ab1b8fb-canon-spike.png",
+      "role": "OWN-spike-canon-identity-only",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "native_size": [
+        345,
+        977
+      ],
+      "bytes": 474834
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 1,
+  "protected_checked_false": true,
+  "output": "04_objects/spike/storyboard/p18w2-spike-100.png",
+  "same_byte_render_locator": "04_objects/spike/foglar/p18w2-spike-100.png",
+  "native_sha256": "1d385dd6722276fb09a0a1dc5508fc4b555be6633d912f15bb6805057b676ccc",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-e17cefe9-6cf6-4be8-ade6-6d0a4e45bc33.png",
+  "actual_native_file_uses": 3,
+  "native_pixel_alpha_edits": 0,
+  "exact_new_pixels_author_approved": false
+}

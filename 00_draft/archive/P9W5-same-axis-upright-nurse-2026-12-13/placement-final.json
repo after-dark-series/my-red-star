@@ -1,0 +1,133 @@
+{
+  "canvas": [
+    900,
+    1254
+  ],
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+    "sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "full_source_size": [
+      1254,
+      1254
+    ],
+    "source_alpha32_bbox": [
+      577,
+      9,
+      1164,
+      1254
+    ],
+    "whole_translation": [
+      -450,
+      0
+    ],
+    "scale": 1,
+    "rotation_degrees": 0,
+    "all_alpha32_owned_figure_inside_viewport": true,
+    "all_source_rows_retained": true,
+    "full_source_PNG_in_ORA_byteexact": true
+  },
+  "nurse": {
+    "native": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+    "native_sha256": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+    "white_source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "white_sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "full_source_size": [
+      1254,
+      1254
+    ],
+    "whole_rendering": "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-nurse-same-axis-whole-uniform-RENDERING02.png",
+    "rendering_size": [
+      1580,
+      1580
+    ],
+    "whole_translation": [
+      -345,
+      280
+    ],
+    "scale": 1.2599681020733653,
+    "rotation_degrees": 0,
+    "resampling": "whole uniform LANCZOS rendering only; native/source unchanged",
+    "ORA_member_byteexact_to_whole_rendering": true,
+    "viewport": "head-to-lower-skirt view; source continues below viewport, full right hand and complete own canvas retained in ORA",
+    "pose": "upright rear view, working left elbow close to body; forearm/glove/sponge naturally hidden in front of own torso, right arm down"
+  },
+  "same_axis_QA": {
+    "method": "manual approximate torso/waist centerlines, not calibrated anatomy/perspective",
+    "Daniel_source_waist_axis_x": 875,
+    "nurse_source_waist_axis_x": 630,
+    "Daniel_canvas_axis_x": 425,
+    "nurse_canvas_axis_x": 448.77990430622015,
+    "manual_axis_delta_x": 23.779904306220146
+  },
+  "cloth_visibility_QA": {
+    "method": "manual conservative source cloth polygon expanded4px; QA only, not a local editing mask or calibrated segmentation",
+    "source_polygon": [
+      [
+        998,
+        865
+      ],
+      [
+        943,
+        879
+      ],
+      [
+        855,
+        898
+      ],
+      [
+        804,
+        913
+      ],
+      [
+        753,
+        903
+      ],
+      [
+        740,
+        1010
+      ],
+      [
+        719,
+        1167
+      ],
+      [
+        798,
+        1188
+      ],
+      [
+        865,
+        1210
+      ],
+      [
+        978,
+        1218
+      ],
+      [
+        1035,
+        1208
+      ],
+      [
+        1040,
+        1110
+      ],
+      [
+        1046,
+        1044
+      ],
+      [
+        1023,
+        962
+      ],
+      [
+        1016,
+        912
+      ]
+    ],
+    "minimum_foreground_nurse_alpha_in_visible_ROI": 249,
+    "pixels_below_alpha245": 0,
+    "uncovered_bbox": null,
+    "claim": "Visual foreground occlusion assessed in final image; no claim of exact cloth segmentation or edited cloth pixels"
+  },
+  "working_contact": "Working forearm/hand/sponge naturally occluded in depth. No fabricated visible glove/sponge contact sample or calibrated contact assertion.",
+  "visual_QA": "Upright own rear nurse centered in front of Daniel lower trunk/pelvis; Daniel face visible above. Exact complete Daniel source remains separately editable, no tissue erased. Newly generated nurse pixels qualitative identity/anatomy, not author-approved final art."
+}

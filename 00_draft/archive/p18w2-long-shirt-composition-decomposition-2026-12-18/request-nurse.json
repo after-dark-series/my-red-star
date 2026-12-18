@@ -1,0 +1,48 @@
+{
+  "task": "p18w2-long-shirt-composition-decomposition-2026-12-18",
+  "stage": "nurse",
+  "prompt": "Use case: sketch-to-render. Render ONE TRUE INDEPENDENT LAYER from the actual NEW shared illustrated storyboard image1. Image2 is full original tent_ink BLACK pen style only. Image3 is ONLY this depicted unit's OWN canonical identity (or empty environment structure for background), not its clothing/standing pose. The shared storyboard gives concrete pose/camera/garments/owned hands and exact scene registration.\nUNIT NURSE ONLY. Concise draft: Zdravotnice18 vpravo v bližším popředí, celé vlastní hlavy a rukou v záběru. Vlastní pevný profil a nízký tmavý drdol; světlé košilové šaty s křížem, pásek a vyhrnuté rukávy. Hlava a oči skloněné k vlastní misce. Pravá vlastní rukavice drží jednu pinzetu nad miskou, levá vlastní rukavice drží jednu kovovou misku. Obě úplná předloktí a celé ruce přirozeně navazují na vlastní tělo. Ostatní osoby ani jejich části nepatří do této vrstvy.\nONE adult18 NURSE ONLY in nearer foreground, same own face/profile/low dark bun and uniform/cross/belt. Head DOWN toward own bowl, RIGHT own glove holds ONE forceps, LEFT own glove holds ONE metal bowl; both complete owned hands/forearms/props fit. Same natural foreground crop by shared square boundary. No Daniel/other people/body parts, furniture, scene or text. Genuine transparent surroundings/gaps, opaque white person and prop interiors.\nCRITICAL CANVAS REGISTRATION: keep this subject in EXACT same RELATIVE POSITION/SIZE and full square canvas as shared storyboard. Do not zoom/center the isolated subject, crop to alpha bounds, spread it as flat-lay, change pose or normalize figure size. Source canvas logical1254square layout; actual returned canvas may differ but keep relative scene coordinates. Sparse BLACK pen/large white planes/selective hatching, no gray airbrush, cream paper or halos. PIXEL CONTRACT: requested actual native PNG2508x2508px/square1:1/600PPI, native detail generated directly; logical shared board coordinates are distinct from returned native size. Actual return dimensions/PPI measured separately; no upscaling/native resampling/cropping/alpha cleanup/headpaste. No added margins, text or border.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/ac1871f94639-p18w2-daniel-spike-shirt-100.png",
+      "role": "actual-NEW-shared-illustrated-storyboard-target-registration",
+      "sha256": "ac1871f946390a24c60550fea2c92b7c85c75fe413fa65a7a808f9220369f8fe",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 3094761
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-tent_ink-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/nurse/foglar/canon-nurse.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/d79b0a01049d-canon-nurse.png",
+      "role": "OWN-nurse-canon-identity-only",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1531714
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 0,
+  "protected_checked_false": true
+}

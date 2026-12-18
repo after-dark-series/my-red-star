@@ -1,0 +1,79 @@
+{
+  "key": "P16W4",
+  "window": "P16W4",
+  "author_exact": "Oprav to",
+  "operation": "builtin EDIT actualwholeparent",
+  "actual_MODEL_parent": "03_composition/foglar/016_017/P16W4-existing-art-LOCAL-reference-before-canon-fix01.png",
+  "prompt": "prompts/Chapter-story-canon-fix-2026-12-16/P16W4-EDIT-01.md",
+  "prompt_sha256": "65600bc257adc1cd8fa4c22aa0f12e4472d6d8ab593dd612944f76cb24080e82",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/016_017/P16W4-existing-art-LOCAL-reference-before-canon-fix01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P16W4-01-1-P16W4-existing-whole-art-LOCALref01.png",
+      "sha256": "d3ed1ff00f8116b2453e7bfa2fd2b009d95061fa6763ff7a414aa6df33252fd3",
+      "native_size": [
+        758,
+        713
+      ],
+      "bytes": 1399617,
+      "role": "ACTUAL WHOLE edit parent: reference-only rendering of documented existing art layers; not a new identity board",
+      "native_components": 1,
+      "source_alias_record": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/parent-alias-P16W4.json"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P16W4-01-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "CURRENT ownD WHOLE+SAME2",
+      "native_components": 2
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P16W4-01-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "native_size": [
+        557,
+        1000
+      ],
+      "bytes": 469896,
+      "role": "CURRENT ownA WHOLE+SAME2",
+      "native_components": 2
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P16W4-01-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN1 mandatory PRIMARY technique",
+      "native_components": 1
+    }
+  ],
+  "actual_input_files": 4,
+  "component_sources": 6,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "working_integration_authorized": true,
+  "exact_new_pixels_author_reviewed": false,
+  "original_existing_art_preserved": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "03_composition/foglar/016_017/P16W4-story-canon-fix-native01.png",
+  "sha256": "3b574b268db2204da124bdbb21da7e0243da20f836ce42a7c89d4d5bf4141c84",
+  "native_size": [
+    1293,
+    1217
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-ab000760-ce3d-40e1-bdf8-600b65aba850.png",
+  "actual_MODEL_calls_this_native": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false
+}

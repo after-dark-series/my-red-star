@@ -1,0 +1,82 @@
+{
+  "key": "P1W2-petra-own-canon02",
+  "window": "P1W2",
+  "page": 1,
+  "owner": "petra",
+  "members": [
+    "petra"
+  ],
+  "actual_MODEL_parent": "04_objects/petra/foglar/P1W2-petra-sparse-decomposed-native01.png",
+  "parent_sha256": "a14d70a57a583fca622868588cd527f64937070594489442bfd34228a9b35645",
+  "parent_native_size": [
+    1786,
+    881
+  ],
+  "output": "04_objects/petra/foglar/P1W2-petra-own-canon-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P1W2-petra-own-canon02.txt",
+  "prompt_sha256": "40ee42d0eead6134e9634afab19baaae8896073db80ff0e6e683d141b64d75fb",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/petra/foglar/P1W2-petra-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P1W2-petra-own-canon02-1-P1W2-petra-sparse-decomposed-native01.png",
+      "sha256": "a14d70a57a583fca622868588cd527f64937070594489442bfd34228a9b35645",
+      "bytes": 483286,
+      "native_size": [
+        1786,
+        881
+      ],
+      "role": "Actual EDIT parent: one current independent Petra only; pose/canvas/costume/owned arms and pack",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P1W2-petra-own-canon02-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "bytes": 454730,
+      "native_size": [
+        541,
+        1000
+      ],
+      "role": "Petra OWN approved whole+SAME head: ONLY face/body/hairstyle identity, not standing pose",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P1W2-petra-own-canon02-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN: sparse variable pen only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P1W2-petra-own-canon02-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "Exact own approved native Petra head: facial identity emphasis, NOT head-paste material",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "subject": "petra",
+  "unit": "petra",
+  "sourcekey": "P1W2-petra",
+  "source": "04_objects/petra/foglar/P1W2-petra-sparse-decomposed-native01.png",
+  "instruction": "JEN tato dosavadní jediná Petra, její celý skutečně viditelný trup, hlava, připojené vlastní paže/ruce, vlastní oděvy a vlastní držený/nošený batoh v přesné dosavadní póze a výřezu. Žádné nové části těla pod hranami, stojící vzor ani další osoba.",
+  "old_layer_key": "P1W2-petra-decomposed"
+}

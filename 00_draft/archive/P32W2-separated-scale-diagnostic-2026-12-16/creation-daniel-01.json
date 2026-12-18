@@ -1,0 +1,69 @@
+{
+  "task": "P32W2-separated-scale-diagnostic-2026-12-16",
+  "subject": "daniel",
+  "operation": "MODEL isolated whole-person diagnostic reconstruction including source-occluded lower legs; not pixel-exact extraction",
+  "actual_MODEL_parent": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+  "prompt": "prompts/P32W2-separated-scale-diagnostic-2026-12-16/01-daniel-full-legs-diagnostic.txt",
+  "prompt_sha256": "7d161dacbed0b25a56740ff2f14680f0abd8bb458984e16bcfe878ee9c734cd5",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-1-P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "sha256": "dc87e6f918f092b7856972dc3295e6b38fe5f36a652131e2ffd0637bf394a32f",
+      "bytes": 2829197,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "EDIT TARGET: actual whole01 scene; own visible pose/placement/wardrobe, old incorrect tub relation NOT a constraint on reconstructed legs"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ],
+      "role": "DIRECT current OWN whole canon and SAME head; two native components, identity and full body proportions"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/daniel-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original PEN technique only"
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 4,
+  "author_scope": "separate layers to inspect tub scale and complete leg proportions before approval",
+  "hidden_parts_reconstructed": true,
+  "production_activation": false,
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native01.png",
+  "sha256": "19b0c5b3c78970f0e0a978f07b13b679c3c249b12a569de8be405be1496eddc2",
+  "native_size": [
+    973,
+    1616
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-9e475ebe-5651-4f74-af62-4dfb37916cbb.png",
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "actual_MODEL_calls_this_native": 1
+}

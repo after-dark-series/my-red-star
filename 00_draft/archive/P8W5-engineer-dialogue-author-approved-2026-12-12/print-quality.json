@@ -1,0 +1,1422 @@
+{
+  "page": "page8",
+  "source": "02_pages/page8.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "33eec6499c912409072f12a9dc4db387f0abf6b0b4ddbceb5f92fa25d6271907",
+  "layers": [
+    {
+      "path": "03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+      "sha256": "ec90855bf674790fa9ee91157ed645e9827ed44379032570fb68e71c10194915",
+      "native_px": [
+        1843,
+        853
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1843,
+        853
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+        "operation": "fit",
+        "evidence": "Actual immutable builtin native, previous creation03 counted once; activation0MODEL",
+        "output_px": [
+          1843,
+          853
+        ],
+        "returned_px": [
+          1843,
+          853
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W1-approved-preparation-side-contact-whole03",
+      "object": "P8W1-approved-preparation-side-contact-whole03",
+      "window": "P8W1",
+      "visible_bounds_px": [
+        84,
+        91,
+        1663,
+        804
+      ],
+      "visible_alpha_sha256": "e8cb843a07ae28929d8f1e0f3046ba44913317ff8044ceaa0dd1ff54c3cebaab",
+      "effective_ppi": [
+        350.1583280557315,
+        350.0683994528044
+      ],
+      "minimum_effective_ppi": 350.0683994528044,
+      "enlargement_headroom_at_300": 1.1668946648426812,
+      "required_native_px_at_minimum": [
+        1579,
+        731
+      ],
+      "required_native_px_at_target": [
+        3158,
+        1462
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P8W1-two-original-reply-mouth-tails-600.png",
+      "sha256": "6f50e3b0089b74d217419d05c549992b84dccd1e25e3baecfed7d6c19d336ebb",
+      "native_px": [
+        750,
+        450
+      ],
+      "alpha_bounds": [
+        16,
+        17,
+        736,
+        428
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P8W1-two-original-reply-mouth-tails-600.png",
+        "operation": "fit",
+        "evidence": "Actual procedural600-grid native tails and same SVG construction, zero MODEL",
+        "output_px": [
+          750,
+          450
+        ],
+        "returned_px": [
+          750,
+          450
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W1-approved-two-original-mouth-tails",
+      "object": "P8W1-approved-two-original-mouth-tails",
+      "window": "P8W1",
+      "visible_bounds_px": [
+        1007,
+        174,
+        1361,
+        381
+      ],
+      "visible_alpha_sha256": "89039ca449b6e17be15e0a11660f017065d74ba3e72c904a0d7c4d323c092e40",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        375,
+        225
+      ],
+      "required_native_px_at_target": [
+        750,
+        450
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W1-bublina.png",
+      "sha256": "a5b747263462b2a113de7f489f61f10f3623c5c34a0b08326daaa2264c07dbd9",
+      "native_px": [
+        1324,
+        488
+      ],
+      "alpha_bounds": [
+        5,
+        5,
+        1320,
+        483
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W1-bublina.png",
+        "operation": "observed",
+        "evidence": "direct native geometric rasterization at 2x page scale; no source resampling",
+        "output_px": [
+          1324,
+          488
+        ],
+        "returned_px": [
+          1324,
+          488
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W1-approved-bubble-nurse-preparation-shape",
+      "object": "P8W1-approved-bubble-nurse-preparation-shape",
+      "window": "P8W1",
+      "visible_bounds_px": [
+        502,
+        100,
+        1042,
+        271
+      ],
+      "visible_alpha_sha256": "7a0e9e16cc7606746fd57311dae4f2f839d87e478341bc102142e041be98abac",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        662,
+        244
+      ],
+      "required_native_px_at_target": [
+        1324,
+        488
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W1-bublina-02.png",
+      "sha256": "ac8cd3e25b24344ceb913c37da6127d1734b9b84c63fb912b6b387c20953dee7",
+      "native_px": [
+        942,
+        418
+      ],
+      "alpha_bounds": [
+        5,
+        5,
+        938,
+        414
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W1-bublina-02.png",
+        "operation": "observed",
+        "evidence": "direct native geometric rasterization at 2x page scale; no source resampling",
+        "output_px": [
+          942,
+          418
+        ],
+        "returned_px": [
+          942,
+          418
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W1-approved-bubble-nurse-examination-shape",
+      "object": "P8W1-approved-bubble-nurse-examination-shape",
+      "window": "P8W1",
+      "visible_bounds_px": [
+        1326,
+        100,
+        1610,
+        198
+      ],
+      "visible_alpha_sha256": "e421b56427ffeda31bd966033112c3489857319b621c890e9254d1daacaeef49",
+      "effective_ppi": [
+        666.5094339622641,
+        667.0212765957447
+      ],
+      "minimum_effective_ppi": 666.5094339622641,
+      "enlargement_headroom_at_300": 2.221698113207547,
+      "required_native_px_at_minimum": [
+        424,
+        188
+      ],
+      "required_native_px_at_target": [
+        848,
+        376
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W1-frame",
+      "object": "P8W1-frame",
+      "window": "P8W1",
+      "visible_bounds_px": [
+        72,
+        79,
+        1675,
+        816
+      ],
+      "visible_alpha_sha256": "4acf82f098a2726252df9119feb569c31dcecfa7427f43b99c38e4092d28846c",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/008_009/P8W2-whole-leg-proportions-corrected-native02.png",
+      "sha256": "6aebe4460c5d560170dcbbe7d6c46ad2beceffc8e476185ae3426d7ac594bcdc",
+      "native_px": [
+        1296,
+        1214
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1296,
+        1214
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/008_009/P8W2-whole-leg-proportions-corrected-native02.png",
+        "operation": "fit",
+        "evidence": "Actual immutable builtin native02 whole leg-proportions correction, creation already counted once; activation0MODEL/no lettering",
+        "output_px": [
+          1296,
+          1214
+        ],
+        "returned_px": [
+          1296,
+          1214
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W2-approved-whole-leg-proportions02",
+      "object": "P8W2-approved-whole-leg-proportions02",
+      "window": "P8W2",
+      "visible_bounds_px": [
+        82,
+        871,
+        840,
+        1584
+      ],
+      "visible_alpha_sha256": "7d4fdd0ada80737a6912e85be99b20165707cab86b1d9a26026c086450479691",
+      "effective_ppi": [
+        510.9067017082786,
+        510.79943899018235
+      ],
+      "minimum_effective_ppi": 510.79943899018235,
+      "enlargement_headroom_at_300": 1.7026647966339412,
+      "required_native_px_at_minimum": [
+        761,
+        713
+      ],
+      "required_native_px_at_target": [
+        1522,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W2-frame",
+      "object": "P8W2-frame",
+      "window": "P8W2",
+      "visible_bounds_px": [
+        70,
+        859,
+        852,
+        1596
+      ],
+      "visible_alpha_sha256": "5dcaad39dc8e7c33078e126fc4ee7b00c90b744d4b77526fa6af6d59b72bff42",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+      "sha256": "0c671a6f11a51e1d81ca1c712551414c53f14c982575112a90c935fe72f92b62",
+      "native_px": [
+        1296,
+        1214
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1296,
+        1214
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+        "operation": "fit",
+        "evidence": "Actual immutable builtin native, previous creation01 counted once; activation0MODEL",
+        "output_px": [
+          1296,
+          1214
+        ],
+        "returned_px": [
+          1296,
+          1214
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W3-approved-shoe-apology-whole01",
+      "object": "P8W3-approved-shoe-apology-whole01",
+      "window": "P8W3",
+      "visible_bounds_px": [
+        908,
+        871,
+        1666,
+        1584
+      ],
+      "visible_alpha_sha256": "014a52efc9ce970342b4b0bed0969ef5dda280f3b838986b0c849a96f3b337f0",
+      "effective_ppi": [
+        510.9067017082786,
+        510.79943899018235
+      ],
+      "minimum_effective_ppi": 510.79943899018235,
+      "enlargement_headroom_at_300": 1.7026647966339412,
+      "required_native_px_at_minimum": [
+        761,
+        713
+      ],
+      "required_native_px_at_target": [
+        1522,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P8W3-two-original-apology-mouth-tails-600.png",
+      "sha256": "527733877a99afd812f12462e4d2fcf357195c13e5ad02640f1d0199eb7606a3",
+      "native_px": [
+        680,
+        650
+      ],
+      "alpha_bounds": [
+        42,
+        24,
+        632,
+        596
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P8W3-two-original-apology-mouth-tails-600.png",
+        "operation": "fit",
+        "evidence": "Actual procedural600-grid native tails and same SVG construction, zero MODEL",
+        "output_px": [
+          680,
+          650
+        ],
+        "returned_px": [
+          680,
+          650
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W3-approved-two-apology-mouth-tails",
+      "object": "P8W3-approved-two-apology-mouth-tails",
+      "window": "P8W3",
+      "visible_bounds_px": [
+        1209,
+        934,
+        1509,
+        1226
+      ],
+      "visible_alpha_sha256": "d668bb53adc81961d9f9fcab96ed94cb9e6cf0531aea37af5451d65caaf14a61",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        340,
+        325
+      ],
+      "required_native_px_at_target": [
+        680,
+        650
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W3-bublina.png",
+      "sha256": "310667e16e786c283478c9b4b177d43ce07b79a565399e65396d087b0f818f14",
+      "native_px": [
+        826,
+        288
+      ],
+      "alpha_bounds": [
+        5,
+        5,
+        822,
+        284
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W3-bublina.png",
+        "operation": "observed",
+        "evidence": "direct-native-geometric-rasterization-at-2x; no source resampling",
+        "output_px": [
+          826,
+          288
+        ],
+        "returned_px": [
+          826,
+          288
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W3-approved-bubble-daniel-shape",
+      "object": "P8W3-approved-bubble-daniel-shape",
+      "window": "P8W3",
+      "visible_bounds_px": [
+        1008,
+        882,
+        1405,
+        1023
+      ],
+      "visible_alpha_sha256": "8caea887af85daf656c263def04244dafc368b5bfe4dc6da64447a66e76448a1",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        413,
+        144
+      ],
+      "required_native_px_at_target": [
+        826,
+        288
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W3-bublina-04.png",
+      "sha256": "f01807dd98b7d6783f0e9c80d11a8f87252d3e09021e5b7682746a6222a7eac7",
+      "native_px": [
+        596,
+        386
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        589,
+        379
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W3-bublina-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; authored union of ellipse and retained geometric curved tail at600PPI; no AI, interpolation or baked text",
+        "output_px": [
+          596,
+          386
+        ],
+        "returned_px": [
+          596,
+          386
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W3-approved-bubble-petra-shape",
+      "object": "P8W3-approved-bubble-petra-shape",
+      "window": "P8W3",
+      "visible_bounds_px": [
+        1116,
+        1028,
+        1405,
+        1107
+      ],
+      "visible_alpha_sha256": "09b60879ade662be3dd9dda018fab8a9589a1017b5e7d8ac166814cf1823a44c",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        298,
+        193
+      ],
+      "required_native_px_at_target": [
+        596,
+        386
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W3-frame",
+      "object": "P8W3-frame",
+      "window": "P8W3",
+      "visible_bounds_px": [
+        896,
+        859,
+        1678,
+        1596
+      ],
+      "visible_alpha_sha256": "9fa4f2370b6b21eb9be2e31551edb892a3e8fdfa1067a3e4edd41d7c454544f6",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+      "sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+      "native_px": [
+        1296,
+        1214
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1296,
+        1214
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+        "operation": "fit",
+        "evidence": "Actual immutable builtin native, previous creation01 counted once; activation0MODEL",
+        "output_px": [
+          1296,
+          1214
+        ],
+        "returned_px": [
+          1296,
+          1214
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W4-approved-inspection-whole01",
+      "object": "P8W4-approved-inspection-whole01",
+      "window": "P8W4",
+      "visible_bounds_px": [
+        82,
+        1651,
+        840,
+        2364
+      ],
+      "visible_alpha_sha256": "abbd8644c5764b199c52d458c6964d6758dcd70613ff62d5dc9f2f32d4e2eda1",
+      "effective_ppi": [
+        510.9067017082786,
+        510.79943899018235
+      ],
+      "minimum_effective_ppi": 510.79943899018235,
+      "enlargement_headroom_at_300": 1.7026647966339412,
+      "required_native_px_at_minimum": [
+        761,
+        713
+      ],
+      "required_native_px_at_target": [
+        1522,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W4-bublina-02.png",
+      "sha256": "80c331e03b42cb188593900634b40239bfc76bcf2125f361db6279a276ad3ab0",
+      "native_px": [
+        576,
+        470
+      ],
+      "alpha_bounds": [
+        5,
+        5,
+        572,
+        466
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W4-bublina-02.png",
+        "operation": "observed",
+        "evidence": "direct native geometric rasterization at 2x page scale; no source resampling",
+        "output_px": [
+          576,
+          470
+        ],
+        "returned_px": [
+          576,
+          470
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W4-approved-whole15-nurse-bubble-shape01",
+      "object": "P8W4-approved-whole15-nurse-bubble-shape01",
+      "window": "P8W4",
+      "visible_bounds_px": [
+        261,
+        1778,
+        546,
+        1855
+      ],
+      "visible_alpha_sha256": "cb1717245f85a7c3d82a4c847f1f5d7f55e67b98991ae93d3d7d3de957892b6a",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        288,
+        235
+      ],
+      "required_native_px_at_target": [
+        576,
+        470
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P8W4-original-inspection-mouth-tail-600.png",
+      "sha256": "d0e8e2a9cb28dead2f792ee3fb84ac7a9f9ec64e85655cea2cb42117edf62c1b",
+      "native_px": [
+        180,
+        300
+      ],
+      "alpha_bounds": [
+        8,
+        29,
+        151,
+        244
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P8W4-original-inspection-mouth-tail-600.png",
+        "operation": "fit",
+        "evidence": "Actual procedural600-grid native tails and same SVG construction, zero MODEL",
+        "output_px": [
+          180,
+          300
+        ],
+        "returned_px": [
+          180,
+          300
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W4-approved-original-nurse-mouth-tail",
+      "object": "P8W4-approved-original-nurse-mouth-tail",
+      "window": "P8W4",
+      "visible_bounds_px": [
+        431,
+        1842,
+        508,
+        1955
+      ],
+      "visible_alpha_sha256": "413a3075ec9e58fcfe5a0af52c86558f7e406fc3a035c5db27a8538ee4de89e5",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        90,
+        150
+      ],
+      "required_native_px_at_target": [
+        180,
+        300
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W4-frame",
+      "object": "P8W4-frame",
+      "window": "P8W4",
+      "visible_bounds_px": [
+        70,
+        1639,
+        852,
+        2376
+      ],
+      "visible_alpha_sha256": "1ac8c92119c1ebe636bba79702da93b54376bf76eed683f362bee2b50cc80a4b",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "03_composition/foglar/008_009/P8W5-engineer-dialogue-new-tent-native01.png",
+      "sha256": "a1e934ccdfea29ea5dabe1d0e6808ac13b9fa45a225c13ec229cfbd340ae4263",
+      "native_px": [
+        1296,
+        1213
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1296,
+        1213
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "03_composition/foglar/008_009/P8W5-engineer-dialogue-new-tent-native01.png",
+        "operation": "fit",
+        "evidence": "Actual immutable builtin native, previous creation01 counted once; activation0MODEL",
+        "output_px": [
+          1296,
+          1213
+        ],
+        "returned_px": [
+          1296,
+          1213
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-approved-engineer-dialogue-whole01",
+      "object": "P8W5-approved-engineer-dialogue-whole01",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        908,
+        1651,
+        1666,
+        2364
+      ],
+      "visible_alpha_sha256": "5ecb32ec76dff19d685808a987681bd39cfcace6fd80e0618ad4ee8762b9ebab",
+      "effective_ppi": [
+        510.236220472441,
+        510.3786816269285
+      ],
+      "minimum_effective_ppi": 510.236220472441,
+      "enlargement_headroom_at_300": 1.7007874015748035,
+      "required_native_px_at_minimum": [
+        762,
+        713
+      ],
+      "required_native_px_at_target": [
+        1524,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W5-engineer-nurse-05.png",
+      "sha256": "6ba076dddd4a2e55f14429ee84b1643c0aefd05701f2be2397860250fe9b8cd2",
+      "native_px": [
+        686,
+        540
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        680,
+        535
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W5-engineer-nurse-05.png",
+        "operation": "observed",
+        "evidence": "direct-native600PPI-geometric-ellipse-cubic; no ImageGen or interpolation",
+        "output_px": [
+          686,
+          540
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-approved-engineer-1-shape",
+      "object": "P8W5-approved-engineer-1-shape",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        1076,
+        1697,
+        1414,
+        1850
+      ],
+      "visible_alpha_sha256": "992d9fee0393c14d0ec21c54d40006fa088a0a62d5629f9d001ceb9da0196833",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        343,
+        270
+      ],
+      "required_native_px_at_target": [
+        686,
+        540
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W5-engineer-daniel-06.png",
+      "sha256": "d061d2535eefc38aff5f6e477bebabc9cd43a00c5e2ff2c0e196f7ebc266a066",
+      "native_px": [
+        616,
+        368
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        610,
+        362
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W5-engineer-daniel-06.png",
+        "operation": "observed",
+        "evidence": "direct-native600PPI-geometric-ellipse-cubic; no ImageGen or interpolation",
+        "output_px": [
+          616,
+          368
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-approved-engineer-2-shape",
+      "object": "P8W5-approved-engineer-2-shape",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        1349,
+        1845,
+        1652,
+        1952
+      ],
+      "visible_alpha_sha256": "8cb0421cc543e27882fc3bf625287b8f391602261a9afa9a57e0a9e3c71e104f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        308,
+        184
+      ],
+      "required_native_px_at_target": [
+        616,
+        368
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P3W5-engineer-nurse-reply-07.png",
+      "sha256": "2bbfbb5b343f8031807d582e38e919c05880b5850f7c69145f3115246502bcbd",
+      "native_px": [
+        700,
+        756
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        693,
+        750
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P3W5-engineer-nurse-reply-07.png",
+        "operation": "observed",
+        "evidence": "direct-native600PPI-geometric-ellipse-cubic; no ImageGen or interpolation",
+        "output_px": [
+          700,
+          756
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-approved-engineer-3-shape",
+      "object": "P8W5-approved-engineer-3-shape",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        1359,
+        2239,
+        1662,
+        2352
+      ],
+      "visible_alpha_sha256": "ab8e659b2542fe48147bb790e772e0aba1fae9328f613cc71ca0dcefe4fe3082",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        350,
+        378
+      ],
+      "required_native_px_at_target": [
+        700,
+        756
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P8W5-three-original-engineer-mouth-tails-600.png",
+      "sha256": "0bb9c5e680855e44f2e6c15322130326556197c5f848fdd2b2c22e21248ba420",
+      "native_px": [
+        1516,
+        1426
+      ],
+      "alpha_bounds": [
+        730,
+        255,
+        1477,
+        1243
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P8W5-three-original-engineer-mouth-tails-600.png",
+        "operation": "fit",
+        "evidence": "Actual procedural600-grid native tails and same SVG construction, zero MODEL",
+        "output_px": [
+          1516,
+          1426
+        ],
+        "returned_px": [
+          1516,
+          1426
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-approved-three-original-mouth-tails",
+      "object": "P8W5-approved-three-original-mouth-tails",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        1271,
+        1776,
+        1649,
+        2275
+      ],
+      "visible_alpha_sha256": "fb5ff2d56ed1cb2bfd8c45f8f74c3632ef49883a1d8ae5616b1505d6d94e801c",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-03.png",
+      "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+      "native_px": [
+        1611,
+        768
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        1607,
+        764
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "operation": "observed",
+        "evidence": "current-file-grid; historical-resampling-unknown",
+        "output_px": [
+          1611,
+          768
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P8W5-frame",
+      "object": "P8W5-frame",
+      "window": "P8W5",
+      "visible_bounds_px": [
+        896,
+        1639,
+        1678,
+        2376
+      ],
+      "visible_alpha_sha256": "4f5d60af0e0dc9effed7f24e1b5f1a965049d7df54b3ddaeb29e07fbea7d07f0",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1611,
+        768
+      ],
+      "required_native_px_at_target": [
+        3222,
+        1536
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page5-paper-tone",
+      "object": "page5-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P8W5-frame",
+    "P8W5-approved-engineer-3-shape",
+    "P8W5-approved-engineer-2-shape",
+    "P8W5-approved-engineer-1-shape",
+    "P8W4-frame",
+    "P8W4-approved-whole15-nurse-bubble-shape01",
+    "P8W3-frame",
+    "P8W3-approved-bubble-daniel-shape",
+    "P8W2-frame",
+    "P8W1-frame",
+    "P8W1-approved-bubble-nurse-examination-shape",
+    "P8W1-approved-bubble-nurse-preparation-shape"
+  ],
+  "reserve_shortfalls": [
+    "P8W5-frame",
+    "P8W5-approved-engineer-dialogue-whole01",
+    "P8W4-frame",
+    "P8W4-approved-inspection-whole01",
+    "P8W3-frame",
+    "P8W3-approved-shoe-apology-whole01",
+    "P8W2-frame",
+    "P8W2-approved-whole-leg-proportions02",
+    "P8W1-frame",
+    "P8W1-approved-preparation-side-contact-whole03"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

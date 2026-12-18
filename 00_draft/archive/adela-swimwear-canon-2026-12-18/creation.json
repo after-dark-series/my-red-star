@@ -1,0 +1,69 @@
+{
+  "type": "MODEL builtin image_gen guided whole-character wardrobe generation",
+  "author_request": "Vygeneruj kanon Adely v plavkach",
+  "actual_calls": 1,
+  "actual_inputs": [
+    {
+      "path": "04_objects/adela/foglar/canon-adela.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/canon-adela.png",
+      "sha256": "66cfbeb4518d633a799eaecde0ec379dc2cd2ef74e80806bd450e715bcdc7b3f",
+      "bytes": 393872,
+      "role": "own sole identity and whole-figure wardrobe edit source"
+    },
+    {
+      "path": "04_objects/adela/storyboard/canon-adela.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/storyboard/canon-adela.png",
+      "sha256": "f82120ad1b4bbb345cae3f46f6b89e724b2c45ee3a44f92271eba55091bd3fab",
+      "bytes": 1182906,
+      "role": "own actual illustrated frontal standing pose storyboard"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "full original pen style only"
+    }
+  ],
+  "actual_direct_native_file_uses": 3,
+  "actual_native_components": 3,
+  "prompt": "prompts/adela-swimwear-canon-2026-12-18/generate.txt",
+  "prompt_sha256": "d4c9436784b5c274d3c6686d33034cf8ff95a3c4ed7f70d0a354cd610663b2c3",
+  "concise_draft": "Adéla, dospělá přesně 18 let, stojí čelně v klidném přirozeném postoji, obě celé prázdné ruce volně podél těla. Vlastní oválná tvář, tmavý nízký culík, přirozené plnější boky a silné hladké nohy. Jednoduché tmavé neprůhledné dvoudílné plavky běžného střihu; bosá, jediný tenký náramek na vlastním levém kotníku. Jedna celá postava včetně chodidel, čisté bílé pozadí, úsporná černá perokresba.",
+  "output": "04_objects/adela/foglar/canon-adela-swimwear.png",
+  "sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb",
+  "returned_size": [
+    724,
+    2172
+  ],
+  "mode": "RGB",
+  "alpha_extrema": [
+    255,
+    255
+  ],
+  "requested_size": [
+    1536,
+    3072
+  ],
+  "requested_ppi": 600,
+  "source_resampling": false,
+  "native_pixels_or_alpha_edited": false,
+  "local_illustrated_art": false,
+  "pixel_identity_to_old_canon": "not claimed: whole model generation; likeness and body preservation qualitative",
+  "visual_review": {
+    "own_dark_low_ponytail": true,
+    "own_oval_face_likeness": "qualitative",
+    "front_complete_standing_figure": true,
+    "both_empty_hands_and_bare_feet_visible": true,
+    "one_own_LEFT_anklet_image_right": true,
+    "ordinary_opaque_dark_two_piece_swimwear": true,
+    "plain_white_background": true,
+    "original_pen_style": "qualitative",
+    "no_other_people": true
+  },
+  "exact_new_pixels_author_approved": false,
+  "global_identity_promoted": false,
+  "page_placement": false,
+  "production_print_approved": false,
+  "native_original_saved_by_tool": "/Users/landrisek/.codex/generated_images/01a2894a-2225-7a11-8ecf-43ca85ad7879/exec-9718eae7-2355-4969-82c9-65afe80bd4a6.png"
+}

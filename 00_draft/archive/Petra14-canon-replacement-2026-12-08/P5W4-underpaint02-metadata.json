@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "catalogs": [
+    {
+      "path": "04_objects/nurse/nurse.yaml",
+      "before_sha256": "219fd2b063e7f2f1352cc41fcf0ec768ae707399d2fc14099d42cb5488c66cd7",
+      "after_sha256": "fb107f5bdc96546e483fd9c6a1020150146de16afd13c41bca282876bcebf744",
+      "changed_current_uses": [
+        "P5W4-Petra03-canon-bulk-LOCAL01"
+      ],
+      "added_entries": [
+        "P5W4-Petra03-canon-bulk-LOCAL02"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "before_sha256": "32df8d3c390371fbc85ed8e9b403056a59cb468889802f03d04187fafbebf55b",
+      "after_sha256": "024211fe77bfee2739d96a817045c59c86557d4cbb0af9f466d42d069ace5289",
+      "changed_current_uses": [
+        "P5W4-Petra03-canon-bulk-LOCAL01"
+      ],
+      "added_entries": [
+        "P5W4-Petra03-canon-bulk-LOCAL02"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "before_sha256": "f3ae67153a7b41003445404bd3636870387145714a1ac250885c10686675d2a2",
+      "after_sha256": "19d2bed9f1a19b56908bc12529b2bf7c3580857a448bbebe6b3ea3be9c808ae1",
+      "changed_current_uses": [
+        "P5W4-Petra03-canon-bulk-LOCAL01"
+      ],
+      "added_entries": [
+        "P5W4-Petra03-canon-bulk-LOCAL02"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    }
+  ],
+  "graph_before_sha256": "476687075103ea01794c5ae17df003fa5706ca6a1ed54b4d9830497a1bb990f1",
+  "graph_after_sha256": "8c82e19f38cf3a9fba7c77ff9d563da7c311ec8f113672ff287acb9498c64912",
+  "nodes_added": 1,
+  "true_edges_added": 5,
+  "old_graph_RAW_preserved": true
+}

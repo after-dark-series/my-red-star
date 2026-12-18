@@ -1,0 +1,8 @@
+$kind: http-request
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"changes\": []\n}"
+name: 139 composition-transform-preview
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/transforms/preview'
+method: POST
+order: 139000

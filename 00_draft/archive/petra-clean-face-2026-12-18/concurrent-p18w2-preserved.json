@@ -1,0 +1,75 @@
+{
+  "reason": "New concurrent P18W2 solo drawing appeared after our initial inventory; preserve its native, actual creation/approval and current layer. No calls counted in this task.",
+  "catalog_entry": {
+    "image": "04_objects/petra/foglar/p18w2-petra-10.png",
+    "sha256": "9d853a272d2c240d91228edc024f8d66e50fe9a1c59f809919b63f4ee25e066c",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "canonical": false,
+    "status": "generated-active-working",
+    "description": "Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.",
+    "provenance": {
+      "type": "actual-builtin-imagegen",
+      "record": "00_draft/archive/p18w2-canon-cloth-2026-12-18/petra-creation-final.json",
+      "prompt": "prompts/p18w2-canon-cloth-2026-12-18/petra-final.txt",
+      "actual_MODEL_calls": 1,
+      "actual_input_files": [
+        {
+          "source": "cache/creation-inputs/0e80f101fca4e85f16eeae6994ac5744727925cecddcab2e319b15431a8a8fb7/storyboard.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/e76d345c9f34-storyboard.png",
+          "role": "storyboard",
+          "sha256": "e76d345c9f340fe5695a982c3e748f8540294594cd99196a83eaee591c372c0d",
+          "bytes": 1406566,
+          "native_size": [
+            1254,
+            1254
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+          "role": "style",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/f22f27a0007d-canon-petra.png",
+          "role": "avatar:petra",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ],
+          "native_components": 1
+        }
+      ],
+      "native_bytes_alpha_immutable": true
+    },
+    "review": {
+      "exact_new_pixels_author_approved": false,
+      "global_canon_promoted": false,
+      "production_print_approved": false
+    },
+    "referenced_in": [
+      {
+        "page": "02_pages/page18.xml",
+        "window": "P18W2",
+        "object": "P18W2-petra-10",
+        "role": "active-render-layer"
+      }
+    ]
+  },
+  "source_sha256": "9d853a272d2c240d91228edc024f8d66e50fe9a1c59f809919b63f4ee25e066c",
+  "layer_XML_sha256": "3563f0c7f5fb7b0fc09ab60a3dbb3a707314fb367eff7a14ee700d1d79ae52cc"
+}

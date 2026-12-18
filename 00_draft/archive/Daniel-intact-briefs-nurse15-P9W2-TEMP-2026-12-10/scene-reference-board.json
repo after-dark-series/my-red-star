@@ -1,0 +1,56 @@
+{
+  "operation": "LOCAL lossless native placements/crop; no resampling/pixel repairs/model",
+  "output": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/new-Daniel-intact-state-Petra-whole-own-heads-lossless-board.png",
+  "sha256": "5afb90ef8ec01b3ce55567e331bad20c4648e3a7bec4009f57086b66bb71b6e4",
+  "native_size": [
+    1557,
+    1536
+  ],
+  "operations": [
+    {
+      "source": "04_objects/daniel/foglar/daniel-current-shared-soft-abdomen-intact-white-briefs-state-native01.png",
+      "sha256": "a1114e03e5b4e2f4392fbe9d8f9d1e13450927f5974c36cd9af05c726e21a93f",
+      "crop": null,
+      "destination": [
+        0,
+        0
+      ],
+      "role": "NEW actual whole Daniel intact-briefs state, body/wardrobe only; own original current head remains face authority"
+    },
+    {
+      "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "crop": [
+        435,
+        103,
+        730,
+        977
+      ],
+      "destination": [
+        1048,
+        24
+      ],
+      "role": "Own whole current Petra member"
+    },
+    {
+      "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "crop": null,
+      "destination": [
+        1367,
+        24
+      ],
+      "role": "Own original current Daniel head/face/hair/glasses"
+    },
+    {
+      "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "crop": null,
+      "destination": [
+        1367,
+        250
+      ],
+      "role": "SAME own current Petra head"
+    }
+  ]
+}

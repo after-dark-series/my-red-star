@@ -1,0 +1,50 @@
+{
+  "window": "P18W4",
+  "method": "builtin ImageGen fresh whole scene directly from own approved native character boards/cards and NONCHAR pen; no previous scene input",
+  "output": "03_composition/foglar/018_019/P18W4-pub-whole-native01.png",
+  "sha256": "cdd4ad4c7645752f02cdf3b9a7a7cd978b91858491b82e7793b2944ec2c92bb6",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-7daf11b2-e5d2-4fe0-b268-e70c73e1d3cd.png",
+  "prompt": "prompts/P18-pub-development-2026-12-08/P18W4-pub-whole-native01.md",
+  "prompt_file_sha256": "9e7f554f54d2776d80241aceea59c7d191fa4596227ddb0d3b3fbd18fa081608",
+  "actual_prompt_sha256": "e710b0c6b1ae34dfad1c1bcf5f9f75dc8d079a604d986284bf7a1c2f9a77e5f3",
+  "direct_inputs": [
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Petra03-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Petra03-whole-and-own-head-NATIVE-board01.png",
+      "sha256": "8df00667e272e44148de89cf34d0b62337f9b149acb8e612e6df0c20dcd98c91",
+      "role": "native own whole+SAME own head reference board; no scene or new master"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "role": "native own whole+SAME own head reference board; no scene or new master"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "sha256": "4ae6990a8fd88bc97f000a70bfa9ec37d9babeca60100ac05e4248ba40d40b9c",
+      "role": "native reference board ONLY: LEFT own A28, CENTER own B31, RIGHT own C25; each has own whole and head views, not additional people"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "actual NONCHARACTER pen only"
+    }
+  ],
+  "actual_model_calls": 1,
+  "actual_image_inputs": 4,
+  "previous_people_scene_inputs": 0,
+  "native_bytes_immutable": true,
+  "author_requested_working": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "usage_counted_once": true
+}

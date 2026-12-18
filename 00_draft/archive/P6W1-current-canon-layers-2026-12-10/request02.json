@@ -1,0 +1,67 @@
+{
+  "task": "P6W1-current-canon-layers-2026-12-10",
+  "date": "2026-12-10",
+  "subject": "petra",
+  "status": "requested",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "call_id": "P6W1-current-canon-layers-2026-12-10-call02",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/P6W1-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P6W1-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+      "role": "Whole actual old P6W1 pose/complete hands/garment/camera only; old identity rendering superseded",
+      "sha256": "73424636a60b20735113d790b2c85526baaf1340451ad472c711badeadf21ef7",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 753516
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "EXACT current approved shared canon, own Petra member only",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "EXACT own approved current head native crop",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "native_size": [
+        166,
+        184
+      ],
+      "mode": "RGB",
+      "bytes": 47032
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original pen only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    }
+  ],
+  "prompt": "prompts/P6W1-current-canon-layers-2026-12-10/02-petra-whole-layer.txt",
+  "prompt_file_sha256": "8868febecc043daf099693d07a893279fc682a8a7a903479e3f883ebfea9ea64",
+  "submitted_prompt_sha256": "6175b5895e529b7d5482b8caa94e87f9d9bbd4a403cfb3149db17e88ff55d324",
+  "expected_output": "04_objects/petra/foglar/P6W1-current-shared-canon-Petra-whole-proposal-native01.png",
+  "transparent_background": true,
+  "page_activation": false,
+  "author_approved_new_pixels": false,
+  "scope": "New complete independent actor layer for unplaced P6W1 preview, current approved own identity and original target pose; no local head/body paste."
+}

@@ -1,0 +1,12 @@
+$kind: http-request
+name: 123 storyboard-pass
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard/preview-stack/image'
+method: GET
+order: 123000
+queryParams:
+- key: revision
+  value: '{{revision}}'
+- key: source_mode
+  value: layers
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

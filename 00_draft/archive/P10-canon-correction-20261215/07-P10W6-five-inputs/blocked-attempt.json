@@ -1,0 +1,86 @@
+{
+  "id": "07-P10W6-five-inputs",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T11:53:39.072318+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná identity-preserve editace prvního obrázku pro My Red Star, P10W6. Všechny postavy jsou fiktivní dospělí ve věku18 let; jde o nesexualizovanou scénu běžného ošetřování. Druhý obrázek je platný společný kánon: Daniel první zleva, Petra druhá zleva; vlastní hlavové reference mají přednost pro tvář a účes. Přiložený tent_ink určuje pouze techniku pera.\n\nCelá spojená trojice zůstane jediným transparentním objektem. Petra stojí vlevo, Daniel sedí vpravo vpředu v rozepnuté kostkované košili, Spike stojí za ním a oběma rukama mu drží ramena a košili. Uprav jen Petřinu a Danielovu vlastní tvář a vlasy podle jejich samostatných hlav a vlastních členů společného kánonu. Spikeho stávající obličej, krátký účes, strniště, tělo a oblečení zachovej. Všichni mají stejné výrazy, směry pohledů a vzájemné polohy. Zachovej kontakty Spikeho rukou s rameny, Danielovu volnou dolní ruku na stehně, chodidla a všechny oděrky. Platný současný stav gesta je BEZ ručníku mezi Petřinou a Danielovou předpaženou rukou. Zachovej jejich současné pozice a prsty, ale bez jakéhokoli ručníku či látky mezi těmito dvěma rukama; toto gesto již autor opravil v současném náhledu stránky. Žádná sestra, stůl, rám, bublina ani další nábytek v tomto samostatném objektu.\n\nTechnicky: zachovej poměr stran a úplný canvas prvního obrázku 1024×1536 px, včetně původních prázdných okrajů; žádný těsný ořez, posun, změna měřítka uvnitř canvasu, kopírování hlav nebo natažení částí. Požadovaná nativní detailnost nejméně600 PPI při plánované vrstvě, ideálně 2048×3072 px, bez dopočítaného zvětšení. Pravá průhlednost výhradně mimo objekt, uvnitř kůže a bílého oblečení neprůhledná bílá; plná černá kresba, žádné šedé halo, černá výplň kůže ani průsvitné tělo.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W4-approved05-lower-brief-hems-PythonLOCAL12-white-LOCAL01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png"
+    ],
+    "transparent_background": true
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/P7W4-approved05-lower-brief-hems-PythonLOCAL12-white-LOCAL01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W4-approved05-lower-brief-hems-PythonLOCAL12-white-LOCAL01.png",
+      "sha256": "0e4b26c0ec4258d9944b8780c3da33aa2328f8540cc782c7908d14d6db7b39f2",
+      "bytes": 994090,
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "EDIT TARGET: exact existing whole native PNG, geometry and registration"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "bytes": 2122848,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "DIRECT current whole own visual canon: Daniel FIRST LEFT, Petra SECOND LEFT; other members not added"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "bytes": 44080,
+      "size": [
+        155,
+        183
+      ],
+      "role": "DIRECT own canonical face/head/hair"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "size": [
+        166,
+        184
+      ],
+      "role": "DIRECT own Petra face/head/hair; Daniel has own separate head immediately before this"
+    },
+    {
+      "index": 5,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Actual pen TECHNIQUE ONLY: no copying faces, arrangement or paper tint"
+    }
+  ],
+  "prompt_file": "prompts/P10-canon-correction-20261215/07-P10W6-five-inputs.txt",
+  "prompt_sha256": "2aca510e270ffb0fc97d7fd62d224360f822d0c3f0403d33d95e3155e383e7e5",
+  "source_page_before_sha256": "4d5622904ce822ce599451782ae7dab8cd5a2001aeb00481d5f838ba210d9887",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "moderation-blocked-no-output",
+  "request_id": "5cba823c-1c31-4bc8-a40b-4567647beac8",
+  "error": "Tool output moderation: sexual; no returned image, no altered-prompt retry."
+}

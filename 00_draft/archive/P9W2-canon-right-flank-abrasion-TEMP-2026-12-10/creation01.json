@@ -1,0 +1,88 @@
+{
+  "task": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10",
+  "status": "succeeded",
+  "call_id": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10-call01",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-snug-single-line-fabric-shading-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-snug-single-line-fabric-shading-native02.png",
+      "sha256": "db21b7fe038f63791d23504a907a3b8b3434bcc604a3bbc9d5fe5287a8de9f33",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 3338368,
+      "role": "EDIT TARGET exact latest unplaced native02; preserve one-line snug opaque briefs/coherent shading"
+    },
+    {
+      "path": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/LOCAL-original-injury-canon-HEADLESS-right-torso.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/LOCAL-original-injury-canon-HEADLESS-right-torso.png",
+      "sha256": "a99f3343298b7a37d8b577279f789bdfd8dcfc91feacb9eb2e357596289a53ef",
+      "native_size": [
+        315,
+        455
+      ],
+      "mode": "RGBA",
+      "bytes": 294002,
+      "role": "Exact HEADLESS native original injury torso crop; SOLE broad lateral-flank injury map, not clothing/identity"
+    },
+    {
+      "path": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "sha256": "e14b4c301bd01660821fb94555e86315fe53dcdf2f349f23e07c06a2841d8f5b",
+      "native_size": [
+        2877,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 2936049,
+      "role": "OWN current cast whole/SAME heads identity only; reduced flank patch in later state explicitly NOT injury authority"
+    },
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3005358,
+      "role": "Current required empty tent architecture reference"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/01-original-canon-right-flank-location-extent.txt",
+  "prompt_file_sha256": "9d36a54311b12d2918ddeda7c47bcbb4c0d456b64b9187f4d7749e462a353faf",
+  "submitted_prompt_sha256": "abbe05778a9e2c9db02e048b9ba1062fe48a0f76740fb9b1136dca57e70e7421",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "expected_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-original-canon-right-flank-native01.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-ea9a4d89-c233-4f39-b0f8-5f4a11c1c44f.png",
+  "native_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-original-canon-right-flank-native01.png",
+  "native_sha256": "8200fffcaecc67b276184db6c0d40e93beee054e33d25156aff61988f06ef68b",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "post_tool_pixel_alpha_operations": 0,
+  "token_usage_unavailable": true,
+  "assistant_QA": "Correct broad irregular lateral right-flank strip below ribs to waist, naturally partly behind hanging right arm; central-back small island removed. Tool reintroduced double upper waistband and nurse speaking mouth became too subtle. Retained internal QA and true edit parent; final targeted correction02 required for already requested one-line rim/speaking mouth."
+}

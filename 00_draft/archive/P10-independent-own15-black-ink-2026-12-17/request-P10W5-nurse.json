@@ -1,0 +1,91 @@
+{
+  "key": "P10W5-nurse",
+  "window": "P10W5",
+  "page": 10,
+  "owner": "nurse",
+  "subject": "nurse",
+  "unit": "nurse",
+  "instruction": "ONLY seated nurse on RIGHT, own approved nurse15 face/dark low bun, same opaque long shirt-dress/cross/belt/canvas shoes. Same face/profile looking up LEFT, ONE OWN connected gloved hand raised and holding ONE sponge at source Daniel hip-contact point; OTHER OWN gloved hand rests on OWN lap. Include sponge with nurse. OMIT ALL Daniel hips/legs/body and basin/water/stool/floor, no borrowed skin or hand. Preserve full source figure crop and own two arms/hands.",
+  "old_layer_key": "P9W3-approved-waist-detail-native01",
+  "old_layer": {
+    "key": "P9W3-approved-waist-detail-native01",
+    "id": "P9W3-approved-waist-detail-native01",
+    "window": "P10W5",
+    "anchor": "top_left",
+    "image": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+    "x": "184.5",
+    "y": "1651",
+    "scale": "0.56858054226475274",
+    "kind": "object",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Daniel od pasu, kotníky v lavoru, sestra myje bok"
+  },
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+  "parent_sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+  "parent_native_size": [
+    1254,
+    1254
+  ],
+  "output": "04_objects/nurse/foglar/P10W5-nurse-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-nurse-EDIT01.txt",
+  "prompt_sha256": "f22971f3910459e4f9a6175a85a6d1585af3229394793b0de8df0019c2eaeb0c",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-1-P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+      "bytes": 2278798,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-2-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "bytes": 1566387,
+      "native_size": [
+        1352,
+        1616
+      ],
+      "role": "CURRENT OWN nurse WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-nurse-4-nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "bytes": 96362,
+      "native_size": [
+        248,
+        260
+      ],
+      "role": "SAME OWN approved native head, facial identity only, never head paste",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false
+}

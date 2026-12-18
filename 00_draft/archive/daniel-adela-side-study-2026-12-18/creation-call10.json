@@ -1,0 +1,81 @@
+{
+  "type": "MODEL builtin precise white-bottom fit/cut edit of user-attached standalone illustration",
+  "actual_call": "call10-high-cut-bottom",
+  "author_request": "Tohle ale kalhotky zařízlé",
+  "interpretation": "User explicitly selects attached clothed version; keep white bottom but narrower rear/higher-cut snug fit",
+  "actual_builtin_calls": 1,
+  "actual_direct_native_file_uses": 4,
+  "actual_inputs": [
+    {
+      "path": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/input-user-selected-bottom-2026-12-18.jpg",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/daniel-adela-side-study-2026-12-18/input-user-selected-bottom-2026-12-18.jpg",
+      "sha256": "f66f061f441de5b56b95a9c920f3e89faa775ed0ff7af744499240670d6f7f0e",
+      "bytes": 268841,
+      "role": "USER attached clothed version, explicit current edit target"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL original sole ink-style authority, not people or scenery"
+    },
+    {
+      "path": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "role": "OWN Daniel canonical identity/body/glasses"
+    },
+    {
+      "path": "04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "sha256": "5f682a24dedd17e761354649b06ce21aec6622d093293937f81745fdaf8dcd55",
+      "bytes": 1378146,
+      "role": "OWN Adela canonical identity/body only, not garment fit"
+    }
+  ],
+  "actual_MODEL_parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/input-user-selected-bottom-2026-12-18.jpg",
+  "actual_parent_sha256": "f66f061f441de5b56b95a9c920f3e89faa775ed0ff7af744499240670d6f7f0e",
+  "user_attachment_original_path": "/tmp/codex-remote-attachments/01a2894a-2225-7a11-8ecf-43ca85ad7879/27445F05-8456-40C9-90B1-30B4FDEA7EF1/1-Vložený-obrázek-1.jpg",
+  "user_attachment_original_sha256": "f66f061f441de5b56b95a9c920f3e89faa775ed0ff7af744499240670d6f7f0e",
+  "attachment_retained_byte_exact": true,
+  "prior_project_model_ancestry_of_attachment": "not inferred from visual similarity; actual new input is the attached JPEG",
+  "prompt": "prompts/daniel-adela-high-cut-bottom-2026-12-18/edit.txt",
+  "prompt_sha256": "9355bb1e33e587bb28d3d809587a185e4ce0b960bbf048ec70eaf588f6c371db",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-10-high-cut.png",
+  "sha256": "5c843b7a8173c4f08d4277c559a69ee8cc9fb9dcddd1764be6e03182229c983b",
+  "native_return_path": "/Users/landrisek/.codex/generated_images/01a2894a-2225-7a11-8ecf-43ca85ad7879/exec-ed197cd5-cea0-49ed-986c-71274675eaff.png",
+  "native_return_sha256": "5c843b7a8173c4f08d4277c559a69ee8cc9fb9dcddd1764be6e03182229c983b",
+  "returned_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": [
+    255,
+    255
+  ],
+  "native_bytes": 1636218,
+  "native_return_bytes_alpha_immutable": true,
+  "native_pixel_alpha_edit_resampling_headpaste": false,
+  "new_LOCAL_art_operations": 0,
+  "target_window": null,
+  "page_placement": false,
+  "visual_QA": {
+    "user_attached_clothed_version_used_as_target": true,
+    "Adela_white_opaque_bottom_retained": true,
+    "rear_panel_visibly_narrower_and_higher_cut": true,
+    "rear_fabric_draws_toward_center_back": true,
+    "natural_hip_thigh_volume_and_narrow_waist_qualitatively_retained": true,
+    "firm_hug_and_eyes_closed_retained": true,
+    "Adela_head_clearly_above_Daniel": true,
+    "front_chest_hidden_and_no_intimate_details_added": true,
+    "Daniel_white_briefs_retained": true,
+    "side_camera_stool_leg_support_and_single_LEFT_anklet_retained": true,
+    "sparse_tent_ink_black_contours_white_planes_short_hatch_groups_retained": true,
+    "assessment": "qualitative full-image visual review; no exact pixel or calibrated anatomy/identity equivalence claimed"
+  },
+  "selection": "working wardrobe-cut proposal, no new-pixel author approval inferred",
+  "global_canon_print_approved": false
+}

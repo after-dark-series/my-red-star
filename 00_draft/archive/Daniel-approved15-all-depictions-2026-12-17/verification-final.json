@@ -1,0 +1,972 @@
+{
+  "status": "PASS_WITH_ONE_MODEL_BLOCKED_WINDOW",
+  "target_units": 94,
+  "completed_units": 93,
+  "blocked_units": [
+    {
+      "window": "P10W6",
+      "status": "ORIGINAL_RETAINED_MODEL_BLOCKED",
+      "attempts": [
+        "P10W6",
+        "P10W6-QA02"
+      ],
+      "original_source": "04_objects/daniel/foglar/P9W6-daniel.png",
+      "original_sha256": "cfed0521cbc4c15117eed34494efe927909a3592eacff8ca1fab5c38d0baa8c7",
+      "no_new_assets": true,
+      "reason": "Built-in output moderation blocked both original full-unit request and substantively specific neutral clinical upper-body request; original current unit retained, no unsupported pixel edits or alternate backend.",
+      "further_identical_retries": false
+    }
+  ],
+  "unchanged_no_relevant_feature_windows": [
+    "P1W1",
+    "P2W3",
+    "P3W2",
+    "P6W2",
+    "P7W1",
+    "P10W3",
+    "P10W4",
+    "P10W5",
+    "P11W4",
+    "P11W5",
+    "P14W1",
+    "P14W2",
+    "P14W3",
+    "P17W1",
+    "P21W2",
+    "P21W3",
+    "P21W4",
+    "P22W5",
+    "P23W1",
+    "P23W5",
+    "P24W3",
+    "P24W4",
+    "P26W3",
+    "P28W2"
+  ],
+  "all118_reader_windows_accounted": true,
+  "approved_master_exact": true,
+  "current_working_sources": [
+    {
+      "window": "P1W2",
+      "page": 1,
+      "source": "04_objects/daniel/foglar/P1W2-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "cceeea2062b2ffff96e562750ec9d7599db2a115da66941d3b5b190722e86aae",
+      "creation": "P1W2-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P1W3",
+      "page": 1,
+      "source": "04_objects/daniel/foglar/P1W3-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "050920ff86bed7beed8c5c27471478f4f8c25bb1bb0e9834c7dedb2cb1ad4616",
+      "creation": "P1W3-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P2W1",
+      "page": 2,
+      "source": "04_objects/daniel/foglar/P2W1-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "ea6f22a23c6242fe639d803ed5fdde7956603443176b688b36e88e31aa6a3566",
+      "creation": "P2W1-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P2W2",
+      "page": 2,
+      "source": "04_objects/daniel/foglar/P2W2-Daniel-approved15-migration-native01.png",
+      "sha256": "b8088b8a40aaaac2bafc4caef92b56c90c29bfb457b520cffa2465b1d66fb40a",
+      "creation": "P2W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P3W1",
+      "page": 3,
+      "source": "04_objects/daniel/foglar/P3W1-Daniel-approved15-migration-native01.png",
+      "sha256": "350bdd96049bf15a85aacdfb544aa7d945f61066ee352aeea71c37a23b3f8766",
+      "creation": "P3W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P3W3",
+      "page": 3,
+      "source": "04_objects/daniel/foglar/P3W3-Daniel-approved15-migration-native01.png",
+      "sha256": "bf2d7882e3ae41882fa3258c9a34b2edc3cb178d1d3c9d1c2b2922ab9e4178e2",
+      "creation": "P3W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P4W1",
+      "page": 4,
+      "source": "04_objects/daniel/foglar/P4W1-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "7a1038f6101f945ba38511bf973d830c62940b7734efdb06bccf9701fb6027c9",
+      "creation": "P4W1-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P4W2",
+      "page": 4,
+      "source": "04_objects/daniel/foglar/P4W2-Daniel-approved15-migration-native01.png",
+      "sha256": "ce23d14b94b99334bdb9476ac771d3532f1422f65f910ed4f9d788f80502f8d6",
+      "creation": "P4W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P5W1",
+      "page": 5,
+      "source": "04_objects/daniel/foglar/P5W1-Daniel-approved15-migration-native01.png",
+      "sha256": "4ad09961d49941f55b5aa9cf4693a3b81b11621470fd81ecf185df473eac8958",
+      "creation": "P5W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P5W2",
+      "page": 5,
+      "source": "04_objects/daniel/foglar/P5W2-Daniel-approved15-migration-native01.png",
+      "sha256": "28b58f6616bdd55905d00aab11b2cf7fc2a35da4c3c7f3078caca6df57e57a46",
+      "creation": "P5W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P5W3",
+      "page": 5,
+      "source": "04_objects/daniel/foglar/P5W3-Daniel-approved15-migration-native01.png",
+      "sha256": "44d0120cedda95562d7db1061d5f0a8e0f84bae5bd546d742dc6bb8a82c232e3",
+      "creation": "P5W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P6W1",
+      "page": 6,
+      "source": "04_objects/daniel/foglar/P6W1-Daniel-approved15-migration-native01.png",
+      "sha256": "fed31981abad463a3da5c038b0e9529d327aff06d3250c8043a4400817be084e",
+      "creation": "P6W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P7W2",
+      "page": 7,
+      "source": "03_composition/foglar/006_007/P7W2-Daniel-approved15-migration-native01.png",
+      "sha256": "2d38d1e7e7a2daa2ff3c262f3ce5850c8c035ea3439e2dfd8f4d345ed1013ccd",
+      "creation": "P7W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P7W3",
+      "page": 7,
+      "source": "03_composition/foglar/006_007/P7W3-Daniel-approved15-migration-native01.png",
+      "sha256": "eb4f1020cb002da313594f8f2e287b1178186387f1bff745db0076e36ba88876",
+      "creation": "P7W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P8W1",
+      "page": 8,
+      "source": "04_objects/daniel/foglar/P8W1-Daniel-approved15-migration-native01.png",
+      "sha256": "c0af78eb02856ff3567bc2b2c45522e97636bd5fa120ea00c3fc41f568fc87a2",
+      "creation": "P8W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P8W2",
+      "page": 8,
+      "source": "04_objects/daniel/foglar/P8W2-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "3259b4f1d597097f2c4725649a35a2ed2e224d12acca55cef9bde6814521a030",
+      "creation": "P8W2-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P8W3",
+      "page": 8,
+      "source": "04_objects/daniel/foglar/P8W3-Daniel-approved15-migration-native01.png",
+      "sha256": "ec0a86e6616ef4f2f3566d92a3e82b6348bdd1b2353443c2ef53a32c4121d13d",
+      "creation": "P8W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P8W4",
+      "page": 8,
+      "source": "04_objects/daniel/foglar/P8W4-Daniel-approved15-migration-native01.png",
+      "sha256": "07b4720728fd4dee7d2bb23a73481c8d6b4f991727c6cff379d56a68fc16ab39",
+      "creation": "P8W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P10W1",
+      "page": 10,
+      "source": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "creation": "P10W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P10W2",
+      "page": 10,
+      "source": "04_objects/daniel/foglar/P10W2-Daniel-approved15-migration-native01.png",
+      "sha256": "7a61fba6e6004c73cb74c0d84237f67dde259b81b130f45956366466835f1e6b",
+      "creation": "P10W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P11W1",
+      "page": 11,
+      "source": "03_composition/foglar/010_011/P11W1-Daniel-approved15-migration-native01.png",
+      "sha256": "eab2a7a1e91228ba6ff377930fbba6b23a3fb74dc6d7d1e0634d6abb71f2dc00",
+      "creation": "P11W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P11W2",
+      "page": 11,
+      "source": "03_composition/foglar/010_011/P11W2-Daniel-approved15-migration-native01.png",
+      "sha256": "605e993e0db8e0bc5f931b5d43540b9940e4285948651ee71437f31a6b50d51b",
+      "creation": "P11W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P11W3",
+      "page": 11,
+      "source": "03_composition/foglar/010_011/P11W3-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "df7f8f59c7d2dece4c836696391ba9718f863a55979c1c129cd8084c29818042",
+      "creation": "P11W3-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P12W1",
+      "page": 12,
+      "source": "03_composition/foglar/012_013/P12W1-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "c63e486d5ee035e9e9d8e7b0f91a204fce1db1354b92b2736911b771800e2a7b",
+      "creation": "P12W1-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P12W2",
+      "page": 12,
+      "source": "03_composition/foglar/012_013/P12W2-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "ba2992a497adf6b44c796822d903b8062985a01261ac6f1f7f4a4084a6953adb",
+      "creation": "P12W2-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P12W3",
+      "page": 12,
+      "source": "04_objects/daniel/foglar/P12W3-Daniel-approved15-migration-native01.png",
+      "sha256": "7666c1d0b8a84aa2a87e7c7f20c93b886329294ce2920d2b3b3eeb8aa6a4239e",
+      "creation": "P12W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P12W4",
+      "page": 12,
+      "source": "03_composition/foglar/012_013/P12W4-Daniel-approved15-migration-native01.png",
+      "sha256": "d3f1ef879a4cfca106c7cb1ce2c2b1c4da634f5d5da413fff6cacd8aecb65ee4",
+      "creation": "P12W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P15W1",
+      "page": 15,
+      "source": "03_composition/foglar/014_015/P15W1-Daniel-approved15-migration-native01.png",
+      "sha256": "de4743d35b13644ca7372de5ccdd9c70d831266f118774051fea7ed0bc7cf7ff",
+      "creation": "P15W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P15W2",
+      "page": 15,
+      "source": "03_composition/foglar/014_015/P15W2-Daniel-approved15-migration-native01.png",
+      "sha256": "979239839b2cf9aca63e9b0519f2bc29f143e58e62338230c01a2b2a3db84659",
+      "creation": "P15W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P15W3",
+      "page": 15,
+      "source": "03_composition/foglar/014_015/P15W3-Daniel-approved15-migration-native01.png",
+      "sha256": "43f392974ea0bc58bdb6bed83340703a675da9f6a25331fc75cb13b0878ad433",
+      "creation": "P15W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P15W4",
+      "page": 15,
+      "source": "03_composition/foglar/014_015/P15W4-Daniel-approved15-migration-native01.png",
+      "sha256": "a4c1744fb08b62f8a24dbf59d1905b86407b55a33e972029f1b8e29c4bf451df",
+      "creation": "P15W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P16W1",
+      "page": 16,
+      "source": "03_composition/foglar/016_017/P16W1-Daniel-approved15-migration-native01.png",
+      "sha256": "c966bbcfbf60205206cc4b8911018cc8919e4bc5ec3aa35ecde672ed130d4fa7",
+      "creation": "P16W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P16W2",
+      "page": 16,
+      "source": "03_composition/foglar/016_017/P16W2-Daniel-approved15-migration-native01.png",
+      "sha256": "450fbf4046567a8c3b583576e78964e4640cd829b6af4d66885cbfac2930b834",
+      "creation": "P16W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P16W3",
+      "page": 16,
+      "source": "03_composition/foglar/016_017/P16W3-Daniel-approved15-migration-native01.png",
+      "sha256": "ed32dd6634a55b4a26150fe832c396902d8530567a11e1780d8b4b208ac462f4",
+      "creation": "P16W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P11W6",
+      "page": 11,
+      "source": "03_composition/foglar/010_011/P11W6-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "4a25a483346d8927c9d45b20045b27d95e6aaa9529fdc56daaf76e9aa0126b63",
+      "creation": "P11W6-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P13W1",
+      "page": 13,
+      "source": "03_composition/foglar/012_013/P13W1-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "3afd611c6da87add03b0a8782d4bd62641a5430952b6fd1669e8e4028cbe59c6",
+      "creation": "P13W1-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P13W2",
+      "page": 13,
+      "source": "03_composition/foglar/012_013/P13W2-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "931830f0643d10515cd999e07cfde64a3b1965eda0a058c0cdf7d0500153b5a6",
+      "creation": "P13W2-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P13W3",
+      "page": 13,
+      "source": "03_composition/foglar/012_013/P13W3-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "b66f0ecdbfe2a7ee28417b98e4ecf9fee05bef3cbba931c1beb96025cabc526f",
+      "creation": "P13W3-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P13W4",
+      "page": 13,
+      "source": "03_composition/foglar/012_013/P13W4-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "93c3d6ba178e2b8f7d2625ff21bb3bf82b0549fcd20f4ac554eb18f998479c61",
+      "creation": "P13W4-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P14W4",
+      "page": 14,
+      "source": "03_composition/foglar/014_015/P14W4-Daniel-approved15-migration-native01.png",
+      "sha256": "4c9c1ffe85d3581a8a3d897c2151a3fde7e9cfaed91e6c860df496c9f0f83d0a",
+      "creation": "P14W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P16W4",
+      "page": 16,
+      "source": "03_composition/foglar/016_017/P16W4-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "c7f0d6c5c0bccc0c8c499ade31a080a6032571428984b6ed20ef67f04ea06d9b",
+      "creation": "P16W4-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P16W5",
+      "page": 16,
+      "source": "03_composition/foglar/016_017/P16W5-Daniel-approved15-migration-native01.png",
+      "sha256": "6c905f9dd6505d60ca70de54ea597a897ba52eca77ec79329307d2f58d49015d",
+      "creation": "P16W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P17W3",
+      "page": 17,
+      "source": "03_composition/foglar/016_017/P17W3-Daniel-approved15-migration-native01.png",
+      "sha256": "af6ab777d187e8b3479cc0e49e069770accbaede715fcfa8e292779bf2d3f7aa",
+      "creation": "P17W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P21W1",
+      "page": 21,
+      "source": "03_composition/foglar/020_021/P21W1-Daniel-approved15-migration-native01.png",
+      "sha256": "183e9a5d4ebb1f9303c643bf5323bd27b1c204cc1ebe54bf8a3e5c5da3d46df5",
+      "creation": "P21W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P21W5",
+      "page": 21,
+      "source": "03_composition/foglar/020_021/P21W5-Daniel-approved15-migration-native01.png",
+      "sha256": "e2bed89f8671c6548b3eaaffe9b9abf73aaf7dc47199394abd16232546784752",
+      "creation": "P21W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P22W1",
+      "page": 22,
+      "source": "03_composition/foglar/022_023/P22W1-Daniel-approved15-migration-native01.png",
+      "sha256": "2f87a315f0512044c737140bdfa1db0ec911b3670995aa619b2fd65eba69c76d",
+      "creation": "P22W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P22W2",
+      "page": 22,
+      "source": "03_composition/foglar/022_023/P22W2-Daniel-approved15-migration-native01.png",
+      "sha256": "5efcd26c3506138b4b7017fa2314011ae1f03c8bec23ff24ddda7a0ff9817b84",
+      "creation": "P22W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P22W3",
+      "page": 22,
+      "source": "03_composition/foglar/022_023/P22W3-Daniel-approved15-migration-native01.png",
+      "sha256": "264b1a8f77a093fd6fa96a3b9e75b89ad492b811cb526d3574d5186e5595f844",
+      "creation": "P22W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P22W4",
+      "page": 22,
+      "source": "03_composition/foglar/022_023/P22W4-Daniel-approved15-migration-native01.png",
+      "sha256": "d4294ab19b5a7728b794e5f4e71188d455a06330c94278288a401158a4f822f0",
+      "creation": "P22W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P15W5",
+      "page": 15,
+      "source": "03_composition/foglar/014_015/P15W5-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "b9f41d26a8b9a124bc1a08ace1aa5502f60762a777ab4840ab7603ee305b86b3",
+      "creation": "P15W5-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P17W2",
+      "page": 17,
+      "source": "03_composition/foglar/016_017/P17W2-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "fbcea9dbc43ca99099f1752255f897856f3562f64340656e1566f9b3ddd4d9b0",
+      "creation": "P17W2-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P23W2",
+      "page": 23,
+      "source": "03_composition/foglar/022_023/P23W2-Daniel-approved15-migration-native01.png",
+      "sha256": "9088b33df17d4976cbf841d87e44569cbf42951cde9170bcbd27d4c505486bb3",
+      "creation": "P23W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P23W3",
+      "page": 23,
+      "source": "03_composition/foglar/022_023/P23W3-Daniel-approved15-migration-native01.png",
+      "sha256": "9614a47720c100199b547875e21957fe06b8270c7cab4a75d54de6d6faee0ed0",
+      "creation": "P23W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P23W4",
+      "page": 23,
+      "source": "03_composition/foglar/022_023/P23W4-Daniel-approved15-migration-native01.png",
+      "sha256": "be43bdc0f21707c6c1843f62f9766fb764f8a8c473b07cfba39604f316644f3a",
+      "creation": "P23W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P24W1",
+      "page": 24,
+      "source": "03_composition/foglar/024_025/P24W1-Daniel-approved15-migration-native01.png",
+      "sha256": "cfc71114d1e5d74dcdd9ccab186c9d7ca32dc056493d6ab044e883fce31b4d3c",
+      "creation": "P24W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P24W2",
+      "page": 24,
+      "source": "03_composition/foglar/024_025/P24W2-Daniel-approved15-migration-native01.png",
+      "sha256": "7d36f81079e80593f18064e6523b1866e45a26bc6bd661d259ccf1e9e4c19b20",
+      "creation": "P24W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P24W5",
+      "page": 24,
+      "source": "03_composition/foglar/024_025/P24W5-Daniel-approved15-migration-native01.png",
+      "sha256": "05e2a1730b196767ca6307fe81c312d9131f58a71b5c3df665998ac04fb4adb3",
+      "creation": "P24W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P25W1",
+      "page": 25,
+      "source": "03_composition/foglar/024_025/P25W1-Daniel-approved15-migration-native01.png",
+      "sha256": "96528e92c029223f4ad79bdc988cd2745911491b99d36b04ccc17f42dc378f58",
+      "creation": "P25W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P25W2",
+      "page": 25,
+      "source": "03_composition/foglar/024_025/P25W2-Daniel-approved15-migration-native01.png",
+      "sha256": "836bb43e32eaf7277fda09d6585decafeda52725f538e37a3d637ce33e28e765",
+      "creation": "P25W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P25W3",
+      "page": 25,
+      "source": "03_composition/foglar/024_025/P25W3-Daniel-approved15-migration-native01.png",
+      "sha256": "a6acb96379bc939386d0d132ffcd11fc46b244272a9ba7f4186b558f91442f85",
+      "creation": "P25W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P25W4",
+      "page": 25,
+      "source": "03_composition/foglar/024_025/P25W4-Daniel-approved15-migration-native01.png",
+      "sha256": "0d0fcddff3466c2c9a083d01d73ae836bb676c08cac97547273509b1f175a231",
+      "creation": "P25W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P25W5",
+      "page": 25,
+      "source": "03_composition/foglar/024_025/P25W5-Daniel-approved15-migration-native01.png",
+      "sha256": "6f491e05da6979df1f1b4a34b87e05ee994e828ff31843f4d079d0e691a1c6dd",
+      "creation": "P25W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P26W1",
+      "page": 26,
+      "source": "03_composition/foglar/026_027/P26W1-Daniel-approved15-migration-native01.png",
+      "sha256": "b07d06b121ce3db0bba1cd97888dd30792aadc6f3a2c292922bf47c27bc70c8d",
+      "creation": "P26W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P26W2",
+      "page": 26,
+      "source": "03_composition/foglar/026_027/P26W2-Daniel-approved15-migration-native01.png",
+      "sha256": "7c817a691ea6e4509f878d6f4c6593d6dd8c3ef28dc1a70ba7b1f1ab2a328822",
+      "creation": "P26W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P26W4",
+      "page": 26,
+      "source": "03_composition/foglar/026_027/P26W4-Daniel-approved15-migration-native01.png",
+      "sha256": "8c9113f6162f332eeade6ef770014e3fa8471b550a93e0746239b64c645077c7",
+      "creation": "P26W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P26W5",
+      "page": 26,
+      "source": "03_composition/foglar/026_027/P26W5-Daniel-approved15-migration-native01.png",
+      "sha256": "65eaed1548b5c5eb962e41c9eb94e94a32fe2d449bbbcfb11da98b6e892502ef",
+      "creation": "P26W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P27W1",
+      "page": 27,
+      "source": "03_composition/foglar/026_027/P27W1-Daniel-approved15-migration-native01.png",
+      "sha256": "ae230b93bdb076861d98de4eff4973730ccb2fdf5091aafa5a2697731452c176",
+      "creation": "P27W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P27W2",
+      "page": 27,
+      "source": "03_composition/foglar/026_027/P27W2-Daniel-approved15-migration-native01.png",
+      "sha256": "4b761f0172a857a9f9bd684a08b55310c1833bd6f356070aa42cb3b7e91ea270",
+      "creation": "P27W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P27W3",
+      "page": 27,
+      "source": "03_composition/foglar/026_027/P27W3-Daniel-approved15-migration-native01.png",
+      "sha256": "d3dff5f9eb3b52b0ec8a47e96893e103b96a5717cc9e94e789f3b5e12183cdba",
+      "creation": "P27W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P27W4",
+      "page": 27,
+      "source": "03_composition/foglar/026_027/P27W4-Daniel-approved15-migration-native01.png",
+      "sha256": "71973ec3c2d8f7046e8a6e5db960c6abd0298ce4a20124e6180a99ee4d5f6acc",
+      "creation": "P27W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P27W5",
+      "page": 27,
+      "source": "03_composition/foglar/026_027/P27W5-Daniel-approved15-migration-native01.png",
+      "sha256": "84853f2585a1714610561d1174d6a6dfd5963e983ea57ed20776c5f6dbeabc4a",
+      "creation": "P27W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P28W3",
+      "page": 28,
+      "source": "03_composition/foglar/028_029/P28W3-Daniel-approved15-migration-native01.png",
+      "sha256": "bce012fac0e23a342be8ff1781c9925dc1af9656ae932dbb7c5f9afd3bf2899c",
+      "creation": "P28W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P28W4",
+      "page": 28,
+      "source": "03_composition/foglar/028_029/P28W4-Daniel-approved15-migration-native01.png",
+      "sha256": "385c25e045dfa4d146dd13c1612b1386f49f64316646d98399539d506fb860b8",
+      "creation": "P28W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P28W5",
+      "page": 28,
+      "source": "03_composition/foglar/028_029/P28W5-Daniel-approved15-migration-native01.png",
+      "sha256": "99a9fdbacd78e623d093721b1db418d0e36975f9c7f3fa0ffecdbbe2062b33bc",
+      "creation": "P28W5",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P29W1",
+      "page": 29,
+      "source": "03_composition/foglar/028_029/P29W1-Daniel-approved15-migration-native01.png",
+      "sha256": "9c2b82514f52cdb65dbf10ba726f062cddefbec4fd2eb4aa04c76feba3c6db5a",
+      "creation": "P29W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P29W2",
+      "page": 29,
+      "source": "03_composition/foglar/028_029/P29W2-Daniel-approved15-migration-native01.png",
+      "sha256": "07822e49d31f15c65b341ced4d5272a155586bb5e169cbe75174dfe6a6bb181b",
+      "creation": "P29W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P29W3",
+      "page": 29,
+      "source": "03_composition/foglar/028_029/P29W3-Daniel-approved15-migration-native01.png",
+      "sha256": "7e05cecbf830afae7e6232e017ca2478e40c9b08c8b7f9f52d344580bd61aba0",
+      "creation": "P29W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P29W4",
+      "page": 29,
+      "source": "03_composition/foglar/028_029/P29W4-Daniel-approved15-migration-native01.png",
+      "sha256": "5594c9a67811c664f8feb77abf5f91255d50c3bd0d49f390e2bdea592a46fed5",
+      "creation": "P29W4",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P30W1",
+      "page": 30,
+      "source": "03_composition/foglar/030_031/P30W1-Daniel-approved15-migration-native01.png",
+      "sha256": "0fb4abaa4340f61e002d2d77707a13d405cc4b99f75e6a2706ee40445afc3dde",
+      "creation": "P30W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P30W2",
+      "page": 30,
+      "source": "03_composition/foglar/030_031/P30W2-Daniel-approved15-migration-native01.png",
+      "sha256": "15f94050148a6f66a6ee3eed03533976968166695aa3b82dda1229bb7bcbae19",
+      "creation": "P30W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P30W3",
+      "page": 30,
+      "source": "03_composition/foglar/030_031/P30W3-Daniel-approved15-migration-native01.png",
+      "sha256": "9fe0000c4500bd1b14c68dce370d57b88fa733e08ec21cdb1501f1195df6ed2b",
+      "creation": "P30W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P31W1",
+      "page": 31,
+      "source": "03_composition/foglar/030_031/P31W1-Daniel-approved15-migration-native01.png",
+      "sha256": "bae9c213a91fdd5239135295132aa8673716420a76836059318eafbda88354ff",
+      "creation": "P31W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P31W2",
+      "page": 31,
+      "source": "03_composition/foglar/030_031/P31W2-Daniel-approved15-migration-native01.png",
+      "sha256": "90945d0f190324c832f46d0cc97ffad3e88aa24515a32a9657d91917f9963f62",
+      "creation": "P31W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P32W1",
+      "page": 32,
+      "source": "03_composition/foglar/032_033/P32W1-Daniel-approved15-migration-native01.png",
+      "sha256": "b101d20252c039209f39be374e2689b7fa84111f2cc37846792ad2063213a21e",
+      "creation": "P32W1",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P32W2",
+      "page": 32,
+      "source": "03_composition/foglar/032_033/P32W2-Daniel-approved15-migration-native01.png",
+      "sha256": "0455c548b9fba6929892cb47156793851c7848748c4c4d63205a6de195857274",
+      "creation": "P32W2",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P32W3",
+      "page": 32,
+      "source": "03_composition/foglar/032_033/P32W3-Daniel-approved15-migration-native01.png",
+      "sha256": "0188cba56ffcef5cd43267f5101e6fbe85c18c1c65c67f1b50a57ee7b1f09c18",
+      "creation": "P32W3",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P28W1",
+      "page": 28,
+      "source": "03_composition/foglar/028_029/P28W1-QA02-Daniel-approved15-migration-native01.png",
+      "sha256": "4cf706e810607944d43859dddef5bbc17d3e1da55156b80a0fd50485db03debf",
+      "creation": "P28W1-QA02",
+      "origin": "this-task-working-MODEL"
+    },
+    {
+      "window": "P8W5",
+      "page": 8,
+      "source": "04_objects/daniel/foglar/P8W5-daniel-right-hand-on-left-thigh-native05.png",
+      "sha256": "18fd260c658b4aa3d3a793f98abb23547734cd3bf60fcd85e6ef06beb2084831",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P8W5-Daniel-right-hand-left-thigh-2026-12-17/verification-final.json"
+    },
+    {
+      "window": "P9W1",
+      "page": 9,
+      "source": "04_objects/daniel/foglar/P9W1-daniel-black-chest-hair-native05.png",
+      "sha256": "3065951b7836832c711f48821ec24973c766c28bc74d14826f04704cb9bdf741",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P9-black-chest-hair-2026-12-17/verification-final.json"
+    },
+    {
+      "window": "P9W2",
+      "page": 9,
+      "source": "04_objects/daniel/foglar/P9W2-daniel-black-chest-hair-native05.png",
+      "sha256": "833df307ed85427c14c21b447ee27642df3de5d10b23110941f4a10a3341051f",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P9-black-chest-hair-2026-12-17/verification-final.json"
+    },
+    {
+      "window": "P9W3",
+      "page": 9,
+      "source": "04_objects/daniel/foglar/P9W3-daniel-black-chest-hair-native05.png",
+      "sha256": "af20f3615cf0d19bd5f65d8cecdab02001a4404074bfb5719ef7b7f80c7b7ede",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P9-black-chest-hair-2026-12-17/verification-final.json"
+    },
+    {
+      "window": "P9W4",
+      "page": 9,
+      "source": "04_objects/daniel/foglar/P9W4-daniel-black-chest-hair-native05.png",
+      "sha256": "6f53738cb0a2ab348cc73101fc9955a565f4df0755cc61ee1e865e0756cf11e4",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P9-black-chest-hair-2026-12-17/verification-final.json"
+    },
+    {
+      "window": "P9W5",
+      "page": 9,
+      "source": "04_objects/daniel/foglar/P9W5-daniel-black-chest-hair-native05.png",
+      "sha256": "fc49ef07456b82249beb6d3fdec0f877977486af253d22167bcfd46c90faf403",
+      "origin": "external-current-own15-not-recounted",
+      "evidence": "00_draft/archive/P9-black-chest-hair-2026-12-17/verification-final.json"
+    }
+  ],
+  "actual_usage": {
+    "actual_MODEL_calls": 110,
+    "returned_native_assets": 106,
+    "failed_calls": 4,
+    "direct_input_file_submissions": 400,
+    "native_component_submissions": 654,
+    "new_reference_preprocess_MODEL_calls": 0,
+    "prior_and_external_calls_NOT_recounted": true,
+    "usage_counted_once": true,
+    "token_usage_unavailable": true
+  },
+  "new_native_bytes_alpha_immutable": true,
+  "all_actual_input_and_prompt_hashes_verified": true,
+  "old_native_sources_retained": true,
+  "published_batches": 9,
+  "all_published_batch_old_frozen_RAW_lettering_frames_and_full_rollback_checks_PASS": true,
+  "concurrent_external_page9_and_P8W5_preserved": true,
+  "all_other_global_graphs_including_legacy_D_byte_exact": true,
+  "shared_Backgrounds_lineage_valid": true,
+  "lineage_nodes": 1013,
+  "lineage_edges": 1891,
+  "minimum_new_effective_ppi": 300.0,
+  "inherited_old_balloons_287PPI_unchanged": true,
+  "reserve600PPI_claimed": false,
+  "production_print_approved": false,
+  "new_scene_pixels_exactly_author_approved": false,
+  "new_LOCAL_production_bitmap_compositions_decomposition_headpaste_pixel_alpha_edit_resampling": 0,
+  "native_reference_visibility_views_reference_only": true,
+  "derived_briefs_state": "existing P9W4 own15 black05 native; zero new MODEL and no new exact pixel approval",
+  "pages": [
+    {
+      "page": 1,
+      "page_xml_sha256": "17942d3af857d70ba7f663c0723228de4ca819977f77457b09bb8fe72d9274a0",
+      "preview_sha256": "e32490824bd11ee7e1eaf4aec34091b059431f6248798e289d5fd04c71f35dda"
+    },
+    {
+      "page": 2,
+      "page_xml_sha256": "ff4ba230e859d8b42f3b5d23dbf37d754c26b0a35bfe1fcfce4a733e5a13459c",
+      "preview_sha256": "85d47366bb0d381c7c073e8e30df19bb4a8c0bf178198ba597bf8f2a81dc0828"
+    },
+    {
+      "page": 3,
+      "page_xml_sha256": "a8501033ae58c96cb1d0fbb4913e9ab5eae78476271341ebb531ed9d4522554b",
+      "preview_sha256": "2045dd65932a0649e35b783e349ba2ee2180273779dc70d2345df5e1c31e4264"
+    },
+    {
+      "page": 4,
+      "page_xml_sha256": "235bfb3c489f9f233379d08ea52ded2feaec9bcd36ec7c775c7fdd9129692971",
+      "preview_sha256": "aa74364400e8b43ed7cec96859e8e374efb69a1d61f0b48f8a4f4aeb8fade099"
+    },
+    {
+      "page": 5,
+      "page_xml_sha256": "70d6714e18b91c85f07f30eb614b66a63b8abda03e8c5861b5bab627d2a81675",
+      "preview_sha256": "6e3c020a124ca15a9c66b5c5b140dd2ee908324b842ada0e0aa9c690f6e3adda"
+    },
+    {
+      "page": 6,
+      "page_xml_sha256": "7626f8c04b62f77c6ec8ae11ed8bd41f86aca8cd691fb161361b2517c476e8f6",
+      "preview_sha256": "671bac2e04a6a2ca55dcd415c4c42ee5515daed8417266c5c90dec4b03f83165"
+    },
+    {
+      "page": 7,
+      "page_xml_sha256": "5a003f8635313b31571a859f74f7a9befbc3b7451641aae6cda99e5af297b08d",
+      "preview_sha256": "5c7675d479a7639ec3c302a92d68b012ba8a843c6a377e39a3e4794a935ebafc"
+    },
+    {
+      "page": 8,
+      "page_xml_sha256": "f832b604ccc5ba2ab411309a832fa86227c089ae1c0e9d5e834cf2bf1412bc7d",
+      "preview_sha256": "aa8ef7639233635355748baaa6c9cd8f91218fbe938e73d741b46405dcd8ebb3"
+    },
+    {
+      "page": 9,
+      "page_xml_sha256": "25201d915208875622c942ba860d9728d29a2a956203ca47ae69346399d5878f",
+      "preview_sha256": "7d5a8f91f07fe4db9a3161185f7affed87acb05310b30ac1cdaac79e5f538c48"
+    },
+    {
+      "page": 10,
+      "page_xml_sha256": "2d4fc8e978a7c9bd44d132a92cd45e07815f472ca80ce99044603367730c0dc2",
+      "preview_sha256": "94fde8f12400889ca104b10d210abe914c8b17c5e892f3245733b7797dee7059"
+    },
+    {
+      "page": 11,
+      "page_xml_sha256": "610aa60d6052a21ad2d0fc4aaeb62da31ba73b98a6e6d2234182fc131271c4a3",
+      "preview_sha256": "2f6ac548986e4f7dabd3210b042bf715908c73122cbc9ab01761ef9be992a189"
+    },
+    {
+      "page": 12,
+      "page_xml_sha256": "7fd80e376e7556852ad15444b61447f3af40f7a2ae044f3195c81251ad326dd6",
+      "preview_sha256": "95ad5c960d8daf45d0f3f9417e05b62ab84c92170b26fa619406c492d578b5aa"
+    },
+    {
+      "page": 13,
+      "page_xml_sha256": "d2ba84c89bde2cc687491cd78e12b31899768fd438e3722c6fe724b2798cb34b",
+      "preview_sha256": "76d37b5f3426c315049dc33be6a7acf971e9fcdb70bd94b84a06b3c2220a90d5"
+    },
+    {
+      "page": 14,
+      "page_xml_sha256": "a4db3c720a78ee28f2105856bd659d381ad278b6dbaf79cdaf10dd00ed042bf9",
+      "preview_sha256": "c0b4edfe391a5a9ab8f2174db52fbed8033f0cf609eac38f8de0f63a92f7bf47"
+    },
+    {
+      "page": 15,
+      "page_xml_sha256": "011d6687295236ae0b391e0703991b528dc15af3f2f74180b15a01ce4e1d8a10",
+      "preview_sha256": "baa719cd44eeeb60960c84bdee0a07cc4b1d9d9a5cd2c21dbc9bd24f2e29f803"
+    },
+    {
+      "page": 16,
+      "page_xml_sha256": "70e217dfb26e49925e0d896691155b8ddd7104b80d64a905f40e714c1a01f40e",
+      "preview_sha256": "0a72883fb743723cb7384a5ea547c2fda9d821693181ff5c1eb3e2165bfbbd09"
+    },
+    {
+      "page": 17,
+      "page_xml_sha256": "c1b7cb459cf85865647e9beef905044e3213472f83a1c474a4fd21fd50bea545",
+      "preview_sha256": "90407453dd1a9f93df47a0b95342379b0566ad2294ab809f2d9a1e36ec02ae55"
+    },
+    {
+      "page": 21,
+      "page_xml_sha256": "08554567500bfe4bbab43c335c5722fa15e77c52fff53d079f228dd986c2b9fd",
+      "preview_sha256": "970787d6902ead0930eb847120a82272813c936c2bd19bbd2253c7acf957a548"
+    },
+    {
+      "page": 22,
+      "page_xml_sha256": "3e96f1955148e25ee3fd9d179819814041a4c6c063e3f2b12c52ea1aa4414a8d",
+      "preview_sha256": "f433d239fccb274a2855a4e4a16910597f82b22305ea1baa3b93f9e73571086d"
+    },
+    {
+      "page": 23,
+      "page_xml_sha256": "2537ed4d4ade247fe148098deb1829d619a1b9eabb556e1e000172b2034b1820",
+      "preview_sha256": "8cc1fd3c2f9e208483bd1f745ea7d1c4d9b5ea67275eea8f8fbf7e20cabc9e55"
+    },
+    {
+      "page": 24,
+      "page_xml_sha256": "93ac3b59048793a8bfc25da94adad11b96b4d1f6165a1af0091a742b415588cb",
+      "preview_sha256": "f1ede1135a397dcd4e7f5ca511ad0ad94cc44d5eb5d81643f91109b58e6f84a4"
+    },
+    {
+      "page": 25,
+      "page_xml_sha256": "7f11c663bf7b113b85e69b5acd02a5a851d0890f28ea270d55352b20e8f32854",
+      "preview_sha256": "246db00ad1819b70949af86074b2f25aa1e4dbe3a6fc81b00a7ad7b83759be3e"
+    },
+    {
+      "page": 26,
+      "page_xml_sha256": "a5dc0c9e3c406f244de24413f14091dbb40912ed88bdce78e9fe677e57abd017",
+      "preview_sha256": "1ad55275183dd7e13ea7b60533eeb4cf1710b364093da4679af2d132292f58ee"
+    },
+    {
+      "page": 27,
+      "page_xml_sha256": "e1304ae3c4b621bbcf064ca5a0e11611f82b35dfed117a71d9e3501d37a48ed2",
+      "preview_sha256": "8d1b4b4a80c3767dfb75df1b5b0e5c510ee5bd87d41e9b6aa29f2a986071e1e9"
+    },
+    {
+      "page": 28,
+      "page_xml_sha256": "548e466ead63786f100c8d6c35198a1e75bbb978eca0333cc31777d1cfa9e1a3",
+      "preview_sha256": "6e570dbb9b357094723feb9a071dc0ac51b21958b743b7b613a7e2cb8b386c9d"
+    },
+    {
+      "page": 29,
+      "page_xml_sha256": "85ea61871a232e568969fb0aa0887ecd97b350a7aaaeb106aa6323d20b7a3a64",
+      "preview_sha256": "19772b730898aa5aee634adbc3312b9abb967e7a90a57c2b4aa71a80d9c7210b"
+    },
+    {
+      "page": 30,
+      "page_xml_sha256": "6f4dfe048646f986da40fd6d83e725330fc39f858be1c88ab135f09b678525ff",
+      "preview_sha256": "7ee0a050722db1fdacda541e2a2d61600c53a684e94486c78fa19d1effd29a54"
+    },
+    {
+      "page": 31,
+      "page_xml_sha256": "83db20eaf003e014e923533d4b5a0e6fa980941b9b7a97c968ac69b24f8ce7c6",
+      "preview_sha256": "19474882264f30b4270b8893966fb894ba8288b594c2c8372ebc3514331515e5"
+    },
+    {
+      "page": 32,
+      "page_xml_sha256": "eb734227a8ac9ddcabdd512d069c01aefc1d49b9b963aaf6f1c8b63730e48c73",
+      "preview_sha256": "04ed154cb95c63c9eb2df0bc42f667d746a0f277c312eba34fd58ac186f56090"
+    }
+  ],
+  "reader": "exports/Daniel-approved15-all-depictions-2026-12-17/index.html",
+  "prompts": "prompts/Daniel-approved15-all-depictions-2026-12-17/index.json"
+}

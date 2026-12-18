@@ -1,0 +1,12 @@
+$kind: http-request
+name: 127 watercolor-pass
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor/preview-stack/image'
+method: GET
+order: 127000
+queryParams:
+- key: revision
+  value: '{{revision}}'
+- key: source_mode
+  value: layers
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

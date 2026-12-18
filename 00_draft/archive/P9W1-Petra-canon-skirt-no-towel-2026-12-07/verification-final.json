@@ -1,0 +1,95 @@
+{
+  "status": "active",
+  "page": "02_pages/page9.xml",
+  "window": "P9W1",
+  "canonical_identity": "Petra03",
+  "changes": [
+    "dark A-line skirt",
+    "Pioneer neckerchief",
+    "left hand empty/no towel",
+    "right hand at mouth laugh preserved"
+  ],
+  "generation": {
+    "actual_builtin_calls": 1,
+    "actual_image_inputs": 4,
+    "old_people_scene_inputs": 0,
+    "native_raw_immutable": true,
+    "once_only_white_base": true,
+    "alpha_exact": true,
+    "master_sha256_exact": true
+  },
+  "placement": "00_draft/archive/P9W1-Petra-canon-skirt-no-towel-2026-12-07/placement01.json",
+  "activation": {
+    "page": "02_pages/page9.xml",
+    "before_sha256": "06e6fb4dba273569434363a1efa9861484a6d8ee5b4a092db130e01255ba7bd0",
+    "after_sha256": "c9fe7844fb0e493b09b4b413553e1b11e7a814da5083deaea95a874b4aaf7681",
+    "selected": "03_composition/foglar/008_009/P9W1-Petra03-canonical-skirt-no-towel-LOCAL04.png",
+    "active_mode": "layers",
+    "native_layers_primary": true,
+    "actualComposition_equals_Layers_fullRGBA": true,
+    "composition_saveguard": "PASS",
+    "native_saveguard": "PASS",
+    "other_render_nodes_RAW_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "old_frozen_count": 24,
+    "new_frozen_count": 25,
+    "page_change_bbox": [
+      82,
+      208,
+      334,
+      805
+    ],
+    "all_pixels_x342_right_exact": true,
+    "removed_old_ring_stays_absent": true,
+    "all_other_windows_RAW_exact": true,
+    "master_sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd"
+  },
+  "assembly": "00_draft/archive/P9W1-Petra-canon-skirt-no-towel-2026-12-07/assembly04.json",
+  "catalog_lineage": {
+    "catalogs": [
+      "04_objects/daniel/daniel.yaml",
+      "04_objects/petra/petra.yaml"
+    ],
+    "new_graph_evidence": 4,
+    "new_graph_nodes": 4,
+    "new_graph_edges": 18,
+    "old_graph_nodes_edges_policy_reference_RAW_exact": true,
+    "new_endpoints_unique_and_valid": true,
+    "new_image_hashes_exact": true,
+    "canon_master_entry_and_root_exact": true,
+    "actual_model_calls_counted_once_in_Petra_only": 1,
+    "shared_context_actual_model_calls": 0,
+    "local_asset_storage_reconciled": true
+  },
+  "checks": {
+    "render": "PASS",
+    "strict_print": "PASS; 0 resolution/layout and XML metadata failures; 12 existing history warnings",
+    "frame": "PASS",
+    "native_saveguard": "PASS",
+    "Composition_saveguard": "PASS",
+    "Layers_equals_actualComposition_fullRGBA": true,
+    "HTTP": {
+      "/mac/page/9/window/1": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1789
+      },
+      "/page/9?format=png&max_size=0": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 4891180,
+        "fullRGBA_equals_current_page": true,
+        "Petra_preview_equals_HTTP": true
+      }
+    },
+    "source_hashes_exact": true
+  },
+  "native_Petra_PPI": 461.53846153846155,
+  "reserve600_certified": false,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "preview": "exports/P9W1-Petra-canon-skirt-no-towel-2026-12-07/P9W1-Petra-canon-skirt-no-towel-active.png",
+  "final_layer": "04_objects/petra/foglar/P9W1-Petra03-canonical-skirt-laugh-empty-left-hand-independent-white-LOCAL01.png",
+  "prompt": "prompts/P9W1-Petra03-canonical-skirt-laugh-hand-mouth-no-towel-independent01.md"
+}

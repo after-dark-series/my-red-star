@@ -1,0 +1,16 @@
+{
+  "task": "petra-clean-face-2026-12-18",
+  "stage": "canon-targeted-face-shadow-removal",
+  "prompt": "Use case: precise-object-edit. Edit target is image 1, the ONE complete fictional adult18 Petra canonical figure. This is the author-requested correction of the shadow resembling facial hair on her own RIGHT side, which appears imageLEFT beside her nose and the corner of her upper lip. Remove ONLY that dark moustache-like cheek/nasolabial/upper-lip hatch patch. Make this small cheek and upper-lip skin plane clean white, keep a delicate short normal nose contour and her original lips. No moustache, beard, stubble, dark triangle beside the nose, or repeated hatch marks over upper lip. Preserve her own exact eye shape, brows, nose, lips, face proportions, expression, hairline, light wavy low ponytail and loose front curl. Preserve the entire existing figure, neutral pose, both complete empty hands and arms, shirt, scarf, belt, dark skirt, legs and shoes, existing sparse black ink style and all framing. This is ONE coherent whole figure with a tiny facial correction, not a head sheet or pasted replacement head. No other characters, accessories, lettering or frame. Keep true transparency outside silhouette; figure interiors opaque white/black. Requested native output PNG 295x874 px, exact portrait aspect 295:874, requested print 600 PPI. Preserve original full native canvas and framing; no crop, stretch, upscale or resampling. Return the actual edited drawing natively, do not claim source resolution as new detail.",
+  "inputs": [
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+      "bytes": 382297
+    }
+  ],
+  "actual_model_calls": 1,
+  "transparent_background": true,
+  "exact_new_pixels_author_approved": false
+}

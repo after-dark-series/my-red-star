@@ -72,21 +72,27 @@ class Web:
         return self.window(page, window, style, profile)
 
     def profile_workspace(self, page, window, profile, workspace, style=None):
+        from render.composition import STYLES
+        if workspace in STYLES:
+            return self.window(page,window,workspace,profile,mode='layers')
         return self.window(page, window, style, profile, mode=workspace)
 
     def window(self, page, window, style=None, profile=None, mode=None):
         state = self.service.workspace_window(page, window)
-        if style is not None:
+        if style is not None and mode!='composition':
             from render.composition import validate_style
             state['default_style'] = validate_style(style)
         if mode is None and page != 0:
             return html(web_views.window_choice(state, self.display.resolve(profile)))
         mode = mode or state['selected']['render_mode']
+        if mode=='layers':state['layer_style']=state['default_style']
         return html(web_views.window(self.service.root, state, self.display.resolve(profile), mode=mode))
 
-    def static(self, name):
+    def static(self, name, v=None):
         types = {'workspace.css': 'text/css', 'workspace.js': 'application/javascript',
+                 'creation.js': 'application/javascript',
                  'page-preview.js': 'application/javascript',
+                 'paper-filter.js': 'application/javascript',
                  'annotations.js': 'application/javascript', 'window-render.js': 'application/javascript',
                  'composition.js': 'application/javascript',
                  'composition-transforms.js': 'application/javascript',

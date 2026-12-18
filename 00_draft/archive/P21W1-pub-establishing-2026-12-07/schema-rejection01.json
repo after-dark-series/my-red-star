@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "request": "OK, vygeneruj první okno P21W1 jako jednu kompozici. Drž se kánonů Adély 11, Daniela 15 s brýlemi a Petry 03.",
+  "type": "MODEL-fresh-whole-composition",
+  "call_id": "P21W1-pub-establishing01-20261207",
+  "status": "tool-schema-validation-failed-before-model",
+  "prompt": "prompts/P21W1-pub-establishing-Adela11-Daniel15-Petra03-whole01.md",
+  "prompt_sha256": "70772f1cb211a216b8aa8d73b57ed9060b2205205624f8517800f4c614b96421",
+  "actual_file_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+      "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+      "role": "Daniel15 whole identity/body, scene clothed"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+      "role": "Adela11 whole identity/body"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+      "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+      "role": "Petra03 whole identity/body"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png",
+      "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+      "role": "SAME Daniel15 native head only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png",
+      "sha256": "83ef0dc9f284aa12f3308e84c316d5423d231618534b3e2d7f619297e60c11db",
+      "role": "SAME Adela11 native head only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png",
+      "sha256": "8426c91cef4ff32ac9d82c0195a721c68fe767531ce4dae349491a24616a6884",
+      "role": "SAME Petra03 native head only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "Actual NONCHARACTER pen technique only"
+    }
+  ],
+  "page_before_sha256": "85a79355a18c9b5fe03bed24f7611c90b69caecc208a3056ea4e81da7e2dfa9b",
+  "pre_call_window_xml": "<?xml version='1.0' encoding='utf-8'?>\n<window id=\"P21W1\" version=\"1\" renderMode=\"layers\">\n  <geometry type=\"rectangle\" anchor=\"top_left\">\n    <position x=\"82\" y=\"91\" />\n    <size width=\"1584\" height=\"713\" />\n    <clip x0=\"82\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n  </geometry>\n  <description>Široký ustavující celek z výšky očí uvnitř venkovské československé hospody v létě 1964. Vlevo vpředu sedí Petra a Adéla u běžného dřevěného stolu s půllitry; za jejich lavicí je stěna, k odchodu vede ulička po pravé straně stolu k vchodovým dveřím vpravo vzadu. Daniel právě odchází od jejich stolu dozadu doleva k označeným dveřím záchodu. Výčep a hospodský jsou vlevo vzadu. U sousedního stolu napravo sedí tři místní dospělí muži v pracovních košilích: mistni-a je zavalitější tmavovlasý čtyřicátník ve světlé kostkované košili, mistni-b má široká ramena, řídnoucí vlasy a vyhrnuté rukávy, mistni-c je hubenější muž s knírem a tmavou vestou. Atmosféra je ještě obyčejná, žádné hrozivé pózování. Daniel podle kánonu 15 má silné hranaté černé brýle, rozcuchané tmavé vlasy, čistou zapnutou krátkorukávovou košili a tmavé kraťasy. Adéla podle kánonu 11 má vlastní tvář, nízký tmavý culík, přirozeně plnější stehna a lýtka, světlou halenku a tmavou sukni. Petra podle kánonu 03 má světlé vlnité vlasy v nízkém culíku, bílou halenku a tmavou sukni. Všichni tři jsou dospělí vysokoškoláci, s dospělými proporcemi. Černá perokresba na čistě bílém podkladu, bez zapečeného papírového tónu. Bez dialogu.</description>\n  <scene>\n    <object id=\"daniel\" type=\"character\" source=\"/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png\" />\n    <object id=\"petra\" type=\"character\" source=\"/my-red-star/04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png\" />\n    <object id=\"adela\" type=\"character\" source=\"/my-red-star/04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png\" />\n    <object id=\"mistni-a\" type=\"character\" />\n    <object id=\"mistni-b\" type=\"character\" />\n    <object id=\"mistni-c\" type=\"character\" />\n    <object id=\"hospodsky\" type=\"character\" />\n    <object id=\"hospoda\" type=\"background\" />\n  </scene>\n  <generation output=\"/my-red-star/03_composition/storyboard/020_021/P21W1.png\">\n    <composition status=\"planned\">\n      <reference source=\"/my-red-star/04_objects/workday-refs/foglar/SAME-Daniel-current-native-head.png\" />\n      <reference source=\"/my-red-star/04_objects/workday-refs/foglar/SAME-Petra-current-native-head.png\" />\n      <reference source=\"/my-red-star/04_objects/workday-refs/foglar/SAME-Adela-current-native-head.png\" />\n      <reference source=\"/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png\" />\n    </composition>\n    <bubbles />\n  </generation>\n</window>\n    \n",
+  "no_old_scene_or_other_character_identity_input": true,
+  "current_page_art_not_activated": true,
+  "actual_builtin_calls": 0,
+  "actual_direct_input_uses": 0,
+  "error": "referenced_image_paths must contain at most 5 paths"
+}

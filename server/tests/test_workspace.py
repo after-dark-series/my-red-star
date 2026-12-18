@@ -113,7 +113,7 @@ class WorkspaceTests(unittest.TestCase):
             profile = prefix or '/mac'
             for response, mode in ((composition, 'composition'), (layers, 'layers')):
                 self.assertNotIn('data-source-mode=', response.text)
-                self.assertIn(f'data-workspace-chooser href="{profile}{base}?style=storyboard"', response.text)
+                self.assertIn(f'data-workspace-chooser href="{profile}{base}"', response.text)
                 self.assertIn('<summary>Nástroje</summary>', response.text)
                 self.assertNotIn('data-component-plan', response.text)
                 self.assertNotIn('data-layers-lazura-python-note', response.text)
@@ -121,8 +121,9 @@ class WorkspaceTests(unittest.TestCase):
             chooser = self.client.get(prefix + base + '?style=watercolor')
             self.assertEqual(chooser.status_code, 200)
             self.assertIn('data-source-choice-url="'+base+'/render-source"', chooser.text)
-            for mode in ('composition', 'layers'):
-                self.assertIn(f'data-source-mode="{mode}" href="{profile}{base}/{mode}?style=watercolor"', chooser.text)
+            self.assertIn(f'data-source-mode="composition" href="{profile}{base}/composition"', chooser.text)
+            for style in ('storyboard','watercolor','foglar'):
+                self.assertIn(f'data-source-mode="layers" href="{profile}{base}/{style}"', chooser.text)
             self.assertNotIn('data-components-url', chooser.text)
             self.assertNotIn('data-layers-url', chooser.text)
             self.assertNotIn('<image', chooser.text)
@@ -175,7 +176,7 @@ class WorkspaceTests(unittest.TestCase):
                     self.assertIn(f'href="/{expected}/page/1"', index.text)
                     self.assertIn(f'href="/{expected}/page/1/window/1"', page.text)
                     self.assertIn(f'href="/{expected}/page/1"', window.text)
-                    self.assertIn(f'data-workspace-chooser href="/{expected}/page/1/window/1?style=watercolor"', window.text)
+                    self.assertIn(f'data-workspace-chooser href="/{expected}/page/1/window/1"', window.text)
                     cap = 1024 if expected == 'iphone' else 1800
                     page_cap = 1408 if expected == 'iphone' else 1800
                     self.assertIn(f'data-preview-max="{cap}"', window.text)

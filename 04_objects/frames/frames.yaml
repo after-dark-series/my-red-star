@@ -4,88 +4,510 @@ kind: frames
 path_base: repository
 styles:
   storyboard:
-    P8W1-diagonal-01:
-      image: 04_objects/frames/storyboard/P8W1-diagonal-01.png
+    film-C-border-600:
+      image: 04_objects/frames/storyboard/film-c-border-600.png
+      sha256: a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d
       native_size:
-      - 1844
-      - 1490
-      sha256: 95ae2035be9793bb33e8578ffaf16c9c4c5d2d05c394e62d3800db1109b8d6dc
-      content: single-panel-frame
-      insets:
-      - 32
-      - 32
-      - 36
-      - 32
-      clip_polygon:
-      - - 32
-        - 32
-      - - 1808
-        - 32
-      - - 1448
-        - 1458
-      - - 32
-        - 1458
-      resizing: native
-      description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
+      - 3216
+      - 2496
+      canonical: false
+      content: reusable-film-C-frame
+      status: author-approved-working-frame-family
+      resizing: nine-slice-down-only
+      provenance:
+        type: procedural-geometric-native-600ppi
+        actual_model_calls: 0
+        approved_pixel_source: cache/codex/Film-C-opening-spread-2026-12-10/frame-C-border.png
+        record: 00_draft/archive/Film-C-opening-approved-2026-12-10/approval.json
+      referenced_in: []
+    film-C-perforation-600:
+      image: 04_objects/frames/storyboard/film-c-perforation-600.png
+      sha256: d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5
+      native_size:
+      - 48
+      - 24
+      canonical: false
+      content: reusable-film-C-perforation
+      status: author-approved-working-frame-family
+      resizing: native-down-only
+      provenance:
+        type: procedural-geometric-native-600ppi
+        actual_model_calls: 0
+        approved_pixel_source: cache/codex/Film-C-opening-spread-2026-12-10/frame-C-perforation.png
+        record: 00_draft/archive/Film-C-opening-approved-2026-12-10/approval.json
       referenced_in:
-      - page: 02_pages/deferred/second-check/page17.xml
+      - page: 02_pages/page1.xml
+        window: P1W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page1.xml
+        window: P1W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page1.xml
+        window: P1W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page10.xml
+        window: P10W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page10.xml
+        window: P10W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page11.xml
+        window: P11W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page11.xml
+        window: P11W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page12.xml
+        window: P12W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page12.xml
+        window: P12W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page13.xml
+        window: P13W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page13.xml
+        window: P13W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page14.xml
+        window: P14W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page14.xml
+        window: P14W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page15.xml
+        window: P15W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page15.xml
+        window: P15W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page16.xml
+        window: P16W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page16.xml
+        window: P16W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page17.xml
+        window: P17W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page17.xml
+        window: P17W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page18.xml
+        window: P18W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page18.xml
         window: P18W2
-        object: P17W2-frame
-        role: active-render-frame
-      provenance:
-        type: direct-geometric-native-600ppi
-        record: 00_draft/storyplot/P8-diagonal-separate-scenes-78/frames.json
-        outline_page:
-        - - 76
-          - 85
-        - - 978
-          - 85
-        - - 798
-          - 810
-        - - 76
-          - 810
-        no_existing_raster_edit_or_interpolation: true
-    P8W2-diagonal-01:
-      image: 04_objects/frames/storyboard/P8W2-diagonal-01.png
-      native_size:
-      - 1748
-      - 1490
-      sha256: 38b42ebe04ef10b2cd347a9c3934bc99e929b46d7967c42d9713255a0a570994
-      content: single-panel-frame
-      insets:
-      - 36
-      - 32
-      - 32
-      - 32
-      clip_polygon:
-      - - 396
-        - 32
-      - - 1716
-        - 32
-      - - 1716
-        - 1458
-      - - 36
-        - 1458
-      resizing: native
-      description: Author-requested diagonal opening divider; direct native600PPI geometric outline.
-      referenced_in:
-      - page: 02_pages/deferred/second-check/page17.xml
-        window: P18W3
-        object: P17W3-frame
-        role: active-render-frame
-      provenance:
-        type: direct-geometric-native-600ppi
-        record: 00_draft/storyplot/P8-diagonal-separate-scenes-78/frames.json
-        outline_page:
-        - - 998
-          - 85
-        - - 1672
-          - 85
-        - - 1672
-          - 810
-        - - 818
-          - 810
-        no_existing_raster_edit_or_interpolation: true
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page19.xml
+        window: P19W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page19.xml
+        window: P19W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page20.xml
+        window: P20W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page20.xml
+        window: P20W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page21.xml
+        window: P21W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page21.xml
+        window: P21W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page22.xml
+        window: P22W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page22.xml
+        window: P22W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page23.xml
+        window: P23W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page23.xml
+        window: P23W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page24.xml
+        window: P24W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page24.xml
+        window: P24W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page25.xml
+        window: P25W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page25.xml
+        window: P25W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page26.xml
+        window: P26W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page26.xml
+        window: P26W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page27.xml
+        window: P27W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page27.xml
+        window: P27W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page28.xml
+        window: P28W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page28.xml
+        window: P28W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page29.xml
+        window: P29W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page29.xml
+        window: P29W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page31.xml
+        window: P31W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page31.xml
+        window: P31W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page32.xml
+        window: P32W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page32.xml
+        window: P32W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page33.xml
+        window: P33W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page33.xml
+        window: P33W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page34.xml
+        window: P34W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page34.xml
+        window: P34W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page35.xml
+        window: P35W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page35.xml
+        window: P35W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page36.xml
+        window: P36W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page36.xml
+        window: P36W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page37.xml
+        window: P37W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page37.xml
+        window: P37W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page38.xml
+        window: P38W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page38.xml
+        window: P38W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page39.xml
+        window: P39W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page39.xml
+        window: P39W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page4.xml
+        window: P4W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page4.xml
+        window: P4W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page40.xml
+        window: P40W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page40.xml
+        window: P40W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page41.xml
+        window: P41W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page41.xml
+        window: P41W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page42.xml
+        window: P42W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page42.xml
+        window: P42W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page43.xml
+        window: P43W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page43.xml
+        window: P43W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page44.xml
+        window: P44W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page44.xml
+        window: P44W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page45.xml
+        window: P45W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page45.xml
+        window: P45W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page46.xml
+        window: P46W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page46.xml
+        window: P46W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page47.xml
+        window: P47W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page47.xml
+        window: P47W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page48.xml
+        window: P48W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page48.xml
+        window: P48W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page49.xml
+        window: P49W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page49.xml
+        window: P49W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page50.xml
+        window: P50W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page50.xml
+        window: P50W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page51.xml
+        window: P51W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page52.xml
+        window: P52W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page52.xml
+        window: P52W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page53.xml
+        window: P53W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page53.xml
+        window: P53W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page54.xml
+        window: P54W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page54.xml
+        window: P54W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page55.xml
+        window: P55W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page55.xml
+        window: P55W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page56.xml
+        window: P56W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page56.xml
+        window: P56W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page57.xml
+        window: P57W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page6.xml
+        window: P6W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page6.xml
+        window: P6W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page8.xml
+        window: P8W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page8.xml
+        window: P8W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page9.xml
+        window: P9W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page9.xml
+        window: P9W2
+        active: true
+        role: active-film-C-frame
     rectangle-05:
       image: 04_objects/frames/storyboard/rectangle-05.png
       native_size:
@@ -99,25 +521,27 @@ styles:
       - 32
       - 32
       resizing: nine-slice
-      description: Nativní čtvercový rám; čára 24 px a odsazení 8 px, při scale 0.5 obvyklá čára 12 px a 600 efektivních PPI.
+      description: Nativní čtvercový rám; čára 24 px a odsazení 8 px, při scale 0.5
+        obvyklá čára 12 px a 600 efektivních PPI.
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W6
+      - page: 02_pages/page18.xml
+        window: P18W2
         object: P7W1-frame
         role: active-render-layer
         relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
         previous_live_location:
           page: 02_pages/page8.xml
           window: P8W1
-        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
-      - page: 02_pages/page7.xml
-        window: P7W6
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
+      - page: 02_pages/page18.xml
+        window: P18W2
         object: P7W2-frame
         role: active-render-layer
         relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
         previous_live_location:
           page: 02_pages/page8.xml
           window: P8W2
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
       provenance:
         type: native-geometric-rasterization
         created_at: '2026-11-22'
@@ -145,93 +569,48 @@ styles:
       - 32
       - 32
       resizing: nine-slice
-      description: Stejný pravoúhlý černý rám jako rectangle-03, nativně geometricky vykreslený ve dvojnásobném rozlišení
-        pro širokou spodní řadu. Čára 24 px a vnější průhledné odsazení 8 px; při scale=0.5 odpovídá původní čáře 12 px a
-        odsazení 4 px.
+      description: Stejný pravoúhlý černý rám jako rectangle-03, nativně geometricky
+        vykreslený ve dvojnásobném rozlišení pro širokou spodní řadu. Čára 24 px a
+        vnější průhledné odsazení 8 px; při scale=0.5 odpovídá původní čáře 12 px
+        a odsazení 4 px.
       referenced_in:
-      - page: 02_pages/page7.xml
-        window: P7W2
+      - page: 02_pages/page16.xml
+        window: P16W2
         object: P7W2-nape-frame
         role: current-live-standard-frame
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
       - page: 02_pages/page7.xml
-        window: P7W6
+        window: P7W5
         object: P7W1-wide-frame-history
         role: historical-render-layer
         relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
         previous_live_location:
           page: 02_pages/page8.xml
           window: P8W1
-        current_relocation_record: 00_draft/archive/P7-calf-insert-full-page-2026-12-06/layout-and-preflight.json
-      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
-        window: P8W3
-        object: P7W3-frame
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
+      - page: 02_pages/page20.xml
+        window: P20W1
+        object: P11W2-frame
         role: active-render-layer
-        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
-        previous_live_location:
-          page: 02_pages/page8.xml
-          window: P8W3
-        active: false
-        author_hidden_deferred: true
-      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
-        window: P8W4
-        object: P7W4-frame
+      - page: 02_pages/page6.xml
+        object: P5W1-frame
         role: active-render-layer
-        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
-        previous_live_location:
-          page: 02_pages/page8.xml
-          window: P8W4
-        active: false
-        author_hidden_deferred: true
-      - page: 02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml
-        window: P8W5
-        object: P7W5-frame
-        role: active-render-layer
-        relocation_record: 00_draft/archive/P8-hide-P7-compact-2026-12-06/author-request.json
-        previous_live_location:
-          page: 02_pages/page8.xml
-          window: P8W5
-        active: false
-        author_hidden_deferred: true
-      - page: 02_pages/page9.xml
-        window: P9W2
-        object: P8W2-frame
-        role: active-render-layer
-      - page: 02_pages/page3.xml
-        object: P3W1-frame
-        role: active-render-layer
-        window: P3W1
-      - page: 02_pages/deferred/second-check/page17.xml
-        window: P18W4
+        window: P6W1
+      - page: 02_pages/protected-retained/second-check.xml
+        window: P17W4
         object: P17W4-frame
         role: active-render-layer
-      - page: 02_pages/deferred/second-check/page17.xml
-        window: P18W5
+        inactive_protected: true
+      - page: 02_pages/protected-retained/second-check.xml
+        window: P17W5
         object: P17W5-frame
         role: active-render-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
-        window: P10W1
-        object: P10W1-frame
-        role: active-standard-half-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
-        window: P10W5
-        object: P10W5-frame
-        role: active-render-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
-        window: P10W2
-        object: P10W2-frame
-        role: active-render-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
-        window: P10W3
-        object: P10W3-frame
-        role: active-render-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page10.xml
-        window: P10W4
-        object: P10W4-frame
-        role: active-render-frame
-      - page: 02_pages/deferred/swimming-before-Spike-disappearance/page11.xml
+        inactive_protected: true
+      - page: 02_pages/protected-retained/swimming-before-Spike-disappearance.xml
         window: P11W3
         object: P11W3-frame
         role: active-render-frame
+        inactive_protected: true
       - page: 02_pages/page1.xml
         window: P1W1
         object: P1W1-frame
@@ -240,115 +619,112 @@ styles:
         window: P2W5
         object: P2W5-frame
         role: new train-prologue planned frame
-      - page: 02_pages/page13.xml
-        window: P13W1
-        object: P12W1-frame
+      - page: 02_pages/page24.xml
+        window: P24W2
+        object: P13W1-frame
+        role: active-render-layer
+      - page: 02_pages/page25.xml
+        window: P25W1
+        object: P13W2-frame
+        role: active-render-layer
+      - page: 02_pages/page26.xml
+        window: P26W2
+        object: P14W1-frame
+        role: active-render-layer
+      - page: 02_pages/page27.xml
+        window: P27W1
+        object: P14W2-frame
         role: active-render-layer
       - page: 02_pages/page13.xml
         window: P13W2
-        object: P12W2-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W1
-        object: P13W1-frame
-        role: active-render-layer
-      - page: 02_pages/page14.xml
-        window: P14W2
-        object: P13W2-frame
-        role: active-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W1
         object: P14W1-frame
         role: inactive-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W2
-        object: P14W2-frame
-        role: inactive-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W3
-        object: P14W3-frame
-        role: inactive-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W4
-        object: P14W4-frame
-        role: inactive-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W1
-        object: P14W1-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W2
-        object: P14W2-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W3
-        object: P14W3-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W4
-        object: P14W4-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page15.xml
-        window: P15W5
-        object: P14W5-scarf89-frame
-        role: active-render-layer
-      - page: 02_pages/page19.xml
-        window: P19W1
-        object: P17W1-return93-frame
-        role: active-render-layer
-      - page: 02_pages/page16.xml
-        window: P16W1
-        object: P15W1-afterkiss94-frame
-        role: retained-OFF-history-before-coherent-barefoot-sequence
-      - page: 02_pages/page16.xml
-        window: P16W3
-        object: P15W2-afterkiss94-frame
-        role: active-render-layer
-      - page: 02_pages/page16.xml
-        window: P16W4
-        object: P15W3-afterkiss94-frame
-        role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W1
-        object: P16W1-painting106-frame
-        role: active-render-layer
-      - page: 02_pages/page17.xml
-        window: P17W2
-        object: P16W2-painting106-frame
-        role: active-render-layer
       - page: 02_pages/page13.xml
         window: P13W3
-        object: P12W3-hat109-frame
-        role: active-render-layer
+        object: P14W2-frame
+        role: inactive-render-layer
       - page: 02_pages/page13.xml
         window: P13W4
-        object: P12W4-hat109-frame
+        object: P14W3-frame
+        role: inactive-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: P14W4-frame
+        role: inactive-render-layer
+      - page: 02_pages/page27.xml
+        window: P27W2
+        object: P15W1-scarf89-frame
         role: active-render-layer
-      - page: 02_pages/page16.xml
-        window: P16W1
-        object: P15W1-shoes-off-full-view-frame
+      - page: 02_pages/page28.xml
+        window: P28W1
+        object: P15W2-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page28.xml
+        window: P28W2
+        object: P15W3-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page29.xml
+        window: P29W1
+        object: P15W4-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page29.xml
+        window: P29W2
+        object: P15W5-scarf89-frame
+        role: active-render-layer
+      - page: 02_pages/page55.xml
+        window: P55W1
+        object: P19W1-return93-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W4
+        object: P15W1-afterkiss94-frame
+        role: retained-OFF-history-before-coherent-barefoot-sequence
+      - page: 02_pages/page49.xml
+        window: P49W2
+        object: P15W2-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page50.xml
+        window: P50W1
+        object: P15W3-afterkiss94-frame
+        role: active-render-layer
+      - page: 02_pages/page51.xml
+        window: P51W1
+        object: P17W1-painting106-frame
+        role: active-render-layer
+      - page: 02_pages/page52.xml
+        window: P52W1
+        object: P17W2-painting106-frame
+        role: active-render-layer
+      - page: 02_pages/page25.xml
+        window: P25W2
+        object: P13W3-hat109-frame
+        role: active-render-layer
+      - page: 02_pages/page26.xml
+        window: P26W1
+        object: P13W4-hat109-frame
+        role: active-render-layer
+      - page: 02_pages/page48.xml
+        window: P48W2
+        object: P16W1-shoes-off-full-view-frame
         role: active-frame-uniform-borders
-      - page: 02_pages/deferred/removed-P18W2-2026-12-05/page18.xml
-        window: P18W2
-        object: P17W2-skirt-ON-frame
-        role: author-removed-from-live-P18W2-retained-deferred-use
-      - page: 02_pages/page16.xml
-        window: P16W2
-        object: P15W2-skirt-ON-frame
+      - page: 02_pages/page49.xml
+        window: P49W1
+        object: P16W2-skirt-ON-frame
         role: active-frame
-      - page: 02_pages/page16.xml
-        window: P16W5
+      - page: 02_pages/page50.xml
+        window: P50W2
         object: P16W5-rest-frame
         role: active-nine-slice-frame-758x505-aperture
-      - page: 02_pages/page19.xml
-        window: P19W2
+      - page: 02_pages/page55.xml
+        window: P55W2
         object: P19W2-entry-frame
-        active: true
-      - page: 02_pages/page7.xml
-        window: P7W4
+        active: false
+      - page: 02_pages/page17.xml
+        window: P17W2
         object: P7W4-joint-calf-care-frame
         role: active-standard-nineslice-frame
-        active: true
+        active: false
+        current_relocation_record: 00_draft/archive/P6-P7-fill-layout-2026-12-07/layout-plan.json
       provenance:
         type: native-geometric-rasterization
         created_at: '2026-11-21'
@@ -373,10 +749,10 @@ styles:
           - 0
           - 255
           outline_width: 24
-        sampling: Drawn directly on native grid; no source-image resizing or generated detail. Reusable frame; 600 effective
-          PPI at scale 0.5.
-        reason: Existing 1611 px frame would fall to 299.1 PPI if extended to the 1616 page-pixel outer width; preserve full
-          grid alignment and quality guard.
+        sampling: Drawn directly on native grid; no source-image resizing or generated
+          detail. Reusable frame; 600 effective PPI at scale 0.5.
+        reason: Existing 1611 px frame would fall to 299.1 PPI if extended to the
+          1616 page-pixel outer width; preserve full grid alignment and quality guard.
       current_page8_assignment:
         windows:
         - P9W5
@@ -400,15 +776,16 @@ styles:
       - private_xml:
         - 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page12.xml
         - 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/private/page13.xml
-        role: Original frame family, unchanged dimensions for newgrid and lossless originalD/Awindow translations
+        role: Original frame family, unchanged dimensions for newgrid and lossless
+          originalD/Awindow translations
         evidence: 00_draft/storyplot/P12-Petra-Spike-straw-hat-sequence-2026-12-04-109/page-reflow109.json
       review:
         unplaced: false
         active_in_pages: true
         author_approved_visible_scene_use: true
         current_use_approval_record: 00_draft/archive/Barn-tub-entry-before-seated-2026-12-06/approval.json
-        current_use_approval_scope: Visible native fragments in exact approved LOCAL13 composition at P19W2 only; no globalcanon/print
-          approval.
+        current_use_approval_scope: Visible native fragments in exact approved LOCAL13
+          composition at P19W2 only; no globalcanon/print approval.
     cut-lower:
       image: 04_objects/frames/storyboard/cut-lower.png
       native_size:
@@ -552,7 +929,8 @@ styles:
       - 22
       clip_polygon: null
       resizing: nine-slice
-      description: Closed rectangular storyboard frame with 18 px ink and 4 px exterior padding; nine-slice resizing.
+      description: Closed rectangular storyboard frame with 18 px ink and 4 px exterior
+        padding; nine-slice resizing.
       referenced_in: []
       provenance:
         type: imported
@@ -572,8 +950,8 @@ styles:
       - 16
       - 16
       resizing: nine-slice
-      description: Closed rectangular storyboard frame with 12 px ink, extracted from the supplied Page 7 preview; nine-slice
-        resizing.
+      description: Closed rectangular storyboard frame with 12 px ink, extracted from
+        the supplied Page 7 preview; nine-slice resizing.
       referenced_in: []
       provenance:
         type: imported
@@ -593,81 +971,82 @@ styles:
       - 16
       - 16
       resizing: nine-slice
-      description: Pravoúhlý černý rám, čára 12 px a průhledné odsazení 4 px. Nativně vykreslená geometrie pro otvory do 1611
-        × 768 px; devítidílné zmenšování zachovává čáru i rohy.
+      description: Pravoúhlý černý rám, čára 12 px a průhledné odsazení 4 px. Nativně
+        vykreslená geometrie pro otvory do 1611 × 768 px; devítidílné zmenšování zachovává
+        čáru i rohy.
       referenced_in:
-      - page: 02_pages/page4.xml
-        window: P4W1
-        object: P4W1-frame
+      - page: 02_pages/page8.xml
+        window: P8W1
+        object: P7W1-frame
         role: active-render-layer
-      - page: 02_pages/page4.xml
-        window: P4W2
-        object: P4W2-frame
+      - page: 02_pages/page8.xml
+        window: P8W2
+        object: P7W2-frame
         role: active-render-layer
-      - page: 02_pages/page4.xml
-        window: P4W3
-        object: P4W3-frame
+      - page: 02_pages/page9.xml
+        window: P9W1
+        object: P7W3-frame
         role: active-render-layer
-      - page: 02_pages/page4.xml
-        window: P4W4
-        object: P4W4-frame
+      - page: 02_pages/page9.xml
+        window: P9W2
+        object: P7W4-frame
         role: active-render-layer
-      - page: 02_pages/page4.xml
-        window: P4W5
-        object: P4W5-frame
+      - page: 02_pages/page10.xml
+        window: P10W1
+        object: P7W5-frame
         role: active-render-layer
-      - page: 02_pages/page5.xml
-        object: P5W1-frame
+      - page: 02_pages/page10.xml
+        object: P8W1-frame
         role: active-render-layer
-        window: P5W1
-      - page: 02_pages/page5.xml
+        window: P10W2
+      - page: 02_pages/page11.xml
+        object: P8W2-frame
+        role: active-render-layer
+        window: P11W1
+      - page: 02_pages/page11.xml
+        object: P8W3-frame
+        role: active-render-layer
+        window: P11W2
+      - page: 02_pages/page12.xml
+        object: P8W4-frame
+        role: active-render-layer
+        window: P12W1
+      - page: 02_pages/page12.xml
+        object: P8W5-frame
+        role: active-render-layer
+        window: P12W2
+      - page: 02_pages/page13.xml
+        window: P13W1
+        object: P9W1-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W2
+        object: P9W4-frame
+        role: active-render-layer
+      - page: 02_pages/page14.xml
+        window: P14W1
+        object: P9W3-frame
+        role: active-render-layer
+      - page: 02_pages/page13.xml
+        window: P13W2
+        object: P9W2-frame
+        role: active-render-layer
+      - page: 02_pages/page6.xml
         object: P5W2-frame
         role: active-render-layer
-        window: P5W2
-      - page: 02_pages/page5.xml
-        object: P5W3-frame
-        role: active-render-layer
-        window: P5W3
-      - page: 02_pages/page5.xml
-        object: P5W4-frame
-        role: active-render-layer
-        window: P5W4
-      - page: 02_pages/page5.xml
-        object: P5W5-frame
-        role: active-render-layer
-        window: P5W5
-      - page: 02_pages/page6.xml
-        window: P6W1
+        window: P6W2
+      - page: 02_pages/page7.xml
         object: P6W1-frame
         role: active-render-layer
-      - page: 02_pages/page6.xml
-        window: P6W4
-        object: P6W4-frame
-        role: active-render-layer
-      - page: 02_pages/page6.xml
-        window: P6W3
-        object: P6W3-frame
-        role: active-render-layer
-      - page: 02_pages/page6.xml
-        window: P6W2
+        window: P7W1
+      - page: 02_pages/page7.xml
         object: P6W2-frame
         role: active-render-layer
-      - page: 02_pages/page3.xml
-        object: P3W2-frame
+        window: P7W2
+      - page: 02_pages/page7.xml
+        object: P6W3-frame
         role: active-render-layer
-        window: P3W2
-      - page: 02_pages/page3.xml
-        object: P3W3-frame
-        role: active-render-layer
-        window: P3W3
-      - page: 02_pages/page3.xml
-        object: P3W4-frame
-        role: active-render-layer
-        window: P3W4
-      - page: 02_pages/page3.xml
-        object: P3W5-frame
-        role: active-render-layer
-        window: P3W5
+        window: P7W3
       - page: 02_pages/page1.xml
         window: P1W2
         object: P1W2-frame
@@ -706,7 +1085,7 @@ styles:
         original_source_image: 04_objects/frames/storyboard/rectangle-03.png
         notes: Reusable frame copied byte-for-byte; no page placements imported.
     P2-six-window-tall-frame-native71:
-      image: 04_objects/frames/storyboard/P2-six-window-tall-frame-native71.png
+      image: 04_objects/frames/storyboard/p2-six-window-tall-frame-native71.png
       sha256: e35e0abdcd6b913d01679ae28afe9f526845c8835831266810908980d83945de
       native_size:
       - 1580
@@ -718,30 +1097,31 @@ styles:
       - 32
       - 32
       resizing: native
-      description: Native600PPI integercoordinate geometricoutline for authorrequested sixwindow page2 layout.
+      description: Native600PPI integercoordinate geometricoutline for authorrequested
+        sixwindow page2 layout.
       referenced_in:
       - page: 02_pages/page2.xml
-        window: P2W1
+        window: P2W3
         object: P2W1-frame
         role: active-render-frame
-      - page: 02_pages/page2.xml
-        window: P2W2
-        object: P2W2-frame
+      - page: 02_pages/page3.xml
+        window: P3W1
+        object: P3W1-frame
         role: active-render-frame
-      - page: 02_pages/page2.xml
-        window: P2W3
-        object: P2W3-frame
+      - page: 02_pages/page3.xml
+        window: P3W2
+        object: P3W2-frame
         role: active-render-frame
-      - page: 02_pages/page2.xml
-        window: P2W4
-        object: P2W4-frame
+      - page: 02_pages/page3.xml
+        window: P3W3
+        object: P3W3-frame
         role: active-render-frame
       provenance:
         type: direct-geometric-native-600ppi
         record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/frame-creation71.json
         no_existing_raster_edit_or_interpolation: true
     P2-six-window-wide-frame-native71:
-      image: 04_objects/frames/storyboard/P2-six-window-wide-frame-native71.png
+      image: 04_objects/frames/storyboard/p2-six-window-wide-frame-native71.png
       sha256: f80e5984d4879e57a1c8a2dd0e03c10df4f7d92c622a3cfeac6fcb666e8cb654
       native_size:
       - 1580
@@ -753,129 +1133,506 @@ styles:
       - 32
       - 32
       resizing: native
-      description: Native600PPI integercoordinate geometricoutline for authorrequested sixwindow page2 layout.
+      description: Native600PPI integercoordinate geometricoutline for authorrequested
+        sixwindow page2 layout.
       referenced_in:
-      - page: 02_pages/page2.xml
-        window: P2W5
-        object: P2W5-frame
+      - page: 02_pages/page4.xml
+        window: P4W1
+        object: P4W1-frame
         role: active-render-frame
-      - page: 02_pages/page2.xml
-        window: P2W6
-        object: P2W6-frame
+      - page: 02_pages/page4.xml
+        window: P4W2
+        object: P4W2-frame
         role: active-render-frame
       provenance:
         type: direct-geometric-native-600ppi
         record: 00_draft/storyplot/P2W6-approved-departure12-2026-12-03-71/frame-creation71.json
         no_existing_raster_edit_or_interpolation: true
-    P15W2-approved-pair-hop-background-LOCAL-reference01:
-      image: 03_composition/foglar/010_011/P15W2-approved-pair-hop-background-LOCAL-reference01.png
-      name: P15W2 — skutečný sestavený náhled schválené dvojice v chmelnici
-      sha256: e4a9bbd34d11bf0aa4d65641e9c3e69a07e955ce37ed0277a54ea13e84bd7cae
-      native_size:
-      - 1500
-      - 875
-      mode: RGB
-      status: historical-LOCAL5-selected-context-retained
+    film-C-border-600-white-base-LOCAL01:
+      image: 04_objects/frames/storyboard/film-c-border-600-white-base-local01.png
+      description: LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky,
+        kresby a alfa.
+      status: generated
       canonical: false
-      candidate: false
-      content: HONEST LOCAL5 XML window view; selected context only, NOT MODEL-native and NOT flat primary render layer
-      members:
-      - backgrounds
-      - adela
-      - daniel
-      - frames
-      - paper
+      provenance:
+        operation: LOCAL white-base
+        task: Neutral-white-sources-shared-paper-filter-2026-12-17
+        actual_LOCAL_parent: 04_objects/frames/storyboard/film-C-border-600.png
+        parent_sha256: a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d
+        output_sha256: cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0
+        recipe: 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d.json
+        profile: docs/ink-white-base-profile.json
+        new_MODEL_calls: 0
       referenced_in:
+      - page: 02_pages/page1.xml
+        window: P1W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page1.xml
+        window: P1W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page1.xml
+        window: P1W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page10.xml
+        window: P10W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page10.xml
+        window: P10W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page11.xml
+        window: P11W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page11.xml
+        window: P11W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page12.xml
+        window: P12W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page12.xml
+        window: P12W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page13.xml
+        window: P13W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page13.xml
+        window: P13W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page14.xml
+        window: P14W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page14.xml
+        window: P14W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page15.xml
+        window: P15W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page15.xml
+        window: P15W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page16.xml
+        window: P16W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page16.xml
+        window: P16W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page17.xml
+        window: P17W1
+        active: true
+        role: active-film-C-frame
       - page: 02_pages/page17.xml
         window: P17W2
-        object: selected-composition-context
-        role: historical-selected-LOCAL-context
-        active: false
-      provenance:
-        tool: LOCAL existing XML renderer/crop
-        actual_model_calls: 0
-        actual_creation: 00_draft/storyplot/Crate-numbers-hop-heart-page-2026-12-04-106/LOCAL5-assembly106.json
-        actual_ordered_raster_operations:
-        - window: P15W2
-          key: P15W2-hop-background-native01
-          source: 04_objects/backgrounds/foglar/P15W2-empty-hop-trellis-painting-native-01.png
-          sha256: d38d0f0bc6c97bf489076d755328378b93b55396f0d85423b8e1e70cb707bf84
-          position:
-          - 124.0
-          - 1290.9238733252132
-          uniform_scale: 0.9135200974421437
-          rotation: 0
-          clip:
-          - 124
-          - 1291
-          - 1624
-          - 2166
-          native_size:
-          - 1642
-          - 958
-          current_grid_ppi: 328.40000000000003
-        - window: P15W2
-          key: P15W2-Adela-approved102
-          source: 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
-          sha256: 8bc764784c0fb13ef8a412c99f680c0e79e2ec6da2f22a5cc4a06ff69453ab60
-          position:
-          - 249.0
-          - 1357.6666666666667
-          uniform_scale: 0.8333333333333334
-          rotation: 0
-          clip:
-          - 124
-          - 1291
-          - 1624
-          - 2166
-          native_size:
-          - 1024
-          - 1536
-          current_grid_ppi: 360.0
-        - window: P15W2
-          key: P15W2-Daniel-approved105
-          source: 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
-          sha256: 435e4b2c478ce18de3349c8ea15e47658d9d560fadb3742b4b5bbc1c7237c117
-          position:
-          - 501.4166666666667
-          - 1342.8333333333333
-          uniform_scale: 0.9166666666666667
-          rotation: 0
-          clip:
-          - 124
-          - 1291
-          - 1624
-          - 2166
-          native_size:
-          - 1024
-          - 1536
-          current_grid_ppi: 327.27272727272725
-        - window: P15W2
-          key: P15W2-painting106-frame
-          source: 04_objects/frames/storyboard/rectangle-04.png
-          sha256: d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9
-          position:
-          - 108
-          - 1275
-          uniform_scale: 0.5
-          rotation: 0
-          clip: null
-          native_size:
-          - 3232
-          - 1490
-          current_grid_ppi: 600.0
-        - key: page15-paper-tone106
-          source: 04_objects/backgrounds/foglar/paper-warm.png
-          sha256: e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169
-          position:
-          - 0
-          - 0
-          uniform_scale: 0.5
-          blendMode: multiply
-        source_native_art_bytes_unchanged: true
-      review:
-        exact_approved_art_operands:
-        - 04_objects/adela/foglar/Adela11-amused-higher-glute-skin-heart-PythonLOCAL02.png
-        - 04_objects/daniel/foglar/Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01.png
-        new_whole_page_author_pixel_approval: false
-        print_approved: false
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page18.xml
+        window: P18W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page18.xml
+        window: P18W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page19.xml
+        window: P19W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page19.xml
+        window: P19W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page2.xml
+        window: P2W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page20.xml
+        window: P20W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page20.xml
+        window: P20W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page21.xml
+        window: P21W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page21.xml
+        window: P21W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page22.xml
+        window: P22W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page22.xml
+        window: P22W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page23.xml
+        window: P23W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page23.xml
+        window: P23W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page24.xml
+        window: P24W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page24.xml
+        window: P24W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page25.xml
+        window: P25W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page25.xml
+        window: P25W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page26.xml
+        window: P26W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page26.xml
+        window: P26W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page27.xml
+        window: P27W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page27.xml
+        window: P27W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page28.xml
+        window: P28W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page28.xml
+        window: P28W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page29.xml
+        window: P29W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page29.xml
+        window: P29W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page3.xml
+        window: P3W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page30.xml
+        window: P30W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page31.xml
+        window: P31W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page31.xml
+        window: P31W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page32.xml
+        window: P32W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page32.xml
+        window: P32W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page33.xml
+        window: P33W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page33.xml
+        window: P33W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page34.xml
+        window: P34W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page34.xml
+        window: P34W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page35.xml
+        window: P35W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page35.xml
+        window: P35W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page36.xml
+        window: P36W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page36.xml
+        window: P36W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page37.xml
+        window: P37W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page37.xml
+        window: P37W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page38.xml
+        window: P38W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page38.xml
+        window: P38W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page39.xml
+        window: P39W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page39.xml
+        window: P39W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page4.xml
+        window: P4W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page4.xml
+        window: P4W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page40.xml
+        window: P40W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page40.xml
+        window: P40W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page41.xml
+        window: P41W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page41.xml
+        window: P41W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page42.xml
+        window: P42W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page42.xml
+        window: P42W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page43.xml
+        window: P43W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page43.xml
+        window: P43W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page44.xml
+        window: P44W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page44.xml
+        window: P44W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page45.xml
+        window: P45W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page45.xml
+        window: P45W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page46.xml
+        window: P46W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page46.xml
+        window: P46W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page47.xml
+        window: P47W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page47.xml
+        window: P47W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page48.xml
+        window: P48W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page48.xml
+        window: P48W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page49.xml
+        window: P49W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page49.xml
+        window: P49W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page5.xml
+        window: P5W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page50.xml
+        window: P50W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page50.xml
+        window: P50W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page51.xml
+        window: P51W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page52.xml
+        window: P52W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page52.xml
+        window: P52W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page53.xml
+        window: P53W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page53.xml
+        window: P53W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page54.xml
+        window: P54W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page54.xml
+        window: P54W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page55.xml
+        window: P55W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page55.xml
+        window: P55W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page56.xml
+        window: P56W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page56.xml
+        window: P56W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page57.xml
+        window: P57W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page6.xml
+        window: P6W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page6.xml
+        window: P6W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page7.xml
+        window: P7W3
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page8.xml
+        window: P8W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page8.xml
+        window: P8W2
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page9.xml
+        window: P9W1
+        active: true
+        role: active-film-C-frame
+      - page: 02_pages/page9.xml
+        window: P9W2
+        active: true
+        role: active-film-C-frame

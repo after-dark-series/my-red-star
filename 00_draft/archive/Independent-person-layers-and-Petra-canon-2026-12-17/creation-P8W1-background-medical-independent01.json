@@ -1,0 +1,81 @@
+{
+  "key": "P8W1-background-medical-independent01",
+  "window": "P8W1",
+  "page": 8,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "PRÁZDNÝ vnějšek stejného zdravotnického áčkového stanu s otevřeným vchodem/stejnou lavicí/viditelnými základními lékařskými věcmi na stole/věšákem/lesem/podlahou. Odstraň všechny tři lidi a jejich právě nošené/držené osobní věci. Žádné nové stany nebo okolí.",
+  "sourcekey": "P8W1",
+  "old_layer_key": "P8W1-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W1-economical-Daniel-active",
+    "id": "P8W1-economical-Daniel-active",
+    "window": "P8W1",
+    "image": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+    "x": "81.6324013157895",
+    "y": "90.7242846094354",
+    "scale": "0.586802163471323",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar",
+    "notes": "Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty."
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+  "parent_sha256": "0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7",
+  "parent_native_size": [
+    1293,
+    1216
+  ],
+  "output": "04_objects/backgrounds/foglar/P8W1-background-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-background-medical-independent01.txt",
+  "prompt_sha256": "890419993af4df206049b0819099a6a773b5d8264e7617713903f4d934b2b4b3",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-background-medical-independent01-1-P8W1-economical-own-Daniel-native01.png",
+      "sha256": "0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7",
+      "bytes": 2859711,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-background-medical-independent01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false,
+  "sha256": "b9a505d71b32bffb639ba9b64eb3e20896fa4593a478f927b265bc35ebe0c6cb",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-6b8f3ace-38b6-4257-8a19-fcd95b1952fa.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

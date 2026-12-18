@@ -1,0 +1,60 @@
+{
+  "task": "P9W5-Daniel-compact-clinical-cover-thighs-visible-2026-12-14",
+  "status": "Covered-groin/visible-thighs version UNDELIVERED: output moderation blocked, no returned image",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "material_change_from_prior_nude_request": "Entire groin/intimate area fully covered by opaque medical panel; no request for nude intimate anatomy",
+  "moderation": {
+    "message": "Your request was rejected by the safety system. safety_violations=[sexual].",
+    "type": "image_generation_user_error",
+    "code": "moderation_blocked",
+    "moderation_stage": "output",
+    "categories": [
+      "sexual"
+    ],
+    "request_id": "18988754-e8b9-4f71-924e-1e839e5f8e3f",
+    "http_status": 400,
+    "returned_image": false,
+    "returned_native": false
+  },
+  "returned_images": 0,
+  "returned_natives": 0,
+  "new_exports_ORAs": 0,
+  "no_LOCAL_whitebase_erases_resampling_or_anatomy_edits": true,
+  "all_actual_input_files_exact": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "path": "00_draft/archive/P9W5-Daniel-author-upload-artistic-adult-nude-2026-12-13/author-upload-EXACT-target.jpg",
+      "sha256": "2050bd9481ea082fa6194a7a24aa79e6a206d628aad527ac0870746898ba7ce1",
+      "exact": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "exact": true
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "exact": true
+    }
+  ],
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "no_activation_new_snapshots_catalog_lineage_globalcanon_usage_writes": true,
+  "no_restoration_of_cleanup_removed_rasters": true,
+  "no_print_approval": true,
+  "original_Daniel_and_nurse_sources_not_changed": true,
+  "tool_rejection_not_a_general_policy_claim": true
+}

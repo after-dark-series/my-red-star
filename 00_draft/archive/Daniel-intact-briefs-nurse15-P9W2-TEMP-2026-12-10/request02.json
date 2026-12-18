@@ -1,0 +1,80 @@
+{
+  "task": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10",
+  "status": "requested",
+  "call_id": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+      "sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3348819,
+      "role": "EDIT TARGET exact active P9W1 room/relative grouping/paper; own face inputs override"
+    },
+    {
+      "path": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/new-Daniel-intact-state-Petra-whole-own-heads-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/new-Daniel-intact-state-Petra-whole-own-heads-lossless-board.png",
+      "sha256": "5afb90ef8ec01b3ce55567e331bad20c4648e3a7bec4009f57086b66bb71b6e4",
+      "native_size": [
+        1557,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1657637,
+      "role": "NEW actual intact-briefs Daniel state + own current D/P heads and Petra whole member"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1323941,
+      "role": "Own nurse15 whole/SAME native head body/uniform/identity"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "native_size": [
+        248,
+        260
+      ],
+      "mode": "RGB",
+      "bytes": 96362,
+      "role": "EXACT own nurse15 head, separately attached highest nose/face authority"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/02-P9W2-intact-state-exact-nurse15-nose.txt",
+  "prompt_file_sha256": "48aec22e2293ef970621e116f7b2fbad895019883e1e2d808d70194b1a8e7809",
+  "submitted_prompt_sha256": "4b0022cc0af4c9bffa664cd0c92feecb0754f541eac8b4b8dc6a70a8745f7eef",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "actual_previous_wrong_nose_P9W2_inputs": [],
+  "new_state_actually_generated_and_inspected_before_prompt": true,
+  "new_state_native": "04_objects/daniel/foglar/daniel-current-shared-soft-abdomen-intact-white-briefs-state-native01.png",
+  "new_state_sha256": "a1114e03e5b4e2f4392fbe9d8f9d1e13450927f5974c36cd9af05c726e21a93f",
+  "expected_output": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-Daniel-intact-briefs-nurse15-nose-native02.png"
+}

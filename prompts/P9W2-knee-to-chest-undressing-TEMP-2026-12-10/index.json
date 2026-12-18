@@ -1,0 +1,29 @@
+{
+  "task": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10",
+  "tool_mode": "builtin-imagegen",
+  "actual_builtin_calls": 2,
+  "actual_direct_input_file_uses": 9,
+  "failed_calls": 1,
+  "counts_once": true,
+  "calls": [
+    {
+      "call_id": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10-call01",
+      "status": "output-blocked-sexual-no-image",
+      "inputs": 5,
+      "record": "00_draft/archive/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/failure01.json",
+      "prompt": "prompts/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/01-knee-forward-to-chest-after-briefs-removal.txt"
+    },
+    {
+      "call_id": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10-call02",
+      "status": "succeeded-distinct-fully-clothed-exercise-study",
+      "inputs": 4,
+      "record": "00_draft/archive/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/creation02.json",
+      "prompt": "prompts/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/02-fully-clothed-standalone-high-knee-study.txt",
+      "native_output": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/Daniel-fully-clothed-high-knee-study-native02.png"
+    }
+  ],
+  "final_medical_scene_generated": false,
+  "final_study": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/Daniel-fully-clothed-high-knee-study-native02.png",
+  "activation": false,
+  "global_canon_promotion": false
+}

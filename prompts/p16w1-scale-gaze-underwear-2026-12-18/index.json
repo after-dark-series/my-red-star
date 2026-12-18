@@ -1,0 +1,73 @@
+{
+  "mode": "built-in image_gen",
+  "actual_calls": 4,
+  "actual_file_uses": 12,
+  "prompts": [
+    "daniel-01-storyboard.txt",
+    "daniel-02-final.txt",
+    "nurse-01-storyboard.txt",
+    "nurse-02-final.txt"
+  ],
+  "outputs": {
+    "daniel": {
+      "storyboard": {
+        "image": "04_objects/daniel/storyboard/p16w1-daniel-20.png",
+        "actual_native_px": [
+          1409,
+          1116
+        ],
+        "requested": {
+          "output_px": [
+            1410,
+            1116
+          ],
+          "achieved_ppi": 600
+        }
+      },
+      "final": {
+        "image": "04_objects/daniel/foglar/p16w1-daniel-20.png",
+        "actual_native_px": [
+          1409,
+          1117
+        ],
+        "requested": {
+          "output_px": [
+            1410,
+            1116
+          ],
+          "achieved_ppi": 600
+        }
+      }
+    },
+    "nurse": {
+      "storyboard": {
+        "image": "04_objects/nurse/storyboard/p16w1-nurse-20.png",
+        "actual_native_px": [
+          1294,
+          1216
+        ],
+        "requested": {
+          "output_px": [
+            1035,
+            973
+          ],
+          "achieved_ppi": 600
+        }
+      },
+      "final": {
+        "image": "04_objects/nurse/foglar/p16w1-nurse-20.png",
+        "actual_native_px": [
+          1293,
+          1216
+        ],
+        "requested": {
+          "output_px": [
+            1035,
+            973
+          ],
+          "achieved_ppi": 600
+        }
+      }
+    }
+  }
+}

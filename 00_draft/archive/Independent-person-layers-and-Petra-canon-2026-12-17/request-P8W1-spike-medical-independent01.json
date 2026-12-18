@@ -1,0 +1,94 @@
+{
+  "key": "P8W1-spike-medical-independent01",
+  "window": "P8W1",
+  "page": 8,
+  "owner": "spike",
+  "subject": "spike",
+  "unit": "spike",
+  "instruction": "VPRAVO zezadu podpírá Daniela u vstupu, vlastní kostkovaná košile/kraťasy/plátěnky, vlastní všechny viditelné končetiny a podpůrné ruce, žádná Danielova ruka kolem jeho ramene.",
+  "sourcekey": "P8W1",
+  "old_layer_key": "P8W1-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W1-economical-Daniel-active",
+    "id": "P8W1-economical-Daniel-active",
+    "window": "P8W1",
+    "image": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+    "x": "81.6324013157895",
+    "y": "90.7242846094354",
+    "scale": "0.586802163471323",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar",
+    "notes": "Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty."
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+  "parent_sha256": "0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7",
+  "parent_native_size": [
+    1293,
+    1216
+  ],
+  "output": "04_objects/spike/foglar/P8W1-spike-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-spike-medical-independent01.txt",
+  "prompt_sha256": "e1a720fd32ba3423df5c01aa7da587cfee7998c02c51989bdaeef6e3dad9eba0",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-spike-medical-independent01-1-P8W1-economical-own-Daniel-native01.png",
+      "sha256": "0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7",
+      "bytes": 2859711,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-spike-medical-independent01-2-Spike-own-approved-WHOLE-native-crop.png",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-spike-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-spike-medical-independent01-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "bytes": 54263,
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false
+}

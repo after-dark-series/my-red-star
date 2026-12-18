@@ -23,3 +23,11 @@ class Page:
 
     def print_quality(self, page):
         return self.service.page_print_quality(page)
+
+    def paper_get(self):
+        from orchestrator.paper_filter import get
+        return get(self.service.root)
+
+    def paper_save(self, body):
+        from orchestrator.paper_filter import save
+        return save(self.service.root, body)

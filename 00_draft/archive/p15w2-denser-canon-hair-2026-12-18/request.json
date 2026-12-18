@@ -1,0 +1,62 @@
+{
+  "task": "p15w2-denser-canon-hair-2026-12-18",
+  "author_quote": "kanon je vic chlupaty",
+  "prompt": "Use case: transparent black-ink texture asset for a comic. Create ONLY the fine black chest-body-hair strokes, with genuine transparent background and transparent gaps. No skin, torso, body contour, nipples, navel, face, head hair, people, clothing, props, text, frame or checkerboard.\nThe author says the current version is TOO SPARSE compared with his current Daniel canon. Match the FULLER canonical chest-hair distribution in Image2: a more continuous airy field, denser down the sternum, fine irregular spreading strands across both pectoral planes and around the two existing nipple positions, tapering down in a narrow center line. Preserve broad transparent gaps. About150-200 individual fine gently curved black hairs, varied direction/length/pressure, with small irregular groups. The result should read noticeably hairier at comic print scale without becoming a solid fur mat. Use BLACK fine pen lines with crisp dark cores and antialiased edges, not gray airbrush or thick hooks.\nINPUT ROLES: Image1 is ONLY a readable white-backed hair-only POSITION GUIDE for the current standing three-quarter panel. Its current three small tufts are the insufficiency to correct: spread and connect hair naturally across the chest within the coordinates below, instead of keeping three isolated tufts or circular rosettes. Image2 is Daniel's exact current own adult18 canonical drawing, ONLY the authority for hair distribution, fine black stroke type and density; do not draw any body or anatomy from it. Image3 FULL original tent_ink is pen technique only, do not copy any person or scene.\nREGISTRATION: Image1 native layout canvas1536x1024px. Keep the exact full1.5aspect and original composition registration, with most of the canvas empty. Requested native outputPNG3072x2048px (width x height), exactly2x the reference canvas. At reference1536x1024 coordinates the near nipple position is1084,594 and far nipple1267,632; these are EMPTY positional anchors only, never draw nipples. The fuller chest-hair area is x1010..1300,y490..700. Make the sternum field around x1135..1210,y500..700, feathering outward across both pectorals toward the nipple anchors. The narrow sparse central taper may continue around x1165..1200,y700..755; keep all other lower abdomen space empty/transparent. Keep the head/face region y0..480 completely empty. On the requested3072x2048 output all these reference positions and bounds double: near2168,1188; far2534,1264; main allowed chest x2020..2600,y980..1400; central taper x2330..2400,y1400..1510. No recentering, enlarging the patch to fill the canvas, crop, new margins or random faint marks elsewhere.\nNatural individual flowing hairs, especially finer toward the outer pectoral edges and lower taper. The main field should have the same ordinary adult natural character as Image2. No complete rings/wreaths around the nipple anchors, decorative feathers, leaf shapes, honeycomb or regular rows. Only the hair marks should remain visible after compositing.\nPIXEL AND PRINT CONTRACT: requested nativePNG3072x2048px, exact3:2aspect, target600 effectivePPI at the retained current panel registration. Generate actual native detail; no upscaling or interpolation of a smaller bitmap. Actual returned pixels and alpha will be checked separately; requested pixels or PNG DPI metadata do not prove the result. Genuine transparent canvas and inter-hair gaps, black ink strokes ONLY. The existing comic body and all other scene art will remain untouched beneath this independent hair-only layer.\n",
+  "inputs": [
+    {
+      "source": "cache/codex/p15w2-denser-canon-hair-2026-12-18/current-hair-layout-on-white.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p15w2-denser-canon-hair-2026-12-18/current-hair-layout-on-white.png",
+      "role": "current-sparse-hair-only-position-guide",
+      "sha256": "e8c0c85f44bfc99e648a007b4c9ee8cb2c13bf0a46fd965394185699ca4d6867",
+      "bytes": 28048,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "preprocessing": "Existing generated hair native rendered at current whole-source transforms on white1536x1024 technical guide; no body pixels, no new MODEL, no production artwork changed",
+      "actual_hair_native": "05_masks/daniel/foglar/p16w2-chest-hair-generated.png",
+      "actual_hair_native_sha256": "63f7a07ce843aaa721fd09518151bad32df398e85872402368a3e0cbf41ba384"
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "role": "current-own-canon-fuller-hair-reference",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full-original-pen-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    3072,
+    2048
+  ],
+  "requested_print_ppi": 600,
+  "hair_only": true,
+  "whole_body_or_scene_attached": false,
+  "original_D_image": "04_objects/daniel/foglar/p15w2-daniel.png",
+  "original_D_node_sha256": "a1666900a36ab8d599d971e92902df4ba0443b60035bec2b88796f53583bee4d",
+  "existing_sparse_overlay_keys": [
+    "P15W2-daniel-canon-hair-near-1",
+    "P15W2-daniel-canon-hair-near-2",
+    "P15W2-daniel-canon-hair-far-1",
+    "P15W2-daniel-canon-hair-far-2",
+    "P15W2-daniel-canon-hair-sternum-1",
+    "P15W2-daniel-canon-hair-sternum-2"
+  ],
+  "output_name": "05_masks/daniel/foglar/p15w2-chest-hair-generated.png"
+}

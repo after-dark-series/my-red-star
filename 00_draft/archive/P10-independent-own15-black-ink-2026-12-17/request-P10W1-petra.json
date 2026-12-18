@@ -1,0 +1,93 @@
+{
+  "key": "P10W1-petra",
+  "window": "P10W1",
+  "page": 10,
+  "owner": "petra",
+  "subject": "petra",
+  "unit": "petra",
+  "instruction": "ONLY standing Petra on IMAGE RIGHT, own light low ponytail and own approved face, original white rolled 2pocket blouse/scarf/belt/dark A-line skirt. Own raised hand touches near OWN ear, other OWN hand low holds ONE original pair of torn DARK shorts. Include those held shorts with her unit, no extra pair or white briefs. Keep original gaze/stance/body crop, no additional feet below source.",
+  "old_layer_key": "P10W1-Daniel-approved15-active",
+  "old_layer": {
+    "key": "P10W1-Daniel-approved15-active",
+    "id": "P10W1-Daniel-approved15-active",
+    "window": "P10W1",
+    "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+    "x": "17.0285714285714",
+    "y": "181.511836734694",
+    "scale": "0.618775510204082",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel — schválený vlastní avatar15",
+    "layersDisabled": "false",
+    "group": "Kánon 2026-12-15 · schváleno",
+    "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+  },
+  "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+  "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+  "parent_native_size": [
+    1536,
+    1024
+  ],
+  "output": "04_objects/petra/foglar/P10W1-petra-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-petra-EDIT01.txt",
+  "prompt_sha256": "a723a3fcd2e6e1f68a50e2e2fe463b0cb7e8d1f56b16494af22a3800794a11e1",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-1-P10W1-Daniel-approved15-migration-native01.png",
+      "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "bytes": 2484006,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "bytes": 454730,
+      "native_size": [
+        541,
+        1000
+      ],
+      "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "SAME OWN approved native head, facial identity only, never head paste",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false
+}

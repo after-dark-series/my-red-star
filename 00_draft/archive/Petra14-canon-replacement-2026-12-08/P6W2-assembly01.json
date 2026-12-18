@@ -1,0 +1,65 @@
+{
+  "operation": "LOCAL native XML assembly after whole Petra03 replacement",
+  "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P6W2-assembly01.json",
+  "output": "03_composition/foglar/006_007/P6W2-Petra03-canon-bulk-LOCAL01.png",
+  "sha256": "5640f7d130d05bee86aa9adcccba6d191037e04c91090453fb6fd43bd95baaf3",
+  "native_size": [
+    790,
+    745
+  ],
+  "bounds": [
+    892,
+    75,
+    1682,
+    820
+  ],
+  "page": "02_pages/page6.xml",
+  "window": "P6W2",
+  "actual_raster_views": 6,
+  "unique_PNGs": 6,
+  "TTF_operations": 0,
+  "frame_and_single_page_paper_excluded": true,
+  "canvas_uses_frame_bounds_only_frame_pixels_not_baked": true,
+  "existing_underpaint_included": true,
+  "shared_unmanaged_lettering_stays_outside": true,
+  "source_hashes": {
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "04_objects/tent/foglar/P4W1-tent.png": "469179f6e8c095fd9bd563138a8c99216de6d502d6193dcc71ce7cd12465d7c8",
+    "04_objects/zidle/foglar/P4W1-zidle.png": "623d4297b56e7d38fb07d67b5f4d99c369d7f84e6d6b180ed57d1b7eec74de40",
+    "04_objects/daniel/foglar/P6W2-Daniel12B-coherent-upper14-Python01.png": "21de372e602fe7c9f985442139bde6134ea4f04a49aa509e13df03d8121eafc1",
+    "04_objects/petra/foglar/P6W2-Petra03-bulk-canonical-independent-white-LOCAL02.png": "a50266dd706421b70365e658eeb07631abcb45a13a5b846dbf7a5d3bdbb07915",
+    "04_objects/nurse/foglar/P4W2-nurse-torn-rag-gaze-canon-09.png": "1d42346a1e28c9c0885e20da3f98881de50f94c7080db6e06b18a9e4dc668580"
+  },
+  "views": [
+    "<layer key=\"P6W2-paper\" id=\"P6W2-paper\" window=\"P6W2\" kind=\"panel\" image=\"04_objects/backgrounds/neutral/paper-white.png\" x=\"892\" y=\"75\" anchor=\"top_left\" scale=\"0.5\">\n      <clip x0=\"906\" y0=\"89\" x1=\"1668\" y1=\"806\" />\n      <nativeSize width=\"1580\" height=\"1490\" />\n    </layer>\n    ",
+    "<layer key=\"P6W2-fixed-tent-proposal\" id=\"P6W2-fixed-tent-proposal\" window=\"P6W2\" image=\"04_objects/tent/foglar/P4W1-tent.png\" x=\"905.5041118421052\" y=\"89.0\" anchor=\"top_left\" scale=\"0.5896381578947368\" kind=\"panel\" label=\"Původní stan a lehátko\" disabled=\"false\" layersDisabled=\"false\" group=\"Předání slipů — P4W2\">\n      <clip x0=\"906.0\" y0=\"89\" x1=\"1668.0\" y1=\"806\" />\n      <nativeSize width=\"1293\" height=\"1216\" />\n    </layer>\n    ",
+    "<layer key=\"P6W2-fixed-chair-proposal\" id=\"P6W2-fixed-chair-proposal\" window=\"P6W2\" image=\"04_objects/zidle/foglar/P4W1-zidle.png\" x=\"905.5041118421052\" y=\"89.0\" anchor=\"top_left\" scale=\"0.5896381578947368\" kind=\"object\" label=\"Původní židle\" disabled=\"false\" layersDisabled=\"false\" group=\"Předání slipů — P4W2\">\n      <clip x0=\"906.0\" y0=\"89\" x1=\"1668.0\" y1=\"806\" />\n      <nativeSize width=\"1293\" height=\"1216\" />\n    </layer>\n    ",
+    "<layer key=\"P6W2-Daniel12B-current14-coherent-upper-proposal01\" id=\"P6W2-Daniel12B-current14-coherent-upper-proposal01\" window=\"P6W2\" image=\"04_objects/daniel/foglar/P6W2-Daniel12B-coherent-upper14-Python01.png\" x=\"1174.8\" y=\"88.8\" scale=\"0.7\" anchor=\"top_left\" kind=\"object\" group=\"Daniel — P4W2\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — schválená hlava, krk a ramena01\" notes=\"Autor žádá obdobnou místní změnu jako schválené P6W5-upper57. Toto je LOCAL Python original12B + ONE generated current14 upper partial; není celý MODELavatar. Top padding16px, whole y88.8/.7 kompenzuje původní tělo y100. Póza rukou a krytí z původního12B přesné. Návrh nevystřídá12B bez výběru autora. 00_draft/storyplot/P6W2-coherent-head-neck-shoulders-2026-12-02-55/recipe01.json Autor2026-12-02 „OK, použij.“ schválil přesný zobrazený návrh a jeho umístění: 00_draft/storyplot/P6W2-approved-coherent-upper01-activation-2026-12-02-56/approval01.json. Aktivace bez nového generování a úpravy zdrojových PNG.\">\n      <clip x0=\"906\" y0=\"89\" x1=\"1668\" y1=\"806\" />\n      <nativeSize width=\"1024\" height=\"1040\" />\n    </layer>\n    ",
+    "<layer key=\"P6W2-Petra03-canon-bulk-native01\" id=\"P6W2-Petra03-canon-bulk-native01\" window=\"P6W2\" image=\"04_objects/petra/foglar/P6W2-Petra03-bulk-canonical-independent-white-LOCAL02.png\" x=\"833.9505968169761\" y=\"139.49270557029178\" scale=\"0.5006631299734748\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra03 — kanonická sukně/šátek a vlastní tvář, celé nativní plátno\"><nativeSize width=\"1024\" height=\"1536\" /><clip x0=\"908.0\" y0=\"91.0\" x1=\"1666.0\" y1=\"804.0\" /></layer>",
+    "<layer key=\"P6W2-nurse-torn-rag-gaze-canon-09\" id=\"P6W2-nurse-torn-rag-gaze-canon-09\" window=\"P6W2\" image=\"04_objects/nurse/foglar/P4W2-nurse-torn-rag-gaze-canon-09.png\" x=\"979\" y=\"253.62\" scale=\"0.46\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Zdravotnice09 — roztržené slipy visí jen z pravé rukavice\" group=\"P4W2 — schválená verze09\" notes=\"Autor „Pouzi“ dne2026-11-26 schválil přesný náhled09 včetně umístění. Celý nativní PNG/alpha beze změny; přímo vlastní kanonický avatar+pero, žádný předchozí návrh jako vstup. Schválení této kresby/P4W2, nikoli globálního kánonu nebo výrobního tisku. 00_draft/storyplot/P4W2-torn-rag-canon-2026-11-26-25/activation09.json 2026-11-26 — Na přímý pokyn autora je celá zdravotnice09 v P4W2 posunutá o12stránkových pixelů doleva, z x955 na x943, aby pravá rukavice s visícími slipy lépe navazovala na Petřinu nataženou pravou ruku. Y253.62, uniformní měřítko0.46, nativní PNG/alpha, Petra, Daniel, stan, židle, replika i rám zůstávají stejné. Žádné nové generování. Evidence 00_draft/storyplot/P4W2-nurse-left-contact-2026-11-26-26/change.json. 2026-11-26 — Na přímý pokyn autora je celá zdravotnice09 v P4W2 posunutá o12stránkových pixelů doleva, z x943 na x931 (celkem24pixelů proti původnímu náhledu), aby pravá rukavice s visícími slipy lépe navazovala na Petřinu nataženou pravou ruku. Y253.62, uniformní měřítko0.46, nativní PNG/alpha, Petra, Daniel, stan, židle, replika i rám zůstávají stejné. Žádné nové generování. Evidence 00_draft/storyplot/P4W2-nurse-further-left-contact-2026-11-26-27/change.json. 2026-11-26 — Autor opravuje směr: doprava. Oba předchozí posuny doleva jsou nahrazené polohou zdravotnice09 x979, tedy24stránkových pixelů doprava oproti původně schválenému x955 (posun z posledního x931 o48pixelů doprava). Y253.62, uniformní měřítko0.46, nativní PNG/alpha, Petra, Daniel, stan, židle, replika i rám jsou stejné. Žádné nové generování. Evidence 00_draft/storyplot/P4W2-nurse-right-contact-correction-2026-11-26-28/change.json.\">\n      <nativeSize width=\"1024\" height=\"1536\" />\n      <clip x0=\"909\" y0=\"91\" x1=\"1666\" y1=\"804\" />\n    </layer>\n    "
+  ],
+  "actual_MODEL_calls_in_assembly": 0,
+  "previous_selected": "/my-red-star/03_composition/foglar/006_007/P6W2-approved-coherent-upper01-local-reference01.png",
+  "placement": {
+    "window": "P6W2",
+    "source": "04_objects/petra/foglar/P6W2-Petra03-bulk-canonical-independent-white-LOCAL02.png",
+    "source_sha256": "a50266dd706421b70365e658eeb07631abcb45a13a5b846dbf7a5d3bdbb07915",
+    "xy": [
+      833.9505968169761,
+      139.49270557029178
+    ],
+    "scale": 0.5006631299734748,
+    "native_core_bbox": [
+      283,
+      11,
+      773,
+      1519
+    ],
+    "old_nodes_OFF_BOTH": [
+      "P6W2-petra-reaches-gaze-canon-09"
+    ],
+    "retained_sources": {},
+    "new_body_key": "P6W2-Petra03-canon-bulk-native01",
+    "actual_model_calls": 1
+  }
+}

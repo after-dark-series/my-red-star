@@ -1,0 +1,81 @@
+{
+  "operation": "two actual independent Imagegen edits",
+  "calls": [
+    {
+      "creation": "creation01.json",
+      "parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "inputs": [
+        {
+          "index": 1,
+          "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/01-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+          "native_size": [
+            517,
+            1000
+          ],
+          "bytes": 435510,
+          "role": "ACTUAL MODEL EDIT PARENT original clean own avatar;2 existing raster components"
+        },
+        {
+          "index": 2,
+          "logical_path": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-Daniel-chest-hair-photoreal-morphology-study-native01.png",
+          "sha256": "44e4d9006a2e0d5559017d2900325b5995203b12b030b299c6b6cdfbc05c74d3",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "bytes": 2451385,
+          "role": "actual author-selected photoreal HAIR MORPHOLOGY reference only, NOT parent or identity;1 raster component"
+        },
+        {
+          "index": 3,
+          "logical_path": "04_objects/tent/ink/tent_ink.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/03-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "bytes": 3391704,
+          "role": "FULL ACTUAL ORIGINAL PEN technique;1 raster component"
+        }
+      ],
+      "status": "whole-avatar08 internal fan-pattern QA only; not author rejected and NOT final parent/input"
+    },
+    {
+      "creation": "creation02.json",
+      "parent": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+      "inputs": [
+        {
+          "index": 1,
+          "logical_path": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-01-Daniel-chest-hair-photoreal-morphology-study-native01.png",
+          "sha256": "44e4d9006a2e0d5559017d2900325b5995203b12b030b299c6b6cdfbc05c74d3",
+          "native_size": [
+            1254,
+            1254
+          ],
+          "bytes": 2451385,
+          "role": "ACTUAL MODEL EDIT PARENT selected photoreal HAIR MORPHOLOGY study;1 native component"
+        },
+        {
+          "index": 2,
+          "logical_path": "04_objects/tent/ink/tent_ink.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-02-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "bytes": 3391704,
+          "role": "FULL ACTUAL ORIGINAL PEN technique only;1 native component"
+        }
+      ],
+      "status": "selected09 direct whole photostudy torso-to-ink edit, not whole avatar"
+    }
+  ],
+  "global_graphs_untouched": true,
+  "prior_NOT_recounted": true
+}

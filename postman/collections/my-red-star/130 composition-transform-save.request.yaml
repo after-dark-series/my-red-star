@@ -1,0 +1,8 @@
+$kind: http-request
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"changes\": []\n}"
+name: 130 composition-transform-save
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/composition/transforms'
+method: PATCH
+order: 130000

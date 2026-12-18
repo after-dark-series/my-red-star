@@ -1,0 +1,111 @@
+{
+  "task": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10",
+  "mode": "built-in image_gen",
+  "actual_calls": 5,
+  "actual_direct_image_uses": 23,
+  "failed_calls": 0,
+  "canon_proposals": {
+    "Daniel_intact_briefs": "04_objects/daniel/foglar/daniel-current-shared-soft-abdomen-intact-white-briefs-state-native01.png",
+    "nurse_aquiline_whole": "04_objects/nurse/foglar/nurse-own-aquiline-nose-canon-proposal-native16.png",
+    "nurse_same16_head": "04_objects/nurse/foglar/nurse-own-aquiline-nose-proposal-head-native16.png"
+  },
+  "prompts": [
+    {
+      "call": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call01",
+      "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/01-Daniel-intact-briefs-state.txt",
+      "creation": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/creation01.json"
+    },
+    {
+      "call": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call02",
+      "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/02-P9W2-intact-state-exact-nurse15-nose.txt",
+      "creation": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/creation02.json"
+    },
+    {
+      "call": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call03",
+      "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/03-nurse15-level-right-profile-repair.txt",
+      "creation": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/creation03.json"
+    },
+    {
+      "call": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call04",
+      "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/04-nurse-aquiline-canon-proposal.txt",
+      "creation": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/creation04.json"
+    },
+    {
+      "call": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call05",
+      "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/05-close-direct-Daniel-Petra-exit-handoff.txt",
+      "creation": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/creation05.json"
+    }
+  ],
+  "actual_final_inputs": [
+    {
+      "path": "03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+      "sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3348819,
+      "role": "Only original-tent continuity authority; closer camera/changed blocking at actual LEFT entrance"
+    },
+    {
+      "path": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/new-Daniel-intact-state-Petra-whole-own-heads-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/new-Daniel-intact-state-Petra-whole-own-heads-lossless-board.png",
+      "sha256": "5afb90ef8ec01b3ce55567e331bad20c4648e3a7bec4009f57086b66bb71b6e4",
+      "native_size": [
+        1557,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1657637,
+      "role": "Actual NEW Daniel intact-briefs state and own D/P heads/Petra wardrobe"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-own-aquiline-nose-canon-proposal-native16.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-own-aquiline-nose-canon-proposal-native16.png",
+      "sha256": "730611ca33ed82181cc9dc7ec6e186d61bddf76b53750acccc6761f8cb0e7243",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1484755,
+      "role": "NEW actual own aquiline nurse16 whole, not globally promoted"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-own-aquiline-nose-proposal-head-native16.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-own-aquiline-nose-proposal-head-native16.png",
+      "sha256": "9211aa8eff6a68b4ae277c9cc9559c4b2ca50576115ceca4076ad30f6e425ae7",
+      "native_size": [
+        248,
+        260
+      ],
+      "mode": "RGB",
+      "bytes": 95222,
+      "role": "Exact SAME own16 native head, highest nose/face authority"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "final_native": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-close-direct-Petra-handoff-aquiline16-native05.png",
+  "final_native_sha256": "492d0e2212645d5c9d9968909cc57fdac28fb8ea93109d4009f73c9079dccc55",
+  "preview": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-continuation-preview.png",
+  "pair_preview": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W1-active-P9W2-preview-pair.png",
+  "fullpage_preview": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/page9-P9W2-continuation-preview.png",
+  "staged_xml": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/page9-P9W2-continuation-TEMP.xml",
+  "source_mapping": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/TEMP-source-mapping.json",
+  "verification": "00_draft/archive/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/verification-final.json",
+  "page_activation": false,
+  "global_master_promotion": false
+}

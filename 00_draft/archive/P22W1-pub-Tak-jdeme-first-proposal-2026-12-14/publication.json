@@ -1,0 +1,35 @@
+{
+  "status": "reviewable candidate saved OFF BOTH",
+  "guarded_locked_save": "PASS",
+  "changed_controlled_paths": [
+    "02_pages/page22.xml",
+    "orchestrator/usage.json",
+    "04_objects/hospoda/hospoda.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/hospoda/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "AGENTS.md"
+  ],
+  "catalog_new_entries": {
+    "hospoda": [
+      "P22W1-Tak-jdeme-seat-order-QA-native01",
+      "P22W1-Tak-jdeme-fixed-seats-whole-native02"
+    ],
+    "bublina": [
+      "P22W1-Tak-jdeme-connected-600-native01"
+    ]
+  },
+  "global_identity_and_old_catalog_entries_semantic_exact": true,
+  "graph_append": {
+    "new_evidence": 3,
+    "new_nodes": 5,
+    "new_edges": 12,
+    "old_scope_reference_policy_construction_and_every_old_child_exact": true,
+    "valid": true,
+    "warnings": []
+  },
+  "native_pixel_edits": false,
+  "MODEL_calls_this_install": 0,
+  "activation": false
+}

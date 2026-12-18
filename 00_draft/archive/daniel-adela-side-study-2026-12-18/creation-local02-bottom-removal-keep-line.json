@@ -1,0 +1,80 @@
+{
+  "kind": "LOCAL native-grid Python cleaning, remove Adela garment lines and preserve existing center crease",
+  "author_request": "Odmaz kalhotky ale zachovej tu linku mezi hýžděmi",
+  "source": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-10-high-cut.png",
+  "source_sha256": "5c843b7a8173c4f08d4277c559a69ee8cc9fb9dcddd1764be6e03182229c983b",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+  "sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+  "selected_actual_helper_result": "exports/reviews/daniel-adela-bottom-removal-keep-line-2026-12-18/clean-v2.png",
+  "selected_actual_helper_result_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_exact": true,
+  "all_changed_pixels_RGB": [
+    255,
+    255,
+    255
+  ],
+  "source_resampled": false,
+  "new_anatomy_or_center_line_drawn": false,
+  "head_or_body_pasted": false,
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "actual_local_cleanup_executions": [
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase while preserving original center line",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-10-high-cut.png",
+      "parent_sha256": "5c843b7a8173c4f08d4277c559a69ee8cc9fb9dcddd1764be6e03182229c983b",
+      "output": "exports/reviews/daniel-adela-bottom-removal-keep-line-2026-12-18/clean-v1.png",
+      "sha256": "bcc606dc4d4047d45913d832aef11fe1c2714422e22fc3aaf029dd4aa1511f61",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/cleaning-recipe-v1.json",
+      "recipe_sha256": "fa8223fc6a2480fcf568a91055f0aac886aef7b27ddaeb77966e0e0e3aaa0f11",
+      "selected_working": false,
+      "review": "intermediate QA; several garment-edge remnants refined in v2",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase while preserving original center line",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-10-high-cut.png",
+      "parent_sha256": "5c843b7a8173c4f08d4277c559a69ee8cc9fb9dcddd1764be6e03182229c983b",
+      "output": "exports/reviews/daniel-adela-bottom-removal-keep-line-2026-12-18/clean-v2.png",
+      "sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/cleaning-recipe-v2.json",
+      "recipe_sha256": "a4a01f8872b00b5f1010d3cdcdd44bd6d68b5055455eb45f91c6d7b047664e7d",
+      "selected_working": true,
+      "review": "final, original central line protected; full/detail reviewed",
+      "actual_MODEL_calls": 0
+    }
+  ],
+  "actual_LOCAL_executions": 2,
+  "published_final_LOCAL_variant": 1,
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_file_uses": 0,
+  "mask": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/target-mask-v2.png",
+  "mask_sha256": "76fdd6fc97314ee356a2bd1f1fef7ef4916393d3b8a1ea30576878cea0596deb",
+  "protection_mask": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/protect-mask-v2.png",
+  "protection_mask_sha256": "549e24c13cdd38151801b1b0a080c7b57093a578bd25d98512d488b9b78ddcba",
+  "center_line_guard": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/center-line-guard-v2.png",
+  "center_line_guard_sha256": "f415954adb93ed689328f677e20bc06e83aab3c756fd0ec21ce118a5c33da7c2",
+  "original_center_line_RGB_exact": true,
+  "effective_mask": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/effective-mask-v2.png",
+  "effective_mask_sha256": "e86790c334aa6f3d00097c8d440f6eab54de103373c985e02d3fe070efbf09e2",
+  "recipe": "00_draft/archive/daniel-adela-bottom-removal-keep-line-2026-12-18/cleaning-recipe-v2.json",
+  "changed_pixels": 7711,
+  "changed_bbox": [
+    543,
+    575,
+    767,
+    686
+  ],
+  "outside_effective_mask_RGB_exact": true,
+  "all_protected_anatomical_pixels_exact": true,
+  "target_window": null,
+  "page_placement": false,
+  "new_pixel_global_canon_print_approval": false
+}

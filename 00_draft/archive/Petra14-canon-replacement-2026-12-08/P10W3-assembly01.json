@@ -1,0 +1,72 @@
+{
+  "operation": "LOCAL native XML assembly after whole Petra03 replacement",
+  "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P10W3-assembly01.json",
+  "output": "03_composition/foglar/010_011/P10W3-Petra03-canon-bulk-LOCAL01.png",
+  "sha256": "2341258e6aacca19db00bf5adb8c7bdbdcdf8c5f543025eec0f3bb4e2c9a6f82",
+  "native_size": [
+    790,
+    745
+  ],
+  "bounds": [
+    892,
+    855,
+    1682,
+    1600
+  ],
+  "page": "02_pages/page10.xml",
+  "window": "P10W3",
+  "actual_raster_views": 7,
+  "unique_PNGs": 7,
+  "TTF_operations": 3,
+  "frame_and_single_page_paper_excluded": true,
+  "canvas_uses_frame_bounds_only_frame_pixels_not_baked": true,
+  "existing_underpaint_included": true,
+  "shared_unmanaged_lettering_stays_outside": true,
+  "source_hashes": {
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "04_objects/petra/foglar/P10W3-Petra03-bulk-canonical-independent-white-LOCAL01.png": "e45671f0ca4252f90211dd5885b13b962e70dc0e1f7ec9ad35641fa61f61e201",
+    "04_objects/backgrounds/foglar/P10W3-retained-without-old-Petra-native-LOCAL01-1.png": "520f5205250272c19fe95e17c254917a0039e4d1578d7e1d0e726c2dcdc4090f",
+    "04_objects/fire/foglar/P7W1-fire-simple-ink-study-01.png": "233dedc8afcc52eaf8e4a2ccd224ae3162b8d337f000e56b0fe4838e6e8038c6",
+    "04_objects/bublina/foglar/P7W3-bublina-01.png": "db659855c5327be6811c2726f90a48dbaab8e960036d9bec68a3664ab8d084d1",
+    "04_objects/bublina/foglar/P7W3-bublina-03.png": "e21d09b461cb61823bcd35c5227040a0544c1971f28e06c6bba00b819b3334ee",
+    "04_objects/bublina/foglar/P7W3-bublina-04.png": "7999e278fa9b590a6133933a7271b0353bc152911e7f4dbb3663b5083bac5ad6"
+  },
+  "views": [
+    "<layer key=\"P10W3-Petra03-night-hole-black-underpaint\" id=\"P10W3-Petra03-night-hole-black-underpaint\" window=\"P10W3\" image=\"04_objects/backgrounds/neutral/paper-white.png\" x=\"908.0\" y=\"871.0\" scale=\"1\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" silhouetteFill=\"#000000\" label=\"Černý podklad v otvoru po staré Petře\"><nativeSize width=\"1580\" height=\"1490\" /><clip x0=\"908.0\" y0=\"871.0\" x1=\"1666.0\" y1=\"1584.0\" /></layer>",
+    "<layer key=\"P10W3-Petra03-canon-bulk-native01\" id=\"P10W3-Petra03-canon-bulk-native01\" window=\"P10W3\" image=\"04_objects/petra/foglar/P10W3-Petra03-bulk-canonical-independent-white-LOCAL01.png\" x=\"1305.715053763441\" y=\"1079.590053763441\" scale=\"0.21908602150537634\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra03 — kanonická sukně/šátek a vlastní tvář, celé nativní plátno\"><nativeSize width=\"1024\" height=\"1536\" /><clip x0=\"908.0\" y0=\"871.0\" x1=\"1666.0\" y1=\"1584.0\" /></layer>",
+    "<layer key=\"P9W3-night-fire-original-avatars-review-02-Petra14-retained01\" id=\"P9W3-night-fire-original-avatars-review-02-Petra14-retained01\" window=\"P10W3\" anchor=\"top_left\" image=\"04_objects/backgrounds/foglar/P10W3-retained-without-old-Petra-native-LOCAL01-1.png\" x=\"908.0\" y=\"870.500773993808\" scale=\"0.586687306501548\" disabled=\"false\" layersDisabled=\"false\" kind=\"panel\" label=\"Původní scéna bez staré Petry — zachované RGB a ostatní postavy\" group=\"Schválená noční pokračování — P7\" notes=\"Autor2026-11-27 „za mě ano, to je ono“ schválil P7W1–P7W3, změny žádá zvlášť pro P7W4 a posouzení ohně. Aktivní stejný celý nativní PNG a uniformní transform/clip jako ve zobrazeném nočním návrhu, bez nového generování nebo retuší při aktivaci. Původní denní kompozice a pozadí01 vypnuté zachované, stará schválení platná historicky. Přímé původní identity při skutečné tvorbě, nikoli předchozí scéna. Nový návrh jednoduššího ohně je samostatný a nesmí přepsat schválené postavy bez výběru. Souhlas jen s tímto oknem a umístěním, bez globálního kánonu nebo výrobního tisku.\"><nativeSize width=\"1292\" height=\"1217\" /><clip x0=\"908.0\" y0=\"871.0\" x1=\"1666.0\" y1=\"1584.0\" /></layer>\n    ",
+    "<layer key=\"P9W3-fire-simple-ink-approved-01\" id=\"P9W3-fire-simple-ink-approved-01\" window=\"P10W3\" image=\"04_objects/fire/foglar/P7W1-fire-simple-ink-study-01.png\" x=\"1341.0045665634675\" y=\"1360.0678637770898\" anchor=\"top_left\" scale=\"0.22294117647058823\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" clipFeather=\"3.5201238390092877\" label=\"Schválený jednodušší ink oheň\" group=\"P7W3 — úspornější oheň\" notes=\"Autor2026-11-27 „Schvaluji“ schválil samostatnou studii jednoduchého ohně. Tentýž celý native1448x1086RGB PNG/SHA233dedc8afcc52eaf8e4a2ccd224ae3162b8d337f000e56b0fe4838e6e8038c6 bez pixelových úprav, jen uniformní XML registrace a lokální geometrický pohled. Méně bílých jazyků, polena/kameny jen hranami; tmavý podklad místně potlačuje starou modelaci a okolní hustou zem. Geometrické feather6v nativním prostoru původní scény, nikoli retuš zdroje. Původní schválená celá scéna a všechny postavy zůstávají společným nezměněným zdrojem. U kontaktu s chodidlem/lýtkem ponechán původní obraz přes technický pohled téhož celého PNG, včetně bezprostředních původních dotykových hran ohně. P7W3 menší nízký oheň po časové elipse, P7W2 částečně mimo pravý rám. Bez nové ImageGen/Flux žádosti, nové identity nebo tiskového souhlasu.\"><nativeSize width=\"1448\" height=\"1086\" /><clip x0=\"908.0\" y0=\"871.0\" x1=\"1666.0\" y1=\"1584.0\" /><clipPolygon><point x=\"1465.9396284829722\" y=\"1409.6664086687306\" /><point x=\"1494.687306501548\" y=\"1403.2128482972134\" /><point x=\"1555.702786377709\" y=\"1404.3862229102167\" /><point x=\"1572.7167182662538\" y=\"1439.000773993808\" /><point x=\"1592.077399380805\" y=\"1465.9883900928794\" /><point x=\"1635.4922600619195\" y=\"1477.1354489164087\" /><point x=\"1663.0665634674924\" y=\"1515.8568111455108\" /><point x=\"1663.0665634674924\" y=\"1589.1927244582043\" /><point x=\"1339.8018575851393\" y=\"1589.1927244582043\" /><point x=\"1335.6950464396284\" y=\"1527.5905572755419\" /><point x=\"1345.6687306501549\" y=\"1484.7623839009289\" /><point x=\"1368.5495356037152\" y=\"1465.4017027863777\" /><point x=\"1441.8854489164087\" y=\"1464.2283281733746\" /><point x=\"1460.0727554179566\" y=\"1443.6942724458204\" /></clipPolygon></layer>\n    ",
+    "<layer key=\"P9W3-bubble-spike-shape\" id=\"P9W3-bubble-spike-shape\" window=\"P10W3\" image=\"04_objects/bublina/foglar/P7W3-bublina-01.png\" x=\"1144\" y=\"879\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"spike — tvar bez písma\">\n      <nativeSize width=\"1028\" height=\"330\" />\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P9W3-bubble-spike-text\" id=\"P9W3-bubble-spike-text\" window=\"P10W3\" x=\"1327.75\" y=\"906.0\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"spike — Hele, mohl bys dnes spát pod širákem?\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Hele, mohl bys dnes\nspát pod širákem?</text>\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P9W3-bubble-daniel-shape-03\" id=\"P9W3-bubble-daniel-shape-03\" window=\"P10W3\" image=\"04_objects/bublina/foglar/P7W3-bublina-03.png\" x=\"1211\" y=\"993\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"Daniel — krátké Jasně, obrys\">\n      <nativeSize width=\"894\" height=\"276\" />\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P9W3-bubble-daniel-text\" id=\"P9W3-bubble-daniel-text\" window=\"P10W3\" x=\"1510.75\" y=\"1022.5\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"daniel — Jasně.\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Jasně.</text>\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P9W3-bubble-spike-followup-shape\" id=\"P9W3-bubble-spike-followup-shape\" window=\"P10W3\" image=\"04_objects/bublina/foglar/P7W3-bublina-04.png\" x=\"914\" y=\"1036\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"Spike — spacák a stan, obrys\">\n      <nativeSize width=\"592\" height=\"296\" />\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P9W3-bubble-spike-followup-text\" id=\"P9W3-bubble-spike-followup-text\" window=\"P10W3\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" x=\"931.75\" y=\"1070.25\" label=\"spike — Tak ti nechám spacák před stanem. Už tam pak nelez.\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Tak ti nechám\nspacák před stanem.\nUž tam pak nelez.</text>\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    "
+  ],
+  "actual_MODEL_calls_in_assembly": 0,
+  "previous_selected": "/my-red-star/03_composition/foglar/006_007/P7W3-night-fire-original-avatars-02.png",
+  "placement": {
+    "window": "P10W3",
+    "source": "04_objects/petra/foglar/P10W3-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+    "source_sha256": "e45671f0ca4252f90211dd5885b13b962e70dc0e1f7ec9ad35641fa61f61e201",
+    "xy": [
+      1305.715053763441,
+      1079.590053763441
+    ],
+    "scale": 0.21908602150537634,
+    "native_core_bbox": [
+      270,
+      11,
+      720,
+      1499
+    ],
+    "old_nodes_OFF_BOTH": [
+      "P9W3-night-fire-original-avatars-review-02"
+    ],
+    "retained_sources": {
+      "03_composition/foglar/006_007/P7W3-night-fire-original-avatars-02.png": "04_objects/backgrounds/foglar/P10W3-retained-without-old-Petra-native-LOCAL01-1.png"
+    },
+    "new_body_key": "P10W3-Petra03-canon-bulk-native01",
+    "actual_model_calls": 1
+  }
+}

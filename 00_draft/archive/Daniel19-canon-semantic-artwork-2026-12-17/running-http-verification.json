@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "running_HTTP_server": true,
+  "checks": [
+    {
+      "url": "http://127.0.0.1:8770/foglar/daniel/shirtless",
+      "status": 200,
+      "content_type": "image/png",
+      "filename": "inline; filename=\"daniel-shirtless.png\"",
+      "sha256": "b964bf6ef199e59ac87e4653512e8a94a5fe22f4269f967509618c8eef269bf4"
+    },
+    {
+      "url": "http://127.0.0.1:8770/foglar/daniel/page/1/window/2",
+      "status": 200,
+      "content_type": "image/png",
+      "filename": "inline; filename=\"daniel-p1w2.png\"",
+      "sha256": "b9e7464bd04d95e6d91d9c34c74bb31ee5b42f150ff16d5e3fd96517fd355148"
+    }
+  ]
+}

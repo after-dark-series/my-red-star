@@ -1,3 +1,5 @@
+2026-12-18 — Author-directed purge removed 191 unbound unused Foglar scene variants and their obsolete catalog cards. Current and hidden page-bound sources, Protected artwork, explicit studies and concurrent P18 work remain. Historical paths and accounting do not authorize restoration. Current reading pages are only `orchestrator.workspace.pages()` (57 at this cleanup), not a directory listing. Evidence: `00_draft/archive/unused-scenes-pass2-2026-12-18/verification-final.json`.
+
 # Complete window compositions
 
 Keep complete scene PNGs in `<style>/<spread>/PnWn.png`, for example

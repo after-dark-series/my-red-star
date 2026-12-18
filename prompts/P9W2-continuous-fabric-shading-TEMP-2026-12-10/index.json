@@ -1,0 +1,38 @@
+{
+  "task": "P9W2-continuous-fabric-shading-TEMP-2026-12-10",
+  "tool_mode": "builtin-imagegen",
+  "actual_builtin_calls": 2,
+  "actual_direct_input_file_uses": 8,
+  "failed_calls": 0,
+  "counts_once": true,
+  "token_usage_available": false,
+  "calls": [
+    {
+      "call_id": "P9W2-continuous-fabric-shading-TEMP-2026-12-10-call01",
+      "prompt": "prompts/P9W2-continuous-fabric-shading-TEMP-2026-12-10/01-opaque-briefs-continuous-cloth-shading.txt",
+      "creation": "00_draft/archive/P9W2-continuous-fabric-shading-TEMP-2026-12-10/creation01.json",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 4,
+      "native_output": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-continuous-fabric-shading-native01.png",
+      "native_sha256": "b65409a7990b86a4e7e57d546fd1144c289e741ccecc130d3c466bd04c718204",
+      "status": "retained true edit parent for02"
+    },
+    {
+      "call_id": "P9W2-continuous-fabric-shading-TEMP-2026-12-10-call02",
+      "prompt": "prompts/P9W2-continuous-fabric-shading-TEMP-2026-12-10/02-snug-cotton-briefs-single-line-rim.txt",
+      "creation": "00_draft/archive/P9W2-continuous-fabric-shading-TEMP-2026-12-10/creation02.json",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 4,
+      "native_output": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-snug-single-line-fabric-shading-native02.png",
+      "native_sha256": "db21b7fe038f63791d23504a907a3b8b3434bcc604a3bbc9d5fe5287a8de9f33",
+      "status": "current unplaced proposal"
+    }
+  ],
+  "final_prompt": "prompts/P9W2-continuous-fabric-shading-TEMP-2026-12-10/02-snug-cotton-briefs-single-line-rim.txt",
+  "final_native": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-snug-single-line-fabric-shading-native02.png",
+  "final_preview": "cache/codex/P9W2-continuous-fabric-shading-TEMP-2026-12-10/P9W2-fabric-shading-preview.png",
+  "new_proposal_activation": false,
+  "restored_active_source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+  "withdrawn_python_source": "03_composition/foglar/006_007/P9W2-standing-upper-waist-erased-PythonLOCAL02.png",
+  "global_canon_promotion": false
+}

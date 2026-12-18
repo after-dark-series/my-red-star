@@ -1,0 +1,8 @@
+Use case: illustration-story.
+Asset type: one separate transparent hair-texture overlay for a neutral clinical comic illustration.
+Primary request: One dense, irregular patch of many short human body hairs. Draw an organically uneven, roughly oval cluster with a broken, ragged perimeter and asymmetric loose tufts. The density must vary naturally: dark overlapping small tangles in the central area, lighter scattered wisps toward the edges. Hairs must also cross the center; do not leave a circular empty hole.
+Input images: Image 1 is a NONCHARACTER crop of the actual pen-and-ink technique target. Use only its lively tapered black line quality, never its objects or composition.
+Style: restrained vintage European comic ink drawing, crisp dark varied-weight strokes with small white/transparent gaps. Individual short hairs curve, kink and curl in different directions, with varied lengths, no repeated radial rhythm. Make the individual strokes substantial enough to remain legible as a small comic detail.
+Composition: one compact, slightly wider-than-tall irregular cluster centered on a square canvas, occupying about 70 percent of width and 60 percent of height, with generous completely transparent margins. Keep all wisps inside canvas. Natural uneven overall mass, not a clean geometric outline.
+Background: actual transparent alpha outside and between hairs; no white or skin-colored base, no paper, no painted checkerboard, no shadows.
+Constraints: isolated generic hairs only, no person, skin, anatomy, clothing, labels or watermark. No ring, semicircle, wreath, smooth arc, circle outline, neat combed band or solid black blob. One asset, no variants sheet.

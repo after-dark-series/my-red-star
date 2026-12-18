@@ -1,0 +1,173 @@
+{
+  "author_request": "Teď k tomu přidej hotové vrstvy Daniela a sestry, ať vidím celou scénu.",
+  "status": "UNPLACED complete scene review assembled from THREE existing source layers",
+  "canvas": [
+    1536,
+    1024
+  ],
+  "background_joint_Petra_and_tent_source": "cache/codex/P9W5-Petra-tent-JOINT-composition-2026-12-13/P9W5-Petra-tent-JOINT-white-PythonLOCAL01.png",
+  "background_native_source_task": "prompts/P9W5-Petra-tent-JOINT-composition-2026-12-13/index.json",
+  "finished_foreground_source_ORA": "exports/P9W5-Daniel-threequarter-regenerated-2026-12-13/P9W5-new-Daniel-same-nurse-TWO-independent-layers.ora",
+  "source_layer_records": [
+    {
+      "role": "nurse",
+      "src": "data/nurse15-fixed-white.png",
+      "source_bytes_sha256": "33206bc2bb7ed544e40cc44e9c526dff73d2589e5125dd5970039457592dc24c",
+      "previous_attributes": {
+        "name": "Existing independent nurse15 gloves sponge whiteLOCAL01",
+        "src": "data/nurse15-fixed-white.png",
+        "x": "0",
+        "y": "0",
+        "opacity": "1.0",
+        "visibility": "visible",
+        "composite-op": "svg:src-over"
+      },
+      "current_attributes": {
+        "name": "Existing independent nurse15 gloves sponge whiteLOCAL01",
+        "src": "data/nurse15-fixed-white.png",
+        "x": "180",
+        "y": "0",
+        "opacity": "1.0",
+        "visibility": "visible",
+        "composite-op": "svg:src-over"
+      }
+    },
+    {
+      "role": "Daniel",
+      "src": "data/Daniel-regenerated-white.png",
+      "source_bytes_sha256": "754e811c889799e9d4f9fa8501abbf68fd4d32e08dcb20ae6641adb693f93bc9",
+      "previous_attributes": {
+        "name": "Fresh regenerated own Daniel01 whiteLOCAL01 - complete bare waist",
+        "src": "data/Daniel-regenerated-white.png",
+        "x": "-90",
+        "y": "0",
+        "opacity": "1.0",
+        "visibility": "visible",
+        "composite-op": "svg:src-over"
+      },
+      "current_attributes": {
+        "name": "Fresh regenerated own Daniel01 whiteLOCAL01 - complete bare waist",
+        "src": "data/Daniel-regenerated-white.png",
+        "x": "90",
+        "y": "0",
+        "opacity": "1.0",
+        "visibility": "visible",
+        "composite-op": "svg:src-over"
+      }
+    },
+    {
+      "role": "joint Petra+tent",
+      "src": "data/Petra-and-tent-JOINT-whiteLOCAL01.png",
+      "source_bytes_sha256": "491ac5405ce23ac8e0046e04993550a74961b3a88e5d4a45b307a2c60a8d3b55",
+      "current_attributes": {
+        "name": "Petra and same tent JOINT MODEL01 composition - whiteLOCAL01",
+        "src": "data/Petra-and-tent-JOINT-whiteLOCAL01.png",
+        "x": "0",
+        "y": "0",
+        "opacity": "1.0",
+        "visibility": "visible",
+        "composite-op": "svg:src-over"
+      }
+    }
+  ],
+  "all_embedded_source_PNG_bytes_exact": true,
+  "foreground_pair_common_translation": [
+    180,
+    0
+  ],
+  "both_foreground_scale": 1,
+  "both_foreground_rotation": 0,
+  "foreground_relative_registration_exact": true,
+  "nurse_offset": [
+    180,
+    0
+  ],
+  "Daniel_offset": [
+    90,
+    0
+  ],
+  "joint_background_offset": [
+    0,
+    0
+  ],
+  "joint_background_scale": 1,
+  "joint_background_bytes_and_placement_exact": true,
+  "visible_foreground_alpha32_bounds": [
+    {
+      "name": "Existing independent nurse15 gloves sponge whiteLOCAL01",
+      "canvas_bbox_alpha32": [
+        336,
+        159,
+        1107,
+        1024
+      ]
+    },
+    {
+      "name": "Fresh regenerated own Daniel01 whiteLOCAL01 - complete bare waist",
+      "canvas_bbox_alpha32": [
+        851,
+        6,
+        1505,
+        1024
+      ]
+    }
+  ],
+  "Petra_face_visible_manual_QA": true,
+  "contact_samples": [
+    {
+      "kind": "support",
+      "canvas_xy": [
+        1055,
+        635
+      ],
+      "nurse_native_xy": [
+        875,
+        635
+      ],
+      "Daniel_native_xy": [
+        965,
+        635
+      ],
+      "N_alpha": 253,
+      "D_alpha": 253
+    },
+    {
+      "kind": "sponge",
+      "canvas_xy": [
+        1070,
+        800
+      ],
+      "nurse_native_xy": [
+        890,
+        800
+      ],
+      "Daniel_native_xy": [
+        980,
+        800
+      ],
+      "N_alpha": 253,
+      "D_alpha": 252
+    }
+  ],
+  "new_model_calls": 0,
+  "new_direct_image_inputs": 0,
+  "native_pixel_alpha_operations": 0,
+  "new_rendering_scale_derivatives": 0,
+  "ORA": "exports/P9W5-full-scene-joint-Petra-tent-assembly-2026-12-13/P9W5-full-scene-Petra-tent-Daniel-nurse-THREE-editable-layers.ora",
+  "ORA_layer_count": 3,
+  "ORA_merged_RGBA_exact_to_stack": true,
+  "PNG_review_export": "exports/P9W5-full-scene-joint-Petra-tent-assembly-2026-12-13/P9W5-full-scene-preview.png",
+  "review_preview": "cache/codex/P9W5-full-scene-joint-Petra-tent-assembly-2026-12-13/P9W5-full-scene-review.png",
+  "all_old_sources_AND_ORAs_retained": true,
+  "controlled_files_checked": 834,
+  "controlled_files_exact": true,
+  "external_drift_preserved_without_rewrite": [],
+  "live_XML_catalog_lineage_globalcanon_task_writes": 0,
+  "usage_file_task_writes": 0,
+  "new_snapshots": 0,
+  "activation": false,
+  "author_art_approval": false,
+  "page_placement_selected": false,
+  "effective_ppi": null,
+  "production_print_approval": false
+}

@@ -1,0 +1,56 @@
+{
+  "task": "Daniel-avatar-central-chest-hair-2026-12-17",
+  "author_exact": "Pridej mu drobne chloupky veprostřed hrudi",
+  "operation": "builtin EDIT actual MODEL01 avatar study; refine small central chest-hair patch to separate sparse natural strokes only",
+  "actual_MODEL_parent": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+  "prompt": "prompts/Daniel-avatar-central-chest-hair-2026-12-17/02-few-separate-natural-fine-chest-hairs.txt",
+  "prompt_sha256": "4e35739f609878c2bc9f67fce2589ddef923ab404dff9095a800e1961daf237e",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/inputs/02-1-native01.png",
+      "sha256": "278c6a4ecd2a3ab5ac9e55ca74b791753c7607a2d6db950a491889365a9ce4ff",
+      "native_size": [
+        901,
+        1744
+      ],
+      "bytes": 1693442,
+      "role": "Actual MODEL01 parent, whole avatar sheet; refine only hair-patch pattern"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/inputs/02-2-01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL original PEN technique only"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 2,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false,
+  "output": "04_objects/daniel/foglar/Daniel-own-avatar-subtle-central-chest-hair-native02.png",
+  "sha256": "6fb9f80004785276ef266b26511dd6782d25e9402f4e5ddc3d1cf0f624a9ea36",
+  "native_size": [
+    901,
+    1746
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-90262264-3f71-4f10-ae07-92692a06260c.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "avatar-detail-proposal-for-author-review",
+    "qualitative": "Small sparse faint separate short curved marks at central sternum, no continuous dark stem/dense chest patch. Whole avatar with own glasses/face/hair/pose/clothes/shoes and repeated head view qualitatively retained.",
+    "limits": "Entire MODEL-edited sheet, not a local pixel patch or lossless SAME-head board. Printed legacy sheet label retained; duplicate head is not newly asserted pixel-identical. No global master/page/print approval inferred."
+  }
+}

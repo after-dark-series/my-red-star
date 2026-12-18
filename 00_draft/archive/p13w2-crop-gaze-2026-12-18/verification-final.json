@@ -1,0 +1,84 @@
+{
+  "page": 13,
+  "window": 2,
+  "status": "working correction saved and verified",
+  "before_sha256": "9be511decad731f5c97311b9966a15c534650a1e9d65c4ab163522b2a866edf9",
+  "after_sha256": "74443159d990886350778f3d9ba133f4c97a55e52298fe4426816d8e87c3dd4e",
+  "changed_render_layers": [
+    "P10W2-petra-own-ink-independent-active",
+    "P10W2-Daniel-approved15-active"
+  ],
+  "daniel_change": "only polygon top Y1365.8614005595 -> current native origin Y1332.3353539128; native/alpha/XY/scale unchanged",
+  "petra_source": "04_objects/petra/foglar/p13w2-petra-10.png",
+  "petra_gaze": "RIGHT to nurse; body walking LEFT",
+  "petra_native_sha256": "8ad16560ef53b7c8a67fb4f60576946d46d12d2eff09cde6207781e616c9d992",
+  "petra_native_size": [
+    887,
+    1774
+  ],
+  "actual_current_own_canon_sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+  "effective_ppi": {
+    "P10W2-petra-own-ink-independent-active": 588.716814159292,
+    "P10W2-Daniel-approved15-active": 403.3290653008963
+  },
+  "requested_ppi": 600,
+  "requested_native_px": [
+    1024,
+    2048
+  ],
+  "native_alpha_immutable": true,
+  "actual_model_calls": 3,
+  "actual_native_file_uses": 8,
+  "registry_additions": [
+    "7c9aa4a632ca971a2c216c47752df55065e1e8ff61bef8daca87bfa4b5d1e221",
+    "8eac5d59322bd3b90a896911e59d35b5c5408ee276e0f18fa8ab79bd031a5e28",
+    "8ad16560ef53b7c8a67fb4f60576946d46d12d2eff09cde6207781e616c9d992"
+  ],
+  "catalog_additions": 3,
+  "catalog_retirements": 1,
+  "old_petra_deleted": {
+    "source": "04_objects/petra/foglar/p13w2-petra.png",
+    "sha256": "7bb997432c501a5a1d4f0cc673174beaeb710cb94d672d4b7cb764b8bddc4d2c",
+    "logical_bytes": 792758,
+    "auditor_status": "candidate_unused",
+    "no_live_or_remembered_use": true,
+    "no_new_PNG_archive": true
+  },
+  "other_page_xml_exact_during_publication": 65,
+  "outside_W2_rgba_exact_during_publication": true,
+  "approved_W1_current_render_sources_and_unchanged_nodes_preserved": true,
+  "remaining_original_native_hashes_exact": 35,
+  "concurrent_cleanup": {
+    "removed_old_render_keys": [
+      "P9W1-Daniel14-torn-briefs-proposal03",
+      "P9W1-canon-20261215-daniel-proposal01",
+      "P10W1-daniel-own-ink-independent-active",
+      "P9W2-daniel-from-P4W4-07B",
+      "P9W2-daniel-supplied-12B",
+      "P9W2-Daniel12B-current14-coherent-upper-proposal01",
+      "P9W2-head-shoulders-31-02-fit",
+      "P9W2-approved-separated-daniel-rear01"
+    ],
+    "missing_old_native_sources": [
+      "04_objects/daniel/foglar/P9W1-daniel.png",
+      "04_objects/daniel/foglar/p13w1-daniel.png",
+      "04_objects/daniel/foglar/P4W2-daniel-07B.png",
+      "04_objects/daniel/foglar/P4W2-daniel-12B.png",
+      "04_objects/daniel/foglar/P4W2-daniel-face-P5W5-31-02.png",
+      "04_objects/daniel/foglar/P9W2-Daniel-rear-independent-native01.png"
+    ],
+    "restored": false,
+    "note": "Concurrent Daniel active-only cleanup observed after initial baseline; fresh page used for publication, no restoration or overwriting."
+  },
+  "snapshot_count": 0,
+  "archived_XML_copies": 0,
+  "frame_check": "PASS",
+  "render_check": "PASS",
+  "resolution_layout_failures": 0,
+  "existing_XML_quality_metadata_failures": 40,
+  "exact_new_pixels_author_approved": false,
+  "global_canon_changed": false,
+  "print_approved": false,
+  "no_retry_of_blocked_Daniel_unit": true,
+  "live_browser_review": "PASS: full Daniel hair contour and Petra rightward gaze visible in current Foglar Layers"
+}

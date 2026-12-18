@@ -1,0 +1,76 @@
+{
+  "author_request": "Oprav, udelal bych i novy dialog, kde Petra ukazuje na ty znicene veci, ze bude asi potrebovat neco jineho a Spike ja hazi do kose a rika, ze to \"Daniel nejak zvladne\"",
+  "exact_proposed_dialogue": [
+    {
+      "speaker": "petra",
+      "text": "Asi bude potřebovat něco jiného."
+    },
+    {
+      "speaker": "spike",
+      "text": "Daniel to nějak zvládne."
+    }
+  ],
+  "bench_correction": "Keep original physical RIGHT of single entry, unreversed P7W1 frontal camera and right post/bench relationship; build scene around that bench",
+  "new_action": "Petra points to three empty torn garments. Spike releases them into ONE rigid open waste bin. No sack remains.",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Original actual tent_ink PRIMARY PEN only"
+    },
+    {
+      "path": "cache/codex/P9W3-outside-tent-ink-2026-12-12/LOCAL-exact-P7W1-LEFT-new-right-bench-bin-guide-RIGHT02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W3-outside-tent-ink-2026-12-12/LOCAL-exact-P7W1-LEFT-new-right-bench-bin-guide-RIGHT02.png",
+      "sha256": "d77ce665dd1c1cd1bba94af9a33504ff23b9bba01b88f08240064dce62667ce7",
+      "native_size": [
+        2588,
+        1216
+      ],
+      "role": "LEFT exact lossless active P7W1 native ENVIRONMENT / RIGHT new abstract right-bench/bin/whole-pose guide; no old proposal pixels"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Own current WHOLE Petra and Spike only; Daniel and Adela offstage"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "DIRECT exact SAME own Petra head"
+    },
+    {
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "DIRECT exact SAME own Spike head"
+    }
+  ],
+  "guide_creation": {
+    "model_calls": 0,
+    "new_original_guide": "cache/codex/P9W3-outside-tent-ink-2026-12-12/LOCAL-new-right-bench-bin-pointing-guide02.png",
+    "board": "cache/codex/P9W3-outside-tent-ink-2026-12-12/LOCAL-exact-P7W1-LEFT-new-right-bench-bin-guide-RIGHT02.png",
+    "left_active_P7W1_pixels_exact": true,
+    "resampling": false,
+    "old_proposal_input": false
+  },
+  "activation": false
+}

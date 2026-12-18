@@ -1,0 +1,169 @@
+{
+  "status": "COMPLETE-working-art-active",
+  "author_instruction": "Vsechno vyměň",
+  "windows_total": 14,
+  "windows": [
+    "P4W4",
+    "P4W5",
+    "P5W2",
+    "P5W3",
+    "P5W5",
+    "P5W4",
+    "P6W1",
+    "P6W2",
+    "P6W4",
+    "P9W4",
+    "P10W1",
+    "P10W2",
+    "P10W3",
+    "P10W4"
+  ],
+  "pages": [
+    4,
+    5,
+    6,
+    9,
+    10
+  ],
+  "actual_builtin_MODEL_calls": 13,
+  "actual_direct_image_uses": 39,
+  "whole_existing_sources_reused": 2,
+  "internal_pose_fit_QA_outputs": 1,
+  "current_active_Petra_independent_whole_native_layers": true,
+  "current_page_sha256": {
+    "4": "aa9015f97a129b97d8b4cd10e7aa953716f43de69a8e64788465dfd7086f0506",
+    "5": "0b521015ead4a79c12ed1f25a23c1958ef98cbf4242c4515ea7e5e69f4c43e23",
+    "6": "6132cff70a042b550d6e340ddd149633bb912ca691d53bed4605bc04b43f1e28",
+    "9": "be114e5351690588b62be72633af2e38234c4df8ed7be43632aacbbe0c625dd0",
+    "10": "35a82ebde20e660dea70047c71eb90ef4dc405e0172935e3ab28a15fbf19c4ec"
+  },
+  "canonical_master_and_original_sources_verified": 123,
+  "all_new_source_evidence_prompt_hashes_valid": true,
+  "full_lineage_DAG": true,
+  "historical_graph_missing_source_unchanged": "Obrázek chybí nebo má jiný SHA-256: img-P16W5-reading-clean-canon-legs03-20261205",
+  "all_old_frozen_RAW_exact": true,
+  "all_old_live_render_RAW_exact_except_replaced_sources_OFF_BOTH": true,
+  "other_windows_RAW_and_outside_target_frames_RGBA_exact": true,
+  "native_Layers_equals_actual_selected_Composition_full_RGBA": true,
+  "both_save_guards": "PASS-all5pages",
+  "http": "PASS-14windows-and5fullpageRGBA",
+  "frame_check": "PASS-all5pages",
+  "render": "PASS-all5pages",
+  "strict_print_checks": {
+    "4": {
+      "render": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page4-render.log"
+      },
+      "print-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page4-print-check.log"
+      },
+      "frame-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page4-frame-check.log"
+      }
+    },
+    "5": {
+      "render": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page5-render.log"
+      },
+      "print-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page5-print-check.log"
+      },
+      "frame-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page5-frame-check.log"
+      }
+    },
+    "6": {
+      "render": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page6-render.log"
+      },
+      "print-check": {
+        "exit_code": 2,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page6-print-check.log"
+      },
+      "frame-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page6-frame-check.log"
+      }
+    },
+    "9": {
+      "render": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page9-render.log"
+      },
+      "print-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page9-print-check.log"
+      },
+      "frame-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page9-frame-check.log"
+      }
+    },
+    "10": {
+      "render": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page10-render.log"
+      },
+      "print-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page10-print-check.log"
+      },
+      "frame-check": {
+        "exit_code": 0,
+        "log": "00_draft/archive/Petra14-canon-replacement-2026-12-08/page10-frame-check.log"
+      }
+    }
+  },
+  "existing_P6_print_debt": [
+    "P6W5-zidle: 211.6 DPI < 300",
+    "P6W5-tent-curtain: 211.6 DPI < 300",
+    "P6W5-tent: 211.6 DPI < 300"
+  ],
+  "new_print_failures": 0,
+  "new_XML_metadata_failures": 0,
+  "P5W4_opaque_underpaint_fix": {
+    "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-opaque-underpaint02.json",
+    "full_page_RGBA_exact": true,
+    "new_selected_context": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL02.png"
+  },
+  "new_LOCAL_snapshots": 15,
+  "original_model_creation_approval_histories_unchanged": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "reserve600_certified": false,
+  "exact_new_pixels_author_reviewed": false,
+  "prompt_index": "prompts/petra-canon-bulk-2026-12-08/index.md",
+  "visual_review": {
+    "status": "PASS-assistant-visual-review",
+    "atlases": [
+      "exports/Petra14-canon-replacement-2026-12-08/Petra03-active-review-01.png",
+      "exports/Petra14-canon-replacement-2026-12-08/Petra03-active-review-02.png"
+    ],
+    "all14_actual_current_page_crops_reviewed": true,
+    "canonical_skirt_neckerchief_hair_face_family": true,
+    "no_obsolete_held_towel": true,
+    "intended_gestures_and_required_props_retained": true,
+    "actual_new_pixels_author_reviewed": false
+  },
+  "records": [
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/activation-final.json",
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/metadata-lineage.json",
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-underpaint02-metadata.json",
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/source-lineage-verification-final.json",
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/http-verification.json",
+    "00_draft/archive/Petra14-canon-replacement-2026-12-08/page6-baseline-debt-verification.json",
+    "exports/Petra14-canon-replacement-2026-12-08/Petra14-resolved-current-audit.json"
+  ],
+  "temporary_workspace_cleanup": {
+    "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/workspace-cleanup.json",
+    "files_removed": 46,
+    "logical_bytes_removed": 29386755
+  }
+}

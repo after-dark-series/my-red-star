@@ -1,0 +1,97 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "operation": "LOCAL06 whole nurse translation LEFT200px only to cover central groin",
+  "status": "Actual LOCAL06 rear-nurse placement retained; author corrected orientation to PROFILE during review",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "both_original_art_PNG_and_paper_members_byteexact": true,
+  "Daniel_and_paper_XML_subtrees_byteexact": true,
+  "nurse_XML_changes_only_x": true,
+  "nurse_uniform_scale_Y_rotation_and_canvas_unchanged": true,
+  "ORA_merged_reconstructed_RGBA_exact": true,
+  "manual_visibility_QA": {
+    "central_groin_cover": {
+      "manual_polygon": [
+        [
+          462,
+          1230
+        ],
+        [
+          587,
+          1230
+        ],
+        [
+          591,
+          1280
+        ],
+        [
+          565,
+          1318
+        ],
+        [
+          521,
+          1340
+        ],
+        [
+          480,
+          1318
+        ],
+        [
+          448,
+          1270
+        ]
+      ],
+      "QA_ROI": [
+        435,
+        1215,
+        605,
+        1350
+      ],
+      "margin_px": 4,
+      "target_mask_pixels": 14153,
+      "minimum_foreground_alpha": 252,
+      "foreground_alpha_threshold": 245,
+      "zero_pixels_below_threshold": true,
+      "scope": "Central groin area, not entire upper briefs/pelvic panel; manual scene-space QA, not anatomical segmentation"
+    },
+    "anatomical_RIGHT_flank_image_LEFT_manual": {
+      "ROI": [
+        330,
+        720,
+        515,
+        980
+      ],
+      "fraction_not_occluded_at_alpha32": 0.5857380457380458,
+      "partly_visible_only": true
+    },
+    "Daniel_face_glasses_manual": {
+      "ROI": [
+        565,
+        230,
+        800,
+        430
+      ],
+      "fraction_occluded_at_alpha32": 0.8717446808510638,
+      "not_claimed_fully_visible_or_pixel_exact": true
+    },
+    "outside_nurse_actual_alpha_original_Daniel_area_exact": true
+  },
+  "final_review_actually_inspected": true,
+  "author_feedback": "Hlavná má postav sestru ze profilu a tím ji zakryje jako prostředek toho daného.",
+  "interpreted_new_direction": "Independent nurse in true side profile covering Daniel center/groin, preserving visible face/flank",
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "activation": false,
+  "no_native_edits_new_snapshots_catalog_lineage_globalcanon_usage_plot_or_print_writes": true,
+  "exports": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-covers-groin-review-LOCAL06.png": "c8b98c9278d9035b4d397e8347d2b48e40950c78f0a47ab72b7225179a22c90a",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-covers-groin-two-art-layers-LOCAL06.ora": "eaa627ad40fddeed7acb1850164a89c73a713d96feac3dda2b15f6ace255c48f"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "catalog_changes": [
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "added": [
+        "P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01"
+      ],
+      "retired_only_current_use": "P9W5-Petra-entering-tent-JOINT-white-LOCAL01"
+    },
+    {
+      "path": "04_objects/tent/tent.yaml",
+      "added": [
+        "P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01",
+        "P9W5-Petra-outward-speaking-three-layers-LOCAL-context02"
+      ],
+      "retired_only_current_use": "P9W5-Petra-entering-tent-JOINT-white-LOCAL01"
+    }
+  ],
+  "all_global_catalog_master_fields_exact": true,
+  "all_unrelated_entries_and_existing_provenance_exact": true,
+  "original_actual_variant_model_calls_previously_counted_once": 1,
+  "original_actual_variant_direct_inputs": 5,
+  "new_model_calls_at_activation": 0,
+  "LOCAL_white_operation_not_repeated": true,
+  "new_LOCAL_contexts": 1,
+  "usage_recounted": false,
+  "lineage_additions": {
+    "evidence": 2,
+    "nodes": 5,
+    "edges": 11
+  },
+  "all_old_lineage_nodes_edges_evidence_and_master_references_exact": true,
+  "lineage_warnings": []
+}

@@ -1,0 +1,290 @@
+{
+  "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native02.png": {
+    "call": {
+      "attempt": 2,
+      "stage": "whole-Petra-higher-kneel-retain-corrected-Daniel",
+      "status": "successful-final-whole-proportions-correction-unplaced",
+      "prompt": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/02-whole-Petra-higher-kneel-retain-corrected-Daniel.txt",
+      "submitted_prompt_sha256": "77a0f3360c06d6e85411e4cbd240cc504ea0b2d3ce5b480831d2413a57de2604",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+          "sha256": "42d10f0f93edb776b096530f14dcdd8f1b6a50278ec314210c00cea94d3c7106",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "Actual whole correction01 edit target; keep corrected Daniel leg proportions"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P proportions/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head and exact RIGHT mirror"
+        },
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-whole-Petra-higher-kneel-adult-thighs-and-shins-guide02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-whole-Petra-higher-kneel-adult-thighs-and-shins-guide02.png",
+          "sha256": "e199450268143f48ad6ef08337cdabc75538d874888c5ce465963535c1a1ec48",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "New whole-Petra higher-kneel connected geometry only; no identity or final contours"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-a09635e8-1fba-4e2a-9e40-b150f23f6157.png",
+      "native_output": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native02.png",
+      "native_sha256": "6aebe4460c5d560170dcbbe7d6c46ad2beceffc8e476185ae3426d7ac594bcdc",
+      "native_size": [
+        1296,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Whole Petra head/neck/chest/abdomen/pelvis connection reads longer and more balanced; folded knees/shins remain continuous and gain space. Corrected Daniel longer knee-to-ankle axes/seated adult lower-body reading retained qualitatively. Three own18-year-old adults/current clothes/6 own hands retained, jug handle/base and one stream into one floor basin, small gloved dish/gauze contacts distinct, both Daniel shoes dry behind basin, closed entry/no Spike/no cot/no baked lettering/frame. Whole connected regenerated scene, other native pixels NOT identical. The abstract guide was a suggestion, not exact joint or pixel-position compliance. Qualitative perspective-sensitive assessment; pending exact author review."
+    },
+    "index": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/index.json"
+  },
+  "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png": {
+    "call": {
+      "attempt": 1,
+      "stage": "whole-connected-adult-leg-proportion-correction",
+      "status": "successful-native-internal-QA-Petra-refinement-needed",
+      "prompt": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/01-whole-connected-adult-leg-proportion-correction.txt",
+      "submitted_prompt_sha256": "a0d4ae0c8b212cb6345ed5b626fa081882e7c2fb2e16c15d6f7d671fa0c4a652",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png",
+          "sha256": "c295d70b096edead88cef826f9681a32fa2c6e4df2b8ce39c6f4dbc0ce55c49b",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "Exact prior UNPLACED whole scene/edit target; short legs NOT geometry authority"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN whole D/P proportions/identity/SAME heads; Spike and Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head and exact RIGHT mirror"
+        },
+        {
+          "path": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-adult-seated-and-kneeling-whole-pose-guide.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/LOCAL-new-adult-seated-and-kneeling-whole-pose-guide.png",
+          "sha256": "1cf08fa3dbbae621535c488794d811ee8c399e6eebf3cb164a561e18aa806ce3",
+          "native_size": [
+            1296,
+            1214
+          ],
+          "role": "New original abstract whole-pose geometry only; no identity or final contours"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-e7e887fc-55e6-482a-b7a8-fc9657cbc819.png",
+      "native_output": "cache/codex/P8W2-leg-proportions-whole-correction-2026-12-12/P8W2-whole-leg-proportions-corrected-native01.png",
+      "native_sha256": "42d10f0f93edb776b096530f14dcdd8f1b6a50278ec314210c00cea94d3c7106",
+      "native_size": [
+        1296,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Daniel longer knee-to-ankle axes/seated lower-body reading succeeds qualitatively. Petra head/torso changes modestly, but pelvis-to-knee folded leg reading changes insufficiently in side-by-side review. Keep whole native as actual parent; second whole-Petra correction needed before final author preview. No author rejection or approval inferred. All 5 actual inputs/usage remain recorded once."
+    },
+    "index": "prompts/P8W2-leg-proportions-whole-correction-2026-12-12/index.json"
+  },
+  "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png": {
+    "call": {
+      "attempt": 2,
+      "stage": "silent-water-construction-to-original-tent-ink",
+      "status": "successful-final-unplaced-preview",
+      "prompt": "prompts/P8W2-new-tent-silent-water-preparation-2026-12-12/02-silent-water-original-tent-ink-balanced-proportions.txt",
+      "submitted_prompt_sha256": "712b7557398aa1411ef2b5a3b21db609c83e53f9475cc9c1b55eef865932792a",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-construction-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-construction-native01.png",
+          "sha256": "583ff40db0927a3a0f0c37b72e98b1afaf8369dfb0a83f598444535f8b0836b5",
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Actual square whole-contact construction geometry; final moderate whole nurse head/neck toward own15"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+          "sha256": "ec90855bf674790fa9ee91157ed645e9827ed44379032570fb68e71c10194915",
+          "native_size": [
+            1843,
+            853
+          ],
+          "role": "Exact ACTIVE P8W1 own corrected proportions/room/injuries/dark wardrobe/arm-up and seated state"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN D/P whole/SAME heads identity/body only; Spike/Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head plus exact SAME native RIGHT mirror"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-6bfb3362-1aa6-4569-bfec-e7d41de78c46.png",
+      "native_output": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-original-tent-ink-native02.png",
+      "native_sha256": "c295d70b096edead88cef826f9681a32fa2c6e4df2b8ce39c6f4dbc0ce55c49b",
+      "native_size": [
+        1296,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Wordless closer floor-water composition, whole nurse head smaller toward own15 with coherent neck/shoulder/body, own Petra short dark A-line skirt and bare kneeling knee/legs, two own bare jug contacts/one stream into one floor basin, nurse two gloved small-dish/gauze contacts. Seated soft Daniel/two own arms right-up and left-seat brace/dark fastened shorts/right dry abrasion fields/laced shoes behind basin on dry floor. Closed original entry/no visible Spike, same single left table/case/two bottles/cloth and no duplicated table basin or jug, same chests/towels/one lamp/low seat/no cot. Original economical ink restored, no words/balloons/frame. Other regenerated native pixels NOT claimed identical. Pending exact author review; no global identity/canon promotion."
+    },
+    "index": "prompts/P8W2-new-tent-silent-water-preparation-2026-12-12/index.json"
+  },
+  "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-construction-native01.png": {
+    "call": {
+      "attempt": 1,
+      "stage": "silent-water-whole-contact-construction",
+      "status": "successful-construction-internal-QA",
+      "prompt": "prompts/P8W2-new-tent-silent-water-preparation-2026-12-12/01-silent-water-whole-contact-construction.txt",
+      "submitted_prompt_sha256": "858ddf1a92b8c2ff40ba4aac09c83962022fed45557ff7d9100f8e678f6cca94",
+      "direct_inputs": [
+        {
+          "path": "03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/008_009/P8W1-clear-right-arm-up-side-contact-native03.png",
+          "sha256": "ec90855bf674790fa9ee91157ed645e9827ed44379032570fb68e71c10194915",
+          "native_size": [
+            1843,
+            853
+          ],
+          "role": "Exact ACTIVE author-approved P8W1 previous-state/own proportions/current no-cot room"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN current D/P whole/SAME heads identity/body; Spike/Adela NOT depicted"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/SAME original and exact RIGHT mirror head"
+        },
+        {
+          "path": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/LOCAL-current-empty-room-LEFT-new-water-guide-RIGHT-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/LOCAL-current-empty-room-LEFT-new-water-guide-RIGHT-board.png",
+          "sha256": "b9977723df61053f4380eeadbd29c31e7311b5dcda20575f58a8a70fbed15d41",
+          "native_size": [
+            2831,
+            1215
+          ],
+          "role": "LEFT current empty room; RIGHT new square depth/whole-person/jug/basin/dish geometry only"
+        },
+        {
+          "path": "cache/codex/P7W5-proportions-author-approved-2026-12-12/actual-external-storyboard-line-reference.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W5-proportions-author-approved-2026-12-12/actual-external-storyboard-line-reference.png",
+          "sha256": "e6e84f4aaf264c2b3b61393ba964280ade49fd3207a67977651a8aaf5261ea2b",
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "Actual byte-identical graphic-novel storyboard LINE simplicity only; not identity/body"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-0a963bb4-a9ca-4c01-ab84-1d5ee103f913.png",
+      "native_output": "cache/codex/P8W2-new-tent-silent-water-preparation-2026-12-12/P8W2-silent-water-construction-native01.png",
+      "native_sha256": "583ff40db0927a3a0f0c37b72e98b1afaf8369dfb0a83f598444535f8b0836b5",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Three-person floor-water composition, two own bare jug contacts/one stream into one floor basin, nurse two gloved dish/gauze contacts, seated Daniel/right arm up/left stool brace/laced shoes behind basin, closed entry/no visible Spike, no extra table basin succeed qualitatively. Final should modestly reduce whole nurse head/neck proportion toward own15 and approved corrected P7W5, restore dark short skirt/shorts, soft Daniel torso/original dry right abrasion fields and economical original pen. Construction internally inspected, NOT author-approved geometry."
+    },
+    "index": "prompts/P8W2-new-tent-silent-water-preparation-2026-12-12/index.json"
+  }
+}

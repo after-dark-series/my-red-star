@@ -1,0 +1,77 @@
+{
+  "page": 8,
+  "window": 2,
+  "before_sha256": "1867ab78cda9d8753726c30e20c43c218c663510d2411223588649cd4cfcf620",
+  "after_sha256": "a323630ca9ee5fff27a2e9f3b992972b1576ec2e54638b581c4dc8a2ed10f5f6",
+  "changed_existing_layers": [
+    "P8W2-petra-medical-independent01-layer",
+    "P8W2-Daniel-approved15-active",
+    "P7W2-approved-bubble-petra-shape",
+    "P7W2-approved-bubble-petra-text",
+    "P7W2-approved-oblique-speech-tails"
+  ],
+  "added_layer": "P8W2-speech-tail-daniel",
+  "changed_pixel_bbox": [
+    293,
+    1294,
+    1307,
+    2398
+  ],
+  "outside_window_rgba_exact": true,
+  "other_page_xml_exact": 65,
+  "native_sources_byte_exact": 32,
+  "protected_metadata_exact": 48,
+  "page_guard": "PASS",
+  "snapshot_count": 0,
+  "model_calls": 0,
+  "placement": {
+    "daniel": {
+      "x": 717,
+      "y": 1586,
+      "scale": 0.6
+    },
+    "petra": {
+      "x": 302,
+      "y": 1668.4,
+      "scale": 0.6
+    }
+  },
+  "quality_declaration_locator_updates": [
+    {
+      "from_path": "04_objects/daniel/foglar/P8W2-QA02-Daniel-approved15-migration-native01-white-base-LOCAL01.png",
+      "to_path": "04_objects/daniel/foglar/p8w2-daniel.png",
+      "sha256": "d9b6a58c571e7077943c033fe217100951e6f92ee13999bc6a0ca4922e7f6065"
+    },
+    {
+      "from_path": "04_objects/petra/foglar/P8W2-petra-medical-independent-native01-white-base-LOCAL01.png",
+      "to_path": "04_objects/petra/foglar/p8w2-petra.png",
+      "sha256": "39042448632ca5b8bcdefa5aa2d2ae396a3df0823504ea246b9525938fc5f0d5"
+    },
+    {
+      "from_path": "04_objects/bublina/foglar/P7W2-oblique-original-balloon-tails-600.png",
+      "to_path": "04_objects/bublina/foglar/p8w2-bublina-03.png",
+      "sha256": "e4e6e1e6c11ed3d49536a32cd29bed0b5bcf9347b51409941b30f69ac2fa15c9"
+    },
+    {
+      "from_path": "04_objects/bublina/foglar/P2W2-bublina03.png",
+      "to_path": "04_objects/bublina/foglar/p8w2-bublina-02.png",
+      "sha256": "5b7cbb560013b8fe2280e385f286cabfad93e1f681b6f17bc2fc32a9afca0257"
+    }
+  ],
+  "live_browser_review": "PASS: current Foglar Layers shows revised registration and lettering",
+  "frame_check": "PASS",
+  "resolution_layout_failures": 0,
+  "existing_xml_quality_metadata_failures": 35,
+  "tests": {
+    "render_python": "183 PASS with TMPDIR=/private/tmp",
+    "marker_python": "22 PASS",
+    "full_make_test": "incomplete: Marker HTTP tests could not start their local server"
+  },
+  "effective_ppi": {
+    "daniel": 499.78,
+    "petra": 499.73,
+    "petra_tail": 317.91,
+    "daniel_tail": 306.77
+  },
+  "current_render_matches_export": true
+}

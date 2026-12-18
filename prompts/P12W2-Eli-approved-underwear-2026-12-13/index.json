@@ -1,0 +1,31 @@
+{
+  "task": "P12W2-Eli-approved-underwear-2026-12-13",
+  "actual_model_calls": 3,
+  "actual_direct_file_uses": 9,
+  "requests": [
+    {
+      "number": 1,
+      "prompt": "01-costume-edit.txt",
+      "record": "00_draft/archive/P12W2-Eli-approved-underwear-2026-12-13/creation.json",
+      "direct_files": 3,
+      "state": "retained by author;7 listed native copies unchanged"
+    },
+    {
+      "number": 2,
+      "prompt": "02-rear-three-quarter.txt",
+      "record": "00_draft/archive/P12W2-Eli-approved-underwear-2026-12-13/creation-rear02.json",
+      "direct_files": 3,
+      "state": "author-selected permanent deletion of series-A2/3 native copies; actual creation metadata retained"
+    },
+    {
+      "number": 3,
+      "prompt": "03-original-torso-rotation.txt",
+      "record": "00_draft/archive/P12W2-Eli-approved-underwear-2026-12-13/creation-rotation03.json",
+      "direct_files": 3,
+      "geometry_parent": "actual original approved P12W2 shirt/denim source; not proposal01/rear02",
+      "state": "author-selected permanent deletion of series-A2/3 native copies; actual creation metadata retained"
+    }
+  ],
+  "costume_source_generation_is_separate": "Eli-underwear-foglar-from-realistic-2026-12-13: 1 actual call,2 direct files, not recounted here",
+  "publication": "Author selected tunic02 for Foglar P12W2. Superseded library/export offers moved to recoverable Trash. Actual generation counts unchanged."
+}

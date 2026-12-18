@@ -1,0 +1,95 @@
+{
+  "id": "11-P11W4-joined",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T12:24:19.610161+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná editace prvního obrázku: celé souvislé široké okno P11W4 v komiksu My Red Star, tři fiktivní dospělí osmnáctiletí přátelé jdou táborem. Zachovej přesný původní široký pohled, celou kompozici, polohy a měřítko všech tří lidí, jejich gesta, směr chůze a pohledů, řady stanů, cestu, stromy a horizont.\n\nDaniel uprostřed musí mít vlastní tvář a volné tmavé vlny podle třetí přílohy a svého prvního člena společného kánonu v druhé příloze, ČERNÉ HRANATÉ BRÝLE, dlouhou vypůjčenou Spikovu KOSTKOVANOU košili, kterou má v sousedních oknech, a bosá chodidla. Zachovej jeho původní polohu paží volně dolů, nohou, hlavy otočené doleva ke Spikovi, všechny původní oděrky. Petra vpravo má svou vlastní tvář a světlé volné vlny s nízkým ohonem podle čtvrté přílohy a svého druhého člena společného kánonu. Zachovej přesný její krok, pohled doleva, tmavou sukni, šátek, dvoukapsovou košili, bílé vlastní plátěnky a DVOJICI Danielových bot, které nese za tkaničky ve své pravé ruce vlevo v obraze. Druhá ruka je prázdná. Spike vlevo zůstane podle prvního cíle: stejný obličej, účes, tělo, šortky, boty a otevřená mluvící dlaň. Žádné jiné osoby či rekvizity. Spike zůstává stejně jako v původním náhledu bez košile, v šortkách a botách; Daniel a Petra mají výše popsané současné oděvy.\n\nVýstup je JEDINÁ dokončená souvislá kresba celého okna, neprůhledné bílé pozadí RGB255 a zřetelné černé pero po celém plátně, nikde průhledné otvory, šedý závoj, gradient, fotografie, obdélníkové záplaty ani spoje mezi osobami a prostředím. Bílé papírové plochy ponech velké a klidné, detaily malých vzdálených obličejů a loken úsporné a čitelné. Zachovej původní poměr stran1584:713, požadovaná nativní detailnost nejméně600 PPI při apertuře1584×713 stránkových px, tedy nejméně3168×1426 nativních px, bez interpolovaného zvětšování. Žádný rám, písmena či bubliny.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/exports/P11-canon-correction-20261215/P11W4-before.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png"
+    ],
+    "transparent_background": false
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "exports/P11-canon-correction-20261215/P11W4-before.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P11-canon-correction-20261215/P11W4-before.png",
+      "sha256": "1f00fbceebb7370ce1cfe86b3c1d787c7fb2f5b2487c8abb1177473afafc7813",
+      "bytes": 1415649,
+      "size": [
+        1584,
+        713
+      ],
+      "role": "EDIT TARGET: exact current complete window, all poses, scale, camera and environment"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "bytes": 2122848,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "DIRECT own whole shared visual canon: Daniel FIRST LEFT, Petra SECOND LEFT; Spike target appearance retained"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "bytes": 44080,
+      "size": [
+        155,
+        183
+      ],
+      "role": "DIRECT own Daniel head/face/hair"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "size": [
+        166,
+        184
+      ],
+      "role": "DIRECT own Petra head/face/hair"
+    },
+    {
+      "index": 5,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Original pen TECHNIQUE ONLY; no borrowing other characters or composition"
+    }
+  ],
+  "prompt_file": "prompts/P11-canon-correction-20261215/11-P11W4-joined.txt",
+  "prompt_sha256": "69be63ad16970eb2bca2431608a62a28025a63da723d1b8d96124dbf510a3020",
+  "source_page_before_sha256": "248c05fd868e7dd725aea3260f9395b97e3d3ad317d9fcea827dd36145839b0f",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "returned-native-candidate",
+  "original_external_png": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-7aedebfb-c72e-4b03-8a2f-1b1c34ff1bfc.png",
+  "output": "04_objects/backgrounds/foglar/P11W4-backgrounds-02.png",
+  "sha256": "8a8f4742628d2bcd8bf82868e9ee00eb367a07a7cb3ec04602212f720b0492c6",
+  "native_size": [
+    1869,
+    842
+  ],
+  "mode": "RGB",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false
+}

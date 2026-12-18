@@ -1,0 +1,37 @@
+{
+  "task": "P32W2-white-base-knee-line-2026-12-17",
+  "operation": "LOCAL white-base using existing profile max-RGB neutral LUT96/240, no geometry change",
+  "actual_MODEL_calls": 0,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+  "actual_LOCAL_parent_sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+  "output": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+  "sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "recipe": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/white-base-recipe.json",
+  "profile": "docs/ink-white-base-profile.json",
+  "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "scope": "whole-scene RGB normalization; original outside-mask RGB identity NOT claimed",
+  "dark_ink_support_up_to96_exact": true,
+  "alpha_exact_everywhere": true,
+  "source_resampled": false,
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+      "sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": []
+}

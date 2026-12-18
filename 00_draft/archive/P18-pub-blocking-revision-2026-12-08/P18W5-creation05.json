@@ -1,0 +1,56 @@
+{
+  "window": "P18W5",
+  "method": "builtin fresh whole scene directly from original own canonical boards + NEW fixed-seat contact geometry/pen board; no prior scene or wrong03 input",
+  "output": "03_composition/foglar/018_019/P18W5-fixed-seats-blocking-whole-native05.png",
+  "sha256": "f973266891a5a13d852355e55e86ffbcfcc5e8c08213cf7fb7952414e71daa0e",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-22d05262-eaa4-49ac-90ae-ac418200b672.png",
+  "prompt": "prompts/P18-pub-blocking-revision-2026-12-08/P18W5-fixed-seats-revision05.md",
+  "prompt_file_sha256": "f0c8466814caeceafbb6ff5a91e1fe0b31b7217667aab290573e75ee26c46429",
+  "actual_prompt_sha256": "1c65482fdc1ce10d791a4bb26385abcc1bce0b82bda7348c4bd7548a416d1e82",
+  "direct_inputs": [
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c",
+      "role": "native own whole+SAME own head reference board; no scene or new master"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Petra03-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Petra03-whole-and-own-head-NATIVE-board01.png",
+      "sha256": "8df00667e272e44148de89cf34d0b62337f9b149acb8e612e6df0c20dcd98c91",
+      "role": "native own whole+SAME own head reference board; no scene or new master"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "role": "native own whole+SAME own head reference board; no scene or new master"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "sha256": "4ae6990a8fd88bc97f000a70bfa9ec37d9babeca60100ac05e4248ba40d40b9c",
+      "role": "native reference board ONLY: LEFT own A28, CENTER own B31, RIGHT own C25; each has own whole and head views, not additional people"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P18W5-fixed-seats-contact-geometry-pen-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/P18W5-fixed-seats-contact-geometry-pen-board01.png",
+      "sha256": "1c31c55ec2df998cf9cfc7051b53561bd38794f1db1447879761cfb09c2ce34b",
+      "role": "NEW abstract spatial/contact geometry with fixed PetraLEFT/AdelaRIGHT; actual NONCHAR pen at right, geometry colors/text are not art style"
+    }
+  ],
+  "actual_model_calls": 1,
+  "actual_image_inputs": 5,
+  "previous_people_scene_inputs": 0,
+  "native_bytes_immutable": true,
+  "author_requested_working": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "usage_counted_once": true
+}

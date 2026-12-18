@@ -1,0 +1,11 @@
+$kind: http-request
+name: 133 storyboard-save
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard'
+method: PATCH
+order: 133000
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"changes\": [{\"key\": \"{{layerKey}}\"\
+    , \"x\": 100, \"y\": 100}]\n}"

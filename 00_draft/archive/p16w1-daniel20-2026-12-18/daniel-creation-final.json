@@ -1,0 +1,113 @@
+{
+  "task": "p16w1-daniel20-2026-12-18",
+  "stage": "independent-final-from-actual-illustrated-storyboard",
+  "subject": "daniel",
+  "kind": "character",
+  "page": 16,
+  "window": 1,
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel (18 let) leží na zádech, hlava vlevo na polštáři mimo jeho vrstvu, hledí doprava vzhůru na zdravotnici. Obě kolena pokrčená, obě bosá chodidla na matraci vpravo. Bližší pravá paže volně přes hranu lehátka, prázdná ruka visí; levá paže podél vzdálenější strany trupu, dlaň zčásti zakrytá vlastním tělem. Neprůhledné bílé slipy, měkká přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.",
+    "storyboard": {
+      "width": 1410,
+      "height": 1116,
+      "image": "04_objects/daniel/storyboard/p16w1-daniel.png",
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1410,
+          "height": 1116,
+          "pose": "none",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p16w1-daniel.png",
+  "actual_parent_sha256": "a62d9e23155c12afa577ca3e886c4db2287e61f5c646b943e9adb5c7f40dc89d",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/9331ddf946f7ac6d26b6344c97122aeb572842d65eca4b996e148d751eb12d37/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/daniel-final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "a62d9e23155c12afa577ca3e886c4db2287e61f5c646b943e9adb5c7f40dc89d",
+      "bytes": 1021185,
+      "native_size": [
+        1410,
+        1116
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/daniel-final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/daniel-final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1410 × 1116 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2376 × 2233 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nDaniel (18 let) leží na zádech, hlava vlevo na polštáři mimo jeho vrstvu, hledí doprava vzhůru na zdravotnici. Obě kolena pokrčená, obě bosá chodidla na matraci vpravo. Bližší pravá paže volně přes hranu lehátka, prázdná ruka visí; levá paže podél vzdálenější strany trupu, dlaň zčásti zakrytá vlastním tělem. Neprůhledné bílé slipy, měkká přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.\nPŘÍLOHY:\n1. daniel-final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. daniel-final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. daniel-final-03-canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT LAYER: follow Image1 actual illustrated storyboard as the sole pose/layout drawing. Preserve its coherent complete shapes and owned props; all other unit descriptions below describe intended placement only, do not add another person. FULL original tent_ink is the pen family, OWN avatar identity/ordinary adult proportions only. Do not copy avatar pose/gaze or wardrobe when draft differs. No old finished scene or history is attached. No headpaste, part stretching, production resampling or invented source detail. Large quiet white planes, selective short directional hatches and lively BLACK pen, no photographic gradients, dense engraving, repeated mesh/honeycomb, lettering, frame, watermark or cream paper tint. Requested pixel/print contract above is a requirement, actual returned native dimensions are verified separately and never faked by upscaling.\nGenuine TRANSPARENT surroundings and gaps, NO white rectangle, matte halo, scene, furniture, floor shadow or other person. Skin and clothes interiors are OPAQUE WHITE/BLACK. Exactly ONE complete clothed adult18 person and only their own held props. Entire own limbs/hair/shoes or bare feet stay inside native canvas.\nDraw ONE complete fully covered ADULT18 Daniel lying SUPINE on his back, mild three-quarter side view. Head at LEFT, torso recedes to RIGHT and both knees bent UP, both bare feet resting at RIGHT on an imaginary mattress at the SAME level. Actual mattress/pillow NOT drawn in this asset. Ordinary slim soft adult body, natural head/body ratio; no giant cartoon head, muscular idealization, elongated trunk or short shins. Thick BLACK rectangular glasses, dark loose wavy hair, own20 oval face, eyes open looking up-right at the offscreen nurse, mouth closed, mildly apprehensive.\nIn storyboard coordinates1294x1216: hair/head around (150,560); neck/shoulder (245,665); torso slopes gently down-right to hips around (650,770); nearer RIGHT knee around (760,500), farther clean LEFT knee around (825,505); both shins descend to feet around (980,800) and (1030,780). Entire hair, fingers and both bare feet INSIDE canvas. Upper canvas y0..420 and far RIGHT beyond x1050 mostly EMPTY. Do not straighten knees into a standing pose.\nExactly TWO own arms: nearer anatomical RIGHT shoulder on imageLEFT bears old dry scuffs; right arm descends toward elbow around (350,810), right EMPTY relaxed hand hangs beyond imagined near mattress edge around (450,900). Farther LEFT arm lies along far side of torso on imaginary mattress; left forearm/palm partly hidden naturally behind his own trunk, not an extra hand across the chest. Draw coherent normal occlusion, no floating/disconnected hands or borrowed nurse arms. No hand on groin.\nOPAQUE WHITE briefs fully and independently cover entire pelvis/front and buttocks; intact ordinary underwear with simple seams, no hole, transparency, garment removal or exposed intimate anatomy. No black shorts or shoes from avatar. In final assembly the nurse stands in front of this covered waist, but this own layer remains fully clothed underneath that occlusion. No towel or new prop. Old dry scuffs on anatomical RIGHT shoulder/arm/flank/front-right knee/shin only; LEFT side clean. Fine BLACK hairs mainly sternum and close to BOTH nipples, sparse broad white pectoral planes; no honeycomb, gray hair, furry wings or enlarged nipples. No background, cot, pillow, other person, medical tool or shadow.\nCritical continuity: exact OWN20 face/rectangularBLACKglasses/loosewaves; fine BLACK centre+periareolar hair and sparse broad pectoral planes. TWO bent knees and TWO bare feet at same imaginary mattress level. RIGHT nearer hand hangs freely at front edge, LEFT arm along far side. Opaque intact WHITE briefs fully cover entire pelvis independently of the future nurse occlusion. No intimate detail, hole, nudity, towel, black shorts, pillow or cot in this own asset. Maintain natural adult ordinary soft slim body and BOTH long shins, never shorten legs.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "requested_resolution": {
+    "output_px": [
+      2376,
+      2233
+    ],
+    "achieved_ppi": 600.0,
+    "target_ppi": 600.0,
+    "page_dpi": 300.0,
+    "factor": 2
+  },
+  "output": "04_objects/daniel/foglar/p16w1-daniel.png",
+  "finished_scene_or_history_attached": false,
+  "status": "generated-working-P16W1-first-window-review",
+  "sha256": "a75d4062140452827c41346c9e87c27067fd3efed408457b8ed11901b4052ddc",
+  "native_size": [
+    1452,
+    1083
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-cd454d5a-cef0-422c-91d3-fd0ebedb5ebd.png",
+  "direct_input_files": 3,
+  "native_components": 3,
+  "native_bytes_alpha_immutable": true,
+  "native_resampling_pixel_alpha_edit_headpaste": false,
+  "whole_object_XML_registration": {
+    "x": 250,
+    "y": 521,
+    "scale": 0.5,
+    "rotation": 12
+  },
+  "actual_placement_PPI": 600.0,
+  "requested_pixel_print_budget_is_not_returned_proof": true,
+  "exact_new_pixels_author_approved": false,
+  "qualitative_QA": "Daniel (18 let) leží na zádech, hlava vlevo na polštáři mimo jeho vrstvu, hledí doprava vzhůru na zdravotnici. Obě kolena pokrčená, obě bosá chodidla na matraci vpravo. Bližší pravá paže volně přes hranu lehátka, prázdná ruka visí; levá paže podél vzdálenější strany trupu, dlaň zčásti zakrytá vlastním tělem. Neprůhledné bílé slipy, měkká přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek. Celá samostatná kresba z vlastního skutečného storyboardu a kánonu; přirozené proporce a úsporný tent_ink posouzeny kvalitativně. Nativní bajty a alfa nezměněné, umístění celým objektem v XML."
+}

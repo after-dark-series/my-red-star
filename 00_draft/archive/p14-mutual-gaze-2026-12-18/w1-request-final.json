@@ -1,0 +1,77 @@
+{
+  "task": "p14-mutual-gaze-2026-12-18",
+  "stage": "independent-final-Petra-from-illustrated-storyboard",
+  "page": 14,
+  "window": 1,
+  "layer_key": "P10W3-petra-own-ink-independent-active",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra, dospělá18, vlevo v předklonu; hlava vpravo, otevřené oči hledí mírně dolů doprava na sedícího Spikea. Mluví. Obě vlastní holé ruce nízko vpředu drží tři prázdné potrhané oděvy nad otevřeným pytlem: světlou košili, tmavé kraťasy s páskem a bílé slipy. Pytel patří jen samostatnému Spikeovi. Světlá košile s vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé paže a ruce, obě celé nohy. Vlastní světlé vlny v nízkém culíku, přirozené dospělé proporce, jednoduchý tent_ink.",
+    "storyboard": {
+      "width": 1410,
+      "height": 1116,
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1410,
+          "height": 1116,
+          "pose": "bending",
+          "facing": "right"
+        }
+      ],
+      "image": "04_objects/petra/storyboard/p14w1-petra.png"
+    }
+  },
+  "exported_manifest": "cache/creation-inputs/220b3e1c28b39f901b94a8227c8617c9a931e7554ce29617b331b10cba1a7968/generation-inputs.json",
+  "actual_MODEL_parent": "04_objects/petra/storyboard/p14w1-petra.png",
+  "actual_parent_sha256": "1260cc19ebf7f4acb5788ad25ce8e63a005cbf5a651e69556b3176fc15f09ddb",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/0ea0436ab30a145e96878800fe09bb67df40702c86ecaa8d1c795e620e63ae55/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w1-final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "1260cc19ebf7f4acb5788ad25ce8e63a005cbf5a651e69556b3176fc15f09ddb",
+      "bytes": 1586186,
+      "native_size": [
+        1410,
+        1116
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w1-final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w1-final-03-canon-petra.png",
+      "role": "avatar:petra",
+      "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+      "bytes": 382297,
+      "native_size": [
+        295,
+        874
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku petra (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nPetra, dospělá18, vlevo v předklonu; hlava vpravo, otevřené oči hledí mírně dolů doprava na sedícího Spikea. Mluví. Obě vlastní holé ruce nízko vpředu drží tři prázdné potrhané oděvy nad otevřeným pytlem: světlou košili, tmavé kraťasy s páskem a bílé slipy. Pytel patří jen samostatnému Spikeovi. Světlá košile s vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé paže a ruce, obě celé nohy. Vlastní světlé vlny v nízkém culíku, přirozené dospělé proporce, jednoduchý tent_ink.\nPŘÍLOHY:\n1. w1-final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. w1-final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. w1-final-03-canon-petra.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL: ONE independent fictional ADULT18 Petra character layer, genuine TRANSPARENT background. Outside silhouette and gaps truly transparent; skin/clothes interiors opaque white and black. No white rectangle, matte halo, scene, grass, other person, text, frame or floor shadow. Use this actual illustrated storyboard as the drawing target; preserve its entire pose, owned hands/props, layout, natural adult proportions and complete shoes. Own canonical avatar is identity/body/hair/clothes only, do not copy its pose or gaze. FULL tent_ink is primary sparse drawing style only. One coherent whole drawing; no headpaste, part stretching, added hands, body idealization or enlarged cartoon head.\nGAZE CORRECTION IS ESSENTIAL: open eyes looking to imageRIGHT and slightly DOWN at the eyes of the offscreen seated man. Maintain a real readable iris/pupil within each visible eye. No gaze toward viewer, above horizon or down at clothing. Head gently pitched down, own face and nose recognizable. Light wavy hair, loose front curl and LOW ponytail, slim ordinary adult body. Small speaking mouth, restrained friendly attentive expression, not a grin. Keep light two-pocket rolled-sleeve shirt, dark neckerchief with two tails, dark belt/rectangular buckle and opaque dark skirt, white canvas lace-up shoes.\nEconomical original tent_ink contours, broad white planes, sparse short directional hatch groups, dark cloth with directional fold hatches and white gaps. No heavy engraving, regular grid/honeycomb, photorealism, lettering, signatures, repetitive fake logos, sepia or paper tint. No unrelated accessories, watch or glasses. Current finished artwork and old history are NOT attached; fresh native uses only this illustrated storyboard + concise draft + FULLPEN + own current canon.\nP14W1: bend toward RIGHT, both full arms and hands lower the THREE EMPTY torn garments (shirt, dark belted shorts and WHITE briefs) as ONE hanging bundle toward an offscreen bag. Keep the empty briefs nestled/attached under the held clothes bundle, no free-floating or disconnected third garment. No sack, bag rim, bench or partner in this layer. Aim eyes DOWN-RIGHT about14degrees, as if to a partner a little below and well to the right, not toward the floor. Keep the entire figure and garments on the LEFT of the same landscape storyboard canvas with broad empty RIGHT margin. Preserve head, hand, cloth and shoe positions of the storyboard.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "output": "04_objects/petra/foglar/p14w1-petra-10.png",
+  "finished_scene_attached": false
+}

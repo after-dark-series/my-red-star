@@ -1,0 +1,66 @@
+{
+  "author_exact": "Oba také z profilu a větší vana, udrž jeho oděrky",
+  "operation": "MODEL correction: BOTH true side profiles, larger/roomier adult tub, Daniel RIGHT dry abrasions retained; both legs inside and close to Adela",
+  "prompt": "prompts/Bath-both-profiles-larger-tub-abrasions-2026-12-15/edit05.txt",
+  "prompt_sha256": "e529b3f5507a4fc8d19154fbf29919fb887c2de34af6ec4652c65f689c03668b",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/Bath-next-Daniel-side-profile-both-legs-inside-native04.png",
+      "role": "exact last-shown whole04 actual EDIT parent, injury/scene continuity",
+      "sha256": "638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "role": "SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling; two original native components",
+      "sha256": "e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb",
+      "size": [
+        440,
+        240
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "role": "actual adult metal tub shape/proportions ONLY, larger interpretation requested",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "size": [
+        891,
+        900
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "requested_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "native_component_sources": 6,
+  "head_board_recipe": "00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json",
+  "MODEL_preprocessing_calls": 0,
+  "actual04_EDIT_parent": true,
+  "previous_calls_not_recounted": true,
+  "unplaced_review": true
+}

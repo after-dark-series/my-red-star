@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/P9W5-selected-pose-upper-brief-edge-erased-PythonLOCAL02.png",
+  "source_sha256": "27881b6e0f84a8236b9edfa9f97b613e1d2f316f94cd659934263264850a16ca",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/waist-junction-AA-refinement-target-native-L.png",
+  "mask_input_sha256": "c7cd0559d5a3511ba217a7e7d799e5e9d47ce9c1deadbbc12164f31ebe041034",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/waist-junction-body-outer-core-protect-native-L.png",
+      "sha256": "eff4c43069d445d68e3e4a11b4c22bb870d71e9b8b486255ec91ef17471bde6a"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    995,
+    696,
+    1261,
+    760
+  ],
+  "changed_pixels": 63,
+  "output": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/P9W5-selected-pose-upper-brief-edge-cleaned-PythonLOCAL03.png",
+  "output_sha256": "4ca1cfdb518e4c80e445fe41ec7b2b2ff5016d078ce2f08fcbb275b3264769b8",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/waist-junction-AA-effective-native-L.png",
+  "effective_mask_sha256": "1d27a41e8370c8322c663372eeadbce80e7b3703717a05f69e35a6da424c260f",
+  "effective_mask_bbox": [
+    995,
+    696,
+    1261,
+    761
+  ]
+}

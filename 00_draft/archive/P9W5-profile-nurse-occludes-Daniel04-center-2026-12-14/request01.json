@@ -1,0 +1,58 @@
+{
+  "task": "P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14",
+  "attempt": 1,
+  "created_at_utc": "2026-12-14T09:39:41.451739+00:00",
+  "author_request": "Hlavná má postav sestru ze profilu a tím ji zakryje jako prostředek toho daného.",
+  "interpreted_scope": "Upright fully clothed nurse in true LEFT-facing side profile, later placed over center/groin of same exact Daniel04; keep comparable height and visible own face/RIGHT flank",
+  "mode": "built-in image_gen independent nurse pose edit; then native whole-layer composition",
+  "prompt": "prompts/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/01-own-nurse15-true-left-profile-independent.txt",
+  "prompt_sha256": "4ac90a1adcc19ec88481f6ec5b91085bb8cbc389ae183d37d6891c73683d17e8",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "original pen technique only"
+    },
+    {
+      "path": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+      "sha256": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+      "role": "actual existing rear nurse pose edit target; change to true side profile"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "role": "direct own whole nurse15 identity and uniform"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "role": "same own approved nurse15 head"
+    }
+  ],
+  "Daniel_MODEL_input": false,
+  "Daniel_local_operand": {
+    "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+    "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+    "whole_position": [
+      0,
+      0
+    ],
+    "whole_scale": 1,
+    "rotation_degrees": 0,
+    "full_native_PNG_member_byteexact": true,
+    "all_source_rows_and_canvas_retained": true
+  },
+  "transparent_background": true,
+  "activation": false,
+  "status": "successful independent profile; whole-layer placement QA in progress",
+  "submitted_prompt_sha256": "4ac90a1adcc19ec88481f6ec5b91085bb8cbc389ae183d37d6891c73683d17e8",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27368-2178-7ae0-af2c-0b90d03d1c9a/exec-fb435d9d-b237-4010-bd2c-2cc20deec5b2.png",
+  "native_output": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-left-profile-independent-native01.png",
+  "native_sha256": "4c5eeda0ba6c66c73b3e1f4734662c3757675c690e790c2a9d23dcfe1e6e8044"
+}

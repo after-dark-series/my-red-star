@@ -1,0 +1,61 @@
+{
+  "operation": "lossless native member crops and SAME head placements; no resizing, drawing, pixel repair or model",
+  "output": "cache/codex/P9W1-tent-ink-three-cast-soft-abdomen-TEMP-2026-12-10/current-Daniel-Petra-whole-and-SAME-heads-lossless-board.png",
+  "sha256": "b41cd1c3994ad64a5a627fee88c65e9de11a71a3389b8226559c3cf7117a2049",
+  "operations": [
+    {
+      "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "crop": [
+        170,
+        60,
+        452,
+        977
+      ],
+      "destination": [
+        0,
+        24
+      ],
+      "resampling": false,
+      "role": "daniel own whole member"
+    },
+    {
+      "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "crop": null,
+      "destination": [
+        640,
+        24
+      ],
+      "resampling": false,
+      "role": "daniel SAME own head"
+    },
+    {
+      "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "crop": [
+        435,
+        103,
+        730,
+        977
+      ],
+      "destination": [
+        306,
+        24
+      ],
+      "resampling": false,
+      "role": "petra own whole member"
+    },
+    {
+      "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "crop": null,
+      "destination": [
+        824,
+        24
+      ],
+      "resampling": false,
+      "role": "petra SAME own head"
+    }
+  ]
+}

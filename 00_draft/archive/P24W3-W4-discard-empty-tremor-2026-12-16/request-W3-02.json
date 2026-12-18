@@ -1,0 +1,58 @@
+{
+  "window": "P24W3",
+  "previous_scene_picture_input": true,
+  "previous_scene_role": "accepted P23W5 glass/own-arm/costume context, NOT edit parent or identity authority",
+  "actual_input_files": 4,
+  "component_sources": 7,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "author_exact": "OK, pojďme dál s kresbami. Začni tím, jak Daniel odhodí půllitr, a pak detailem prázdné ruky, která se mu třese.",
+  "activation": false,
+  "review_candidate": true,
+  "operation": "builtin EDIT actual W3-01 parent: remove wrong interior cues, exterior bare plaster only",
+  "actual_MODEL_parent": "03_composition/foglar/024_025/P24W3-Daniel-discards-broken-mug-outside-native01.png",
+  "prompt": "prompts/P24W3-W4-discard-empty-tremor-2026-12-16/P24W3-exterior-bare-plaster-background-EDIT-native02.md",
+  "prompt_sha256": "83099d99086858b37ca1d6ccaa5b1858a3a914924733f1b5816f5146f84fb67d",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/024_025/P24W3-Daniel-discards-broken-mug-outside-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P24W3-W4-discard-empty-tremor-2026-12-16/inputs/editW3-1-P24W3-Daniel-discards-broken-mug-outside-native01.png",
+      "sha256": "3bd3f352a31c8fc1cfccdceec06bb5f10e4e60a1bf25dbb8184a18cda3d1c79a",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "ACTUAL W3-01 MODEL edit parent; preserve own arm/throw/glass/costume, change background only"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P24W3-W4-discard-empty-tremor-2026-12-16/inputs/editW3-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "role": "CURRENT own Daniel WHOLE+SAME head, two existing native components; ordinary18 adult build, no new identity"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P24W3-W4-discard-empty-tremor-2026-12-16/inputs/editW3-3-hospoda-room-canon-reference-LOCAL05.png",
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+      "native_size": [
+        2200,
+        2620
+      ],
+      "role": "Mandatory FULL existing ROOM, three native panels, continuity only; close outside wall leaves interior offscreen"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P24W3-W4-discard-empty-tremor-2026-12-16/inputs/editW3-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN PRIMARY technique only, including original figure/cloth strokes; no medical cast/story/props/paper tint"
+    }
+  ],
+  "internal_parent_QA": "W3-01 release clear but background borrowed interior window/wainscot; retained internal QA, not author rejected"
+}

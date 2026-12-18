@@ -1,0 +1,56 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "builtin EDIT exact03: ONLY existing Daniel LEFT resting arm/hand moves naturally in front of opaque white swim briefs; RIGHT gesture and scuffs unchanged",
+  "output": "03_composition/foglar/010_011/P10W6-current-canonA-left-hand-over-swim-briefs-native04.png",
+  "sha256": "7386199ce09690275e32f4423e75b796b229fee89cc16571b6869ecdbbdba325",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-788e9826-3053-4fd5-aeb1-1618a136fa39.png",
+  "prompt": "prompts/P10W6-Daniel-left-hand-over-swim-briefs-2026-12-15/P10W6-Daniel-left-hand-over-swim-briefs-native04.md",
+  "prompt_sha256": "54aed32fbf8a2817a1e49052e26737def995c738026e02f6146d3edb9a2f31d9",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/010_011/P10W6-current-canonA-white-swim-briefs-native03.png",
+      "sha256": "dcd0dc3532c016df6812f75134ea27433fa94f842f6a6c84802dca3e8bca4e3e",
+      "role": "exact last-shown whole03 actual MODEL parent; ONLY move Daniel existing LEFT resting hand in front of opaque white swim briefs",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-left-hand-over-swim-briefs-2026-12-15/inputs04/01-P10W6-current-canonA-white-swim-briefs-native03.png"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-left-hand-over-swim-briefs-2026-12-15/inputs04/02-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "role": "CURRENT approved shared WHOLE A plus SAME own D/P/S native heads: Daniel FIRST/Petra SECOND/Spike FOURTH; Adela THIRD unused"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-left-hand-over-swim-briefs-2026-12-15/inputs04/03-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "role": "CURRENT approved own nurse15 WHOLE and SAME head"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-left-hand-over-swim-briefs-2026-12-15/inputs04/04-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "actual original PEN technique only"
+    }
+  ],
+  "actual_MODEL_parent": "03_composition/foglar/010_011/P10W6-current-canonA-white-swim-briefs-native03.png",
+  "parent_sha256": "dcd0dc3532c016df6812f75134ea27433fa94f842f6a6c84802dca3e8bca4e3e",
+  "parent_kind": "actual exact whole03 MODEL parent; targeted existing Daniel LEFT hand/forearm in front of opaque white swim briefs",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 4,
+  "native_component_sources": 8,
+  "MODEL_preprocessing_calls": 0,
+  "both_existing_boards_reused_byteexact": true,
+  "earlier_P10_attempts_NOT_recounted": true,
+  "native_bytes_alpha_hiddenRGB_exact_to_returned": true,
+  "production_native_pixel_alpha_resampling_headpaste": false,
+  "visual_QA": "Four own young adults and shirt-loan/nurse-table scene retained qualitatively. Daniel existing anatomical LEFT forearm bends naturally inward, LEFT hand rests in front of opaque WHITE swim-brief front panel, fingers down/back of hand visible; original left-thigh hand placement removed, no duplicate hand. Left elbow sleeve naturally bunched/rolled with the changed pose. Same open plaid shirt/bare ordinary chest/white classic swim briefs, Spike light drawstring shorts unchanged. Anatomical RIGHT gesturing arm and RIGHT knee/shin image LEFT retain dry scuffs; moved LEFT arm/hand and other leg clean. Other people/room/pose qualitative, no calibrated hidden anatomy or other-person pixel identity claim. Native has no lettering; original two editable bubbles/dialogues retained separately.",
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

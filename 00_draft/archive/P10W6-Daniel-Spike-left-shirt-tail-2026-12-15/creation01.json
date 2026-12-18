@@ -1,0 +1,56 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "builtin EDIT independent pair02: move LEFT-IN-IMAGE lower shirt tail slightly outward off outer upper thigh; centre stays covered by original hand and other opaque shirt tail",
+  "output": "04_objects/daniel/foglar/P10W6-Daniel-Spike-left-shirt-tail-off-thigh-isolated-native03.png",
+  "sha256": "0fea208e8d2fe18641699031bced4dd93bb9d6bda92cdcdb1075599e5119d4a9",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-19cc100d-f20f-413c-ae9c-f0f4cd8ecf7c.png",
+  "prompt": "prompts/P10W6-Daniel-Spike-left-shirt-tail-2026-12-15/P10W6-Daniel-Spike-left-shirt-tail-off-thigh-native03.md",
+  "prompt_sha256": "f864453d3bfea7c25e672ead59eebaa064c1e6e328bec19aae0e7561ecc0267e",
+  "direct_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P10W6-Daniel-Spike-covered-lap-isolated-native02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-left-shirt-tail-2026-12-15/inputs/01-P10W6-Daniel-Spike-covered-lap-isolated-native02.png",
+      "sha256": "d0156e6549ef713b4a73eb6743fe7b61fba29da325ddc9e3c10ea7a2d85570d0",
+      "bytes": 1097943,
+      "role": "ACTUAL returned native transparent joined Daniel+Spike pair02 EDIT parent; ONLY left-in-image shirt tail slightly off outer upper thigh, central lap stays covered"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-left-shirt-tail-2026-12-15/inputs/02-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "role": "CURRENT approved own identity shared WHOLE/SAME native D/P/S heads board reused; Daniel FIRST LEFT / Spike FOURTH RIGHT, own heads lowerLEFT / lowerRIGHT, women unused"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-left-shirt-tail-2026-12-15/inputs/03-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL actual original PEN technique only"
+    }
+  ],
+  "actual_edit_parent": "04_objects/daniel/foglar/P10W6-Daniel-Spike-covered-lap-isolated-native02.png",
+  "parent_sha256": "d0156e6549ef713b4a73eb6743fe7b61fba29da325ddc9e3c10ea7a2d85570d0",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 3,
+  "native_component_sources": 6,
+  "MODEL_preprocessing_calls": 0,
+  "unplaced": false,
+  "proposal": true,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "native_bytes_exact_to_returned": true,
+  "native_alpha_pixel_edit_resampling_headpaste": false,
+  "visual_QA": "ONE independent joined Daniel+Spike pair only on native true transparency, no women/environment/props. Image-left lower plaid shirt tail extends outward and downward beside the outer thigh compared with parent02; ordinary upper thigh is less covered by that side flap, while the centre of lap remains concealed by same LEFT hand and opaque central/right shirt fabric. No sensitive anatomy visible. Four own arms/hands, shirt held at both shoulders, RIGHT gesturing arm/knee/shin scuffs retained qualitatively, LEFT limbs clean; Spike opaque drawstring shorts/shoes. Entire MODEL return is qualitative, no other-person or body/cloth pixel identity claim, no calibrated movement or hidden clothing/anatomy determination. Feet tightly touch lower native canvas boundary. Original alpha preserved including native partially transparent edge/low-alpha speckle, no threshold/retouch. New whole independent contact group, not a whole-page composition or exact extraction. One actual successful call; all earlier calls not recounted."
+}

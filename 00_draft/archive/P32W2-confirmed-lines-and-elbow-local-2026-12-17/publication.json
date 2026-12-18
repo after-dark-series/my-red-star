@@ -1,0 +1,59 @@
+{
+  "status": "DISABLED_REVIEW_SAVED",
+  "candidate": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+  "layer_key": "P32W2-next-confirmed-under-arm-lines-clean-review-LOCAL22",
+  "actual_MODEL_calls": 0,
+  "new_MODEL_snapshots": 0,
+  "new_LOCAL_snapshots": 1,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-Adela-under-arm-two-lines-LOCAL21.png",
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-Adela-under-arm-two-lines-LOCAL21.png",
+      "sha256": "11de2e6518ecdb38926918a87f8262fad048a1e378fd4a9454dbea6a29aab9b0",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "live_selection_unchanged": true,
+  "new_native_resampling_or_anatomy": false,
+  "changed_pixels": 537,
+  "changed_bbox": [
+    771,
+    414,
+    953,
+    503
+  ],
+  "changes": {
+    "orchestrator/raster_provenance.xml": {
+      "before_sha256": "63d2c3f8ca4f823fe9d2e6fe9b947f88f289560c4888c439cf461d64d91b9e6c",
+      "after_sha256": "5dbb300d34b95b0e16b5e31f51a6a2fea4451b20a8218aca2ab806b2f4df780b"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before_sha256": "f9c96880b70dcf18ef096c9129d5e4b49cccac82e19553ea8fb8468d380d9b33",
+      "after_sha256": "9ce26a56bd67af59da5b017699d5a0b354310fb7169525b2d0f47ea4e9c2701a"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before_sha256": "c464dab962dd96d4d2eea827bff3b0785d54812a1050836d08695a066fc68bae",
+      "after_sha256": "480c8efd395a1ec559ccb4e19f1a39183cff537fed97d79ba889bf08e3fd74e4"
+    },
+    "02_pages/page32.xml": {
+      "before_sha256": "2ee4ed8b032ce9133f4e9151a16c9555a6212cb61388b607c3379befb077a605",
+      "after_sha256": "d7e14e7c63759d05f92dd3000bf69e6b214cd6810d9b4fc62da507c028274911"
+    }
+  }
+}

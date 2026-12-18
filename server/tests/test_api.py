@@ -89,7 +89,8 @@ class ApiTests(unittest.TestCase):
         with TestClient(create_app(self.root, {}, service=self.service, definition=definition),
                         base_url='http://127.0.0.1:8770') as client:
             self.assertEqual(client.post('/chapter/1/split', json={'dry_run': True}).status_code, 200)
-            self.assertEqual(client.post('/chapter/1/pages', json={}).status_code, 404)
+            # The broad read-only artwork route still matches this three-part path.
+            self.assertEqual(client.post('/chapter/1/pages', json={}).status_code, 405)
             self.assertEqual(client.post('/chapter/1/split', json={'page_count': 3}).status_code, 400)
         self.factory.assert_not_called()
 
@@ -98,7 +99,18 @@ class ApiTests(unittest.TestCase):
         operations = {(method, path) for path, item in spec['paths'].items()
                       for method in item if method != 'parameters'}
         base = '/page/{page}/window/{window}'
-        self.assertEqual(operations, {
+        style_operations = {(method, base+'/'+style+suffix)
+            for style in ('storyboard','watercolor','foglar')
+            for method,suffix in (('get',''),('post',''),('patch',''),
+                ('get','/image'),('delete','/image'),('post','/preview'),
+                ('get','/preview-stack'),('get','/preview-stack/image'),('patch','/visibility'))}
+        self.assertEqual(operations, style_operations | {
+            ('get', '/paper-filter'), ('patch', '/paper-filter'),
+            ('get', base+'/creation'), ('put', base+'/creation'),
+            ('post', base+'/creation/preview'), ('get', base+'/creation/inputs'),
+            ('get', '/{style}/{object_id}/{variant}'),
+            ('get', '/{style}/{object_id}'),
+            ('get', '/{style}/{object_id}/page/{page}/window/{window}'),
             ('get', '/export'), ('get', '/{profile}/export'),
             ('get', '/export/index'), ('post', '/export/txt/download'),
             ('post', '/export/pdf/download'),
@@ -150,7 +162,7 @@ class ApiTests(unittest.TestCase):
                      '/openapi.json', '/ui/', '/page/1/window/1/collage', '/page/1/window/1/objects', '/page/1/window/1/object', '/page/1/window/1/png'):
             # Unknown one-segment paths now fail the profile enum validation.
             self.assertEqual(self.client.get(path).status_code, 400 if path.rstrip('/').count('/') == 1 else 404, path)
-        self.assertEqual(self.client.get('/chapter/1/pages').status_code, 405)
+        self.assertEqual(self.client.get('/chapter/1/pages').status_code, 400)
         self.assertEqual(self.client.post('/page/1/window/1/object/eli', json={}).status_code, 400)
 
     def test_invalid_inputs_are_rejected_before_client(self):

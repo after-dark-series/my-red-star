@@ -1,0 +1,53 @@
+{
+  "shared_frame_layout": {
+    "backgrounds": {
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "rotation": 0
+    },
+    "petra": {
+      "x": 870,
+      "y": 0,
+      "scale": 0.58,
+      "rotation": 0,
+      "clip_y1": 588
+    },
+    "nurse": {
+      "x": 354,
+      "y": -60,
+      "scale": 0.9,
+      "rotation": -15
+    },
+    "daniel": {
+      "x": -55,
+      "y": 145,
+      "scale": 0.84,
+      "rotation": 12
+    },
+    "lettering_dx": 0
+  },
+  "units": {
+    "backgrounds": {
+      "key": "P16W1-backgrounds-raised-130",
+      "image": "04_objects/backgrounds/foglar/p16w1-backgrounds-130.png",
+      "minimum_effective_ppi": 326.7902274641955
+    },
+    "petra": {
+      "key": "P16W1-petra-decomposition-100",
+      "image": "04_objects/petra/foglar/p16w1-petra-100.png",
+      "minimum_effective_ppi": 563.2925472747497
+    },
+    "daniel": {
+      "key": "P16W1-daniel-underwear-gaze-current",
+      "image": "04_objects/daniel/foglar/p16w1-daniel-60.png",
+      "minimum_effective_ppi": 389.1534391534392
+    },
+    "nurse": {
+      "key": "P16W1-nurse-decomposition-100",
+      "image": "04_objects/nurse/foglar/p16w1-nurse-100.png",
+      "minimum_effective_ppi": 363.2022471910112
+    }
+  },
+  "height_reference": "P16W2 visual continuity; rear mattress in ENV130 y~587 vs old80 y~807, floor y~1140 stays fixed."
+}

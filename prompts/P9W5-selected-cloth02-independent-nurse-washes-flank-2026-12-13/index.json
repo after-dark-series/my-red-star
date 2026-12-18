@@ -1,0 +1,78 @@
+{
+  "task": "P9W5-selected-cloth02-independent-nurse-washes-flank-2026-12-13",
+  "mode": "built-in image_gen for independent nurse; LOCAL composition only after generation",
+  "author_request": "Pouzij ten predchozi, kde ma Daniel viditelne boky a umisti pred nej v samostatne vrstve nurse, ktera bok omyva",
+  "selected_Daniel_native": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+  "selected_Daniel_native_sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+  "selected_Daniel_white": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+  "selected_Daniel_white_sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+  "selected_Daniel_version": "Previous cloth02 with visible hips; not later gravity-only cloth",
+  "selected_Daniel_source_pixels_must_remain_exact": true,
+  "calls": [
+    {
+      "attempt": 1,
+      "prompt": "prompts/P9W5-selected-cloth02-independent-nurse-washes-flank-2026-12-13/01-own-nurse15-independent-foreground-washes-previous-cloth02-RIGHT-flank.txt",
+      "prompt_file_sha256": "7065ff9af4cb47b3348a539ee3b522daf300756771cc294e510038de7134816f",
+      "submitted_prompt_sha256": "aa6990731d36467d3cafcc87b22c218ea7b0844940bf0411ded65b99fafc3cb8",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15"
+        }
+      ],
+      "status": "successful-unplaced",
+      "native_output": "cache/codex/P9W5-selected-cloth02-independent-nurse-washes-flank-2026-12-13/P9W5-own-nurse15-washes-selected-cloth02-independent-native01.png",
+      "native_sha256": "94236e9eb4fc96086035e51da897b8e2c90677aa92f6c79e7da570ea55a9434a",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-f941c728-9c94-4b3c-9a1a-911f4fa74775.png",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Own nurse15 whole independent figure/two own gloves/ONE sponge, no patient strip. Actual contact points and whole translations evaluated after generation; requested coords are guide only."
+    }
+  ],
+  "actual_calls": 1,
+  "actual_direct_image_uses": 4,
+  "activation": false,
+  "author_new_nurse_pixel_approval": false,
+  "global_canon_changed": false,
+  "production_print_approval": false,
+  "final_nurse_native": "cache/codex/P9W5-selected-cloth02-independent-nurse-washes-flank-2026-12-13/P9W5-own-nurse15-washes-selected-cloth02-independent-native01.png",
+  "author_feedback": "Author rejects front/profile nurse blocking: nurse must show BACK to reader, foreground body occludes original towel completely while washing RIGHT flank. Daniel selected cloth02 stays exact.",
+  "interrupted_for_blocking_correction": true,
+  "prior_study_placement": {
+    "canvas": [
+      1254,
+      1254
+    ],
+    "Daniel": [
+      0,
+      100
+    ],
+    "nurse": [
+      -90,
+      0
+    ],
+    "unscaled": true,
+    "review_only": true,
+    "not_activated": true
+  }
+}

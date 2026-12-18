@@ -1,0 +1,34 @@
+{
+  "task": "P9W5-nurse-overlap-follows-cloth-2026-12-13",
+  "author_request": "Prior nurse occludes too much; foreground edges should approximately align with cloth edges",
+  "mode": "LOCAL whole-layer composition only",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "actual_LOCAL_white_base_calls": 0,
+  "actual_LOCAL_erases": 0,
+  "local_operands": [
+    {
+      "path": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+      "sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55"
+    },
+    {
+      "path": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+      "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8"
+    }
+  ],
+  "source_creation_history": "Existing same-axis nurse has TWO actual builtin calls/TEN direct file uses; NOT recounted here",
+  "prior_task": "prompts/P9W5-same-axis-upright-nurse-2026-12-13/index.json",
+  "final_status": "UNPLACED LOCAL02 nurse shifted80px right, review pending",
+  "final_ORA": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-shift-right-two-editable-layers-LOCAL02.ora",
+  "final_review": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-shift-right-review-LOCAL02.png",
+  "Daniel_standalone_review": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-Daniel-alone-original-crop-review.png",
+  "placement_record": "00_draft/archive/P9W5-nurse-overlap-follows-cloth-2026-12-13/placement-final.json",
+  "activation": false,
+  "source_Daniel_pixel_edits": 0,
+  "nurse_native_pixel_alpha_edits": 0,
+  "global_canon_changed": false,
+  "production_print_approval": false,
+  "prior_final_ORA": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-cloth-edge-overlap-two-editable-layers01.ora",
+  "prior_final_review": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-cloth-edge-overlap-review01.png",
+  "latest_local_operation": "00_draft/archive/P9W5-nurse-overlap-follows-cloth-2026-12-13/verification-shift-right-LOCAL02.json"
+}

@@ -1,0 +1,112 @@
+{
+  "key": "P31W1",
+  "window": "P31W1",
+  "page": 31,
+  "parent": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+  "parent_sha256": "bc732ddbca7b326c2c352bb686487f683f529cb8e275c021b823b8a29b4338fe",
+  "native_size": [
+    1488,
+    1057
+  ],
+  "mode": "RGB",
+  "transparent": false,
+  "bbox": [
+    0,
+    0,
+    1488,
+    1057
+  ],
+  "old_layer": {
+    "key": "P31W1-story-canon-fix-01",
+    "id": "P31W1-story-canon-fix-01",
+    "window": "P31W1",
+    "image": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+    "x": "130.0",
+    "y": "109.0",
+    "scale": "1.0",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Současný vlastní kánon — celá pracovní kresba"
+  },
+  "layer_XML": "<layer key=\"P31W1-story-canon-fix-01\" id=\"P31W1-story-canon-fix-01\" window=\"P31W1\" image=\"03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png\" x=\"130.0\" y=\"109.0\" scale=\"1.0\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Současný vlastní kánon — celá pracovní kresba\"><nativeSize width=\"1488\" height=\"1057\" /><clip x0=\"106\" y0=\"91\" x1=\"1642\" y1=\"1184\" /></layer>\n",
+  "geometry_XML": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"106\" y=\"91\" />\n        <size width=\"1536\" height=\"1093\" />\n        <clip x0=\"106\" y0=\"91\" x1=\"1642\" y1=\"1184\" />\n      </geometry>\n      ",
+  "description": "Večer u chalupy: Adéla u ruční pumpy a Daniel na suché podlaze kůlny napouštějí vanu kbelíkem. Adéla se zeptá A ty?, Daniel připomene svůj dosavadní zákaz koupání. Proto zůstává zcela mimo vanu; nevymýšlí se nové uzdravení. Současné vlastní podoby, běžné neprůhledné plavky, Daniel měkký trup a staré pravé oděrky/levá čistá.\n\nPracovní celá kresba podle současných vlastních WHOLE/SAME referencí a plného původního pera. Kvalitativní podoba a anatomie byly zkontrolovány, nativní PNG/alfa beze změny. Zadání Oprav to dovoluje pracovní nasazení; nejde o nové přesné autorské ani tiskové schválení.",
+  "whole": true,
+  "owners": [
+    {
+      "owner": "backgrounds",
+      "key": "P31W1-story-canon-fix-native01",
+      "members": []
+    }
+  ],
+  "members": [
+    "daniel"
+  ],
+  "status": "PENDING",
+  "operation": "builtin whole native unit EDIT to exact author-approved own Daniel15",
+  "actual_MODEL_parent": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P31W1-1-P31W1-story-canon-fix-native01.png",
+      "sha256": "bc732ddbca7b326c2c352bb686487f683f529cb8e275c021b823b8a29b4338fe",
+      "native_size": [
+        1488,
+        1057
+      ],
+      "bytes": 3697870,
+      "role": "ACTUAL WHOLE TARGET / immutable current native object or fused scene; source pose, crop, contacts and wardrobe",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P31W1-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "native_size": [
+        1344,
+        1536
+      ],
+      "bytes": 1405290,
+      "role": "EXACT author-approved15 own Daniel WHOLE+SAME HEAD, two unscaled native views; identity/proportions/chest-hair only, NOT standing pose or injuries/outfit",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P31W1-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "native_size": [
+        557,
+        1000
+      ],
+      "bytes": 469896,
+      "role": "Own Adela WHOLE+SAME HEAD identity only, keep her unchanged;2 native components",
+      "native_components": 2
+    },
+    {
+      "index": 4,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P31W1-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, medium only; never its characters, poses or tent scene",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 6,
+  "prompt": "prompts/Daniel-approved15-all-depictions-2026-12-17/P31W1-EDIT-whole-specific.txt",
+  "prompt_sha256": "cda679ea1def610489165d05c29be3585f7ce7a576ddcb44af10bbd5b2cf97bb",
+  "new_pixels_author_approved": false,
+  "working_activation_authorized": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "scene_context_policy": "actual visible whole target only, historical descriptions excluded to avoid scene transfer"
+}

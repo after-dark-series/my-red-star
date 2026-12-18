@@ -19,10 +19,12 @@ test('page opens the parent chooser and last selected mode controls the saved pa
   await page.getByRole('link',{name:'Otevřít okno 1',exact:true}).click();
   await expect(page).toHaveURL(/\/window\/1$/);
   await expect(page.getByRole('navigation',{name:'Vybrat pracovní režim'})).toBeVisible();
-  await expect(page.getByRole('link',{name:'Layers Naposledy použito',exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Foglar Vrstvy · Foglar',exact:true})).toHaveAttribute('href',`/${profile}/page/12/window/1/foglar`);
+  await expect(page.locator('[data-source-mode="composition"]')).toHaveCount(1);
   expect(await saved(request)).toEqual(before);
   await expect(page.locator('.window-reader')).toHaveCount(0);
-  await page.getByRole('link',{name:/^Layers/}).click();await ready(page);
+  await page.getByRole('link',{name:/^Foglar/}).click();await ready(page);
+  await expect(page).toHaveURL(/\/window\/1\/foglar$/);
   await expect(page.getByRole('link',{name:'Vybrat režim okna',exact:true})).toBeInViewport({ratio:1});
   await expect(page.locator('.workspace-tabs')).toHaveCount(0);
   await expect(page.locator('.layer-track .layer-brightness')).toHaveCount(0);
@@ -42,7 +44,7 @@ test('page opens the parent chooser and last selected mode controls the saved pa
   await page.getByRole('link',{name:'Otevřít okno 1',exact:true}).click();
   await expect(page.getByRole('link',{name:'Composition Naposledy použito',exact:true})).toBeVisible();
   expect(await saved(request)).toEqual(switched);
-  await page.getByRole('link',{name:/^Layers/}).click();await ready(page);
+  await page.getByRole('link',{name:/^Foglar/}).click();await ready(page);
   expect(writes).toHaveLength(2);
   const restored=await saved(request);
   expect(restored.layers.bedroom).toBe(true);expect(restored.layers.composition).toBe(false);

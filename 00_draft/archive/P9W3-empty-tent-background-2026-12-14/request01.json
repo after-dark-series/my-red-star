@@ -1,0 +1,43 @@
+{
+  "task": "P9W3-empty-tent-background-2026-12-14",
+  "attempt": 1,
+  "author_request": "P9W3 doplnit pozadí",
+  "mode": "RGB",
+  "scope": "ONLY independent empty tent background. Existing joined Daniel/nurse/basin native/alpha/whole transform protected.",
+  "prompt": "prompts/P9W3-empty-tent-background-2026-12-14/01-empty-canonical-tent-close-background.txt",
+  "prompt_sha256": "b72a441126558752ad3e9f84decd43dbe7ab75b8c13c2d660b44c11aa150144e",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "original pen only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "role": "DIRECT own approved EMPTY canonical tent architecture/inventory"
+    }
+  ],
+  "transparent_background": false,
+  "foreground_people_or_clinical_image_attached_to_generation": false,
+  "status": "successful ACTIVE author-requested independent background; exact new pixels pending author review",
+  "created_at_utc": "2026-12-14T12:43:21.904622+00:00",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 2,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2743e-788b-7181-8806-b695036eff78/exec-cc657538-6a3c-4100-b17a-b60befcee294.png",
+  "project_native": "04_objects/tent/foglar/P9W3-empty-tent-close-background-native01.png",
+  "native_export": "exports/P9W3-empty-tent-background-2026-12-14/P9W3-empty-tent-background-native01.png",
+  "native_sha256": "68af196e26faaec5e0838ca7620925f0af2ca7c4d6eca592e29e562fa06d5883",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "native_byteexact": true,
+  "visual_review": {
+    "empty_tent_wall_and_floor": true,
+    "same_partial_stack_chests_towels": true,
+    "no_people_or_additional_basin_furniture": true,
+    "economical_Foglar_ink_qualitatively": true,
+    "generated_outer_ink_edge_present_will_remain_native_under_original_frame": true
+  }
+}

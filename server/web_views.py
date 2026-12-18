@@ -1,5 +1,7 @@
 """HTML presentation of workspace read models. No generation or XML writes."""
 import math
+import hashlib
+from pathlib import Path
 from html import escape as e
 from urllib.parse import urlencode
 
@@ -10,12 +12,17 @@ from . import lettering
 LABELS = {'storyboard': 'Storyboard', 'watercolor': 'Watercolor', 'foglar': 'Foglar'}
 
 
+def asset_url(name):
+    version=hashlib.sha256((Path(__file__).parent/'static'/name).read_bytes()).hexdigest()[:12]
+    return f'/assets/{name}?v={version}'
+
+
 def title(number, through):
     return 'Obálka' if number == 0 else f'Stránka {number}' + (f'–{through}' if through != number else '')
 
 
 def header(profile):
-    return f'''<header class="masthead"><a class="brand" href="/{profile}">MRS<span>My Red Star</span></a><nav class="project-links" aria-label="Projekt"><a class="header-export" href="/{profile}/export">Export</a><a href="/{profile}/objects">Objects ↗</a></nav></header>'''
+    return f'''<header class="masthead"><a class="brand" href="/{profile}">MRS<span>My Red Star</span></a><nav class="project-links" aria-label="Projekt"><label class="paper-filter-control" hidden><input type="checkbox" data-paper-filter> Žlutý filtr</label><span class="paper-filter-status" role="status" hidden></span><a class="header-export" href="/{profile}/export">Export</a><a href="/{profile}/objects">Objects ↗</a></nav></header>'''
 
 
 def document(name, body, body_class='', profile='mac', extra_head=''):
@@ -23,7 +30,7 @@ def document(name, body, body_class='', profile='mac', extra_head=''):
         body = header(profile) + body
     return f'''<!doctype html><html lang="cs"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(name)} · My Red Star</title>
-<link rel="stylesheet" href="/assets/workspace.css"><script src="/assets/page-preview.js" defer></script><script src="/assets/window-render.js" defer></script><script src="/assets/object-library.js" defer></script><script src="/assets/visibility-preview.js" defer></script><script src="/assets/layer-foglar.js" defer></script><script src="/assets/workspace.js" defer></script><script src="/assets/lazura-carousel.js" defer></script><script src="/assets/annotations.js" defer></script><script src="/assets/composition.js" defer></script><script src="/assets/composition-transforms.js" defer></script><script src="/assets/layers-lazura.js" defer></script>{extra_head}</head>
+<link rel="stylesheet" href="{asset_url('workspace.css')}"><script src="/assets/page-preview.js" defer></script><script src="/assets/paper-filter.js" defer></script><script src="/assets/window-render.js" defer></script><script src="/assets/object-library.js" defer></script><script src="/assets/visibility-preview.js" defer></script><script src="/assets/layer-foglar.js" defer></script><script src="/assets/creation.js" defer></script><script src="{asset_url('workspace.js')}" defer></script><script src="/assets/lazura-carousel.js" defer></script><script src="/assets/annotations.js" defer></script><script src="/assets/composition.js" defer></script><script src="/assets/composition-transforms.js" defer></script><script src="/assets/layers-lazura.js" defer></script>{extra_head}</head>
 <body class="{body_class}" data-profile="{profile}" data-preview-max="{PROFILES[profile]['preview_max']}">{body}</body></html>'''
 
 
@@ -185,12 +192,10 @@ def window_choice(info, profile='mac'):
     n, selected = info['number'], info['selected']
     w = selected['number']
     base = f'/page/{n}/window/{w}'
-    style = info['default_style'] or 'storyboard'
-    choices = ''.join(
-        f'<a data-source-mode="{mode}" href="/{profile}{base}/{mode}?{e(urlencode({"style":style}))}">'
-        f'<strong>{mode.title()}</strong>'
-        f'{"<small>Naposledy použito</small>" if selected["render_mode"] == mode else ""}</a>'
-        for mode in ('composition', 'layers'))
+    last='<small>Naposledy použito</small>' if selected['render_mode']=='composition' else ''
+    choices=f'<a data-source-mode="composition" href="/{profile}{base}/composition"><strong>Composition</strong>{last}</a>'
+    choices+=''.join(f'<a data-source-mode="layers" href="/{profile}{base}/{medium}"><strong>{LABELS[medium]}</strong><small>Vrstvy · {LABELS[medium]}</small></a>'
+                     for medium in ('storyboard','watercolor','foglar'))
     body = f'''<main class="window-mode-choice" data-source-choice-url="{base}/render-source" aria-label="Režim okna {w}">
 <a class="choice-back" href="/{profile}/page/{n}">← {e(title(n, info['through']))}</a>
 <h1>Okno {w}</h1><nav class="workspace-choices" aria-label="Vybrat pracovní režim">{choices}</nav>
@@ -207,21 +212,27 @@ def window(root, info, profile='mac', mode='composition'):
         mode = 'layers'
     base = f'/page/{n}/window/{w}'
     default = info['default_style'] or 'storyboard'
+    layer_style=info.get('layer_style',default) if mode=='layers' else None
+    route=layer_style if mode=='layers' else 'composition'
+    layer_api=f'{base}/{layer_style}' if layer_style else base+'/layers'
     position = info['windows'].index(selected)
     def turn(offset, label, arrow, rel):
         target = position + offset
         if not 0 <= target < len(info['windows']):
             return f'<span class="page-turn" aria-disabled="true" aria-label="{label}">{arrow}</span>'
         number = info['windows'][target]['number']
-        return f'<a class="page-turn" data-window-link href="/{profile}/page/{n}/window/{number}?style={default}" rel="{rel}" aria-label="{label}">{arrow}</a>'
-    siblings = ''.join(f'<option value="/{profile}/page/{n}/window/{v["number"]}?style={default}" {"selected" if v["number"] == w else ""}>Okno {v["number"]}</option>' for v in info['windows'])
+        return f'<a class="page-turn" data-window-link href="/{profile}/page/{n}/window/{number}/{route}" rel="{rel}" aria-label="{label}">{arrow}</a>'
+    siblings = ''.join(f'<option value="/{profile}/page/{n}/window/{v["number"]}/{route}" {"selected" if v["number"] == w else ""}>Okno {v["number"]}</option>' for v in info['windows'])
     text_items = info.get('lettering', [])
     overlay_items = info.get('lettering_overlay', text_items)
     proof = sheet({**info, 'renderable': True}, selected, profile, overlay_items)
     lettering_toggle = ('<button type="button" class="lettering-toggle" data-lettering-toggle aria-pressed="true" '
                         'title="Orientační sazba podle slovního umístění v XML">Bubliny a popisky</button>') if overlay_items else ''
-    compose_bar = (composition_controls(base) if mode == 'composition' else layers_lazura_controls(base)) if n else ''
-    layer_editor = f'''<section class="layer-editor" data-layers-url="{base}/layers">
+    has_layer_washes=mode=='layers' and layer_style=='foglar'
+    compose_bar = (composition_controls(base) if mode == 'composition' else layers_lazura_controls(base) if has_layer_washes else '') if n else ''
+    compose_bar += f'<button type="button" data-creation-url="{base}/creation">Draft a storyboard kompozice</button>'
+    compose_bar += f'<span data-artwork-protection="{base}/protection"><strong data-protection-status role="status"></strong> <button type="button" data-protection-toggle disabled>Protected</button></span>'
+    layer_editor = f'''<section class="layer-editor" data-layers-url="{layer_api}" data-window-base="{base}">
 <p class="caption">Pás ukazuje samostatné objekty včetně vypnutých. Celé kompozice najdeš v Composition. X a Y jsou pixely stránky.</p>
 <p class="layer-status" role="status" aria-live="polite">Načítám vrstvy…</p>
 <form hidden><fieldset class="layer-fields">
@@ -251,16 +262,17 @@ def window(root, info, profile='mac', mode='composition'):
     reference_details = f'<details class="tool-section"><summary>Objekty a podklady</summary><div class="reference-grid">{object_cards(scene, base)}</div></details>' if mode == 'composition' else ''
     carousel_label = 'Reference pro příští generování' if mode == 'composition' else 'Vrstvy XML a uložená viditelnost'
     composition_data = f' data-composition-workspace="{base}"' if mode == 'composition' else ''
-    ready_parts = 'composition' if mode == 'composition' else 'layers lazura' if n else 'layers'
+    ready_parts = 'composition' if mode == 'composition' else 'layers lazura' if n and has_layer_washes else 'layers'
     body = f'''<div class="workspace-loading" data-workspace-loading role="status" aria-live="polite"><span class="preview-spinner" aria-hidden="true"></span><span data-workspace-loading-message>Načítám {'Layers' if mode == 'layers' else 'Composition'}…</span></div>
-<div class="window-reader" data-workspace="{mode}" data-ready-parts="{ready_parts}" data-source-url="{base}/render-source" aria-busy="true" inert{composition_data}>
+<div class="window-reader" data-workspace="{mode}" data-window-style="{layer_style or ''}" data-ready-parts="{ready_parts}" data-source-url="{base}/render-source" aria-busy="true" inert{composition_data}>
 <main class="reader-page" aria-label="Stránka {n}, okno {w}">
 <section class="layer-carousel" aria-label="{carousel_label}" data-layer-carousel>
 <div class="carousel-header"><p class="carousel-status" role="status" hidden></p><p class="source-status caption" data-source-status role="status" hidden></p>
+<p class="caption" data-style-empty hidden>Pro tento styl zatím nejsou umístěné vrstvy.</p>
 {lettering_toggle}
 {'<button type="button" class="description-toggle" data-description-toggle hidden disabled>Skrýt text v obrázku</button>' if mode == 'layers' else ''}
 {layer_draft_controls() if mode == 'layers' else ''}</div>
-<div class="layer-track" role="group" aria-label="{carousel_label}">{lazura_cards(mode) if n else ''}</div></section>
+<div class="layer-track" role="group" aria-label="{carousel_label}">{lazura_cards(mode) if n and (mode=='composition' or has_layer_washes) else ''}</div></section>
 <div class="window-stage" data-preview="page">{proof}
 <button type="button" class="window-enlarge" data-window-enlarge disabled>Zvětšit okno ↗</button>
 <button type="button" class="marker-launch" data-marker-open>✎ Marker</button>
@@ -271,7 +283,7 @@ def window(root, info, profile='mac', mode='composition'):
 {compose_bar}
 </main>
 <footer class="reader-bar"><div class="window-context"><a class="window-back" href="/{profile}/page/{n}" aria-label="Zpět na {e(title(n, info['through']))}">↑ {n}</a>
-<a class="workspace-parent" data-workspace-chooser href="/{profile}{base}?style={default}" aria-label="Vybrat režim okna">{mode.title()} ↥</a></div>
+<a class="workspace-parent" data-workspace-chooser href="/{profile}{base}" aria-label="Vybrat režim okna">{LABELS.get(layer_style,'Composition')} ↥</a></div>
 <nav class="reader-navigation" aria-label="Listování okny">{turn(-1, 'Předchozí okno', '←', 'prev')}
 <select class="page-picker" aria-label="Vybrat okno">{siblings}</select>{turn(1, 'Další okno', '→', 'next')}</nav>
 <details class="reader-details"><summary>Nástroje</summary><section class="reader-panel window-tools">

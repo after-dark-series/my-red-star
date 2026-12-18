@@ -1,0 +1,87 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "status": "UNPLACED LOCAL01 foreground nurse composition, exact author review pending",
+  "author_selection": "Latest Daniel04 selected for this composition; no approval of unseen new placement or global master inferred",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "actual_LOCAL_whitebases_or_erases": 0,
+  "actual_local_art_source_operands": 2,
+  "source_operands": [
+    {
+      "role": "Daniel",
+      "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "expected": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "exact": true
+    },
+    {
+      "role": "nurse",
+      "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+      "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+      "expected": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+      "exact": true
+    }
+  ],
+  "composition_canvas": [
+    1064,
+    1479
+  ],
+  "Daniel_native_PNG_member_byteexact": true,
+  "Daniel_full_canvas_all_rows_retained_at_scale1": true,
+  "nurse_whole_uniform_RENDERING_only": {
+    "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "source_history": "Existing same-axis nurse02, later reduced and shifted right in LOCAL02; original source retained",
+    "whole_uniform_scale": 1.0618594659768168,
+    "whole_position": [
+      -48,
+      472
+    ],
+    "rotation_degrees": 0,
+    "rendering_size": [
+      1332,
+      1332
+    ],
+    "rendering": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-whole-uniform-RENDERING-LOCAL01.png",
+    "rendering_sha256": "bbd6a100cf72029a472600f3caab62bf55508f4fa33cfccd34b5aae33cb36abc",
+    "native_pixels_alpha_hiddenRGB_unchanged": true,
+    "sampling": "Existing shared renderer whole-layer LANCZOS only; no source pixel/alpha edits"
+  },
+  "nurse_full_render_canvas_retained_in_ORA_even_beyond_viewport": true,
+  "two_independent_editable_art_layers": true,
+  "merged_reconstructed_RGBA_exact": true,
+  "outside_nurse_actual_alpha_pixels_exact_Daniel": true,
+  "Daniel_head_face_and_glasses_ROI_exact": [
+    470,
+    0,
+    855,
+    430
+  ],
+  "visual_review": {
+    "final_review_actually_inspected": true,
+    "same_existing_nurse_rear_to_reader_stands_in_foreground": true,
+    "Daniel_face_and_most_RIGHT_flank_injury_visible": true,
+    "pelvis_center_behind_foreground_nurse": true,
+    "working_hand_and_sponge_remain_naturally_hidden_in_front_of_own_nurse_torso": true,
+    "no_new_visible_contact_or_calibrated_anatomy_claim": true
+  },
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "no_native_pixel_alpha_hiddenRGB_edits_or_body_head_paste": true,
+  "no_activation_page_frozen_snapshot_catalog_lineage_plot_usage_globalcanon_or_print_writes": true,
+  "no_cleanup_removed_rasters_restored": true,
+  "previous_Daniel_four_builtin16direct_and_nurse_two_builtin10direct_creation_histories_retained_not_recounted": true,
+  "no_effective_PPI_or_print_certification": true,
+  "exports": {
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-foreground-review-LOCAL01.png": "804be7ffc76d906995bc1a1221e37de85a27bcc19fd26c89f5c276f30054aa47",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-nurse-two-editable-layers-LOCAL01.ora": "ac5b223b7334979ab2c9ed52810d501b4bd4459cd41207947c4f9f4be03927b0",
+    "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-whole-uniform-RENDERING-LOCAL01.png": "bbd6a100cf72029a472600f3caab62bf55508f4fa33cfccd34b5aae33cb36abc"
+  }
+}

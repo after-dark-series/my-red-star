@@ -1,0 +1,47 @@
+{
+  "status": "PASS_CONCURRENT_CLEANUP_PRESERVED",
+  "concurrent_changes": [
+    {
+      "path": "04_objects/nurse/lineage.xml",
+      "baseline_sha256": "3bbf9d44dd55c2db1f08db993bb6084fb9e38dfc74f60c7c21da1041bb999a67",
+      "current_sha256": "5168c9a89984ab339cbeed0bb044cdd691d8e279c0a63510c3a9dee42a4aac1d",
+      "concurrent_authorized_evidence": "00_draft/archive/nurse-single-figure-cleanup-2026-12-18/verification-final.json",
+      "reported_retired_nodes": 1,
+      "verified_retired_node": {
+        "id": "P8W1-nurse15-seated-20261210-local-2",
+        "source": "04_objects/workday-refs/foglar/P8W1-nurse15-seated-native-geometry01.png",
+        "sha256": "df6071ca0c79722dd6ff06b911caddaa833352809acfa29530bdc3baa43d85fc",
+        "width": "1024",
+        "height": "1536",
+        "style": "foglar",
+        "scope": "archive",
+        "evidence": "P8W1-nurse15-seated-20261210-local-ev-2",
+        "removed": "true"
+      },
+      "scope_of_verification": "Concurrent task record and reported retired node verified; byte identity to task-start graph is not claimed."
+    },
+    {
+      "path": "04_objects/daniel/lineage.xml",
+      "baseline_sha256": "5dfbffd5c2bd3b6cdbe5f1500385755c508c798a05878f4ea11e47ff1e42228e",
+      "current_sha256": "0aa3f2e4e8a90ff0131484257bf4e10389b991b7296b7c446830e0c277d090db",
+      "concurrent_authorized_evidence": "00_draft/archive/nurse-single-figure-cleanup-2026-12-18/verification-final.json",
+      "reported_retired_nodes": 1,
+      "verified_retired_node": {
+        "id": "P8W1-nurse15-seated-20261210-local-2",
+        "source": "04_objects/workday-refs/foglar/P8W1-nurse15-seated-native-geometry01.png",
+        "sha256": "df6071ca0c79722dd6ff06b911caddaa833352809acfa29530bdc3baa43d85fc",
+        "width": "1024",
+        "height": "1536",
+        "style": "foglar",
+        "scope": "archive",
+        "evidence": "P8W1-nurse15-seated-20261210-local-ev-2",
+        "removed": "true"
+      },
+      "scope_of_verification": "Concurrent task record and reported retired node verified; byte identity to task-start graph is not claimed."
+    }
+  ],
+  "unchanged_other_graphs_to_task_start": 12,
+  "global_graphs_unchanged_during_own_art_publication": true,
+  "graph_changes_by_this_art_task": 0,
+  "concurrent_changes_not_reverted": true
+}

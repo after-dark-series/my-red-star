@@ -1,0 +1,54 @@
+{
+  "result": "PASS",
+  "skill": "canon-cleanup",
+  "source": "/Users/landrisek/workspace/my-red-star/docs/skills/canon-cleanup",
+  "installed": "/Users/landrisek/.codex/skills/canon-cleanup",
+  "installed_source_byteexact": true,
+  "skill_validator": "PASS: project source and installed copy",
+  "files_sha256": {
+    "SKILL.md": "b64c42045767d856860cffb31303e789fc81bba81dc88fc18aff50759c099493",
+    "agents/openai.yaml": "91bef5cb72abce4a4d8e27cdd303964eb6fb4e658c03593bebe6cc4e59863953",
+    "scripts/audit_library.py": "dba772ab035e596967c1b0e8664733f05247a8573c7c3bbe335c1b88c7ef94c2"
+  },
+  "behavioral_verification": {
+    "fixture_tests": "PASS",
+    "invariants": [
+      "current canon",
+      "visible render through old alias",
+      "remembered Layers",
+      "deferred render",
+      "selected Composition",
+      "storyboard binding",
+      "live mask source",
+      "unused mask recipe review",
+      "OFF-both and catalog-only candidate",
+      "history scope",
+      "explicit exception",
+      "conflicting main/local copies",
+      "physical alias review",
+      "symlink and non-PNG reporting",
+      "missing canon rejection",
+      "input bytes unchanged"
+    ],
+    "fixture_summary": {
+      "preserve": 6,
+      "needs_review": 3,
+      "candidate_unused": 2,
+      "logical_PNGs": 11,
+      "physical_PNGs": 12,
+      "physical_logical_bytes": 905
+    }
+  },
+  "live_Spike_audit": {
+    "preserve": 24,
+    "logical_PNGs": 24,
+    "physical_PNGs": 24,
+    "physical_logical_bytes": 12205849
+  },
+  "audit_mutates_production": false,
+  "automatic_skill_discovery": "enabled by default",
+  "new_art_operations": 0,
+  "temporary_helpers_removed": true,
+  "lifecycle_status": "merged_into_purge_standalone_removed",
+  "superseded_by": "00_draft/archive/purge-skill-merge-2026-12-18/verification-final.json"
+}

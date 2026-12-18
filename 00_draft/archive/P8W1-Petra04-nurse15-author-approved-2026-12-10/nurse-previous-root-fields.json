@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "nurse",
+  "name_status": "unnamed",
+  "kind": "character",
+  "path_base": "repository",
+  "story_role": "nurse",
+  "adult": true,
+  "identity_reference": "04_objects/nurse/foglar/nurse-avatar-01.png",
+  "identity_status": "approved",
+  "identity_notes": "Dospělá táborová zdravotnice podle tmavovlasé ženy sedící u ošetřování v tent. Tmavé vlnité vlasy sepnuté do drdolu, volné prameny u spánků, klidný soustředěný výraz. Světlá košile s vyhrnutými rukávy, delší sukně, jednoduchý opasek a praktické nízké boty. Vlastní identita vychází ze zdravotnice v tent; Petra poskytla pouze schválený rukopis kresby. Vzhled autor výslovně schválil. Jméno není určeno; autor nově stanovil přesný věk 18 let.",
+  "style_direction": {
+    "id": "my-red-star-vintage-ink-v1",
+    "status": "approved",
+    "reference": "04_objects/petra/foglar/petra-avatar-01.png",
+    "prompt": "prompts/zdravotnice-vintage-ink.md",
+    "approval_scope": "Vintage ink drawing direction approved on Petra and the nurse character appearance now explicitly approved by the author. No production print approval."
+  },
+  "identity_approval_reference": "04_objects/nurse/foglar/nurse-avatar-01.png",
+  "age_years": 18,
+  "age_confirmation": {
+    "date": "2026-11-21",
+    "source": "Author explicit instruction: Vsem postavam by melo byt 18.",
+    "scope": "Current cast and future depictions; earlier PNGs and their creation/approval records remain historical."
+  },
+  "age_direction": {
+    "instruction": "Exactly eighteen and visibly eighteen: smooth fresh face, soft cheeks, fine uncomplicated features and ordinary youthful build. Earlier avatar supplies hairstyle, clothing and identity cues; its older facial modeling does not define age.",
+    "reference": "04_objects/nurse/foglar/P4W1-nurse14-10.png",
+    "reference_status": "author-approved nurse14 appearance reference; exact age18 unchanged; no new avatar approval",
+    "reference_history": [
+      {
+        "date": "2026-11-25",
+        "reference": "04_objects/nurse/foglar/P2W3-nurse-04.png",
+        "reference_status": "generated; no new avatar approval inferred",
+        "reason": "old source explicitly removed after P2 nurse14 approval",
+        "record": "00_draft/storyplot/P2-nurse14-migration-2026-11-25-01/activation.json"
+      }
+    ]
+  },
+  "subject_history": [
+    {
+      "id": "zdravotnice",
+      "name": "Zdravotnice",
+      "renamed_to": "nurse",
+      "date": "2026-11-21",
+      "source": "Author requested the object name nurse when joining her with the basin."
+    }
+  ]
+}

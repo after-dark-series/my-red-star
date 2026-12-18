@@ -1,0 +1,103 @@
+{
+  "key": "P9W3",
+  "page": 9,
+  "window": "P9W3",
+  "owner": "daniel",
+  "subject": "daniel",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+  "parent_sha256": "823d4b6f58752abb50c48462c5b64932c17c998947b4e8535a4a56b0b9557827",
+  "parent_native_size": [
+    1295,
+    1215
+  ],
+  "old_layer": {
+    "key": "P9W3-daniel-medical-independent01-layer",
+    "id": "P9W3-daniel-medical-independent01-layer",
+    "window": "P9W3",
+    "image": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+    "x": "1028.73179629293",
+    "y": "916.108668518828",
+    "scale": "0.49857120288199",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel",
+    "layersDisabled": "false"
+  },
+  "output": "04_objects/daniel/foglar/P9W3-daniel-own15-sparse-ink-native04.png",
+  "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W3-Daniel-own15-sparse-ink-native04.txt",
+  "prompt_sha256": "38a941148c694dff2cea4a8287e5627ead41e2cb16987f56ad9574d46f51041b",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-1-P9W3-daniel-current-chest-hair-independent-native03.png",
+      "sha256": "823d4b6f58752abb50c48462c5b64932c17c998947b4e8535a4a56b0b9557827",
+      "bytes": 1102134,
+      "native_size": [
+        1295,
+        1215
+      ],
+      "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "bytes": 1405290,
+      "native_size": [
+        1344,
+        1536
+      ],
+      "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-4-Daniel-approved15-own-head-native-crop01.png",
+      "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+      "bytes": 100468,
+      "native_size": [
+        260,
+        275
+      ],
+      "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "author_request": "Ok dokončí celou stránku",
+  "specific_action": "He SITS in the same source pose, speaking/apologizing to IMAGE LEFT. SAME opaque dark shorts/belt. His anatomical RIGHT knee/shin is scuffed, RIGHT leg extended/lifted forward to the separately drawn Petra, and RIGHT foot on IMAGE LEFT is BARE. His own LEFT canvas shoe on IMAGE RIGHT stays ON. EXACTLY ONE bare RIGHT foot and ONE worn LEFT shoe; the removed RIGHT shoe belongs to Petra's separate held-prop layer and must NOT reappear here. Preserve the lifted bare foot/toe position to meet the existing shoe-removal scene, do not put that foot newly on the ground or change leg length/perspective. RIGHT arm across chest, own RIGHT palm below left collarbone; clean LEFT support palm rests on the omitted bench. No Petra fingers, loose shoe, basin, bench or other person in this unit.",
+  "current_own_canon15_used": true,
+  "sha256": "5c2faedc9f76f239eadb9d9908acb13e48f22697d846d97cfe0ca0fad95726e5",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "mode": "RGBA",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-2c5b204b-93cd-4363-a0d9-136762187280.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

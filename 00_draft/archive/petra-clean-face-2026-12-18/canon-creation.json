@@ -1,0 +1,32 @@
+{
+  "task": "petra-clean-face-2026-12-18",
+  "stage": "canon-targeted-face-shadow-removal",
+  "prompt": "Use case: precise-object-edit. Edit target is image 1, the ONE complete fictional adult18 Petra canonical figure. This is the author-requested correction of the shadow resembling facial hair on her own RIGHT side, which appears imageLEFT beside her nose and the corner of her upper lip. Remove ONLY that dark moustache-like cheek/nasolabial/upper-lip hatch patch. Make this small cheek and upper-lip skin plane clean white, keep a delicate short normal nose contour and her original lips. No moustache, beard, stubble, dark triangle beside the nose, or repeated hatch marks over upper lip. Preserve her own exact eye shape, brows, nose, lips, face proportions, expression, hairline, light wavy low ponytail and loose front curl. Preserve the entire existing figure, neutral pose, both complete empty hands and arms, shirt, scarf, belt, dark skirt, legs and shoes, existing sparse black ink style and all framing. This is ONE coherent whole figure with a tiny facial correction, not a head sheet or pasted replacement head. No other characters, accessories, lettering or frame. Keep true transparency outside silhouette; figure interiors opaque white/black. Requested native output PNG 295x874 px, exact portrait aspect 295:874, requested print 600 PPI. Preserve original full native canvas and framing; no crop, stretch, upscale or resampling. Return the actual edited drawing natively, do not claim source resolution as new detail.",
+  "inputs": [
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+      "bytes": 382297
+    }
+  ],
+  "actual_model_calls": 1,
+  "transparent_background": true,
+  "exact_new_pixels_author_approved": false,
+  "output": "04_objects/petra/foglar/canon-petra.png",
+  "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+  "native_size": [
+    728,
+    2159
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288da-5017-7cb3-939d-e3893ef1e91f/exec-eaf2ca68-a57d-4199-a143-24c38e52aeed.png",
+  "native_bytes_alpha_immutable": true,
+  "local_pixel_alpha_edit_resampling_headpaste": false,
+  "status": "generated-working-canon-author-requested",
+  "qualitative_QA": "Right cheek/upper lip facial-hair-like hatching absent; original own face/whole body/wardrobe preserved qualitatively, not pixel exact. Requested native canvas was not returned; actual native728x2159 preserved without resampling."
+}

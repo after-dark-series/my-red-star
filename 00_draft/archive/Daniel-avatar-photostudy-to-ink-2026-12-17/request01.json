@@ -1,0 +1,55 @@
+{
+  "task": "Daniel-avatar-photostudy-to-ink-2026-12-17",
+  "author_exact": "Dobrý, tohle je studie, ale jak to teda bude vypadat v tom komiksovém provedení?",
+  "operation": "builtin Imagegen whole EDIT original clean own avatar + actual photoreal hair morphology study + FULL PEN, translate coherent growth into sparse ink wisps",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+  "morphology_reference": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+  "author_reference_selection": "positive study response authorizes comic translation; not global identity/body canon or approval of new pixels",
+  "prompt": "prompts/Daniel-avatar-photostudy-to-ink-2026-12-17/01-natural-photostudy-growth-to-sparse-ink-avatar.txt",
+  "prompt_sha256": "f2b6ca90664139cd17c88c55f162ef66a7943bd37b744fa384b5b52c887f53b8",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/01-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "ACTUAL MODEL EDIT PARENT original clean own avatar;2 existing raster components"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-Daniel-chest-hair-photoreal-morphology-study-native01.png",
+      "sha256": "44e4d9006a2e0d5559017d2900325b5995203b12b030b299c6b6cdfbc05c74d3",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 2451385,
+      "role": "actual author-selected photoreal HAIR MORPHOLOGY reference only, NOT parent or identity;1 raster component"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/03-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique;1 raster component"
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 4,
+  "old_hair_avatars_NOT_submitted": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false
+}

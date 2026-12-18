@@ -16,6 +16,7 @@ from PIL import Image
 import yaml
 
 from render import xml
+from render.assets import resolve as asset_path
 from render.edit import save_page, validate_page_change
 from render.quality import asset_node
 from . import planning
@@ -97,9 +98,9 @@ def _append_catalogs(root, previous, output, digest, identifier, views, receipt,
             parent = known.get(source)
             if parent is None:
                 parent = f'img-native-transform-input-{token}-{i}'
-                with Image.open(root/source) as im:
+                with Image.open(asset_path(root, source)) as im:
                     width, height = im.size
-                n = ET.Element('image', id=parent, source=source, sha256=revision((root/source).read_bytes()),
+                n = ET.Element('image', id=parent, source=source, sha256=revision(asset_path(root, source).read_bytes()),
                                width=str(width), height=str(height), style=style, scope='support', evidence=ev)
                 ET.SubElement(n, 'label').text = Path(source).stem
                 ET.SubElement(n, 'note').text = 'Observed existing LOCAL operand only; no inferred generation ancestry.'
@@ -179,7 +180,7 @@ def edit(root, page, window, body, *, preview=False, max_size=1200):
                   'sha256':digest, 'native_size':size, 'raster_views':sum(bool(n.get('image')) for n in native),
                   'TTF_operations':sum(n.find('text') is not None for n in native), 'frame_paper_excluded':True,
                   'views':[ET.tostring(n,encoding='unicode') for n in native],
-                  'source_hashes':{n.get('image'):revision((root/n.get('image')).read_bytes()) for n in native if n.get('image')},
+                  'source_hashes':{n.get('image'):revision(asset_path(root, n.get('image')).read_bytes()) for n in native if n.get('image')},
                   'changes':changes, 'record':record_path.relative_to(root).as_posix()}
         receipt = (json.dumps(record,ensure_ascii=False,indent=2)+'\n').encode()
         metadata = _append_catalogs(root,previous,relative,digest,identifier,native,{**record,'encoded':receipt},token)
@@ -206,14 +207,16 @@ def edit(root, page, window, body, *, preview=False, max_size=1200):
         if selected is None:
             selected = ET.SubElement(composition,'selected',style=style)
         selected.set('source','/my-red-star/'+relative)
-        snapshot = ET.SubElement(composition,'snapshot',source='/my-red-star/'+relative,sha256=digest)
-        snapshot.append(copy.deepcopy(panel.find('geometry')))
-        ET.SubElement(snapshot,'description').text = f"LOCAL XML assembly: {record['raster_views']} native raster views and {record['TTF_operations']} editable TTF operations; no frame/paper or MODEL. {record['record']}"
-        scene = ET.SubElement(snapshot,'scene')
-        for i,n in enumerate(native):
-            if n.get('image'):
-                ET.SubElement(scene,'object',id=f'LOCAL-view-{i}',type='reference',source='/my-red-star/'+n.get('image'))
-        ET.SubElement(snapshot,'generation',output='/my-red-star/'+relative)
+        from render.composition_snapshot import retained
+        if retained(root):
+            snapshot = ET.SubElement(composition,'snapshot',source='/my-red-star/'+relative,sha256=digest)
+            snapshot.append(copy.deepcopy(panel.find('geometry')))
+            ET.SubElement(snapshot,'description').text = f"LOCAL XML assembly: {record['raster_views']} native raster views and {record['TTF_operations']} editable TTF operations; no frame/paper or MODEL. {record['record']}"
+            scene = ET.SubElement(snapshot,'scene')
+            for i,n in enumerate(native):
+                if n.get('image'):
+                    ET.SubElement(scene,'object',id=f'LOCAL-view-{i}',type='reference',source='/my-red-star/'+n.get('image'))
+            ET.SubElement(snapshot,'generation',output='/my-red-star/'+relative)
         quality = doc.find('printQuality')
         if quality is None:
             quality = ET.SubElement(doc,'printQuality',minimumPpi='300',reservePpi='600',generationPpi='600')

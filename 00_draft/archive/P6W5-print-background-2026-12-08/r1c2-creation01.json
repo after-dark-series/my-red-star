@@ -1,0 +1,32 @@
+{
+  "method": "builtin ImageGen precise-object-edit registered Slicer tile",
+  "output": "exports/sources/P6W5-print-background-2026-12-08/r1c2-native01.png",
+  "sha256": "b4b95e7d9b33471866614959525ceb6d967bb3f28de73202565432fc0353b2c8",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-dbc3a2ea-7914-4a33-af97-d8e9cd8416d9.png",
+  "prompt": "prompts/P6W5-print-background-2026-12-08/r1c2-registered-detail01.md",
+  "prompt_file_sha256": "4e877b596010c96aa64647f8dbe6298a1fd8dc3d7e78a75631d6077d5de66a65",
+  "actual_prompt_sha256": "3c817c7cddf3d04b75dd27705a851c4b60dcc49ef4d5cdc30e5f7f06d7e5700c",
+  "actual_model_calls": 1,
+  "actual_image_inputs": 2,
+  "direct_inputs": [
+    {
+      "path": "exports/sources/P6W5-print-background-2026-12-08/r1c2-reference.png",
+      "actual_submitted_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P6W5-print-background-2026-12-08/tiles01/r1c2-reference.png",
+      "sha256": "f0b2368d0760aab9f5bb1b3d67afa2b899e54ff663d2009107149bad9644cc53"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "actual_submitted_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41"
+    }
+  ],
+  "native_original_immutable": true,
+  "usage_counted_once": true,
+  "working_author_requested": true,
+  "exact_new_pixels_author_reviewed": false
+}

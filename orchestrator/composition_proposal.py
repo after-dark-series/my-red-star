@@ -38,7 +38,7 @@ def write(root, page, window, body):
         restored = restore_description(root, doc, f'P{page}W{window}')
         if old == signature(node) and not restored:
             return state(before, node, 'unchanged')
-        proposed = xml.serialize(doc)
+        proposed = xml.serialize_preserving_snapshots(doc,before)
         try:
             xml.parse(proposed)
         except ET.ParseError:

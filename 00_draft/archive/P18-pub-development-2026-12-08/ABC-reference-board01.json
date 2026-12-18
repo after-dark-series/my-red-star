@@ -1,0 +1,52 @@
+{
+  "operation": "LOCAL reference board of three exact approved native cards side by side; no resampling or new canon",
+  "output": "04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+  "sha256": "4ae6990a8fd88bc97f000a70bfa9ec37d9babeca60100ac05e4248ba40d40b9c",
+  "native_size": [
+    3072,
+    1536
+  ],
+  "parents": [
+    {
+      "path": "04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-LOCAL06.png",
+      "sha256": "bda91e19badc88611ffa3b0ed89fd253d8c86d165904e9bfc49a6cd150c0d2a4",
+      "xy": [
+        0,
+        0
+      ],
+      "native_size": [
+        1024,
+        1536
+      ],
+      "source_RGBA_exact": true
+    },
+    {
+      "path": "04_objects/mistni-b/foglar/mistni-b-distinct-head-proposal-white-LOCAL08.png",
+      "sha256": "824df13581632d3ddbc1424bad95650af6ee1f5aa5a3dcf08010ea9e41d1df30",
+      "xy": [
+        1024,
+        0
+      ],
+      "native_size": [
+        1024,
+        1536
+      ],
+      "source_RGBA_exact": true
+    },
+    {
+      "path": "04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-white-LOCAL06.png",
+      "sha256": "bde971f37d6d6f03b0617dd846193b1b4dcb2caa571d93cf7549b57dc46b5500",
+      "xy": [
+        2048,
+        0
+      ],
+      "native_size": [
+        1024,
+        1536
+      ],
+      "source_RGBA_exact": true
+    }
+  ],
+  "actual_model_calls": 0,
+  "actual_image_inputs": 0
+}

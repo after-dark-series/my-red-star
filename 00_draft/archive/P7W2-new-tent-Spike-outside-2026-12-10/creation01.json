@@ -1,0 +1,58 @@
+{
+  "attempt": 1,
+  "status": "successful-internal-layout-QA",
+  "prompt": "prompts/P7W2-new-tent-Spike-outside-2026-12-10/01-fresh-interior-original-balloons.txt",
+  "submitted_prompt_sha256": "215526bc034a4c9458523825523b3e2ac6cf937e3784a0df029338dfd3820a51",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Approved EMPTY current tent geometry/continuity only, not paper tint"
+    },
+    {
+      "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+      "sha256": "9690e8b1ab203ac40c1e28b764592ea4a442f02cc5c4a9d3bb32a0fb5d46efaf",
+      "native_size": [
+        2830,
+        1216
+      ],
+      "role": "LEFT actual original pen +RIGHT approved P7W1 pen/clothes/exterior bench continuity; no actor pose transfer"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Own current D/P/Spike whole-members plus SAME own heads; Adela not cast"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "role": "Only approved own nurse15 whole +SAME own head, no rejected16"
+    }
+  ],
+  "native_output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-new-tent-Spike-outside-native01.png",
+  "native_sha256": "5f2cf4dc9b59a0aa6c00ad4b97601c4f42672e27c3fbac91a4729db6649f4612",
+  "native_size": [
+    1410,
+    1116
+  ],
+  "mode": "RGB",
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-cd8aa21e-9527-4163-a129-cb4f0487cfa0.png",
+  "native_pixel_alpha_operations": 0,
+  "qa": "New room/bench/cast retained; wider canvas and left speaker position require recomposition for original balloons, not author-rejected"
+}

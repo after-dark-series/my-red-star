@@ -1,0 +1,2063 @@
+{
+  "records": [
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-Petra03-canon-bulk-LOCAL02",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL02.png",
+        "sha256": "acf8935f5fd3abd93fe00f5cb2608efd5bd9bcb541d0c182e48045d04881ccad",
+        "native_size": [
+          790,
+          745
+        ],
+        "canonical": false,
+        "status": "working-LOCAL-native-assembly",
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "active": false,
+            "role": "retained-approved-alternative"
+          }
+        ],
+        "provenance": {
+          "type": "LOCAL-native-XML-assembly",
+          "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly02.json",
+          "actual_model_calls": 0,
+          "actual_model_input_uses": 0,
+          "raster_views": 5,
+          "unique_PNGs": 5,
+          "TTF_operations": 1,
+          "frame_and_single_page_paper_excluded": true
+        },
+        "current_use": {
+          "active": true,
+          "native_layers_primary": true,
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "name": "P5W4 — nový celý obraz s Danielem15 v brýlích",
+        "sha256": "e1737086914282e7da7ee0ad275245c55e2adcf93d6e5863748da378a24e9b57",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "mode": "RGB",
+        "status": "approved",
+        "candidate": false,
+        "canonical": false,
+        "current_global_identity_master": false,
+        "current_global_body_master": false,
+        "adult": true,
+        "age_years": 18,
+        "content": "ONE WHOLE MODEL-native scene: currentDaniel15/Petra03/selectednurse14+tent/cot/chair and sharedshorts-handcontacts. A shared multi-person scene, not new independent avatar.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "object": "P8W4-current-Daniel15-Petra03-nurse14-whole-proposal01",
+            "role": "author-approved-active-WHOLEscene01",
+            "enable_together": [
+              "P5W4-whole15-nurse-bubble-shape01",
+              "P5W4-whole15-nurse-bubble-text01"
+            ],
+            "disable_on_future_use": [
+              "P5W4-tent-ink-02",
+              "P5W4-chair-ink-02",
+              "P5W4-nurse14-proposal",
+              "P5W4-bubble-nurse-looks-bad-shape",
+              "P5W4-bubble-nurse-looks-bad-text"
+            ],
+            "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+            "active": false
+          }
+        ],
+        "provenance": {
+          "type": "builtin-fresh-WHOLE-composition-DIRECT-current-avatars",
+          "actual_request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json",
+          "actual_creation": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/creation01.json",
+          "actual_prompt": "prompts/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.md",
+          "actual_prompt_sha256": "cbfe724336008a2106b8cc261bbab1f7b83fd46087b0c5f60e4118197a255ef4",
+          "actual_inputs": [
+            {
+              "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT APPROVED WHOLE15 — sole Daniel FACE/HEAD/HAIR/THICKBLACKSQUAREGLASSES and BODY, modest fuller THIGHS/calves unchanged. Scene expression/shorts/briefs action overrides neutral pose."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+              "size": [
+                370,
+                330
+              ],
+              "mode": "RGBA",
+              "role": "EXACT SAME15 nativeHEAD detail, crop330,0–700,330, noresize; own current identity/glasses/2philtrum only.",
+              "crop": {
+                "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+                "box": [
+                  330,
+                  0,
+                  700,
+                  330
+                ],
+                "scale": 1,
+                "resampling": false
+              }
+            },
+            {
+              "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT WHOLE Petra03 own FACE/hair/low lightpony/BODY. Scene LIGHT cuffed SHORTS override dark avatar skirt to match original adjacent medical windows."
+            },
+            {
+              "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-avatar-14.png",
+              "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT selected NURSE14 whole appearance/body/face/clothes basis per latestauthor instructions, not stale root01 or old scene nurse. Scene seated/gentle-concern/gloves overrides standing avatar."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "sha256": "cd057acae44daebf8e00ad365b52ab9366b5f816bb7b0ade165b711c2e115792",
+              "size": [
+                2785,
+                1272
+              ],
+              "mode": "RGB",
+              "role": "LOCAL ACTUAL NONCHARACTER-only emptytent/cot + emptywoodchair + actualpen board. Geometry/style ONLY, no people/old scene/candidate pixels."
+            }
+          ],
+          "actual_builtin_calls": 1,
+          "actual_direct_input_uses": 5,
+          "same_single_shared_generation_for_all_three_catalogs": true,
+          "original_builtin_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-7e5ff7f0-9d80-4642-b6fe-03e34c4b659a.png",
+          "native_bytes_alpha_unchanged": true,
+          "retouch_resize_headpaste_partstretch": false,
+          "previous_scene_candidate_input": false,
+          "visual_review_record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json"
+        },
+        "review": {
+          "author_requested": true,
+          "author_approved": true,
+          "author_pixel_approved": true,
+          "active_in_pages": true,
+          "current_candidate": false,
+          "global_canon_changed": false,
+          "production_print_approved": false,
+          "record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json",
+          "effective_ppi": 508.78661087866107,
+          "reserve600_sampling_pass": false,
+          "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+          "approval_scope": "Exact lastshown wholeP5W4 native01/whole uniform placement +translated original editablelettering only; no globalcanon/printapproval."
+        },
+        "current_use_revisions": [
+          {
+            "window": "P5W4",
+            "page": "02_pages/page5.xml",
+            "active_direct_old_view": false,
+            "superseded_current_context": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL01.png",
+            "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly01.json",
+            "original_creation_approvals_native_pixels_retained": true
+          }
+        ]
+      }
+    },
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P8W4-original-inspection-new-tent-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+        "name": "P8W4 — prohlídka pravého boku, nový stan/původní replika",
+        "sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+        "native_size": [
+          1296,
+          1214
+        ],
+        "mode": "RGB",
+        "canonical": false,
+        "status": "approved",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "active": false,
+            "role": "active-whole-native-composition"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P8W4-approved-inspection-whole01",
+          "active": false,
+          "mode": "layers",
+          "approval": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json"
+        },
+        "provenance": {
+          "type": "MODEL builtin immutable whole native; historical actual creation published byteexact after approval",
+          "record": "00_draft/archive/P8W4-new-tent-inspection-2026-12-12/creation01.json",
+          "prompt": "prompts/P8W4-new-tent-inspection-2026-12-12/01-original-inspection-dark-outer-shorts-white-briefs-new-tent.txt",
+          "shared_actual_call_id": "P8W4-inspection-20261212-call01",
+          "actual_model_calls": 1,
+          "actual_direct_input_uses": 5,
+          "usage_counted_previously": true,
+          "parent_images": [
+            "04_objects/tent/ink/tent_ink.png",
+            "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+            "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+            "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+            "cache/codex/P8W4-new-tent-inspection-2026-12-12/LOCAL-current-empty-room-LEFT-new-inspection-guide-RIGHT-board.png"
+          ],
+          "native_png_unchanged": true,
+          "activation_model_calls": 0,
+          "original_creation_output": "cache/codex/P8W4-new-tent-inspection-2026-12-12/P8W4-original-inspection-new-tent-native01.png"
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": true,
+          "activated": true,
+          "global_master_changed": false,
+          "production_print_approved": false
+        },
+        "author_approval": {
+          "status": "approved-for-current-window-use",
+          "record": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json",
+          "window": "P8W4",
+          "page": "02_pages/page8.xml",
+          "source_sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_use_superseded_by": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "current_use_reason_record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json"
+      }
+    },
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-right-torn-briefs-continuity-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "sha256": "613fcf442bb8c30bf4d3fa7b9fa6ea842c61e1564df2a17e9e0b08eded7797aa",
+        "native_size": [
+          1295,
+          1214
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "exact-torn-brief-correction-author-approved-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-right-torn-briefs-working01",
+            "active": false,
+            "role": "working-whole-clothing-continuity-correction"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P9W4-right-torn-briefs-working01",
+          "active": false,
+          "mode": "layers"
+        },
+        "provenance": {
+          "operation": "builtin EDIT actual approved whole parent to match next-page right-outer-brief tear",
+          "record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json",
+          "prompt": "prompts/P9-torn-briefs-continuity-2026-12-16/P9W4-right-outer-brief-tear-EDIT01.md",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+          "actual_direct_input_files": 5,
+          "actual_native_components": 10,
+          "shared_actual_call_id": "P9-torn-briefs-continuity-2026-12-16-W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "author_requested_continuity_fix": true,
+          "activated": true,
+          "exact_new_pixels_author_reviewed": true,
+          "global_master_changed": false,
+          "production_print_approved": false,
+          "scope": "Working integration of requested side-tear correction; old approved art retained. Own likeness/acting/style qualitative, other-person regenerated pixels not claimed identical.",
+          "author_accepted_by_positive_continuation": true,
+          "current_author_approval_record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json"
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "author_approval": {
+          "instruction": "Super, pojďme dál na straně 25, kde Daniel vysvětluje vedoucímu, proč se holek zastal.",
+          "record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json",
+          "scope": "Exact lastshown correction and SAME whole placement, positive acceptance/continuation",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-economical-own-Daniel-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png",
+        "sha256": "72aff27ddc3e1573981c55856496cb765f841ce341667b8a319b99fe6f6868a4",
+        "native_size": [
+          1295,
+          1215
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-economical-Daniel-working-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "tent",
+          "nurse"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-economical-Daniel-active",
+            "active": false,
+            "role": "working-whole-style-migration",
+            "current_layers_replaced_by": "Independent-person-layers-and-Petra-canon-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "builtin whole EDIT of actual current native scene; economical own Daniel and realistic adult proportions",
+          "record": "00_draft/archive/P8-P9-economical-Daniel-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P8-P9-economical-Daniel-2026-12-17/P9W4-whole-EDIT01.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+          "direct_input_files": 5,
+          "native_components": 10,
+          "shared_actual_call_id": "P8-P9-economical-Daniel-2026-12-17-P9W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_independent_person_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author requests each person separate, empty environment separate, Petra own canon. Original art retained OFF, not deleted or globally rejected."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-Petra03-canon-bulk-LOCAL02",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL02.png",
+        "sha256": "acf8935f5fd3abd93fe00f5cb2608efd5bd9bcb541d0c182e48045d04881ccad",
+        "native_size": [
+          790,
+          745
+        ],
+        "canonical": false,
+        "status": "working-LOCAL-native-assembly",
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "active": false,
+            "role": "retained-approved-alternative"
+          }
+        ],
+        "provenance": {
+          "type": "LOCAL-native-XML-assembly",
+          "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly02.json",
+          "actual_model_calls": 0,
+          "actual_model_input_uses": 0,
+          "raster_views": 5,
+          "unique_PNGs": 5,
+          "TTF_operations": 1,
+          "frame_and_single_page_paper_excluded": true
+        },
+        "current_use": {
+          "active": true,
+          "native_layers_primary": true,
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "name": "P5W4 — nový celý obraz s Danielem15 v brýlích",
+        "sha256": "e1737086914282e7da7ee0ad275245c55e2adcf93d6e5863748da378a24e9b57",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "mode": "RGB",
+        "status": "approved",
+        "candidate": false,
+        "canonical": false,
+        "current_global_identity_master": false,
+        "current_global_body_master": false,
+        "adult": true,
+        "age_years": 18,
+        "content": "ONE WHOLE MODEL-native scene: currentDaniel15/Petra03/selectednurse14+tent/cot/chair and sharedshorts-handcontacts. A shared multi-person scene, not new independent avatar.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "object": "P8W4-current-Daniel15-Petra03-nurse14-whole-proposal01",
+            "role": "author-approved-active-WHOLEscene01",
+            "enable_together": [
+              "P5W4-whole15-nurse-bubble-shape01",
+              "P5W4-whole15-nurse-bubble-text01"
+            ],
+            "disable_on_future_use": [
+              "P5W4-tent-ink-02",
+              "P5W4-chair-ink-02",
+              "P5W4-nurse14-proposal",
+              "P5W4-bubble-nurse-looks-bad-shape",
+              "P5W4-bubble-nurse-looks-bad-text"
+            ],
+            "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+            "active": false
+          }
+        ],
+        "provenance": {
+          "type": "builtin-fresh-WHOLE-composition-DIRECT-current-avatars",
+          "actual_request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json",
+          "actual_creation": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/creation01.json",
+          "actual_prompt": "prompts/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.md",
+          "actual_prompt_sha256": "cbfe724336008a2106b8cc261bbab1f7b83fd46087b0c5f60e4118197a255ef4",
+          "actual_inputs": [
+            {
+              "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT APPROVED WHOLE15 — sole Daniel FACE/HEAD/HAIR/THICKBLACKSQUAREGLASSES and BODY, modest fuller THIGHS/calves unchanged. Scene expression/shorts/briefs action overrides neutral pose."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+              "size": [
+                370,
+                330
+              ],
+              "mode": "RGBA",
+              "role": "EXACT SAME15 nativeHEAD detail, crop330,0–700,330, noresize; own current identity/glasses/2philtrum only.",
+              "crop": {
+                "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+                "box": [
+                  330,
+                  0,
+                  700,
+                  330
+                ],
+                "scale": 1,
+                "resampling": false
+              }
+            },
+            {
+              "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT WHOLE Petra03 own FACE/hair/low lightpony/BODY. Scene LIGHT cuffed SHORTS override dark avatar skirt to match original adjacent medical windows."
+            },
+            {
+              "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-avatar-14.png",
+              "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT selected NURSE14 whole appearance/body/face/clothes basis per latestauthor instructions, not stale root01 or old scene nurse. Scene seated/gentle-concern/gloves overrides standing avatar."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "sha256": "cd057acae44daebf8e00ad365b52ab9366b5f816bb7b0ade165b711c2e115792",
+              "size": [
+                2785,
+                1272
+              ],
+              "mode": "RGB",
+              "role": "LOCAL ACTUAL NONCHARACTER-only emptytent/cot + emptywoodchair + actualpen board. Geometry/style ONLY, no people/old scene/candidate pixels."
+            }
+          ],
+          "actual_builtin_calls": 1,
+          "actual_direct_input_uses": 5,
+          "same_single_shared_generation_for_all_three_catalogs": true,
+          "original_builtin_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-7e5ff7f0-9d80-4642-b6fe-03e34c4b659a.png",
+          "native_bytes_alpha_unchanged": true,
+          "retouch_resize_headpaste_partstretch": false,
+          "previous_scene_candidate_input": false,
+          "visual_review_record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json"
+        },
+        "review": {
+          "author_requested": true,
+          "author_approved": true,
+          "author_pixel_approved": true,
+          "active_in_pages": true,
+          "current_candidate": false,
+          "global_canon_changed": false,
+          "production_print_approved": false,
+          "record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json",
+          "effective_ppi": 508.78661087866107,
+          "reserve600_sampling_pass": false,
+          "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+          "approval_scope": "Exact lastshown wholeP5W4 native01/whole uniform placement +translated original editablelettering only; no globalcanon/printapproval."
+        },
+        "current_use_revisions": [
+          {
+            "window": "P5W4",
+            "page": "02_pages/page5.xml",
+            "active_direct_old_view": false,
+            "superseded_current_context": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL01.png",
+            "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly01.json",
+            "original_creation_approvals_native_pixels_retained": true
+          }
+        ]
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P8W4-original-inspection-new-tent-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+        "name": "P8W4 — prohlídka pravého boku, nový stan/původní replika",
+        "sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+        "native_size": [
+          1296,
+          1214
+        ],
+        "mode": "RGB",
+        "canonical": false,
+        "status": "approved",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "active": false,
+            "role": "active-whole-native-composition"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P8W4-approved-inspection-whole01",
+          "active": false,
+          "mode": "layers",
+          "approval": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json"
+        },
+        "provenance": {
+          "type": "MODEL builtin immutable whole native; historical actual creation published byteexact after approval",
+          "record": "00_draft/archive/P8W4-new-tent-inspection-2026-12-12/creation01.json",
+          "prompt": "prompts/P8W4-new-tent-inspection-2026-12-12/01-original-inspection-dark-outer-shorts-white-briefs-new-tent.txt",
+          "shared_actual_call_id": "P8W4-inspection-20261212-call01",
+          "actual_model_calls": 1,
+          "actual_direct_input_uses": 5,
+          "usage_counted_previously": true,
+          "parent_images": [
+            "04_objects/tent/ink/tent_ink.png",
+            "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+            "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+            "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+            "cache/codex/P8W4-new-tent-inspection-2026-12-12/LOCAL-current-empty-room-LEFT-new-inspection-guide-RIGHT-board.png"
+          ],
+          "native_png_unchanged": true,
+          "activation_model_calls": 0,
+          "original_creation_output": "cache/codex/P8W4-new-tent-inspection-2026-12-12/P8W4-original-inspection-new-tent-native01.png"
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": true,
+          "activated": true,
+          "global_master_changed": false,
+          "production_print_approved": false
+        },
+        "author_approval": {
+          "status": "approved-for-current-window-use",
+          "record": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json",
+          "window": "P8W4",
+          "page": "02_pages/page8.xml",
+          "source_sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_use_superseded_by": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "current_use_reason_record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json"
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-right-torn-briefs-continuity-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "sha256": "613fcf442bb8c30bf4d3fa7b9fa6ea842c61e1564df2a17e9e0b08eded7797aa",
+        "native_size": [
+          1295,
+          1214
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "exact-torn-brief-correction-author-approved-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-right-torn-briefs-working01",
+            "active": false,
+            "role": "working-whole-clothing-continuity-correction"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P9W4-right-torn-briefs-working01",
+          "active": false,
+          "mode": "layers"
+        },
+        "provenance": {
+          "operation": "builtin EDIT actual approved whole parent to match next-page right-outer-brief tear",
+          "record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json",
+          "prompt": "prompts/P9-torn-briefs-continuity-2026-12-16/P9W4-right-outer-brief-tear-EDIT01.md",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+          "actual_direct_input_files": 5,
+          "actual_native_components": 10,
+          "shared_actual_call_id": "P9-torn-briefs-continuity-2026-12-16-W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "author_requested_continuity_fix": true,
+          "activated": true,
+          "exact_new_pixels_author_reviewed": true,
+          "global_master_changed": false,
+          "production_print_approved": false,
+          "scope": "Working integration of requested side-tear correction; old approved art retained. Own likeness/acting/style qualitative, other-person regenerated pixels not claimed identical.",
+          "author_accepted_by_positive_continuation": true,
+          "current_author_approval_record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json"
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "author_approval": {
+          "instruction": "Super, pojďme dál na straně 25, kde Daniel vysvětluje vedoucímu, proč se holek zastal.",
+          "record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json",
+          "scope": "Exact lastshown correction and SAME whole placement, positive acceptance/continuation",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-economical-own-Daniel-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png",
+        "sha256": "72aff27ddc3e1573981c55856496cb765f841ce341667b8a319b99fe6f6868a4",
+        "native_size": [
+          1295,
+          1215
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-economical-Daniel-working-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "tent",
+          "nurse"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-economical-Daniel-active",
+            "active": false,
+            "role": "working-whole-style-migration",
+            "current_layers_replaced_by": "Independent-person-layers-and-Petra-canon-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "builtin whole EDIT of actual current native scene; economical own Daniel and realistic adult proportions",
+          "record": "00_draft/archive/P8-P9-economical-Daniel-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P8-P9-economical-Daniel-2026-12-17/P9W4-whole-EDIT01.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+          "direct_input_files": 5,
+          "native_components": 10,
+          "shared_actual_call_id": "P8-P9-economical-Daniel-2026-12-17-P9W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_independent_person_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author requests each person separate, empty environment separate, Petra own canon. Original art retained OFF, not deleted or globally rejected."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-daniel-current-chest-hair-independent-native03",
+      "record": {
+        "image": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+        "sha256": "83efafef0ad887886cfff53e698d04df65b579b79b49e2c60563173592eccc5a",
+        "native_size": [
+          1151,
+          1366
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "daniel"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-daniel-medical-independent01-layer",
+            "active": false,
+            "role": "working-independent-scene-unit",
+            "current_layers_replaced_by": "P9-complete-own15-sparse-ink-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P9W4-daniel-current-hair-independent03.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-daniel-current-hair-independent03.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Daniel-adopted-chest-hair-native01.png",
+          "direct_input_files": 4,
+          "native_components": 4,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P9W4-daniel-current-hair-independent03",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_page9_own15_sparse_ink_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author explicitly requests finishing entire page9. Current own15 identity/chest-hair and sparsePEN replace this scoped unit only; old native retained OFF, original creation/approval unchanged."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-daniel-own15-sparse-ink-native04",
+      "record": {
+        "image": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+        "sha256": "1d5f5f4d99b966e4b0b5001d4fc68de60323a7e7f2acbd8a05b2b70a08e866d6",
+        "native_size": [
+          1086,
+          1449
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-page9-completion-own15-sparse-ink-working-ACTIVE-LAYERS",
+        "face": "facial-features",
+        "face_reference": {
+          "image": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680"
+        },
+        "body_canon_reference": {
+          "image": "04_objects/daniel/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "native_components": 2
+        },
+        "content": "one-connected-whole-independent-Daniel-two-owned-arms-two-distinct-hands-scene-specific-wardrobe-and-feet",
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-daniel-own15-sparse04-active",
+            "active": false,
+            "role": "working-independent-Daniel-own15-page9-completion",
+            "current_layers_replaced_by": "P9-black-chest-hair-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL whole standalone person EDIT; current own approved15 identity/chest-hair and sparse original pen; source pose, wardrobe, shoes and ownership retained",
+          "actual_MODEL_parent": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+          "record": "00_draft/archive/P9-complete-own15-sparse-ink-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W4-Daniel-own15-sparse-ink-native04.txt",
+          "direct_input_files": 4,
+          "native_components": 5,
+          "shared_actual_call_id": "P9-complete-own15-sparse-ink-2026-12-17-P9W4",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "whole_scene_regeneration": false
+        },
+        "alternatives": [
+          "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png"
+        ],
+        "review": {
+          "author_requested_complete_entire_page": true,
+          "working_activation_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_page9_black_hair_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author specifically requests BLACK individual chest-hair ink, preserving sparse placement and lighter center by white gaps. Prior native04 retained OFF; its original creation and scoped approvals unchanged. No global identity rejection."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/zidle/zidle.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P3W4-zidle-02",
+      "record": {
+        "image": "04_objects/zidle/foglar/P3W4-zidle-02.png",
+        "sha256": "3a5ea05acba832b0a7d6fe7100c2a0f13714f465acd254a9298fb1b3a8e9b6ec",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "alpha_bounds": [
+          0,
+          133,
+          1184,
+          1216
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "status": "approved",
+        "content": "furniture-layer",
+        "description": "P3W4 — samostatný převod původní židle do úsporného pera podle actual tent_ink, stejné plátno a spodní výřez; průhledné otvory.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "object": "P8W4-chair-ink-02",
+            "role": "active-render-layer"
+          },
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W4",
+            "object": "zidle",
+            "role": "scene-reference"
+          }
+        ],
+        "provenance": {
+          "type": "built-in-imagegen-style-conversion",
+          "generated_at": "2026-11-22",
+          "original_source_image": "/Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-b66172a4-8e54-47b3-bf7a-a93aa3827718.png",
+          "inputs": [
+            {
+              "index": 1,
+              "image": "04_objects/tent/ink/tent_ink.png",
+              "role": "actual primary pen technique only",
+              "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+              "frozen_input": "cache/P3W4-chair-ink-02/inputs/tent_ink.png"
+            },
+            {
+              "index": 2,
+              "image": "04_objects/zidle/foglar/P3W4-zidle.png",
+              "role": "binding full-canvas chair geometry, perspective, crop, seat support and transparent gaps",
+              "sha256": "b058d181ed8e387b90301cd9b442f135f0d09f25fceb351926a6367109dcfe7c",
+              "frozen_input": "cache/P3W4-chair-ink-02/inputs/P3W4-zidle.png"
+            }
+          ],
+          "prompt": "prompts/P3W4-chair-ink-02.md",
+          "prompt_sha256": "040a51699381f64d7d441e5f47166a82d1864d52713803fc60183cd69e8e7c79",
+          "exact_submitted_prompt": "00_draft/storyplot/P3W4-chair-ink-02/submitted-prompt.txt",
+          "exact_submitted_prompt_sha256": "8704790c7effb8d6ad05ad60d961611666fd608697eef2af087d14fc294e9053",
+          "creation_record": "00_draft/storyplot/P3W4-chair-ink-02/creation.json",
+          "native_bytes_alpha_preserved": true,
+          "limitation": "Small generated contour differences; no pixel identity claim."
+        },
+        "review": {
+          "status": "approved-and-active-P3W4",
+          "scope": "This independent chair02 P3W4 use; no future P3W5 artwork or print approval.",
+          "preview": "exports/P3W4-chair-ink-02/P3W4-candidate.png"
+        },
+        "review_history": [
+          {
+            "status": "awaiting-author-review",
+            "scope": "Inactive independent chair candidate, not activated or print-approved.",
+            "preview": "exports/P3W4-chair-ink-02/comparison.png",
+            "opening_alpha_samples": [
+              {
+                "source_point": [
+                  175,
+                  950
+                ],
+                "candidate_point": [
+                  175,
+                  950
+                ],
+                "alpha": 0
+              },
+              {
+                "source_point": [
+                  200,
+                  1000
+                ],
+                "candidate_point": [
+                  200,
+                  1000
+                ],
+                "alpha": 0
+              },
+              {
+                "source_point": [
+                  250,
+                  1050
+                ],
+                "candidate_point": [
+                  250,
+                  1050
+                ],
+                "alpha": 0
+              }
+            ]
+          }
+        ],
+        "activation": {
+          "date": "2026-11-22",
+          "author_instruction": "Použij novou židli v P3W4 a pokračuj na P3W5, zase po vrstvách.",
+          "record": "00_draft/storyplot/P3W4-chair-02-activation/activation.json",
+          "scope": "This independent chair02 P3W4 use; no future P3W5 artwork or print approval."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/zidle/zidle.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P3W4-zidle",
+      "record": {
+        "image": "04_objects/zidle/foglar/P3W4-zidle.png",
+        "sha256": "b058d181ed8e387b90301cd9b442f135f0d09f25fceb351926a6367109dcfe7c",
+        "native_size": [
+          1294,
+          1216
+        ],
+        "alpha_bounds": [
+          34,
+          37,
+          1231,
+          1216
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "status": "approved",
+        "content": "furniture-layer",
+        "description": "P3W4 podpůrná samostatná původní židle; bez postav, skutečné alpha otvory, skryté části rekonstruované.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W4",
+            "object": "P5W4-layered-zidle",
+            "role": "inactive-render-history"
+          },
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W4",
+            "object": "zidle",
+            "role": "previous-scene-reference"
+          }
+        ],
+        "provenance": {
+          "type": "built-in-imagegen-support-extraction-reconstruction",
+          "generated_at": "2026-11-22",
+          "original_source_image": "/Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-8d462d59-8f34-4f76-acf1-d1949d0f3d64.png",
+          "inputs": [
+            {
+              "index": 2,
+              "image": "03_composition/foglar/002_003/P3W4.png",
+              "role": "binding camera/canvas/actions/expressions/clothes/contact source",
+              "sha256": "f75e134e6cbb50a28887065ec07ae94496e574d9b74361fef2b072e489dd5b95",
+              "frozen_input": "cache/P3W4-ink-layers-02/inputs/P3W4.png"
+            }
+          ],
+          "prompt_sha256": "687dfcc7b7fc9e61f95e1b107b79401e3265d6a44f3c4f7562a8a9392b3ca866",
+          "exact_submitted_prompt": {
+            "path": "00_draft/storyplot/P3W4-ink-layers-02/submitted-prompt-3.txt",
+            "sha256": "b1b2a809fda636c86aae0e393b1e9c36e064ba12b7a0de8c0f32b82bccc2967a"
+          },
+          "creation_record": "00_draft/storyplot/P3W4-ink-layers-02/creation.json",
+          "native_bytes_alpha_preserved": true,
+          "scope": "First figure style redo with independent original-technique environment/chair support; generated contours differ."
+        },
+        "review": {
+          "status": "approved-and-active-P3W4",
+          "scope": "Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval.",
+          "preview": "exports/P3W4-ink-layers-02/P3W4-candidate.png"
+        },
+        "review_history": [
+          {
+            "status": "awaiting-author-review",
+            "scope": "Inactive candidate only; P3W3 approval does not activate P3W4 or approve printing.",
+            "preview": "exports/P3W4-ink-layers-02/comparison.png"
+          }
+        ],
+        "activation": {
+          "date": "2026-11-22",
+          "author_instruction": "vymen",
+          "record": "00_draft/storyplot/P3W4-layers-02-activation/activation.json",
+          "scope": "Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval."
+        },
+        "deactivation": {
+          "date": "2026-11-22",
+          "replacement": "04_objects/zidle/foglar/P3W4-zidle-02.png",
+          "record": "00_draft/storyplot/P3W4-chair-02-activation/activation.json"
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/tent/tent.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P3W4-tent",
+      "record": {
+        "image": "04_objects/tent/foglar/P3W4-tent.png",
+        "sha256": "335f418903a2f3e3c1aff2ac8fca2ae91e0295c1cfebca8063d4af581e5d4384",
+        "native_size": [
+          1293,
+          1217
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1293,
+          1217
+        ],
+        "alpha_extrema": [
+          255,
+          255
+        ],
+        "status": "approved",
+        "content": "environment-layer",
+        "description": "P3W4 podpůrná samostatná kulisa s lehátkem, bez lidí, židle a lavoru; původní technika, skryté části rekonstruované.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W4",
+            "object": "P5W4-layered-tent",
+            "role": "inactive-render-history"
+          },
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W4",
+            "object": "tent",
+            "role": "previous-scene-reference"
+          }
+        ],
+        "provenance": {
+          "type": "built-in-imagegen-support-extraction-reconstruction",
+          "generated_at": "2026-11-22",
+          "original_source_image": "/Users/landrisek/.codex/generated_images/01a20287-1cd0-7c92-86c2-31b1d4cb0c1a/exec-b65d6e25-68a7-470c-a4cb-ed9d0f3a4da9.png",
+          "inputs": [
+            {
+              "index": 2,
+              "image": "03_composition/foglar/002_003/P3W4.png",
+              "role": "binding camera/canvas/actions/expressions/clothes/contact source",
+              "sha256": "f75e134e6cbb50a28887065ec07ae94496e574d9b74361fef2b072e489dd5b95",
+              "frozen_input": "cache/P3W4-ink-layers-02/inputs/P3W4.png"
+            }
+          ],
+          "prompt_sha256": "687dfcc7b7fc9e61f95e1b107b79401e3265d6a44f3c4f7562a8a9392b3ca866",
+          "exact_submitted_prompt": {
+            "path": "00_draft/storyplot/P3W4-ink-layers-02/submitted-prompt-2.txt",
+            "sha256": "e0cd02c23a97b89ed78fb743ae55917c54a9a5c719d6ea84fc4076c708f3704a"
+          },
+          "creation_record": "00_draft/storyplot/P3W4-ink-layers-02/creation.json",
+          "native_bytes_alpha_preserved": true,
+          "scope": "First figure style redo with independent original-technique environment/chair support; generated contours differ."
+        },
+        "review": {
+          "status": "approved-and-active-P3W4",
+          "scope": "Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval.",
+          "preview": "exports/P3W4-ink-layers-02/P3W4-candidate.png"
+        },
+        "review_history": [
+          {
+            "status": "awaiting-author-review",
+            "scope": "Inactive candidate only; P3W3 approval does not activate P3W4 or approve printing.",
+            "preview": "exports/P3W4-ink-layers-02/comparison.png"
+          }
+        ],
+        "activation": {
+          "date": "2026-11-22",
+          "author_instruction": "vymen",
+          "record": "00_draft/storyplot/P3W4-layers-02-activation/activation.json",
+          "scope": "Exact presented P3W4 three-layer assembly with figure02; no future conversion or print approval."
+        },
+        "deactivation": {
+          "date": "2026-11-22",
+          "replacement": "04_objects/tent/foglar/P3W4-tent-02.png",
+          "record": "00_draft/storyplot/P3W4-tent-02-activation/activation.json"
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/tent/tent.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P8W4-original-inspection-new-tent-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+        "name": "P8W4 — prohlídka pravého boku, nový stan/původní replika",
+        "sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+        "native_size": [
+          1296,
+          1214
+        ],
+        "mode": "RGB",
+        "canonical": false,
+        "status": "approved",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "active": false,
+            "role": "active-whole-native-composition"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P8W4-approved-inspection-whole01",
+          "active": false,
+          "mode": "layers",
+          "approval": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json"
+        },
+        "provenance": {
+          "type": "MODEL builtin immutable whole native; historical actual creation published byteexact after approval",
+          "record": "00_draft/archive/P8W4-new-tent-inspection-2026-12-12/creation01.json",
+          "prompt": "prompts/P8W4-new-tent-inspection-2026-12-12/01-original-inspection-dark-outer-shorts-white-briefs-new-tent.txt",
+          "shared_actual_call_id": "P8W4-inspection-20261212-call01",
+          "actual_model_calls": 1,
+          "actual_direct_input_uses": 5,
+          "usage_counted_previously": true,
+          "parent_images": [
+            "04_objects/tent/ink/tent_ink.png",
+            "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+            "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+            "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+            "cache/codex/P8W4-new-tent-inspection-2026-12-12/LOCAL-current-empty-room-LEFT-new-inspection-guide-RIGHT-board.png"
+          ],
+          "native_png_unchanged": true,
+          "activation_model_calls": 0,
+          "original_creation_output": "cache/codex/P8W4-new-tent-inspection-2026-12-12/P8W4-original-inspection-new-tent-native01.png"
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": true,
+          "activated": true,
+          "global_master_changed": false,
+          "production_print_approved": false
+        },
+        "author_approval": {
+          "status": "approved-for-current-window-use",
+          "record": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json",
+          "window": "P8W4",
+          "page": "02_pages/page8.xml",
+          "source_sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_use_superseded_by": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "current_use_reason_record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json"
+      }
+    },
+    {
+      "catalog": "04_objects/tent/tent.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-right-torn-briefs-continuity-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "sha256": "613fcf442bb8c30bf4d3fa7b9fa6ea842c61e1564df2a17e9e0b08eded7797aa",
+        "native_size": [
+          1295,
+          1214
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "exact-torn-brief-correction-author-approved-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-right-torn-briefs-working01",
+            "active": false,
+            "role": "working-whole-clothing-continuity-correction"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P9W4-right-torn-briefs-working01",
+          "active": false,
+          "mode": "layers"
+        },
+        "provenance": {
+          "operation": "builtin EDIT actual approved whole parent to match next-page right-outer-brief tear",
+          "record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json",
+          "prompt": "prompts/P9-torn-briefs-continuity-2026-12-16/P9W4-right-outer-brief-tear-EDIT01.md",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+          "actual_direct_input_files": 5,
+          "actual_native_components": 10,
+          "shared_actual_call_id": "P9-torn-briefs-continuity-2026-12-16-W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "author_requested_continuity_fix": true,
+          "activated": true,
+          "exact_new_pixels_author_reviewed": true,
+          "global_master_changed": false,
+          "production_print_approved": false,
+          "scope": "Working integration of requested side-tear correction; old approved art retained. Own likeness/acting/style qualitative, other-person regenerated pixels not claimed identical.",
+          "author_accepted_by_positive_continuation": true,
+          "current_author_approval_record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json"
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "author_approval": {
+          "instruction": "Super, pojďme dál na straně 25, kde Daniel vysvětluje vedoucímu, proč se holek zastal.",
+          "record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json",
+          "scope": "Exact lastshown correction and SAME whole placement, positive acceptance/continuation",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/tent/tent.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-economical-own-Daniel-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png",
+        "sha256": "72aff27ddc3e1573981c55856496cb765f841ce341667b8a319b99fe6f6868a4",
+        "native_size": [
+          1295,
+          1215
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-economical-Daniel-working-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "tent",
+          "nurse"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-economical-Daniel-active",
+            "active": false,
+            "role": "working-whole-style-migration"
+          }
+        ],
+        "provenance": {
+          "operation": "builtin whole EDIT of actual current native scene; economical own Daniel and realistic adult proportions",
+          "record": "00_draft/archive/P8-P9-economical-Daniel-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P8-P9-economical-Daniel-2026-12-17/P9W4-whole-EDIT01.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+          "direct_input_files": 5,
+          "native_components": 10,
+          "shared_actual_call_id": "P8-P9-economical-Daniel-2026-12-17-P9W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml"
+      }
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-retained-without-old-Petra-native-LOCAL01-1",
+      "record": {
+        "image": "04_objects/backgrounds/foglar/P5W4-retained-without-old-Petra-native-LOCAL01-1.png",
+        "sha256": "e73852b18a642a90699354730c26ca0c3be7b697ce0b87b6d28958e73d3eb18b",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "canonical": false,
+        "status": "working-retained-native-view",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL geometric same-grid alpha-only retained view",
+          "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-retained01-1.json",
+          "parent_image": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+          "parent_sha256": "e1737086914282e7da7ee0ad275245c55e2adcf93d6e5863748da378a24e9b57",
+          "actual_model_calls": 0,
+          "native_RGB_exact": true
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-daniel-current-chest-hair-independent-native03",
+      "record": {
+        "image": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+        "sha256": "83efafef0ad887886cfff53e698d04df65b579b79b49e2c60563173592eccc5a",
+        "native_size": [
+          1151,
+          1366
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "daniel"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-daniel-medical-independent01-layer",
+            "active": false,
+            "role": "working-independent-scene-unit",
+            "current_layers_replaced_by": "P9-complete-own15-sparse-ink-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P9W4-daniel-current-hair-independent03.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-daniel-current-hair-independent03.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Daniel-adopted-chest-hair-native01.png",
+          "direct_input_files": 4,
+          "native_components": 4,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P9W4-daniel-current-hair-independent03",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_page9_own15_sparse_ink_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author explicitly requests finishing entire page9. Current own15 identity/chest-hair and sparsePEN replace this scoped unit only; old native retained OFF, original creation/approval unchanged."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-daniel-own15-sparse-ink-native04",
+      "record": {
+        "image": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+        "sha256": "1d5f5f4d99b966e4b0b5001d4fc68de60323a7e7f2acbd8a05b2b70a08e866d6",
+        "native_size": [
+          1086,
+          1449
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-page9-completion-own15-sparse-ink-working-ACTIVE-LAYERS",
+        "face": "facial-features",
+        "face_reference": {
+          "image": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680"
+        },
+        "body_canon_reference": {
+          "image": "04_objects/daniel/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "native_components": 2
+        },
+        "content": "one-connected-whole-independent-Daniel-two-owned-arms-two-distinct-hands-scene-specific-wardrobe-and-feet",
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-daniel-own15-sparse04-active",
+            "active": false,
+            "role": "working-independent-Daniel-own15-page9-completion",
+            "current_layers_replaced_by": "P9-black-chest-hair-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL whole standalone person EDIT; current own approved15 identity/chest-hair and sparse original pen; source pose, wardrobe, shoes and ownership retained",
+          "actual_MODEL_parent": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+          "record": "00_draft/archive/P9-complete-own15-sparse-ink-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W4-Daniel-own15-sparse-ink-native04.txt",
+          "direct_input_files": 4,
+          "native_components": 5,
+          "shared_actual_call_id": "P9-complete-own15-sparse-ink-2026-12-17-P9W4",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "whole_scene_regeneration": false
+        },
+        "alternatives": [
+          "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png"
+        ],
+        "review": {
+          "author_requested_complete_entire_page": true,
+          "working_activation_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_page9_black_hair_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author specifically requests BLACK individual chest-hair ink, preserving sparse placement and lighter center by white gaps. Prior native04 retained OFF; its original creation and scoped approvals unchanged. No global identity rejection."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-Petra03-canon-bulk-LOCAL02",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL02.png",
+        "sha256": "acf8935f5fd3abd93fe00f5cb2608efd5bd9bcb541d0c182e48045d04881ccad",
+        "native_size": [
+          790,
+          745
+        ],
+        "canonical": false,
+        "status": "working-LOCAL-native-assembly",
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "active": false,
+            "role": "retained-approved-alternative"
+          }
+        ],
+        "provenance": {
+          "type": "LOCAL-native-XML-assembly",
+          "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly02.json",
+          "actual_model_calls": 0,
+          "actual_model_input_uses": 0,
+          "raster_views": 5,
+          "unique_PNGs": 5,
+          "TTF_operations": 1,
+          "frame_and_single_page_paper_excluded": true
+        },
+        "current_use": {
+          "active": true,
+          "native_layers_primary": true,
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01",
+      "record": {
+        "image": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "name": "P5W4 — nový celý obraz s Danielem15 v brýlích",
+        "sha256": "e1737086914282e7da7ee0ad275245c55e2adcf93d6e5863748da378a24e9b57",
+        "native_size": [
+          1293,
+          1216
+        ],
+        "mode": "RGB",
+        "status": "approved",
+        "candidate": false,
+        "canonical": false,
+        "current_global_identity_master": false,
+        "current_global_body_master": false,
+        "adult": true,
+        "age_years": 18,
+        "content": "ONE WHOLE MODEL-native scene: currentDaniel15/Petra03/selectednurse14+tent/cot/chair and sharedshorts-handcontacts. A shared multi-person scene, not new independent avatar.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "object": "P8W4-current-Daniel15-Petra03-nurse14-whole-proposal01",
+            "role": "author-approved-active-WHOLEscene01",
+            "enable_together": [
+              "P5W4-whole15-nurse-bubble-shape01",
+              "P5W4-whole15-nurse-bubble-text01"
+            ],
+            "disable_on_future_use": [
+              "P5W4-tent-ink-02",
+              "P5W4-chair-ink-02",
+              "P5W4-nurse14-proposal",
+              "P5W4-bubble-nurse-looks-bad-shape",
+              "P5W4-bubble-nurse-looks-bad-text"
+            ],
+            "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+            "active": false
+          }
+        ],
+        "provenance": {
+          "type": "builtin-fresh-WHOLE-composition-DIRECT-current-avatars",
+          "actual_request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json",
+          "actual_creation": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/creation01.json",
+          "actual_prompt": "prompts/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.md",
+          "actual_prompt_sha256": "cbfe724336008a2106b8cc261bbab1f7b83fd46087b0c5f60e4118197a255ef4",
+          "actual_inputs": [
+            {
+              "path": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+              "sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT APPROVED WHOLE15 — sole Daniel FACE/HEAD/HAIR/THICKBLACKSQUAREGLASSES and BODY, modest fuller THIGHS/calves unchanged. Scene expression/shorts/briefs action overrides neutral pose."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/SAME-current15-HEAD-native.png",
+              "sha256": "7b59aa169d37a35ee35c4ab44010408b8166f7752dd5e49e3cb68f2df0e87f12",
+              "size": [
+                370,
+                330
+              ],
+              "mode": "RGBA",
+              "role": "EXACT SAME15 nativeHEAD detail, crop330,0–700,330, noresize; own current identity/glasses/2philtrum only.",
+              "crop": {
+                "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+                "box": [
+                  330,
+                  0,
+                  700,
+                  330
+                ],
+                "scale": 1,
+                "resampling": false
+              }
+            },
+            {
+              "path": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+              "sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT CURRENT WHOLE Petra03 own FACE/hair/low lightpony/BODY. Scene LIGHT cuffed SHORTS override dark avatar skirt to match original adjacent medical windows."
+            },
+            {
+              "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-avatar-14.png",
+              "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+              "size": [
+                1024,
+                1536
+              ],
+              "mode": "RGBA",
+              "role": "DIRECT selected NURSE14 whole appearance/body/face/clothes basis per latestauthor instructions, not stale root01 or old scene nurse. Scene seated/gentle-concern/gloves overrides standing avatar."
+            },
+            {
+              "path": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "absolute_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/inputs/ACTUAL-NONCHARACTER-empty-tent-chair-pen-board01.png",
+              "sha256": "cd057acae44daebf8e00ad365b52ab9366b5f816bb7b0ade165b711c2e115792",
+              "size": [
+                2785,
+                1272
+              ],
+              "mode": "RGB",
+              "role": "LOCAL ACTUAL NONCHARACTER-only emptytent/cot + emptywoodchair + actualpen board. Geometry/style ONLY, no people/old scene/candidate pixels."
+            }
+          ],
+          "actual_builtin_calls": 1,
+          "actual_direct_input_uses": 5,
+          "same_single_shared_generation_for_all_three_catalogs": true,
+          "original_builtin_source": "/Users/landrisek/.codex/generated_images/01a226b1-5dda-7ea1-9668-b546359f8480/exec-7e5ff7f0-9d80-4642-b6fe-03e34c4b659a.png",
+          "native_bytes_alpha_unchanged": true,
+          "retouch_resize_headpaste_partstretch": false,
+          "previous_scene_candidate_input": false,
+          "visual_review_record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json"
+        },
+        "review": {
+          "author_requested": true,
+          "author_approved": true,
+          "author_pixel_approved": true,
+          "active_in_pages": true,
+          "current_candidate": false,
+          "global_canon_changed": false,
+          "production_print_approved": false,
+          "record": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/visual-review01.json",
+          "effective_ppi": 508.78661087866107,
+          "reserve600_sampling_pass": false,
+          "approval_record": "00_draft/storyplot/P5W4-approved-whole15-activation-2026-12-02-21/approval21.json",
+          "approval_scope": "Exact lastshown wholeP5W4 native01/whole uniform placement +translated original editablelettering only; no globalcanon/printapproval."
+        },
+        "current_use_revisions": [
+          {
+            "window": "P5W4",
+            "page": "02_pages/page5.xml",
+            "active_direct_old_view": false,
+            "superseded_current_context": "03_composition/foglar/004_005/P5W4-Petra03-canon-bulk-LOCAL01.png",
+            "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W4-assembly01.json",
+            "original_creation_approvals_native_pixels_retained": true
+          }
+        ]
+      }
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P8W4-original-inspection-new-tent-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+        "name": "P8W4 — prohlídka pravého boku, nový stan/původní replika",
+        "sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+        "native_size": [
+          1296,
+          1214
+        ],
+        "mode": "RGB",
+        "canonical": false,
+        "status": "approved",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page12.xml",
+            "window": "P12W1",
+            "active": false,
+            "role": "active-whole-native-composition"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P8W4-approved-inspection-whole01",
+          "active": false,
+          "mode": "layers",
+          "approval": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json"
+        },
+        "provenance": {
+          "type": "MODEL builtin immutable whole native; historical actual creation published byteexact after approval",
+          "record": "00_draft/archive/P8W4-new-tent-inspection-2026-12-12/creation01.json",
+          "prompt": "prompts/P8W4-new-tent-inspection-2026-12-12/01-original-inspection-dark-outer-shorts-white-briefs-new-tent.txt",
+          "shared_actual_call_id": "P8W4-inspection-20261212-call01",
+          "actual_model_calls": 1,
+          "actual_direct_input_uses": 5,
+          "usage_counted_previously": true,
+          "parent_images": [
+            "04_objects/tent/ink/tent_ink.png",
+            "03_composition/foglar/008_009/P8W3-shoe-apology-new-tent-own-wavy-hair-native01.png",
+            "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+            "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+            "cache/codex/P8W4-new-tent-inspection-2026-12-12/LOCAL-current-empty-room-LEFT-new-inspection-guide-RIGHT-board.png"
+          ],
+          "native_png_unchanged": true,
+          "activation_model_calls": 0,
+          "original_creation_output": "cache/codex/P8W4-new-tent-inspection-2026-12-12/P8W4-original-inspection-new-tent-native01.png"
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": true,
+          "activated": true,
+          "global_master_changed": false,
+          "production_print_approved": false
+        },
+        "author_approval": {
+          "status": "approved-for-current-window-use",
+          "record": "00_draft/archive/P8W4-inspection-author-approved-2026-12-12/approval.json",
+          "window": "P8W4",
+          "page": "02_pages/page8.xml",
+          "source_sha256": "ac15fbb84d1e952f25629fbf6b521b9668e2f851c22581e9a6a059d8ca5ef891",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_use_superseded_by": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "current_use_reason_record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json"
+      }
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-right-torn-briefs-continuity-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+        "sha256": "613fcf442bb8c30bf4d3fa7b9fa6ea842c61e1564df2a17e9e0b08eded7797aa",
+        "native_size": [
+          1295,
+          1214
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "exact-torn-brief-correction-author-approved-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "nurse",
+          "tent"
+        ],
+        "age_years": 18,
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-right-torn-briefs-working01",
+            "active": false,
+            "role": "working-whole-clothing-continuity-correction"
+          }
+        ],
+        "current_page_use": {
+          "page": "02_pages/page9.xml",
+          "window": "P9W4",
+          "layer": "P9W4-right-torn-briefs-working01",
+          "active": false,
+          "mode": "layers"
+        },
+        "provenance": {
+          "operation": "builtin EDIT actual approved whole parent to match next-page right-outer-brief tear",
+          "record": "00_draft/archive/P9-torn-briefs-continuity-2026-12-16/creation-W4.json",
+          "prompt": "prompts/P9-torn-briefs-continuity-2026-12-16/P9W4-right-outer-brief-tear-EDIT01.md",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png",
+          "actual_direct_input_files": 5,
+          "actual_native_components": 10,
+          "shared_actual_call_id": "P9-torn-briefs-continuity-2026-12-16-W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "author_requested_continuity_fix": true,
+          "activated": true,
+          "exact_new_pixels_author_reviewed": true,
+          "global_master_changed": false,
+          "production_print_approved": false,
+          "scope": "Working integration of requested side-tear correction; old approved art retained. Own likeness/acting/style qualitative, other-person regenerated pixels not claimed identical.",
+          "author_accepted_by_positive_continuation": true,
+          "current_author_approval_record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json"
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "author_approval": {
+          "instruction": "Super, pojďme dál na straně 25, kde Daniel vysvětluje vedoucímu, proč se holek zastal.",
+          "record": "00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/author-approval-P9.json",
+          "scope": "Exact lastshown correction and SAME whole placement, positive acceptance/continuation",
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P9W4-economical-own-Daniel-native01",
+      "record": {
+        "image": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png",
+        "sha256": "72aff27ddc3e1573981c55856496cb765f841ce341667b8a319b99fe6f6868a4",
+        "native_size": [
+          1295,
+          1215
+        ],
+        "mode": "RGB",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-economical-Daniel-working-ACTIVE-BOTH",
+        "content": "whole-native-composition-not-decomposed",
+        "members": [
+          "daniel",
+          "petra",
+          "tent",
+          "nurse"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page9.xml",
+            "window": "P9W4",
+            "object": "P9W4-economical-Daniel-active",
+            "active": false,
+            "role": "working-whole-style-migration",
+            "current_layers_replaced_by": "Independent-person-layers-and-Petra-canon-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "builtin whole EDIT of actual current native scene; economical own Daniel and realistic adult proportions",
+          "record": "00_draft/archive/P8-P9-economical-Daniel-2026-12-17/creation-P9W4.json",
+          "prompt": "prompts/P8-P9-economical-Daniel-2026-12-17/P9W4-whole-EDIT01.txt",
+          "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-right-torn-briefs-continuity-native01.png",
+          "direct_input_files": 5,
+          "native_components": 10,
+          "shared_actual_call_id": "P8-P9-economical-Daniel-2026-12-17-P9W4-01",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/tent/lineage.xml",
+        "current_independent_person_replacement": {
+          "windows": [
+            "P9W4"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author requests each person separate, empty environment separate, Petra own canon. Original art retained OFF, not deleted or globally rejected."
+        }
+      }
+    }
+  ],
+  "obsolete_uses": [
+    {
+      "catalog": "04_objects/nurse/nurse.yaml",
+      "field": "/styles/foglar/nurse-avatar-14/referenced_in",
+      "record": {
+        "page": "02_pages/page5.xml",
+        "window": "P5W4",
+        "via": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "role": "actual DIRECT WHOLE selected14appearancebasis input to OFFwhole-scene01; no global01root change",
+        "request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json"
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "field": "/styles/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15/referenced_in",
+      "record": {
+        "page": "02_pages/page9.xml",
+        "window": "P9W2",
+        "via": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "role": "actual DIRECT own WHOLE currentface-BODY input to OFF whole-scene01",
+        "request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json"
+      }
+    },
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "field": "/styles/foglar/P9W4-daniel-black-chest-hair-native05/alternatives",
+      "record": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png"
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "field": "/styles/foglar/P9W4-daniel-black-chest-hair-native05/alternatives",
+      "record": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png"
+    },
+    {
+      "catalog": "04_objects/petra/petra.yaml",
+      "field": "/styles/foglar/petra-avatar-pioneer-short-skirt-03/referenced_in",
+      "record": {
+        "page": "02_pages/page9.xml",
+        "window": "P9W2",
+        "via": "03_composition/foglar/004_005/P5W4-current-Daniel15-Petra03-nurse14-whole-scene-01.png",
+        "role": "actual DIRECT own WHOLE currentface-BODY input to OFF whole-scene01",
+        "request": "00_draft/storyplot/P5W4-current-Daniel15-whole-regeneration-2026-12-02-20/request01.json"
+      }
+    }
+  ]
+}

@@ -28,11 +28,17 @@ Nevrací příběh, stav, printQuality ani novou obálku `page`. Každé okno m�
     <size width="1596" height="2285" />
     <clip x0="76" y0="85" x1="1672" y1="2370" />
   </geometry>
-  <description>Záběr zepředu v celku. Eli stojí u pobřeží a dívá se k vodě; hlavu i trup má lehce otočené doleva. Zachovat prostor pro text.</description>
+  <creation version="1" kind="composition" subject="P1W1" state="authored">
+    <draft>Záběr zepředu v celku. Eli stojí u pobřeží a dívá se doleva k vodě.</draft>
+    <storyboard width="1596" height="2285" image="04_objects/eli/storyboard/P1W1-eli.png">
+      <entity id="environment" kind="background" x="0" y="0" width="1596" height="2285" />
+      <entity id="eli" kind="character" x="600" y="300" width="500" height="1800" pose="standing" facing="left" />
+    </storyboard>
+  </creation>
   <scene>
     <object id="eli" source="/my-red-star/04_objects/eli/storyboard/P1W1-eli.png" />
   </scene>
-  <generation output="/my-red-star/03_composition/storyboard/001/P1W1.png">
+  <generation output="/my-red-star/03_composition/foglar/001/P1W1.png">
     <composition />
   </generation>
 </window>
@@ -44,92 +50,34 @@ dvě základní kolony a nejvýše tři řady. Buňky lze slučovat. Zachovat m�
 bubliny a vypravěče. Automatický plán nesmí přidávat diagonály; výslovně autorské
 diagonály lze uložit jako `clipPolygon` s body v souřadnicích stránky.
 
-Každé nově psané zadání má **jediný `window/description`**. Obsahuje scénu,
-kameru, vzhled, pózy, pohledy, fyzické kontakty a prostorové vztahy. `scene/object`
-uchovává pouze technické ID, případný typ, vypnutí a obrazový `source`. Geometrie
-okna je technický otvor v sazbě; neurčuje druhé zadání pózy. Generátor nepřipojuje
-oddělené kamerové ani objektové pokyny. Editor textového návrhu upravuje tento
-jeden popis. Obrazové podklady zůstávají externí a závazné ve svých rolích.
+Každé živé `window` a každá `render/layer` mají vlastní **`creation`**. Ten obsahuje stručný `draft` (1–600 znaků) a obrazový `storyboard image="…png"`; nepřidává žádné malované pixely.
 
-Starší `camera`, objektové `box/description/appearance/crop/orientation/gaze/contacts`
-a `composition/instruction` zůstávají čitelné pro historické stránky a snapshoty.
-Uložení textového návrhu nebo nové generování z referencí převede pouze vybrané
-okno na jeden popis; živé staré pokyny a poznámky odstraní. Ostatní okna ani
-snapshoty vstupů hotových PNG nepřepisuje. Starý hlavní text je při převodu
-výchozím popisem. Je-li třeba zachovat některý detail ze staré kamery či pózy,
-patří výslovně do tohoto textu. K novému popisu se stará omezení nepřidávají.
+```xml
+<creation version="1" kind="character" subject="daniel" state="authored">
+  <draft>Daniel sedí v tmavých kraťasech, pravá dlaň na čistém levém stehně.</draft>
+  <storyboard width="1024" height="1536" image="04_objects/daniel/storyboard/P10W1-daniel.png">
+    <entity id="daniel" kind="character" x="160" y="60" width="700" height="1400" pose="seated" facing="left" />
+  </storyboard>
+</creation>
+```
 
-Aplikace po vzniku PNG zaznamená technické členství objektů a samostatné cíle
-extrakce do jeho snapshotu. Všechny extrakce sdílejí celé plátno kompozice bez
-automatických ořezů. Samostatný živý textový dekompoziční plán není potřeba.
+Storyboard je skutečná zjednodušená obrysová kresba blízká Foglaru: čitelné celé tělo a anatomie, ruce, konkrétní póza a oděv; omezené vnitřní detaily/stínování, tvář může být prázdná. Není to čárový panáček ani kloubové schéma. Povinný obrazový podklad pro nové generování vybírá `storyboard@image` jako existující relativní PNG. Jeho nativní bajty se přiloží beze změny. Dřívější entity/souřadnice/klouby jsou jen pomocné rozvržení; bez obrazového PNG se nové generování nespustí. Vybraná existující jednodušší kresba může být storyboardovým podkladem.
 
-V prohlížeči Composition jsou obrázkové reference výhradně odkazy
-`windows/window/scene/object@source`. Stejný PNG může sloužit několika objektům;
-v seznamu příloh se zobrazí jednou. Odebrání reference odstraní její `source`
-odkazy v tomto okně, nikoli objekty, jejich popisy, PNG nebo renderové vrstvy.
-Hotová kompozice je jeden uložený obrázek a změnou referencí se nepřekresluje.
-Režim Layers samostatně upravuje vykreslení stránky.
+Draft popisuje jen současný viditelný děj, kameru, kostým, polohu vlastních rukou, držené věci a důležité zákryty. `derived` je zpětně odvozená přibližná osnova; `authored` označuje upravené zadání, nikoli schválení budoucí kresby. Souřadnice storyboardu jsou místní pro daný podklad. U kompozice obsahuje jednotlivé osoby a prostředí; u samostatné postavy pouze tuto postavu a její držené věci. `layout` a `lettering` jsou sazební metadata, nikoli úkol pro obrazový model.
 
-## Vykreslení
+Schéma a pomocná geometrie jsou v `render/creation.py`; skutečný obrázek vybírá a vstupy skládá `orchestrator/creation_inputs.py`. Základní podklady lze upravit přes **Draft a storyboard** v Composition i Layers. GET/PUT `/page/N/window/M/creation?key=EXACT_XML_KEY` čte/ukládá jednotku; bez `key` celé okno. Zápis vyžaduje aktuální `revision` a `creation`. POST `/creation/preview` je náhled SVG bez uložení a bez modelu. GET `/creation/inputs` ukazuje skutečný prompt a přílohy. CLI export:
 
-`page/render/layer` je jediný uspořádaný seznam kreslení celé stránky. Pozdější
-vrstva překryje dřívější. Každá má unikátní `key`, instance `id` a volitelné
-`window="PnWn"`. Pozice, clip a clipPolygon jsou v pixelech stránky, x doprava,
-y dolů. Pozice geometrie okna se k vrstvě automaticky nepřičítá.
+```sh
+.venv/bin/python -m orchestrator.creation_inputs export --page 10 --window 1 --layer EXACT_XML_KEY
+```
 
-PNG cesty v renderu jsou relativní k repozitáři, např. `04_objects/frames/storyboard/rectangle.png`.
-Jedna vrstva může mít `clipRegions` se dvěma či více obdélníky `clip`: jejich sjednocení
-je společná maska jednoho PNG a jednoho transformu (např. pozadí za oknem a dveřmi).
-Nejde o skupinu opakovaných průchodů; v překryvu otvorů se alpha nezvyšuje.
-Samostatné podmalby jsou v `05_masks/<objekt>/<styl>/PnWn-<objekt>-mask.png`;
-vrstva `-underpaint` je běžná PNG vrstva se stejným plátnem a transformem jako kresba.
-Recepty a zdrojové hashe jsou v katalozích `05_masks/<objekt>/<objekt>.yaml`.
-`make masks MASK_PAGE=N` je vytvoří či obnoví lokálně bez OpenAI. Výsledné stránky
-se renderují do Git-ignorovaného `06_print/pageN.png`.
-Generované maskové PNG jsou také ignorované; recepty a zdrojové PNG zůstávají
-verzované. Chybějící masku obnoví render, náhled i kontrola commitu. Kontrola
-commitu používá výhradně recept a zdroj z Git indexu, nikoli pracovní kopii.
-Cesty referencí a výstupů ve scéně/generation začínají `/my-red-star/`.
-Scény používají `03_composition/<style>/<spread>/PnWn.png`; spread je `001`,
-pak `002_003`, `004_005` atd. Objekty jsou `04_objects/<subject>/<style>/<asset>.png`.
+Nová kresba dostává výhradně storyboard, draft, původní plnou stylovou předlohu a vlastní kanonické avatary z `orchestrator/creation-policy.yaml`. Hotová stará scéna ani předchozí osoba se do nového požadavku nepřipojuje. Chybějící vlastní avatar se hlásí před placeným voláním; jiná osoba jej nenahrazuje. Přesné role i hashe vstupů zůstávají v auditu.
 
-Textový plán vrací jen jednotlivé rámečky. Pro obdélníky lze použít `nineSlice`
-s šesti atributy width/height/left/top/right/bottom, odvozenými z katalogu.
-Pipeline sama vloží vrstvy `description="true"` pro popisy oken. Tyto vrstvy
-respektují svůj clip, nedávají bílé pozadí přes již vykreslené rámy a nemění pořadí.
-`disabled="true"` uchová vrstvu bez kreslení. Mezery mezi rámy jsou čistá stránka.
+Sestavený prompt obsahuje také technický blok `PIXELY A TISK`: konkrétní požadovanou šířku × výšku výsledného PNG v nativních pixelech, požadované PPI v plánované tiskové velikosti, poměr stran a zákaz nahrazovat nativní detail zvětšením malého rastru. Rozměry storyboardu jsou popsané odděleně jako jeho souřadnice. U kompozice vychází rozpočet z geometrie okna; u exportu jednotlivé vrstvy z jejího celého plátna a skutečného XML měřítka. Stručný `draft` drží děj; technické rozměry doplňuje aplikace do úplného promptu. Skutečné vrácené rozměry se ověřují nezávisle na textovém požadavku a DPI značce souboru.
 
-Celoplošný obsah pokračuje pod nepravidelný tah rámu. Jeho `clipPolygon` může
-kopírovat otvor skutečného vykresleného rámu s přesahem; pouhé zvětšení PNG se
-starým menším ořezem mezeru neopraví. Podklad rozložené scény označuje
-`kind="panel"`, vnější papírovou masku `kind="gutter"`. Celé kompozice jsou
-podklady automaticky. `make frame-check FRAME_PAGE=12` měří skutečné pokrytí
-otvoru z alphy vrstev a rámů společným rendererem. Kontrola nepotřebuje AI
-ani barevné vyhodnocování bílého papíru. Pre-commit ji spouští nad dotčenými
-stránkami a jejich PNG v Git indexu společně s dosavadním DPI gate.
+Dekompoziční generování používá samostatné drafty/storyboardy aktuálních jednotek, jeden člověk na výstup a prázdné prostředí zvlášť. Hotový obraz slouží pouze k následnému srovnání. API ukládá nové návrhy odděleně, bez automatického přepnutí nebo přepsání starých PNG. Výstupy potřebují vizuální kontrolu.
 
-`generation/composition/selected` může uchovávat samostatně vybranou verzi každého
-stylu jako `style="storyboard" source="/my-red-star/03_composition/storyboard/012_013/P12W3-04.png"`.
-Je to výběr v prohlížeči kompozic, nikoli další generovaný objekt nebo přepínač renderu.
-Použití kompozice aktualizuje její `selected`, `generation@output` a aktivní renderovou
-vrstvu společně. Pouhé prohlížení stylů ani uložení nového vypnutého návrhu XML výběr nemění.
-
-Při vytvoření každé kompozice ukládá aplikace také
-`generation/composition/snapshot source="…PNG" sha256="…"`. Uvnitř je kopie tehdejší
-geometrie, kamery, aktivních objektů s popisy a zdroji a generačního zadání. Vlastní
-`generation/decomposition` snapshotu vyhrazuje jeden výstup pro každý původní objekt
-do jeho knihovny `04_objects/<subject>/<style>/…png`. Neobsahuje anonymní společný
-foreground. Tento záznam popisuje vstupy skutečného generačního požadavku; pozdější
-úprava živé scény ho nemění. Každá verze PNG má svůj záznam a hash. Převod již hotové
-kompozice do jiného média dědí její původní členství, nikoli dnešní scénu.
-
-`GET /page/N/window/M/decomposition` vrací ID objektů daného PNG a jejich výstupy.
-`POST` přijímá `objects: ["eli", "mehmet"]` pro výběr původních objektů, volitelné
-`image` pro konkrétní variantu a `dry_run`. Bez `objects` vyjme všechny původní objekty.
-Živý plán rozkladu ani aktuální viditelnost objektů tento historický seznam nemění.
-Staré PNG bez záznamu nelze bezpečně rozložit automaticky; API vrací 422 před voláním.
-Při převodu starého PNG bez záznamu se výslovně uloží `unknown="true"` a `derivedFrom`,
-bez odhadu objektů. Ruční přepis bitmapy za stejnou cestou zneplatní záznam svým hashem.
+Od 2026-12-18 se podle výslovného zadání autora historie `composition/snapshot` odstraňuje z XML i fyzických pracovních kopií. `retain_composition_snapshots: false` v `orchestrator/creation-policy.yaml` vypíná další zápis; publikační kontrola odmítne její opětovné vložení. Stránka drží současnou kresbu a aktuální `creation`. Změna Foglaru začíná úpravou skutečné kresby ve složce `storyboard`, úpravou stručného draftu a přiložením aktuálního vlastního kánonu a plného `tent_ink`. Starý Foglar ani řetěz předchozích variant nejsou obrazovou přílohou. Kde obrazový storyboard chybí, je nutné jej nejdřív vytvořit; program jej nenahrazuje hotovým Foglarem. Průběžný audit volání a účtování zůstává oddělený od XML a není zdrojem další kresby.
 
 Kliknutí na okno otevře nadřazený výběr **Composition / Layers**. Volba uloží
 vybraný zdroj přes lokální PATCH `render-source`, bez OpenAI. Poslední úspěšná volba zapisuje

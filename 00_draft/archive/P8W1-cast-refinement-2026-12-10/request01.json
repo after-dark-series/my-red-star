@@ -1,0 +1,69 @@
+{
+  "task": "P8W1-cast-refinement-2026-12-10",
+  "date": "2026-12-10",
+  "subject": "nurse",
+  "status": "requested",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "call_id": "P8W1-cast-refinement-2026-12-10-call01",
+  "inputs": [
+    {
+      "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-avatar-14.png",
+      "role": "Own original nurse14 whole identity/body/uniform/footwear",
+      "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1551765
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+      "role": "Native same nurse14 own head crop, face/nose/hair authority only",
+      "sha256": "f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707",
+      "native_size": [
+        380,
+        340
+      ],
+      "mode": "RGBA",
+      "bytes": 180132
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "Approved shared drawing technique only; no replacement character identity",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "Actual original pen only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    }
+  ],
+  "prompt": "prompts/P8W1-cast-refinement-2026-12-10/01-nurse-new-canon.txt",
+  "prompt_file_sha256": "ae03bcdb293fb51fdef081255a5e8fd1810d705697ce571c10eac399aa8c98bb",
+  "submitted_prompt_sha256": "6b804be0fa8a049cc0e6890e7a0ddfb16277e1adf22e205ecb91879cb5815ad5",
+  "expected_output": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+  "transparent_background": false,
+  "author_requested": true,
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "page_activation": false,
+  "scope": "New own nurse canon proposal only"
+}

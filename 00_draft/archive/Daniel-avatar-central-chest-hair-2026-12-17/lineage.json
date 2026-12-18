@@ -1,0 +1,52 @@
+{
+  "operation": "two actual builtin edits, not preprocessing",
+  "nodes": [
+    {
+      "image": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "role": "original exact lastshown avatar sheet"
+    },
+    {
+      "image": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "FULL original PEN"
+    },
+    {
+      "image": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+      "sha256": "278c6a4ecd2a3ab5ac9e55ca74b791753c7607a2d6db950a491889365a9ce4ff",
+      "role": "MODEL01 internal pattern QA/actual02 parent, not author rejected"
+    },
+    {
+      "image": "04_objects/daniel/foglar/Daniel-own-avatar-subtle-central-chest-hair-native02.png",
+      "sha256": "6fb9f80004785276ef266b26511dd6782d25e9402f4e5ddc3d1cf0f624a9ea36",
+      "role": "MODEL02 selected avatar detail proposal"
+    }
+  ],
+  "edges": [
+    {
+      "from": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "to": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+      "role": "parent"
+    },
+    {
+      "from": "04_objects/tent/ink/tent_ink.png",
+      "to": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+      "role": "style"
+    },
+    {
+      "from": "cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/native01.png",
+      "to": "04_objects/daniel/foglar/Daniel-own-avatar-subtle-central-chest-hair-native02.png",
+      "role": "parent"
+    },
+    {
+      "from": "04_objects/tent/ink/tent_ink.png",
+      "to": "04_objects/daniel/foglar/Daniel-own-avatar-subtle-central-chest-hair-native02.png",
+      "role": "style"
+    }
+  ],
+  "creation_records": [
+    "creation01.json",
+    "creation02.json"
+  ],
+  "legacy_global_graphs_untouched": true
+}

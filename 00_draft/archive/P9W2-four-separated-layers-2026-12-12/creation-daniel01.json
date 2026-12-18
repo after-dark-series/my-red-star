@@ -1,0 +1,51 @@
+{
+  "attempt": 2,
+  "member": "daniel",
+  "status": "successful-separated-native-pending-registration-review",
+  "transparent_background": true,
+  "prompt": "prompts/P9W2-four-separated-layers-2026-12-12/02-daniel-registered-layer.txt",
+  "submitted_prompt_sha256": "459765bbf621af13cffdcde7869e92f445f4838a84d95281afbbd48bf6111657",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-standing-nurse-sponge-floor-basin-2026-12-12/P9W2-standing-nurse-sponge-front-basin-white-native02.png",
+      "sha256": "46e0e8b692808f38d5cc9d1573bc645eb80735e48391d0d1ec18e538d990080b",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Exact approved native02 sole EDIT TARGET/geometry/identity/prop ownership"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original PRIMARY PEN ONLY for any concealed-area fill; no scene or identity replacement"
+    }
+  ],
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-d56da0e6-e1ae-4a60-a8f4-9d45ef6ac949.png",
+  "native_output": "cache/codex/P9W2-four-separated-layers-2026-12-12/P9W2-daniel-separated-native01.png",
+  "native_sha256": "784003f665ee19ae5fe74e4f212e654535ae1519d200df1f46f0886d9b8ad68a",
+  "native_size": [
+    1133,
+    1388
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "occupied_alpha_bbox": [
+    0,
+    21,
+    1105,
+    1371
+  ],
+  "native_pixel_alpha_operations": 0,
+  "exact_requested_full_canvas_registration_returned": false,
+  "qa": "Actual built-in extraction/inpaint. Whole native/alpha preserved byteexact; generated silhouette/ink may differ from approved whole parent. Uniform whole-object registration in XML only; no local head/body surgery. Original whole parent remains immutable."
+}

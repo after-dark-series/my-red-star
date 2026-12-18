@@ -1,0 +1,66 @@
+{
+  "status": "PUBLISHED",
+  "keys": [
+    "P28W1-QA02"
+  ],
+  "windows": [
+    "P28W1"
+  ],
+  "files": {
+    "02_pages/page28.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/before/02_pages/page28.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/after/02_pages/page28.xml",
+      "sha256_before": "a372fb9276ecb4771348052990ddcec239be4e33f56687b4f7a3271b019dd228",
+      "sha256_after": "548e466ead63786f100c8d6c35198a1e75bbb978eca0333cc31777d1cfa9e1a3"
+    },
+    "04_objects/daniel/daniel.yaml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/before/04_objects/daniel/daniel.yaml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/after/04_objects/daniel/daniel.yaml",
+      "sha256_before": "76fea66ae06e984053f0dab49a2bc257d9b15fddb8c43b556dd7151dc7dbc8a7",
+      "sha256_after": "33837643d189d995bd6a2d80436472e4d74a962f81b26b95c446d9a5f7765109"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/before/04_objects/backgrounds/backgrounds.yaml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/after/04_objects/backgrounds/backgrounds.yaml",
+      "sha256_before": "e0ff506ff54274e9b4b5e5a508fe897a10e7babf6ec9b9d64decc9a5bf977334",
+      "sha256_after": "cd3ae37e2413852c7aa9c63dd83568fd5d831ee6b1bf2c2e71b1d7941e0c08ce"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/before/04_objects/backgrounds/lineage.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/after/04_objects/backgrounds/lineage.xml",
+      "sha256_before": "c75095b8b04e618eb469181e462dc71a0d1b7e99cd0575a89ba3a7aae8aeef0c",
+      "sha256_after": "030b81e7f09069773eea2bc3d94393ae161adc9f55e0bce1c2b5766078a8f4b2"
+    },
+    "orchestrator/raster_provenance.xml": {
+      "before": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/before/orchestrator/raster_provenance.xml",
+      "after": "00_draft/archive/Daniel-approved15-all-depictions-2026-12-17/transactions/batch-015/after/orchestrator/raster_provenance.xml",
+      "sha256_before": "0e896155da4a9429fe953b9aab74971e01d8293f63e78c1ff1044f662af3f671",
+      "sha256_after": "094f72dd3ce00891e72a5ce32d9423b3b626380c2d2ee767502ba2f30d0097af"
+    }
+  },
+  "placements": {
+    "P28W1": {
+      "key": "P28W1-Daniel-approved15-active",
+      "old_key": "P28W1-chapter-completion-native01",
+      "output": "03_composition/foglar/028_029/P28W1-QA02-Daniel-approved15-migration-native01.png",
+      "scale": 0.5863486842105263,
+      "x": 81.92557565789474,
+      "y": 91.0,
+      "effective_ppi": 511.64095371669003,
+      "window": "P28W1",
+      "page": 28,
+      "creation": "P28W1-QA02"
+    }
+  },
+  "page_checks": {
+    "28": {
+      "old_frozen_RAW_exact": true,
+      "all_old_rendernodes_exact_except_selected_visibility": true,
+      "all_lettering_frames_exact": true,
+      "outside_windows_RGBA_exact": true,
+      "full_rollback_RGBA_exact": true,
+      "minimum300PPI": true
+    }
+  },
+  "review_dir": "exports/Daniel-approved15-all-depictions-2026-12-17/after/batch-015"
+}

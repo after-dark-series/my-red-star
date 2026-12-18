@@ -1,0 +1,139 @@
+{
+  "status": "active",
+  "page": "02_pages/page9.xml",
+  "window": "P9W2",
+  "canonical_identity": "WHOLE current Daniel15",
+  "changes": [
+    "whole coherent new canonical face/body with square glasses and two philtrum lines",
+    "actual borrowed Spike03 large-open-checks shirt",
+    "two own hands fastening button/downward gaze",
+    "oversized lowered long sleeves/cuffs and fully closed front to mid-thigh",
+    "barefeet/right dry abrasions per scene"
+  ],
+  "generation": {
+    "actual_builtin_calls": 1,
+    "actual_image_inputs": 5,
+    "old_people_scene_inputs": 0,
+    "Spike_face_head_image_inputs": 0,
+    "native_raw_immutable": true,
+    "once_only_white_base": true,
+    "alpha_exact": true,
+    "Daniel_and_Spike_canon_sources_exact": true,
+    "actual_reference_crops": "00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/reference-crops01.json"
+  },
+  "retained_original_art": {
+    "native_RGB_exact": true,
+    "native_grid_exact": true,
+    "parent": "04_objects/backgrounds/foglar/P9W2-retained-room-cast-without-old-Petra-towel-native-view-LOCAL02.png",
+    "registered_view": "04_objects/backgrounds/foglar/P9W2-retained-room-cast-without-old-Petra-Daniel-native-view-LOCAL05.png",
+    "mask": "05_masks/daniel/foglar/P9W2-old-Daniel-plain-shirt-aperture-LOCAL03.png",
+    "existing_whole_Spike_donor": "04_objects/spike/foglar/P5W4-spike-08.png",
+    "donor_transform": {
+      "key": "P9W2-existing-whole-Spike-hidden-torso-support01",
+      "id": "P9W2-existing-whole-Spike-hidden-torso-support01",
+      "window": "P9W2",
+      "image": "04_objects/spike/foglar/P5W4-spike-08.png",
+      "x": "901.4",
+      "y": "193.9",
+      "scale": ".531",
+      "anchor": "top_left",
+      "kind": "object",
+      "disabled": "false",
+      "layersDisabled": "false",
+      "label": "Původní celá postava Spikea — nově odkrytý trup za Danielovou košilí"
+    },
+    "donor_scope": "existing native donor behind oldDaniel aperture only; no new Spike generation or source edits",
+    "recipe": "00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/retained-native-view05.json"
+  },
+  "placement": "00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/placement01.json",
+  "activation": {
+    "page": "02_pages/page9.xml",
+    "before_sha256": "101317e0893c400573a6886e421c00350d605d74c03764823087dd2669143ad6",
+    "after_sha256": "8bd060e2b8dc593909e32728ff7ad411c6750b17fc98dee70aa0b4fb2fc0c6b7",
+    "selected": "03_composition/foglar/008_009/P9W2-Daniel15-Spike-check-shirt-LOCAL03.png",
+    "active_mode": "layers",
+    "native_layers_primary": true,
+    "actualComposition_equals_Layers_fullRGBA": true,
+    "composition_saveguard": "PASS",
+    "native_saveguard": "PASS",
+    "all_other_live_render_nodes_RAW_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "old_frozen_count": 27,
+    "new_frozen_count": 28,
+    "page_change_bbox": [
+      1142,
+      255,
+      1422,
+      805
+    ],
+    "all_pixels_outside_Daniel_repair_occlusion_union_RGBA_exact": true,
+    "Petra_layer_source_transform_clip_RAW_exact": true,
+    "nurse_layer_source_transform_polygon_RAW_exact": true,
+    "Spike_head_visible_RGBA_exact": true,
+    "all_lettering_RAW_RGBA_exact": true,
+    "all_other_windows_RAW_RGBA_exact": true,
+    "master_Daniel_sha256": "977f0d7f316bbb40aab002da197c75d6ea69854eb518cfe6edccab34317af341",
+    "master_Spike_shirt_sha256": "a3efc3245053eb00e83a4e937a683917673025d58b61ed0f452cdd498ed1a6b8"
+  },
+  "assembly": "00_draft/archive/P9W2-Daniel15-Spike-shirt-2026-12-08/assembly03.json",
+  "catalog_lineage": {
+    "catalogs": [
+      "04_objects/daniel/daniel.yaml",
+      "04_objects/spike/spike.yaml",
+      "04_objects/petra/petra.yaml",
+      "04_objects/nurse/nurse.yaml",
+      "04_objects/tent/tent.yaml",
+      "04_objects/backgrounds/backgrounds.yaml"
+    ],
+    "new_graph_evidence": 6,
+    "new_graph_nodes": 8,
+    "new_graph_edges": 18,
+    "old_graph_nodes_edges_policy_reference_RAW_exact": true,
+    "new_endpoints_unique_and_valid": true,
+    "new_image_hashes_exact": true,
+    "canon_roots_and_master_entries_exact": true,
+    "actual_model_calls_counted_once_in_Daniel_only": 1,
+    "shared_context_actual_model_calls": 0,
+    "Spike_face_MODEL_inputs": 0,
+    "shirt_crop_true_local_parent_only": true,
+    "local_asset_storage_reconciled": true
+  },
+  "checks": {
+    "render": "PASS",
+    "strict_print": "PASS; 0 resolution/layout and XML metadata failures; 15 history warnings",
+    "frame": "PASS",
+    "native_saveguard": "PASS",
+    "Composition_saveguard": "PASS",
+    "Layers_equals_actualComposition_fullRGBA": true,
+    "HTTP": {
+      "/mac/page/9/window/2": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1789
+      },
+      "/page/9?format=png&max_size=0": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 4694456,
+        "fullRGBA_equals_current_page": true,
+        "P9W2_preview_equals_HTTP": true
+      }
+    },
+    "source_hashes_exact": true,
+    "Petra_and_nurse_source_transforms_RAW_exact": true,
+    "Spike_head_visible_RGBA_exact": true,
+    "all_lettering_RAW_RGBA_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "all_other_windows_RAW_RGBA_exact": true
+  },
+  "native_Daniel_PPI": 612.2448979591837,
+  "whole600reserve_certified": false,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "preview": "exports/P9W2-Daniel15-Spike-shirt-2026-12-08/P9W2-Daniel15-Spike-shirt-active.png",
+  "Daniel_detail": "exports/P9W2-Daniel15-Spike-shirt-2026-12-08/P9W2-Daniel15-detail-active.png",
+  "final_layer": "04_objects/daniel/foglar/P9W2-Daniel15-buttoning-borrowed-Spike03-check-shirt-independent-white-LOCAL01.png",
+  "final_physical_layer": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P9W2-Daniel15-buttoning-borrowed-Spike03-check-shirt-independent-white-LOCAL01.png",
+  "prompt": "prompts/P9W2-Daniel15-buttoning-borrowed-Spike03-check-shirt-independent01.md"
+}

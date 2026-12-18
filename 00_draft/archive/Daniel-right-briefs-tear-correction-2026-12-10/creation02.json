@@ -1,0 +1,78 @@
+{
+  "task": "Daniel-right-briefs-tear-correction-2026-12-10",
+  "date": "2026-12-10",
+  "phase": "posed-layer-clothing-tear-edit",
+  "status": "succeeded",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 2,
+  "call_id": "Daniel-right-briefs-tear-correction-2026-12-10-call02",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-whole-proposal-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-whole-proposal-native01.png",
+      "role": "Exact current posed whole actor EDIT TARGET; preserve pose/head/body/hands/alpha, change right-side clothing tear only",
+      "sha256": "aa9acefa66321bfbcb1816c411bb0299d470f2ad09e5de0c626b5c3e6d1c6539",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1302906
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-current-corrected-right-briefs-GARMENT-ONLY-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/Daniel-current-corrected-right-briefs-GARMENT-ONLY-native02.png",
+      "role": "Actual corrected standing-state native garment-only crop, same tear construction only",
+      "sha256": "dd1b03f7e1f2eb644b3518574d173c3aa752f0b155580c6806ca7d6ff630aaf6",
+      "native_size": [
+        315,
+        225
+      ],
+      "mode": "RGB",
+      "bytes": 108513
+    }
+  ],
+  "prompt": "prompts/Daniel-right-briefs-tear-correction-2026-12-10/02-posed-layer-tear.txt",
+  "prompt_file_sha256": "779e9170db4d9fc97014154060af8e3dd7c7abd827202a38d57beb5e5c853140",
+  "submitted_prompt_sha256": "1191e940459c455b32520b900d59ba5c318a385d51e47bb0bef6f3e593cf5043",
+  "expected_output": "04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-tear-edit-proposal-native02.png",
+  "transparent_background": true,
+  "author_feedback_verbatim": "Chybí tam roztržení ?",
+  "scope": "Explicit local garment-tear correction to own complete actor layer for same existing staged preview; no other actor or global identity changes.",
+  "author_approved_new_pixels": false,
+  "page_activation": false,
+  "unplaced": true,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-d45db772-3785-4731-a0a9-71d0e13d861b.png",
+  "native_output": "04_objects/daniel/foglar/P6W1-current-shared-canon-Daniel-tear-edit-proposal-native02.png",
+  "native_sha256": "3b514b9ce8ee35d88db8bfc31d688dd51e0ca976180eaa1f3870b38fc9182d81",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "native_byteexact_copy": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "token_usage_unavailable": true,
+  "assistant_review": "Obvious matching ragged anatomical-right outer-hip brief tear/flap, fully opaque front retained, same complete visible pose and own figure qualitatively. No native patch or alpha retouch; new pixels pending author review.",
+  "edit_scope_QA": {
+    "same_grid": true,
+    "exact_other_pixels_claimed": false,
+    "actual_full_difference_bbox": [
+      0,
+      0,
+      1218,
+      1254
+    ],
+    "actual_any_channel_difference_bbox": [
+      0,
+      0,
+      1218,
+      1254
+    ]
+  }
+}

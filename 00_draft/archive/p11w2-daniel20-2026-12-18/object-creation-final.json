@@ -1,0 +1,92 @@
+{
+  "kind": "MODEL single-character drawing",
+  "page": 11,
+  "window": 2,
+  "layer": "P11W2-daniel20-current",
+  "image": "04_objects/daniel/foglar/p11w2-daniel-02.png",
+  "native_sha256": "0b87df1921363e312851448db89f5215f1eccc9a62bfebca595ee2445befefc4",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "actual_creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18, sedí mírně zakloněný a mluví k Petře vlevo. Bez košile, tmavé neprůhledné kraťasy s roztřepenými lemy a páskem. Pravé koleno zvednuté, pravé chodidlo bosé; levá noha stále v plátěnce. Pravá poraněná paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá dlaň podpírá tělo na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek. Sejmutá pravá bota patří Petře a do Danielovy vrstvy nepatří.",
+    "storyboard": {
+      "width": 1295,
+      "height": 1215,
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1295,
+          "height": 1215,
+          "pose": "seated",
+          "facing": "front"
+        }
+      ],
+      "image": "04_objects/daniel/storyboard/p11w2-daniel.png"
+    }
+  },
+  "actual_inputs": [
+    {
+      "source": "cache/creation-inputs/80a9ae994fe25884ab523213bb495bd530f0c2fb45d7b4333354e3cbe236f4ee/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "5f61db7721c0673a192113490e658a7b090d1b553f214a525679c01415d366bf",
+      "bytes": 1200995,
+      "native_size": [
+        1295,
+        1215
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nDaniel, dospělý18, sedí mírně zakloněný a mluví k Petře vlevo. Bez košile, tmavé neprůhledné kraťasy s roztřepenými lemy a páskem. Pravé koleno zvednuté, pravé chodidlo bosé; levá noha stále v plátěnce. Pravá poraněná paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá dlaň podpírá tělo na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek. Sejmutá pravá bota patří Petře a do Danielovy vrstvy nepatří.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL OUTPUT: ONE independent fictional ADULT18 Daniel character layer, genuine TRANSPARENT background (no bench, room, other people, text, frame or floor shadow). All internal skin/clothes remain opaque WHITE/BLACK; the space outside his silhouette and the gaps are truly transparent. No visible glow, halo or white rectangular backdrop. Follow this actual illustrated storyboard's slightly wider-than-square 1295x1215 canvas, with the entire seated figure on the RIGHT and broad empty upper-left area. Keep native camera, full hair, two complete owned hands, whole bare right foot and whole left shoe. Do not recenter or crop him. Keep the storyboard's head, pelvis, raised knee, bare toes, left shod foot and supporting palm relative positions so the new person aligns with existing separate seat and offscreen Petra.\nLEG ACTION/FOOTWEAR: his OWN anatomical RIGHT thigh and bent knee project toward imageLEFT and UP; RIGHT shin slopes down-left, RIGHT ankle and whole bare RIGHT foot with five natural toes hover lower-left where Petra has just removed the shoe. RIGHT is barefoot, no sock or shoe. His OWN LEFT leg on imageRIGHT descends naturally and still wears exactly ONE canvas shoe. Include the whole LEFT shoe. No detached shoe in this asset; removed RIGHT shoe belongs to Petra's separate layer. Natural adult femur/shin/foot proportions, compact ordinary slim soft adult trunk, not an elongated torso over short lower limbs. Do not stretch isolated parts, enlarge head or feet, or idealize muscles. Do not copy the avatar's standing pose or two-shoe wardrobe.\nPreserve Daniel20's own face, strong black rectangular glasses, dark loose waves, ordinary slim soft adult body and realistic head/body ratio. Head turned imageLEFT with gentle tilt, body slightly leaning back, eyelids lowered/relaxed while speaking, mouth slightly OPEN. Not looking at viewer. His own RIGHT upper arm on imageLEFT bears old scuffs, RIGHT elbow beside waist, RIGHT forearm diagonally UP across chest. RIGHT palm rests just BELOW his LEFT collarbone on imageRIGHT upper chest, ordinary connected fingers. Clean LEFT arm on imageRIGHT goes DOWN/BACK; LEFT palm braces on an unseen seat beside the hip. TWO complete own arms and TWO hands, no missing forearm, duplicated hand, borrowed Petra limb or pasted parts. Preserve this chest-hand/support-hand gesture.\nSame opaque dark shorts with FRAYED leg hems and belt. Old dry abrasions only on anatomical RIGHT shoulder/arm/flank/front knee/shin; LEFT clean. Fine crisp BLACK chest hairs mainly sternum and close to BOTH nipples, sparse elsewhere and broad WHITE pectoral planes like exact own20; no broad furry wings, faded gray hair or repeated C/U honeycomb. Small flat unobtrusive nipple marks.\nOriginal tent_ink economical variable pen, broad white planes, selective short directional body hatches. PLAIN unpatterned BLACK shorts, coherent black fold valleys with a few white lit folds/directional hatch lines ONLY. Absolutely no lettering, words, signatures, repeated logo-like marks, watermark-like texture or gray decorative motifs anywhere, even faintly inside black fabric. No cellular mesh, engraving or photorealistic shading. Neutral RGB black/white only, no cream/sepia/paper tint; book's shared paper filter applied separately. One coherent whole native drawing.",
+  "registration": {
+    "key": "P11W2-daniel20-current",
+    "id": "P11W2-daniel20-current",
+    "window": "P11W2",
+    "image": "04_objects/daniel/foglar/p11w2-daniel-02.png",
+    "x": "469.75411593676",
+    "y": "1352.6048724643",
+    "scale": "0.78037231755442",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel — kánon20",
+    "layersDisabled": "false"
+  },
+  "whole_object_uniform_transform_only": true,
+  "old_layer_retained_OFF": "P9W3-daniel-black-hair05-active",
+  "new_pixels_author_approved": false
+}

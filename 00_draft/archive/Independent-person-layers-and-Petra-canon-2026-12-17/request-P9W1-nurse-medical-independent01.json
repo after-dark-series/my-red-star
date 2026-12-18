@@ -1,0 +1,93 @@
+{
+  "key": "P9W1-nurse-medical-independent01",
+  "window": "P9W1",
+  "page": 9,
+  "owner": "nurse",
+  "subject": "nurse",
+  "unit": "nurse",
+  "instruction": "UPROSTŘED stojí před Danielem a mírně se k němu sklání: vlastní PRAVÁ vyšetřující ruka/dlaň položená na Danielově anatomickém PRAVÉM BOKU nad pasem podle zdroje, druhá vlastní ruka nízko dle zdroje. Zahrň obě své celé připojené paže a ruce, vlastní světlé zdravotnické šaty s křížem a nízký tmavý drdol. Danielem zakryté části nereprezentuj jeho kůží. Bez Danielovy ruky nebo trupu, jen zdravotnice.",
+  "sourcekey": "P9W1",
+  "old_layer_key": "P9W1-economical-Daniel-active",
+  "old_layer": {
+    "key": "P9W1-economical-Daniel-active",
+    "id": "P9W1-economical-Daniel-active",
+    "window": "P9W1",
+    "image": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png",
+    "x": "84.4999999999999",
+    "y": "82.0938686923494",
+    "scale": "0.856755290287575",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png",
+  "parent_sha256": "362e1899dbd9c21d75be690c8f85de3d0b67640b7d5294b84ca97f02bdc05b17",
+  "parent_native_size": [
+    1843,
+    853
+  ],
+  "output": "04_objects/nurse/foglar/P9W1-nurse-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-nurse-medical-independent01.txt",
+  "prompt_sha256": "e48126537c1ab335c41ade384106f387a9178a085484e6d315de7f3483c93e18",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W1-nurse-medical-independent01-1-P9W1-economical-own-Daniel-native01.png",
+      "sha256": "362e1899dbd9c21d75be690c8f85de3d0b67640b7d5294b84ca97f02bdc05b17",
+      "bytes": 2191534,
+      "native_size": [
+        1843,
+        853
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W1-nurse-medical-independent01-2-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "bytes": 1566387,
+      "native_size": [
+        1352,
+        1616
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W1-nurse-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W1-nurse-medical-independent01-4-nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "bytes": 96362,
+      "native_size": [
+        248,
+        260
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false
+}

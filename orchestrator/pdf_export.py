@@ -29,6 +29,12 @@ class PdfExport:
 
     def _sources(self, documents, *, current=False):
         sources, assets = {}, set()
+        from render.paper import CONFIG
+        paper_setting = self.root / CONFIG
+        sources[CONFIG] = hashlib.sha256(paper_setting.read_bytes()).hexdigest() if paper_setting.is_file() else None
+        from render.filmstrip import CONFIG as FRAME_CONFIG
+        frame_setting = self.root / FRAME_CONFIG
+        sources[FRAME_CONFIG] = hashlib.sha256(frame_setting.read_bytes()).hexdigest() if frame_setting.is_file() else None
         for path, raw, page in documents:
             sources[path.relative_to(self.root).as_posix()] = hashlib.sha256(
                 path.read_bytes() if current else raw).hexdigest()

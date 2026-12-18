@@ -1,0 +1,40 @@
+{
+  "task": "Daniel-avatar-central-chest-hair-2026-12-17",
+  "author_exact": "Pridej mu drobne chloupky veprostřed hrudi",
+  "operation": "builtin EDIT exact lastshown own avatar sheet; subtle central chest hair only",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+  "prompt": "prompts/Daniel-avatar-central-chest-hair-2026-12-17/01-subtle-central-chest-hair-edit.txt",
+  "prompt_sha256": "2decd13453e5fc642bb0809c87330eb9fd7c24e25934516fbe1d2f7dbb451c01",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/inputs/01-1-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "ACTUAL EDIT TARGET: exact lastshown Daniel whole-avatar plus duplicate SAME head sheet,2 existing native components"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-central-chest-hair-2026-12-17/inputs/01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique only; no copying characters/props/layout/tint"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 3,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false
+}

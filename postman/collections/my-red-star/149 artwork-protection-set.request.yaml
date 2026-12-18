@@ -1,0 +1,8 @@
+$kind: http-request
+name: 149 artwork-protection-set
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/protection'
+method: PUT
+order: 149000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"protected\": true\n}"

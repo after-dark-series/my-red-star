@@ -1,0 +1,99 @@
+{
+  "key": "P8W1-daniel-medical-independent02",
+  "window": "P8W1",
+  "page": 8,
+  "owner": "daniel",
+  "subject": "daniel",
+  "unit": "daniel",
+  "instruction": "UPROSTŘED zezadu podpíraný Petrou vlevo a Spikem vpravo. Zachovej vlastní KOŠILI/tmavé kraťasy/obě vlastní plátěnky, vlastní dvě připojené paže přes ramena obou nyní VYNECHANÝCH pomocníků a vlastní skutečně viditelné pravé starší suché odřeniny na pravém předním koleni/holeni. Žádná cizí ruka kolem jeho pasu, zdravá anatomická LEVÁ strana. Stejná nejistá podpíraná chůze, žádný nový pád.",
+  "sourcekey": "P8W1",
+  "old_layer_key": "P8W1-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W1-economical-Daniel-active",
+    "id": "P8W1-economical-Daniel-active",
+    "window": "P8W1",
+    "image": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png",
+    "x": "81.6324013157895",
+    "y": "90.7242846094354",
+    "scale": "0.586802163471323",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar",
+    "notes": "Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty."
+  },
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native01.png",
+  "parent_sha256": "608b2ec57754b1f13aa84edaaa3d8b445b6929baa6fb6f8316eaf48c5fc9e93e",
+  "parent_native_size": [
+    1294,
+    1216
+  ],
+  "output": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-daniel-medical-independent02.txt",
+  "prompt_sha256": "46271618b23d3cbeb10c8cce9e1c564009d260825d0e6f47714e3fbbfb469bc9",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-daniel-medical-independent02-1-actual-Daniel-unit01.png",
+      "sha256": "608b2ec57754b1f13aa84edaaa3d8b445b6929baa6fb6f8316eaf48c5fc9e93e",
+      "bytes": 629568,
+      "native_size": [
+        1294,
+        1216
+      ],
+      "role": "Actual independent Daniel unit01 parent; same entire silhouette/pose/registration, only rear-calf continuity correction",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-shirt-proposal-native04.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-daniel-medical-independent01-2-daniel-tent-ink-scuffs-shirt-proposal-native04.png",
+      "sha256": "9ced39d1eb3feec026d1d548abf99f123ac1a1d0baea2aad2021e1b7ae869d3e",
+      "bytes": 1742749,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-daniel-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W1-daniel-medical-independent01-4-daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "bytes": 44080,
+      "native_size": [
+        155,
+        183
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "actual_parent_is_unit_not_scene": true,
+  "internal_QA_reason": "Rear calf erroneously bore front-facing scuffs. Remove marks on back of legs; front RIGHT wounds remain occluded, not healed."
+}

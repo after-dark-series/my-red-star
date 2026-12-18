@@ -1,0 +1,59 @@
+{
+  "task": "p18w2-shirt-length-2026-12-18",
+  "stage": "storyboard",
+  "prompt": "Use case: precise-object-edit. EDIT TARGET image1 is the actual current illustrated Daniel storyboard, not a finished scene. Image2 is his OWN adult18 canonical20 identity only; image3 is the full original tent_ink STYLE only.\nSingle targeted garment correction for page18 window2: the present plaid shirt front hangs far too long, like a pointed apron between the shins. SHORTEN that single lower central shirt hem substantially. It should end just below the left hand resting on the lap, at the UPPER THIGHS, with a small ordinary gently curved shirttail. Keep the opaque fabric fully covering the seated lap; the garment remains the SAME connected shirt. Do not depict anything under that fabric. No separate shorts, underwear, scraps, ribbons or dangling long central triangle. Below the new short hem is only the empty background between existing legs, no newly exposed intimate anatomy. Reduce the dangling center cloth by about half its current visible height; in the existing logical1254 square the hem tip was near y1025, new hem bottom is near y860, immediately below the fingertips. Hem sides rise naturally onto the seated upper thighs, not down to calves.\nPreserve the complete existing drawing registration, exact face/glasses/hair, gaze and speaking mouth, chest/abdomen, shoulders/rolled sleeves/plaid pattern above waist, both complete owned hands and arms, bare thighs/knees/calves/feet, old RIGHT scuffs, seated proportions and all landmarks. Do not redraw the pose, move or enlarge the figure. ONE adult Daniel only, no environment, furniture, another person, text or balloon. Broad opaque white interiors and white surroundings, sparse black pen storyboard contours/hatching. Identity is Daniel20 from own canon, not tight-curly Spike. Keep natural adult body proportions.\nPIXEL CONTRACT: square1:1, requested native PNG2508x2508px at600PPI in the planned placement. The existing storyboard coordinate canvas1254x1254 is a logical guide distinct from returned artwork pixels. Preserve full canvas, no crop or new borders. Generate required native detail directly, never upscale or resample a smaller raster. Actual returned dimensions and effectivePPI are measured separately.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-10.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/d330377c9826-p18w2-daniel-10.png",
+      "role": "edit-target-real-storyboard",
+      "sha256": "d330377c9826d358f6fec662cd89af19ca6119ad823ec14b0d48e71a1f415c6a",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1834111
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "own-canon",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "transparent_background": false,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p18w2-daniel-20.png",
+  "native_sha256": "541c3cca18883d4f6afe3d17ed37a4dac6dc92319e09dc854febe8c12b1b10c1",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "actual_native_file_uses": 3,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-424dfffc-82ce-437c-a059-cd30e6f8f513.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false
+}

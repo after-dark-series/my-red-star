@@ -308,7 +308,7 @@ def library(root):
 
 
 def frame_aperture(root, layer, catalog, width, height):
-    xml.check(layer, ['key','id','window','image','x','y','scale','anchor'], ['nineSlice'])
+    xml.check(layer, ['key','id','window','image','x','y','scale','anchor'], ['nineSlice','creation'])
     if layer.get('anchor', 'top_left') != 'top_left': raise ValueError('Planned frames must use top_left')
     xml.layer_object(layer)
     item = catalog.get(layer.get('image'))
@@ -358,7 +358,12 @@ def validate_plan(root, page, frames, assets, path):
             if list(entry.position) != clip[:2] or [entry.width,entry.height] != [clip[2]-clip[0],clip[3]-clip[1]]:
                 raise ValueError('Scene canvas must match the frame aperture')
             spread = '001' if number==1 else f'{number-number%2:03d}_{number-number%2+1:03d}'
-            if entry.output_path != root/f'03_composition/storyboard/{spread}/{identifier}.png': raise ValueError('Composition output does not belong to this window')
+            from .creation_inputs import enabled
+            from render.creation import read as read_creation
+            planned_style='foglar' if enabled(root) else 'storyboard'
+            if enabled(root) and read_creation(page.find(f"windows/window[@id='{identifier}']")) is None:
+                raise ValueError('Nový plán vyžaduje draft a storyboard každého okna.')
+            if entry.output_path != root/f'03_composition/{planned_style}/{spread}/{identifier}.png': raise ValueError('Composition output does not belong to this window')
             for obj in raw['Objects']:
                 if 'Description' not in raw and not obj.get('Description'): raise ValueError('Scene objects need descriptions')
                 if obj.get('Source'):
@@ -456,6 +461,7 @@ def plan_windows(root, env, audit, client_factory):
     context = {'page':original.attrib,'story':story,'assets':list(assets.values()),
                'layoutPolicy':layout.policy() if layout.applies(original) else None,
                'neighborStories':{str(i):p.find('story').text for i,(_,p) in pages.items() if i in (n-1,n+1)},
+               'creationPolicy':__import__('orchestrator.creation_inputs',fromlist=['policy']).policy(root),
                'xmlFormat':(ROOT/'docs/xml-format.md').read_text(), 'attributes':(ROOT/'docs/xml-attributes.md').read_text()}
     response = ask(root,'windows',context,env,audit,client_factory)
     if response is None: return {'status':'dry-run','changed':[]}
@@ -474,6 +480,13 @@ def plan_windows(root, env, audit, client_factory):
     for identifier,(clip,poly) in reversed(list(clips.items())):
         layer = ET.Element('layer',key=identifier+'-description',window=identifier,id=identifier+'-composition',description='true')
         ET.SubElement(layer,'clip',dict(zip(('x0','y0','x1','y1'),map(str,clip))))
+        from .creation_inputs import enabled
+        if enabled(root):
+            from render.creation import read as read_creation,write as write_creation
+            value=copy.deepcopy(read_creation(page.find(f"windows/window[@id='{identifier}']")))
+            value['kind']='layout'
+            for e in value['storyboard']['entities']:e['kind']='layout'
+            write_creation(layer,value)
         if poly:
             group_poly=ET.SubElement(layer,'clipPolygon')
             for x,y in poly:ET.SubElement(group_poly,'point',x=str(x),y=str(y))

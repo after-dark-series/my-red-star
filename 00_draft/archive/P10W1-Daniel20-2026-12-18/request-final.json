@@ -1,0 +1,77 @@
+{
+  "task": "P10W1-Daniel20-2026-12-18",
+  "stage": "final-independent-Daniel-from-illustrated-storyboard",
+  "page": 10,
+  "window": 1,
+  "layer_key": "P8W5-daniel-right-hand-left-thigh05-active",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18, sedí bez košile v tmavých kraťasech a mluví doleva. Záběr hlava až pod kolena; obě plátěnky jsou mimo výřez. Levá dlaň podpírá jeho pravý loket. Pravé předloktí vede šikmo přes klín ZA levou paží, pravá dlaň spočívá na čistém levém stehně (vpravo na obraze). Dvě vlastní celé paže a ruce. Staré suché odřeniny jen anatomicky vpravo, levá strana čistá. Jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek podle schváleného20.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536,
+          "pose": "seated",
+          "facing": "front"
+        }
+      ],
+      "image": "04_objects/daniel/storyboard/p10w1-daniel.png"
+    }
+  },
+  "exported_manifest": "cache/creation-inputs/bde43be807e3c2e8b27fa0e7692360323e2be147347603015beec46bc653fde9/generation-inputs.json",
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p10w1-daniel.png",
+  "actual_parent_sha256": "025f0b507f865f255eefd14cbe3b544538af378029530a0c3dff207f6cb34689",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/8871253d1167008aeaa92fe45e09092fb0adf7f134993592459f611d174f9803/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "025f0b507f865f255eefd14cbe3b544538af378029530a0c3dff207f6cb34689",
+      "bytes": 1091463,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-Daniel20-2026-12-18/inputs/final-03-Canon-Daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nDaniel, dospělý18, sedí bez košile v tmavých kraťasech a mluví doleva. Záběr hlava až pod kolena; obě plátěnky jsou mimo výřez. Levá dlaň podpírá jeho pravý loket. Pravé předloktí vede šikmo přes klín ZA levou paží, pravá dlaň spočívá na čistém levém stehně (vpravo na obraze). Dvě vlastní celé paže a ruce. Staré suché odřeniny jen anatomicky vpravo, levá strana čistá. Jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek podle schváleného20.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-Canon-Daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL OUTPUT: ONE independent fictional ADULT18 Daniel character layer, genuine TRANSPARENT background (no bench, room, other people, text, frame or floor shadow). All internal skin/clothes remain opaque WHITE/BLACK; the space outside his silhouette and the gaps are truly transparent. No glow, halo or white rectangular backdrop. Follow the actual illustrated storyboard's seated pose/canvas placement/crop from top of hair to just below the knees; shoes stay outside the crop. Do not copy the avatar's standing pose. Preserve Daniel20's own face, strong black rectangular glasses, dark loose waves, ordinary slim soft adult body and natural head/body ratio; avoid a large cartoon head or extra muscles. Head looks toward imageLEFT and speaks with mouth slightly open, discomfort restrained.\nHANDS: own LEFT forearm crosses IN FRONT across waist, own LEFT palm cradles own RIGHT elbow on imageLEFT. Own RIGHT forearm passes diagonally across lap BEHIND that left forearm; its RIGHT hand rests on his clean LEFT thigh on imageRIGHT. TWO complete own arms and TWO hands, ordinary fingers, no missing forearm or pasted parts. Same dark opaque shorts; no book/held cloth. Only old dry RIGHT-side scuffs, LEFT clean.\nFine crisp BLACK chest hairs concentrated mainly over sternum and close to BOTH nipples, sparse elsewhere and broad WHITE pectoral planes like exact own20; no broad furry wings, faded gray hair or repeated C/U honeycomb. Small flat unobtrusive nipple marks. Original tent_ink economical variable pen, broad white planes, selective short directional body hatches; dark shorts rendered with coherent black fold valleys, white lit planes and restrained parallel hatches, no cellular mesh or engraving. No photorealistic shading. Neutral RGB black/white only, no cream/sepia/paper tint; the book's shared paper filter is applied separately. One coherent whole native drawing.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/foglar/p10w1-daniel-02.png",
+  "old_finished_person_attached": false
+}

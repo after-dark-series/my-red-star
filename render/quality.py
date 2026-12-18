@@ -46,7 +46,7 @@ def read_asset(node):
         if any(not math.isfinite(v) or v<0 for v in values) or values[2]<=values[0] or values[3]<=values[1]:
             raise ValueError('Invalid source box')
         record['source_box'] = values
-    if record['operation'] not in ('observed','fit','pad','registered-extraction','alpha-mask'):
+    if record['operation'] not in ('observed','fit','pad','registered-extraction','alpha-mask','color-normalization'):
         raise ValueError('Unsupported raster sampling operation')
     return record
 
@@ -102,7 +102,8 @@ def update_page(page, root, *, registry=None, only=None):
     paths={l.get('image') for l in page.findall('render/layer') if l.get('image')}
     if only: paths=set(only)
     for path in sorted(paths):
-        if not (root/path).is_file(): continue
+        from .assets import resolve
+        if not resolve(root, path).is_file(): continue
         measured=sampling(root,root/path,registry)
         previous=policy['assets'].get(path)
         record=registry.get(measured['sha256'])

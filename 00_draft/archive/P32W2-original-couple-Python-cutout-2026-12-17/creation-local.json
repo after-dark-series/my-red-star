@@ -1,0 +1,66 @@
+{
+  "task": "P32W2-original-couple-Python-cutout-2026-12-17",
+  "author_exact": "Ale zkus to z toho původního vybrat třeba Pythonem, protože je to úplně adela neodpovídá svému kánonu.",
+  "operation": "LOCAL native-grid alpha-only extraction explicitly requested in Python",
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+  "actual_LOCAL_parent_sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+  "actual_MODEL_parent": null,
+  "actual_MODEL_calls": 0,
+  "output": "04_objects/daniel/foglar/P32W2-Daniel-Adela-original-pose-cutout-LOCAL26.png",
+  "sha256": "50b36e3239a4cf3189a8a78f23f42bdcbcc7762cc09c1c1657d2a6e3fda2e364",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "alpha_bbox": [
+    346,
+    9,
+    1026,
+    1019
+  ],
+  "source_RGB_bytes_exact_everywhere": true,
+  "alpha_only_modified": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_color_normalization": false,
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+      "sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "native_grid": [
+        1536,
+        1024
+      ],
+      "alpha_geometry": "00_draft/archive/P32W2-original-couple-Python-cutout-2026-12-17/alpha-mask-LOCAL26.png"
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_LOCAL_RGBA_candidates": 9,
+  "final_recipe": "00_draft/archive/P32W2-original-couple-Python-cutout-2026-12-17/final-recipe.json",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-original-couple-Python-cutout-2026-12-17/output-LOCAL26-final09.png",
+  "source_and_alpha_mask_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+      "sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+      "role": "actual immutable whole LOCAL23 source, one view1:1, original faces and four legs"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-original-couple-Python-cutout-2026-12-17/alpha-mask-LOCAL26.png",
+      "sha256": "600e2d5326fb3fd9984d3a65c50dcf35eb34efe164bc5080c6aac29295f8aebc",
+      "role": "native alpha-only background/stool/towel-removal geometry"
+    }
+  ],
+  "new_pixels_author_approved": false,
+  "activation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "visual_QA": "Inspected on light and dark backgrounds. Original faces, shared embrace, natural composition coverage and four legs/feet retained at source positions; scene/stool/towel removed. Mask edge fringe estimated from source ink/white components, not a perfect semantic recovery of every shadow junction. No new body pixels, shapes or identity generated; source RGB entirely byteexact. Parent native23 is visually same drawing as attached paper-toned JPEG; no baked paper copied into output."
+}

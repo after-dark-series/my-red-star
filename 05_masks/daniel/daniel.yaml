@@ -2,8 +2,89 @@ version: 1
 subject: daniel
 styles:
   foglar:
+    p15w2-chest-hair-generated:
+      image: 05_masks/daniel/foglar/p15w2-chest-hair-generated.png
+      generated: false
+      creation_type: MODEL
+      immutable_model_native: true
+      native_size: [1536, 1024]
+      mode: RGBA
+      sha256: 7eb8fd148d942a26f857db2565ee5ce127e3bc48f4400417c4e0f8a5e8de9a0d
+      role: immutable-generated-hair-only-transparent-detail-not-independent-character
+      creation_record: 00_draft/archive/p15w2-denser-canon-hair-2026-12-18/creation.json
+      placement_record: 00_draft/archive/p15w2-denser-canon-hair-2026-12-18/placement.json
+      referenced_in:
+      - page: 02_pages/page15.xml
+        window: P15W2
+        role: registered-XML-views-of-one-hair-native
+      review:
+        status: author-approved-for-current-window-use
+        date: '2026-12-18'
+        author_quote: Dobrý, tuhle verzi na 15/2 použij a pojďme dál.
+        scope: Exact shown P15W2 with fuller hair and seven registered source views; no globalcanon/print/otherwindow approval
+        evidence: 00_draft/archive/p15w2-hair-author-approved-2026-12-18/author-approval.json
+        approved_export: exports/reviews/p15w2-denser-canon-hair-2026-12-18/window.png
+        approved_window_RGBA_sha256: f014e27a40103d6bbce0188c54f816e5e71b75f5daf36df7cb658ec70909daa4
+    p16w2-chest-hair-generated:
+      image: 05_masks/daniel/foglar/p16w2-chest-hair-generated.png
+      generated: false
+      creation_type: MODEL
+      immutable_model_native: true
+      native_size:
+      - 1294
+      - 1216
+      mode: RGBA
+      sha256: 63f7a07ce843aaa721fd09518151bad32df398e85872402368a3e0cbf41ba384
+      role: immutable-generated-hair-only-transparent-detail-not-independent-character
+      creation_record: 00_draft/archive/p16w2-generated-hair-overlay-2026-12-18/creation.json
+      placement_record: 00_draft/archive/p16w2-generated-hair-overlay-2026-12-18/placement.json
+      referenced_in:
+      - page: 02_pages/page16.xml
+        window: P16W2
+        role: registered-XML-views-of-one-hair-native
+      - page: 02_pages/page15.xml
+        window: P15W2
+        role: existing-generated-hair-native; three registered chest patches; original body exact
+      review:
+        status: author-approved-for-current-window-use
+        date: '2026-12-18'
+        author_quote: ok, pouzi a pojdme dal
+        scope: Exact shown P16W2 with registered5views; no globalcanon/print or otherwindow approval
+        evidence: 00_draft/archive/p16w2-hair-author-approved-2026-12-18/author-approval.json
+        approved_export: exports/reviews/p16w2-generated-hair-overlay-2026-12-18/window.png
+        approved_window_RGBA_sha256: 5523a45c33d2e9b0fe8ca31a2f88f1a14a76160b5d333e6c04ab97a92bc8e47d
+    p16w2-chest-hair-python-02:
+      image: 05_masks/daniel/foglar/p16w2-chest-hair-python-02.png
+      generated: false
+      native_size: [2586, 2432]
+      mode: RGBA
+      sha256: 7c90b40f86d79bff9f4b94f672f3c29c501c20da931fc41603d3de30d7c5292a
+      source_image: 05_masks/daniel/foglar/p16w2-chest-hair-python.png
+      source_sha256: 8fbfae604f7df1003f28a32b34abbda548609ff56e4945158905d6ea202cb969
+      role: LOCAL-emphasized-black-hair-detail-overlay-not-independent-character
+      recipe_record: 00_draft/archive/p16w2-hair-emphasis-local-2026-12-18/hair-strokes.json
+      referenced_in:
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: P16W2-daniel-hair-emphasis-python
+        role: transparent-ink-detail-over-original-whole-scene
+    p16w2-chest-hair-python:
+      image: 05_masks/daniel/foglar/p16w2-chest-hair-python.png
+      generated: false
+      native_size: [2586, 2432]
+      mode: RGBA
+      sha256: 8fbfae604f7df1003f28a32b34abbda548609ff56e4945158905d6ea202cb969
+      source_image: 03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png
+      source_sha256: bfdfd2eb0caba975f0bdbe817cbb380f130766ffab7092372fb820ef0baec423
+      role: LOCAL-parametric-black-hair-detail-overlay-not-independent-character
+      recipe_record: 00_draft/archive/p16w2-fine-hair-python-2026-12-18/hair-strokes.json
+      referenced_in:
+      - page: 02_pages/page16.xml
+        window: P16W2
+        object: P16W2-daniel-fine-hair-python
+        role: transparent-ink-detail-over-original-whole-scene
     P7W3-lower-hems-scuffs-native04:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-scuffs-native04.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-scuffs-native04.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -20,7 +101,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL04-cleaning-geometry-operand
     P7W3-lower-hems-effective-native04:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-effective-native04.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-effective-native04.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -37,7 +118,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL04-cleaning-geometry-operand
     P7W3-lower-hems-protected-native04:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-protected-native04.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-protected-native04.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -54,7 +135,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL04-cleaning-geometry-operand
     P7W3-lower-hems-scuffs-native03:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-scuffs-native03.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-scuffs-native03.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -71,7 +152,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: retained-QA03-operand
     P7W3-lower-hems-effective-native03:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-effective-native03.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-effective-native03.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -88,7 +169,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: retained-QA03-operand
     P7W3-lower-hems-protected-native03:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-protected-native03.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-protected-native03.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -105,7 +186,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: retained-QA03-operand
     P7W3-lower-hems-target-native03:
-      image: 05_masks/daniel/foglar/P7W3-lower-hems-target-native03.png
+      image: "05_masks/daniel/foglar/p7w3-lower-hems-target-native03.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-overhead-upper-waist-erased-PythonLOCAL02.png
       source_sha256: e8ba4402c7e5f614b4c79627848d9713f7d6225da177f91362cc10dedd954ac4
@@ -122,7 +203,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL04-cleaning-geometry-operand
     P7W3-upper-waist-effective-native02:
-      image: 05_masks/daniel/foglar/P7W3-upper-waist-effective-native02.png
+      image: "05_masks/daniel/foglar/p7w3-upper-waist-effective-native02.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
       source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
@@ -140,7 +221,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL-cleaning-geometry-operand-not-render-overlay
     P7W3-upper-waist-protected-native02:
-      image: 05_masks/daniel/foglar/P7W3-upper-waist-protected-native02.png
+      image: "05_masks/daniel/foglar/p7w3-upper-waist-protected-native02.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
       source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
@@ -158,7 +239,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL-cleaning-geometry-operand-not-render-overlay
     P7W3-upper-waist-target-native02:
-      image: 05_masks/daniel/foglar/P7W3-upper-waist-target-native02.png
+      image: "05_masks/daniel/foglar/p7w3-upper-waist-target-native02.png"
       generated: false
       source_image: 03_composition/foglar/006_007/P7W3-Daniel15-true-overhead-cot-continuity-whole-native01.png
       source_sha256: ce52bc086da8ca7c2374cd5dfc4682ecf79f2a224773417ba8c9cadf454285c9
@@ -176,7 +257,7 @@ styles:
         object: P7W3-Daniel15-overhead-proposal01
         role: LOCAL-cleaning-geometry-operand-not-render-overlay
     P4W2-daniel-29B-face-mask:
-      image: 05_masks/daniel/foglar/P4W2-daniel-29B-face-mask.png
+      image: "05_masks/daniel/foglar/p4w2-daniel-29b-face-mask.png"
       generated: false
       fill: '#FFFFFF'
       source_image: 04_objects/daniel/foglar/P4W2-daniel-29B.png
@@ -204,4 +285,53 @@ styles:
         scope: Enable the exact prepared white face overlay in P4W2; no new face drawing or print certification
         sha256: be396df59f1de8990d2a5aacf5c0362e80fd946d907b3b08e314208fcd78b949
         active: false
-      current_use: 'Disabled history: author selects original29B face without white mask or facial-feature overlay.'
+      current_use: 'Disabled history: author selects original29B face without white mask or facial-feature
+        overlay.'
+    P9W2-upper-waist-target-native01:
+      image: "05_masks/daniel/foglar/p9w2-upper-waist-target-native01.png"
+      sha256: a12d4e7585df74d6c8aa0db4ad0c8d0cd42372ad6951cf91663a541a7282feb2
+      native_size:
+      - 1254
+      - 1254
+      mode: L
+      generated: false
+      source_image: 03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png
+      source_sha256: 4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8
+      role: LOCAL-cleaning-target-geometry-not-render-overlay
+      recipe_record: 00_draft/archive/P9W2-approved-standing-upper-edge-cleaning-2026-12-10/cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page9.xml
+        window: P9W2
+        role: LOCAL-cleaning-operand
+    P9W2-upper-waist-protect-native02:
+      image: "05_masks/daniel/foglar/p9w2-upper-waist-protect-native02.png"
+      sha256: c87c9e7e27aff2316eccf62621e78cdea46ad63228227a93877ace497874bd62
+      native_size:
+      - 1254
+      - 1254
+      mode: L
+      generated: false
+      source_image: 03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png
+      source_sha256: 4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8
+      role: LOCAL-cleaning-protect-geometry-not-render-overlay
+      recipe_record: 00_draft/archive/P9W2-approved-standing-upper-edge-cleaning-2026-12-10/cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page9.xml
+        window: P9W2
+        role: LOCAL-cleaning-operand
+    P9W2-upper-waist-effective-native02:
+      image: "05_masks/daniel/foglar/p9w2-upper-waist-effective-native02.png"
+      sha256: 3f4b837492ed5b5d248ae9b183d074cbe423fe56670022e910a8724922caae62
+      native_size:
+      - 1254
+      - 1254
+      mode: L
+      generated: false
+      source_image: 03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png
+      source_sha256: 4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8
+      role: LOCAL-cleaning-effective-geometry-not-render-overlay
+      recipe_record: 00_draft/archive/P9W2-approved-standing-upper-edge-cleaning-2026-12-10/cleaning-recipe02.json
+      referenced_in:
+      - page: 02_pages/page9.xml
+        window: P9W2
+        role: LOCAL-cleaning-operand

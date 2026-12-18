@@ -1,0 +1,2866 @@
+{
+  "page": "page56",
+  "source": "02_pages/page56.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "d68f9dc1f83f8ac335388eabf2ff7286c53c4b947688c505c84c3aacfe6217b8",
+  "layers": [
+    {
+      "path": "04_objects/backgrounds/foglar/chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P32W1-story-white-ground",
+      "object": "P32W1-story-white-ground",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        89,
+        159,
+        1659,
+        1218
+      ],
+      "visible_alpha_sha256": "eaca4117d8fd25aa5c6e079dac87f8cf6e5ff53be43b3eaacf2804def405e531",
+      "effective_ppi": [
+        471.1590296495957,
+        471.0351377018044
+      ],
+      "minimum_effective_ppi": 471.0351377018044,
+      "enlargement_headroom_at_300": 1.5701171256726814,
+      "required_native_px_at_minimum": [
+        2226,
+        3159
+      ],
+      "required_native_px_at_target": [
+        4452,
+        6318
+      ]
+    },
+    {
+      "path": "03_composition/foglar/032_033/p56w1-daniel-adela.png",
+      "sha256": "164a189e9d755aa9e2aade22c963be267b108c3651e1d670f30735c7506c5202",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/032_033/P32W1-Daniel-approved15-migration-native01-white-base-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/b101d20252c039209f39be374e2689b7fa84111f2cc37846792ad2063213a21e.json; inherited source sampling, no new MODEL",
+        "parent_sha256": "b101d20252c039209f39be374e2689b7fa84111f2cc37846792ad2063213a21e",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P32W1-Daniel-approved15-active",
+      "object": "P32W1-Daniel-approved15-active",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        110,
+        179,
+        1638,
+        1198
+      ],
+      "visible_alpha_sha256": "3c7eba544045dff46c64c2118d1b0e5b7f826c4195775fabce04e85f0d90cb9e",
+      "effective_ppi": [
+        301.57068062827227,
+        301.4720314033366
+      ],
+      "minimum_effective_ppi": 301.4720314033366,
+      "enlargement_headroom_at_300": 1.0049067713444553,
+      "required_native_px_at_minimum": [
+        1528,
+        1019
+      ],
+      "required_native_px_at_target": [
+        3056,
+        2038
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png",
+      "sha256": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0",
+      "native_px": [
+        3216,
+        2496
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3216,
+        2496
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-border-600-white-base-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d.json; inherited source sampling, no new MODEL",
+        "parent_sha256": "a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d",
+        "output_px": [
+          3216,
+          2496
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W1-repagination-film-C-frame",
+      "object": "P56W1-repagination-film-C-frame",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        99,
+        152,
+        1649,
+        1225
+      ],
+      "visible_alpha_sha256": "4c07eb2d2c5b7e364bbc18ecbbdf0e0efe17168e562172baece5dd30aa85a075",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1608,
+        1248
+      ],
+      "required_native_px_at_target": [
+        3216,
+        2496
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-0",
+      "object": "P56W1-repagination-film-C-top-0",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        193,
+        159,
+        217,
+        171
+      ],
+      "visible_alpha_sha256": "4b2bf2545ad82d1a5ab77460eb156d9bf931e65b3f9bbf058097a2970541efe2",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-1",
+      "object": "P56W1-repagination-film-C-top-1",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        384,
+        159,
+        408,
+        171
+      ],
+      "visible_alpha_sha256": "2aa30a667993fdbb385b7b16b0e61f46ef5f745050140fc5ba08cf02cad66f4b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-2",
+      "object": "P56W1-repagination-film-C-top-2",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        575,
+        159,
+        599,
+        171
+      ],
+      "visible_alpha_sha256": "0f0f037be33b321df1589ebd50ad9fa007f79c6c16ccf68e215a0e7ad8acaac4",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-3",
+      "object": "P56W1-repagination-film-C-top-3",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        766,
+        159,
+        790,
+        171
+      ],
+      "visible_alpha_sha256": "b71bc51b93ddf8c31264e5c5249d03447c2446003f730174fac491f082839acb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-4",
+      "object": "P56W1-repagination-film-C-top-4",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        958,
+        159,
+        982,
+        171
+      ],
+      "visible_alpha_sha256": "b3866e7886cc725e0a9de3af8512b415a74bd2d3ea2ac29af4b327d42c69db6b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-5",
+      "object": "P56W1-repagination-film-C-top-5",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1149,
+        159,
+        1173,
+        171
+      ],
+      "visible_alpha_sha256": "3a4e79af44af71be19fa3bc7772bec06832e1d1854ddf286ff8edad208204804",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-6",
+      "object": "P56W1-repagination-film-C-top-6",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1340,
+        159,
+        1364,
+        171
+      ],
+      "visible_alpha_sha256": "d207fbaf3853febf7e3c1fab19107ab917d42a5a7862cb086e5f43bfc955cf0f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-top-7",
+      "object": "P56W1-repagination-film-C-top-7",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1531,
+        159,
+        1555,
+        171
+      ],
+      "visible_alpha_sha256": "c81a0ffdeee9275a8221bfe0247c56e62200e084446d0201f5653f6fc6c64f65",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-0",
+      "object": "P56W1-repagination-film-C-bottom-0",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        193,
+        1206,
+        217,
+        1218
+      ],
+      "visible_alpha_sha256": "e6414f31aa99213a6e51408cfa3851123f4cc4ff22bbef8406feece658e4a4bb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-1",
+      "object": "P56W1-repagination-film-C-bottom-1",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        384,
+        1206,
+        408,
+        1218
+      ],
+      "visible_alpha_sha256": "bf434f999d28fd91ca45b409b6cee566ff21edf6a85914556fb1f7d3ce4f4c52",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-2",
+      "object": "P56W1-repagination-film-C-bottom-2",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        575,
+        1206,
+        599,
+        1218
+      ],
+      "visible_alpha_sha256": "f9792c72788ce6595385dbc1f808308982d9900522e563779a3e52acf117257e",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-3",
+      "object": "P56W1-repagination-film-C-bottom-3",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        766,
+        1206,
+        790,
+        1218
+      ],
+      "visible_alpha_sha256": "2e7949e5d1389095c38d69ab55b3cf2c31a6905bbf2f68d83e88ffb2a0214b02",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-4",
+      "object": "P56W1-repagination-film-C-bottom-4",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        958,
+        1206,
+        982,
+        1218
+      ],
+      "visible_alpha_sha256": "d25838b9748951813a867f0ac7ac96389e12ab216e7f79be3c993f618d53bda6",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-5",
+      "object": "P56W1-repagination-film-C-bottom-5",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1149,
+        1206,
+        1173,
+        1218
+      ],
+      "visible_alpha_sha256": "598a3573d37400d54fe5df602083ae0d813ce72b09d1996a9aab6214161da733",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-6",
+      "object": "P56W1-repagination-film-C-bottom-6",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1340,
+        1206,
+        1364,
+        1218
+      ],
+      "visible_alpha_sha256": "b7bf2f1eb71e90843e60d8e277fa39568a6e22b06f7a1484bb29424a257f1824",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W1-repagination-film-C-bottom-7",
+      "object": "P56W1-repagination-film-C-bottom-7",
+      "window": "P56W1",
+      "visible_bounds_px": [
+        1531,
+        1206,
+        1555,
+        1218
+      ],
+      "visible_alpha_sha256": "35bbb071c8841a81b2b1347c2966024dcb423e07820983822d6b7f45456005c3",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P32W2-story-white-ground",
+      "object": "P32W2-story-white-ground",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        89,
+        1262,
+        1659,
+        2321
+      ],
+      "visible_alpha_sha256": "c754b8cf8f35a1039f3ee1ea1cf8db01f33da208a6dac5a649732a8666afaa0d",
+      "effective_ppi": [
+        471.1590296495957,
+        471.0351377018044
+      ],
+      "minimum_effective_ppi": 471.0351377018044,
+      "enlargement_headroom_at_300": 1.5701171256726814,
+      "required_native_px_at_minimum": [
+        2226,
+        3159
+      ],
+      "required_native_px_at_target": [
+        4452,
+        6318
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/p56w2-hug-empty-shed.png",
+      "sha256": "75c1b417e9f8ee5b86170f57d33c95f758d704c2c4b72ace896cbeaf8c89c332",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/p56w2-hug-empty-shed.png",
+        "operation": "observed",
+        "evidence": "actual built-in EMPTY environment native return; 00_draft/archive/p56w2-approved-hug-background-2026-12-18/creation-background01.json",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "returned_px": [
+          1536,
+          1024
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-empty-shed-ENV01",
+      "object": "P56W2-empty-shed-ENV01",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        110,
+        1282,
+        1638,
+        2301
+      ],
+      "visible_alpha_sha256": "16b5f0b2e6cec3084dadb20c3c70f26649054d0bb538b466e4fc249b4747872a",
+      "effective_ppi": [
+        301.57068062827227,
+        301.4720314033366
+      ],
+      "minimum_effective_ppi": 301.4720314033366,
+      "enlargement_headroom_at_300": 1.0049067713444553,
+      "required_native_px_at_minimum": [
+        1528,
+        1019
+      ],
+      "required_native_px_at_target": [
+        3056,
+        2038
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-1",
+      "object": "P56W2-approved-hug-source-view-1",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        775,
+        1309,
+        984,
+        1377
+      ],
+      "visible_alpha_sha256": "56c17eb39a233ee86a1450eb1a1dc551b9d4bf4e5b12ef0cd57a6f386203b45f",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-2",
+      "object": "P56W2-approved-hug-source-view-2",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        697,
+        1376,
+        998,
+        1447
+      ],
+      "visible_alpha_sha256": "781c26b09c326bfa858e3fb3bf11277afa8e4fb80990a65640293abd2fed19f2",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-3",
+      "object": "P56W2-approved-hug-source-view-3",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        654,
+        1447,
+        1026,
+        1542
+      ],
+      "visible_alpha_sha256": "ab86511a0c0d78d3a16bb13fecf8871893112c572d1f0c04bd8ea992ceb440d5",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-4",
+      "object": "P56W2-approved-hug-source-view-4",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        637,
+        1542,
+        1014,
+        1667
+      ],
+      "visible_alpha_sha256": "a8be1793f5ac818c3f6d3c4231bcf299c3548b46f2f4fb3d4c22140a00597d47",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-5",
+      "object": "P56W2-approved-hug-source-view-5",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        639,
+        1667,
+        994,
+        1775
+      ],
+      "visible_alpha_sha256": "f9b063b64bddea66af9209f3fb656fb2316b5b122157e6bba27bae3da5dcb57b",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-6",
+      "object": "P56W2-approved-hug-source-view-6",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        631,
+        1775,
+        1069,
+        1883
+      ],
+      "visible_alpha_sha256": "6253e44dccbed8dc58452debf6a6a832da3e346a6228bce35135edc93178c3ff",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-7",
+      "object": "P56W2-approved-hug-source-view-7",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        620,
+        1883,
+        1080,
+        2008
+      ],
+      "visible_alpha_sha256": "1b8f49a60a55cb64a9231bb9c285007a8b140e711a18bd7d507d58a093913d38",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-8",
+      "object": "P56W2-approved-hug-source-view-8",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        631,
+        2000,
+        1076,
+        2044
+      ],
+      "visible_alpha_sha256": "26c5a96e5bfa6db320efaa952a55f73a000fdeed996af92db666e49e03ebe25e",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-9",
+      "object": "P56W2-approved-hug-source-view-9",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        625,
+        2042,
+        1071,
+        2079
+      ],
+      "visible_alpha_sha256": "67fb1516df60ac77701041ac962c3f2d387e219b9172537d3302a3de7bfbaeaf",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-10",
+      "object": "P56W2-approved-hug-source-view-10",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        620,
+        2078,
+        1064,
+        2145
+      ],
+      "visible_alpha_sha256": "5a6ce632025aa89e8a13f6ff6b006ce682bcc38cdf700b171e11cffb6c0bc128",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-11",
+      "object": "P56W2-approved-hug-source-view-11",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        616,
+        2143,
+        1068,
+        2185
+      ],
+      "visible_alpha_sha256": "53e1fa80bc1139515a4cfa9e5f2e20d5909cabaf6f8170e55c2125e0e0a23b48",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-12",
+      "object": "P56W2-approved-hug-source-view-12",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        558,
+        2183,
+        1127,
+        2222
+      ],
+      "visible_alpha_sha256": "79304342feae5cce01082c23c77456996677520b36a971ec410439a5ce243195",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-13",
+      "object": "P56W2-approved-hug-source-view-13",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        533,
+        2222,
+        1149,
+        2241
+      ],
+      "visible_alpha_sha256": "28b2401f5c9b24a77dfcd30685b6f560d91d7d23ff103571ef6739a5f852fb6c",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-14",
+      "object": "P56W2-approved-hug-source-view-14",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        542,
+        2239,
+        1137,
+        2253
+      ],
+      "visible_alpha_sha256": "a288f29241e45f94fbf8479748890d815d492f346c094f72589230fac682fc31",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "native_px": [
+        1254,
+        1254
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/056/p56w2-daniel-adela-side-hug-LOCAL12.png",
+        "operation": "observed",
+        "evidence": "same native MODEL10 canvas through recorded LOCAL11/12; cf creation-local03-daniel-brief-lines.json",
+        "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+        "output_px": [
+          1254,
+          1254
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-approved-hug-source-view-15",
+      "object": "P56W2-approved-hug-source-view-15",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        789,
+        2253,
+        959,
+        2273
+      ],
+      "visible_alpha_sha256": "fcabe1e11244d6e57a70070be85f3d8ef7cf883b8fa3188a68732d6970ac72f4",
+      "effective_ppi": [
+        387.4356333676622,
+        387.4356333676622
+      ],
+      "minimum_effective_ppi": 387.4356333676622,
+      "enlargement_headroom_at_300": 1.2914521112255406,
+      "required_native_px_at_minimum": [
+        971,
+        971
+      ],
+      "required_native_px_at_target": [
+        1942,
+        1942
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png",
+      "sha256": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0",
+      "native_px": [
+        3216,
+        2496
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3216,
+        2496
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/film-C-border-600-white-base-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d.json; inherited source sampling, no new MODEL",
+        "parent_sha256": "a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d",
+        "output_px": [
+          3216,
+          2496
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P56W2-repagination-film-C-frame",
+      "object": "P56W2-repagination-film-C-frame",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        99,
+        1255,
+        1649,
+        2328
+      ],
+      "visible_alpha_sha256": "1529c37be9d767c3d26206c39ca6ca7ce822e4b39fc31da8863d9975d78073a0",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1608,
+        1248
+      ],
+      "required_native_px_at_target": [
+        3216,
+        2496
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-0",
+      "object": "P56W2-repagination-film-C-top-0",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        193,
+        1262,
+        217,
+        1274
+      ],
+      "visible_alpha_sha256": "4f3808a90f715d74528acc74a77856bd80a42cc4675475167d0636ba9653773a",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-1",
+      "object": "P56W2-repagination-film-C-top-1",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        384,
+        1262,
+        408,
+        1274
+      ],
+      "visible_alpha_sha256": "1e5a052bd0d4b66207e09b54bb6bdb9c58ab12af42cbcce99df3ba4822ada2e0",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-2",
+      "object": "P56W2-repagination-film-C-top-2",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        575,
+        1262,
+        599,
+        1274
+      ],
+      "visible_alpha_sha256": "74bd22fa15a423d0f19984c8f21bbf3e66918bfb8233dc14d4e8049d218c7994",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-3",
+      "object": "P56W2-repagination-film-C-top-3",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        766,
+        1262,
+        790,
+        1274
+      ],
+      "visible_alpha_sha256": "0b91b20f4098e1b18ed91333f565acdd10a48492d66f3aede5c7ee2322f42ee9",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-4",
+      "object": "P56W2-repagination-film-C-top-4",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        958,
+        1262,
+        982,
+        1274
+      ],
+      "visible_alpha_sha256": "9ed48793e7f558d0c82c90b2d12a6d92fed338cd4b35b2e3f68a8eeecea39835",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-5",
+      "object": "P56W2-repagination-film-C-top-5",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1149,
+        1262,
+        1173,
+        1274
+      ],
+      "visible_alpha_sha256": "145b5634880d7872dfdf57f6fc5bb3d8aab444acf9b2e9133ea32550e2f49ec5",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-6",
+      "object": "P56W2-repagination-film-C-top-6",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1340,
+        1262,
+        1364,
+        1274
+      ],
+      "visible_alpha_sha256": "37581e7eb28dfde470705b3564bbe3ba372e9f5aa790703527935cb80c094cc8",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-top-7",
+      "object": "P56W2-repagination-film-C-top-7",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1531,
+        1262,
+        1555,
+        1274
+      ],
+      "visible_alpha_sha256": "b9842f32cac9636ed5048526599dc1aa822ab0510a8a6e5ef8aa869515095cfb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-0",
+      "object": "P56W2-repagination-film-C-bottom-0",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        193,
+        2309,
+        217,
+        2321
+      ],
+      "visible_alpha_sha256": "b1ab300f7306fd75f4b75afd379aa20cc7b1a27517443bc8c6c0d0d5a499e48d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-1",
+      "object": "P56W2-repagination-film-C-bottom-1",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        384,
+        2309,
+        408,
+        2321
+      ],
+      "visible_alpha_sha256": "5731986ff703e1cdeaa153cc084b7948f1c6f4555788b4600ce668ef4d755d95",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-2",
+      "object": "P56W2-repagination-film-C-bottom-2",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        575,
+        2309,
+        599,
+        2321
+      ],
+      "visible_alpha_sha256": "e414c86f9cf518d7bcd0c0c966554785bcc3721c576650fcfe9372f352bd486d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-3",
+      "object": "P56W2-repagination-film-C-bottom-3",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        766,
+        2309,
+        790,
+        2321
+      ],
+      "visible_alpha_sha256": "8413c6c080e400f8db2c71dc6b6f50034b233b84c795dfb45ba710715b37a8d3",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-4",
+      "object": "P56W2-repagination-film-C-bottom-4",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        958,
+        2309,
+        982,
+        2321
+      ],
+      "visible_alpha_sha256": "d8ce612a2ffbbc3209252e067da930ea3ff7a7ee41e9fe3c9c279fbbf3016b01",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-5",
+      "object": "P56W2-repagination-film-C-bottom-5",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1149,
+        2309,
+        1173,
+        2321
+      ],
+      "visible_alpha_sha256": "28cfde30cb15f835ae963840f62d83e5f6eafdc868d5eda26968a96bcc8c0ef6",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-6",
+      "object": "P56W2-repagination-film-C-bottom-6",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1340,
+        2309,
+        1364,
+        2321
+      ],
+      "visible_alpha_sha256": "4ba4687ecdc54a4e688cad4597244aaeeb73ac1ec7d45bac67ff9f2cc64dddfb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/film-c-perforation-600.png",
+      "sha256": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+      "native_px": [
+        48,
+        24
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        48,
+        24
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": "unknown: historical resampling cannot be inferred from PNG pixels",
+      "layer": "P56W2-repagination-film-C-bottom-7",
+      "object": "P56W2-repagination-film-C-bottom-7",
+      "window": "P56W2",
+      "visible_bounds_px": [
+        1531,
+        2309,
+        1555,
+        2321
+      ],
+      "visible_alpha_sha256": "4af39593ea0e6403fc98cc6e4ac68527e13a4566dd8c6d578e9e0544bf324364",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        24,
+        12
+      ],
+      "required_native_px_at_target": [
+        48,
+        24
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/p10w1-pozadi-02.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page56-shared-paper-filter",
+      "object": "paper-filter",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [
+    "paper-filter: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-7: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-6: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-5: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-4: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-3: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-2: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-1: missing XML printQuality asset",
+    "P56W2-repagination-film-C-bottom-0: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-7: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-6: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-5: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-4: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-3: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-2: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-1: missing XML printQuality asset",
+    "P56W2-repagination-film-C-top-0: missing XML printQuality asset",
+    "P56W2-repagination-film-C-frame: missing XML printQuality asset",
+    "P32W2-story-white-ground: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-7: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-6: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-5: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-4: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-3: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-2: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-1: missing XML printQuality asset",
+    "P56W1-repagination-film-C-bottom-0: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-7: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-6: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-5: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-4: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-3: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-2: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-1: missing XML printQuality asset",
+    "P56W1-repagination-film-C-top-0: missing XML printQuality asset",
+    "P56W1-repagination-film-C-frame: missing XML printQuality asset",
+    "P32W1-Daniel-approved15-active: missing XML printQuality asset",
+    "P32W1-story-white-ground: missing XML printQuality asset"
+  ],
+  "unverified": [
+    "P56W2-repagination-film-C-bottom-7",
+    "P56W2-repagination-film-C-bottom-6",
+    "P56W2-repagination-film-C-bottom-5",
+    "P56W2-repagination-film-C-bottom-4",
+    "P56W2-repagination-film-C-bottom-3",
+    "P56W2-repagination-film-C-bottom-2",
+    "P56W2-repagination-film-C-bottom-1",
+    "P56W2-repagination-film-C-bottom-0",
+    "P56W2-repagination-film-C-top-7",
+    "P56W2-repagination-film-C-top-6",
+    "P56W2-repagination-film-C-top-5",
+    "P56W2-repagination-film-C-top-4",
+    "P56W2-repagination-film-C-top-3",
+    "P56W2-repagination-film-C-top-2",
+    "P56W2-repagination-film-C-top-1",
+    "P56W2-repagination-film-C-top-0",
+    "P56W2-repagination-film-C-frame",
+    "P56W2-approved-hug-source-view-15",
+    "P56W2-approved-hug-source-view-14",
+    "P56W2-approved-hug-source-view-13",
+    "P56W2-approved-hug-source-view-12",
+    "P56W2-approved-hug-source-view-11",
+    "P56W2-approved-hug-source-view-10",
+    "P56W2-approved-hug-source-view-9",
+    "P56W2-approved-hug-source-view-8",
+    "P56W2-approved-hug-source-view-7",
+    "P56W2-approved-hug-source-view-6",
+    "P56W2-approved-hug-source-view-5",
+    "P56W2-approved-hug-source-view-4",
+    "P56W2-approved-hug-source-view-3",
+    "P56W2-approved-hug-source-view-2",
+    "P56W2-approved-hug-source-view-1",
+    "P56W2-empty-shed-ENV01",
+    "P56W1-repagination-film-C-bottom-7",
+    "P56W1-repagination-film-C-bottom-6",
+    "P56W1-repagination-film-C-bottom-5",
+    "P56W1-repagination-film-C-bottom-4",
+    "P56W1-repagination-film-C-bottom-3",
+    "P56W1-repagination-film-C-bottom-2",
+    "P56W1-repagination-film-C-bottom-1",
+    "P56W1-repagination-film-C-bottom-0",
+    "P56W1-repagination-film-C-top-7",
+    "P56W1-repagination-film-C-top-6",
+    "P56W1-repagination-film-C-top-5",
+    "P56W1-repagination-film-C-top-4",
+    "P56W1-repagination-film-C-top-3",
+    "P56W1-repagination-film-C-top-2",
+    "P56W1-repagination-film-C-top-1",
+    "P56W1-repagination-film-C-top-0",
+    "P56W1-repagination-film-C-frame",
+    "P32W1-Daniel-approved15-active"
+  ],
+  "reserve_shortfalls": [
+    "P56W2-approved-hug-source-view-15",
+    "P56W2-approved-hug-source-view-14",
+    "P56W2-approved-hug-source-view-13",
+    "P56W2-approved-hug-source-view-12",
+    "P56W2-approved-hug-source-view-11",
+    "P56W2-approved-hug-source-view-10",
+    "P56W2-approved-hug-source-view-9",
+    "P56W2-approved-hug-source-view-8",
+    "P56W2-approved-hug-source-view-7",
+    "P56W2-approved-hug-source-view-6",
+    "P56W2-approved-hug-source-view-5",
+    "P56W2-approved-hug-source-view-4",
+    "P56W2-approved-hug-source-view-3",
+    "P56W2-approved-hug-source-view-2",
+    "P56W2-approved-hug-source-view-1",
+    "P56W2-empty-shed-ENV01",
+    "P32W2-story-white-ground",
+    "P32W1-Daniel-approved15-active",
+    "P32W1-story-white-ground"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": false,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

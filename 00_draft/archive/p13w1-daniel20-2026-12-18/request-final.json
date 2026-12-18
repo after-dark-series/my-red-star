@@ -1,0 +1,77 @@
+{
+  "task": "p13w1-daniel20-2026-12-18",
+  "stage": "final-independent-Daniel-from-illustrated-storyboard",
+  "page": 13,
+  "window": 1,
+  "layer_key": "P10W1-daniel-own-ink-independent-active",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18, vlevo stojí v mírném předklonu, hlavu sklání doprava a hledí k pasu. Bez košile, v neprůhledných bílých slipech. Obě vlastní ruce u boků přidržují a natahují pas slipů vzhůru: poraněná pravá ruka vlevo na obraze drží pravý bok, čistá levá ruka vpravo drží levý bok. Jediné malé roztržení na pravém vnějším boku, střed plně zakrytý. Dvě celé paže a ruce. Staré suché oděrky jen vpravo, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek. Záběr hlava až ke kolenům, chodidla mimo výřez.",
+    "storyboard": {
+      "width": 1536,
+      "height": 1024,
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1536,
+          "height": 1024,
+          "pose": "waistband",
+          "facing": "front"
+        }
+      ],
+      "image": "04_objects/daniel/storyboard/p13w1-daniel.png"
+    }
+  },
+  "exported_manifest": "cache/creation-inputs/f5174662e0568234db909acbd087ef89661ccc64c310a047c51b68fb0370d40d/generation-inputs.json",
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p13w1-daniel.png",
+  "actual_parent_sha256": "86f60d14a3540b90493e69cf8242bd44c22ef9c8499a56bb4ed57c797f509782",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/d9c8cd4ac7670d57c7067247e6f30d0ac848fd38d9a2bcef433fa2cc77947999/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "86f60d14a3540b90493e69cf8242bd44c22ef9c8499a56bb4ed57c797f509782",
+      "bytes": 969231,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nDaniel, dospělý18, vlevo stojí v mírném předklonu, hlavu sklání doprava a hledí k pasu. Bez košile, v neprůhledných bílých slipech. Obě vlastní ruce u boků přidržují a natahují pas slipů vzhůru: poraněná pravá ruka vlevo na obraze drží pravý bok, čistá levá ruka vpravo drží levý bok. Jediné malé roztržení na pravém vnějším boku, střed plně zakrytý. Dvě celé paže a ruce. Staré suché oděrky jen vpravo, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek. Záběr hlava až ke kolenům, chodidla mimo výřez.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL OUTPUT: ONE independent fictional ADULT18 Daniel character layer, genuine TRANSPARENT background (no bench, room, other people, text, frame or floor shadow). Internal skin and clothes remain opaque WHITE/BLACK; the space outside his silhouette and the gaps are truly transparent. No visible halo or rectangular backdrop. Follow this actual edited illustrated storyboard: LANDSCAPE 1536x1024 canvas, Daniel occupies LEFT THIRD, broad empty RIGHT area. Crop entire wavy hair to just below knees at bottom; both lower legs continue beyond the bottom, feet OUTSIDE the view. Do not invent feet or shoes in the crop. One coherent natural adult slim soft body, realistic head/body ratio; no giant cartoon head, muscular idealization or elongated trunk. Do not stretch isolated parts.\nPOSE: standing adult leans upper body slightly FORWARD toward imageRIGHT, head tilted DOWN-RIGHT, gaze toward his own waistband, mouth CLOSED/quietly apprehensive. Preserve Daniel20's own face, thick BLACK rectangular glasses and dark loose waves. Economical facial lines.\nBOTH HANDS: exactly TWO complete own arms and TWO hands. Anatomical RIGHT injured upper arm is on imageLEFT; right elbow bends outward on imageLEFT, right forearm descends to own RIGHT hip/waistband. Clean LEFT arm on imageRIGHT descends with bent elbow to own LEFT hip/waistband. Each hand grips its own side of the SAME waistband, fingers naturally curled over elastic near hips. Both hands gently pull the band UP and hold the briefs IN PLACE. No hand on chest, shoulder, crotch or someone else. No crossed hands, missing forearm, duplicated hand, borrowed limb or pasted parts.\nWARDROBE: torso bare, current opaque WHITE briefs like storyboard. Preserve ONE small existing tear ONLY at anatomical RIGHT outer hip on imageLEFT. Keep central front panel opaque and intact, ordinary covered underwear. The upward waistband adjustment retains coverage; no lowering/removal, no transparency, no new exposed anatomy or other holes. Do not copy avatar's black shorts or shoes. No detached clothing, towel, held item, heap or props; removed dark shorts belong ONLY to Petra's separate layer.\nOld dry abrasions only on anatomical RIGHT shoulder/arm/flank/front thigh/knee where visible; LEFT clean. Fine crisp BLACK chest hairs mainly sternum and close to BOTH nipples, sparse elsewhere and broad WHITE pectoral planes like exact own20; no broad furry wings, faded gray hair or repeated C/U honeycomb. Small flat unobtrusive nipple marks.\nOriginal tent_ink economical variable pen, broad white planes, sparse short directional hatches at overlaps. Quiet solid BLACK hair with white cuts; WHITE brief cloth with simple seams and a few restrained fold lines. Absolutely no lettering, words, signatures, repeated logo-like marks, watermark-like texture or decorative motifs anywhere. No cellular mesh, engraving or photorealistic shading. Neutral RGB black/white only, no cream/sepia/paper tint; book's shared paper filter applied separately. One coherent whole native drawing. Current finished Foglar and all old snapshot history are NOT attached; this fresh artwork uses only the actual illustrated storyboard, concise draft, full tent_ink and OWN20 avatar.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/foglar/p13w1-daniel-02.png",
+  "old_finished_person_attached": false
+}

@@ -19,7 +19,7 @@ def current_page() -> Page:
 
 
 class Page:
-    def __init__(self, id: str = "page", size=DEFAULT_PAGE_SIZE, dpi=300):
+    def __init__(self, id: str = "page", size=DEFAULT_PAGE_SIZE, dpi=300, *, frame_windows=None):
         self.id = identifier(id)
         if (not isinstance(size, (list, tuple)) or len(size) != 2
                 or any(isinstance(v, bool) or not isinstance(v, int) or v <= 0 for v in size)):
@@ -30,6 +30,8 @@ class Page:
         self.size = tuple(size)
         self.canvas = Image.new("RGBA", self.size, (255, 255, 255, 255))
         self.drawn_objects: list[RenderObject] = []
+        self.frame_windows = frame_windows
+        self._finished = False
         self._context_tokens = ContextVar("page_context_tokens", default=())
 
     def __enter__(self) -> Page:
@@ -43,13 +45,24 @@ class Page:
             raise RuntimeError("Page context exit has no matching entry")
         _ACTIVE_PAGE.reset(tokens[-1])
         self._context_tokens.set(tokens[:-1])
+        if exc_type is None and len(tokens) == 1:
+            self.finish()
         return False
+
+    def finish(self):
+        if not self._finished:
+            from .filmstrip import apply
+            from .print import ROOT
+            apply(self.canvas, self.drawn_objects, ROOT, self.frame_windows)
+            self._finished = True
+        return self
 
     def draw(self, obj: RenderObject) -> Page:
         if not isinstance(obj, RenderObject):
             raise TypeError("Page.draw expects a RenderObject")
         if obj.disabled:
             return self
+        self._finished = False
         snapshot = obj.instance(obj.id)
         # Imported lazily so authoring primitives do not depend on CLI startup.
         from .print import render_object

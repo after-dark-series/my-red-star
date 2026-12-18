@@ -4,87 +4,656 @@ kind: object
 path_base: repository
 styles:
   foglar:
-    Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02:
+    P20W2-long-adult-tub-photo-informed-native03:
+      image: 04_objects/vana/foglar/p56w2-vana.png
+      sha256: 356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20
       native_size:
       - 1536
       - 1024
       mode: RGBA
-      alpha_extrema:
-      - 0
-      - 254
+      generated: true
       canonical: false
-      candidate: true
-      referenced_in: []
+      status: author-approved-long-tub-reference-not-current-page-layer
+      provenance:
+        record: 00_draft/archive/P20W2-approved-large-tub-next-bath-2026-12-15/tub-creation03.json
+        actual_creation_preserved: true
+        global_canon_promoted: false
       review:
-        author_requested_extraction: true
-        exact_new_pixels_author_approved: false
-        active_in_pages: false
+        exact_new_pixels_author_reviewed: true
+        activation: false
+        production_print_approved: false
+        author_approval_record: 00_draft/archive/Bath-near-Adela-third-2026-12-15/drying-author-approval.json
+      author_approval:
+        record: 00_draft/archive/Bath-near-Adela-third-2026-12-15/drying-author-approval.json
+        scope: exact last-shown current towel-drying LOCAL03 with larger tub; existing
+          active state retained
         global_canon_promoted: false
         production_print_approved: false
-      image: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
-      name: Prázdná zrezlá vana s vodou — bílá samostatná vrstva
-      sha256: 4c4cbf525267de9575071f29f694ec616e9fa159e247d7cbe98de10830770c12
-      status: standalone-independent-working-layer-unplaced
-      provenance:
-        type: LOCAL-cleaning-white-base-color-only
-        parent: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png
-        parent_sha256: f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab
-        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json
-        profile: docs/ink-white-base-profile.json
-        profile_sha256: 105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997
-        actual_MODEL_calls: 0
-        actual_MODEL_input_uses: 0
-        native_grid_alpha_dark_ink_support_exact: true
-      reuse:
-        imagegen_on_render: false
-        native_registration:
-        - 0
-        - 0
-        - 1
-        - 0
-    Barn-rusty-tub-empty-water-separated-native01:
+      historical_referenced_in:
+      - page: 02_pages/page56.xml
+        window: P56W2
+        active: true
+        role: independent-object
+      referenced_in: []
+      current_use_note: Retained approved tub reference via author-ordered purge.
+        Current P56W2 uses a whole shared scene. No new global default, identity canon
+        or pixel approval.
+    Bath-next-Adela-elbows-Daniel-lowering-native01:
+      image: 03_composition/foglar/020_021/bath-next-adela-elbows-daniel-lowering-native01.png
+      sha256: e5e6b84da2c2485c462d51ec4810c06feaae4e9f3a431300c0db2b1293ad5612
       native_size:
       - 1536
       - 1024
-      mode: RGBA
-      alpha_extrema:
-      - 0
-      - 254
+      mode: RGB
+      generated: true
       canonical: false
-      candidate: true
+      status: author-changes-requested-too-far-apart-UNPLACED
       referenced_in: []
-      review:
-        author_requested_extraction: true
-        exact_new_pixels_author_approved: false
-        active_in_pages: false
-        global_canon_promoted: false
-        production_print_approved: false
-      image: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png
-      name: Prázdná zrezlá vana s vodou — původní generovaná extrakce
-      sha256: f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab
-      status: standalone-extraction-native-parent-unplaced
-      working_derivative: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
       provenance:
-        type: builtin-source-edit-extraction
-        shared_actual_call_id: Barn-rusty-tub-decomp-vana01-20261206
-        actual_builtin_calls: 1
-        actual_direct_input_uses: 1
-        actual_input:
-          path: 03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png
-          absolute_path: /Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png
-          sha256: cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6
-          native_size:
+        record: 00_draft/archive/P20W2-approved-large-tub-next-bath-2026-12-15/next-creation01.json
+        actual_creation_preserved: true
+        global_canon_promoted: false
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        production_print_approved: false
+        author_feedback_record: 00_draft/archive/Bath-near-Adela-third-2026-12-15/author-feedback01.json
+        author_feedback: Daniel and Adela too far apart; Daniel should enter near
+          long rim in her right-hand third of the tub, close to her.
+        global_identity_rejected: false
+    Bath-next-Daniel-enters-near-Adela-right-third-native02:
+      image: 03_composition/foglar/020_021/bath-next-daniel-enters-near-adela-right-third-native02.png
+      sha256: 3ca2a840447fc36b8480f103c7fe824363869b4921414c4bba0322c38b8af302
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-changes-requested-spider-pose-needs-natural-profile-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-near-Adela-third-2026-12-15/creation02.json
+        request: 00_draft/archive/Bath-near-Adela-third-2026-12-15/request02.json
+        prompt: prompts/Bath-near-Adela-third-2026-12-15/edit02.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-Adela-elbows-Daniel-lowering-native01.png
+        actual_parent_sha256: e5e6b84da2c2485c462d51ec4810c06feaae4e9f3a431300c0db2b1293ad5612
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-Adela-elbows-Daniel-lowering-native01.png
+          role: actual last-shown EDIT parent; wide separation changes requested
+          sha256: e5e6b84da2c2485c462d51ec4810c06feaae4e9f3a431300c0db2b1293ad5612
+          size:
           - 1536
           - 1024
           mode: RGB
-          role: SOLE exact selected whole source to extract from; not an avatar/pose revision
-        actual_prompt: prompts/Barn-rusty-tub-LOCAL05-EXTRACT-vana01.md
-        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/creation-vana01.json
-        native_byteexact_copy: true
-        derived_redraw_not_pixel_identical_cutout: true
-        fresh_avatar_inputs: false
-      local_uses:
-      - operation: color-only-white-base
-        output: 04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02.png
-        record: 00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json
-        actual_MODEL_calls: 0
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD whole visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Daniel head/glasses/hair
+          sha256: 97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e
+          size:
+          - 155
+          - 183
+          mode: RGB
+        - path: 04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Adela head/face/hair
+          sha256: da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c
+          size:
+          - 192
+          - 182
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Move Daniel whole into near long side in Adela
+          right-hand third, close to her; leave left two-thirds mostly empty water.
+        author_feedback_record: 00_draft/archive/Bath-Daniel-natural-profile-entry-2026-12-15/author-feedback02.json
+        author_feedback: Daniel lowers himself like a spider; author requests a natural
+          side-profile step over the rim, one outside support foot and one light balancing
+          hand.
+        global_identity_rejected: false
+    Bath-next-Daniel-natural-side-profile-entry-native03:
+      image: 03_composition/foglar/020_021/bath-next-daniel-natural-side-profile-entry-native03.png
+      sha256: b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-changes-requested-both-legs-must-be-inside-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-Daniel-natural-profile-entry-2026-12-15/creation03.json
+        request: 00_draft/archive/Bath-Daniel-natural-profile-entry-2026-12-15/request03.json
+        prompt: prompts/Bath-Daniel-natural-profile-entry-2026-12-15/edit03.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-Daniel-enters-near-Adela-right-third-native02.png
+        actual_parent_sha256: 3ca2a840447fc36b8480f103c7fe824363869b4921414c4bba0322c38b8af302
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-Daniel-enters-near-Adela-right-third-native02.png
+          role: exact last-shown whole02 actual EDIT parent; Daniel spider pose changes
+            requested, keep close end placement
+          sha256: 3ca2a840447fc36b8480f103c7fe824363869b4921414c4bba0322c38b8af302
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD whole visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Daniel head/glasses/hair
+          sha256: 97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e
+          size:
+          - 155
+          - 183
+          mode: RGB
+        - path: 04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Adela head/face/hair
+          sha256: da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c
+          size:
+          - 192
+          - 182
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Replace spider-like two-arm dip by natural upright
+          side-profile step, outside foot supporting weight, only one light balancing
+          hand, close beside Adela.
+        author_feedback_record: 00_draft/archive/Bath-Daniel-both-legs-inside-profile-2026-12-15/author-feedback03.json
+        author_feedback: Author requests BOTH legs/feet inside bathtub. Preserve natural
+          side profile and proximity, remove outside leg/foot and restore near wall/floor.
+        global_identity_rejected: false
+    Bath-next-Daniel-side-profile-both-legs-inside-native04:
+      image: 03_composition/foglar/020_021/bath-next-daniel-side-profile-both-legs-inside-native04.png
+      sha256: 638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-changes-requested-both-profiles-larger-tub-keep-right-scuffs-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-Daniel-both-legs-inside-profile-2026-12-15/creation04.json
+        request: 00_draft/archive/Bath-Daniel-both-legs-inside-profile-2026-12-15/request04.json
+        prompt: prompts/Bath-Daniel-both-legs-inside-profile-2026-12-15/edit04.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-Daniel-natural-side-profile-entry-native03.png
+        actual_parent_sha256: b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-Daniel-natural-side-profile-entry-native03.png
+          role: exact last-shown whole03 actual EDIT parent; both legs must be inside,
+            retain natural side profile
+          sha256: b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD whole visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Daniel head/glasses/hair
+          sha256: 97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e
+          size:
+          - 155
+          - 183
+          mode: RGB
+        - path: 04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png
+          role: SAME own Adela head/face/hair
+          sha256: da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c
+          size:
+          - 192
+          - 182
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Both legs and both feet entirely inside tub; natural
+          side-profile lowering on softly bent knees close to Adela, no outside leg/foot.
+        author_feedback_record: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/author-feedback04.json
+        author_feedback: Author requests BOTH people in side profile, larger tub and
+          Daniel right-side abrasions retained; both legs inside and close blocking
+          remain binding.
+        global_identity_rejected: false
+    Bath-next-both-profiles-larger-tub-right-abrasions-native05:
+      image: 03_composition/foglar/020_021/bath-next-both-profiles-larger-tub-right-abrasions-native05.png
+      sha256: be2255da338b511557339d5a561a73f8bb32de932fe5b07dfb2bfe9ef9ee62f0
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-action-change-requested-mutual-embrace-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/creation05.json
+        request: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/request05.json
+        prompt: prompts/Bath-both-profiles-larger-tub-abrasions-2026-12-15/edit05.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-Daniel-side-profile-both-legs-inside-native04.png
+        actual_parent_sha256: 638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-Daniel-side-profile-both-legs-inside-native04.png
+          role: exact last-shown whole04 actual EDIT parent, injury/scene continuity
+          sha256: 638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png
+          role: SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling;
+            two original native components
+          sha256: e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb
+          size:
+          - 440
+          - 240
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg
+          role: actual adult metal tub shape/proportions ONLY, larger interpretation
+            requested
+          sha256: 91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18
+          size:
+          - 891
+          - 900
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        native_component_sources: 6
+        head_board_recipe: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Both Daniel and Adela in side profile, a visibly
+          larger roomier adult bath, keep Daniel anatomical RIGHT shoulder/forearm/flank
+          dry scuffs; retain both legs inside and close placement.
+        author_feedback_record: 00_draft/archive/Bath-profile-embrace-2026-12-15/author-feedback05.json
+        author_feedback: Author requests a gentle mutual embrace. Retain both profiles,
+          larger tub, Daniel RIGHT dry scuffs and both legs inside. Action continuation,
+          not a rejection of prior image or global identity.
+        global_identity_rejected: false
+    Bath-next-profile-embrace-larger-tub-right-abrasions-native06:
+      image: 03_composition/foglar/020_021/bath-next-profile-embrace-larger-tub-right-abrasions-native06.png
+      sha256: 9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-adjustment-requested-closed-clasp-no-eye-contact-height-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-profile-embrace-2026-12-15/creation06.json
+        request: 00_draft/archive/Bath-profile-embrace-2026-12-15/request06.json
+        prompt: prompts/Bath-profile-embrace-2026-12-15/edit06.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-both-profiles-larger-tub-right-abrasions-native05.png
+        actual_parent_sha256: be2255da338b511557339d5a561a73f8bb32de932fe5b07dfb2bfe9ef9ee62f0
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-both-profiles-larger-tub-right-abrasions-native05.png
+          role: exact last-shown whole05 actual EDIT parent, keep profiles/larger
+            tub/right scuffs; action changes to mutual hug
+          sha256: be2255da338b511557339d5a561a73f8bb32de932fe5b07dfb2bfe9ef9ee62f0
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png
+          role: SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling;
+            two original native components
+          sha256: e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb
+          size:
+          - 440
+          - 240
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg
+          role: actual adult metal tub shape/proportions ONLY, larger interpretation
+            requested
+          sha256: 91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18
+          size:
+          - 891
+          - 900
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        native_component_sources: 6
+        head_board_recipe: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json
+        head_board_reused_byteexact: true
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Gentle mutual upper-back/shoulder hug, both profiles,
+          same roomier tub and Daniel RIGHT dry scuffs, both legs inside; latest action
+          supersedes rim-resting elbows.
+        author_feedback_record: 00_draft/archive/Bath-close-embrace-no-eye-contact-height-2026-12-15/author-feedback06.json
+        author_feedback: Author requests a genuine closer clasp without looking into
+          each other eyes, Daniel slightly higher, her head against his shoulder.
+          Same larger tub/right scuffs/both legs inside. Pose/gaze/height change only,
+          no global identity rejection.
+        global_identity_rejected: false
+    Bath-next-close-embrace-no-eye-contact-Daniel-higher-native07:
+      image: 03_composition/foglar/020_021/bath-next-close-embrace-no-eye-contact-daniel-higher-native07.png
+      sha256: db9d7bfeef741203db4d55e5f2b22df95f5d75cd718a73f01bb0fce0546cd460
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: turned-layout-variant-requested-original-retained-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-close-embrace-no-eye-contact-height-2026-12-15/creation07.json
+        request: 00_draft/archive/Bath-close-embrace-no-eye-contact-height-2026-12-15/request07.json
+        prompt: prompts/Bath-close-embrace-no-eye-contact-height-2026-12-15/edit07.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png
+        actual_parent_sha256: 9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png
+          role: exact last-shown whole06 actual EDIT parent, clasp close/no eye contact/Daniel
+            a little higher; same own bodies/tub/right scuffs
+          sha256: 9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png
+          role: SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling;
+            two original native components
+          sha256: e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb
+          size:
+          - 440
+          - 240
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg
+          role: actual adult metal tub shape/proportions ONLY, larger interpretation
+            requested
+          sha256: 91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18
+          size:
+          - 891
+          - 900
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        native_component_sources: 6
+        head_board_recipe: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json
+        head_board_reused_byteexact: true
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Genuine closed clasp, no eye contact, Adela head
+          nested at Daniel shoulder/upper chest, Daniel modestly higher; same side-view
+          larger tub/right scuffs/both legs inside.
+        author_feedback_record: 00_draft/archive/Bath-reversed-embrace-Daniel-right-2026-12-15/author-feedback07.json
+        author_feedback: Author asks to try a turned alternative with Daniel RIGHT
+          / Adela LEFT. Prior07 retained, not author rejected; closed clasp/no eye
+          contact/D slightly higher, larger bath/both legs/right-only injuries remain
+          binding.
+        author_rejected_prior_image: false
+        global_identity_rejected: false
+    Bath-next-reversed-embrace-Daniel-right-Adela-left-native09:
+      image: 03_composition/foglar/020_021/bath-next-reversed-embrace-daniel-right-adela-left-native09.png
+      sha256: fa6073993dbfcc56a657ddb66055ade23b9eae4bf34f0ba6a852c1945234a972
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: author-pose-height-adjustment-Adela-higher-Daniel-lower-UNPLACED
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-reversed-embrace-Daniel-right-2026-12-15/creation09.json
+        request: 00_draft/archive/Bath-reversed-embrace-Daniel-right-2026-12-15/request09.json
+        prompt: prompts/Bath-reversed-embrace-Daniel-right-2026-12-15/edit09.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-reversed-embrace-Daniel-right-Adela-left-QA-native08.png
+        actual_parent_sha256: 86500f0c1d8991140d80048eacee4cda26cb432c985ca15e1640242b9853b616
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-reversed-embrace-Daniel-right-Adela-left-QA-native08.png
+          role: actual successful turned08 whole MODEL parent; internal QA targeted
+            left-forearm scuff removal, not author rejection
+          sha256: 86500f0c1d8991140d80048eacee4cda26cb432c985ca15e1640242b9853b616
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+          available: false
+          removed_by: unused-scenes-pass2-2026-12-18
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png
+          role: SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling;
+            two original native components
+          sha256: e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb
+          size:
+          - 440
+          - 240
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg
+          role: actual adult metal tub shape/proportions ONLY, larger interpretation
+            requested
+          sha256: 91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18
+          size:
+          - 891
+          - 900
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        native_component_sources: 6
+        head_board_recipe: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json
+        head_board_reused_byteexact: true
+        shared_one_call_not_per_catalog: true
+        task_total_calls: 2
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_rejected_prior_image: false
+        visual_QA: Daniel RIGHT facing LEFT, Adela LEFT facing RIGHT in tight closed
+          upper-body hug, Adela cheek/temple against shoulder/chest and eyes closed,
+          Daniel modestly higher with eyes lowered. Both lower bodies/feet inside
+          bath, hidden by opaque water and near wall. Same long roomy bath and original
+          barn geography, left courtyard/hat and right lantern/stool/jug. Visible
+          camera-near anatomical LEFT arm/flank clean after targeted correction; anatomical
+          RIGHT scuffs occluded by this turned pose, not moved to clean LEFT. Whole
+          MODEL redraw, likeness/relative height/hidden anatomy qualitative, no other-person
+          pixel identity or calibrated anatomy claim.
+        author_feedback_record: 00_draft/archive/Bath-Adela-higher-Daniel-leaning-2026-12-15/author-feedback09.json
+        author_feedback: 'Author corrects pose: Adela higher, Daniel lower leaning
+          into her. Supersedes prior Daniel-higher pose; retains Daniel RIGHT / Adela
+          LEFT, closed clasp/no eye contact/larger bath/both legs/right-only injuries.
+          Pose correction only, no global identity rejection.'
+        global_identity_rejected: false
+    Bath-next-Adela-higher-Daniel-lower-leaning-native10:
+      image: 03_composition/foglar/020_021/bath-next-adela-higher-daniel-lower-leaning-native10.png
+      sha256: b95c963fec189f9892af2b848e45c3411dac11e1bc453c2ca9646a544ac8f3a3
+      native_size:
+      - 1536
+      - 1024
+      mode: RGB
+      generated: true
+      canonical: false
+      status: next-bath-Adela-HIGHER-Daniel-LOWER-leaning-UNPLACED-review
+      referenced_in: []
+      provenance:
+        record: 00_draft/archive/Bath-Adela-higher-Daniel-leaning-2026-12-15/creation10.json
+        request: 00_draft/archive/Bath-Adela-higher-Daniel-leaning-2026-12-15/request10.json
+        prompt: prompts/Bath-Adela-higher-Daniel-leaning-2026-12-15/edit10.txt
+        actual_edit_parent: 03_composition/foglar/020_021/Bath-next-reversed-embrace-Daniel-right-Adela-left-native09.png
+        actual_parent_sha256: fa6073993dbfcc56a657ddb66055ade23b9eae4bf34f0ba6a852c1945234a972
+        direct_inputs:
+        - path: 03_composition/foglar/020_021/Bath-next-reversed-embrace-Daniel-right-Adela-left-native09.png
+          role: exact last-shown whole09 actual EDIT parent; correct pose to Adela
+            HIGHER LEFT / Daniel LOWER RIGHT leaning into her, no eye contact
+          sha256: fa6073993dbfcc56a657ddb66055ade23b9eae4bf34f0ba6a852c1945234a972
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png
+          role: CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon
+          sha256: 27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png
+          role: SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling;
+            two original native components
+          sha256: e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb
+          size:
+          - 440
+          - 240
+          mode: RGB
+        - path: 04_objects/tent/ink/tent_ink.png
+          role: PEN technique ONLY
+          sha256: 5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8
+          size:
+          - 1536
+          - 1024
+          mode: RGB
+        - path: 04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg
+          role: actual adult metal tub shape/proportions ONLY, larger interpretation
+            requested
+          sha256: 91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18
+          size:
+          - 891
+          - 900
+          mode: RGB
+        actual_MODEL_calls: 1
+        direct_file_uses: 5
+        native_component_sources: 6
+        head_board_recipe: 00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json
+        head_board_reused_byteexact: true
+        shared_one_call_not_per_catalog: true
+        native_bytes_unchanged: true
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_feedback_addressed: Adela higher LEFT, Daniel lower RIGHT gently leaning
+          against her, closed clasp/no eye contact; supersedes prior Daniel-higher
+          pose. Larger bath/both legs/right-only injuries remain binding.

@@ -1,0 +1,622 @@
+{
+  "changes": [
+    "04_objects/vana/vana.yaml",
+    "04_objects/daniel/daniel.yaml",
+    "04_objects/frames/frames.yaml",
+    "04_objects/adela/adela.yaml",
+    "04_objects/backgrounds/backgrounds.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/daniel/lineage.xml",
+    "04_objects/adela/lineage.xml",
+    "04_objects/backgrounds/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "02_pages/README.md",
+    "AGENTS.md"
+  ],
+  "routes": [
+    {
+      "path": "04_objects/vana/vana.yaml",
+      "changes": [
+        {
+          "entry": "P20W2-long-adult-tub-photo-informed-native03",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        }
+      ]
+    },
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "changes": [
+        {
+          "entry": "P20W1-upper-barn-wall-transparent-patch-LOCAL03b",
+          "old_window": "P31W1",
+          "new_window": "P32W1",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-Daniel15-original-pixels-clean-edge-PythonLOCAL06",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-interior-background-working-white-LOCAL02",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-push-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W3",
+          "new_window": "P30W3",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-fill-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P30W1",
+          "new_window": "P31W1",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-turn-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W2",
+          "new_window": "P30W2",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-discovery-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W1",
+          "new_window": "P30W1",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09",
+          "old_window": "P31W1",
+          "new_window": "P32W1",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P16W5-reading-first-layout-Adela-fuller-thighs-whole-native06",
+          "old_window": "P27W5",
+          "new_window": "P28W5",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01",
+          "old_window": "P28W3",
+          "new_window": "P29W3",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "After-kiss-hop-work-P14W3-light-clothes-native-01",
+          "old_window": "P27W4",
+          "new_window": "P28W4",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "After-kiss-P14W3-Daniel-carries-heavy-basket-native-01",
+          "old_window": "P27W3",
+          "new_window": "P28W3",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "Daniel15-painter-from-RIGHT-lightly-AMUSED-layer-01",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P15W1-Daniel15-paints-crate-numbers-LEFT-hand-native-02",
+          "old_window": "P28W1",
+          "new_window": "P29W1",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "P20W2-Daniel-Adela-white-briefs-native01",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P20W2-Daniel-soft-build-Adela-mutual-reaction-native02",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P20W2-approved02-whole-scene-base-BYTEEXACT",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P20W2-approved-people-long-tub-LOCAL03",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        }
+      ]
+    },
+    {
+      "path": "04_objects/frames/frames.yaml",
+      "changes": [
+        {
+          "entry": "rectangle-04",
+          "old_window": "P30W1",
+          "new_window": "P31W1",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P27W3",
+          "new_window": "P28W3",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P27W4",
+          "new_window": "P28W4",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P28W1",
+          "new_window": "P29W1",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P27W1",
+          "new_window": "P28W1",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P27W2",
+          "new_window": "P28W2",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P27W5",
+          "new_window": "P28W5",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "rectangle-04",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        }
+      ]
+    },
+    {
+      "path": "04_objects/adela/adela.yaml",
+      "changes": [
+        {
+          "entry": "P20W1-upper-barn-wall-transparent-patch-LOCAL03b",
+          "old_window": "P31W1",
+          "new_window": "P32W1",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-original-foreground-right-black-arc-erased-PythonLOCAL12b",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-interior-background-working-white-LOCAL02",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-push-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W3",
+          "new_window": "P30W3",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-fill-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P30W1",
+          "new_window": "P31W1",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-turn-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W2",
+          "new_window": "P30W2",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "Barn-tub-discovery-Adela11-Daniel15-white-LOCAL02",
+          "old_window": "P29W1",
+          "new_window": "P30W1",
+          "old_page": "02_pages/page29.xml",
+          "new_page": "02_pages/page30.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09",
+          "old_window": "P31W1",
+          "new_window": "P32W1",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P17W2-five-point-star-geometric01",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P17W2-larger-five-point-star-LOCAL-reference01",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P16W5-reading-first-layout-Adela-fuller-thighs-whole-native06",
+          "old_window": "P27W5",
+          "new_window": "P28W5",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "Adela11-Daniel15-hop-raised-arm-subtle-UNSHAVED-underarm-WHITE-bottom-scene01",
+          "old_window": "P28W3",
+          "new_window": "P29W3",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "After-kiss-hop-work-P14W3-light-clothes-native-01",
+          "old_window": "P27W4",
+          "new_window": "P28W4",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "After-kiss-P14W3-Daniel-carries-heavy-basket-native-01",
+          "old_window": "P27W3",
+          "new_window": "P28W3",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "Adela11-canon-soft-face-lightly-amused-rear-view-native-01",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P15W1-Adela11-shoes-off-approved-native-view01",
+          "old_window": "P27W1",
+          "new_window": "P28W1",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "P17W2-Adela11-barefoot-skirt-ON-approved-native-view01",
+          "old_window": "P27W2",
+          "new_window": "P28W2",
+          "old_page": "02_pages/page27.xml",
+          "new_page": "02_pages/page28.xml",
+          "active_preserved": null
+        },
+        {
+          "entry": "P20W2-Daniel-Adela-white-briefs-native01",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P20W2-Daniel-soft-build-Adela-mutual-reaction-native02",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        },
+        {
+          "entry": "P20W2-approved02-whole-scene-base-BYTEEXACT",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P20W2-approved-people-long-tub-LOCAL03",
+          "old_window": "P31W2",
+          "new_window": "P32W2",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": false
+        }
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/backgrounds.yaml",
+      "changes": [
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "paper-white",
+          "old_window": "P30W2",
+          "new_window": "P31W2",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P20W1-upper-barn-wall-transparent-patch-LOCAL03b",
+          "old_window": "P31W1",
+          "new_window": "P32W1",
+          "old_page": "02_pages/page31.xml",
+          "new_page": "02_pages/page32.xml",
+          "active_preserved": true
+        },
+        {
+          "entry": "P15W2-empty-hop-trellis-painting-native-01",
+          "old_window": "P28W2",
+          "new_window": "P29W2",
+          "old_page": "02_pages/page28.xml",
+          "new_page": "02_pages/page29.xml",
+          "active_preserved": false
+        }
+      ]
+    },
+    {
+      "path": "04_objects/bublina/bublina.yaml",
+      "changes": [
+        {
+          "entry": "P14W1-reflow93-time-caption",
+          "old_window": "P30W1",
+          "new_window": "P31W1",
+          "old_page": "02_pages/page30.xml",
+          "new_page": "02_pages/page31.xml",
+          "active_preserved": null
+        }
+      ]
+    }
+  ],
+  "retained_non_current_ambiguous_refs": [],
+  "graph_scope_routes": [
+    {
+      "path": "04_objects/daniel/lineage.xml",
+      "before": "<scope chapter=\"01_chapters/chapter1.md\" firstPage=\"1\" lastPage=\"28\">\n    <note>Pokrytí současné knihovny a všech přímých renderových použití. U starších kreseb bez rekonstruované historie nejsou domyšlené generační hrany. Nové rodiny jsou doporučená konstrukce.</note>\n  <page source=\"02_pages/deferred/second-check/page17.xml\" /><page source=\"02_pages/deferred/swimming-ban/page8.xml\" /><page source=\"02_pages/deferred/swimming-before-Spike-disappearance/page10.xml\" /><page source=\"02_pages/deferred/swimming-before-Spike-disappearance/page11.xml\" /><page source=\"02_pages/deferred/swimming-invitation/page6.xml\" /><page source=\"02_pages/page1.xml\" /><page source=\"02_pages/page11.xml\" /><page source=\"02_pages/page12.xml\" /><page source=\"02_pages/page13.xml\" /><page source=\"02_pages/page14.xml\" /><page source=\"02_pages/page15.xml\" /><page source=\"02_pages/page16.xml\" /><page source=\"02_pages/page2.xml\" /><page source=\"02_pages/page3.xml\" /><page source=\"02_pages/page4.xml\" /><page source=\"02_pages/page6.xml\" /><page source=\"02_pages/page7.xml\" /><page source=\"02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml\" /><page source=\"02_pages/page9.xml\" /><page source=\"02_pages/page10.xml\" /><page source=\"02_pages/page8.xml\" /><page source=\"02_pages/page27.xml\" /><page source=\"02_pages/page28.xml\" /><page source=\"02_pages/page9.xml\" /></scope>",
+      "after": "<scope chapter=\"01_chapters/chapter1.md\" firstPage=\"1\" lastPage=\"29\">\n    <note>Pokrytí současné knihovny a všech přímých renderových použití. U starších kreseb bez rekonstruované historie nejsou domyšlené generační hrany. Nové rodiny jsou doporučená konstrukce.</note>\n  <page source=\"02_pages/deferred/second-check/page17.xml\" /><page source=\"02_pages/deferred/swimming-ban/page8.xml\" /><page source=\"02_pages/deferred/swimming-before-Spike-disappearance/page10.xml\" /><page source=\"02_pages/deferred/swimming-before-Spike-disappearance/page11.xml\" /><page source=\"02_pages/deferred/swimming-invitation/page6.xml\" /><page source=\"02_pages/page1.xml\" /><page source=\"02_pages/page11.xml\" /><page source=\"02_pages/page12.xml\" /><page source=\"02_pages/page13.xml\" /><page source=\"02_pages/page14.xml\" /><page source=\"02_pages/page15.xml\" /><page source=\"02_pages/page16.xml\" /><page source=\"02_pages/page2.xml\" /><page source=\"02_pages/page3.xml\" /><page source=\"02_pages/page4.xml\" /><page source=\"02_pages/page6.xml\" /><page source=\"02_pages/page7.xml\" /><page source=\"02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml\" /><page source=\"02_pages/page9.xml\" /><page source=\"02_pages/page10.xml\" /><page source=\"02_pages/page8.xml\" /><page source=\"02_pages/page28.xml\" /><page source=\"02_pages/page29.xml\" /><page source=\"02_pages/page9.xml\" /></scope>",
+      "all_non_scope_bytes_exact": true
+    },
+    {
+      "path": "04_objects/adela/lineage.xml",
+      "before": "<scope chapter=\"01_chapters/chapter1.md\" firstPage=\"1\" lastPage=\"31\">\n    <page source=\"02_pages/page1.xml\" />\n    <page source=\"02_pages/page2.xml\" />\n    <page source=\"02_pages/page3.xml\" />\n    <page source=\"02_pages/page4.xml\" />\n    <page source=\"02_pages/page6.xml\" />\n    <page source=\"02_pages/page7.xml\" />\n    <page source=\"02_pages/page8.xml\" />\n    <page source=\"02_pages/page9.xml\" />\n    <page source=\"02_pages/page10.xml\" />\n    <page source=\"02_pages/page11.xml\" />\n    <page source=\"02_pages/page12.xml\" />\n    <page source=\"02_pages/page13.xml\" />\n    <page source=\"02_pages/page14.xml\" />\n    <page source=\"02_pages/page15.xml\" />\n    <page source=\"02_pages/page16.xml\" />\n    <page source=\"02_pages/page27.xml\" />\n    <page source=\"02_pages/page28.xml\" />\n    <page source=\"02_pages/page29.xml\" />\n    <page source=\"02_pages/page30.xml\" />\n    <page source=\"02_pages/page31.xml\" />\n    <page source=\"02_pages/page21.xml\" />\n    <page source=\"02_pages/page22.xml\" />\n    <page source=\"02_pages/page23.xml\" />\n    <note>Dochovaná evidence celé Adély: dostupné katalogové varianty, archivované kánony, skutečné vstupy a uložená zadání. Nedostupné soubory jsou vypsané v inventáři mezer; nejsou obnovené ani domýšlené. Úplný inventář mezer a hashů: 00_draft/archive/Adela-genealogy-evidence-2026-12-11/evidence-inventory.json. Starší nativní PNG, které nejsou dostupné, se neobnovují. Chybějící historické prompty jsou označené u jednotlivých uzlů; žádné nové zadání se nepředstírá jako původní.</note>\n  </scope>",
+      "after": "<scope chapter=\"01_chapters/chapter1.md\" firstPage=\"1\" lastPage=\"32\">\n    <page source=\"02_pages/page1.xml\" />\n    <page source=\"02_pages/page2.xml\" />\n    <page source=\"02_pages/page3.xml\" />\n    <page source=\"02_pages/page4.xml\" />\n    <page source=\"02_pages/page6.xml\" />\n    <page source=\"02_pages/page7.xml\" />\n    <page source=\"02_pages/page8.xml\" />\n    <page source=\"02_pages/page9.xml\" />\n    <page source=\"02_pages/page10.xml\" />\n    <page source=\"02_pages/page11.xml\" />\n    <page source=\"02_pages/page12.xml\" />\n    <page source=\"02_pages/page13.xml\" />\n    <page source=\"02_pages/page14.xml\" />\n    <page source=\"02_pages/page15.xml\" />\n    <page source=\"02_pages/page16.xml\" />\n    <page source=\"02_pages/page28.xml\" />\n    <page source=\"02_pages/page29.xml\" />\n    <page source=\"02_pages/page30.xml\" />\n    <page source=\"02_pages/page31.xml\" />\n    <page source=\"02_pages/page32.xml\" />\n    <page source=\"02_pages/page21.xml\" />\n    <page source=\"02_pages/page22.xml\" />\n    <page source=\"02_pages/page23.xml\" />\n    <note>Dochovaná evidence celé Adély: dostupné katalogové varianty, archivované kánony, skutečné vstupy a uložená zadání. Nedostupné soubory jsou vypsané v inventáři mezer; nejsou obnovené ani domýšlené. Úplný inventář mezer a hashů: 00_draft/archive/Adela-genealogy-evidence-2026-12-11/evidence-inventory.json. Starší nativní PNG, které nejsou dostupné, se neobnovují. Chybějící historické prompty jsou označené u jednotlivých uzlů; žádné nové zadání se nepředstírá jako původní.</note>\n  </scope>",
+      "all_non_scope_bytes_exact": true
+    }
+  ],
+  "catalog_additions": {
+    "backgrounds": 2,
+    "bublina": 3
+  },
+  "existing_Backgrounds_graph_appended": true,
+  "registry_additions": 5
+}

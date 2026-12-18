@@ -1,0 +1,113 @@
+{
+  "task": "P9W3-original-dialogue-restored-2026-12-12",
+  "status": "restored-and-active",
+  "exact_dialogue": {
+    "petra": "Choval se jako kretén.",
+    "spike": "Myslím, že už mu to začíná docházet."
+  },
+  "history": {
+    "petra": {
+      "key": "P9W3-bubble-petra-kreten-text",
+      "original_text": "Choval se jako kretén.",
+      "xml": "<layer key=\"P9W3-bubble-petra-kreten-text\" id=\"P9W3-bubble-petra-kreten-text\" window=\"P9W3\" x=\"145.5\" y=\"904.75\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"true\" label=\"petra — replika\" layersDisabled=\"true\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" lineSpacing=\"8\" align=\"center\" fill=\"#000000\">Choval se jako kretén.</text>\n      <clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" />\n    </layer>\n    "
+    },
+    "spike": {
+      "key": "P9W3-bubble-spike-realization-text",
+      "original_text": "Myslím, že už mu to\nzačíná docházet.",
+      "xml": "<layer key=\"P9W3-bubble-spike-realization-text\" id=\"P9W3-bubble-spike-realization-text\" window=\"P9W3\" x=\"137.75\" y=\"1232.75\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"true\" label=\"spike — replika\" layersDisabled=\"true\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" lineSpacing=\"8\" align=\"center\" fill=\"#000000\">Myslím, že už mu to\nzačíná docházet.</text>\n      <clip x0=\"82\" y0=\"871\" x1=\"840\" y1=\"1584\" />\n    </layer>\n    "
+    }
+  },
+  "lettering": [
+    {
+      "speaker": "petra",
+      "words": "Choval se jako kretén.",
+      "prior_text": "Asi bude potřebovat\nněco jiného.",
+      "wrapped": "Choval se jako kretén.",
+      "font": "LiberationSans-Regular.ttf",
+      "font_size": 56,
+      "scale": 0.5,
+      "old_xy": [
+        "290.5",
+        "932.0"
+      ],
+      "new_xy": [
+        "276.5",
+        "946.5"
+      ],
+      "glyph_native_size": [
+        554,
+        53
+      ],
+      "body_source": "04_objects/bublina/foglar/P9W3-new-dialogue-petra-body-600.png",
+      "all_glyphs_inside_eroded_original_white_fill": true
+    },
+    {
+      "speaker": "spike",
+      "words": "Myslím, že už mu to začíná docházet.",
+      "prior_text": "Daniel to nějak\nzvládne.",
+      "wrapped": "Myslím, že\nuž mu to začíná\ndocházet.",
+      "font": "LiberationSans-Regular.ttf",
+      "font_size": 56,
+      "scale": 0.5,
+      "old_xy": [
+        "612.5",
+        "944.75"
+      ],
+      "new_xy": [
+        "605.5",
+        "930.0"
+      ],
+      "glyph_native_size": [
+        398,
+        160
+      ],
+      "body_source": "04_objects/bublina/foglar/P9W3-new-dialogue-spike-body-600.png",
+      "all_glyphs_inside_eroded_original_white_fill": true
+    }
+  ],
+  "changed_render_layers": [
+    "P9W3-approved-new-dialogue-petra-text",
+    "P9W3-approved-new-dialogue-spike-text"
+  ],
+  "all_other_render_RAW_exact": true,
+  "all_old_frozen_RAW_exact": true,
+  "new_snapshots": 0,
+  "all_original_source_hashes_exact": true,
+  "all_current_catalogs_and_lineages_exact": true,
+  "all_other_pages_layout_exact": true,
+  "P9W1_P9W2_P9W4_framed_RGBA_exact": true,
+  "delta_confined_to_original_speech_bodies": true,
+  "page_delta_bbox": [
+    276,
+    930,
+    805,
+    1010
+  ],
+  "original_font_and_scale_exact": true,
+  "body_tail_frame_paper_sources_and_transforms_exact": true,
+  "Layers_equals_selected_Composition_RGBA": true,
+  "frame_and_both_saveguards": "PASS",
+  "new_model_calls": 0,
+  "new_image_input_uses": 0,
+  "new_canonical_images": 0,
+  "usage_unchanged": true,
+  "global_canon_changes": false,
+  "production_print_approved": false,
+  "preview": "exports/P9W3-original-dialogue-restored-2026-12-12/P9W3-restored-original-dialogue.png",
+  "page_sha256": "54345d3a331e14798f33672d186ddcefe92352b8ba96dfa2d0c56e51caca6c94",
+  "http_proof": [
+    {
+      "url": "http://127.0.0.1:8770/page/9?format=png&max_size=0",
+      "status": 200,
+      "content_type": "image/png",
+      "sha256": "1cb0eb54f2f6c406cc6b8c283575d0ff25fe09e161715630e9a6ce15beac1036",
+      "print_RGBA_exact": true
+    },
+    {
+      "url": "http://127.0.0.1:8770/mac/page/9/window/3",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "13abc307e41694cfed68485c45485976cca406a59239656bc163a126908bd021"
+    }
+  ]
+}

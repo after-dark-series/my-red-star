@@ -1,0 +1,39 @@
+{
+  "task": "P9W5-Daniel-author-upload-regenerated-2026-12-14",
+  "mode": "built-in image_gen",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "successful_available_outputs": 1,
+  "blocked_requests": 0,
+  "activation": false,
+  "request": "00_draft/archive/P9W5-Daniel-author-upload-regenerated-2026-12-14/request01.json",
+  "prompt": "prompts/P9W5-Daniel-author-upload-regenerated-2026-12-14/01-regenerate-author-upload.txt",
+  "prompt_sha256": "a42d04fe3c4de8a3eb2874f2ac3e10046026096b3976a344f87381d225ac38db",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only"
+    },
+    {
+      "actual_path": "/tmp/codex-remote-attachments/01a2743e-788b-7181-8806-b695036eff78/ACF42028-F9CB-412A-894D-332CD5B16719/1-Vložený-obrázek-1.jpg",
+      "sha256": "bd6eba974e085ba879bc4031d3ed7635c03c0a41ea32e436ea99537584c92e42",
+      "role": "exact current author-upload edit target; pose, framing, clothing and expression authority"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "own whole Daniel identity/build; first man at far left only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "role": "same own approved Daniel head identity; target controls pose and expression"
+    }
+  ],
+  "native_output": "exports/P9W5-Daniel-author-upload-regenerated-2026-12-14/P9W5-Daniel-regenerated-native01.png",
+  "native_sha256": "e90e7c924e785e0b871e845725eb358ea858d6bd22a8291944fe2db4c46a922d",
+  "ORA": "exports/P9W5-Daniel-author-upload-regenerated-2026-12-14/P9W5-Daniel-regenerated-ONE-layer01.ora",
+  "verification": "00_draft/archive/P9W5-Daniel-author-upload-regenerated-2026-12-14/verification-final.json",
+  "final_status": "successful-UNPLACED-awaiting-author-pixel-review"
+}

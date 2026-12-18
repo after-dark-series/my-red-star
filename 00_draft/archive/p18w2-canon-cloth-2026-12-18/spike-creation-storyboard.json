@@ -1,0 +1,56 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "spike",
+  "stage": "illustrated-storyboard",
+  "page": 18,
+  "window": 2,
+  "owner": "spike",
+  "draft": "Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.",
+  "prompt": "Create a real simplified illustrated storyboard for ONE independent spike unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE adult18 Spike standing behind/LEFT of an offscreen seated man; OWN exact canonical face, SHORT tight dense curls, distinctive nose/jaw and fine dark-dot stubble, NO glasses, ordinary lean natural adult torso. Shirtless because his ONE plaid shirt is already worn by the offscreen man; retain light drawstring short trousers and white canvas shoes. Both complete own arms reach gently FORWARD-RIGHT, each own hand rests on an imaginary shoulder at the stated positions. No shirt or partner is drawn in Spike layer. Small open speaking mouth, eyes DOWN-RIGHT attentive. Logical1254 square: hair top(490,110), chin(490,300), shoulders roughly(390,330) and(620,330), waist y600, shorts hem y790, shoes(430,1205) and(565,1205). Own RIGHT palm on imageLEFT reaches(605,515); own LEFT palm on imageRIGHT reaches(840,515). Fingers gently curved over unseen shoulder edges, not clenched fists. Preserve complete own arms and both five-finger hands, natural shoulder/elbow/wrist construction. No muscle exaggeration, no Daniel waves or glasses, no new wounds.\nConcise draft: Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+  "inputs": [
+    {
+      "source": "04_objects/spike/foglar/canon-spike.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-spike.png",
+      "role": "OWN current canonical identity/body only",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+      "role": "FULL original tent_ink pen technique only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false,
+  "output": "04_objects/spike/storyboard/p18w2-spike-10.png",
+  "native_sha256": "ffe1b5c9786e4da99563f75e208a2e225597adc10cbc622584b321ed7c997770",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-055570a1-47d7-49ef-9eb2-eba9d91bea52.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false,
+  "status": "generated-for-visual-review"
+}

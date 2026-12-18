@@ -145,7 +145,9 @@ function fitWindowCarousel(track, stage, proof) {
 // Placement drafts use Save; visibility checkboxes autosave independently.
 for (const editor of document.querySelectorAll('[data-layers-url]')) {
   const url = editor.dataset.layersUrl;
-  const visibility=visibilityPreview(editor.closest('.window-reader'),url.replace(/\/layers$/, ''),'layers');
+  const windowBase=editor.dataset.windowBase || url.replace(/\/layers$/, '');
+  const styleContext=editor.closest('.window-reader').dataset.windowStyle;
+  const visibility=visibilityPreview(editor.closest('.window-reader'),styleContext ? url : windowBase,'layers');
   const drawer = editor.closest('.reader-details');
   const form = editor.querySelector('form');
   const fieldset = form.querySelector('fieldset');
@@ -168,8 +170,22 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
   const reset = editor.querySelector('[data-layer-reset]');
   const carousel = document.querySelector('[data-layer-carousel]');
   const track = carousel?.querySelector('.layer-track');
-  const inspector = track && referenceInspector(url.replace(/\/layers$/, ''), track, 'Vrstva stránky');
+  const inspector = track && referenceInspector(windowBase, track, 'Vrstva stránky');
   const carouselStatus = carousel?.querySelector('.carousel-status');
+  const orderToolbar=document.createElement('div');orderToolbar.className='layer-order-toolbar';
+  orderToolbar.setAttribute('role','group');orderToolbar.setAttribute('aria-label','Pořadí vrstev');
+  const orderTitle=document.createElement('span');orderTitle.textContent='Pořadí vrstev';
+  const orderPicker=document.createElement('select');orderPicker.setAttribute('aria-label','Vrstva pro změnu pořadí');
+  orderPicker.disabled=true;
+  const orderButtons=[[-1,'← Dozadu'],[1,'Dopředu →']].map(([step,title])=>{
+    const button=document.createElement('button');button.type='button';button.textContent=title;
+    button.disabled=true;
+    button.dataset.visibleLayerStep=String(step);
+    button.addEventListener('click',()=>moveLayer(orderPicker.value,step));return button;
+  });
+  orderToolbar.append(orderTitle,orderButtons[0],orderPicker,orderButtons[1]);
+  carousel?.querySelector('.carousel-header')?.prepend(orderToolbar);
+  orderPicker.addEventListener('change',()=>{picker.value=orderPicker.value;showLayer();});
   const draftActions=carousel?.querySelector('[data-layer-drafts]');
   const draftSave=draftActions?.querySelector('[data-layer-draft-save]');
   const draftReset=draftActions?.querySelector('[data-layer-draft-reset]');
@@ -200,7 +216,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
     if (stage) layoutObserver.observe(stage);
   }
   let state, order = [], drafts = new Map(), timer, version = 0, running = false, saving = false, objectURL, baselineLoaded=false, previewError = '';
-  const conversion = layerFoglarControls(editor.closest('.window-reader'), url, () => state,
+  const conversion = layerFoglarControls(editor.closest('.window-reader'), windowBase+'/layers', () => state,
     () => !state || running || saving || visibility.saving || !!dirty(), () => { if (state) refreshCarousel(); }, message);
   let draftNotice='';
   draftSave?.addEventListener('click',()=>form.requestSubmit());
@@ -238,6 +254,19 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
   // Include disabled variants so a local Layers stack can be configured without AI.
   function editableOrder() {
     return order.filter(key => state.layers.some(layer => layer.key === key && layer.artwork));
+  }
+  function moveOrder() {
+    return editableOrder().filter(key=>{
+      const layer=state.layers.find(item=>item.key===key);
+      return visibility.enabled(key,!layer.disabled) || layer.lazura || layer.legacy_lazura;
+    });
+  }
+  function moveLayer(key,step) {
+    const editable=moveOrder(),index=editable.indexOf(key),target=index+step;
+    if (saving || running || visibility.saving || index<0 || target<0 || target>=editable.length) return;
+    const from=order.indexOf(key),to=order.indexOf(editable[target]);
+    [order[from],order[to]]=[order[to],order[from]];
+    picker.value=key;schedulePreview();
   }
   function baselineMessage() {
     return state?.layers.some(layer=>layer.artwork && (layer.legacy_lazura || (!layer.lazura && /^(03_composition|04_objects|05_masks)\//.test(layer.image))))
@@ -297,7 +326,9 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
         remove.className = 'layer-delete'; remove.textContent = 'Smazat';
         remove.setAttribute('aria-label', `Smazat vrstvu z XML ${layer.name}`);
         remove.addEventListener('click', () => deleteLayer(key));
-        actions.append(edit, remove); card.append(actions, conversion.create(key));
+        const blueprint=document.createElement('button'); blueprint.type='button'; blueprint.textContent='Draft a storyboard';
+        blueprint.addEventListener('click',()=> { if (drafts.size) { message('Nejdřív ulož nebo zruš rozpracované posuny vrstev.',true); return; } window.openCreation(windowBase+'/creation', key); });
+        actions.append(edit, blueprint, remove); card.append(actions, conversion.create(key));
         inspector.bind(select, () => ({...state.layers.find(l => l.key === key), ...drafts.get(key)}));
         select.addEventListener('click', () => { picker.value = key; showLayer(); });
         toggle.addEventListener('change', () => {
@@ -476,7 +507,15 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
         document.dispatchEvent(new CustomEvent('window-layer-draft-state',{detail:{dirty:pending,busy}}));
       }
     }
-    const editable = state ? editableOrder() : [];
+    const editable = state ? moveOrder() : [];
+    const orderSelected=editable.includes(picker.value) ? picker.value
+      : editable.includes(orderPicker.value) ? orderPicker.value : editable[0];
+    setOptions(orderPicker,editable.map((key,i)=>[key,`${i+1}. ${state.layers.find(layer=>layer.key===key).name}`]),orderSelected);
+    orderPicker.disabled=busy || !editable.length;
+    for(const button of orderButtons) {
+      const target=editable.indexOf(orderPicker.value)+Number(button.dataset.visibleLayerStep);
+      button.disabled=busy || !editable.length || target<0 || target>=editable.length;
+    }
     const index = editable.indexOf(picker.value);
     for (const button of editor.querySelectorAll('[data-layer-step]')) {
       const target = index + Number(button.dataset.layerStep);
@@ -604,13 +643,7 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
   picker.addEventListener('change', showLayer);
   for (const button of editor.querySelectorAll('[data-layer-step]')) {
     button.addEventListener('click', () => {
-      const editable = editableOrder();
-      const index = editable.indexOf(picker.value);
-      const target = index + Number(button.dataset.layerStep);
-      if (saving || index < 0 || target < 0 || target >= editable.length) return;
-      const from = order.indexOf(editable[index]), to = order.indexOf(editable[target]);
-      [order[from], order[to]] = [order[to], order[from]];
-      schedulePreview();
+      moveLayer(picker.value,Number(button.dataset.layerStep));
     });
   }
   style.addEventListener('change', () => {
@@ -664,10 +697,12 @@ for (const editor of document.querySelectorAll('[data-layers-url]')) {
       const response = await fetch(url);
       if (!response.ok) throw new Error('Vrstvy se nepodařilo načíst. Zkus otevřít Nástroje pro opakování.');
       state = await response.json();
+      const emptyStyle=editor.closest('.window-reader').querySelector('[data-style-empty]');
+      if(emptyStyle)emptyStyle.hidden=state.style_artwork_count!==0;
       order = state.layers.map(l => l.key);
       refreshPicker();
       showLayer(); message(editableOrder().length
-        ? 'Viditelnost se ukládá automaticky. Umístění a obrázek se ukládají tlačítkem Uložit do XML.'
+        ? 'Viditelnost se ukládá automaticky. Pořadí, umístění a obrázek potvrď tlačítkem Uložit změny vrstev.'
         : 'Toto okno nemá obrázkové vrstvy v XML.');
       await preview();
     } catch (error) { message(error.message, true); }
@@ -804,4 +839,37 @@ for (const stage of document.querySelectorAll('.window-stage')) {
   };
   const observer = new MutationObserver(update); observer.observe(stage, {attributes:true, subtree:true, attributeFilter:['href', 'aria-busy', 'hidden']});
   update();
+}
+
+// One explicit window lock, shared by Composition and Layers.
+for (const controls of document.querySelectorAll('[data-artwork-protection]')) {
+  const button=controls.querySelector('[data-protection-toggle]');
+  const status=controls.querySelector('[data-protection-status]');
+  const url=controls.dataset.artworkProtection;
+  let value;
+  async function request(method='GET',body) {
+    const response=await fetch(url,{method,headers:{'Content-Type':'application/json'},
+      ...(body?{body:JSON.stringify(body)}:{})});
+    const result=await response.json();
+    if (!response.ok) throw new Error(result.error?.message || result.detail || 'Ochranu se nepodařilo uložit.');
+    return result;
+  }
+  function show() {
+    status.textContent=value.protected?'Protected · kresba je chráněná':'';
+    button.textContent=value.protected?'Odemknout kresbu':'Zapnout Protected';
+    button.disabled=false;
+  }
+  request().then(result=>{value=result;show();}).catch(error=>{status.textContent=error.message;});
+  button.addEventListener('click',async()=>{
+    if (document.querySelector('[data-layer-save]:not(:disabled),[data-layer-draft-save]:not(:disabled),[data-transform-save]:not(:disabled)')) {
+      status.textContent='Nejdřív ulož nebo zruš rozpracované změny.';return;
+    }
+    const desired=!value.protected;
+    button.disabled=true;
+    try {
+      const fresh=await request();
+      value=await request('PUT',{revision:fresh.revision,protected:desired});
+      show();window.location.reload();
+    } catch (error) {status.textContent=error.message;button.disabled=false;}
+  });
 }

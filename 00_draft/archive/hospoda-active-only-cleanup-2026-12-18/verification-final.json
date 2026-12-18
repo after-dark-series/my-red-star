@@ -1,0 +1,601 @@
+{
+  "result": "PASS",
+  "skill_used": "purge",
+  "author_instruction": "Teď stejně přes purge vyčisti hospoda/foglar. Nech aktuální kánon a používané kresby, staré odkazy přepoj a nepoužívané varianty i history smaž.",
+  "retained_current_canon": {
+    "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png",
+    "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+    "bytes": 1479356,
+    "role": "existing requested room reference; existing exact-pixel approval state preserved, no new approval"
+  },
+  "retained_PNG_count": 1,
+  "removed_native_unique_count": 7,
+  "physical_PNG_files_deleted": 7,
+  "removed_PNG_logical_bytes": 10930700,
+  "all_removed_files": [
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-empty-native01.png",
+      "sha256": "39ca595efc496b73048b12be37fb06bb8d4f3b745f965d234cdb061ad6b8392d",
+      "bytes": 3209825,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-empty-native03.png",
+      "sha256": "a1504e1c0f9c1aa470ab8339011fd750c5353fcbaa07fa68030c44c84320b7fd",
+      "bytes": 3159971,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-empty-white-local04.png",
+      "sha256": "271e036e480c571a7d816b7d2affe2c6b4d5ae5c5b38269fc4f12fadfd1b52b4",
+      "bytes": 1573005,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-geometry-board01.png",
+      "sha256": "30e2bd83a94bc9a295d5f94ddcc53fa756ed58c92f1b3a1a5592a7f92cbc74ed",
+      "bytes": 135368,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-geometry-board02.png",
+      "sha256": "8760538055cc55b61022c7f219faa3e66ee04f007d430a41d2a942a8d0fe26d1",
+      "bytes": 134771,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-w1-noncharacter-materials-native-board01.png",
+      "sha256": "af8795b4b63434a0cc9188040967754eb6fff580698a50b25c7a20701739c9c0",
+      "bytes": 160517,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/p23w2-hospoda.png",
+      "sha256": "1e5d8217bf4b17ec1167562528a6098f486ee93f562fb6947c7b3be87065f057",
+      "bytes": 2557243,
+      "reason": "unused alternative/support board; obsolete editable composition references rebound to current room canon"
+    }
+  ],
+  "catalog_cards_removed": [
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-room-geometry-board01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-room-geometry-board01.png",
+        "sha256": "30e2bd83a94bc9a295d5f94ddcc53fa756ed58c92f1b3a1a5592a7f92cbc74ed",
+        "native_size": [
+          2200,
+          1540
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "internal unused guide layout01",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/geometry-creation01.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-geometry-creation01",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": []
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-room-geometry-board02",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-room-geometry-board02.png",
+        "sha256": "8760538055cc55b61022c7f219faa3e66ee04f007d430a41d2a942a8d0fe26d1",
+        "native_size": [
+          2200,
+          1540
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL authored plan/elevations",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/geometry-creation02.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-geometry-creation02",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": []
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-W1-noncharacter-materials-native-board01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-w1-noncharacter-materials-native-board01.png",
+        "sha256": "af8795b4b63434a0cc9188040967754eb6fff580698a50b25c7a20701739c9c0",
+        "native_size": [
+          1150,
+          550
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL native NONCHARACTER materials board",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/materials-board01.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-materials-board01",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": [
+            "03_composition/foglar/020_021/P21W1-approved-regulars-white-LOCAL04.png"
+          ]
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-room-canon-empty-native01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-room-canon-empty-native01.png",
+        "sha256": "39ca595efc496b73048b12be37fb06bb8d4f3b745f965d234cdb061ad6b8392d",
+        "native_size": [
+          1816,
+          866
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "builtin initial empty room, east opening order superseded",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/creation01.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-creation01",
+          "actual_model_calls": 1,
+          "actual_direct_image_uses": 3,
+          "parent_images": [
+            "04_objects/hospoda/foglar/hospoda-room-geometry-board02.png",
+            "04_objects/hospoda/foglar/hospoda-W1-noncharacter-materials-native-board01.png",
+            "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png"
+          ]
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-room-canon-empty-native03",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-room-canon-empty-native03.png",
+        "sha256": "a1504e1c0f9c1aa470ab8339011fd750c5353fcbaa07fa68030c44c84320b7fd",
+        "native_size": [
+          1816,
+          866
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "builtin corrected empty room",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/creation03.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-creation03",
+          "actual_model_calls": 1,
+          "actual_direct_image_uses": 3,
+          "parent_images": [
+            "04_objects/hospoda/foglar/hospoda-room-canon-empty-native01.png",
+            "04_objects/hospoda/foglar/hospoda-room-geometry-board02.png",
+            "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png"
+          ]
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "hospoda-room-canon-empty-white-LOCAL04",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/hospoda-room-canon-empty-white-local04.png",
+        "sha256": "271e036e480c571a7d816b7d2affe2c6b4d5ae5c5b38269fc4f12fadfd1b52b4",
+        "native_size": [
+          1816,
+          866
+        ],
+        "canonical": false,
+        "status": "support-source-native-immutable",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL once-only96/240 white-base",
+          "record": "00_draft/archive/Hospoda-environment-canon-2026-12-08/white-creation04.json",
+          "shared_creation_id": "Hospoda-environment-canon-2026-12-08-white-creation04",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": [
+            "04_objects/hospoda/foglar/hospoda-room-canon-empty-native03.png"
+          ]
+        },
+        "review": {
+          "author_requested_new_environment_canon": true,
+          "exact_new_pixels_author_reviewed": false,
+          "character_canon_changed": false,
+          "render_artwork_activated": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/hospoda/hospoda.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P23W2-approved-submerged-beers-original-PEN-native-reference-board01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/hospoda/foglar/p23w2-hospoda.png",
+        "sha256": "1e5d8217bf4b17ec1167562528a6098f486ee93f562fb6947c7b3be87065f057",
+        "native_size": [
+          2047,
+          922
+        ],
+        "mode": "RGB",
+        "generated": false,
+        "canonical": false,
+        "status": "approved-submerged-beer-props-and-actual-original-PEN-native-reference-board-only",
+        "referenced_in": [
+          {
+            "page": "02_pages/page23.xml",
+            "window": "P23W2",
+            "active": false,
+            "role": "generation-reference-only-not-page-art"
+          }
+        ],
+        "provenance": {
+          "operation": "LOCAL reference board ONLY/unscaled exact native approved-prop and actual PEN components/no MODEL/no production pixel edit",
+          "record": "00_draft/archive/P22W5-approved-P23W2-drinking-challenge-A-2026-12-15/reference-board.json",
+          "parts": [
+            {
+              "source": "03_composition/foglar/022_023/P22W5-submerged-vodka-shots-in-beer-close-detail-native06.png",
+              "source_sha256": "71638e87fd355d0d65057df55fc2bc62f196d560fa31b99b7ad03a741a0f93fb",
+              "crop": [
+                0,
+                0,
+                1867,
+                842
+              ],
+              "xy": [
+                20,
+                60
+              ],
+              "role": "exact author-approved native06 props only/not framing or giant-hand pose"
+            },
+            {
+              "source": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+              "source_sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+              "crop": [
+                0,
+                0,
+                120,
+                245
+              ],
+              "xy": [
+                1907,
+                80
+              ],
+              "role": "actual original NONCHARACTER PEN technique only"
+            }
+          ],
+          "MODEL_calls": 0,
+          "all_native_component_pixels_exact": true,
+          "production_head_or_prop_paste": false
+        },
+        "review": {
+          "approved_props_only_not_camera_or_hand_pose": true,
+          "original_NONCHARACTER_PEN_only_for_technique": true,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    }
+  ],
+  "source_rebindings": [
+    {
+      "file": "04_objects/hospoda/source/style.yaml",
+      "field": "pen_reference",
+      "from": "04_objects/tent/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "to": "04_objects/tent/ink/tent_ink.png",
+      "old_source_already_missing": true,
+      "reason": "full original pen required by current generation contract; old crop was previously purged"
+    },
+    {
+      "file": "04_objects/hospoda/source/rooms.yaml",
+      "field": "rooms[0].rendering.asset",
+      "from": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "to": "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png",
+      "native_bytes_identical": true
+    }
+  ],
+  "composition_reference_rebindings": [
+    {
+      "page": "02_pages/page36.xml",
+      "window": "P36W2",
+      "from": "/my-red-star/04_objects/hospoda/foglar/p23w2-hospoda.png",
+      "to": "/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png",
+      "covered_by": "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png"
+    },
+    {
+      "page": "02_pages/page37.xml",
+      "window": "P37W1",
+      "from": "/my-red-star/04_objects/hospoda/foglar/p23w2-hospoda.png",
+      "to": "/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png",
+      "covered_by": "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png"
+    }
+  ],
+  "already_missing_before_cleanup": [
+    {
+      "file": "04_objects/hospoda/source/style.yaml",
+      "field": "pen_reference",
+      "from": "04_objects/tent/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "to": "04_objects/tent/ink/tent_ink.png",
+      "old_source_already_missing": true,
+      "reason": "full original pen required by current generation contract; old crop was previously purged"
+    }
+  ],
+  "removed_disabled_render_nodes": 0,
+  "removed_quality_declarations": 0,
+  "lineage_nodes_retired": {
+    "04_objects/hospoda/lineage.xml": 7
+  },
+  "actual_lineage_edges_evidence_sources_SHA_preserved": true,
+  "local_asset_index_rows_removed": [
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-geometry-board01.png",
+      "record": {
+        "sha256": "30e2bd83a94bc9a295d5f94ddcc53fa756ed58c92f1b3a1a5592a7f92cbc74ed",
+        "bytes": 135368
+      }
+    }
+  ],
+  "changed_page_count": 2,
+  "all_other_page_XML_byteexact_count": 64,
+  "full_page_RGBA_exact": {
+    "02_pages/page36.xml": {
+      "sha256": "3a7c1ba3b43b8a4492a099345a2d21845ea68bc4c815a546059f410dd4a6cbf5",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/page37.xml": {
+      "sha256": "e236386bcda4608358cb7a14e686e0aa96b5020d36825ca8770233aa745ad625",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "all_remaining_render_nodes_geometry_creation_order_visibility_selection_exact": true,
+  "room_geometry_and_canonical_identity_contract_exact": true,
+  "source_style_only_pen_reference_changed": true,
+  "source_rooms_only_same_SHA_asset_locator_normalized": true,
+  "protected_shared_catalog_art_and_other_current_canons_pins": {
+    "04_objects/nurse/foglar/canon-nurse.png": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+    "04_objects/tabor/foglar/mixed-brigade-base-full-native-and-plan-local01.png": "c932eede4c66cdfd421f524029840207f192d460bf285fec471bf86416f072f8",
+    "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+    "03_composition/foglar/018_019/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "b1e25142c0a05608cbbd8d68eb4bf1d0d2b46a9f1f978a3aebc915f89ad41dca",
+    "03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "53acd7ced447dcd6a482201b90fddc4416b7a024c507da9f071557c0ff6d378c",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "f93d6096f294aadc4f6e0ac2d24d2eaeb5d687e43504df384970970f89beb48b",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-06.png": "f9f678af39bd17c77f26b12c2cf50481bd123549392dba52b286a43b8bae755a",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "bd52b546ebdb46adc30a1dd7b40c1491451f252a6d709fa5daa00c352ab37d17",
+    "03_composition/foglar/018_019/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "d3e80c0aa52c3f54e4580123daace21c23d01aca8a4cf66c030a30b153451b63",
+    "03_composition/foglar/018_019/p18w2-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "c3a71d6671cc1abf4cac3a57b98bf0b901fa273deedf5a661d4a889d386393ae",
+    "03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c.png": "472b7d54b4abac6cc2b81bfa501d31c353d384adce1e1c5a48f45bbd2dacb84d",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "050665beb83c15c88975d04c69ad7adfa92a4c6f2aeb1e38de03543f34679a17",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-03.png": "d8085ceeb213c4c1072243d4c4f3155d1615710b022bf9c69de97ca65a6b4df2",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "0c7c44f32fee03ccf2fae8d22306dbb5ea1cb52a6e287511af6c1a252e54a3ae",
+    "03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "beef96dec84f5c833a80d902ef4c01ff394d451d9c7c33dbedd372b4943e4f70",
+    "03_composition/foglar/018_019/p18w3-petra-adela-mistni-a-mistni-b-mistni-c.png": "4cb5f7a7b9d542a5354821cd1bd40550a88fd28e8748421c63f06c3a7a001d66",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "0e8ebb14d7e0aa6c94578531fcba574bbb533fadfd32481ea67dda128257b2bc",
+    "03_composition/foglar/018_019/p18w4-petra-adela-mistni-a-mistni-b.png": "cb07678c34a5805f2ce10592b82c000c22bf36d30123d6c4f3473e880fc80bc9",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-04.png": "0aa69c43512ad004d59050fb24b101c4a10ca60f79dd7be22a4cb65bb56294d6",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "f973266891a5a13d852355e55e86ffbcfcc5e8c08213cf7fb7952414e71daa0e",
+    "03_composition/foglar/018_019/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "9a34e171d84d236a74844858a02507c896c3756449f98044f0d1bab93bf2aebf",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c.png": "c4fa3797f815ef2a82e9ff60bdd4504ae179c57949e3d90e6f114caeba4f8a5f",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b.png": "a44f39a666db545d6e180e03a681eff4ddd6a08217c88056bc41ecd55a06eb55",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "74cf2acb9affa5661b8cc7bfe3c1e02f2cd5e3bb9b8effac7e8bbc9f9ef3889f",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "ff7ed7a47cd3af14ceabba82775b3e5c47289ff0168ab03d05504f988dc47a6d",
+    "03_composition/foglar/018_019/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "d4c023bd38b2fc99efa8ee3f93afb7cb7f526fcee00b7ee3757a0bee9d363445",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-05.png": "cdd4ad4c7645752f02cdf3b9a7a7cd978b91858491b82e7793b2944ec2c92bb6",
+    "03_composition/foglar/018_019/p32w2-petra-adela-mistni-a-mistni-b-02.png": "3577c87c8aa857e7650a007cb67c1c8f908a82fea531ec24bc5fd5d400882cdc",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "a59bca4adbe08215e8f399609d378d06d82df50c4d126fa04a2b2e10811ccc1f",
+    "03_composition/foglar/018_019/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "41784ec8b58d48ef51212b11d41eb90c21c9795728516c21ce6e726e3859297a",
+    "03_composition/foglar/020_021/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "65a64252e8c85a234767572f3e932006a093781ad63b757e8d705c6bc1c03681",
+    "03_composition/foglar/020_021/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "f9bdc192e148eaa39155205341ce92afee7868b7e01af5f791c7c21cabd00e27",
+    "03_composition/foglar/020_021/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "e328b1dbdede639b7dfa3413e068e24e7300185cb1dd6826813c470baecbf003",
+    "03_composition/foglar/020_021/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "1d5db60c103d7f14bd682c598fac61a7a79be30eeabaf977b962518e565cb6a0",
+    "03_composition/foglar/020_021/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "d7b43d0a8355c80d532911b55128644f6dc606c887c42675319d62f032706476",
+    "03_composition/foglar/022_023/p22w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "1eb27e195cc121be76bb978749613a62322e4c6eaca9aa738206f443bc9abe3d",
+    "03_composition/foglar/022_023/p33w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "8a8465aa66ec2cf42452a2593ee5a7628957be5a1bc5806e22ec3f005aea8662",
+    "03_composition/foglar/022_023/p33w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "327b428fa5c252b086b8743d552995e6e5a383ce3c7ed415d02b6cfb993fc71c",
+    "03_composition/foglar/022_023/p34w1-daniel-mistni-a-mistni-b-mistni-c-03.png": "bb9fd04c09634eab21e0fc1c0b32c45d559bc6c2073092fc1f019cac2379b2c6",
+    "03_composition/foglar/022_023/p34w2-daniel-petra-adela-mistni-a-mistni-b-02.png": "e2058aa4749cbc43452fb5e73c3fe2571ba7ee936e67729f11d230aa0019ca5a",
+    "03_composition/foglar/022_023/p33w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "23cfbe67d5d9192f9473e8fc873446698e0a500bf98d662f607184eec5ffe50e",
+    "03_composition/foglar/022_023/p34w2-daniel-petra-adela-mistni-a-mistni-b-04.png": "781bafeedc4d2f58433b02943f2ea606f8989ab43627bb99a87dd033a352ef3c",
+    "03_composition/foglar/022_023/p22w4-daniel.png": "252d016a690053270592887e5057ab7f2aa3273ed58c4db2df86941164d41030",
+    "03_composition/foglar/022_023/p35w1-daniel-petra-adela-mistni-a-02.png": "7195be82f16097a1d19346369778cf71853c21762703f3ecb1b90e8f5ba3a437",
+    "03_composition/foglar/022_023/p22w5-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "ec983428c73cbb0bd7732e2afd2352e825c6feda1e6207634c0d0410153efe66",
+    "03_composition/foglar/022_023/p35w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "86771097f8da9333a85e4ad181fb327df00d6aedf8d5a0841881efbd619c46e5",
+    "03_composition/foglar/022_023/p36w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "805e8c633e1429899fbb9e0f3da5c61af912cb7f734e8984c32a3765dfa76842",
+    "03_composition/foglar/022_023/p36w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "f74700567080184bf5a31ebccda5911d51dd81d7296d0ea86bc46b69a27f10b1",
+    "03_composition/foglar/022_023/p36w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "a641289f471e30c5dcd505cfdc0c47c77e6ec6fa44a38fc9d870cdc2aa440b2b",
+    "03_composition/foglar/022_023/p36w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "597144e32839771ee8e19cd1e0ba84ad08e38c06bce14e50136e3a2853d9e7b7",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "892adbcfd64b6a2c0e0c31951ca96a9bf2c6edb513de25fe99957a044eb66e73",
+    "03_composition/foglar/022_023/p23w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "08e12b8c4c90aaa59d8cccb59a4a006b576e56425c380fcd8f293db24f8228c6",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "d05844c2564870bdd4d3d8d31edc8982c4d472d99cf155bd6f5f42b7d383d3bf",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "cc0ca4e78a4fae172430dac09a92143e07609774bf40d80e5f4267c94d667712",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-07.png": "98c826c46edb60f95c17ce948620e32f21705946ccd760f00adb04e5212c23a3",
+    "03_composition/foglar/022_023/p35w1-daniel-petra-adela-mistni-a-03.png": "178d46172bd5e24df254601e3aafb62a1e442ff15c788292db2260af0a28270c",
+    "03_composition/foglar/022_023/p35w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "5ca903899639ee41a2e3a1f82bda0639694a2c5b2bedf2e44e6e55fcbb2f8554",
+    "03_composition/foglar/022_023/p35w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "4d7625e10b283cc4dbe3507bdce54ef8c8bf75623e8628cebd56982a2993a706",
+    "03_composition/foglar/022_023/p35w2-daniel.png": "71638e87fd355d0d65057df55fc2bc62f196d560fa31b99b7ad03a741a0f93fb",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "7f0c967f2df1eb84cd34a0cc3f439d122caff8ec1cbfefba70aa59fc7b0ae71d",
+    "03_composition/foglar/022_023/p37w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "27695ef88281dde2ff84c25bac511d3da396577016cc116d4386adca6cf93b2b",
+    "03_composition/foglar/022_023/p37w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "d735a53244aadad66bc02901e595c7d05482168160d3d90b041f73f28d042f22",
+    "03_composition/foglar/022_023/p37w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "8f450ef294189dc77300fcf7cdcf27fe4953c3b9ee5deb68fb0b64dfeac7a5f4",
+    "03_composition/foglar/020_021/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "876937c79577b931c6e00ce96d6dabb0e1e6418a92dc94c16b512ea758a0dde8",
+    "03_composition/foglar/020_021/p31w2-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "ca8b8d069a2d86a0e8e7f8fab30adf333ec497c16266cc999da6c5ca3903d8dc",
+    "03_composition/foglar/020_021/p32w1-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "ffbf5b3c330be4299b4cda6bed9d8ba7127670dfa96ef86813ac4b107c171e5e",
+    "03_composition/foglar/020_021/p32w2-petra-adela-mistni-a-mistni-b-02.png": "f7e93262fbd81c078fae2ef94f3b3f0c7885dbde84e783244a902e6c6ab050dd",
+    "03_composition/foglar/020_021/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "4705aea8a0dd4ad16af4554d3b71728739696a106cf82c44a2b421e0bf9c77ea",
+    "03_composition/foglar/022_023/p33w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "c04fad24e01c02dbf19045af68ff8d40920a25ebb44c03a67c42d011246d20a5",
+    "03_composition/foglar/022_023/p34w1-daniel-mistni-a-mistni-b-mistni-c-02.png": "f85d3504c933e02ff25504c24f77ac3fba556ec66c911df256134a701b10e71a",
+    "03_composition/foglar/022_023/p34w2-daniel-petra-adela-mistni-a-mistni-b-03.png": "8b621c71e6174a0eb263d5f09e4379db0f7f4a7cbadff7b59b490108c5813174",
+    "03_composition/foglar/022_023/p35w1-daniel-petra-adela-mistni-a-04.png": "96b7b739015911623ac11e7b665caec23ee16bced63b6d6bfb663e46cc36d460",
+    "03_composition/foglar/022_023/p36w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "a212b755199b9c6c3a4438497fed597611e718819b9118fd4124b77e5f1308a5",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "4c139d05c992039719fe384238f0c08255ce3d06f710fd1f10d66abcef6c931d",
+    "03_composition/foglar/022_023/p23w5-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "112ac144cb0577ddcb77642902e6711233b56b52ba9a023fd4c676b47b4a373e",
+    "03_composition/foglar/022_023/p38w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "e1760cfd7a8a3cf283fc2e75a37fcaff9288b1ce6c0aa784b8fdcd3b9fc13728",
+    "03_composition/foglar/022_023/p38w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "6e9e1185fbfa5eb561afe8a4ea0ab3b7e22b8ae07c7f92e773df5ab258d0804e",
+    "03_composition/foglar/022_023/p38w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "9d7bb08a259685a7e1240dd4d50f0ece47de0dc89e2c5179a862a7792ca6a080",
+    "03_composition/foglar/022_023/hospoda-next-departure-current-own-a-original-pen-native01.png": "c4f1f5b40f39ddfd8f0d97bf1fe381fe2185804b5e0ac688ba93cb159260697b",
+    "03_composition/foglar/022_023/p38w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c.png": "9308fba9c31d16ace1af45da315faad6f3356f761e0a048c6b2ced9811694cc4",
+    "03_composition/foglar/024_025/p24w3-daniel.png": "3bd3f352a31c8fc1cfccdceec06bb5f10e4e60a1bf25dbb8184a18cda3d1c79a",
+    "03_composition/foglar/024_025/p39w2-daniel-02.png": "031d35ed7ea19baf3b2b1b3dfc962ab75daadfa883f7ed066b52be9e51289f66",
+    "03_composition/foglar/024_025/p40w1-daniel-02.png": "33c8e7ac2a3904328a24ce739f5920bf1e010c8f6332887767614b822cfdc62a",
+    "03_composition/foglar/024_025/p40w2-daniel-petra-adela-02.png": "4e62a6756b9215169357d742a1ba419b3fa5983532daf66b8e75e319af1a8be7",
+    "03_composition/foglar/024_025/p39w1-daniel-petra-adela-02.png": "e908abca2497a53ae656c2043adb754aae5ca1182f3f1be61caa33751dbf20d2",
+    "03_composition/foglar/020_021/p31w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-05.png": "183e9a5d4ebb1f9303c643bf5323bd27b1c204cc1ebe54bf8a3e5c5da3d46df5",
+    "03_composition/foglar/020_021/p33w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "e2bed89f8671c6548b3eaaffe9b9abf73aaf7dc47199394abd16232546784752",
+    "03_composition/foglar/022_023/p33w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-06.png": "2f87a315f0512044c737140bdfa1db0ec911b3670995aa619b2fd65eba69c76d",
+    "03_composition/foglar/022_023/p34w1-daniel-mistni-a-mistni-b-mistni-c-04.png": "5efcd26c3506138b4b7017fa2314011ae1f03c8bec23ff24ddda7a0ff9817b84",
+    "03_composition/foglar/022_023/p34w2-daniel-petra-adela-mistni-a-mistni-b-05.png": "264b1a8f77a093fd6fa96a3b9e75b89ad492b811cb526d3574d5186e5595f844",
+    "03_composition/foglar/022_023/p35w1-daniel-petra-adela-mistni-a-05.png": "d4294ab19b5a7728b794e5f4e71188d455a06330c94278288a401158a4f822f0",
+    "03_composition/foglar/022_023/p36w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-08.png": "9088b33df17d4976cbf841d87e44569cbf42951cde9170bcbd27d4c505486bb3",
+    "03_composition/foglar/022_023/p37w1-daniel-petra-adela-mistni-a-mistni-b-mistni-c-04.png": "9614a47720c100199b547875e21957fe06b8270c7cab4a75d54de6d6faee0ed0",
+    "03_composition/foglar/022_023/p37w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-03.png": "be43bdc0f21707c6c1843f62f9766fb764f8a8c473b07cfba39604f316644f3a",
+    "03_composition/foglar/024_025/p38w2-daniel-petra-adela-mistni-a-mistni-b-mistni-c-02.png": "cfc71114d1e5d74dcdd9ccab186c9d7ca32dc056493d6ab044e883fce31b4d3c",
+    "03_composition/foglar/024_025/p39w1-daniel-petra-adela-03.png": "7d36f81079e80593f18064e6523b1866e45a26bc6bd661d259ccf1e9e4c19b20",
+    "03_composition/foglar/024_025/p40w2-daniel-petra-adela-03.png": "05e2a1730b196767ca6307fe81c312d9131f58a71b5c3df665998ac04fb4adb3",
+    "04_objects/daniel/foglar/canon-daniel-shirtless.png": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+    "04_objects/daniel/foglar/canon-daniel-underwear.png": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+    "04_objects/daniel/foglar/canon-daniel.png": "c13d95666e9974cd8022cc55e07d4a8d7619929b9674c6fa758c2a3522b691ed",
+    "04_objects/daniel/storyboard/canon-daniel-shirtless.png": "9cac2136a5781a6dc40df56261078a8a3309a760f60eb0c4a611587d40805c4d",
+    "04_objects/daniel/storyboard/canon-daniel.png": "6bcfb8a3dae0d8baa3ba11a6c98b60a55f4a742e3b12247ce4c6ae134518e074",
+    "04_objects/daniel/storyboard/canon-daniel-underwear.png": "7c08a87c44c05273dc1473f48f9f5c154c9b74162c866e983b20d07ae4c814db",
+    "04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-local06.png": "bda91e19badc88611ffa3b0ed89fd253d8c86d165904e9bfc49a6cd150c0d2a4",
+    "04_objects/adela/foglar/canon-adela.png": "66cfbeb4518d633a799eaecde0ec379dc2cd2ef74e80806bd450e715bcdc7b3f",
+    "04_objects/adela/storyboard/canon-adela.png": "f82120ad1b4bbb345cae3f46f6b89e724b2c45ee3a44f92271eba55091bd3fab",
+    "04_objects/tent/foglar/p9w1-tent-02.png": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+    "04_objects/petra/foglar/canon-petra.png": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+    "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png": "cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311",
+    "04_objects/spike/foglar/canon-spike.png": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+    "04_objects/mistni-b/foglar/mistni-b-distinct-head-proposal-white-local08.png": "824df13581632d3ddbc1424bad95650af6ee1f5aa5a3dcf08010ea9e41d1df30",
+    "04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-white-local06.png": "bde971f37d6d6f03b0617dd846193b1b4dcb2caa571d93cf7549b57dc46b5500",
+    "04_objects/tent/ink/tent_ink.png": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+    "04_objects/daniel/artdeco/basin.png": "030f4bf82a7e852e2ca93e9b14fd38d465cded4467cdf7c855c49edc85b5e1bf",
+    "04_objects/daniel/realistic/daniel.png": "39c3ea7395be20e131a726b7715e5f4fb42ec0310c48fda2cc44bcda16f1f1db",
+    "04_objects/daniel/realistic/daniel2.png": "6429583e6d7326f76dcb50400ab5f101ca445c81bc19ec26cc73b493efa4be28",
+    "04_objects/daniel/realistic/daniel3.png": "b9ad94b7f1ab50505fab11997bae5046fdf1e8764a6ef955b49a60a7d3f9bb31",
+    "04_objects/daniel/realistic/ewa.png": "639914424a944a07c4c5a4f037c20b99ac41cda30cbf44e339fb480610d24b80",
+    "04_objects/ewa/artdeco/curly.png": "c7f463ff2ef07121e6f7da262af90d40b68311b5a777e37002f519de1eaf1cf7",
+    "04_objects/ewa/artdeco/straight.png": "3c834725ab30d88a056fd7cf513d78da5d8528ff4b17fb0ad912efdf6742be44",
+    "04_objects/ewa/realistic/ewa1.png": "5893b036ea0ad02628c252681fb06d5c776f14d22303dddf5c88fc4f8a7d37b5",
+    "04_objects/ewa/realistic/ewa10.png": "6e27deae28e0d51fa09c8d0e6f7ca6909c900c0ab1f443e4afff1f25103f166d",
+    "04_objects/ewa/realistic/ewa11.png": "61a544888d02249cad69837f30068955a1bb2102735552d7ec54b5d91fa1e093",
+    "04_objects/ewa/realistic/ewa13.png": "6ac2de6243861d959dd6dcb428d84db3d133ae1dbdf1ab74c2b85ed779e72edf",
+    "04_objects/ewa/realistic/ewa14.png": "27ae46205197ec49deb02eaeeda46f30cabf20cb94c55e2e9cc6ca2304183c45",
+    "04_objects/ewa/realistic/ewa15.png": "6b3f49dc453a3c1bb5786a7e99306ff6431876fae1b8a32699b573a65d068912",
+    "04_objects/ewa/realistic/ewa16.png": "711a814379edb553d6e086d5c87bb86b797d628604be6575e9661d2eeb71d778",
+    "04_objects/ewa/realistic/ewa17.png": "029296996c8997b67b62b9de054d25241dc9b78e571d6181f785d38dd7eedcf0",
+    "04_objects/ewa/realistic/ewa18.png": "4e320da83bb295081c1befcb019d6376a8e7f5203ea0344697b5bf2929462667",
+    "04_objects/ewa/realistic/ewa19.png": "3cc5da73e9bacc21d1628e42950b9a2659c0f850cea93b9b28a69a4b6c27602a",
+    "04_objects/ewa/realistic/ewa2.png": "43d94ddd238f393b8214ceeeac480b2a96d1d2d62453f993d29f90bdb0f9dff7",
+    "04_objects/ewa/realistic/ewa20.png": "2c1545b7c60c5872cbf322d1c1775785aef6579fee67b6346ea7947c0aaf38c4",
+    "04_objects/ewa/realistic/ewa22.png": "ff24190f132335f14c53c40ab6c0e3a55f40860ee5ce0e0cafcc0c829c6a3cbb",
+    "04_objects/ewa/realistic/ewa23.png": "05dcdedf632f7a483dada38a4f4549db41527d8698640c3d35642e9fedfe09ed",
+    "04_objects/ewa/realistic/ewa24.png": "708f351d9bbdf1ec44a192a3d0d46354bec21a963364537606e7af2355107e76",
+    "04_objects/ewa/realistic/ewa25.png": "2b72d6fe0adf446213ff69813cf31d69f34ce04e4792780aae84c8275f44e1c4",
+    "04_objects/ewa/realistic/ewa26.png": "fafa774c6335c2f31734a3407f34479f9562c24f2d6f437df2ed98822d343104",
+    "04_objects/ewa/realistic/ewa27.png": "40125d94edb651ca7bc3552a3fd9ac78dd883c6cdaf519cb3f076c6ddd6c17d6",
+    "04_objects/ewa/realistic/ewa3.png": "c5e52a8aabcafcd5ed347497f71a815a077bec7494024ed3db9a0a957fb1c814",
+    "04_objects/ewa/realistic/ewa4.png": "df19820695fa3a83b4a7cc71a7b1408ff3b8586af5febe8dae49fe52474704ab",
+    "04_objects/ewa/realistic/ewa5.png": "f7ecdd8a6f38717cb5934493317469bce063d6ee208e1b3de98542922990883e",
+    "04_objects/ewa/realistic/ewa6.png": "1664a97f8f701101598a782063d90870b011d86f703fe5c854d5cd9b51f822fb",
+    "04_objects/ewa/realistic/ewa7.png": "657d97f0c0e16d95e8a31ef3adf940473d5ae8058be0b0c2dbd2093d765f41ce",
+    "04_objects/ewa/realistic/ewa8.png": "66fcaa7eb66ea630bd1d319016afe3e6de1016692b519958b14d34f2f8786474",
+    "04_objects/ewa/realistic/ewa9.png": "dc2a5ae1afb459627746a13e3922650d9fec0acb347efa2850eaee80318b1257"
+  },
+  "protected_original_geometry_and_other_sources": {
+    "04_objects/hospoda/source/hospoda-room-plan-v01.svg": "77c05e8cfdec99aec3e26df271037076b8e4fcbf4d8f7a678d3f20038945a5b4",
+    "04_objects/hospoda/source/hospoda-room-v01.yaml": "498d346d4769c7d214b4b5caac27fbf0f69256b0db84b1f7ab9ca2e09e2f603d"
+  },
+  "policy_paper_storage_pins_relocations_exact": true,
+  "existing_sampling_registry_records_unchanged": true,
+  "registry_and_usage_not_written_by_purge": true,
+  "concurrent_global_evidence_updates_preserved": true,
+  "history_preexisting_PNG_count": 0,
+  "history_directories_absent": true,
+  "final_bundled_read_only_audit": {
+    "summary": {
+      "preserve": 1,
+      "logical_PNGs": 1,
+      "physical_PNGs": 1,
+      "physical_logical_bytes": 1479356
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "final_API_verification": [
+    {
+      "Objects_API_PNG_count": 1,
+      "canonical_native_HTTP": 200,
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+      "native_bytes_exact": true
+    }
+  ],
+  "new_model_calls": 0,
+  "new_local_art_operations": 0,
+  "snapshots_reintroduced": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "temporary_helpers_removed": true,
+  "documentation_updated": true,
+  "final_verification": "PASS"
+}

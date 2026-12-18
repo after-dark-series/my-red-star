@@ -1,0 +1,319 @@
+{
+  "result": "PASS",
+  "final_verification": "PASS",
+  "skill_used": "purge",
+  "author_instruction": "Teď stejně přes purge vyčisti vana/foglar. Nech aktuální kánon a používané kresby, staré odkazy přepoj a nepoužívané varianty i history smaž.",
+  "retained_reference": {
+    "path": "04_objects/vana/foglar/p56w2-vana.png",
+    "sha256": "356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20",
+    "bytes": 1172527,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA"
+  },
+  "reference_role": "Existing approved long tub retained as reference. No preexisting global default or identity canon, none invented. Current shared pages remain whole.",
+  "retained_PNG_count": 1,
+  "removed_native_unique_count": 2,
+  "physical_PNG_files_deleted": 2,
+  "removed_PNG_logical_bytes": 2250831,
+  "all_removed_files": [
+    {
+      "path": "_local_assets/04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-native01.png",
+      "sha256": "f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab",
+      "bytes": 1547074,
+      "reason": "unused old extraction/white derivative, zero current/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "_local_assets/04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-white-pythonlocal02.png",
+      "sha256": "4c4cbf525267de9575071f29f694ec616e9fa159e247d7cbe98de10830770c12",
+      "bytes": 703757,
+      "reason": "unused old extraction/white derivative, zero current/deferred/remembered/selected/storyboard/mask uses"
+    }
+  ],
+  "catalog_cards_removed": [
+    {
+      "catalog": "04_objects/vana/vana.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "Barn-rusty-tub-empty-water-separated-white-PythonLOCAL02",
+      "actual_retired_catalog_metadata": {
+        "native_size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "canonical": false,
+        "candidate": true,
+        "referenced_in": [],
+        "review": {
+          "author_requested_extraction": true,
+          "exact_new_pixels_author_approved": false,
+          "active_in_pages": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "image": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-white-pythonlocal02.png",
+        "name": "Prázdná zrezlá vana s vodou — bílá samostatná vrstva",
+        "sha256": "4c4cbf525267de9575071f29f694ec616e9fa159e247d7cbe98de10830770c12",
+        "status": "standalone-independent-working-layer-unplaced",
+        "provenance": {
+          "type": "LOCAL-cleaning-white-base-color-only",
+          "parent": "04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png",
+          "parent_sha256": "f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab",
+          "record": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json",
+          "profile": "docs/ink-white-base-profile.json",
+          "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+          "actual_MODEL_calls": 0,
+          "actual_MODEL_input_uses": 0,
+          "native_grid_alpha_dark_ink_support_exact": true
+        },
+        "reuse": {
+          "imagegen_on_render": false,
+          "native_registration": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/vana/vana.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "Barn-rusty-tub-empty-water-separated-native01",
+      "actual_retired_catalog_metadata": {
+        "native_size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "canonical": false,
+        "candidate": true,
+        "referenced_in": [],
+        "review": {
+          "author_requested_extraction": true,
+          "exact_new_pixels_author_approved": false,
+          "active_in_pages": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "image": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-native01.png",
+        "name": "Prázdná zrezlá vana s vodou — původní generovaná extrakce",
+        "sha256": "f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab",
+        "status": "standalone-extraction-native-parent-unplaced",
+        "working_derivative": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-white-pythonlocal02.png",
+        "provenance": {
+          "type": "builtin-source-edit-extraction",
+          "shared_actual_call_id": "Barn-rusty-tub-decomp-vana01-20261206",
+          "actual_builtin_calls": 1,
+          "actual_direct_input_uses": 1,
+          "actual_input": {
+            "path": "03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+            "absolute_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/016_017/Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05.png",
+            "sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+            "native_size": [
+              1536,
+              1024
+            ],
+            "mode": "RGB",
+            "role": "SOLE exact selected whole source to extract from; not an avatar/pose revision"
+          },
+          "actual_prompt": "prompts/Barn-rusty-tub-LOCAL05-EXTRACT-vana01.md",
+          "record": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/creation-vana01.json",
+          "native_byteexact_copy": true,
+          "derived_redraw_not_pixel_identical_cutout": true,
+          "fresh_avatar_inputs": false
+        },
+        "local_uses": [
+          {
+            "operation": "color-only-white-base",
+            "output": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-white-pythonlocal02.png",
+            "record": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/LOCAL-vana02-creation.json",
+            "actual_MODEL_calls": 0
+          }
+        ]
+      }
+    }
+  ],
+  "historical_derivation_output_availability_marks": [
+    {
+      "catalog": "04_objects/daniel/daniel.yaml",
+      "section": "archived_styles",
+      "style": "foglar",
+      "key": "Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05",
+      "index": 2,
+      "actual_generation_use_fields": {
+        "request": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/request-vana01.json",
+        "shared_actual_call_id": "Barn-rusty-tub-decomp-vana01-20261206",
+        "input_sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+        "role": "SOLE whole selected composition source-edit extraction of vana",
+        "actual_direct_files_from_this_source": 1,
+        "not_an_additional_model_call": true,
+        "status": "generated-source-edit-extraction-unplaced",
+        "output": "04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png"
+      }
+    },
+    {
+      "catalog": "04_objects/adela/adela.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "Barn-rusty-tub-Adela12-fuller-thighs-seat-white-PythonLOCAL05",
+      "index": 2,
+      "actual_generation_use_fields": {
+        "request": "00_draft/storyplot/Barn-rusty-tub-separated-2026-12-06/request-vana01.json",
+        "shared_actual_call_id": "Barn-rusty-tub-decomp-vana01-20261206",
+        "input_sha256": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+        "role": "SOLE whole selected composition source-edit extraction of vana",
+        "actual_direct_files_from_this_source": 1,
+        "not_an_additional_model_call": true,
+        "status": "generated-source-edit-extraction-unplaced",
+        "output": "04_objects/vana/foglar/Barn-rusty-tub-empty-water-separated-native01.png"
+      }
+    }
+  ],
+  "retained_card_prior_current_use_metadata": {
+    "status": "author-approved-current-P20W2-drying-long-tub",
+    "referenced_in": [
+      {
+        "page": "02_pages/page56.xml",
+        "window": "P56W2",
+        "active": true,
+        "role": "independent-object"
+      }
+    ],
+    "review": {
+      "exact_new_pixels_author_reviewed": true,
+      "activation": true,
+      "production_print_approved": false,
+      "author_approval_record": "00_draft/archive/Bath-near-Adela-third-2026-12-15/drying-author-approval.json"
+    }
+  },
+  "retained_provenance_and_actual_approval_exact": true,
+  "current_status_corrected_to_reference_not_active_page_layer": true,
+  "removed_OFF_BOTH_nodes": [
+    {
+      "page": "02_pages/page56.xml",
+      "key": "P20W2-long-adult-tub-photo-informed-native03",
+      "actual_retired_node": "<layer key=\"P20W2-long-adult-tub-photo-informed-native03\" id=\"P20W2-long-adult-tub-photo-informed-native03\" window=\"P56W2\" image=\"04_objects/vana/foglar/p56w2-vana.png\" x=\"-104.1248\" y=\"1716.2976\" scale=\"1.2736\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"true\" label=\"Dlouhá vana podle fotografie — samostatná pracovní vrstva\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"-104.1248\" y0=\"2644.752\" x1=\"1852.1248\" y1=\"3020.464\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"vana\" state=\"derived\">\n        <draft>Samostatná rekvizita: Dlouhá vana podle fotografie — samostatná pracovní vrstva.</draft>\n        <storyboard width=\"1536\" height=\"1024\">\n          <entity id=\"vana\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1536\" height=\"1024\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    },
+    {
+      "page": "02_pages/page56.xml",
+      "key": "P32W2-separated-scale-TUB",
+      "actual_retired_node": "<layer key=\"P32W2-separated-scale-TUB\" id=\"P32W2-separated-scale-TUB\" window=\"P56W2\" image=\"04_objects/vana/foglar/p56w2-vana.png\" x=\"405.3152\" y=\"2063.0352\" scale=\"0.82784\" anchor=\"top_left\" kind=\"object\" disabled=\"true\" layersDisabled=\"true\" group=\"Opravené vrstvy P32W2\" label=\"Stejná celá vana — jednotné měřítko65%, pracovní kontrola\">\n      <nativeSize width=\"1536\" height=\"1024\" />\n      <clip x0=\"-104.1248\" y0=\"2666.53056\" x1=\"1852.1248\" y1=\"3020.464\" />\n      <creation version=\"1\" kind=\"prop\" subject=\"vana\" state=\"derived\">\n        <draft>Samostatná rekvizita: Stejná celá vana — jednotné měřítko65%, pracovní kontrola.</draft>\n        <storyboard width=\"1536\" height=\"1024\">\n          <entity id=\"vana\" kind=\"prop\" x=\"0\" y=\"0\" width=\"1536\" height=\"1024\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    }
+  ],
+  "removed_quality_declarations": 0,
+  "same_SHA_locator_rebindings": [
+    {
+      "page": "02_pages/page56.xml",
+      "tag": "asset",
+      "from": "04_objects/vana/foglar/P20W2-long-adult-tub-photo-informed-native03.png",
+      "to": "04_objects/vana/foglar/p56w2-vana.png",
+      "same_sha256": "356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20"
+    }
+  ],
+  "old_live_identity_references_found": 0,
+  "reference_never_substituted_for_rendered_scene": true,
+  "all_remaining_render_nodes_geometry_creation_order_visibility_selection_exact": true,
+  "lineage_nodes_retired": {
+    "04_objects/daniel/lineage.xml": 2
+  },
+  "actual_lineage_sources_SHA_edges_evidence_exact": true,
+  "unaffected_lineage_graphs_byteexact": true,
+  "local_asset_index_rows_removed": [
+    {
+      "path": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-native01.png",
+      "sha256": "f1c171e6cd7b58222e86ce3884dff7d7e1bd7d7d6fa7bc18ce99cd5cc39ba3ab",
+      "bytes": 1547074
+    },
+    {
+      "path": "04_objects/vana/foglar/barn-rusty-tub-empty-water-separated-white-pythonlocal02.png",
+      "sha256": "4c4cbf525267de9575071f29f694ec616e9fa159e247d7cbe98de10830770c12",
+      "bytes": 703757
+    }
+  ],
+  "full_page_RGBA_dimensions_DPI_exact": {
+    "02_pages/page56.xml": {
+      "sha256": "6edbf52ead7391f92224c8ed98a912429176ca82bba8ed33dc6d0705c2a38ed2",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "other_page_XML_byteexact_count": 65,
+  "protected_current_native_hashes": {
+    "03_composition/foglar/032_033/p56w2-daniel-adela.png": "295dbec2de439316117cf9bb7d2957a9f330625ab1aa58f8de739fdbf795b8d8",
+    "03_composition/foglar/018_019/p55w2-daniel-adela-02.png": "9cbdd24928d3be35a58b45989633df875a3b92cc9037d540e19aebc9fb411f6a",
+    "03_composition/foglar/032_033/p56w1-daniel-adela.png": "164a189e9d755aa9e2aade22c963be267b108c3651e1d670f30735c7506c5202",
+    "03_composition/foglar/020_021/bath-next-adela-higher-daniel-lower-leaning-native10.png": "b95c963fec189f9892af2b848e45c3411dac11e1bc453c2ca9646a544ac8f3a3",
+    "03_composition/foglar/030_031/p55w1-daniel-adela.png": "b13e3dfdca4b0a4878247b3dccf56ff49146e3f521aa9f9188f62ee8734dc2e5",
+    "03_composition/foglar/020_021/bath-next-daniel-natural-side-profile-entry-native03.png": "b23d2296d796870510bfae4bfadcb7898a8474895dd9cd6f88d70408597bafc0",
+    "04_objects/backgrounds/foglar/p10w1-pozadi-02.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "03_composition/foglar/020_021/bath-next-close-embrace-no-eye-contact-daniel-higher-native07.png": "db9d7bfeef741203db4d55e5f2b22df95f5d75cd718a73f01bb0fce0546cd460",
+    "03_composition/foglar/020_021/bath-next-reversed-embrace-daniel-right-adela-left-native09.png": "fa6073993dbfcc56a657ddb66055ade23b9eae4bf34f0ba6a852c1945234a972",
+    "03_composition/foglar/020_021/bath-next-profile-embrace-larger-tub-right-abrasions-native06.png": "9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915",
+    "04_objects/vana/foglar/p56w2-vana.png": "356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20",
+    "03_composition/foglar/032_033/p56w2-daniel-adela-17.png": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+    "03_composition/foglar/020_021/bath-next-daniel-enters-near-adela-right-third-native02.png": "3ca2a840447fc36b8480f103c7fe824363869b4921414c4bba0322c38b8af302",
+    "03_composition/foglar/020_021/bath-next-daniel-side-profile-both-legs-inside-native04.png": "638d599361a86ef1c4107c5d2698d5ff4742a9add2416b60974f9fad991709f5",
+    "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0",
+    "03_composition/foglar/020_021/bath-next-adela-elbows-daniel-lowering-native01.png": "e5e6b84da2c2485c462d51ec4810c06feaae4e9f3a431300c0db2b1293ad5612",
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "03_composition/foglar/020_021/bath-next-both-profiles-larger-tub-right-abrasions-native05.png": "be2255da338b511557339d5a561a73f8bb32de932fe5b07dfb2bfe9ef9ee62f0",
+    "03_composition/foglar/020_021/bath-next-reversed-embrace-daniel-right-adela-left-qa-native08.png": "86500f0c1d8991140d80048eacee4cda26cb432c985ca15e1640242b9853b616",
+    "04_objects/bublina/foglar/p55w1-bublina-02.png": "35898c6d8dd54a46f61accb2a4ddba187cc11192cc2f4b877f1544aecbb594fe",
+    "04_objects/frames/storyboard/film-c-perforation-600.png": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+    "04_objects/bublina/foglar/p55w1-bublina.png": "3453bf4c89d9ebaa241dafae0edf6a4c2b18ddb4b6d204770e95dcb20428abd5",
+    "04_objects/backgrounds/foglar/chapter-story-canon-fix-white-ground-native600.png": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+    "04_objects/bublina/foglar/p55w1-bublina-03.png": "126c6cdd9d04d34466f56c93cef1b4ddada45fe921bb73abcfedc8cf2626db86"
+  },
+  "protected_windows_skipped": [
+    {
+      "page": "02_pages/page55.xml",
+      "window": "P55W2"
+    }
+  ],
+  "P55_XML_and_actual_sources_exact": true,
+  "outside_scope_shared_scene_catalog_cards_preserved": 10,
+  "reference_photo_preserved_sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+  "other_catalogs_policies_paper_pins_relocations_exact": true,
+  "registry_and_usage_not_written": true,
+  "existing_registry_and_usage_evidence_preserved": true,
+  "history_preexisting_PNG_count": 0,
+  "history_directories_absent": true,
+  "final_bundled_audit": {
+    "summary": {
+      "preserve": 1,
+      "logical_PNGs": 1,
+      "physical_PNGs": 1,
+      "physical_logical_bytes": 1172527
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "Objects_API_PNG_count": 1,
+  "native_API_HTTP": 200,
+  "native_API_exact": true,
+  "semantic_default": "preexisting absent global default; none invented",
+  "new_MODEL_calls": 0,
+  "new_LOCAL_art_operations": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "snapshots_reintroduced": 0,
+  "temporary_helpers_removed": true,
+  "documentation_updated": true
+}

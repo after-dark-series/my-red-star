@@ -1,0 +1,189 @@
+{
+  "source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+  "source_sha256": "4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "operation": "LOCAL remove only two upper waistband outlines and hatching between, geometric native-grid mask; no new anatomy",
+  "target_polygon": [
+    [
+      534,
+      641
+    ],
+    [
+      555,
+      641
+    ],
+    [
+      578,
+      645
+    ],
+    [
+      599,
+      642
+    ],
+    [
+      620,
+      640
+    ],
+    [
+      641,
+      642
+    ],
+    [
+      661,
+      644
+    ],
+    [
+      680,
+      648
+    ],
+    [
+      693,
+      653
+    ],
+    [
+      701,
+      660
+    ],
+    [
+      705,
+      681
+    ],
+    [
+      693,
+      679
+    ],
+    [
+      680,
+      674
+    ],
+    [
+      660,
+      669
+    ],
+    [
+      641,
+      665
+    ],
+    [
+      620,
+      665
+    ],
+    [
+      600,
+      668
+    ],
+    [
+      580,
+      671
+    ],
+    [
+      560,
+      669
+    ],
+    [
+      540,
+      665
+    ],
+    [
+      528,
+      665
+    ]
+  ],
+  "protected_left_body_contour": [
+    [
+      548,
+      625
+    ],
+    [
+      545,
+      635
+    ],
+    [
+      543,
+      641
+    ],
+    [
+      541,
+      645
+    ],
+    [
+      538,
+      649
+    ],
+    [
+      537,
+      656
+    ],
+    [
+      535,
+      661
+    ],
+    [
+      534,
+      666
+    ],
+    [
+      531,
+      671
+    ],
+    [
+      528,
+      678
+    ],
+    [
+      524,
+      686
+    ],
+    [
+      522,
+      696
+    ]
+  ],
+  "protected_left_width": 7,
+  "protected_right_body_arm_contour": [
+    [
+      698,
+      620
+    ],
+    [
+      700,
+      637
+    ],
+    [
+      701,
+      651
+    ],
+    [
+      703,
+      666
+    ],
+    [
+      706,
+      681
+    ],
+    [
+      709,
+      696
+    ],
+    [
+      711,
+      709
+    ]
+  ],
+  "protected_right_width": 9,
+  "protected_lower_leg_hems": "all y>=695",
+  "protected_right_scuffs": "620,550-735,638",
+  "fill_RGB": [
+    251,
+    235,
+    216
+  ],
+  "white_base_conversion": false,
+  "scope_reason": "Exact approved whole scene has baked warm paper. Author requests narrow waistband erase only. A whole-scene white-base conversion would change unrelated approved pixels; local fill matches native neighboring paper plane, no resample/alpha change.",
+  "actual_new_model_calls": 0,
+  "source_parent": "Original unharmed approved MODEL native01, NOT first cleaning01",
+  "reason_for_second_operation": "First internal QA erase01 had insufficient body-contour protection; not activated. Actual observed native dark-row contour x543 at y640 to x528 at y678 now protected including AA. Both operations start from original native, no QA01 -> final02 parent edge."
+}

@@ -1,0 +1,65 @@
+{
+  "task": "P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10",
+  "status": "requested",
+  "call_id": "P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10-call03",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/P9W2-smooth-taut-opaque-briefs-alternative-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/P9W2-smooth-taut-opaque-briefs-alternative-native02.png",
+      "sha256": "a4ad386d2ad2f2d88e5eb423c6e35dac56ea9c9b124a3b5b5d1b841b9e5c2009",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 3085916,
+      "role": "EDIT TARGET smooth taut-cloth native02; tiny waist continuity repair, identities/pose locked"
+    },
+    {
+      "path": "cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/LOCAL-own-waist-without-upper-rim-native-crop.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/LOCAL-own-waist-without-upper-rim-native-crop.png",
+      "sha256": "6820cefb929038fd570b840f329aa575d540e3607a710e050772bfd37392abab",
+      "native_size": [
+        195,
+        130
+      ],
+      "mode": "RGB",
+      "bytes": 48480,
+      "role": "Exact own native previously rim-erased waist crop; only absence of transverse rim/transition reference"
+    },
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3005358,
+      "role": "Current required empty tent architecture reference"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/03-no-waist-rim-continuous-lumbar-cloth-shadow.txt",
+  "prompt_file_sha256": "9181ed0f3d97a9bcc29a10c5a4adaadbf41b8ffcfbc38b307f1fb848e8c592a6",
+  "submitted_prompt_sha256": "55710c0f9d2788f2e4966169fe4fc727417814cdadc666fb2df255b9c0eca26f",
+  "transparent_background": false,
+  "temp_only": true,
+  "separate_alternative": true,
+  "page_activation": false,
+  "expected_output": "cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/P9W2-smooth-continuous-shadow-briefs-alternative-native03.png"
+}

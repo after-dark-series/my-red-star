@@ -1,0 +1,61 @@
+{
+  "operation": "MODEL",
+  "tool": "builtin image_gen",
+  "actual_direct_files": [
+    {
+      "image": "cache/creation-inputs/8b357c8f380b1e3754c8073a58fba33cd6484cd1c2fc16672600a1bd77cbdfe3/storyboard.png",
+      "sha256": "1da7195b1eb15e061b9e8b97cd27e5975b819d461c8d8db18610dc796f862a85"
+    },
+    {
+      "image": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    },
+    {
+      "image": "04_objects/petra/foglar/canon-petra.png",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625"
+    }
+  ],
+  "actual_creation_input": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra18 jde vpřed, hlavu otáčí doleva k mluvčímu a přirozeně se usmívá. Levé předloktí vpravo podpírá jeden přeložený bílý ručník; pravá ruka vlevo nese za tkaničky DVA cizí prázdné bílé tenisky. Na obou vlastních nohou má bílé nízké tenisky. Světlé vlny v nízkém culíku, čistá vlastní tvář. Bílá košile se dvěma kapsami a ohrnutými rukávy, tmavý šátek, pásek a souvislá krátká tmavá A-sukně nad oběma koleny. Celá postava včetně všech bot. Bez osob a prostředí.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "image": "04_objects/petra/storyboard/p6w2-petra-60.png",
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536,
+          "pose": "walking",
+          "facing": "left"
+        }
+      ]
+    }
+  },
+  "output": "04_objects/petra/foglar/p8w3-petra-180.png",
+  "storyboard_locator_same_native": "04_objects/petra/storyboard/p8w3-petra-180.png",
+  "same_return_two_roles_not_two_calls": true,
+  "sha256": "abb7c4915f33014a55ab84ce988044a5c2f7210071ee7f3d55c6ba90891765e0",
+  "native_size": [
+    1086,
+    1448
+  ],
+  "mode": "RGBA",
+  "native_bytes_alpha_immutable": true,
+  "requested_size": [
+    1536,
+    2048
+  ],
+  "prompt": "cache/codex/petra-outside-wash-repairs-2026-12-18/p8w3-petra-180-prompt.txt",
+  "paid_model_calls": 1,
+  "file_uses": 3,
+  "selected": false,
+  "review": "Correct whole body/garments and four shoes, but head gaze points imageRIGHT; actual next parent for targeted whole-unit left-gaze refinement, not a failed paid call."
+}

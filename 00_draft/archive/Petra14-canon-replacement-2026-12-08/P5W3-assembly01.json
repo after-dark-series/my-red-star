@@ -1,0 +1,65 @@
+{
+  "operation": "LOCAL native XML assembly after whole Petra03 replacement",
+  "record": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P5W3-assembly01.json",
+  "output": "03_composition/foglar/004_005/P5W3-Petra03-canon-bulk-LOCAL01.png",
+  "sha256": "8f36a2b2d6a60942605f1b482bd165f8d7b8a2380fcd0c69d90b7291c2cea1b0",
+  "native_size": [
+    790,
+    745
+  ],
+  "bounds": [
+    892,
+    855,
+    1682,
+    1600
+  ],
+  "page": "02_pages/page5.xml",
+  "window": "P5W3",
+  "actual_raster_views": 5,
+  "unique_PNGs": 5,
+  "TTF_operations": 2,
+  "frame_and_single_page_paper_excluded": true,
+  "canvas_uses_frame_bounds_only_frame_pixels_not_baked": true,
+  "existing_underpaint_included": true,
+  "shared_unmanaged_lettering_stays_outside": true,
+  "source_hashes": {
+    "04_objects/tent/foglar/P3W3-tent-03.png": "b2bde64ea1966fadade330b1be6c6da5662323366b3a8bcdeedce3f9527d4793",
+    "04_objects/daniel/foglar/P5W3-current-Daniel14-only-original-Petra-shoe-contact-layer-05.png": "f7140062162708aee33b85acb8fa254ad2a46bb36c642c50d4a7911bccc8b67c",
+    "04_objects/petra/foglar/P5W3-Petra03-bulk-canonical-independent-white-LOCAL01.png": "d053e317bac6254df87f07e26c17b65cdb0868aa721734ad61d3951bab0cc08e",
+    "04_objects/bublina/foglar/P3W3-bublina.png": "310667e16e786c283478c9b4b177d43ce07b79a565399e65396d087b0f818f14",
+    "04_objects/bublina/foglar/P3W3-bublina-04.png": "f01807dd98b7d6783f0e9c80d11a8f87252d3e09021e5b7682746a6222a7eac7"
+  },
+  "views": [
+    "<layer key=\"P5W3-tent-ink-03\" id=\"P5W3-tent-ink-03\" window=\"P5W3\" image=\"04_objects/tent/foglar/P3W3-tent-03.png\" x=\"906\" y=\"868.6168730650154\" scale=\"0.5893271461716937\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Schválená kulisa03 — perokresba podle tent_ink\">\n      <clip x0=\"906\" y0=\"869\" x1=\"1668\" y1=\"1586\" />\n      <nativeSize width=\"1293\" height=\"1216\" />\n    </layer>\n    ",
+    "<layer key=\"P5W3-current-Daniel14-Petra90-no-nurse09\" id=\"P5W3-current-Daniel14-Petra90-no-nurse09\" window=\"P5W3\" image=\"04_objects/daniel/foglar/P5W3-current-Daniel14-only-original-Petra-shoe-contact-layer-05.png\" x=\"974.0\" y=\"829.0\" scale=\"0.57\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"P5W3 — současný celý Daniel14, bez sestry09\" group=\"P5W3 — původní Petra90% + Daniel14, BEZ zdravotnice09\" notes=\"AUTHOR REQUESTED WORKING USE09: no nurse + originalPetra90%. Daniel05 appearance/proportions/expression explicitly remain revision-pending; not full drawing approval. Exact latestshown native sources/registration/sourceclips unchanged. No ImageGen or PNGedit at activation.\" rotation=\"-4.5\">\n      <clip x0=\"906\" y0=\"869\" x1=\"1668\" y1=\"1586\" />\n      <nativeSize width=\"1254\" height=\"1254\" />\n      <clipRegions>\n        <clip x0=\"1304.4\" y0=\"869\" x1=\"1668\" y1=\"1457.9\" /><clip x0=\"1283.7\" y0=\"1457.9\" x1=\"1668\" y1=\"1500.2\" /><clip x0=\"1410.6\" y0=\"1500.2\" x1=\"1668\" y1=\"1586\" /></clipRegions>\n    </layer>",
+    "<layer key=\"P5W3-Petra03-canon-bulk-native01\" id=\"P5W3-Petra03-canon-bulk-native01\" window=\"P5W3\" image=\"04_objects/petra/foglar/P5W3-Petra03-bulk-canonical-independent-white-LOCAL01.png\" x=\"1015\" y=\"1140\" scale=\"0.31\" anchor=\"top_left\" kind=\"object\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra03 — kanonická sukně/šátek a vlastní tvář, celé nativní plátno\"><nativeSize width=\"1024\" height=\"1536\" /><clip x0=\"908.0\" y0=\"871.0\" x1=\"1666.0\" y1=\"1584.0\" /></layer>",
+    "<layer key=\"P5W3-bubble-daniel-shape\" id=\"P5W3-bubble-daniel-shape\" window=\"P5W3\" image=\"04_objects/bublina/foglar/P3W3-bublina.png\" x=\"1076\" y=\"880\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"daniel — obrys bubliny\">\n      <nativeSize width=\"826\" height=\"288\" />\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P5W3-bubble-daniel-text\" id=\"P5W3-bubble-daniel-text\" window=\"P5W3\" x=\"1124.0\" y=\"912.0\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"daniel — replika\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Mimochodem, nejsem si\njistý, že jsem slyšel\nomluvu.</text>\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P5W3-bubble-petra-shape\" id=\"P5W3-bubble-petra-shape\" window=\"P5W3\" image=\"04_objects/bublina/foglar/P3W3-bublina-04.png\" x=\"1111\" y=\"1023\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"Petra — Dobrá, dobrá, omlouvám se\">\n      <nativeSize width=\"596\" height=\"386\" />\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    ",
+    "<layer key=\"P5W3-bubble-petra-text\" id=\"P5W3-bubble-petra-text\" window=\"P5W3\" x=\"1174.25\" y=\"1041.75\" scale=\"0.5\" anchor=\"top_left\" group=\"lettering\" disabled=\"false\" layersDisabled=\"false\" label=\"petra — replika\">\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"56\" fill=\"#000000\" align=\"center\" lineSpacing=\"8\">Dobrá, dobrá,\nomlouvám se</text>\n      <clip x0=\"908\" y0=\"871\" x1=\"1666\" y1=\"1584\" />\n    </layer>\n    "
+  ],
+  "actual_MODEL_calls_in_assembly": 0,
+  "previous_selected": "/my-red-star/03_composition/foglar/004_005/P5W3-used-no-nurse-original-Petra90-local-reference09.png",
+  "placement": {
+    "window": "P5W3",
+    "source": "04_objects/petra/foglar/P5W3-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+    "source_sha256": "d053e317bac6254df87f07e26c17b65cdb0868aa721734ad61d3951bab0cc08e",
+    "xy": [
+      1015,
+      1140
+    ],
+    "scale": 0.31,
+    "native_core_bbox": [
+      8,
+      77,
+      1014,
+      1488
+    ],
+    "old_nodes_OFF_BOTH": [
+      "P5W3-original-Petra90-no-nurse09"
+    ],
+    "retained_sources": {},
+    "new_body_key": "P5W3-Petra03-canon-bulk-native01",
+    "actual_model_calls": 1
+  }
+}

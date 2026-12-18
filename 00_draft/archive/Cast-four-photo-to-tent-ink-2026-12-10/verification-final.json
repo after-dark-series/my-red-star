@@ -1,0 +1,106 @@
+{
+  "task": "Cast-four-photo-to-tent-ink-2026-12-10",
+  "status": "joint-four-photo-to-ink-proposal-unplaced-author-review-pending",
+  "actual_builtin_calls": 2,
+  "actual_direct_input_uses": 10,
+  "actual_call_input_counts": [
+    5,
+    5
+  ],
+  "actual_new_joint_photo_used": true,
+  "local_reference_boards": 2,
+  "board_model_calls": 0,
+  "actual_native_outputs": [
+    {
+      "logical": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-photographic-study-native01.png",
+      "physical": "_local_assets/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-photographic-study-native01.png",
+      "sha256": "98c2fc252e8cfe7c6647b931c0dc6b7aadfd41446ebaf34fe6209fa2f04bb172",
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "logical": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "physical": "_local_assets/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "native_byteexact_to_builtin": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "all_direct_and_board_component_hashes_preserved": true,
+  "catalogs": {
+    "daniel": {
+      "added_entries": [
+        "Cast-four-Daniel-shirtless-tent-ink-proposal-native02",
+        "Cast-four-Daniel-shirtless-photographic-study-native01",
+        "Cast-four-own-originals-Daniel-photo-HEADLESS-clothes-native-board02",
+        "Cast-four-full-original-pen-and-actual-photo01-native-board03"
+      ],
+      "old_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "petra": {
+      "added_entries": [
+        "Cast-four-Daniel-shirtless-tent-ink-proposal-native02"
+      ],
+      "old_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "adela": {
+      "added_entries": [
+        "Cast-four-Daniel-shirtless-tent-ink-proposal-native02"
+      ],
+      "old_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "spike": {
+      "added_entries": [
+        "Cast-four-Daniel-shirtless-tent-ink-proposal-native02"
+      ],
+      "old_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    }
+  },
+  "lineage_added_nodes": 6,
+  "lineage_added_edges": 18,
+  "lineage_added_evidence": 5,
+  "old_graph_elements_policy_scope_references_construction_preserved": true,
+  "lineage_validation_before": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "lineage_validation_after": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "page_writes": 0,
+  "page_xml_unchanged_during_registration": true,
+  "page_xml_changes_since_request_baseline": [],
+  "new_snapshots": 0,
+  "activation": false,
+  "global_master_promotion": false,
+  "production_print_approval": false,
+  "prompts": [
+    "prompts/Cast-four-photo-to-tent-ink-2026-12-10/01-four-photographic-study.txt",
+    "prompts/Cast-four-photo-to-tent-ink-2026-12-10/02-four-tent-ink-from-photographic-study.txt"
+  ],
+  "style_draft": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/style-draft02.txt",
+  "assistant_review": {
+    "subject": "Four complete adult18 figures, left-to-right Daniel/Petra/Adela/Spike, named. Daniel shirtless/dark shorts; P lighter hair/slimmer legs/shoes; A dark ponytail/fuller legs/bare feet/own-left anklet; S short curls/stubble/check shirt/light shorts/light shoes.",
+    "method": "Actual new joint photographic study supplies observed anatomy/light/weight; actual full original tent_ink and group photo are exact native-grid components of one true reference input. D head01/HEADLESS body15 and S HEAD04/body03 are direct inputs.",
+    "limits": "Qualitative likeness/style/apparent age only; Spike is taller but still not a fully measured one-head separation. No new global/master/print approval inferred.",
+    "author_approval": "Pending review of this new shared native drawing."
+  }
+}

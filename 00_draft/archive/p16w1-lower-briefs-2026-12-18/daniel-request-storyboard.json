@@ -1,0 +1,56 @@
+{
+  "task": "p16w1-lower-briefs-2026-12-18",
+  "stage": "storyboard",
+  "subject": "daniel",
+  "page": 16,
+  "window": 1,
+  "output": "04_objects/daniel/storyboard/p16w1-daniel-30.png",
+  "draft": "Daniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy stažené níž na boky, přední a zadní díl zakrývají pánev, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.",
+  "prompt": "Use case: precise-object-edit / identity-preserve. ONE existing actual illustrated storyboard of adult Daniel, clothing adjustment only. Image1 is the OWN real storyboard EDIT TARGET; Image2 OWN current Daniel underwearcanon IDENTITY and ordinary WHITE BRIEFS design; Image3 FULL original tent_ink STYLE ONLY.\nPIXEL AND PRINT CONTRACT: requested native PNG1409x1116px WIDTHxHEIGHT, requested600PPI in final print placement. Keep1409:1116 aspect and SAME whole figure framing and position, no added borders/margins. Storyboard planning canvas1409x1116px is distinct from actual return. Do not upscale a smaller raster to fake pixels; actual returned dimensions will be measured.\nCHANGE ONLY the placement of the WHITE BRIEFS: pull the waistband noticeably LOWER onto the hips by approx4cm, below the hip crests. The exposed lower abdomen extends a little further toward the thighs. In THIS reclining drawing toward feet/knees means moving the diagonal waistband toward SCREEN-RIGHT and slightly DOWN by roughly35–45planningpixels, not merely lowering it vertically. Keep continuous opaque WHITE fabric covering the entire front and seat, broad proper brief side panels, intact leg openings and waistband, a few plausible relaxed folds. Low-rise briefs, not thong, not removed garment. No exposure or intimate anatomy. No other change.\nPreserve the exact coherent pose/relative placement: head left, TWO bent knees, TWO complete long shins and TWO barefeet. NearRIGHTemptyhand hangs over the front edge; farLEFTarm partially occluded along ownbody. Preserve current mature own20 face, black rectangular glasses, loose dark waves, pupil gaze SCREEN-RIGHT/slightlyDOWN on nativeboard so it meets nurse after whole12degree XML rotation. Own natural adult slimsoft body, fine BLACK center/periareolar chest hair, old dry RIGHTscuffs only. Do not alter body contours, hands, gaze, anatomy, framing or proportions to lower the clothing.\nReal simplified GraphicNovel storyboard: complete natural contours, broad white planes, sparse selective black strokes/hatches, not sticks or joints. WHITE neutral canvas; no other people, cot/pillow/background, text, frame, watermark, sepia or photorealistic gray modeling.\nCONCISE DRAFT: Daniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy stažené níž na boky, přední a zadní díl zakrývají pánev, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p16w1-daniel-20.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/board-01-p16w1-daniel-20.png",
+      "role": "ACTUAL own illustrated storyboard EDIT TARGET",
+      "sha256": "230409b77c385b6447ba70f1be7d8291a71d38b779f4d6726ed6dc7f19dbc530",
+      "bytes": 1040910,
+      "native_size": [
+        1409,
+        1116
+      ]
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/board-02-canon-daniel-underwear.png",
+      "role": "OWN canonical Daniel identity and basic opaque white briefs reference",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-lower-briefs-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink STYLE ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p16w1-daniel-20.png",
+  "requested_resolution": {
+    "output_px": [
+      1409,
+      1116
+    ],
+    "achieved_ppi": 600
+  },
+  "actual_model_calls": 1,
+  "transparent_background": false,
+  "old_finished_scene_attached": false
+}

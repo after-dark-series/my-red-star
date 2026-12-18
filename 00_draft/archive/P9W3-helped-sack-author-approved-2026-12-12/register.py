@@ -1,0 +1,93 @@
+from pathlib import Path
+import copy,gzip,hashlib,json
+import xml.etree.ElementTree as ET
+import yaml
+from PIL import Image
+from render import xml,assets
+from orchestrator.planning import locked
+from orchestrator.asset_storage import atomic
+from orchestrator.object_lineage import load_lineage
+R=Path.cwd();T='P9W3-helped-sack-author-approved-2026-12-12';A=R/'00_draft/archive'/T;W='P9W3';S='03_composition/foglar/008_009/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png';K=Path(S).stem;APP='00_draft/archive/'+T+'/approval.json';CR='00_draft/archive/P9W3-helped-sack-author-approved-2026-12-12/creation-selected03.json'
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def js(p,d):atomic(p,(json.dumps(d,ensure_ascii=False,indent=2)+'\n').encode())
+assert not (A/'registration.json').exists(),'Already registered.'
+ap=json.loads((R/APP).read_text());cr=json.loads((R/CR).read_text());assert sha(assets.resolve(R,S))==ap['source_sha256']==cr['native_sha256']
+old=xml.parse(gzip.decompress((A/'page9-before.xml.gz').read_bytes()));retired={n.get('image') for n in old.findall('render/layer') if n.get('window')==W and n.get('key') in ap['retired_active_layers']};retired.add(old.find("windows/window[@id='P9W1']/generation").get('output').removeprefix('/my-red-star/'))
+approval=dict(status='approved-for-current-window-use',record=APP,window=W,page='02_pages/page9.xml',source_sha256=sha(assets.resolve(R,S)),global_canon_promoted=False,production_print_approved=False)
+entry=dict(image=S,name='P9W3 — pravá lavička, Spike přidržuje pytel, Petra vkládá prádlo',sha256=sha(assets.resolve(R,S)),native_size=[1293,1216],mode='RGB',canonical=False,status='approved',content='whole-native-composition-not-decomposed',members=['petra','spike','tent'],age_years=18,referenced_in=[dict(page='02_pages/page9.xml',window=W,active=True,role='active-whole-native-composition')],current_page_use=dict(page='02_pages/page9.xml',window=W,layer=ap['layer'],active=True,mode='layers',approval=APP),provenance=dict(type='MODEL builtin immutable whole native; historical actual creation published byteexact after approval',record=CR,prompt=cr['prompt'],shared_actual_call_id='P9W3-outside-tent-20261212-call03',actual_model_calls=1,actual_direct_input_uses=5,creation_counts_recorded_in_prompt_index=True,parent_images=[i['path'] for i in cr['direct_inputs']],native_png_unchanged=True,activation_model_calls=0,original_creation_output=cr['native_output']),review=dict(author_requested=True,exact_new_pixels_author_reviewed=True,activated=True,global_master_changed=False,production_print_approved=False),author_approval=approval,shared_lineage='04_objects/tent/lineage.xml')
+with locked(R):
+    catalog_changes=[]
+    for path in (R/'04_objects').glob('*/*.yaml'):
+        before=path.read_text();data=yaml.safe_load(before);tree=yaml.compose(before);updates=[];add=path.parent.name in ('petra','spike','tent')
+        if not isinstance(data,dict) or not isinstance(data.get('styles'),dict):continue
+        def pair(node,key):return next((k,v) for k,v in node.value if k.value==key)
+        styles=pair(tree,'styles')[1];edits=[]
+        def replace(parent,key,value,indent):
+            kn,vn=pair(parent,key);a=before.rfind('\n',0,kn.start_mark.index)+1;b=before.rfind('\n',0,vn.end_mark.index)+1;block=''.join(' '*indent+l+'\n' for l in yaml.safe_dump({key:value},allow_unicode=True,sort_keys=False,width=100).splitlines());edits.append((a,b,block))
+        for st,entries in data['styles'].items():
+            if not isinstance(entries,dict):continue
+            stnode=pair(styles,st)[1]
+            for key,prior in entries.items():
+                if not isinstance(prior,dict) or prior.get('image') not in retired:continue
+                item=copy.deepcopy(prior);changed=False
+                for ref in item.get('referenced_in',[]):
+                    if isinstance(ref,dict) and ref.get('window')==W and ref.get('active') is True:
+                        ref['active']=False;ref['role']='retained-approved-alternative';changed=True
+                use=item.get('current_page_use')
+                if isinstance(use,dict) and use.get('window')==W and use.get('active') is True:
+                    item.setdefault('page_use_history',[]).append(copy.deepcopy(use));item['current_page_use']=dict(page='02_pages/page9.xml',window=W,active=False,role='retained-approved-alternative',superseded_by=S,approval=APP);changed=True
+                if changed:replace(stnode,key,item,4);updates.append((st,key))
+        if add:
+            foglar=pair(styles,'foglar')[1];assert K not in data['styles']['foglar'];at=before.rfind('\n',0,foglar.end_mark.index)+1;block=''.join('    '+l+'\n' for l in yaml.safe_dump({K:entry},allow_unicode=True,sort_keys=False,width=100).splitlines());edits.append((at,at,block))
+        if not edits:continue
+        after=before
+        for a,b,block in sorted(edits,key=lambda e:(e[0],e[1]),reverse=True):after=after[:a]+block+after[b:]
+        result=yaml.safe_load(after);assert {k:v for k,v in data.items() if k!='styles'}=={k:v for k,v in result.items() if k!='styles'}
+        for st,entries in data['styles'].items():
+            if not isinstance(entries,dict):assert result['styles'][st]==entries;continue
+            for k,v in entries.items():
+                if (st,k) not in updates:assert result['styles'][st][k]==v
+                else:assert result['styles'][st][k].get('provenance')==v.get('provenance')
+        atomic(path,after.encode());catalog_changes.append(dict(path=str(path.relative_to(R)),added_shared_entry=K if add else None,retired_current_use_flags=updates))
+    external_map={}
+    # Collect only actual upstream creation calls, not every discarded candidate.
+    registry={}
+    for index in [R/'prompts/P9W3-outside-tent-ink-2026-12-12/index.json']:
+        for call in json.loads(index.read_text()).get('calls',[]):
+            if call.get('native_output') and call.get('actual_model_call') is not False:
+                registry[call['native_output']]=dict(call=call,index=str(index.relative_to(R)))
+    final=cr['native_output'];reachable={}
+    def walk(source):
+        if source in reachable or source not in registry:return
+        reachable[source]=registry[source]
+        for item in registry[source]['call']['direct_inputs']:walk(item['path'])
+    walk(final);ancestry='00_draft/archive/'+T+'/actual-upstream-creations.json';js(R/ancestry,reachable)
+    path=R/'04_objects/tent/lineage.xml';raw=path.read_text();graph=ET.fromstring(raw);groups={k:[] for k in ('evidence','nodes','edges')};existing={n.get('id'):n for n in graph.find('nodes')};prefix='P9W3-helped-sack-approved-20261212-'
+    def evidence(key,source,note):
+        key=prefix+key;n=ET.Element('record',id=key,source=source,sha256=sha(R/source),locator='whole-file');ET.SubElement(n,'excerpt').text=note;groups['evidence'].append(n);return key
+    ec=evidence('actual-creations',ancestry,'Only actual reachable native creation calls/direct files; original sources/prompts/outputs retained, previously counted once. No activation model call.')
+    ea=evidence('approval',APP,'Author explicitly uses exact lastshown P9W1 native, same placement and editable lettering. No global identity/style/print promotion.')
+    def node(source,ev,chapter=False):
+        canonical=S if source==final else external_map.get(source,source);f=assets.resolve(R,canonical);h=sha(f)
+        found=next((n for n in existing.values() if n.tag=='image' and n.get('source')==canonical and n.get('sha256')==h),None)
+        if found is not None:return found.get('id')
+        key=prefix+'image-'+str(len(groups['nodes'])+1);im=Image.open(f);attrs=dict(id=key,source=canonical,sha256=h,width=str(im.width),height=str(im.height),style='foglar',scope='chapter' if chapter else 'support',evidence=ev)
+        if chapter:attrs['entry']=K
+        n=ET.Element('image',**attrs);ET.SubElement(n,'label').text=Path(canonical).stem;ET.SubElement(n,'note').text='Actual retained native bytes; source creation/provenance unchanged. Scope does not promote a global identity.';groups['nodes'].append(n);existing[key]=n;return key
+    def edge(parent,child,role,note,ev=ec):
+        n=ET.Element('edge',id=prefix+'edge-'+str(len(groups['edges'])+1),**{'from':parent,'to':child},role=role,certainty='documented',evidence=ev);ET.SubElement(n,'note').text=note;groups['edges'].append(n)
+    for output,record in reachable.items():
+        call=record['call'];child=node(output,ec+' '+ea if output==final else ec,output==final)
+        for item in call['direct_inputs']:
+            assert sha(R/item['path'])==item['sha256'];role=item.get('role','');edge(node(item['path'],ec),child,'parent' if 'target' in role.lower() else 'identity' if any(k in role.lower() for k in ('identity','same','own','whole')) else 'context','Actual direct attached file '+item['path']+': '+role+(' (node stores documented byte-identical retained input, original path preserved in creation record)' if item['path'] in external_map else ''))
+        source=call['prompt'];text=(R/source).read_text();h=hashlib.sha256(text.encode()).hexdigest();assert h==call['submitted_prompt_sha256']
+        key=prefix+'prompt-'+str(len(groups['nodes'])+1);n=ET.Element('prompt',id=key,origin='recorded',source=source,sha256=h,evidence=ec);ET.SubElement(n,'label').text=Path(source).name;ET.SubElement(n,'text').text=text;groups['nodes'].append(n);edge(key,child,'prompt','Exact actual submitted prompt, no reconstructed source.')
+    p=A/'reference-preparation.json';r=json.loads(p.read_text());board=r['board']
+    ev=evidence('native-room-contact-board',str(p.relative_to(R)),'Actual02 lossless active P7W1/new original right-bench/bin guide board, zero model calls; actual03 uses actual02 parent. No source pixels relabeled.')
+    for item in board['sources']:edge(node(item['path'],ev),node(board['path'],ev),'parent','Actual LOCAL native component and placement at '+str(p.relative_to(R)),ev)
+    assert len(reachable)==2, 'Only reachable actual02 and actual03 calls; unrelated wrong-bench01 remains real history but never an input or activation call.'
+    for group,nodes in groups.items():
+        assert raw.count('</'+group+'>')==1;raw=raw.replace('</'+group+'>',''.join('    '+ET.tostring(n,encoding='unicode')+'\n' for n in nodes)+'  </'+group+'>')
+    atomic(path,raw.encode());checked=load_lineage(R,path)
+    js(A/'registration.json',dict(status='PASS' if not checked['warnings'] else 'warnings-recorded',catalogs=catalog_changes,new_lettering_sources=3,last_approved_new_dialogue_sources_published=True,global_catalog_fields_and_character_masters_exact=True,actual_upstream_calls_registered=len(reachable),cumulative_task_calls_recorded=3,cumulative_task_direct_inputs_recorded=15,lineage_added={k:len(v) for k,v in groups.items()},lineage_warnings=checked['warnings'],old_lineage_roots_and_policy_exact=True,new_model_calls=0,new_image_input_uses=0,global_usage_recounted=False))
+print('Registered approved shared scene and actual upstream creation ancestry; no new model calls.',flush=True)

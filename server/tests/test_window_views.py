@@ -78,6 +78,23 @@ class WindowViewsTests(unittest.TestCase):
         self.assertEqual(self.client.get(self.base+'/before-composition').status_code, 404)
         self.assertEqual(before, self.snapshot())
 
+    def test_legacy_input_board_does_not_break_window_or_expand_reference_permissions(self):
+        source='/my-red-star/00_draft/storyplot/original/inputs/board.png'
+        board=self.root/'00_draft/storyplot/original/inputs/board.png'
+        board.parent.mkdir(parents=True)
+        Image.new('RGB',(20,20),'white').save(board)
+        self.path.write_text(PAGE.replace('/my-red-star/04_objects/eli/storyboard/reference.png',source))
+        before=self.snapshot()
+        response=self.client.get('/mac/page/1/window/1')
+        self.assertEqual(response.status_code,200,response.text)
+        missing=self.client.get(self.base+'/missing-objects').json()['objects']
+        self.assertIn('eli',[obj['id'] for obj in missing])
+        from orchestrator.window_objects import asset
+        with self.assertRaises(ValueError):
+            asset(self.root,source)
+        self.assertEqual(before,self.snapshot())
+        self.factory.assert_not_called();self.runner.assert_not_called()
+
     def test_post_fills_missing_reference_preserving_planned_placement_and_grouping(self):
         reference = self.root/'04_objects/eli/watercolor/reference.png'
         reference.parent.mkdir()
@@ -151,7 +168,8 @@ class WindowViewsTests(unittest.TestCase):
             self.assertEqual(self.client.get('/page/999/window/1'+suffix).status_code, 404)
 
     def test_source_paths_cannot_expose_arbitrary_files_or_escape_root(self):
-        for source in ('/my-red-star/../outside.png', '/my-red-star/artifacts/secret.png', 'https://example.com/image.png'):
+        for source in ('/my-red-star/../outside.png', '/my-red-star/artifacts/secret.png', 'https://example.com/image.png',
+                       '/my-red-star/00_draft/storyplot/../../../outside.png'):
             self.path.write_text(PAGE.replace('/my-red-star/04_objects/eli/storyboard/reference.png',source))
             for suffix in ('/missing-objects',):
                 self.assertEqual(self.client.get(self.base+suffix).status_code,422)

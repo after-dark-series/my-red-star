@@ -1,0 +1,82 @@
+{
+  "task": "P32W2-Adela-brief-edge-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "A teď Python citlivěji jemně ten její kalhotky.",
+  "interpretation": "Continue same gentle Python cleanup on Adela visible lower-swimwear waist/leg hems and fine cloth fold. Protect actual A outer hip silhouette and D overlapping thigh/trunk/contact contours. Same neutral source18/no new color normalization or imagegen. New19 UNPLACED/current06 exact; no invented author pixel approval.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py, white255 thin continuous strokes, protected original contours",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+  "actual_LOCAL_parent_sha256": "1d8c3d8f8745038feb26b0641c42f7fc34a6603db8281dce9a6b52664c6443af",
+  "output": "03_composition/foglar/032_033/P32W2-next-Adela-brief-edge-clean-LOCAL19.png",
+  "sha256": "87fb436a3241ef75a81ff72ce447f738411578a4ef6b0ab8314b6f66e69aec24",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-Adela-brief-edge-local-2026-12-17/output-LOCAL19-final02.png",
+  "recipe": "00_draft/archive/P32W2-Adela-brief-edge-local-2026-12-17/recipe02.json",
+  "effective_mask": "00_draft/archive/P32W2-Adela-brief-edge-local-2026-12-17/effective02-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+      "sha256": "1d8c3d8f8745038feb26b0641c42f7fc34a6603db8281dce9a6b52664c6443af",
+      "role": "actual LOCAL parent/render view: one immutable neutral-white whole LOCAL18, native1:1, no other figure/style boards used by erasure"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-Adela-brief-edge-local-2026-12-17/target02-L.png",
+      "sha256": "f670436de726656ad4fee4ad3f048cd54a135934321461c9ab2faa8bd1f4f2bf",
+      "role": "native continuous thin white-stroke target geometry"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-Adela-brief-edge-local-2026-12-17/protect-L.png",
+      "sha256": "b97cf3a95251de9b35324f645dff47b0d576e0ffa9361d5e78f398ccd4a7674f",
+      "role": "native body-contour/contact-shadow protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+      "sha256": "1d8c3d8f8745038feb26b0641c42f7fc34a6603db8281dce9a6b52664c6443af",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 2,
+  "internal_QA_outputs": [
+    "output-LOCAL19-01.png"
+  ],
+  "selected_final_operation": "recipe02.json from immutable LOCAL18 again, not from already edited QA output",
+  "changed_pixels": 848,
+  "changed_bbox": [
+    789,
+    535,
+    938,
+    559
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_already_neutral_white": true,
+  "new_global_color_operation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "visual_QA": "Native enlarged hip/waist detail viewed: Adela upper waistband and curved leg hem/fine cloth crease removed with same-width continuous white strokes. Her actual outer hip/waist silhouette and Daniel foreground thigh/trunk-contact boundary and hatching protected. Minor ambiguous contour/contact-shadow junctions retained. All intimate lower-front areas remain occluded by foreground body; no hidden anatomy reconstructed. Neutral source18 unchanged outside effective mask/alpha exact; no new tone/LUT conversion or imagegen. 848changedpixelsbbox789,535–938,559."
+}

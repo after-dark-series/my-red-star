@@ -1,0 +1,138 @@
+{
+  "task": "P8W1-cast-refinement-2026-12-10",
+  "mode": "built-in image_gen",
+  "actual_calls": 2,
+  "actual_direct_image_uses": 9,
+  "calls": [
+    {
+      "call_id": "P8W1-cast-refinement-2026-12-10-call01",
+      "prompt": "prompts/P8W1-cast-refinement-2026-12-10/01-nurse-new-canon.txt",
+      "inputs": [
+        {
+          "path": "04_objects/nurse/foglar/nurse-avatar-14.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-avatar-14.png",
+          "role": "Own original nurse14 whole identity/body/uniform/footwear",
+          "sha256": "2eecbfc5f2435869208edb4004f53cff6893341efd913b02fdcb26d02e966950",
+          "native_size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "bytes": 1551765
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/SAME-Nurse14-native-head-P7.png",
+          "role": "Native same nurse14 own head crop, face/nose/hair authority only",
+          "sha256": "f362621bb67b6a344d9908273e68dcaf5fe212f3b06cedf60853e0de82591707",
+          "native_size": [
+            380,
+            340
+          ],
+          "mode": "RGBA",
+          "bytes": 180132
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "role": "Approved shared drawing technique only; no replacement character identity",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "bytes": 2122848
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "role": "Actual original pen only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "bytes": 3391704
+        }
+      ],
+      "native_output": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "creation": "00_draft/archive/P8W1-cast-refinement-2026-12-10/creation01.json"
+    },
+    {
+      "call_id": "P8W1-cast-refinement-2026-12-10-call02",
+      "prompt": "prompts/P8W1-cast-refinement-2026-12-10/02-petra-attentive-Daniel-gaze.txt",
+      "inputs": [
+        {
+          "path": "04_objects/petra/foglar/P6W1-own-petra-speaking-gaze-transparent-edit-native03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P6W1-own-petra-speaking-gaze-transparent-edit-native03.png",
+          "role": "Exact active whole Petra EDIT TARGET; own head acting only",
+          "sha256": "22584f2f755ad05045503e65ea8f7822eabd6f22435aab96a5461fb55328058f",
+          "native_size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "bytes": 1699368
+        },
+        {
+          "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "role": "Own current approved head identity",
+          "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "native_size": [
+            166,
+            184
+          ],
+          "mode": "RGB",
+          "bytes": 47032
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "role": "Own Petra member whole current visual identity; other members not identity",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "bytes": 2122848
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/P8W1-Petra-to-Daniel-eye-ray-geometry01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/P8W1-Petra-to-Daniel-eye-ray-geometry01.png",
+          "role": "Pure current eye-point geometry: Petra looks17deg down-right toward Daniel face; no artwork/text transfer",
+          "sha256": "1b2d694d3bf6a2facc91ec92f256b3f81e5b461f3d35b25d3f57f3171072fbb3",
+          "native_size": [
+            762,
+            717
+          ],
+          "mode": "RGB",
+          "bytes": 6933
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "role": "Actual original pen only",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB",
+          "bytes": 3391704
+        }
+      ],
+      "native_output": "04_objects/petra/foglar/P8W1-Petra-attentive-Daniel-gaze-neutral-proposal-native04.png",
+      "creation": "00_draft/archive/P8W1-cast-refinement-2026-12-10/creation02.json"
+    }
+  ],
+  "new_geometry_LOCAL": "04_objects/workday-refs/foglar/P8W1-Petra-to-Daniel-eye-ray-geometry01.png",
+  "geometry_model_calls": 0,
+  "Daniel_hair03_active": true,
+  "nurse_global_canon_promoted": false,
+  "Petra04_active": false,
+  "Petra_preview": "exports/P8W1-cast-refinement-2026-12-10/P8W1-Daniel-approved-Petra-neutral-gaze-proposal.png"
+}

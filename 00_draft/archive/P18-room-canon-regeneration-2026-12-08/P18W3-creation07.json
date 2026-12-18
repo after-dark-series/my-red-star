@@ -1,0 +1,47 @@
+{
+  "window": "P18W3",
+  "operation": "builtin whole-scene environment consistency EDIT; original people/staging + shared room + own original canons",
+  "output": "03_composition/foglar/018_019/P18W3-room-canon-whole-edit-native07.png",
+  "sha256": "f93d6096f294aadc4f6e0ac2d24d2eaeb5d687e43504df384970970f89beb48b",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-a5dd0449-1abd-4fd0-b91a-016d5f74a717.png",
+  "prompt": "prompts/P18-room-canon-regeneration-2026-12-08/P18W3-same-people-canonical-pub-edit07.md",
+  "actual_prompt_sha256": "fbec2326afd16e417befaaff0f9bcf57f11d506be1d46e05f82cdd0b72ae61d8",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/018_019/P18W3-fixed-seats-blocking-whole-white-LOCAL06.png",
+      "role": "exact whole-scene PRIMARY edit target; people/staging/camera authority",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/03_composition/foglar/018_019/P18W3-fixed-seats-blocking-whole-white-LOCAL06.png",
+      "sha256": "c4fa3797f815ef2a82e9ff60bdd4504ae179c57949e3d90e6f114caeba4f8a5f"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "role": "accepted shared ROOM geometry/appearance canon, actual pen included",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W2-Petra03-Adela11-native-identity-board01.png",
+      "role": "original OWN Petra03/Adela11 native full+same-head board",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W2-Petra03-Adela11-native-identity-board01.png",
+      "sha256": "4a50810e2e51aedff93186b74f9906e5c16a8af0e6952b3fec3600b194ab6c6e"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "role": "approved own A28/B31/C25 native cards",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/P18-pub-ABC-approved-native-cards-board01.png",
+      "sha256": "4ae6990a8fd88bc97f000a70bfa9ec37d9babeca60100ac05e4248ba40d40b9c"
+    }
+  ],
+  "actual_model_calls": 1,
+  "actual_image_inputs": 4,
+  "usage_counted_once": true,
+  "working_author_requested": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_character_canon_changed": false,
+  "production_print_approved": false,
+  "source_RGBA_outside_architecture_exact_claimed": false
+}

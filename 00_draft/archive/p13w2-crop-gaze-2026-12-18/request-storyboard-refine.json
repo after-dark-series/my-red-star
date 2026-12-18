@@ -1,0 +1,53 @@
+{
+  "task": "p13w2-crop-gaze-2026-12-18",
+  "stage": "Petra illustrated storyboard white-briefs refinement",
+  "page": 13,
+  "window": 2,
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p13w2-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/petra/storyboard/p13w2-petra.png",
+      "sha256": "7c9aa4a632ca971a2c216c47752df55065e1e8ff61bef8daca87bfa4b5d1e221",
+      "native_size": [
+        887,
+        1774
+      ],
+      "bytes": 2010655,
+      "role": "actual illustrated storyboard edit target, only held white garment correction",
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL original pen style only",
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "native_size": [
+        728,
+        2159
+      ],
+      "bytes": 1702107,
+      "role": "OWN Petra identity only",
+      "native_components": 1
+    }
+  ],
+  "prompt": "Edit only the detached EMPTY WHITE CLOTHING piece in image1, the actual current Petra illustrated storyboard. Change that one held white torn button shirt into ONE EMPTY pair of torn white briefs: recognizable brief waistband, two empty leg openings, frayed holes, hanging naturally from her own imageLEFT hand. There must be no shirt collar, buttons, sleeves, wearer, body or new hands inside it. The dark torn shorts in her other hand remain the same.\nKeep the entire existing coherent adult18 Petra figure, her own RIGHT-turned head and open-eyed RIGHTWARD gaze to the offscreen standing nurse, light wavy hair/low ponytail, ordinary natural adult proportions, walking LEFT pose, both whole arms and bare hands, blouse, scarf, belt, dark skirt and two whole shoes. Do not copy the gaze from the avatar. Image2 is FULL original tent_ink pen style only; image3 is OWN current Petra canonical identity only. Plain white background, sparse illustrated storyboard; no other people, setting, text, frame or shadows.\nPixel/canvas contract: requested native PNG 1024 x 2048 px, requested 600 PPI, portrait 1:2. Actual parent 887 x 1774 px is a separate measured native canvas, not proof of the requested output. Keep full hair, feet and detached clothes inside. No upscaling, resampling, stretching, head paste or local pixel edits. Returned dimensions and effective print PPI will be measured separately.\n",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "finished_scene_attached": false,
+  "requested_native_px": [
+    1024,
+    2048
+  ],
+  "requested_ppi": 600
+}

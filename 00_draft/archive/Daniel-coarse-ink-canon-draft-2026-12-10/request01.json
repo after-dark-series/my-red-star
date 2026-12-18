@@ -1,0 +1,71 @@
+{
+  "task": "Daniel-coarse-ink-canon-draft-2026-12-10",
+  "date": "2026-12-10",
+  "status": "requested",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "call_id": "Daniel-coarse-ink-canon-draft-2026-12-10-call01",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink, drawing-hand only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "role": "EXACT author-approved HEAD01, face/hair/glasses likeness only",
+      "sha256": "0fbb8456acc9ca1419c25f7e509c00ac7518ced5df63928edf8346e07a2fa3ec",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1486527
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "role": "native HEADLESS approved BODY15 proportions only",
+      "sha256": "d9f701e1bf2905ce9f54c61cba0bb5937c9d269d10a0fb9fe47e8bd94c6e30b9",
+      "native_size": [
+        1024,
+        1236
+      ],
+      "mode": "RGBA",
+      "bytes": 1028836
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "role": "native HEADLESS approved CLOTHED15 wardrobe only",
+      "sha256": "add918ae3be349e14a7bfaf0b62101b30b9ebc740a171475e7a09898aba41af4",
+      "native_size": [
+        1024,
+        1206
+      ],
+      "mode": "RGBA",
+      "bytes": 1147679
+    }
+  ],
+  "prompt": "prompts/Daniel-coarse-ink-canon-draft-2026-12-10/01-frontal-whole.txt",
+  "prompt_sentences": 3,
+  "prompt_file_sha256": "1c9b080300f90d8260fe743c34bca88a3886358e82641dcc09c01813e1a9ee88",
+  "submitted_prompt_sha256": "cc0083acb7fb1119203952ba3b4d31344165ec4e4fb88c123c2a2f9b3b2625fa",
+  "style_draft": "prompts/Daniel-coarse-ink-canon-draft-2026-12-10/style-draft.txt",
+  "style_draft_sha256": "066f837bb243d62ef0679d0d004f8a1dc8d7152436241180e11cfc553e639301",
+  "expected_output": "04_objects/daniel/foglar/daniel-head01-coarse-ink-frontal-canon-draft-native01.png",
+  "transparent_background": false,
+  "author_direction": "Coarser hatching, less detail and stronger simplified shading; use the three-sentence style draft. Show new Daniel canon proposal.",
+  "no_prior_whole_scene_or_avatar_output_input": true,
+  "master_changes": false,
+  "author_approved_new_pixels": false,
+  "unplaced": true
+}

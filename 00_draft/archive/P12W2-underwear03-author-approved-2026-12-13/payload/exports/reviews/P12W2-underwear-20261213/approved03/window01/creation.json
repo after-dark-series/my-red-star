@@ -1,0 +1,281 @@
+{
+  "status": "complete-new-W2-review-unplaced",
+  "target_window": "P12W2",
+  "operation": "explicit-whole-sprite-costume-edit",
+  "tool": "built-in image_gen",
+  "actual_calls": 1,
+  "actual_direct_inputs": 3,
+  "author_costume_approval": "Ano a teď v téhle podobě udelat nové W2",
+  "depiction": "same current three-quarter waist-adjustment crop, new approved bodice and short drawers",
+  "inputs": [
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/04_objects/eli/foglar/P12W2-eli.png",
+      "sha256": "0452e5039b460433d65b587af9836b9afc3faba116efedd7326011dfb87dfc0b",
+      "size": [
+        1017,
+        1546
+      ]
+    },
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/exports/Eli-underwear-foglar-from-realistic-2026-12-13/Eli-underwear-two-garments-Foglar-native01.png",
+      "sha256": "80bc6b280c78395222540ee24f7a519e2d466268f99be85219c16545c506f8c4",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/04_objects/eli/foglar/eli-reference-sheet-02.png",
+      "sha256": "7deb6a14f54395bb9ca45ee7f7a77aa51ce6e0e68a013589f047d6f97b303e43",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "prompt": "prompts/P12W2-Eli-approved-underwear-2026-12-13/01-costume-edit.txt",
+  "controlled_before": {
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page12.xml": "ea0e6455e059a6d1dd39def7a322c5bc69eeba10be338b7dd3f26351b7140183",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/eli.yaml": "ac68cb51ff70d91425767107adc513707c90b8e6097b39441c9db01dc407e2d7",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/lineage.xml": "53452444fb134bf938b61f38ce64ff56a308b5fa6ce7319eed9de39769145a94",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/generations.xml": "b3b2d2273a388b873b7e9d5bb266052ceffe04c98cc046ab8d40995e868a1cc2",
+    "/Users/landrisek/workspace/graphic-novel/orchestrator/usage.json": "056462b5c3a60a72148b979f5237a5cfff6787ce5a76eb1bd839d306b9cf019a",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page20.xml": "6131b5714dc506d2662b9dec7be7b00a17c47537912e2b502606ee0c1d79c285",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page9.xml": "f2afb574e283c06baaef3afe38fd76334f276355d534a912be13d0e14e295770",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page8.xml": "f2bbc45dd48f00948afc884e42988f206325a7b9e35239bfce29bad1d5275581",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page18.xml": "a839c461d29e6b370919fd8e37f51861f3151c950553967c0a27b98f0faa1260",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page19.xml": "24609acd5e09bcf69dc61e8f1aea7f9251527321f4583a8ab8ebcf4cc21207b2",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page6.xml": "a75164c7ae6d269d369abc2ee759b8cecfff7962b81a9725f67dd615ee9c80fc",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page14.xml": "d4f7db6c3e264c062eb246c2040efd4878352535a7da295e7f25a62beb1636fb",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page15.xml": "b278399316027d0ebc7bd63e2b67b21e65a9bbb40055258b907a52cc882faffd",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page7.xml": "d1bbeff4eadb2f33c6a18862b1365acc2f82cede5a88623644256e66f6848081",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page5.xml": "41c5fc11b53d805fd6c6678308c9cd1eeb8c1959e3f5ff58840dabc25612d51c",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page17.xml": "5ea8f41717e5bfd81619261751b86d5dc159a40542b09fa9893023bbbc8a3fbd",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page16.xml": "d170327d48919ba28bb6ab1de5e98401933d90ddacc3aedebf65d16b2ee2eaf8",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page4.xml": "75b43e4cd6745c914c0401a6364d24584596a2f6cfba5de524585bfd7c5d46ba",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page0.xml": "a3b8be16563978b2d8f2508af44d9a61f4a74ea471372d78e29cfba48e96a7b6",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page13.xml": "e73e6be11dfadd92210b1a30acaf3df89de8ffa7d7ffe07a9b192b033b6af93a",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page1.xml": "719fce8ba5e0725ce2fdf7179946750aeef3f132c69bb9d44049c0c224ec5389",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page3.xml": "7d5c4b24c854ee28db6747261eaacd5cb2c16231d4847078b1518c5fdc8e5531",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page10.xml": "f9da0a75e415b2a97cd4eb971ed130f327afe30cea1018f6a61e1ac5bbd4da0f",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page2.xml": "c460f6b8eb91742a17060afe3df06109b72c1bb0ab6d6839ce17002df7b9744d"
+  },
+  "publication": "draft only; source project read-only; no catalog/page/usage writes",
+  "output": {
+    "external_original": "/Users/landrisek/.codex/generated_images/01a26ee8-cccb-7c02-bd32-41b869c746eb/exec-25d6b19d-42ba-47fe-8385-4a98112517df.png",
+    "workspace_native": "cache/codex/P12W2-Eli-approved-underwear-2026-12-13/P12W2-Eli-approved-underwear-native01.png",
+    "export": "exports/P12W2-Eli-approved-underwear-2026-12-13/P12W2-Eli-approved-underwear-native01.png",
+    "size": [
+      1017,
+      1546
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "589d3f75d777837e1e7ecdea0c307975fe2c2c782e7721b61812b48e427638a9",
+    "byteexact_copy": true
+  },
+  "visual_qa": {
+    "same_three_quarter_crop": true,
+    "coherent_owned_hand_waist_contact": true,
+    "new_bodice_and_short_drawers": true,
+    "workshirt_denim_removed": true,
+    "face_off_crop_preserved": true,
+    "native_no_edits_no_resize": true,
+    "notes": "New model interpretation; clothing/body contours and pose are not pixel-identical. Hand grips corresponding near waistband, other hand naturally occluded."
+  },
+  "prompt_sha256": "4c5c411387b28b186228f98a408595ceaa7044ccfb4524efbdf76b8d157a72a8",
+  "stage": {
+    "root": "/Users/landrisek/workspace/my-red-star/cache/codex/P12W2-Eli-approved-underwear-2026-12-13/scene",
+    "native_transform": {
+      "x": "1033.49291940544",
+      "y": "65.7847",
+      "scale": "0.49850934119960666"
+    },
+    "original_clip_retained": true,
+    "native_new_asset_sha256": "589d3f75d777837e1e7ecdea0c307975fe2c2c782e7721b61812b48e427638a9",
+    "effective_ppi": 601.7941394600224,
+    "same_native_dimensions": [
+      1017,
+      1546
+    ],
+    "page_preview": "cache/codex/P12W2-Eli-approved-underwear-2026-12-13/page12-proposed.png",
+    "window_preview": "exports/P12W2-Eli-approved-underwear-2026-12-13/P12W2-approved-underwear-proposal.png",
+    "comparison": "cache/codex/P12W2-Eli-approved-underwear-2026-12-13/P12W2-before-vs-new.png",
+    "page_rgba_difference_bbox": [
+      1055,
+      90,
+      1516,
+      817
+    ],
+    "outside_W2_RGBA_exact": true,
+    "outside_W2_RGB_exact": true,
+    "reader_plan_reused": true,
+    "assets": [
+      {
+        "image": "04_objects/bedroom/foglar/P12W1-bedroom.png",
+        "sha256": "3b877e9d9fd2cf0d5cef1dc3ce65e1a999fe867d4cab5c9e3bfc62affcf26a4c"
+      },
+      {
+        "image": "04_objects/bedroom/foglar/P12W1-bedroom.png",
+        "sha256": "3b877e9d9fd2cf0d5cef1dc3ce65e1a999fe867d4cab5c9e3bfc62affcf26a4c"
+      },
+      {
+        "image": "04_objects/bedroom/foglar/P12W1-bedroom.png",
+        "sha256": "3b877e9d9fd2cf0d5cef1dc3ce65e1a999fe867d4cab5c9e3bfc62affcf26a4c"
+      },
+      {
+        "image": "04_objects/bedroom/foglar/P12W1-bedroom.png",
+        "sha256": "3b877e9d9fd2cf0d5cef1dc3ce65e1a999fe867d4cab5c9e3bfc62affcf26a4c"
+      },
+      {
+        "image": "04_objects/eli/foglar/P12W1-eli.png",
+        "sha256": "0a070272c24c1b7fbe5fc8520492c7a64e11aa4957f6ec1ebc8cb30f5b6fe97f"
+      },
+      {
+        "image": "04_objects/eli/foglar/P12W2-eli.png",
+        "sha256": "0452e5039b460433d65b587af9836b9afc3faba116efedd7326011dfb87dfc0b"
+      },
+      {
+        "image": "04_objects/backgrounds/corbusier/P12W3-backgrounds-06.png",
+        "sha256": "4f3626cab451eaefd1aa20e78c544b58d6d691576b1ad042ff49345c585dd7fd"
+      },
+      {
+        "image": "04_objects/kitchen/corbusier/P12W3-kitchen-02.png",
+        "sha256": "4126e7b7f2cce875ec7ed1c1f2ead59a55a2dce0de5c499c560f175fc6566690"
+      },
+      {
+        "image": "04_objects/eli/corbusier/P12W3-eli-06.png",
+        "sha256": "1a089a6cac366ac83d77f73892bebcb9e534de95ea20503fe8653ef1210f8a84"
+      },
+      {
+        "image": "03_composition/foglar/012_013/P12W4.png",
+        "sha256": "d26f847aad2f5ecef542b3c5cb0618ca2c30cf6076a37151f9ec2aa065448eeb"
+      },
+      {
+        "image": "03_composition/foglar/012_013/P12W5.png",
+        "sha256": "e2a8c25b9846e98342ac92cabc4141e116351591c50cb1f84952d8794ceaf302"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      },
+      {
+        "image": "04_objects/frames/storyboard/P12W1-frame.png",
+        "sha256": "4d882819d0100f5741bce58cb3da42f341ec901918b8f4b93ce7b5b837057ea3"
+      }
+    ],
+    "live_xml_changed_during_plan": false,
+    "final_window_visual_qa": "Inspected framed W2 and true old-vs-new comparison: coherent grip, new approved garments, frame and crop retained; other windows exact."
+  },
+  "controlled_after": {
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page12.xml": "ea0e6455e059a6d1dd39def7a322c5bc69eeba10be338b7dd3f26351b7140183",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/eli.yaml": "ac68cb51ff70d91425767107adc513707c90b8e6097b39441c9db01dc407e2d7",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/lineage.xml": "53452444fb134bf938b61f38ce64ff56a308b5fa6ce7319eed9de39769145a94",
+    "/Users/landrisek/workspace/graphic-novel/04_objects/eli/generations.xml": "b3b2d2273a388b873b7e9d5bb266052ceffe04c98cc046ab8d40995e868a1cc2",
+    "/Users/landrisek/workspace/graphic-novel/orchestrator/usage.json": "056462b5c3a60a72148b979f5237a5cfff6787ce5a76eb1bd839d306b9cf019a",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page20.xml": "6131b5714dc506d2662b9dec7be7b00a17c47537912e2b502606ee0c1d79c285",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page9.xml": "f2afb574e283c06baaef3afe38fd76334f276355d534a912be13d0e14e295770",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page8.xml": "f2bbc45dd48f00948afc884e42988f206325a7b9e35239bfce29bad1d5275581",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page18.xml": "a839c461d29e6b370919fd8e37f51861f3151c950553967c0a27b98f0faa1260",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page19.xml": "24609acd5e09bcf69dc61e8f1aea7f9251527321f4583a8ab8ebcf4cc21207b2",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page6.xml": "a75164c7ae6d269d369abc2ee759b8cecfff7962b81a9725f67dd615ee9c80fc",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page14.xml": "d4f7db6c3e264c062eb246c2040efd4878352535a7da295e7f25a62beb1636fb",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page15.xml": "b278399316027d0ebc7bd63e2b67b21e65a9bbb40055258b907a52cc882faffd",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page7.xml": "d1bbeff4eadb2f33c6a18862b1365acc2f82cede5a88623644256e66f6848081",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page5.xml": "41c5fc11b53d805fd6c6678308c9cd1eeb8c1959e3f5ff58840dabc25612d51c",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page17.xml": "5ea8f41717e5bfd81619261751b86d5dc159a40542b09fa9893023bbbc8a3fbd",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page16.xml": "d170327d48919ba28bb6ab1de5e98401933d90ddacc3aedebf65d16b2ee2eaf8",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page4.xml": "75b43e4cd6745c914c0401a6364d24584596a2f6cfba5de524585bfd7c5d46ba",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page0.xml": "a3b8be16563978b2d8f2508af44d9a61f4a74ea471372d78e29cfba48e96a7b6",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page13.xml": "e73e6be11dfadd92210b1a30acaf3df89de8ffa7d7ffe07a9b192b033b6af93a",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page1.xml": "719fce8ba5e0725ce2fdf7179946750aeef3f132c69bb9d44049c0c224ec5389",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page3.xml": "7d5c4b24c854ee28db6747261eaacd5cb2c16231d4847078b1518c5fdc8e5531",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page10.xml": "f9da0a75e415b2a97cd4eb971ed130f327afe30cea1018f6a61e1ac5bbd4da0f",
+    "/Users/landrisek/workspace/graphic-novel/02_pages/page2.xml": "c460f6b8eb91742a17060afe3df06109b72c1bb0ab6d6839ce17002df7b9744d"
+  },
+  "external_drift": {},
+  "source_inputs_unchanged": true
+}

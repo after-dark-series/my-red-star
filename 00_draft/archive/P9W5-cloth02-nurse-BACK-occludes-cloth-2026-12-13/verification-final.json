@@ -1,0 +1,353 @@
+{
+  "task": "P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13",
+  "status": "UNPLACED corrected rear-nurse two-layer proposal, not activated or author-approved final art",
+  "actual_MODEL_calls": 5,
+  "actual_direct_file_uses": 23,
+  "actual_LOCAL_white_bases": 2,
+  "guide03_is_real_MODEL_context_only": true,
+  "guide03_Daniel_not_used_in_final_pixels": true,
+  "selected_Daniel_native_and_white_exact": true,
+  "nurse_native_and_alpha_exact": true,
+  "no_native_pixel_or_part_edits": true,
+  "ORA_layer_count": 2,
+  "ORA_Daniel_member_byteexact": true,
+  "ORA_nurse_member_byteexact_rendering": true,
+  "ORA_reconstruction_RGBA_equals_merged": true,
+  "cloth_visibility_QA": {
+    "method": "manual conservative source cloth polygon, expanded4px; QA only, not a local editing mask or exact segmentation claim",
+    "source_polygon": [
+      [
+        998,
+        865
+      ],
+      [
+        943,
+        879
+      ],
+      [
+        855,
+        898
+      ],
+      [
+        804,
+        913
+      ],
+      [
+        753,
+        903
+      ],
+      [
+        740,
+        1010
+      ],
+      [
+        719,
+        1167
+      ],
+      [
+        798,
+        1188
+      ],
+      [
+        865,
+        1210
+      ],
+      [
+        978,
+        1218
+      ],
+      [
+        1035,
+        1208
+      ],
+      [
+        1040,
+        1110
+      ],
+      [
+        1046,
+        1044
+      ],
+      [
+        1023,
+        962
+      ],
+      [
+        1016,
+        912
+      ]
+    ],
+    "minimum_foreground_nurse_alpha_in_visible_ROI": 251,
+    "pixels_below_alpha245": 0,
+    "visual_QA": "rear head/neck/uniform, two gloves and one sponge, right-side abrasion washing, no visible towel edge in final close viewport; lower portion of scene outside viewport",
+    "coverage_scope": "within 900x1100 viewport; selected complete covered Daniel source retained behind nurse"
+  },
+  "contacts": [
+    {
+      "label": "sponge-owned-lower",
+      "nurse_source": [
+        364,
+        500
+      ],
+      "canvas": [
+        297.6899912656454,
+        762.0776134264105
+      ],
+      "Daniel_source": [
+        768,
+        762
+      ],
+      "nurse_RGBA": [
+        253,
+        253,
+        253,
+        253
+      ],
+      "Daniel_RGBA": [
+        237,
+        237,
+        237,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    },
+    {
+      "label": "upper-support-glove",
+      "nurse_source": [
+        430,
+        414
+      ],
+      "canvas": [
+        381.54172246467976,
+        723.8714990607115
+      ],
+      "Daniel_source": [
+        852,
+        724
+      ],
+      "nurse_RGBA": [
+        255,
+        255,
+        255,
+        253
+      ],
+      "Daniel_RGBA": [
+        255,
+        255,
+        255,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    }
+  ],
+  "controlled_baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [
+      {
+        "path": "02_pages/page20.xml",
+        "before": "4b6d69e1c2c6de529ffbbd1d1d24cdf15a6564bccc7ace880f5e8c94dea808b6",
+        "after": "a1a389e88ae918ad4de6f103195b040a252d15da2872273537002b080c9917b6",
+        "status": "concurrent external drift preserved; this task did not write this file"
+      },
+      {
+        "path": "00_draft/plot.md",
+        "before": "b1b66cb6753dea62f5db1fe2a1a8a6903f3cfefb2249a9dd41928f3e26bfc05a",
+        "after": "ae9776a496d6a08efcee5f2b541cf161cc91e37ece2ef8866338aa395140ebb5",
+        "status": "concurrent external drift preserved; this task did not write this file"
+      }
+    ],
+    "available_render_sources": []
+  },
+  "live_P9_page_exact": true,
+  "no_activation": true,
+  "no_new_live_snapshots": true,
+  "no_catalog_lineage_global_canon_or_usage_writes": true,
+  "no_effective_PPI_or_production_print_certification": true,
+  "no_restoration_of_cleanup_removed_rasters": true,
+  "native_sources": [
+    {
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-independent-native01.png",
+      "sha256": "9bfa07d294df314ffedec71e0867c1ee866f24c398e0514a8cca80e77f9036d7",
+      "exact": true
+    },
+    {
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-close-body-independent-native02.png",
+      "sha256": "de81129001323546e22d861e65833f4cee49dbf5e5bfd6f3e5a27691cda6974d",
+      "exact": true
+    },
+    {
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-over-shoulder-two-actor-layout-CONTEXT-native03.png",
+      "sha256": "db3b09b6aa9488a4a8dcfd378a821b859965ea7ab62890a921b987d00c93042f",
+      "exact": true
+    },
+    {
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-from-layout-independent-native04.png",
+      "sha256": "9fc3648a25f5009631dc274bfb954f786fc675b04947a28f842602802281202a",
+      "exact": true
+    },
+    {
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-foreshortened-arms-native05.png",
+      "sha256": "ccffd2e0f02441401571bca9c4451fc915ce04328730a336e055912ee6a2d367",
+      "exact": true
+    }
+  ],
+  "exports": {
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-selected-Daniel-EXACT-white-LOCAL02.png": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-selected-Daniel-EXACT-native02.png": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-nurse-BACK-white-LOCAL05.png": "8a010a9ae768f24a23667e56563e9567054479cbdf2f59a31d37dc29fa034fd8",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-Daniel-nurse-BACK-review05.png": "9e8ad2667bacc858bd7f8d898333ce5f26ca6d1ec1f7a0ed8bc06287fffa497d",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-Daniel-nurse-BACK-two-editable-layers05.ora": "1701d8c8cf83839bd586c3797fa1d665a0224e17c0ae464e62d260299e49db98",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-nurse-BACK-whole-transform-RENDERING05.png": "f5192e1d9c58a82878cacb1ff60e081a93c90e4e3e6803c1d2e6cbf0373e08d3",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-nurse-BACK-native05.png": "ccffd2e0f02441401571bca9c4451fc915ce04328730a336e055912ee6a2d367",
+    "exports/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-Daniel-nurse-BACK-two-layers-merged05.png": "216a7e958833b9b1254f46f2a2334c4e0e0653816f18ca35dab1a5e5d01b08af"
+  },
+  "limitations": [
+    "Independent nurse is newly generated, qualitative canon/likeness, not exact old native body/face",
+    "Whole nurse rendering uniform0.85 and28deg clockwise; close viewport ends1100px, full source canvases remain independently editable",
+    "Cloth polygon and contact assessment are manual QA, not calibrated clinical anatomy or segmentation"
+  ],
+  "all_23_actual_direct_input_files_exact_after_work": [
+    {
+      "attempt": 1,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-independent-native01.png",
+      "sha256": "9bfa07d294df314ffedec71e0867c1ee866f24c398e0514a8cca80e77f9036d7",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    },
+    {
+      "attempt": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 3,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    },
+    {
+      "attempt": 3,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 3,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 4,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 4,
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-over-shoulder-two-actor-layout-CONTEXT-native03.png",
+      "sha256": "db3b09b6aa9488a4a8dcfd378a821b859965ea7ab62890a921b987d00c93042f",
+      "exact": true
+    },
+    {
+      "attempt": 4,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 4,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 4,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    },
+    {
+      "attempt": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 5,
+      "path": "cache/codex/P9W5-cloth02-nurse-BACK-occludes-cloth-2026-12-13/P9W5-own-nurse15-BACK-from-layout-independent-native04.png",
+      "sha256": "9fc3648a25f5009631dc274bfb954f786fc675b04947a28f842602802281202a",
+      "exact": true
+    },
+    {
+      "attempt": 5,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 5,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 5,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    }
+  ],
+  "visual_final_review": "Inspected actual final exported 900x1100 white review: rear nurse, intact back/neck/uniform, sponge and support glove at right flank; cloth edge not visible; close crop to lower nurse torso. Original D/native source retained."
+}

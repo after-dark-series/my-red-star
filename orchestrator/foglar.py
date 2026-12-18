@@ -30,7 +30,8 @@ def style_bundle(root=ROOT):
         allowed = root/('04_objects' if relative.parts[0] == '04_objects' else 'prompts/references/foglar')
         if not path.is_relative_to(allowed):
             raise ValueError('Vzor Foglaru opouští adresář referencí.')
-        image = path.read_bytes()
+        from render.assets import resolve
+        image = resolve(root, path).read_bytes()
         if hashlib.sha256(image).hexdigest() != item['sha256']:
             raise ValueError('Obrazový vzor Foglaru se změnil bez nové verze standardu.')
         with Image.open(io.BytesIO(image)) as png:

@@ -1,0 +1,68 @@
+{
+  "task": "p18w2-daniel-imagen-regeneration-2026-12-18",
+  "prompt": "Use case: sketch-to-render. Regenerate ONE complete independent illustrated DANIEL from the actual selected OWN simplified storyboard in image1, keeping its current pose, clothes and simplified line choices. Image2 is FULL original tent_ink BLACK PEN STYLE ONLY; ignore its scene and people. Image3 is his OWN ORIGINAL20 adult18 canonical avatar for likeness/natural proportions ONLY; do not copy its standing pose, dark shorts or shoes.\nReproduce the concrete seated figure in image1: torso turned3/4 LEFT, rectangular glasses, loose dark WAVES, narrow fine original nose, clean-shaven face, ordinary slim soft adult build. Eyes LEFT to offscreen Petra, speaking with slightly open mouth. Sparse individual black chest hairs and old dry scuffs only on his RIGHT forearm/knee/shin.\nRIGHT own arm extends low LEFT with open upward palm. LEFT own elbow/forearm connects naturally to a relaxed hand hanging freely a few centimeters IN FRONT of the lap: neutral soft wrist, close gently curved fingers pointing down between the knees, back of hand toward viewer. The hand is not pressed against clothing, pinching or bracing. Keep this relaxed hand in the same central low position and keep the same existing clothing coverage behind it. BOTH knees bent and BOTH complete BARE feet on the same floor level.\nHe wears the same LONG oversized open black/white large-check plaid shirt borrowed from Spike, TWO flap chest pockets, rolled sleeves. TWO normal independent long front/side halves drape OUTSIDE hips and thighs toward cot sides. Retain the plain intact OPAQUE WHITE cotton briefs with the smooth minimally outlined construction already drawn in image1. Match the storyboard's simplified waistband/leg-opening linework, broad continuous opaque white fabric planes and relaxed hand in front; keep the clothing opaque underneath. No anatomy beneath clothing, new pouch modeling, added seam/folds or joined middle shirt apron/bib/triangle.\nVery CLEAN drawing: crisp deliberate BLACK contours, broad WHITE skin/fabric planes, few separate simple parallel black hatch strokes at neck/arm underside/knees. On the back of the hand use clean white skin, knuckle outlines and at most2-3 short shadow strokes. NO honeycomb/hexagonal/cellular mesh, mottled islands, lacy pores, stippling, dithering, gray fill, watercolor, photoreal skin, smudges or embossed texture. Do not cross tiny hatch strokes into a mesh. Keep deliberate LARGE cloth checks on the shirt. Neutral white, no paper tint.\nOne adult person ONLY: no other hands/person, cot/chair, props, floor/shadow, text, frame or balloon. Genuine transparent background/gaps, opaque WHITE figure interiors. EXACT same full square canvas, figure relative position/size/registration and complete hand/foot boundaries as image1. No zoom, crop, recentering, standing-avatar pose, whole-person rotation or added margin. Source logical1254square; requested actual native PNG2508x2508px/square1:1/600PPI, actual return/PPI measured separately. Native bytes/alpha will be preserved, no local bitmap retouching or headpaste.",
+  "draft": "Daniel18 sedí v dlouhé rozepnuté Spikeově kostkované košili a hladkých bílých neprůhledných slipech se zjednodušenými lemy. Levá vlastní ruka volně visí před klínem, měkké zápěstí a mírně pokrčené přiložené prsty zakrývají přední střed; netlačí na látku. Pravá dlaň nízko vzhůru doleva. Vlastní tvář20, jemný nos, hranaté brýle a volné tmavé vlny, obě bosé nohy na podlaze, staré oděrky jen vpravo. Bílé plochy a jednoduché černé šrafy.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-160.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/01bf11dabecb-p18w2-daniel-160.png",
+      "role": "actual-selected-OWN-illustrated-storyboard-current-pose-garment-construction",
+      "sha256": "01bf11dabecb168ad7a058915a75c285a0cce1a1ff75fa4bf36bb61d67dda1c2",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 897365
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "FULL-original-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "OWN-original20-canonical-identity-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "protected_checked_false": true,
+  "page_before_generation_sha256": "9e9656dd18f2f2517c8594d96f3a6f536588337854666daa1579121f928a19ea",
+  "author_exact_query": "Pregeneruj ho imagen",
+  "actual_current_storyboard_parent_is_LOCAL": true,
+  "no_old_whole_scene_inputs": true,
+  "output": "04_objects/daniel/storyboard/p18w2-daniel-170.png",
+  "render_locator": "04_objects/daniel/foglar/p18w2-daniel-170.png",
+  "native_sha256": "60a79b9b4b14247bbc0e2553d10865473cebe7a64a94ccebbf48080fbd0ada47",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-7db278d8-3947-41c4-9dbb-2dc4c0e9cb1c.png",
+  "actual_MODEL_calls": 1,
+  "actual_direct_files": 3,
+  "native_pixel_alpha_edits": 0,
+  "new_pixels_author_approved": false
+}

@@ -1,0 +1,256 @@
+{
+  "method": "builtin image_gen",
+  "actual_calls": 4,
+  "direct_input_files": 16,
+  "native_components": 20,
+  "accepted_P9W1_not_recounted": true,
+  "prompts": [
+    {
+      "window": "P9W2",
+      "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W2-Daniel-own15-sparse-ink-native04.txt",
+      "output": "04_objects/daniel/foglar/P9W2-daniel-own15-sparse-ink-native04.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W2-daniel-current-chest-hair-independent-native03.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W2-daniel-current-chest-hair-independent-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W2-1-P9W2-daniel-current-chest-hair-independent-native03.png",
+          "sha256": "05c9b6a13ba7f7563225c5fc352fd093b559c4425dc1ec823c8a52ca6d072841",
+          "bytes": 2104614,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W2-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W2-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W2-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W3",
+      "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W3-Daniel-own15-sparse-ink-native04.txt",
+      "output": "04_objects/daniel/foglar/P9W3-daniel-own15-sparse-ink-native04.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-1-P9W3-daniel-current-chest-hair-independent-native03.png",
+          "sha256": "823d4b6f58752abb50c48462c5b64932c17c998947b4e8535a4a56b0b9557827",
+          "bytes": 1102134,
+          "native_size": [
+            1295,
+            1215
+          ],
+          "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W3-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W4",
+      "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W4-Daniel-own15-sparse-ink-native04.txt",
+      "output": "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W4-1-P9W4-daniel-current-chest-hair-independent-native03.png",
+          "sha256": "83efafef0ad887886cfff53e698d04df65b579b79b49e2c60563173592eccc5a",
+          "bytes": 821700,
+          "native_size": [
+            1151,
+            1366
+          ],
+          "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W4-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W4-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W4-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+          "native_components": 1
+        }
+      ]
+    },
+    {
+      "window": "P9W5",
+      "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W5-Daniel-own15-sparse-ink-native04.txt",
+      "output": "04_objects/daniel/foglar/P9W5-daniel-own15-sparse-ink-native04.png",
+      "actual_parent": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+      "direct_inputs": [
+        {
+          "index": 1,
+          "path": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-1-P9W5-daniel-current-chest-hair-independent-native03.png",
+          "sha256": "309c0ddffb5dee0f9ed58a15285a556892a5574b0027664242af92b656d4528f",
+          "bytes": 816071,
+          "native_size": [
+            1152,
+            1365
+          ],
+          "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+          "native_components": 1
+        },
+        {
+          "index": 2,
+          "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+          "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+          "bytes": 1405290,
+          "native_size": [
+            1344,
+            1536
+          ],
+          "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+          "native_components": 2
+        },
+        {
+          "index": 3,
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "FULL actual original PEN technique only",
+          "native_components": 1
+        },
+        {
+          "index": 4,
+          "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+          "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-4-Daniel-approved15-own-head-native-crop01.png",
+          "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+          "bytes": 100468,
+          "native_size": [
+            260,
+            275
+          ],
+          "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+          "native_components": 1
+        }
+      ]
+    }
+  ],
+  "all_five_active_saved_paths": [
+    "04_objects/daniel/foglar/P9W1-daniel-own15-sparse-ink-native04.png",
+    "04_objects/daniel/foglar/P9W2-daniel-own15-sparse-ink-native04.png",
+    "04_objects/daniel/foglar/P9W3-daniel-own15-sparse-ink-native04.png",
+    "04_objects/daniel/foglar/P9W4-daniel-own15-sparse-ink-native04.png",
+    "04_objects/daniel/foglar/P9W5-daniel-own15-sparse-ink-native04.png"
+  ]
+}

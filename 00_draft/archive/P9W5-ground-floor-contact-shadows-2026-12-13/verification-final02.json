@@ -1,0 +1,70 @@
+{
+  "status": "PASS independent floor plus exact previous foreground",
+  "placement": "00_draft/archive/P9W5-ground-floor-contact-shadows-2026-12-13/placement-final02.json",
+  "actual_floor_model_calls": 2,
+  "actual_floor_direct_inputs": 6,
+  "source_native_floor_exact_from_builtin": true,
+  "original_Daniel04_nurse02_native_bytes_alpha_and_layout_exact": true,
+  "old_foreground_ORA_embedded_sources_equal_new": true,
+  "ORA_layer_count": 3,
+  "ORA_merged_RGBA_equals_stack": true,
+  "basin_contact_samples": [
+    {
+      "canvas_x": 1580,
+      "metal_bottom_y": 1505,
+      "floor_alpha_at_or_8px_below_bottom": [
+        224,
+        225,
+        233,
+        230,
+        217,
+        205,
+        192,
+        183,
+        191
+      ],
+      "max_floor_alpha": 233
+    },
+    {
+      "canvas_x": 1680,
+      "metal_bottom_y": 1505,
+      "floor_alpha_at_or_8px_below_bottom": [
+        243,
+        246,
+        244,
+        241,
+        236,
+        228,
+        213,
+        195,
+        189
+      ],
+      "max_floor_alpha": 246
+    },
+    {
+      "canvas_x": 1780,
+      "metal_bottom_y": 1501,
+      "floor_alpha_at_or_8px_below_bottom": [
+        224,
+        229,
+        238,
+        238,
+        225,
+        206,
+        199,
+        216,
+        235
+      ],
+      "max_floor_alpha": 238
+    }
+  ],
+  "all_old_sources_and_ORAs_retained": true,
+  "controlled_files_checked": 703,
+  "controlled_files_exact": true,
+  "external_drift_preserved_without_rewrite": [],
+  "live_XML_catalog_lineage_globalcanon_task_writes": 0,
+  "usage_file_task_writes": 0,
+  "new_snapshots": 0,
+  "activation": false,
+  "production_print_approval": false
+}

@@ -1,0 +1,38 @@
+{
+  "task": "P9W3-approved-Petra-partial-entry-canvas-2026-12-14",
+  "attempt": 1,
+  "author_request": "Ok zapni a vpravo od Petry bych dal ještě kus celty nedokonale uzavírající stan",
+  "prompt": "prompts/P9W3-approved-Petra-partial-entry-canvas-2026-12-14/01-independent-loose-canvas.txt",
+  "prompt_sha256": "c1f10a1d69396cc1e6cfb8f32dbe0bac95b1911553c9d89375bfc5d7cf5a8ed8",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+      "role": "exact AUTHOR-APPROVED current background PLACEMENT/ARCHITECTURE CONTEXT only, no character generation"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "role": "direct approved empty environment canvas material/attachment only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W3-approved-Petra-partial-entry-canvas-2026-12-14/canvas-footprint-GEOMETRY-ONLY01.png",
+      "sha256": "11b1ed821f9b7e5c9cf98e79369d42ef20dc9ddaa0ad1b6b75eb8e580c25e79c",
+      "role": "original PURE GEOMETRY placement guide; zero people pixels and zero MODEL preprocessing"
+    }
+  ],
+  "transparent_background": true,
+  "operation": "NEW independent canvas cutout; approved Petra/background stays exact underneath",
+  "previous_people_scene_inputs": true,
+  "previous_people_scene_role": "Exact newly AUTHOR-APPROVED current background is geometry/context ONLY, not edit parent or identity input; no people generated",
+  "other_people_trial_inputs": false,
+  "foreground_input": false,
+  "status": "successful builtin independent canvas cutout returned; staged review pending",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4
+}

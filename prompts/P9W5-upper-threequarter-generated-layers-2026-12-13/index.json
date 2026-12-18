@@ -1,0 +1,144 @@
+{
+  "task": "P9W5-upper-threequarter-generated-layers-2026-12-13",
+  "mode": "built-in image_gen then explicit cleaning Python",
+  "author_request": "Tříčtvrteční, rozděl na dvě vrstvy a odmaz horni linii slipů skillem a pythonem",
+  "method_correction": "že sestavíme nejdřív generátorem oddělený ty jejich vrstvy, ne takhle, aby měl ty kousance. Takže generátorem každou vrstvu samostatně a pak až použijeme Python na ten.",
+  "selected_parent": "cache/codex/P9W5-upper-standing-nurse-washes-flank-2026-12-13/P9W5-own-Daniel-standing-nurse-RIGHT-flank-three-quarter-native02.png",
+  "selected_parent_sha256": "e0163397d65e0d85ca314c46911faa18f87288763dee60a13171e06de76eaf19",
+  "python_cutout_method_rejected_and_NOT_input": true,
+  "calls": [
+    {
+      "attempt": 1,
+      "actor": "Daniel",
+      "prompt": "prompts/P9W5-upper-threequarter-generated-layers-2026-12-13/01-Daniel-only-complete-threequarter-native.txt",
+      "prompt_file_sha256": "d40d4aa4236095484e8f2cd931a8f87f799963b3d87f2e7452b20eb1655806b4",
+      "submitted_prompt_sha256": "105512b2969cd349bfb80786e86dff749f0968fcd540d316643420f9b153ff8a",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-upper-standing-nurse-washes-flank-2026-12-13/P9W5-own-Daniel-standing-nurse-RIGHT-flank-three-quarter-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-upper-standing-nurse-washes-flank-2026-12-13/P9W5-own-Daniel-standing-nurse-RIGHT-flank-three-quarter-native02.png",
+          "sha256": "e0163397d65e0d85ca314c46911faa18f87288763dee60a13171e06de76eaf19"
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f"
+        },
+        {
+          "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e"
+        }
+      ],
+      "status": "successful-unplaced",
+      "native_output": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-Daniel-threequarter-COMPLETE-independent-native01.png",
+      "native_sha256": "e92cbe0443f5f6b757034dc615e9aadd936833e312677cb59797187961c5c4d4",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-8e1dd322-3dfd-476d-9284-507a8f820026.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Complete own right torso outline and skin behind removed gloves/sponge, no holes; source native retained exact, no Python edits yet. Other regenerated pixels are not bit-identical to selected pair."
+    },
+    {
+      "attempt": 2,
+      "actor": "nurse",
+      "prompt": "prompts/P9W5-upper-threequarter-generated-layers-2026-12-13/02-nurse15-standing-ONLY-independent.txt",
+      "prompt_file_sha256": "b42074b29091f610175ea210e971ff46bbfe00273f814bd791cc0fbd9ca69709",
+      "submitted_prompt_sha256": "62d457d3546d867fe1fddd17427e87704c9754f6ca7f1bc733b8ad5d6fd16f18",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-upper-standing-nurse-washes-flank-2026-12-13/P9W5-own-Daniel-standing-nurse-RIGHT-flank-three-quarter-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-upper-standing-nurse-washes-flank-2026-12-13/P9W5-own-Daniel-standing-nurse-RIGHT-flank-three-quarter-native02.png",
+          "sha256": "e0163397d65e0d85ca314c46911faa18f87288763dee60a13171e06de76eaf19"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15"
+        },
+        {
+          "path": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-Daniel-threequarter-COMPLETE-independent-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-Daniel-threequarter-COMPLETE-independent-native01.png",
+          "sha256": "e92cbe0443f5f6b757034dc615e9aadd936833e312677cb59797187961c5c4d4"
+        }
+      ],
+      "status": "successful-unplaced",
+      "native_output": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-nurse15-standing-ONLY-independent-native02.png",
+      "native_sha256": "73bd913ae175b193189d95146f353eaf4a1c678b62b873c1a56c874949282b01",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-edc43755-ad56-4533-8546-2bdb52faa71c.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Actual independent own nurse15 upper standing layer, both own gloves/ONE sponge, no patient strip between hands (870,710 alpha0); native intact, no Python edits before this second generation."
+    }
+  ],
+  "activation": false,
+  "author_art_approval": false,
+  "page_placement_selected": false,
+  "production_print_approval": false,
+  "actual_calls": 2,
+  "actual_direct_image_uses": 9,
+  "review_status": "UNPLACED selected threequarter study now TWO separately generated complete upper actors; Python same-width upper waistband line erase after both actual model outputs; pending exact result review",
+  "final_preview": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-TWO-generated-layers-cleaned-white.png",
+  "review_preview": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-TWO-generated-layers-cleaned-review.png",
+  "checker_preview": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-TWO-generated-layers-cleaned-checker.png",
+  "separate_layers_proof": "cache/codex/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-generated-independent-layers-proof.png",
+  "two_layer_ORA": "exports/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-threequarter-GENERATED-two-layers-upper-line-cleaned.ora",
+  "Daniel_native_export": "exports/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-Daniel-threequarter-COMPLETE-independent-native01.png",
+  "nurse_native_export": "exports/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-nurse15-standing-ONLY-independent-native02.png",
+  "Daniel_cleaned_export": "exports/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-Daniel-upper-line-cleaned-PythonLOCAL02.png",
+  "nurse_white_export": "exports/P9W5-upper-threequarter-generated-layers-2026-12-13/P9W5-nurse15-independent-white-PythonLOCAL01.png",
+  "independent_actor_layers": true,
+  "editor_layer_count": 2,
+  "source_model_pixel_alpha_operations": 0,
+  "local_alpha_exact_to_each_own_MODEL": true,
+  "actual_local_white_base_operations": 2,
+  "actual_local_erase_operations": 1,
+  "actual_local_total_operations": 3,
+  "cleaning_skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "cleaning_skill_sha256": "01b7a8fe81c41aa702be94fdbc847bf50c29ec45beedad8fddbea97aa51f10b8",
+  "project_white_base_profile": "docs/ink-white-base-profile.json",
+  "project_white_base_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "actual_new_model_calls": 2,
+  "actual_new_direct_image_uses": 9,
+  "old_joined_upper_task_calls_not_recounted": [
+    3,
+    15
+  ],
+  "new_snapshots": 0,
+  "global_canon_changed": false,
+  "placement": "00_draft/archive/P9W5-upper-threequarter-generated-layers-2026-12-13/placement-final.json",
+  "latest_Python_followup_task": "prompts/P9W5-upper-threequarter-briefs-Python-2026-12-13/index.json",
+  "latest_Daniel_cleaned_export": "exports/P9W5-upper-threequarter-briefs-Python-2026-12-13/P9W5-Daniel-visible-briefs-removed-PythonLOCAL03c.png",
+  "latest_two_layer_ORA": "exports/P9W5-upper-threequarter-briefs-Python-2026-12-13/P9W5-threequarter-TWO-generated-layers-briefs-removed-Python.ora",
+  "current_page_use_after_author_Zapni": {
+    "page": "02_pages/page9.xml",
+    "window": "P9W5",
+    "approval": "00_draft/archive/P9W5-three-layer-author-approved-2026-12-13/approval.json",
+    "verification": "00_draft/archive/P9W5-three-layer-author-approved-2026-12-13/verification-final.json",
+    "scope": "Only approved exact joint Petra+tent, regenerated Daniel and independent nurse native02; no approval of superseded sources or new outward-speaking variant",
+    "actual_new_model_calls": 0,
+    "original_actual_creation_counts_unchanged": true
+  }
+}

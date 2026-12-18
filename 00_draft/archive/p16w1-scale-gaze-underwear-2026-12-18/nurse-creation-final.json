@@ -1,0 +1,106 @@
+{
+  "task": "p16w1-scale-gaze-underwear-2026-12-18",
+  "subject": "nurse",
+  "stage": "final",
+  "page": 16,
+  "window": 1,
+  "output": "04_objects/nurse/foglar/p16w1-nurse-20.png",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "nurse",
+    "state": "authored",
+    "draft": "Zdravotnice (18 let) klečí u lehátka, trup doleva. Hlava mírně zvednutá, oči téměř vodorovně doleva k Danielovým očím, ne na kleštičky. Vlastní pravá rukavice drží kleštičky s vatou proti jeho pravému boku; levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty pod kolena, vyhrnuté rukávy, kapsy, zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní tvář a hladké tmavé vlasy v nízkém drdolu podle kánonu. Bez pacienta a prostředí ve vrstvě.",
+    "storyboard": {
+      "width": 1294,
+      "height": 1216,
+      "image": "04_objects/nurse/storyboard/p16w1-nurse-20.png",
+      "entities": [
+        {
+          "id": "nurse",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1294,
+          "height": 1216,
+          "pose": "kneeling",
+          "facing": "left"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku nurse (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1294 × 1216 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 1035 × 973 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nZdravotnice (18 let) klečí u lehátka, trup doleva. Hlava mírně zvednutá, oči téměř vodorovně doleva k Danielovým očím, ne na kleštičky. Vlastní pravá rukavice drží kleštičky s vatou proti jeho pravému boku; levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty pod kolena, vyhrnuté rukávy, kapsy, zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní tvář a hladké tmavé vlasy v nízkém drdolu podle kánonu. Bez pacienta a prostředí ve vrstvě.\nPŘÍLOHY:\n1. nurse-final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. nurse-final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. nurse-final-03-canon-nurse.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nUse case: identity-preserve / ONE independent transparent character from actual illustrated storyboard. Image1 is the ONLY pose/layout/gaze drawing. Preserve its exact framing, full body and limb/prop landmarks at coherent uniform size; do not recompose to fill blank regions. Image2 FULL original tent_ink STYLE ONLY, use sparse BLACK contours, quiet WHITE planes and few directional short hatches, no engraving/no photorealistic gray gradients. Image3 OWN canonical character identity only. Actual references use the author-selected scene wardrobe without changing global shirtless20 identity policy.\nGENUINE transparent surrounding canvas and gaps; opaque white skin/clothing interiors, no white rectangle or matte halo. No scene, bed, pillow, other people, text, frame or watermark. Exactly ONE adult18 person and only their own held props. Entire full own figure inside canvas; do not crop feet/hands. Native output dimensions and requested600PPI above are requirements, not proof; do not upscale smaller raster.\nCritical: eye pupils look SCREEN-LEFT nearly horizontally, just2degrees DOWN to offscreen patienteyes; chin slightly lifted and sideprofile same as new storyboard. Do not look at forceps or viewer. Keep the actual storyboard head/neck/body registration, RIGHTglove/forceps/cotton leftmost point, LEFTglove/bowl lowerleft, own lowbun/aquilineface and belowknee opaque shirt dress/rolledsleeves/cross/belt/socks/canvas shoes. No patient or borrowed limb.",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/6fd5e462544548db940c7ebd1f18040bdd365ba3e1dd876e41323607ba97a18c/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "6ecf17b836a25412a226f76bbbbd12eeebe2e1c814e52d0bb4ee5000806c7e82",
+      "bytes": 1734430,
+      "native_size": [
+        1294,
+        1216
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/nurse/foglar/canon-nurse.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-final-03-canon-nurse.png",
+      "role": "avatar:nurse",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "bytes": 1531714,
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "requested_resolution": {
+    "output_px": [
+      1035,
+      973
+    ],
+    "achieved_ppi": 600
+  },
+  "actual_model_calls": 1,
+  "actual_MODEL_parent": "04_objects/nurse/storyboard/p16w1-nurse-20.png",
+  "actual_parent_sha256": "6ecf17b836a25412a226f76bbbbd12eeebe2e1c814e52d0bb4ee5000806c7e82",
+  "transparent_background": true,
+  "old_finished_scene_attached": false,
+  "scene_local_wardrobe_avatar": "04_objects/nurse/foglar/canon-nurse.png",
+  "global_creation_policy_unchanged": true,
+  "status": "generated-working-first-window-review",
+  "native_sha256": "411c23383fdb3ea7c883c1e943a46ef82495e111f1593a33d16860e9f1a741e3",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-a7020b4f-f5eb-41ef-bb93-c9604d2c860a.png",
+  "native_bytes_alpha_immutable": true,
+  "native_pixel_edit_resample_headpaste": false,
+  "whole_XML_registration": {
+    "x": 556,
+    "y": 585,
+    "scale": 0.4,
+    "rotation": 0
+  },
+  "placement_PPI": 750.0,
+  "new_pixels_author_approved": false,
+  "requested_pixels_not_proof_of_actual_return": true,
+  "qualitative_QA": "Own canon likeness, simple tent_ink and complete adult anatomy; Daniel opaque white briefs; nurse lifted head and reciprocal gaze, own hand/forceps/bowl contact. Drawing is a model redraw; pose/likeness/gaze are qualitative, not exact pixel invariants."
+}

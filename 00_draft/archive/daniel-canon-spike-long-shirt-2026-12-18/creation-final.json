@@ -1,0 +1,62 @@
+{
+  "task": "daniel-canon-spike-long-shirt-2026-12-18",
+  "stage": "final",
+  "prompt": "Use case: sketch-to-render. Create ONE COMPLETE INDEPENDENT DANIEL WARDROBE CANON figure from his actual illustrated storyboard image1. Image2 full original tent_ink BLACK pen style only. Image3 is his OWN exact current adult18 canonical20 identity and natural body only, NOT its dark shorts or different wardrobe. No other person's identity input.\nFollow the actual new storyboard's standing pose, all complete owned hands/feet and garment construction. Daniel wears Spike's borrowed black/white large-check shirt with TWO flap chest pockets and rolled sleeves. It is comfortably oversized, visibly LONG ON DANIEL: ordinary front halves and back hem to MID-THIGH,10-15cm below briefs leg openings. Two normal separate front plackets run from collar to each side's own lower corner, hang vertically BESIDE the hips/thighs; fully UNBUTTONED down the middle. White opaque ordinary cotton BRIEFS clearly visible in the center, waistband and both normal leg openings intact. No dark shorts, extra towels or center fabric panel. No bib/apron shape, joined lap cloth, third middle flap, or pointed extension hanging between the legs. Long shirt side/back coverage must look like a real men's borrowed shirt, not a waist-length shirt or skirt.\nSole Daniel20 likeness: strong rectangular dark glasses, own loose dark WAVES and smooth clean-shaven face, ordinary slim soft adult build, natural adult proportions/head size, fine sparse individual BLACK chest hairs center/periareolar visible through open shirt. Keep existing small dry RIGHT forearm/knee/shin scuffs; no new injuries. Neutral FRONT entire figure, both empty OWN hands hang relaxed just clear of shirt sides, all fingers fully in frame, BOTH BARE feet complete. No posing for underwear, no intimate anatomy underneath clothing drawn, no other person, scene, furniture, text, frame or extra head.\nOpaque neutral WHITE figure/cloth interiors, BLACK living pen/large white planes/selective sparse hatching. Genuine TRANSPARENT background and gaps, no white matte, no floor shadow, cream tint or gray airbrush. Native bytes/alpha will be preserved exactly, no local pixel edit or headpaste.\nPIXEL CONTRACT: logical reference grid follows the actual storyboard, distinct from actual return. Requested native PNG2048x3072px, portrait2:3,600PPI at planned canonical reference size. Full hair-to-toes figure and exact relative registration, no crop/zoom/additional margins/upscaling/resampling. Actual returned dimensions and sampling measured separately.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/canon-daniel-spike-shirt.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/daniel-canon-spike-long-shirt-2026-12-18/inputs/659a15fe1e50-canon-daniel-spike-shirt.png",
+      "role": "selected-real-illustrated-wardrobe-storyboard",
+      "sha256": "659a15fe1e50dac739fe53a04650942fe4ac90640127cd27554642de07b06f98",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1460583
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/daniel-canon-spike-long-shirt-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-pen-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/daniel-canon-spike-long-shirt-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "sole-own-Daniel20-identity-body",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2048,
+    3072
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/foglar/canon-daniel-spike-shirt.png",
+  "native_sha256": "c5e180a9a901983c1d3f399521c57ac65be21c168c3344f7a40e3b411eaa083a",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-141e95f4-c434-4d0b-a3a3-4c159fadae05.png",
+  "actual_native_file_uses": 3,
+  "native_pixel_alpha_edits": 0,
+  "exact_new_pixels_author_approved": false
+}

@@ -8,10 +8,19 @@ import xml.etree.ElementTree as ET
 from .composition import PREFIX, path_style, select_path
 
 
+def retained(root):
+    """Legacy readers remain available; this project can disable page history."""
+    from pathlib import Path
+    import yaml
+    path = Path(root)/'orchestrator/creation-policy.yaml'
+    policy = yaml.safe_load(path.read_text()) if path.is_file() else {}
+    return (policy or {}).get('retain_composition_snapshots', True) is not False
+
+
 def read(node, identifier):
     from . import xml
     xml.check(node, ['source', 'sha256', 'unknown', 'derivedFrom'],
-              ['geometry', 'description', 'camera', 'scene', 'generation'])
+              ['geometry', 'description', 'camera', 'scene', 'generation', 'creation'])
     source = node.get('source', '')
     if not source.startswith(PREFIX) or select_path(source) != source:
         raise ValueError('Snapshot vyžaduje kanonickou cestu kompozice.')
@@ -54,9 +63,18 @@ def write(parent, identifier, record):
     return node
 
 
-def find(panel, source, sha256=None):
+def find(panel, source, sha256=None, *, root=None):
+    if root is not None and not retained(root):
+        return None
     source = PREFIX + source.removeprefix(PREFIX)
-    matches = [n for n in panel.findall('generation/composition/snapshot') if n.get('source') == source]
+    def same_source(value):
+        if value == source:
+            return True
+        if root is None:
+            return False
+        from .assets import relocated
+        return relocated(root, value.removeprefix(PREFIX)) == relocated(root, source.removeprefix(PREFIX))
+    matches = [n for n in panel.findall('generation/composition/snapshot') if same_source(n.get('source', ''))]
     if sha256 is not None and matches:
         matches = [n for n in matches if n.get('sha256') == sha256]
         if not matches:
@@ -68,7 +86,7 @@ def capture(root, document, identifier, entry, output):
     """Freeze enabled generation inputs and reserve one library output per object."""
     from . import xml
     frozen = {k: deepcopy(entry[k]) for k in
-              ('Window', 'Description', 'Camera', 'Objects', 'Composition', 'References') if k in entry}
+              ('Window', 'Creation', 'Description', 'Camera', 'Objects', 'Composition', 'References') if k in entry}
     frozen['Output'] = PREFIX + output.relative_to(root).as_posix()
     style = path_style(frozen['Output'])
     occupied = {n.get(field).removeprefix(PREFIX) for n in document.iter()
@@ -87,7 +105,7 @@ def capture(root, document, identifier, entry, output):
         number = 1
         while True:
             suffix = '' if number == 1 else f'-{number:02d}'
-            relative = f'04_objects/{subject}/{style}/{identifier}-{subject}{suffix}.png'
+            relative = f'04_objects/{subject}/{style}/{identifier.lower()}-{subject}{suffix}.png'
             if relative not in occupied and not xml.confined(root, relative).exists() and not (root/relative).is_symlink():
                 break
             number += 1
@@ -104,6 +122,9 @@ def capture(root, document, identifier, entry, output):
                        'Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje '
                        'a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. '
                        'Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.'})
+        if entry.get('Creation'):
+            from orchestrator.creation_inputs import member_recipe
+            layers[-1]['Instruction'] = member_recipe(entry['Creation'], name)['draft']
     if layers:
         frozen['Decomposition'] = {'Canvas': 'composition', 'Background': '#00FF00', 'Layers': layers}
     return frozen
@@ -111,12 +132,15 @@ def capture(root, document, identifier, entry, output):
 
 def record(root, document, identifier, output, frozen, *, derived_from=None):
     """Only a successful generation may bind its captured inputs to returned bytes."""
+    if not retained(root):
+        return None
     panel = document.find(f"windows/window[@id='{identifier}']")
     composition = panel.find('generation/composition')
     if composition is None:
         composition = ET.SubElement(panel.find('generation'), 'composition')
     source = PREFIX + output.relative_to(root).as_posix()
-    value = {'Source': source, 'Sha256': hashlib.sha256(output.read_bytes()).hexdigest(), 'Entry': frozen}
+    from .assets import resolve
+    value = {'Source': source, 'Sha256': hashlib.sha256(resolve(root, output).read_bytes()).hexdigest(), 'Entry': frozen}
     existing = [n for n in composition.findall('snapshot')
                 if (n.get('source'), n.get('sha256')) == (source, value['Sha256'])]
     if existing:

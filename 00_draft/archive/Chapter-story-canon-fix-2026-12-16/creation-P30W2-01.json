@@ -1,0 +1,91 @@
+{
+  "key": "P30W2",
+  "window": "P30W2",
+  "author_exact": "Oprav to",
+  "operation": "builtin EDIT actualwholeparent",
+  "actual_MODEL_parent": "03_composition/foglar/030_031/P30W2-existing-art-LOCAL-reference-before-canon-fix01.png",
+  "prompt": "prompts/Chapter-story-canon-fix-2026-12-16/P30W2-EDIT-01.md",
+  "prompt_sha256": "651a85cb3f7323059a4039e317ea79d601d7c3b5f7974bdb3c8d995b208f974e",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/030_031/P30W2-existing-art-LOCAL-reference-before-canon-fix01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P30W2-01-1-P30W2-existing-whole-art-LOCALref01.png",
+      "sha256": "eee82917c38d33dec54d545361fdaf7e8b9ad16e573ad2949a1a198905af7dc6",
+      "native_size": [
+        758,
+        713
+      ],
+      "bytes": 616193,
+      "role": "ACTUAL WHOLE edit parent: reference-only rendering of documented existing art layers; not a new identity board",
+      "native_components": 1,
+      "source_alias_record": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/parent-alias-P30W2.json"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P30W2-01-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "CURRENT ownD WHOLE+SAME2",
+      "native_components": 2
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P30W2-01-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "native_size": [
+        557,
+        1000
+      ],
+      "bytes": 469896,
+      "role": "CURRENT ownA WHOLE+SAME2",
+      "native_components": 2
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/Chapter-completion-ENV-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P30W2-01-4-Chapter-completion-ENV-native01.png",
+      "sha256": "d512ca18ac3bdbccd259aa3751a84a6a1ab60fb850aff14537c3e99850b5ec33",
+      "native_size": [
+        1672,
+        941
+      ],
+      "bytes": 3248213,
+      "role": "Same original enclosed cottage/shed/pump/tree context ONLY; no recamera or extra people",
+      "native_components": 1
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P30W2-01-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN1 mandatory PRIMARY technique",
+      "native_components": 1
+    }
+  ],
+  "actual_input_files": 5,
+  "component_sources": 7,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "working_integration_authorized": true,
+  "exact_new_pixels_author_reviewed": false,
+  "original_existing_art_preserved": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "03_composition/foglar/030_031/P30W2-story-canon-fix-native01.png",
+  "sha256": "82d6cd1ddd95a30f8e1458e56521e2687ef443ede0238df621a1f14286e04ce9",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-76931675-2738-459d-a487-2b3072d9ae80.png",
+  "actual_MODEL_calls_this_native": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false
+}

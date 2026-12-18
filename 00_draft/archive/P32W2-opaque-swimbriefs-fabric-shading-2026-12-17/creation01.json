@@ -1,0 +1,89 @@
+{
+  "task": "P32W2-opaque-swimbriefs-fabric-shading-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Stínování o pod slipami jako by byli průhledné",
+  "interpretation": "Correct see-through-looking swimbrief shading: matte opaque white fabric/no internal body contours, minimal seam wrinkles. Same fully swimwear-clothed hug, fallen towel and geometry. Accepted06 ACTIVE/bookending unchanged; new12 UNPLACED.",
+  "operation": "builtin whole-scene EDIT exact lastshown UNPLACED11 actual parent: opaque white swimbrief fabric/no see-through body shading, restrained seam folds",
+  "actual_MODEL_parent": "03_composition/foglar/032_033/P32W2-next-lowered-bath-sheet-back-thighs-embrace-native11.png",
+  "prompt": "prompts/P32W2-opaque-swimbriefs-fabric-shading-2026-12-17/01-opaque-white-swimbrief-fabric-no-anatomy-shading-edit.txt",
+  "prompt_sha256": "86b1ccf8bccda26100e814955a73075b24d7995d6d565e71e873e58593ed6455",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-lowered-bath-sheet-back-thighs-embrace-native11.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/_local_assets/03_composition/foglar/032_033/P32W2-next-lowered-bath-sheet-back-thighs-embrace-native11.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-opaque-swimbriefs-fabric-shading-2026-12-17/inputs/01-1-P32W2-next-lowered-bath-sheet-back-thighs-embrace-native11.png",
+      "role": "ACTUAL whole EDIT parent: exact lastshown UNPLACED11. Correct only the white swimbrief material rendering to solid opaque fabric with restrained edge folds, no underlying anatomy shading",
+      "sha256": "6a6f59b26fd564059d9a69ebfdebd1ef680e75abe86a60ca9f54616520285033",
+      "bytes": 2723674,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-opaque-swimbriefs-fabric-shading-2026-12-17/inputs/01-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Daniel A WHOLE plus SAME native head;2components identity/build and fullbody proportions only, not reference clothing/pose",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ]
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-opaque-swimbriefs-fabric-shading-2026-12-17/inputs/01-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Adela A WHOLE plus SAME native head;2components identity/build and fullbody proportions only, not reference clothing/pose",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ]
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-opaque-swimbriefs-fabric-shading-2026-12-17/inputs/01-4-tent_ink.png",
+      "role": "FULL ACTUAL ORIGINAL PEN, PRIMARY technique authority including figure/cloth strokes; no copying its cast/action/tent/paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 6,
+  "new_reference_board_or_preprocess_MODEL_calls": 0,
+  "prior_calls_NOT_recounted": true,
+  "whole_model_shared_cloth_change_no_original_hidden_pixel_recovery_claim": true,
+  "additional_variant_not_live_replacement": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "03_composition/foglar/032_033/P32W2-next-opaque-swimbriefs-fabric-shading-native12.png",
+  "sha256": "d2ca9300953007d2dafb6ee73a5df7a6475fcf5d7db1e6d2f63d910a297cac06",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a274bd-33e9-75e0-a597-d57e4ef3a2f4/exec-b1dbbfa0-ede3-4405-ba20-897d34095ef6.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "UNPLACED-face-to-face-lap-hug-candidate-for-author-review",
+    "qualitative": "Native12 viewed: white swimbriefs now matte opaque with broad quiet unbroken WHITE central/rear cloth panel, only restrained folds from waistband/leg seams, previous skin-like contour shading removed. Same recognizable cut/waistband and normal exterior garment shape. Own visibly white-swimwear-clothed couple, gentle mutual lap hug, four legs/grounded feet, Adela inner knees mildlyapart/LEFTanklet and fuller calves, fallen towel RIGHT stool-floor and room retained qualitatively. No pixel-identical preservation claim for whole MODEL edit; oldRIGHTscuffs/LEFTclean continuity qualitative.",
+    "limits": "Visual qualitative role/pose/support/anatomy/likeness/cloth check, not calibrated biomechanics/stool capacity/cm or hidden anatomy/otherperson-background pixel identity. New UNPLACED next moment, not replacement of P32W3 bookending. Whole MODEL output immutable/no production pixel-alpha cleanup/resampling/headpaste."
+  }
+}

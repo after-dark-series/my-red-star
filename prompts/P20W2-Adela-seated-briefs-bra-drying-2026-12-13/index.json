@@ -1,0 +1,23 @@
+{
+  "tool": "builtin image_gen",
+  "actual_requests_this_task": 2,
+  "actual_direct_file_uses_this_task": 7,
+  "actual_total_family_requests": 5,
+  "actual_total_family_direct_file_uses": 16,
+  "requests": [
+    {
+      "number": 4,
+      "direct_files": 3,
+      "prompt": "04-seated-crossed-legs-upper-body-drying.txt",
+      "result": "returned native04; author accepts seated form, then requests05"
+    },
+    {
+      "number": 5,
+      "direct_files": 4,
+      "prompt": "05-same-seated-pose-opaque-towel-coverage.txt",
+      "result": "returned native05; full chest/pelvis towel coverage, unplaced"
+    }
+  ],
+  "previous_original_history": "prompts/P20W2-Adela-towel-drying-2026-12-13/index.json",
+  "evidence": "00_draft/archive/P20W2-Adela-seated-briefs-bra-drying-2026-12-13/verification-final.json"
+}

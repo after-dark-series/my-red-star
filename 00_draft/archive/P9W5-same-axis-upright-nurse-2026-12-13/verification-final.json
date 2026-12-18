@@ -1,0 +1,185 @@
+{
+  "task": "P9W5-same-axis-upright-nurse-2026-12-13",
+  "status": "UNPLACED same-axis upright rear nurse02 proposal, author exact review pending",
+  "actual_MODEL_calls": 2,
+  "actual_direct_file_uses": 10,
+  "actual_LOCAL_white_bases": 1,
+  "selected_Daniel_native_and_white_byteexact": true,
+  "nurse_native_and_alpha_exact": true,
+  "all_actual_input_and_output_files_exact": true,
+  "all_Daniel_owned_alpha32_inside_viewport": true,
+  "all_Daniel_original_rows_retained": true,
+  "Daniel_only_view_matches_source_rendering_RGBA_exact": true,
+  "ORA_editable_art_layers": 2,
+  "ORA_Daniel_source_PNG_byteexact_and_nurse_rendering_PNG_byteexact": true,
+  "ORA_reconstruction_RGBA_equals_merged": true,
+  "whole_uniform_nurse_scale_and_integer_translations_only": true,
+  "native_resampling": 0,
+  "native_pixel_or_part_edits": 0,
+  "same_axis_QA": {
+    "method": "manual approximate torso/waist centerlines, not calibrated anatomy/perspective",
+    "Daniel_source_waist_axis_x": 875,
+    "nurse_source_waist_axis_x": 630,
+    "Daniel_canvas_axis_x": 425,
+    "nurse_canvas_axis_x": 448.77990430622015,
+    "manual_axis_delta_x": 23.779904306220146
+  },
+  "cloth_visibility_QA": {
+    "method": "manual conservative source cloth polygon expanded4px; QA only, not a local editing mask or calibrated segmentation",
+    "source_polygon": [
+      [
+        998,
+        865
+      ],
+      [
+        943,
+        879
+      ],
+      [
+        855,
+        898
+      ],
+      [
+        804,
+        913
+      ],
+      [
+        753,
+        903
+      ],
+      [
+        740,
+        1010
+      ],
+      [
+        719,
+        1167
+      ],
+      [
+        798,
+        1188
+      ],
+      [
+        865,
+        1210
+      ],
+      [
+        978,
+        1218
+      ],
+      [
+        1035,
+        1208
+      ],
+      [
+        1040,
+        1110
+      ],
+      [
+        1046,
+        1044
+      ],
+      [
+        1023,
+        962
+      ],
+      [
+        1016,
+        912
+      ]
+    ],
+    "minimum_foreground_nurse_alpha_in_visible_ROI": 249,
+    "pixels_below_alpha245": 0,
+    "uncovered_bbox": null,
+    "claim": "Visual foreground occlusion assessed in final image; no claim of exact cloth segmentation or edited cloth pixels"
+  },
+  "contact_limit": "Working forearm/hand/sponge naturally occluded in depth. No fabricated visible glove/sponge contact sample or calibrated contact assertion.",
+  "visual_QA": "Upright own rear nurse centered in front of Daniel lower trunk/pelvis; Daniel face visible above. Exact complete Daniel source remains separately editable, no tissue erased. Newly generated nurse pixels qualitative identity/anatomy, not author-approved final art.",
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "no_activation_new_snapshots_catalog_lineage_globalcanon_usage_writes": true,
+  "no_restoration_of_cleanup_removed_rasters": true,
+  "no_effectivePPI_or_production_print_certification": true,
+  "inputs": [
+    {
+      "attempt": 1,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+      "sha256": "bbfa22234713b423ec1b6e4b5e46d0726f64e78818ccff29e92535d88c288a77",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 1,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-close-arm-native01.png",
+      "sha256": "59d1d3ab1f408867b784ba5a05314030171801b343d6a5e853e98ea3fd4b6c19",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+      "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+      "exact": true
+    },
+    {
+      "attempt": 2,
+      "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+      "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+      "exact": true
+    }
+  ],
+  "exports": {
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-nurse-same-axis-white-LOCAL02.png": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-same-axis-review02.png": "05d518e2d0fa07dbdbafe62aafe66ec51db54c642320d66d9c913114ce0ab101",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-selected-Daniel-EXACT-white-LOCAL02.png": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-nurse-same-axis-native02.png": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-same-axis-two-layers-merged02.png": "268cc009bfdf956ba24f414d96c4aa98ff0409325af0bb59165d65462f504a98",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-selected-Daniel-EXACT-native02.png": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-nurse-same-axis-whole-uniform-RENDERING02.png": "17f070cc67bc0c25ea09eb2db0a61dd430afaa1c278318039ddafd6f3a5afedc",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-same-axis-two-editable-layers02.ora": "54652c30ff33ceecc812cdec4fe4a3ac14e91b38a082efc791a29e29bfc89198",
+    "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-Daniel-alone-full-original-crop-review.png": "2595de4bcf392fe8a6425f7eaf8d46d35b9e72ee9090e6a947ec4faf2b44c65b"
+  },
+  "actual_final_export_visually_inspected": true,
+  "visual_final_observation": "Nurse upright directly in front of Daniel trunk/pelvis, approximate axes425 and448.78 within24px. Daniel face above remains visible, clothing towel edge not visible. Left working forearm/glove/sponge naturally hidden by own body, right arm continues below frame. Source Daniel complete and separately editable, source nurse complete and native immutable; whole uniform nurse rendering only."
+}

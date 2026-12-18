@@ -1,0 +1,42 @@
+{
+  "task": "P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11",
+  "type": "LOCAL deterministic Python cleaning, not MODEL",
+  "source_parent": "cache/codex/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/P9W2-smooth-taut-opaque-briefs-alternative-native02.png",
+  "source_parent_sha256": "a4ad386d2ad2f2d88e5eb423c6e35dac56ea9c9b124a3b5b5d1b841b9e5c2009",
+  "source_creation_record": "00_draft/archive/P9W2-tight-cut-in-briefs-alternative-TEMP-2026-12-10/creation02.json",
+  "output": "cache/codex/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/P9W2-smooth-briefs-topmost-line-erased-PythonLOCAL01.png",
+  "output_sha256": "704da152b2d196911267e08a575b07f91a1a12a1237c54e701950271fdda4a25",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "source_grid_and_alpha_exact": true,
+  "source_resampled": false,
+  "actual_model_calls": 0,
+  "actual_model_input_images": 0,
+  "actual_LOCAL_erase_operations": 1,
+  "recipe": "00_draft/archive/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/cleaning-recipe01.json",
+  "target_mask": "cache/codex/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/P9W2-topmost-line-target-native01.png",
+  "protection_mask": "cache/codex/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/P9W2-topmost-line-protect-native01.png",
+  "effective_mask": "cache/codex/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/P9W2-topmost-line-effective-native01.png",
+  "lower_line_verification_mask": "cache/codex/P9W2-smooth-briefs-topmost-line-cleaning-TEMP-2026-12-11/P9W2-topmost-line-lower-line-guard-native01.png",
+  "skill": "/Users/landrisek/.codex/skills/cleaning/SKILL.md",
+  "skill_sha256": "5c65963ce2b2c883241d64cc3c4ebeabc0922ed33f7289642819da4915fb9e64",
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "changed_pixels": 478,
+  "changed_bbox": [
+    538,
+    672,
+    705,
+    688
+  ],
+  "outside_effective_native_mask_exact": true,
+  "lower_line_and_existing_shading_unchanged": true,
+  "all_protected_original_pixels_exact": true,
+  "no_entire_waistband_removal_or_new_shadow_or_anatomy": true,
+  "preview_only": true,
+  "activation": false,
+  "global_canon_promotion": false
+}

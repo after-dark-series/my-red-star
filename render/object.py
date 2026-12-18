@@ -13,7 +13,7 @@ STANDARD_FIELDS = {"version", "kind", "position", "anchor", "scale", "rotation_d
                    "opacity", "flip_x", "flip_y", "blend_mode", "clip", "clip_polygon", "clip_regions",
                    "clip_feather_px", "gaussian_blur_px", "blur_under_px", "native_size",
                    "notes", "image", "png_path", "id", "disabled", "nine_slice", "description", "description_enabled",
-                   "silhouette_fill", "silhouette_alpha_gain", "brightness"}
+                   "silhouette_fill", "silhouette_alpha_gain", "brightness", "creation"}
 
 
 def number(value, name, *, minimum=None, maximum=None):
@@ -265,6 +265,10 @@ class RenderObject:
         if not isinstance(notes, str):
             raise ValueError("notes must be a string")
         return self._set("notes", notes)
+
+    def set_creation(self, value):
+        from .creation import validate
+        return self._set('creation', validate(value))
 
     def set_properties(self, **properties):
         """Inline effects (effect/corner_crumple) and production notes as Python values."""

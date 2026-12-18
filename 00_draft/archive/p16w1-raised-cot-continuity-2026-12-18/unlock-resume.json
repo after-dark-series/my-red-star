@@ -1,0 +1,15 @@
+{
+  "same_existing_explicit_authorization": true,
+  "separate_API_unlock": true,
+  "reason": "Resume the same authorized layout after a read-only pre-publication check; intermediate finally block safely re-protected the unchanged scene. No added model call or new permission inferred.",
+  "before": {
+    "revision": "cbaf5e4c615ca09ac8d38102c60dac8ed4e310525974d862e77ae2f1944a98b0",
+    "protected": true,
+    "protected_assets": 9
+  },
+  "after": {
+    "revision": "48d2a6d6e53108779d226ee927839af115e14e40559a60a70241ee1d872dca5e",
+    "protected": false,
+    "protected_assets": 0
+  }
+}

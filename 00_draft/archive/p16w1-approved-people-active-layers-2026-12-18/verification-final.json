@@ -1,0 +1,86 @@
+{
+  "status": "PASS_ACTIVE_FOUR_INDEPENDENT_LAYERS",
+  "page": 16,
+  "window": 1,
+  "mode": "layers",
+  "active_units": {
+    "backgrounds": {
+      "key": "P16W1-backgrounds-decomposition-80",
+      "image": "04_objects/backgrounds/foglar/p16w1-backgrounds-80.png",
+      "sha256": "9f13202c4bd98ed3a312f704ce1fae0f58562087e94eef0bd12281053e821b83",
+      "placement": {
+        "x": "280.78260869565",
+        "y": "82",
+        "scale": "0.917763157894737",
+        "rotation": "0"
+      },
+      "minimum_effective_ppi": 326.7902274641955
+    },
+    "petra": {
+      "key": "P16W1-petra-decomposition-100",
+      "image": "04_objects/petra/foglar/p16w1-petra-100.png",
+      "sha256": "a063ea1663a2cdd0423ec80a447dfcffe61f840d835940e6bfaafebca603e132",
+      "placement": {
+        "x": "1014.99313501144",
+        "y": "117.792763157895",
+        "scale": "0.578190789473684",
+        "rotation": "0"
+      },
+      "minimum_effective_ppi": 518.7384044526902
+    },
+    "daniel": {
+      "key": "P16W1-daniel-underwear-gaze-current",
+      "image": "04_objects/daniel/foglar/p16w1-daniel-60.png",
+      "sha256": "9d4898f71c9eabca9aabeb9084372b8d4835d668a0a798a5938e5825f244650e",
+      "placement": {
+        "x": "230.30563501144",
+        "y": "416.983552631579",
+        "scale": "0.770921052631579",
+        "rotation": "12"
+      },
+      "minimum_effective_ppi": 389.1534391534392
+    },
+    "nurse": {
+      "key": "P16W1-nurse-decomposition-100",
+      "image": "04_objects/nurse/foglar/p16w1-nurse-100.png",
+      "sha256": "c8abfac2ee392da709fec8e04f5b8192d4ea721499552db153aae56c546342b2",
+      "placement": {
+        "x": "455.15760869565",
+        "y": "285.743421052632",
+        "scale": "0.780098684210526",
+        "rotation": "0"
+      },
+      "minimum_effective_ppi": 384.404636459431
+    }
+  },
+  "Petra_and_nurse_exact_approved_native": true,
+  "Petra_short_skirt_no_pixel_edits": true,
+  "existing_Daniel60_reused_unchanged": true,
+  "Daniel_not_generated_or_extracted_or_retried": true,
+  "background80_actual_empty_native_reused_unchanged": true,
+  "whole_shared_composition_OFF_BOTH_retained": true,
+  "all_other_old_variants_OFF_BOTH_retained": true,
+  "prior_whole_overlay_masks_retired_for_independent_Petra": [
+    "P16W1-petra-decomposition-100"
+  ],
+  "Petra_behind_cot_via_XML_clip_only": true,
+  "only_whole_uniform_XY_scale_rotation_and_scene_occlusion": true,
+  "native_edit_crop_resample_headpaste": false,
+  "new_MODEL_calls": 0,
+  "new_LOCAL_illustrated_art": 0,
+  "prior_calls_NOT_recounted": true,
+  "old_actual_creation_inputs_provenance_unchanged": true,
+  "outside_W1_RGBA_exact": true,
+  "W2_XML_and_render_nodes_exact": true,
+  "all_other_pages_at_fresh_publication_exact": true,
+  "all_old_source_bytes_exact": true,
+  "registry_usage_policy_canons_graphs_exact": true,
+  "new_registry_rows": 0,
+  "new_snapshots_or_archived_XML": 0,
+  "print_approval": false,
+  "guard": "PASS",
+  "lettering_words_font_size_and_shape_native_exact_only_X_shift_40px": true,
+  "page16_before_sha256": "d2e7932ebefe0f3a8453ac4c74c5fb2bdffffa27fa04e6a1dfba2549d53800f5",
+  "page16_after_sha256": "707885d2ecbcbf2ea5b51a7a4ee573fac308d1f556647fcd383e39b53beec662",
+  "06_print_and_review_match_actual_current_XML": true
+}

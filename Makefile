@@ -11,6 +11,19 @@ export RUFF_CACHE_DIR := $(CURDIR)/cache/ruff
 cache-migrate:
 	@.venv/bin/python -m scripts.cache
 
+.PHONY: purge purge-plan purge-apply purge-status
+purge:
+	@.venv/bin/python -m scripts.purge run
+
+purge-plan:
+	@.venv/bin/python -m scripts.purge plan
+
+purge-apply:
+	@.venv/bin/python -m scripts.purge apply
+
+purge-status:
+	@.venv/bin/python -m scripts.purge status
+
 MASK_PAGE ?= all
 .PHONY: masks
 masks:
@@ -64,6 +77,8 @@ help:
 	  '  make background  Remove a green background; input/output in .env.' \
 	  '  make slicer      Prepare/stitch ImageGen tiles; SLICER_ARGS="prepare|assemble|repair ...".' \
 	  '  make clean       Remove generated PNG files from 06_print/.' \
+	  '  make purge       Run the complete safe maintenance policy; report remaining/review/deferred files.' \
+	  '  make purge-plan|purge-apply|purge-status  Inspect, apply a frozen plan, or read the last result.' \
 	  '  make test        Run all component tests (Python and Marker JavaScript).' \
 	  '  make test-render|test-marker|test-orchestrator|test-scripts|test-server  Test one component.' \
 	  '  make test-browser-install  Install pinned Playwright and Chromium once.' \

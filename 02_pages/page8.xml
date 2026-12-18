@@ -1,270 +1,771 @@
 <?xml version='1.0' encoding='utf-8'?>
 <page id="page8" version="2" width="1748" height="2480" dpi="300" status="generated">
   <printQuality minimumPpi="300" reservePpi="600" generationPpi="600">
-    <asset sha256="4591f4410cf72d501d151b8328df3027bf100cbb3d10e57b326157c1741a91d0" image="04_objects/tent/foglar/P5W3-tent-04-white-LOCAL01.png" operation="observed" evidence="00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-01.json" width="1294" height="1216" samplesX="1" samplesY="1" />
-    <asset sha256="6f682928f8719949605c1d184a494249754ccde32270f4253a678fa900e3a586" image="04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03-white-LOCAL01.png" operation="observed" evidence="00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-02.json" width="1024" height="1536" samplesX="1" samplesY="1" />
-    <asset sha256="9bfd1fc47b3c7090c5015386be75864a3e7e37230fb4495ba72c27c7a6803a93" image="04_objects/petra/foglar/P5W3-petra-04-white-LOCAL01.png" operation="observed" evidence="00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-03.json" width="1294" height="1216" samplesX="1" samplesY="1" />
-    <asset sha256="8f9828726d38f5bbce53116db8c125aac9aeee3a673ded8e5b49747b52161a0f" image="04_objects/nurse/foglar/P5W5-nurse14-01-white-LOCAL01.png" operation="observed" evidence="00_draft/archive/P7-apology-P8-restore-2026-12-06/white-base-04.json" width="1293" height="1216" samplesX="1" samplesY="1" />
-    <asset sha256="cadbeec99a5089d54750d2c34a5681ec29ffe6bb8da1994d05d563a405f968a8" image="03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png" operation="observed" evidence="00_draft/archive/P7-apology-P8-restore-2026-12-06/P8W1-assembly01.json" width="766" height="721" samplesX="1" samplesY="1" />
-  <asset sha256="e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169" image="04_objects/backgrounds/foglar/paper-warm.png" operation="fit" evidence="procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail" width="3496" height="4960" returnedWidth="3496" returnedHeight="4960" samplesX="1" samplesY="1" />
-    
-<asset sha256="cc92eca4a71097ef0f59b674363b8036b0096a6676c412f96673f1f6987edf5d" image="04_objects/bublina/foglar/P5W5-bublina-02.png" operation="observed" evidence="direct-native-geometric-rasterization-at-2x; no source resampling" width="768" height="1040" returnedWidth="768" returnedHeight="1040" samplesX="1" samplesY="1" />
-    
-<asset sha256="d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9" image="04_objects/frames/storyboard/rectangle-04.png" operation="fit" evidence="native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation" width="3232" height="1490" returnedWidth="3232" returnedHeight="1490" samplesX="1" samplesY="1" />
-    
-</printQuality>
-  <story format="markdown" status="generated"># Omluva
+    <asset sha256="c6a24ab7e7f319cc43528ebcdd046b843dc8491019389160a64bca9fecaa570a" image="03_composition/foglar/002_003/P2W1-current-Petra03-Daniel03-Spike03-stubble-group-09.png" operation="observed" evidence="00_draft/storyplot/P2W1-current-canonical-stubble-trio-2026-11-28-09/creation.json" width="1024" height="1536" returnedWidth="1024" returnedHeight="1536" samplesX="1" samplesY="1" />
+    <asset image="03_composition/foglar/002_003/P4W1-current-Daniel14-Petra03-Spike03-trio-12.png" sha256="719916d8728128000ada3feb0f3f5a6cca7c59a433ff505359c85324633ad81f" width="1024" height="1536" samplesX="1" samplesY="1" operation="observed" evidence="builtin-native-transparent-joined-trio-direct-current-canon; no production resize-retouch-alpha-repair" />
+    <asset sha256="60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b" image="03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png" operation="fit" evidence="Actual built-in native01 byteexact; prompts/P7W1-tent-ink-definition-2026-12-10/index.json; activation0MODEL/no resampling" width="1294" height="1216" returnedWidth="1294" returnedHeight="1216" samplesX="1" samplesY="1" />
+    <asset sha256="7cffcee0c7b340f108d15178467f99f31d289f9247c4fea01cb1d1240746b79b" image="03_composition/foglar/004_005/P7W2-Spike-relaxed-shirt-help-native01.png" operation="fit" evidence="Actual immutable builtin native, previous creation01 counted once; activation0MODEL" width="1295" height="1215" returnedWidth="1295" returnedHeight="1215" samplesX="1" samplesY="1" />
+    <asset sha256="3bf6678c54c63d7285672c49636c51859b1953ae56f58c5f0f96ef4aa86923bc" image="03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7.json; inherited source sampling, no new MODEL" parentSha256="0008087165fde0f46c7cf73d8ceb10952860ddd4a64d78d36f1e9ac5e33661c7" width="1293" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="267085c1a7e5b74d5f60b1e17002163b5567207af68ec00cdd8933886d7c06de" image="03_composition/foglar/008_009/P8W2-Daniel-adopted-chest-hair-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/bf3d364b360833864d7cf48a3dbe92715ca5a4f6f9ad8564e68e5af53f698e96.json; inherited source sampling, no new MODEL" parentSha256="bf3d364b360833864d7cf48a3dbe92715ca5a4f6f9ad8564e68e5af53f698e96" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="7f8eb2a4cd286aa46f41d1eb92502e2f09385094dac602c8a4f56fcf97a11cf0" image="03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png" operation="observed" evidence="00_draft/archive/P8-P9-economical-Daniel-2026-12-17/creation-P8W2.json" width="1293" height="1216" returnedWidth="1293" returnedHeight="1216" samplesX="1" samplesY="1" />
+    <asset sha256="6e11825781e68cf2f659adfb3f24777de83439f75c0c6502cc5cd7cf13f6078c" image="04_objects/backgrounds/foglar/P8W1-background-medical-independent-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/b9a505d71b32bffb639ba9b64eb3e20896fa4593a478f927b265bc35ebe0c6cb.json; inherited source sampling, no new MODEL" parentSha256="b9a505d71b32bffb639ba9b64eb3e20896fa4593a478f927b265bc35ebe0c6cb" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="8cdb68edf1215acaa9c2702ccb1e1c0e1397b072445f4622b52fe7c4a22ec33c" image="04_objects/backgrounds/foglar/P8W2-background-medical-independent-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/1f73226ebea76fffaf7d4c5d43715bbf5097d8eaa37d5c0e929f09a28c79347f.json; inherited source sampling, no new MODEL" parentSha256="1f73226ebea76fffaf7d4c5d43715bbf5097d8eaa37d5c0e929f09a28c79347f" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169" image="04_objects/backgrounds/foglar/paper-warm.png" operation="fit" evidence="procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail" width="3496" height="4960" returnedWidth="3496" returnedHeight="4960" samplesX="1" samplesY="1" />
+    <asset sha256="1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25" image="04_objects/backgrounds/neutral/paper-white.png" operation="fit" evidence="procedural-constant-white-native-grid; no-interpolation; not-illustration-detail" width="1580" height="1490" returnedWidth="1580" returnedHeight="1490" samplesX="1" samplesY="1" />
+    <asset sha256="ae4bf724f96436e3dbb1e8be19076d05725a34cc517f28ec42d642874928b58e" image="04_objects/bublina/foglar/P2W2-bublina02.png" operation="fit" evidence="deterministic-native-geometric-rasterization-at-600ppi" width="636" height="364" returnedWidth="636" returnedHeight="364" samplesX="1" samplesY="1" />
+    <asset sha256="5b7cbb560013b8fe2280e385f286cabfad93e1f681b6f17bc2fc32a9afca0257" image="04_objects/bublina/foglar/p8w2-bublina-02.png" operation="fit" evidence="deterministic-native-geometric-rasterization-at-600ppi" width="466" height="396" returnedWidth="466" returnedHeight="396" samplesX="1" samplesY="1" />
+    <asset sha256="e4e6e1e6c11ed3d49536a32cd29bed0b5bcf9347b51409941b30f69ac2fa15c9" image="04_objects/bublina/foglar/p8w2-bublina-03.png" operation="fit" evidence="Actual procedural600-grid native tails and same SVG construction, zero MODEL" width="568" height="408" returnedWidth="568" returnedHeight="408" samplesX="1" samplesY="1" />
+    <asset sha256="285102df12bb7440aaa6efb587b16dca81d41f470e73dede9627bbd815196358" image="04_objects/daniel/foglar/P8W1-Daniel-approved15-migration-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/c0af78eb02856ff3567bc2b2c45522e97636bd5fa120ea00c3fc41f568fc87a2.json; inherited source sampling, no new MODEL" parentSha256="c0af78eb02856ff3567bc2b2c45522e97636bd5fa120ea00c3fc41f568fc87a2" width="1293" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="d9b6a58c571e7077943c033fe217100951e6f92ee13999bc6a0ca4922e7f6065" image="04_objects/daniel/foglar/p8w2-daniel.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/3259b4f1d597097f2c4725649a35a2ed2e224d12acca55cef9bde6814521a030.json; inherited source sampling, no new MODEL" parentSha256="3259b4f1d597097f2c4725649a35a2ed2e224d12acca55cef9bde6814521a030" width="1024" height="1536" samplesX="1" samplesY="1" />
+    <asset sha256="cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0" image="04_objects/frames/storyboard/film-C-border-600-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d.json; inherited source sampling, no new MODEL" parentSha256="a1c2bdfb5c2f3429e25341d78572fd1c03fa27296472118f0ed13bd1a64ccd3d" width="3216" height="2496" samplesX="1" samplesY="1" />
+    <asset image="04_objects/frames/storyboard/film-C-perforation-600.png" sha256="d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5" width="48" height="24" samplesX="1" samplesY="1" operation="observed" evidence="procedural-vector-frame-raster-grid-600ppi" />
+    <asset sha256="f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49" image="04_objects/frames/storyboard/rectangle-03.png" operation="observed" evidence="current-file-grid; historical-resampling-unknown" width="1611" height="768" samplesX="1" samplesY="1" />
+    <asset sha256="7499ac48fb54b2390359eb3d635d253e7913c64907b9b7f28a8e8eeb29937f12" image="04_objects/nurse/foglar/P8W2-nurse-medical-independent-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/ab822a9e8f5e4bbfa4678e9e3401dc60345a4483c50876d8e168f896d9e6569c.json; inherited source sampling, no new MODEL" parentSha256="ab822a9e8f5e4bbfa4678e9e3401dc60345a4483c50876d8e168f896d9e6569c" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42" image="04_objects/plachta/foglar/p8w1-plachta.png" operation="fit" evidence="decoded-api-response-and-pipeline-transform" width="1536" height="1024" returnedWidth="1536" returnedHeight="1024" samplesX="1" samplesY="1" />
+    <asset sha256="2a23a94870c5468fa5f1d6d182e79556660392de355afdf40772f108d390ff02" image="04_objects/plachta/foglar/p8w1-plachta-02.png" operation="registered-extraction" evidence="verified-parent-and-decoded-extraction-response" parentSha256="8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf" width="1536" height="1024" returnedWidth="1536" returnedHeight="1024" samplesX="1" samplesY="1" apiWidth="1536" apiHeight="1024" sourceX0="0.0" sourceY0="0.0" sourceX1="1536.0" sourceY1="1024.0" />
+    <asset sha256="abeef66245eb6d9bf7a375cce8ea7d8193dbf35959bbd407f0176762806f3ace" image="04_objects/spike/foglar/P8W1-spike-medical-independent-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/d8d5209a7120868227b4b9c924058205ee99ea21d58533679d14523dfa89021b.json; inherited source sampling, no new MODEL" parentSha256="d8d5209a7120868227b4b9c924058205ee99ea21d58533679d14523dfa89021b" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="17863d08f8967d321760ed464acb1b820eb218f5391685c501bc1a4a969b407c" image="04_objects/spike/foglar/P8W2-spike-medical-independent-native01-white-base-LOCAL01.png" operation="observed" evidence="deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/85b55501d0aa66c2af0bd4f3bf17ad82b607f0835e1e30acd580e0f410669b40.json; inherited source sampling, no new MODEL" parentSha256="85b55501d0aa66c2af0bd4f3bf17ad82b607f0835e1e30acd580e0f410669b40" width="1294" height="1216" samplesX="1" samplesY="1" />
+    <asset sha256="80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8" image="04_objects/tent/foglar/P2W1-tent-02.png" operation="fit" evidence="decoded-api-response-and-pipeline-transform" width="1536" height="1024" returnedWidth="1536" returnedHeight="1024" samplesX="1" samplesY="1" />
+    <asset sha256="742481923dc3c7bc976bcbd8c792e2f2723e0d88bb9b39321d319aae2483c9e8" image="04_objects/petra/foglar/p8w1-petra-04.png" operation="observed" evidence="00_draft/archive/petra-clean-face-2026-12-18/p8w1-petra-final-creation.json; actual built-in native bytes+alpha unchanged; requested native and actual native measured separately" width="1151" height="1367" returnedWidth="1151" returnedHeight="1367" samplesX="1" samplesY="1" />
+    <asset sha256="25fd02cd576ac30e42c42a2a043c2e9a7a6bc027904c5981f8bab6e5483bcb84" image="04_objects/petra/foglar/p8w2-petra-03.png" operation="observed" evidence="00_draft/archive/petra-clean-face-2026-12-18/p8w2-petra-final-creation.json; actual built-in native bytes+alpha unchanged; requested native and actual native measured separately" width="1293" height="1216" returnedWidth="1293" returnedHeight="1216" samplesX="1" samplesY="1" />
+  </printQuality>
+  <story format="markdown">2026-12-14 — AKTUÁLNÍ TYKÁNÍ SESTRY:
+P7W5 — nurse: Tak, soudružko. Od někoho, kdo studuje bakalářský obor na zdravotnické škole, bych čekala, že bude kamarádům pomáhat, a ne je mrzačit. Za trest mi pomůžeš s ošetřením, ať vidíš následky svých činů.
 
-Po krátkém „Omlouvám se, Petro.“ na konci předchozí strany Daniel přiznává: „Choval jsem se jako blbec.“ Petra a zdravotnice ho poslouchají v téže stanové ošetřovně. Spike je mimo obraz.</story>
-  <windows status="generated">
+PŘEDCHOZÍ POPIS A HISTORIE:
+2026-12-08 — AKTUÁLNÍ: Petra ve všech právě upravených oknech této strany odpovídá vlastnímu kánonu03 v tmavé sukni a pionýrském šátku. Dějová gesta a potřebné držené oděvy zachované, noční staré kraťasové zadání překonané pouze pro Petru.
+
+
+2026-12-04 — AKTUÁLNÍ SCHVÁLENÉ P4W5: autor „Pouzi a pokradu“ schvaluje přesně předloženého samostatného celého Spikea01 s kratším účesem04, neutrálním zavřeným výrazem a pozorností ke zdravotnici vpravo. Obě vlastní paže má volně dole a ruce prázdné; svlečená košile zůstává na původní lavici. Nativní PNG/alpha a celé uniformní umístění [261.347410066508, 1722.970744680851, 0.3357712765957446] / rotation0 / původní clip a pořadí přesné. Původní02 nyní OFF, nový01 ON v obou režimech. Daniel14 se založenými vlastními pažemi, Petra, zdravotnice, stan/nábytek/papír/rám a TŘI původní repliky včetně obrysů/fontů/textxy zachované. P4W1 ACTIVE07, P4W2 ACTIVE09, P4W3 ACTIVE11 a P4W4 ACTIVE14 zůstávají přesné. Vybraný celkový náhled je pravdivý LOCAL XML render skutečných vrstev včetně textu/rámu, nikoli nová MODEL scéna nebo primární plochá kresba. Globální HEAD04/BODY03 beze změny. 00_draft/storyplot/P4W5-Spike-short-hair-approved-2026-12-04-16/approval16.json
+
+
+2026-12-03 — AKTUÁLNÍ SCHVÁLENÉ P4W4: autor „ok a dalsi“ schvaluje přesně předloženého samostatného celého Spikea02 s kratším účesem04, hlavou/okem natočenými na blízký Danielův obličej a oběma vlastníma rukama držícíma jedinou svlečenou bílou košili. Nativní PNG/alpha a celé uniformní umístění [1225.0887119005015, 976.5373831775701, 0.24866488651535382] / rotation0 / původní clip a pořadí přesné. Původní02 nyní OFF, nový gaze02 ON v obou režimech. Daniel/Petra/zdravotnice, jejich vlastní kontakty, stan/nábytek/papír/rám a původní bublina „Okamžitě zpátky, mladá dámo!“ včetně fontů/textxy zachované. P4W1 ACTIVE07, P4W2 ACTIVE09 a P4W3 ACTIVE11 zůstávají přesné. Vybraný celkový náhled je pravdivý LOCAL XML render skutečných vrstev včetně textu/rámu, nikoli nová MODEL scéna nebo primární plochá kresba. Globální HEAD04/BODY03 beze změny. 00_draft/storyplot/P4W4-Spike-gaze-approved-2026-12-03-14/approval14.json
+
+
+2026-12-03 — AKTUÁLNÍ SCHVÁLENÉ P4W3: autor „Pouzi a pokracuj“ schvaluje přesně předloženou celou propojenou dvojici Daniel15/Spike kratší účes04 a jedinou svlékanou bílou košili. Daniel vlastní levou rukou ukazuje doleva, pravá zůstává dolů ve zbytku pravého rukávu; Spike oběma vlastníma rukama uvolňuje stejnou košili. Nativní PNG/alpha a celé uniformní umístění [97.84944336913077, 973.0523647446303, 0.48184069836413596] / rotation0 / původní clip a pořadí přesné. Původní dvojice14/03 OFF, nová15/04 ON v obou režimech. Petra/zdravotnice, jejich vlastní kontakty, stan/tábor/nábytek/papír/rám a obě původní bubliny „Co se vlastně stalo?“ / „Petra mě shodila.“ včetně fontů/textxy zachované. P4W1 ACTIVE07 a P4W2 ACTIVE09 přesné. Vybraný celkový náhled je pravdivý LOCAL XML render skutečných vrstev včetně textu/rámu, nikoli nová MODEL scéna nebo primární plochá kresba. Globální kánony beze změny. 00_draft/storyplot/P4W3-Spike-short-hair-approved-2026-12-03-11/approval11.json
+
+
+2026-12-03 — AKTUÁLNÍ SCHVÁLENÉ P4W2: autor „Použij ho v P4W2 a pokračuj na P4W3.“ schvaluje přesně předloženého samostatného celého Spikea01 s kratším účesem04, neutrálním zavřeným výrazem a vlastní levou rukou na zátylku. Nativní PNG/alpha a celé uniformní umístění [1050.602533293943, 177.54808733353002, 0.315281471257586] / rotation0 / původní clip a pořadí přesné. Původní05 nyní OFF, nový01 ON v obou režimech. Daniel/Petra/zdravotnice, jejich vlastní kontakty, stan/nábytek/papír/rám a obě původní bubliny „Jak ti je?“ / „Ty na mě nemluv.“ včetně fontů/textxy zachované. P4W1 zůstává schválené ACTIVE07. Vybraný celkový náhled je pravdivý LOCAL XML render skutečných vrstev včetně textu/rámu, nikoli nová MODEL scéna nebo primární plochá kresba. Globální HEAD04/BODY03 beze změny. 00_draft/storyplot/P4W2-Spike-short-hair-approved-2026-12-03-09/approval09.json
+
+
+2026-12-03 — AKTUÁLNÍ SCHVÁLENÉ P4W1: autor „Použij ho v P4W1 a pokračuj na P4W2.“ schvaluje přesně předloženou celou propojenou trojici01: současný Daniel15 s hranatými brýlemi, Petra03 v krátké tmavé sukni a Spike s kratším účesem04/tělem03. Celý native1024×1536RGBA a stejné x84/y190/uniform0.31/rotation0/clip/order. Původní12 zůstává OFF, nový01 ON v obou režimech. Stan/židle/stolek/přední plachta/rám/papír přesné; jiné okno se tímto nemění. Vybraný obraz je bajtově přesný alias téhož existujícího MODEL-native soufiguří, nikoli nová kresba celého stanu. Globální kánony a skutečné předchozí tvorbové historie zachované. Bez nové generace/retuší nebo tiskového schválení. 00_draft/storyplot/P4W1-Spike-short-hair-approved-2026-12-03-07/approval07.json
+
+# V ošetřovně — příprava
+
+Pracovní scénář druhé stránky v pěti oknech, čtených po řádcích zleva doprava. První čtyři okna jsou ve dvou sloupcích; závěrečné široké P2W5 slučuje původní W5 a W6 přes celou spodní řadu. Malá mocenská hra je součást autorského zadání: Daniel přibarvuje bolest a bezmocnost, aby před zdravotnicí zhoršil Petřinu pozici. Očekává, že Petra bude pokárána, a když se to stane, spokojeně přihlíží. Uloženou pomoc zatím chápe jako její trest, jehož je sám vítězem. Poranění pravého boku a pravé nohy je skutečné a jeho rozsah se nemění. Daniel zůstává v kraťasech a botách. Konkrétní repliky a gesta jsou pracovní návrh; smíření přijde později.
+
+## P2W1 — Přes práh
+
+Petra a Spike přivádějí ještě oblečeného Daniela do stanu. Petra ho podpírá zleva, vyšší Spike zprava. Daniel má paže přes jejich ramena a soustředí se na každý krok. Potrhané oblečení, sedřený pravý bok a pravá noha navazují na pád z kola. Zdravotnice přichází za nimi a ještě není v záběru. Beze slov. Petra má bílou košili se šátkem a krátkou tmavou sukni; Daniel vlastní měkkou tvář/rozcuchané vlasy podle současného kánonu14 a celé výrazné černé hranaté brýle, potrhanou světlou košili a tmavé kraťasy. Vyšší atletický Spike má károvanou košili, světlé kraťasy a krátké tečkované strniště.
+
+## P4W2 — před svědkem, současná Petra03 se sukní
+
+P4W2 — autorem schválená současná Petra03 má vlastní světlý nízký vlnitý culík/tvář/štíhlé proporce, bílou dvoukapsovou košili s vyhrnutými rukávy, šátek, pásek a souvislou tmavou áčkovou sukni nad koleny, bílé plátěné boty. Předklání se k Danielovi s oběma vlastníma rukama na vlastních kolenou, jemně znepokojeným pohledem doprava nahoru a mírně pootevřenými rty. Stále říká „Jak ti je?“; Daniel odpovídá „Ty na mě nemluv.“. Ostatní postavy, jejich vlastní kontakty, stan/nábytek/props, všechny původní bubliny/slova/fonty/textxy/rám/pořadí přesné. Všichni18letí. Přesná nativní1024x1536RGBA kresba01 a whole uniform915.3618036328124,229.1451560937499/.28663195312500006 z náhledu beze změny. StaršíPetra02 vypnutá historie. Vybraná kompozice je poctivý LOCAL XMLrender skutečných vrstev, nikoli nová modelová kompozice/avatar nebo tiskové schválení.
+
+## P4W3 — ať to slyší, současná Petra03 se sukní
+
+P4W3 — autorem schválená Petra03 odchází původním levým vchodem. Vlastní světlý nízký vlnitý culík/tvar hlavy/štíhlé proporce, bílá košile s vyhrnutými rukávy/šátek/pásek a souvislá tmavá áčková sukně nad koleny, bílé plátěné boty. Pohled zezadu mírně zleva, hlava vlevo ve směru odchodu, vlastní dvě prázdné ruce/obě celé nohy/boty, levý krok ven a pravá pata vzadu. Stejná celá nativní1024x1536RGBA kresba01 a uniform139.51404382470116,1037.5412350597608/.1454183266932271 z posledního náhledu beze změny. StaršíPetra02 i její vlastní optická kontura07 jsou vypnuté a zachované jako historie; nová postava používá jen vlastní nativní perokresbu. Ostatní lidé/kontakty/tábor za vchodem/stan/nábytek/props/původní bubliny/slova/fonty/textxy/rám/pořadí přesné. Všichni18letí. Vybraná kompozice je poctivý LOCAL XMLrender skutečných vrstev, nikoli nová modelová kompozice/avatar nebo tiskové schválení.
+
+## P2W4 — Ještě neodcházej
+
+Košile je dole; Daniel podle současného celého kánonu14 s výraznými černými hranatými brýlemi dál stojí u lehátka v poškozených kraťasech a botách. Vlastní levou dlaň má na lehátku, pravou paži u stehna; stejné suché odřeniny zůstávají na jeho pravé straně. Spike drží oděv stranou. Zdravotnice si natahuje rukavice a zavolá ke vchodu: „Okamžitě zpátky, mladá dámo!“ Petra se zastaví a otočí. Danielův výraz na okamžik povolí a koutkem úst probleskne uspokojení: zdravotnice ji zadržela. Důvod ještě nevyslovila, Daniel si ho vykládá ve svůj prospěch. Spike nyní používá schválený vlastní03 se strništěm a velkým kárem. Vlastními dvěma rukama drží jednu již plně svlečenou potrhanou prostou bílou Danielovu košili bez kára.
+
+## P2W5 — Peskování Petry
+
+Široké okno spojuje původní W5 a W6. Petra po návratu od vchodu vysvětlí: „On nás špehoval. A ještě mě urážel.“ Daniel zdravotnici připomene: „A teď se kvůli ní skoro nemůžu hnout.“ Zdravotnice Petru důrazně pokárá: „Od někoho, kdo studuje bakalářský obor na zdravotnické škole, bych čekala, že bude kamarádům pomáhat, a ne je mrzačit. Za trest mi pomůžete s ošetřením, ať vidíte následky svých činů.“
+
+Jediný obraz zachytí peskování Petry a Danielovo spokojené přihlížení. Petra stojí s holýma rukama naproti zdravotnici a poslouchá výtku. Daniel podle současného celého kánonu14 s výraznými černými hranatými brýlemi si u lehátka opatrně založil ruce, zraněnou pravou paži zlehka podpírá zdravým levým předloktím a případnou oporu drží zdravým levým bokem. Při pohledu na Petru má spokojený úsměšek; výsledek si vykládá ve svůj prospěch. Zdravotnice při výtce otevřenou dlaní lehce gestikuluje i k němu, tvář a hlavní pozornost dál obrací k Petře. Není zaražený ani překvapený uloženou pomocí. Spike tiše sleduje situaci od levé lavice. Lavor a celý přípravný stolek zůstávají v původním dolním pravém popředí a v tomto okamžiku je nikdo nepoužívá. Kamera smí být lehce z rohu a dál od bočnice; rovnoměrnější velikosti lidí vznikají jejich umístěním do podobné hloubky, nikoli přesunutím nábytku.
+
+Mytí Petřiných rukou následuje po pokynu mimo tento obraz. Na začátku třetí stránky už má holé umyté ruce; rukavice dostane později před čistou prací.
+
+2026-11-25 — Autor „Schvaluji všechny čtyři“ schvaluje a aktivuje čtyři předložené nové zdravotnice P2W2–P2W5 v přesném nativním umístění z náhledu. Zdravotnice14 je přesně18letá, má hladce sčesané tmavé vlasy v nízkém drdolu, menší vyváženou hlavu, kompaktní vypouklý orlí nos s krátkou zahnutou špičkou, širší ramena/boky a světlé krátkorukávové propínací košilové šaty se dvěma kapsami, zdravotnickým křížem a páskem. Ve W2 vchází s holýma rukama, ve W3 si myje obě vlastní holé ruce ve společném lavoru, ve W4 vlastní levou rukavicí natahuje pravou a ve W5 má obě vlastní rukavice při důrazné výtce Petře. Původní děj, gesta, kontakty, rekvizity a přesné repliky se nemění. Ve W5 je nativní celá nová kompozice zobrazena pouze přes XML oblast celé zdravotnice a původního drdolu/sukně; původní03 zůstává nutným podkladem ostatních postav a zařízení. Všechny ostatní pixely ve W5 jsou původní. Tři nahrazené staré PNG zdravotnice jsou smazané, dřívější nevyužité verze již odstraněné. Původní prompty, skutečné vstupy, schválení a frozen snapshoty zůstávají jako metadata; nové nativní PNG/alpha se neupravují. Starší vzhledové popisy níže jsou historické. Bez schválení výrobního tisku.
+
+2026-11-25 — Autor „Schvaluji, použij“ schvaluje a zapíná konkrétní opravu P2W5-nurse14-02: zdravotnice má přibližně o pětinu menší vlastní hlavu s tváří, vlasy a nízkým drdolem, přirozeně napojený krk a stejné tělo/ramena/gesto obou rukavic. Je přesně18letá, zachovává svůj orlí nos a otevřená ústa při výtce Petře. Podklad03 ostatních postav a zařízení, celý původní XML výřez zdravotnice, repliky, TTF, bubliny a geometrie jsou beze změny. Předchozí příliš velká hlava01 je odstraněna jako nepoužívaný PNG a karta; původní tvorbový záznam/prompty/zdrojové hashe/schválení zůstávají metadaty. Nativní PNG/alpha bez úprav; bez schválení výrobního tisku.
+
+2026-11-26 — Autor schválil celou šestivrstvou ostrou verzi P2W5. Prázdný stan, čtyři samostatné postavy podle vlastních identit a přední stolek jsou aktivní; fotografická vinětace je odstraněná. Přesné repliky a děj jsou stejné. Původní kompozice a dřívější zdravotnice jsou vypnutou historií, bez nového tiskového schválení.
+ Spike nyní používá schválený vlastní03 se strništěm a velkým kárem. Stojí neutrálně, dívá se doprava a obě vlastní prázdné ruce má volně u těla.
+
+2026-12-01 — Autor „Pouzi“ aktivuje přesnou verzi08 naposledy zobrazenou v tomto chatu v dnešnímP4W1 (původněP2W1). Dříve schválená09 se strništěm zůstává vypnutou alternativou. Jde o výběr existující kresby pro jednu scénu, bez nové generace či změny globálních kánonů.
+
+
+2026-12-01 — Oprava po autorově upozornění na neaktuální kánon: chybná aktivace08 v dnešnímP4W1 se vrací na dříve schválenou09. Čerstvý návrh12 ze skutečně současných celých avatarů Daniel14/Petra03/Spike03 je samostatně vypnutý k posouzení, bez automatického schválení nových pixelů. Původní skutečné generační vstupy všech verzí zůstávají zachované.
+</story>
+  <windows>
     <window id="P8W1" version="1" renderMode="layers">
       <geometry type="rectangle" anchor="top_left">
-        <position x="82" y="91" />
-        <size width="758" height="713" />
-        <clip x0="82" y0="91" x1="840" y1="804" />
+        <position x="280.78260869565" y="82" />
+        <size width="1186.4347826087" height="1116" />
+        <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
       </geometry>
-      <description>Daniel15 stojí bosý vedle původního lehátka a v dlouhé otevřené košili se omluvně dívá dolů doleva k Petře. Má vlastní krátké rozcuchané vlasy, celé hranaté brýle a původní drobné suché oděrky na pravé straně. Dlouhá neprůhledná košile kryje pánev; dolní tělo pokračuje mimo záběr. Petra je vlevo, zdravotnice vpravo u původního přípravného stolku; Spike není v obraze. Všichni mají přesně osmnáct let. Daniel pokračuje po krátké omluvě na konci P7: „Choval jsem se jako blbec.“ Jediná replika je v původní dolní levé bublině s dlouhým úzkým ocáskem k jeho ústům. Původní schválené postavy, jejich vlastní proporce, gesta a kontakty se nemění.</description>
       <scene>
-        <object id="tent" source="/my-red-star/04_objects/tent/foglar/P5W3-tent-04-white-LOCAL01.png" />
-        <object id="spike" source="/my-red-star/04_objects/spike/foglar/P5W3-spike-04.png" type="character" disabled="true" />
-        <object id="daniel" source="/my-red-star/04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03-white-LOCAL01.png" type="character" />
-        <object id="petra" source="/my-red-star/04_objects/petra/foglar/P5W3-petra-04-white-LOCAL01.png" type="character" />
-        <object id="nurse" source="/my-red-star/04_objects/nurse/foglar/P5W5-nurse14-01-white-LOCAL01.png" type="character" />
+        <object id="P8W1-background-medical-independent01-layer" type="background" source="/my-red-star/04_objects/backgrounds/foglar/p8w1-pozadi.png" />
+        <object id="P8W1-daniel-medical-independent01-layer" type="character" source="/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png" />
+        <object id="P8W1-petra-medical-independent01-layer" type="character" source="/my-red-star/04_objects/petra/foglar/canon-petra.png" />
+        <object id="P8W1-spike-medical-independent01-layer" type="character" source="/my-red-star/04_objects/spike/foglar/canon-spike.png" />
       </scene>
-      <generation output="/my-red-star/03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png">
-        <composition status="approved">
-          <snapshot source="/my-red-star/03_composition/foglar/004_005/P5W3.png" sha256="13a0aa29bc30564804bf07566d3e63b44fbd23d99c4987fcf61234a27755f005">
-            <geometry type="rectangle" anchor="top_left">
-              <position x="908" y="871" />
-              <size width="758" height="713" />
-              <clip x0="908" y0="871" x1="1666" y1="1584" />
-            </geometry>
-            <description>Bližší téměř čtvercový záběr bezprostředně po P5W2. Malé zastavení uprostřed přátelského ruchu po ošetření, s důrazem na tváře, oči a horní poloviny postav; spodní okraj může procházet horními stehny. Zachovat původní prostorové vztahy tentové ošetřovny a nábytek: lavice a vstup vlevo, lehátko a stolek vpravo, truhla s dekami, petrolejka a původní pracovní židle. Bližší kamera vybavení ořezává, nepřestavuje.
-
-Daniel stále stojí vedle původního lehátka, bosý na podlaze, v celých neprůhledných bílých slipech. Stejné povrchové nekrvavé odřeniny anatomicky pravého ramene, paže, boku, stehna, kolena a holeně zůstávají. Přes obě ramena mu spočívá jedna větší otevřená světlá dvoukapsová Spikeova košile: nízké ramenní švy, dlouhé cípy přes boky a prázdné ohrnuté rukávy. Vlastní ruce ještě nejsou v rukávech. Zdravou levou rukou si přidržuje přední okraj košile u horní části hrudi; poraněná pravá paže zůstává volně u těla. Trup, pas a jedna pánev přirozeně navazují. Lehce se hlavou i horní částí trupu obrací doleva za Petrou; jeho oči míří přímo do její níže položené tváře u levého okraje, ne nahoru ke Spikeovi. Brada je nenápadně níž, bez pohledu na podlahu. Rty jsou trochu pootevřené při tichém upřímném poděkování, s drobnou nejistotou a vřelostí. Vlastní mladá tvář a krátké rozcuchané tmavé vlasy s volnou nepravidelnou ofinou podle přijatého ink guide, odlišné od hustých Spikeových kudrn.
-
-Petra se už posunula trochu dál doleva. Tělem a boky stále směřuje k odchodu, ale v půli kroku se ohlíží přes pravé rameno k Danielovi vpravo. Její čitelná tříčtvrteční tvář se drobně vřele usmívá, oči vracejí jeho pohled. Obě holé vlastní ruce stále drží jeden celý použitý bílý ručník u pasu, volně shrnutý s několika šmouhami po osušení; volná látka klesá vlastní vahou dolů a může opustit spodní výřez. Tentýž ručník není na Danielovi ani na lehátku. Její vlastní světlý nízký culík, dvoukapsová košile s vyhrnutými rukávy, opasek, ohrnuté kraťasy a plátěné boty navazují.
-
-Spike už pustil Danielův límec. Zůstává těsně za ním a trochu vlevo, přirozeně vyšší, s holým trupem, vlastními světlými kraťasy se šňůrkou a plátěnými botami. Obě vlastní ruce jsou nízko, jedna u vlastního boku; Danielova těla ani košile se už nedotýká. S klidným drobným úsměvem přihlíží, nemluví a neposmívá se. Část jeho těla může přirozeně překrýt Daniel. Vlastní husté tmavé kudrny a mladá tvář navazují.
-
-Zdravotnice zůstává u původního stolku vpravo, částečně oříznutá jeho okrajem; nevstupuje mezi Daniela a Petru. Zvedla hlavu od uklízení směrem k Danielovi a krátkým vědoucím pohledem mu připomíná Petru. Jemná pobídka v očích a malém přátelském úsměvu, bez peskování nebo velkého ukazovacího gesta. Obě vlastní paže a pracovní rukavice jsou přirozené; jedna ruka je nízko u mělké misky s jednou již odloženou kovovou pinzetou, druhá u vlastního pasu či hrany stolku. Nedotýká se Daniela. Vlastní tmavý drdol s volnými prameny, světlá košile s vyhrnutými rukávy, opasek a dlouhá sukně navazují.
-
-Repliky pro pozdější samostatnou sazbu, nikoli text v PNG: zdravotnice „A Petře?“, Daniel „Petro… díky.“, Petra „Nemáš zač.“. Následná vlastní omluva za saunu patří až do dalšího případného okna, v tomto záběru se neodehrává.
-
-Všechny čtyři postavy jsou přesně 18 let: svěží hladké mladé dospělé tváře, jemné rysy a běžné mladé postavy. Techniku pera určuje skutečný tent_ink: proměnlivé ručně kreslené kontury, výběrové černé stíny, klidné bílé plochy a řídké směrové šrafy. Pevné identity, konkrétní oděv a návaznost určuje P5W2, nikoli lidé a zařízení technické předlohy. Jeden obyčejný objekt Daniel obsahuje při případné extrakci všechny čtyři postavy, všechny jejich úplné vlastní ruce, celou půjčenou košili, ručník a kontaktní rekvizity; bez nového rozdělení postav. Kulisy a nábytek mají samostatné technické identity. Úplná černobílá kresba na bílém podkladu, bez textu, bublin, rámu a papírového tónu. Kandidát čeká na autorské posouzení; vygenerování není aktivace ani tiskové schválení.</description>
-            <scene>
-              <object id="tent" source="/my-red-star/03_composition/foglar/004_005/P5W2.png" />
-              <object id="zidle" />
-              <object id="pripravny-stolek" />
-              <object id="plachta" />
-              <object id="daniel" source="/my-red-star/03_composition/foglar/004_005/P5W2.png" type="character" />
-            </scene>
-            <generation output="/my-red-star/03_composition/foglar/004_005/P5W3.png">
-              <composition>
-                <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
-                <reference source="/my-red-star/04_objects/daniel/foglar/daniel-ink-style-study-01.png" />
-                <reference source="/my-red-star/04_objects/petra/foglar/petra-avatar-01.png" />
-                <reference source="/my-red-star/04_objects/nurse/foglar/nurse-avatar-01.png" />
-              </composition>
-              <decomposition canvas="composition" background="#00FF00">
-                <layer id="tent" output="/my-red-star/04_objects/tent/foglar/P5W3-tent.png">
-                  <member ref="tent" />
-                  <instruction>Vyjmi pouze objekt tent z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="zidle" output="/my-red-star/04_objects/zidle/foglar/P5W3-zidle.png">
-                  <member ref="zidle" />
-                  <instruction>Vyjmi pouze objekt zidle z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="pripravny-stolek" output="/my-red-star/04_objects/pripravny-stolek/foglar/P5W3-pripravny-stolek.png">
-                  <member ref="pripravny-stolek" />
-                  <instruction>Vyjmi pouze objekt pripravny-stolek z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="plachta" output="/my-red-star/04_objects/plachta/foglar/P5W3-plachta.png">
-                  <member ref="plachta" />
-                  <instruction>Vyjmi pouze objekt plachta z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P5W3-daniel.png">
-                  <member ref="daniel" />
-                  <instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-              </decomposition>
-            </generation>
-          </snapshot>
-          <snapshot source="/my-red-star/03_composition/foglar/004_005/P5W3-02.png" sha256="cffb4c4917a2ba8c0559e6b317f087389281f5149b8fbfc95c07b08c0ceeafb0" derivedFrom="/my-red-star/03_composition/foglar/004_005/P5W3.png">
-            <geometry type="rectangle" anchor="top_left">
-              <position x="908" y="871" />
-              <size width="758" height="713" />
-              <clip x0="908" y0="871" x1="1666" y1="1584" />
-            </geometry>
-            <description>Bližší téměř čtvercový záběr bezprostředně po P5W2. Malé zastavení uprostřed přátelského ruchu po ošetření, s důrazem na tváře, oči a horní poloviny postav; spodní okraj může procházet horními stehny. Zachovat původní prostorové vztahy tentové ošetřovny a nábytek: lavice a vstup vlevo, lehátko a stolek vpravo, truhla s dekami, petrolejka a původní pracovní židle. Bližší kamera vybavení ořezává, nepřestavuje.
-
-Daniel stále stojí vedle původního lehátka, bosý na podlaze, v celých neprůhledných bílých slipech. Stejné povrchové nekrvavé odřeniny anatomicky pravého ramene, paže, boku, stehna, kolena a holeně zůstávají. Přes obě ramena mu spočívá jedna větší otevřená světlá dvoukapsová Spikeova košile: nízké ramenní švy, dlouhé cípy přes boky a prázdné ohrnuté rukávy. Vlastní ruce ještě nejsou v rukávech. Zdravou levou rukou si přidržuje přední okraj košile u horní části hrudi; poraněná pravá paže zůstává volně u těla. Trup, pas a jedna pánev přirozeně navazují. Lehce se hlavou i horní částí trupu obrací doleva za Petrou; jeho oči míří přímo do její níže položené tváře u levého okraje, ne nahoru ke Spikeovi. Brada je nenápadně níž, bez pohledu na podlahu. Rty jsou trochu pootevřené při tichém upřímném poděkování, s drobnou nejistotou a vřelostí. Vlastní mladá tvář a krátké rozcuchané tmavé vlasy s volnou nepravidelnou ofinou podle přijatého ink guide, odlišné od hustých Spikeových kudrn.
-
-Petra se už posunula trochu dál doleva. Tělem a boky stále směřuje k odchodu, ale v půli kroku se ohlíží přes pravé rameno k Danielovi vpravo. Její čitelná tříčtvrteční tvář se drobně vřele usmívá, oči vracejí jeho pohled. Obě holé vlastní ruce stále drží jeden celý použitý bílý ručník u pasu, volně shrnutý s několika šmouhami po osušení; volná látka klesá vlastní vahou dolů a může opustit spodní výřez. Tentýž ručník není na Danielovi ani na lehátku. Její vlastní světlý nízký culík, dvoukapsová košile s vyhrnutými rukávy, opasek, ohrnuté kraťasy a plátěné boty navazují.
-
-Spike už pustil Danielův límec. Zůstává těsně za ním a trochu vlevo, přirozeně vyšší, s holým trupem, vlastními světlými kraťasy se šňůrkou a plátěnými botami. Obě vlastní ruce jsou nízko, jedna u vlastního boku; Danielova těla ani košile se už nedotýká. S klidným drobným úsměvem přihlíží, nemluví a neposmívá se. Část jeho těla může přirozeně překrýt Daniel. Vlastní husté tmavé kudrny a mladá tvář navazují.
-
-Zdravotnice zůstává u původního stolku vpravo, částečně oříznutá jeho okrajem; nevstupuje mezi Daniela a Petru. Zvedla hlavu od uklízení směrem k Danielovi a krátkým vědoucím pohledem mu připomíná Petru. Jemná pobídka v očích a malém přátelském úsměvu, bez peskování nebo velkého ukazovacího gesta. Obě vlastní paže a pracovní rukavice jsou přirozené; jedna ruka je nízko u mělké misky s jednou již odloženou kovovou pinzetou, druhá u vlastního pasu či hrany stolku. Nedotýká se Daniela. Vlastní tmavý drdol s volnými prameny, světlá košile s vyhrnutými rukávy, opasek a dlouhá sukně navazují.
-
-Repliky pro pozdější samostatnou sazbu, nikoli text v PNG: zdravotnice „A Petře?“, Daniel „Petro… díky.“, Petra „Nemáš zač.“. Následná vlastní omluva za saunu patří až do dalšího případného okna, v tomto záběru se neodehrává.
-
-Všechny čtyři postavy jsou přesně 18 let: svěží hladké mladé dospělé tváře, jemné rysy a běžné mladé postavy. Techniku pera určuje skutečný tent_ink: proměnlivé ručně kreslené kontury, výběrové černé stíny, klidné bílé plochy a řídké směrové šrafy. Pevné identity, konkrétní oděv a návaznost určuje P5W2, nikoli lidé a zařízení technické předlohy. Jeden obyčejný objekt Daniel obsahuje při případné extrakci všechny čtyři postavy, všechny jejich úplné vlastní ruce, celou půjčenou košili, ručník a kontaktní rekvizity; bez nového rozdělení postav. Kulisy a nábytek mají samostatné technické identity. Úplná černobílá kresba na bílém podkladu, bez textu, bublin, rámu a papírového tónu. Kandidát čeká na autorské posouzení; vygenerování není aktivace ani tiskové schválení.</description>
-            <scene>
-              <object id="tent" source="/my-red-star/03_composition/foglar/004_005/P5W3.png" />
-              <object id="zidle" />
-              <object id="pripravny-stolek" />
-              <object id="plachta" />
-              <object id="daniel" source="/my-red-star/03_composition/foglar/004_005/P5W3.png" type="character" />
-            </scene>
-            <generation output="/my-red-star/03_composition/foglar/004_005/P5W3-02.png">
-              <decomposition canvas="composition" background="#00FF00">
-                <layer id="tent" output="/my-red-star/04_objects/tent/foglar/P5W3-tent-02.png">
-                  <member ref="tent" />
-                  <instruction>Vyjmi pouze objekt tent z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="zidle" output="/my-red-star/04_objects/zidle/foglar/P5W3-zidle-02.png">
-                  <member ref="zidle" />
-                  <instruction>Vyjmi pouze objekt zidle z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="pripravny-stolek" output="/my-red-star/04_objects/pripravny-stolek/foglar/P5W3-pripravny-stolek-02.png">
-                  <member ref="pripravny-stolek" />
-                  <instruction>Vyjmi pouze objekt pripravny-stolek z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="plachta" output="/my-red-star/04_objects/plachta/foglar/P5W3-plachta-02.png">
-                  <member ref="plachta" />
-                  <instruction>Vyjmi pouze objekt plachta z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P5W3-daniel-02.png">
-                  <member ref="daniel" />
-                  <instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-              </decomposition>
-            </generation>
-          </snapshot>
-          <snapshot source="/my-red-star/03_composition/foglar/004_005/P5W3-03.png" sha256="ee7ba21f378cd1d754837c5ab9698cd02d74cd10f46be972d44aebe8b3b62c1e" derivedFrom="/my-red-star/03_composition/foglar/004_005/P5W3-02.png">
-            <geometry type="rectangle" anchor="top_left">
-              <position x="908" y="871" />
-              <size width="758" height="713" />
-              <clip x0="908" y0="871" x1="1666" y1="1584" />
-            </geometry>
-            <description>Bližší téměř čtvercový záběr bezprostředně po P5W2. Malé zastavení uprostřed přátelského ruchu po ošetření, s důrazem na tváře, oči a horní poloviny postav; spodní okraj může procházet horními stehny. Zachovat původní prostorové vztahy tentové ošetřovny a nábytek: lavice a vstup vlevo, lehátko a stolek vpravo, truhla s dekami, petrolejka a původní pracovní židle. Bližší kamera vybavení ořezává, nepřestavuje.
-
-Daniel stále stojí vedle původního lehátka, bosý na podlaze, v celých neprůhledných bílých slipech. Stejné povrchové nekrvavé odřeniny anatomicky pravého ramene, paže, boku, stehna, kolena a holeně zůstávají. Přes obě ramena mu stále spočívá jedna větší světlá dvoukapsová Spikeova košile. Změnit pouze její jeden přední díl na Danielově vlastní zdravé levé straně, vpravo v obraze: přitáhnout ho dovnitř přibližně k podélné ose těla, aby jeden souvislý neprůhledný přední díl zakryl levou polovinu hrudi a břicha, levou část pasu, boku a bílých slipů a pokračoval přes levé stehno přibližně do jeho poloviny. Okraj zapínání padá přibližně podél středu hrudníku a břicha, pak mezi stehny; košile zůstává rozepnutá. Zdravá levá ruka přidržuje tentýž okraj u horní hrudi a může se jen mírně přiblížit ke středu, s vlastními úplnými prsty, zápěstím a loktem. Opačný přední díl a prázdné ohrnuté rukávy mají zůstat volně u boků, pravá poraněná paže je nadále u těla a pravá polovina trupu a stehna zůstává viditelná. Jde o jednu obyčejnou velkou košili, nikoli plášť, ručník nebo celý oděv zapnutý přes trup. Trup, pas a jedna pánev přirozeně navazují. Lehce se hlavou i horní částí trupu obrací doleva za Petrou; jeho oči míří přímo do její níže položené tváře u levého okraje, ne nahoru ke Spikeovi. Brada je nenápadně níž, bez pohledu na podlahu. Rty jsou trochu pootevřené při tichém upřímném poděkování, s drobnou nejistotou a vřelostí. Vlastní mladá tvář a krátké rozcuchané tmavé vlasy s volnou nepravidelnou ofinou podle přijatého ink guide, odlišné od hustých Spikeových kudrn.
-
-Petra se už posunula trochu dál doleva. Tělem a boky stále směřuje k odchodu, ale v půli kroku se ohlíží přes pravé rameno k Danielovi vpravo. Její čitelná tříčtvrteční tvář se drobně vřele usmívá, oči vracejí jeho pohled. Obě holé vlastní ruce stále drží jeden celý použitý bílý ručník u pasu, volně shrnutý s několika šmouhami po osušení; volná látka klesá vlastní vahou dolů a může opustit spodní výřez. Tentýž ručník není na Danielovi ani na lehátku. Její vlastní světlý nízký culík, dvoukapsová košile s vyhrnutými rukávy, opasek, ohrnuté kraťasy a plátěné boty navazují.
-
-Spike už pustil Danielův límec. Zůstává těsně za ním a trochu vlevo, přirozeně vyšší, s holým trupem, vlastními světlými kraťasy se šňůrkou a plátěnými botami. Obě vlastní ruce jsou nízko, jedna u vlastního boku; Danielova těla ani košile se už nedotýká. S klidným drobným úsměvem přihlíží, nemluví a neposmívá se. Část jeho těla může přirozeně překrýt Daniel. Vlastní husté tmavé kudrny a mladá tvář navazují.
-
-Zdravotnice zůstává u původního stolku vpravo, částečně oříznutá jeho okrajem; nevstupuje mezi Daniela a Petru. Zvedla hlavu od uklízení směrem k Danielovi a krátkým vědoucím pohledem mu připomíná Petru. Jemná pobídka v očích a malém přátelském úsměvu, bez peskování nebo velkého ukazovacího gesta. Obě vlastní paže a pracovní rukavice jsou přirozené; jedna ruka je nízko u mělké misky s jednou již odloženou kovovou pinzetou, druhá u vlastního pasu či hrany stolku. Nedotýká se Daniela. Vlastní tmavý drdol s volnými prameny, světlá košile s vyhrnutými rukávy, opasek a dlouhá sukně navazují.
-
-Repliky pro pozdější samostatnou sazbu, nikoli text v PNG: zdravotnice „A Petře?“, Daniel „Petro… díky.“, Petra „Nemáš zač.“. Následná vlastní omluva za saunu patří až do dalšího případného okna, v tomto záběru se neodehrává.
-
-Všechny čtyři postavy jsou přesně 18 let: svěží hladké mladé dospělé tváře, jemné rysy a běžné mladé postavy. Techniku pera určuje skutečný tent_ink: proměnlivé ručně kreslené kontury, výběrové černé stíny, klidné bílé plochy a řídké směrové šrafy. Pevné identity, konkrétní oděv a návaznost určuje P5W2, nikoli lidé a zařízení technické předlohy. Jeden obyčejný objekt Daniel obsahuje při případné extrakci všechny čtyři postavy, všechny jejich úplné vlastní ruce, celou půjčenou košili, ručník a kontaktní rekvizity; bez nového rozdělení postav. Kulisy a nábytek mají samostatné technické identity. Úplná černobílá kresba na bílém podkladu, bez textu, bublin, rámu a papírového tónu. Nová oděvní varianta 03 je samostatný neaktivní kandidát k posouzení. Její generace neaktivuje náhradu schválené 02 a není tiskové schválení.</description>
-            <scene>
-              <object id="tent" source="/my-red-star/03_composition/foglar/004_005/P5W3-02.png" />
-              <object id="zidle" />
-              <object id="pripravny-stolek" />
-              <object id="plachta" />
-              <object id="daniel" source="/my-red-star/03_composition/foglar/004_005/P5W3-02.png" type="character" />
-            </scene>
-            <generation output="/my-red-star/03_composition/foglar/004_005/P5W3-03.png">
-              <composition>
-                <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
-                <reference source="/my-red-star/04_objects/daniel/foglar/daniel-ink-style-study-01.png" />
-              </composition>
-              <decomposition canvas="composition" background="#00FF00">
-                <layer id="tent" output="/my-red-star/04_objects/tent/foglar/P5W3-tent-03.png">
-                  <member ref="tent" />
-                  <instruction>Vyjmi pouze objekt tent z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="zidle" output="/my-red-star/04_objects/zidle/foglar/P5W3-zidle-03.png">
-                  <member ref="zidle" />
-                  <instruction>Vyjmi pouze objekt zidle z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="pripravny-stolek" output="/my-red-star/04_objects/pripravny-stolek/foglar/P5W3-pripravny-stolek-03.png">
-                  <member ref="pripravny-stolek" />
-                  <instruction>Vyjmi pouze objekt pripravny-stolek z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="plachta" output="/my-red-star/04_objects/plachta/foglar/P5W3-plachta-03.png">
-                  <member ref="plachta" />
-                  <instruction>Vyjmi pouze objekt plachta z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-                <layer id="daniel" output="/my-red-star/04_objects/daniel/foglar/P5W3-daniel-03.png">
-                  <member ref="daniel" />
-                  <instruction>Vyjmi pouze objekt daniel z přiložené kompozice. Zachovej jeho přesnou kresbu, původní polohu, velikost, prázdné obličeje a bílé neprůhledné vnitřky. Ostatní objekty a mezery nahraď zelenou #00FF00. Celé plátno a registraci neměň; nevytvářej společnou skupinu dalších objektů.</instruction>
-                </layer>
-              </decomposition>
-            </generation>
-          </snapshot>
-          <selected style="foglar" source="/my-red-star/03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png" />
-          <snapshot source="/my-red-star/03_composition/foglar/006_007/P7W5-approved-Daniel15-glasses-open-shirt03-LOCAL-reference01.png" sha256="fa136ce40ae65898c05bca3020b5f2d4cb33ffd3889f233db0076bbd47045870"><geometry type="rectangle" anchor="top_left"><position x="908" y="1696" /><size width="758" height="713" /><clip x0="908" y0="1696" x1="1666" y1="2409" /></geometry><description>HONEST LOCAL6 actualXMLrender views / 5 physicalsceneentries. 00_draft/storyplot/P7W5-approved-open-shirt03-activation-2026-12-03-95/composition-assembly.json</description><scene><object id="tent" source="/my-red-star/04_objects/tent/foglar/P5W3-tent-04.png" /><object id="spike" source="/my-red-star/04_objects/spike/foglar/P5W3-spike-04.png" /><object id="daniel" source="/my-red-star/04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03.png" /><object id="petra" source="/my-red-star/04_objects/petra/foglar/P5W3-petra-04.png" /><object id="nurse" source="/my-red-star/04_objects/nurse/foglar/P5W5-nurse14-01.png" /></scene><generation output="/my-red-star/03_composition/foglar/006_007/P7W5-approved-Daniel15-glasses-open-shirt03-LOCAL-reference01.png" /></snapshot>
-          <snapshot source="/my-red-star/03_composition/foglar/006_007/P7W5-author-hidden-Spike-LOCAL-reference02.png" sha256="085330f56e16abc3c44eff9699aabc4c8df725c46dacfef94e6a063a03cbb767"><geometry type="rectangle" anchor="top_left">
-        <position x="908" y="1696" />
-        <size width="758" height="713" />
-        <clip x0="908" y0="1696" x1="1666" y1="2409" />
+      <generation output="/my-red-star/03_composition/foglar/008_009/p8w1-daniel-petra-spike.png">
+        <composition status="generated">
+          <selected style="foglar" source="/my-red-star/03_composition/foglar/008_009/p8w1-daniel-petra-spike.png" />
+          <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
+          <reference source="/my-red-star/04_objects/tent/foglar/p9w1-tent-02.png" />
+        </composition>
+      </generation>
+      <creation version="1" kind="composition" subject="P8W1" state="derived">
+        <draft>Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="44.851" y="144.794" width="545.174" height="568.206" pose="none" facing="rear" />
+          <entity id="petra" kind="character" x="0" y="10.865" width="742.317" height="693.65" pose="none" facing="rear" />
+          <entity id="spike" kind="character" x="0" y="0" width="747.008" height="703.618" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
+    </window>
+    <window id="P8W2" version="1" renderMode="layers">
+      <geometry type="rectangle" anchor="top_left">
+        <position x="280.78260869565" y="1282" />
+        <size width="1186.4347826087" height="1116" />
+        <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
       </geometry>
-      <description>LOCAL XML viewport after author-requested Spike OFF. 7 raster views and 1 existing TTF operations, no new MODEL call/input uses. 00_draft/storyplot/P7W5-Spike-author-hidden-2026-12-04-32/LOCAL-assembly32.json</description><scene><object id="P7W5-extracted-tent" source="/my-red-star/04_objects/tent/foglar/P5W3-tent-04.png" type="reference" /><object id="P7W5-current-Daniel15-glasses-apology-open-shirt-proposal03" source="/my-red-star/04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03.png" type="reference" /><object id="P7W5-extracted-petra" source="/my-red-star/04_objects/petra/foglar/P5W3-petra-04.png" type="reference" /><object id="P7W5-nurse14-review" source="/my-red-star/04_objects/nurse/foglar/P5W5-nurse14-01.png" type="reference" /><object id="P7W5-frame" source="/my-red-star/04_objects/frames/storyboard/rectangle-04.png" type="reference" /><object id="P7W5-bubble-01-shape" source="/my-red-star/04_objects/bublina/foglar/P5W5-bublina-02.png" type="reference" /><object id="page7-paper-tone" source="/my-red-star/04_objects/backgrounds/foglar/paper-warm.png" type="reference" /></scene><generation output="/my-red-star/03_composition/foglar/006_007/P7W5-author-hidden-Spike-LOCAL-reference02.png"><bubbles>
-          <bubble speaker="daniel" tail="úzký zahnutý ocásek k ústům Daniela zleva, mimo jeho siluetu" placement="vlevo dole vedle Daniela, jeho celá postava zůstává odkrytá">
-            <text>Omlouvám se, choval jsem se jako pitomec</text>
-          </bubble>
-        </bubbles>
-      </generation></snapshot>
-          <snapshot source="/my-red-star/03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png" sha256="cadbeec99a5089d54750d2c34a5681ec29ffe6bb8da1994d05d563a405f968a8">
-            <geometry type="rectangle" anchor="top_left">
-              <position x="82" y="91" />
-              <size width="758" height="713" />
-              <clip x0="82" y0="91" x1="840" y1="804" />
-            </geometry>
-            <description>Actual LOCAL restored native art: FOUR unchanged-grid white working views, no TTF/frame/paper. 00_draft/archive/P7-apology-P8-restore-2026-12-06/P8W1-assembly01.json</description>
-            <scene>
-              <object id="actual-native-view-1" type="reference" source="/my-red-star/04_objects/tent/foglar/P5W3-tent-04-white-LOCAL01.png" />
-              <object id="actual-native-view-2" type="reference" source="/my-red-star/04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03-white-LOCAL01.png" />
-              <object id="actual-native-view-3" type="reference" source="/my-red-star/04_objects/petra/foglar/P5W3-petra-04-white-LOCAL01.png" />
-              <object id="actual-native-view-4" type="reference" source="/my-red-star/04_objects/nurse/foglar/P5W5-nurse14-01-white-LOCAL01.png" />
-            </scene>
-            <generation output="/my-red-star/03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png" />
-          </snapshot>
+      <scene>
+        <object id="P8W2-background-medical-independent01-layer" type="background" source="/my-red-star/04_objects/backgrounds/foglar/p8w2-pozadi.png" />
+        <object id="P8W2-spike-medical-independent01-layer" type="character" source="/my-red-star/04_objects/spike/foglar/canon-spike.png" />
+        <object id="P8W2-petra-medical-independent01-layer" type="character" source="/my-red-star/04_objects/petra/foglar/canon-petra.png" />
+        <object id="P8W2-nurse-medical-independent01-layer" type="character" source="/my-red-star/04_objects/nurse/foglar/canon-nurse.png" />
+        <object id="P8W2-daniel-medical-independent01-layer" type="character" source="/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png" />
+      </scene>
+      <generation output="/my-red-star/03_composition/foglar/008_009/p8w2-daniel-petra-spike-nurse.png">
+        <composition status="generated">
+          <selected style="foglar" source="/my-red-star/03_composition/foglar/008_009/p8w2-daniel-petra-spike-nurse.png" />
+          <reference source="/my-red-star/04_objects/tent/foglar/p9w1-tent-02.png" />
+          <reference source="/my-red-star/04_objects/tent/ink/tent_ink.png" />
         </composition>
         <bubbles>
-          <bubble speaker="daniel" placement="vlevo dole, pod obličejem" tail="původní dlouhý úzký ocásek zleva k ústům Daniela">
-            <text>Choval jsem se jako blbec.</text>
+          <bubble speaker="petra" placement="vlevo nahoře, první v pořadí" tail="úzký zahnutý ocásek vedle předkloněné Petřiny tváře k jejím ústům">
+            <text>Jak ti je?</text>
+          </bubble>
+          <bubble speaker="daniel" placement="vpravo nahoře, druhá v pořadí" tail="zahnutý úzký ocásek zleva vedle Danielovy tváře k jeho ústům">
+            <text>Ty na mě nemluv.</text>
           </bubble>
         </bubbles>
       </generation>
+      <creation version="1" kind="composition" subject="P8W2" state="derived">
+        <draft>Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1. Pohledy a mluvící ústa .</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="spike" kind="character" x="0" y="10.313" width="758" height="702.687" pose="none" facing="front" />
+          <entity id="petra" kind="character" x="26.415" y="300.9" width="441.862" height="412.1" pose="none" facing="front" />
+          <entity id="nurse" kind="character" x="27.216" y="20.884" width="698.282" height="681.25" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="203.297" y="179.108" width="450.228" height="533.892" pose="seated" facing="front" />
+        </storyboard>
+      </creation>
     </window>
   </windows>
   <render>
-    <layer key="P8W1-restored-P7W5-extracted-tent" id="P8W1-restored-P7W5-extracted-tent" window="P8W1" image="04_objects/tent/foglar/P5W3-tent-04-white-LOCAL01.png" x="79.5041118421053" y="89" scale="0.5896381578947368" anchor="top_left" kind="panel" disabled="false" layersDisabled="false" label="Původní stan s pevným vybavením">
-      <nativeSize width="1294" height="1216" />
-      <clip x0="80" y0="89" x1="842" y1="806" />
+    <layer key="P7W1-description" id="P7W1-composition" window="P8W1" description="true" disabled="true" layersDisabled="true" x="152.4347826087" y="-60.434782608696" scale="1.5652173913043">
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="layout" subject="p7w1-composition" state="derived">
+        <draft>Textová osnova okna. Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="p7w1-composition" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="P8W1-restored-P7W5-current-Daniel15-glasses-apology-open-shirt-proposal03" id="P8W1-restored-P7W5-current-Daniel15-glasses-apology-open-shirt-proposal03" window="P8W1" image="04_objects/daniel/foglar/P7W5-Daniel15-square-glasses-apology-OPEN-shirt-mediumshot-03-white-LOCAL01.png" x="266.0777277307286" y="131.827041254439" scale="0.44" anchor="top_left" kind="object" disabled="false" layersDisabled="false" label="P7W5 — Daniel15 s brýlemi, omluva Petře, otevřená košile03" notes="Fresh coherent visibleMEDIUMSHOT DIRECTcurrentWHOLE15+SAME15nativeHEAD+NONCHARpen. No old04B/P7W3LOCAL/candidateinput/chaining. Native bytes/alpha intact, no retouch/resample/headpaste. New proposal/unapproved. 00_draft/storyplot/P7W5-current-Daniel15-glasses-apology-2026-12-03-94/creation03.json">
-      <nativeSize width="1024" height="1536" />
-      <clip x0="80" y0="89" x1="842" y1="806" />
-    </layer>
-    <layer key="P8W1-restored-P7W5-extracted-petra" id="P8W1-restored-P7W5-extracted-petra" window="P8W1" image="04_objects/petra/foglar/P5W3-petra-04-white-LOCAL01.png" x="79.7989309210527" y="89" scale="0.5896381578947368" anchor="top_left" kind="object" disabled="false" layersDisabled="false" label="Petra s celým ručníkem a oběma vlastníma rukama">
-      <nativeSize width="1294" height="1216" />
-      <clip x0="80" y0="203.389802631579" x1="306.8096217105265" y1="806" />
-    </layer>
-    <layer key="P8W1-restored-P7W5-nurse14-review" id="P8W1-restored-P7W5-nurse14-review" window="P8W1" image="04_objects/nurse/foglar/P5W5-nurse14-01-white-LOCAL01.png" x="-43.5212006578946" y="-25.72" scale="0.6845092502137013" anchor="top_left" kind="object" disabled="false" layersDisabled="false" label="Zdravotnice14 — schválená" group="Schválená zdravotnice14 — P5W5" notes="Autor dne2026-11-25 výslovně schválil použití zobrazeného návrhu: „Použij ji na stránce 5.“ Přesný celý nativní PNG/alpha/transform/ořez z náhledu53 beze změny; vlastní rukavice a kontakty, u W4/W5 celý společný objekt se stolkem a nástroji. Předchozí vrstva zůstává vypnutou historií. Schválení konkrétní kresby a umístění, bez schválení výrobního tisku.">
+    <layer key="P8W1-economical-Daniel-active" id="P8W1-economical-Daniel-active" window="P8W1" image="03_composition/foglar/008_009/p8w1-daniel-petra-spike.png" x="280.20723684211" y="81.568445475638" scale="0.91847295152033" anchor="top_left" kind="panel" disabled="true" label="Celá kompozice — vypnutá alternativa" layersDisabled="true" compositionRole="foglar" notes="Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty.">
       <nativeSize width="1293" height="1216" />
-      <clip x0="533.0741611842107" y0="165.110493421053" x1="842.0" y1="806" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="composition" subject="cela-kompozice-vypnuta-alternativa" state="derived">
+        <draft>Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="44.851" y="144.794" width="545.174" height="568.206" pose="none" facing="rear" />
+          <entity id="petra" kind="character" x="0" y="10.865" width="742.317" height="693.65" pose="none" facing="rear" />
+          <entity id="spike" kind="character" x="0" y="0" width="747.008" height="703.618" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="P8W1-restored-apology-art-LOCAL01" id="P8W1-restored-apology-art-LOCAL01" window="P8W1" image="03_composition/foglar/006_007/P8W1-restored-apology-art-white-LOCAL01.png" x="78" y="87" scale="1" anchor="top_left" kind="panel" compositionRole="foglar" disabled="true" layersDisabled="true" label="Kontext — obnovené okno s omluvou">
-      <nativeSize width="766" height="721" />
+    <layer key="P8W1-background-medical-independent01-layer" id="P8W1-background-medical-independent01-layer" window="P8W1" image="04_objects/backgrounds/foglar/p8w1-pozadi.png" x="280.20723684211" y="81.568445475638" scale="0.91776315789474" anchor="top_left" kind="panel" disabled="false" label="Pozadí" layersDisabled="false" notes="Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty.">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="background" subject="backgrounds" state="derived">
+        <draft>Prázdné prostředí: zdravotnický stan, původní stolek a lehátko. Pozadí. Bez osob a bez držených rekvizit postav.</draft>
+        <storyboard width="1294" height="1216">
+          <entity id="backgrounds" kind="background" x="0" y="0" width="1294" height="1216" pose="none" facing="front" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="P8W1-restored-P7W5-frame" id="P8W1-restored-P7W5-frame" window="P8W1" image="04_objects/frames/storyboard/rectangle-04.png" x="66" y="75" anchor="top_left" scale="0.5">
-      <nineSlice width="1580" height="1490" left="32" top="32" right="32" bottom="32" />
+    <layer key="P8W1-Daniel-approved15-active" id="P8W1-Daniel-approved15-active" window="P8W1" image="04_objects/daniel/foglar/p8w1-daniel.png" x="326.13088441812" y="292.81722432531" scale="0.75314782024667" anchor="top_left" kind="panel" disabled="false" label="Daniel — schválený vlastní avatar15" layersDisabled="false" notes="Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené.">
+      <nativeSize width="1293" height="1216" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="character" subject="daniel" state="derived">
+        <draft>Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="1293" height="1216">
+          <entity id="daniel" kind="character" x="33" y="21" width="1133" height="1195" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="P8W1-restored-P7W5-bubble-01-shape" id="P8W1-restored-P7W5-bubble-01-shape" window="P8W1" image="04_objects/bublina/foglar/P5W5-bublina-02.png" x="84" y="279" scale=".5" anchor="top_left" group="lettering" label="Bublina — Daniel" disabled="false">
-      <clip x0="82" y0="91" x1="840" y1="804" />
-      <nativeSize width="768" height="1040" />
+    <layer key="P8W1-petra-medical-independent01-layer" id="P8W1-petra-medical-independent01-layer" window="P8W1" image="04_objects/petra/foglar/p8w1-petra-04.png" x="343.25411422119" y="133.377370512435" scale="0.7938607064914" anchor="top_left" kind="panel" disabled="false" label="Petra — čistá tvář, pracovní kresba" layersDisabled="false">
+      <nativeSize width="1151" height="1367" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="character" subject="petra" state="authored">
+        <draft>Petra (18 let) vlevo kráčí doprava malým krokem, pohled zezadu a z boku; hlava v pravém profilu hledí doprava. Oba vlastní lokty má nízko u pasu, dvě předloktí směřují doprava ve výši pásku a obě holé ruce jsou blízko sebe při podpírání muže mimo tuto vrstvu. Světlá košile s vyhrnutými rukávy, tmavý šátek, pásek a sukně, dvě celé nohy v bílých plátěnkách. Světlé vlny a nízký culík, čistá pravá tvář bez šrafury připomínající vous. Jen samostatná Petra.</draft>
+        <storyboard width="1293" height="1216" image="04_objects/petra/storyboard/p8w1-petra-04.png">
+          <entity id="petra" kind="character" x="0" y="0" width="1293" height="1216" pose="none" facing="front" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="P8W1-restored-P7W5-bubble-01-text" id="P8W1-restored-P7W5-bubble-01-text" window="P8W1" x="106.75" y="680.75" scale=".5" anchor="top_left" group="lettering" label="Daniel — Choval jsem se jako blbec." disabled="false" notes="Písmo ze souboru TTF, editovatelný XML text; přesné znění odpovídá generation/bubbles, bez ImageGenu.">
-      <clip x0="82" y0="91" x1="840" y1="804" />
-      <text font="LiberationSans-Regular.ttf" fontSize="64" fill="#000000" align="center" lineSpacing="8">Choval jsem se
-jako blbec.</text>
+    <layer key="P8W1-spike-medical-independent01-layer" id="P8W1-spike-medical-independent01-layer" window="P8W1" image="04_objects/spike/foglar/p8w1-spike.png" x="280.20723684211" y="81.568445475638" scale="0.91776315789474" anchor="top_left" kind="panel" disabled="false" label="Spike" layersDisabled="false" notes="Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty.">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="character" subject="spike" state="derived">
+        <draft>Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="1294" height="1216">
+          <entity id="spike" kind="character" x="0" y="0" width="1274" height="1200" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
     </layer>
-    <layer key="page8-paper-tone" id="page8-paper-tone" image="04_objects/backgrounds/foglar/paper-warm.png" x="0" y="0" anchor="top_left" scale="0.5" blendMode="multiply" label="Tón papíru" />
+    <layer key="P7W1-paper" id="P7W1-paper" window="P8W1" image="04_objects/backgrounds/neutral/paper-white.png" x="255.73913043478" y="56.95652173913" anchor="top_left" scale="0.78260869565217" kind="panel" label="Podklad papíru" disabled="true" layersDisabled="true">
+      <creation version="1" kind="layout" subject="backgrounds" state="derived">
+        <draft>Sazební plocha: Podklad papíru.</draft>
+        <storyboard width="1580" height="1490">
+          <entity id="backgrounds" kind="layout" x="0" y="0" width="1580" height="1490" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W1-current-canonical-stubble-trio-review-09" id="P7W1-current-canonical-stubble-trio-review-09" window="P8W1" image="03_composition/foglar/002_003/p8w1-daniel-petra-spike.png" x="283.91304347826" y="236.95652173913" anchor="top_left" scale="0.48521739130435" kind="object" disabled="true" layersDisabled="true" label="P2W1 — schválená Petra03, Daniel03 a Spike03 se strništěm09" group="P2W1 — současné kánony, schváleno" notes="HISTORICALLY AUTHOR APPROVED; nowOFF after explicit current14trio12 selection: author Aktivuj, 2026-11-29. Exact displayed native trio09, same x84/y190/uniform0.31/clip. Approval 00_draft/storyplot/P2W1-stubble09-activation-2026-11-29-10/approval.json. Existing coherent support-contact group over separate unchanged environment. No new generation, source retouch/resize/alpha repair, global canon or print approval. True creation/input history retained.">
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <nativeSize width="1024" height="1536" />
+      <creation version="1" kind="composition" subject="p2w1-schvalena-petra03-daniel03-a-spike03-se-strnistem09" state="derived">
+        <draft>Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="44.851" y="144.794" width="545.174" height="568.206" pose="none" facing="rear" />
+          <entity id="petra" kind="character" x="0" y="10.865" width="742.317" height="693.65" pose="none" facing="rear" />
+          <entity id="spike" kind="character" x="0" y="0" width="747.008" height="703.618" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W1-current-Daniel14-Petra03-Spike03-trio-proposal12" id="P7W1-current-Daniel14-Petra03-Spike03-trio-proposal12" window="P8W1" image="03_composition/foglar/002_003/p8w1-daniel-petra-spike-02.png" x="283.91304347826" y="236.95652173913" anchor="top_left" scale="0.48521739130435" kind="object" disabled="true" layersDisabled="true" label="P4W1 — schválený Daniel14 s brýlemi, Petra03 a Spike03 —12" group="P4W1 — oprava podle aktuálních kánonů" notes="AUTHOR APPROVED/ACTIVE BOTH MODES by2026-12-02 “to, co je hotový” in explicit P4W1trio12 context; whole thick square glasses are REQUIRED. Fresh coherent transparent THREE-person group12 from DIRECT WHOLE CURRENT Daniel14/Petra03/Spike03 +EXACT SAME14 native nose-mouth crop +actual NONCHARACTERpen leftcrop. Correct current hair/glasses/two under-nose philtrum strokes and Spike dark-dot stubble, fully clothed, dry RIGHT injuries. Prior08/09/10/11 never input. Native RGBA byteexact, uniform whole-group placement only; no retouch/alpha repair/headpaste/limbstretch or environment generation. Prior approved09 nowOFF after author exact12 selection; its native/input/true approval history retained.">
+      <nativeSize width="1024" height="1536" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="composition" subject="p4w1-schvaleny-daniel14-s-brylemi-petra03-a-spike03-12" state="derived">
+        <draft>Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="44.851" y="144.794" width="545.174" height="568.206" pose="none" facing="rear" />
+          <entity id="petra" kind="character" x="0" y="10.865" width="742.317" height="693.65" pose="none" facing="rear" />
+          <entity id="spike" kind="character" x="0" y="0" width="747.008" height="703.618" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W1-approved-exterior-entry-definition01" id="P7W1-approved-exterior-entry-definition01" window="P8W1" image="03_composition/foglar/004_005/p8w1-daniel-petra-spike.png" x="280.20723684211" y="82" scale="0.91776315789474" anchor="top_left" kind="panel" disabled="true" label="Schváleno — příchod zvenku podle definice tent_ink" layersDisabled="true" compositionRole="foglar" notes="Autor „Ok, pouzij“ schvaluje přesný poslední native. Jedna celá kresba, stejné uniformní usazení a clip; společný papír stránky. Žádné nové generování, pixelové úpravy ani nové snapshoty.">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="82" x1="1467.2173913043" y1="1198" />
+      <creation version="1" kind="composition" subject="schvaleno-prichod-zvenku-podle-definice-tent-ink" state="derived">
+        <draft>Venkovní příchod ke vstupu do stejného plátěného zdravotnického stanu. Petra vlevo a Spike vpravo podpírají mezi sebou Daniela, pohled zezadu/zboku.</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="44.851" y="144.794" width="545.174" height="568.206" pose="none" facing="rear" />
+          <entity id="petra" kind="character" x="0" y="10.865" width="742.317" height="693.65" pose="none" facing="rear" />
+          <entity id="spike" kind="character" x="0" y="0" width="747.008" height="703.618" pose="none" facing="rear" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W1-frame" id="P7W1-frame" window="P8W1" image="04_objects/frames/storyboard/rectangle-03.png" x="255.73913043478" y="56.95652173913" anchor="top_left" scale="1.5652173913043" disabled="true">
+      <nineSlice width="790" height="745" left="16" top="16" right="16" bottom="16" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Sazební nebo pomocná vrstva: P7W1-frame.</draft>
+        <storyboard width="1611" height="768">
+          <entity id="frames" kind="layout" x="0" y="0" width="1611" height="768" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-frame" id="P8W1-repagination-film-C-frame" window="P8W1" image="04_objects/frames/storyboard/film-c-border-600-white-base-local01.png" anchor="top_left" x="270" y="55" scale=".5">
+      <nineSlice width="2416" height="2340" left="24" top="56" right="24" bottom="56" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Společný filmový rám C kolem celého původního okna.</draft>
+        <storyboard width="3216" height="2496">
+          <entity id="frames" kind="layout" x="0" y="0" width="3216" height="2496" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-0" id="P8W1-repagination-film-C-top-0" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367.65217391304" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-1" id="P8W1-repagination-film-C-top-1" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565.39130434783" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-2" id="P8W1-repagination-film-C-top-2" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763.13043478261" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-3" id="P8W1-repagination-film-C-top-3" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="960.86956521739" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-4" id="P8W1-repagination-film-C-top-4" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1158.6086956522" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-top-5" id="P8W1-repagination-film-C-top-5" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1356.347826087" y="62" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-0" id="P8W1-repagination-film-C-bottom-0" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367.65217391304" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-1" id="P8W1-repagination-film-C-bottom-1" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565.39130434783" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-2" id="P8W1-repagination-film-C-bottom-2" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763.13043478261" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-3" id="P8W1-repagination-film-C-bottom-3" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="960.86956521739" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-4" id="P8W1-repagination-film-C-bottom-4" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1158.6086956522" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W1-repagination-film-C-bottom-5" id="P8W1-repagination-film-C-bottom-5" window="P8W1" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1356.347826087" y="1206" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-description" id="P7W2-composition" window="P8W2" description="true" disabled="true" layersDisabled="true" x="-1140.4347826087" y="1139.5652173913" scale="1.5652173913043">
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="layout" subject="p7w2-composition" state="derived">
+        <draft>Textová osnova okna. Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1. Pohledy a mluvící ústa .</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="p7w2-composition" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-bubble-petra-shape" id="P7W2-bubble-petra-shape" window="P8W2" x="363.73913043478" y="1305.4782608696" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="true" layersDisabled="true" label="Petra — bublina, obrys" image="04_objects/bublina/foglar/p8w2-bublina-02.png">
+      <nativeSize width="466" height="396" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Petra — bublina, obrys.</draft>
+        <storyboard width="466" height="396">
+          <entity id="bublina" kind="layout" x="0" y="0" width="466" height="396" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-bubble-petra-text" id="P7W2-bubble-petra-text" window="P8W2" x="446.69565217391" y="1357.5217391304" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="true" layersDisabled="true" label="Petra — bublina, editovatelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="64" fill="#000000" align="center" lineSpacing="8">Jak ti je?</text>
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="lettering" subject="petra-bublina-editovatelny-text" state="derived">
+        <draft>Text: Jak ti je?</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="petra-bublina-editovatelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-bubble-daniel-shape" id="P7W2-bubble-daniel-shape" window="P8W2" x="864.60869565217" y="1297.652173913" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="true" layersDisabled="true" label="Daniel — bublina, obrys" image="04_objects/bublina/foglar/p8w2-bublina.png">
+      <nativeSize width="636" height="364" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Daniel — bublina, obrys.</draft>
+        <storyboard width="636" height="364">
+          <entity id="bublina" kind="layout" x="0" y="0" width="636" height="364" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-bubble-daniel-text" id="P7W2-bubble-daniel-text" window="P8W2" x="913.52173913043" y="1352.4347826087" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="true" layersDisabled="true" label="Daniel — bublina, editovatelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="64" fill="#000000" align="center" lineSpacing="8">Ty na mě nemluv.</text>
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="lettering" subject="daniel-bublina-editovatelny-text" state="derived">
+        <draft>Text: Ty na mě nemluv.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="daniel-bublina-editovatelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-background-medical-independent01-layer" id="P8W2-background-medical-independent01-layer" window="P8W2" image="04_objects/backgrounds/foglar/p8w2-pozadi.png" x="279.25925925926" y="1280.6769213142" scale="0.91922834735818" anchor="top_left" kind="panel" disabled="false" label="Pozadí" layersDisabled="false">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="background" subject="backgrounds" state="derived">
+        <draft>Prázdné prostředí: okolní prostředí tohoto okna. Pozadí. Bez osob a bez držených rekvizit postav.</draft>
+        <storyboard width="1294" height="1216">
+          <entity id="backgrounds" kind="background" x="0" y="0" width="1294" height="1216" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-spike-medical-independent01-layer" id="P8W2-spike-medical-independent01-layer" window="P8W2" image="04_objects/spike/foglar/p8w2-spike.png" x="279.25925925926" y="1280.6769213142" scale="0.91922834735818" anchor="top_left" kind="panel" disabled="false" label="Spike" layersDisabled="false">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="character" subject="spike" state="derived">
+        <draft>Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku.</draft>
+        <storyboard width="1294" height="1216">
+          <entity id="spike" kind="character" x="0" y="19" width="1294" height="1197" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-nurse-medical-independent01-layer" id="P8W2-nurse-medical-independent01-layer" window="P8W2" image="04_objects/nurse/foglar/p8w2-nurse.png" x="279.25925925926" y="1280.6769213142" scale="0.91922834735818" anchor="top_left" kind="panel" disabled="false" label="Zdravotnice" layersDisabled="false">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="character" subject="nurse" state="derived">
+        <draft>nurse: Zdravotnice.</draft>
+        <storyboard width="1294" height="1216">
+          <entity id="nurse" kind="character" x="48" y="37" width="1189" height="1160" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-petra-medical-independent01-layer" id="P8W2-petra-medical-independent01-layer" window="P8W2" image="04_objects/petra/foglar/p8w2-petra-03.png" x="302.06" y="1734.85" scale="0.55875" anchor="top_left" kind="panel" disabled="false" label="Petra — čistá tvář, pracovní kresba" layersDisabled="false">
+      <nativeSize width="1293" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2397.6" />
+      <creation version="1" kind="character" subject="petra" state="authored">
+        <draft>Upper three-quarter figure leaning strongly toward imageRIGHT, profile/eyes RIGHT. Both own bare hands brace on unseen support below chest, body cropped at upper thighs. Shirt/scarf/belt/dark skirt. No patient/mattress included. No watch or unrelated accessory. Clean right cheek/upper lip, no facial hair-like hatch.</draft>
+        <storyboard width="1294" height="1216" image="04_objects/petra/storyboard/p8w2-petra-02.png">
+          <entity id="petra" kind="character" x="0" y="0" width="1294" height="1216" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-Daniel-approved15-active" id="P8W2-Daniel-approved15-active" window="P8W2" image="04_objects/daniel/foglar/p8w2-daniel.png" x="717.0" y="1586.0" scale="0.6" anchor="top_left" kind="panel" disabled="false" label="Daniel — schválený vlastní avatar15" layersDisabled="false" notes="Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené.">
+      <nativeSize width="1024" height="1536" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="character" subject="daniel" state="derived">
+        <draft>Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1.</draft>
+        <storyboard width="1024" height="1536">
+          <entity id="daniel" kind="character" x="27" y="17" width="961" height="1519" pose="seated" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-paper" id="P7W2-paper" window="P8W2" image="04_objects/backgrounds/neutral/paper-white.png" x="255.73913043478" y="1256.9565217391" anchor="top_left" scale="0.78260869565217" kind="panel" label="Podklad papíru" disabled="true" layersDisabled="true">
+      <creation version="1" kind="layout" subject="backgrounds" state="derived">
+        <draft>Sazební plocha: Podklad papíru.</draft>
+        <storyboard width="1580" height="1490">
+          <entity id="backgrounds" kind="layout" x="0" y="0" width="1580" height="1490" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-Spike-relaxed-whole01" id="P7W2-approved-Spike-relaxed-whole01" window="P8W2" image="03_composition/foglar/004_005/p8w2-daniel-petra-spike-nurse.png" x="279.25925925926" y="1282" scale="0.91851851851852" anchor="top_left" kind="panel" disabled="true" label="Schváleno — Spike volně pomáhá s košilí a sleduje Petru" layersDisabled="true" compositionRole="foglar">
+      <nativeSize width="1295" height="1215" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="composition" subject="schvaleno-spike-volne-pomaha-s-kosili-a-sleduje-petru" state="derived">
+        <draft>Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1. Pohledy a mluvící ústa .</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="spike" kind="character" x="0" y="10.313" width="758" height="702.687" pose="none" facing="front" />
+          <entity id="petra" kind="character" x="26.415" y="300.9" width="441.862" height="412.1" pose="none" facing="front" />
+          <entity id="nurse" kind="character" x="27.216" y="20.884" width="698.282" height="681.25" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="203.297" y="179.108" width="450.228" height="533.892" pose="seated" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-economical-Daniel-active" id="P8W2-economical-Daniel-active" window="P8W2" image="03_composition/foglar/008_009/p8w2-daniel-petra-spike-nurse-02.png" x="279.25925925926" y="1280.6769213142" scale="0.91993927415428" anchor="top_left" kind="panel" disabled="true" label="Celá kompozice — vypnutá alternativa" layersDisabled="true" compositionRole="foglar">
+      <nativeSize width="1293" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="composition" subject="cela-kompozice-vypnuta-alternativa" state="derived">
+        <draft>Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1. Pohledy a mluvící ústa .</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="spike" kind="character" x="0" y="10.313" width="758" height="702.687" pose="none" facing="front" />
+          <entity id="petra" kind="character" x="26.415" y="300.9" width="441.862" height="412.1" pose="none" facing="front" />
+          <entity id="nurse" kind="character" x="27.216" y="20.884" width="698.282" height="681.25" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="203.297" y="179.108" width="450.228" height="533.892" pose="seated" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-chest-hair-Daniel-active" id="P8W2-chest-hair-Daniel-active" window="P8W2" image="03_composition/foglar/008_009/p8w2-daniel-petra-spike-nurse.png" x="278.79928962218" y="1280.6769213142" scale="0.91993927415428" anchor="top_left" kind="panel" disabled="true" label="Celá kompozice s ochlupením — vypnutá alternativa" layersDisabled="true" compositionRole="foglar">
+      <nativeSize width="1294" height="1216" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="composition" subject="cela-kompozice-s-ochlupenim-vypnuta-alternativa" state="derived">
+        <draft>Uvnitř téhož stanu Daniel vsedě vpravo na nízkém sedátku; zdravá levá paže je stále v jednom krátkém rukávu SVLÉKANÉ košile. Spike za ním vpravo uvolněně drží tutéž košili; nepřidávej Danielovi druhou košili ani další ruku. Petra vlevo se k Danielovi naklání, sestra hlouběji vlevo připravuje potřeby. Danielovo vlastní RIGHT poraněné rameno/bok/koleno je k Petře, jeho ruce a gesto ponech podle obrazu1. Pohledy a mluvící ústa .</draft>
+        <storyboard width="758" height="713">
+          <entity id="environment" kind="background" x="0" y="0" width="758" height="713" pose="none" facing="front" />
+          <entity id="spike" kind="character" x="0" y="10.313" width="758" height="702.687" pose="none" facing="front" />
+          <entity id="petra" kind="character" x="26.415" y="300.9" width="441.862" height="412.1" pose="none" facing="front" />
+          <entity id="nurse" kind="character" x="27.216" y="20.884" width="698.282" height="681.25" pose="none" facing="front" />
+          <entity id="daniel" kind="character" x="203.297" y="179.108" width="450.228" height="533.892" pose="seated" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-bubble-petra-shape" id="P7W2-approved-bubble-petra-shape" window="P8W2" x="291.73913043478" y="1372.9565217391" scale="0.65739130434783" anchor="top_left" group="lettering" disabled="false" label="Petra — bublina, obrys" image="04_objects/bublina/foglar/p8w2-bublina-02.png">
+      <nativeSize width="466" height="396" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="1497.8608695652" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Petra — bublina, obrys.</draft>
+        <storyboard width="466" height="396">
+          <entity id="bublina" kind="layout" x="0" y="0" width="466" height="396" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-bubble-petra-text" id="P7W2-approved-bubble-petra-text" window="P8W2" x="346.30260869565" y="1410.5217391304" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="false" label="Petra — bublina, editovatelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="64" fill="#000000" align="center" lineSpacing="8">Jak ti je?</text>
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="lettering" subject="petra-bublina-editovatelny-text" state="derived">
+        <draft>Text: Jak ti je?</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="petra-bublina-editovatelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-bubble-daniel-shape" id="P7W2-approved-bubble-daniel-shape" window="P8W2" x="612.60869565217" y="1292.9565217391" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="false" label="Daniel — bublina, obrys" image="04_objects/bublina/foglar/p8w2-bublina.png">
+      <nativeSize width="636" height="364" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="1441.652173913" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazební nebo pomocná vrstva: Daniel — bublina, obrys.</draft>
+        <storyboard width="636" height="364">
+          <entity id="bublina" kind="layout" x="0" y="0" width="636" height="364" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-bubble-daniel-text" id="P7W2-approved-bubble-daniel-text" window="P8W2" x="661.52173913043" y="1347.7391304348" scale="0.78260869565217" anchor="top_left" group="lettering" disabled="false" label="Daniel — bublina, editovatelný text">
+      <text font="LiberationSans-Regular.ttf" fontSize="64" fill="#000000" align="center" lineSpacing="8">Ty na mě nemluv.</text>
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="lettering" subject="daniel-bublina-editovatelny-text" state="derived">
+        <draft>Text: Ty na mě nemluv.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="daniel-bublina-editovatelny-text" kind="layout" x="0" y="0" width="1748" height="2480" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P7W2-approved-oblique-speech-tails" id="P7W2-approved-oblique-speech-tails" window="P8W2" image="04_objects/bublina/foglar/p8w2-bublina-03.png" x="532" y="1484" scale="0.9436292719924868" group="lettering" disabled="false" label="Petra — ocásek k ústům" anchorX="18" anchorY="12" rotation="-19.45992451769915">
+      <nativeSize width="568" height="408" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazba: Petra, původní nativní ocásek samostatně umístěný k ústům. Stejný PNG, jen uniformní XML transformace a polygonový clip příslušného ocásku.</draft>
+        <storyboard width="568" height="408">
+          <entity id="bublina" kind="layout" x="0" y="0" width="568" height="408" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+      <clipPolygon>
+        <point x="519.7573764999057" y="1467.664691223588" />
+        <point x="885.4340250874291" y="1596.8698092266454" />
+        <point x="757.1720101354889" y="1959.8772851967415" />
+        <point x="391.49536154796556" y="1830.6721671936843" />
+      </clipPolygon>
+    </layer>
+    <layer key="P8W2-speech-tail-daniel" id="P8W2-speech-tail-daniel" window="P8W2" image="04_objects/bublina/foglar/p8w2-bublina-03.png" x="810" y="1438" scale="0.977067206132162" group="lettering" disabled="false" label="Daniel — ocásek k ústům" anchorX="458" anchorY="44" rotation="11.057701058823309">
+      <nativeSize width="568" height="408" />
+      <clip x0="280.78260869565" y0="1282" x1="1467.2173913043" y1="2398" />
+      <creation version="1" kind="layout" subject="bublina" state="derived">
+        <draft>Sazba: Daniel, původní nativní ocásek samostatně umístěný k ústům. Stejný PNG, jen uniformní XML transformace a polygonový clip příslušného ocásku.</draft>
+        <storyboard width="568" height="408">
+          <entity id="bublina" kind="layout" x="0" y="0" width="568" height="408" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+      <clipPolygon>
+        <point x="757.6437786376555" y="1404.4275451781025" />
+        <point x="907.2364672836795" y="1375.193298477906" />
+        <point x="983.6952663457316" y="1766.4357149367383" />
+        <point x="834.1025776997075" y="1795.6699616369347" />
+      </clipPolygon>
+    </layer>
+    <layer key="P7W2-frame" id="P7W2-frame" window="P8W2" image="04_objects/frames/storyboard/rectangle-03.png" x="255.73913043478" y="1256.9565217391" anchor="top_left" scale="1.5652173913043" disabled="true">
+      <nineSlice width="790" height="745" left="16" top="16" right="16" bottom="16" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Sazební nebo pomocná vrstva: P7W2-frame.</draft>
+        <storyboard width="1611" height="768">
+          <entity id="frames" kind="layout" x="0" y="0" width="1611" height="768" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-frame" id="P8W2-repagination-film-C-frame" window="P8W2" image="04_objects/frames/storyboard/film-c-border-600-white-base-local01.png" anchor="top_left" x="270" y="1255" scale=".5">
+      <nineSlice width="2416" height="2340" left="24" top="56" right="24" bottom="56" />
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Společný filmový rám C kolem celého původního okna.</draft>
+        <storyboard width="3216" height="2496">
+          <entity id="frames" kind="layout" x="0" y="0" width="3216" height="2496" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-0" id="P8W2-repagination-film-C-top-0" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367.65217391304" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-1" id="P8W2-repagination-film-C-top-1" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565.39130434783" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-2" id="P8W2-repagination-film-C-top-2" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763.13043478261" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-3" id="P8W2-repagination-film-C-top-3" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="960.86956521739" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-4" id="P8W2-repagination-film-C-top-4" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1158.6086956522" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-top-5" id="P8W2-repagination-film-C-top-5" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1356.347826087" y="1262" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-0" id="P8W2-repagination-film-C-bottom-0" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="367.65217391304" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-1" id="P8W2-repagination-film-C-bottom-1" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="565.39130434783" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-2" id="P8W2-repagination-film-C-bottom-2" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="763.13043478261" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-3" id="P8W2-repagination-film-C-bottom-3" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="960.86956521739" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-4" id="P8W2-repagination-film-C-bottom-4" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1158.6086956522" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="P8W2-repagination-film-C-bottom-5" id="P8W2-repagination-film-C-bottom-5" window="P8W2" image="04_objects/frames/storyboard/film-c-perforation-600.png" anchor="top_left" x="1356.347826087" y="2406" scale=".5">
+      <creation version="1" kind="layout" subject="frames" state="derived">
+        <draft>Perforace společného filmového rámu C.</draft>
+        <storyboard width="48" height="24">
+          <entity id="frames" kind="layout" x="0" y="0" width="48" height="24" pose="none" facing="front" />
+        </storyboard>
+      </creation>
+    </layer>
+    <layer key="page8-shared-paper-filter" id="paper-filter" image="04_objects/backgrounds/foglar/p10w1-pozadi-02.png" x="0" y="0" scale="0.5" anchor="top_left" blendMode="multiply" disabled="false" label="Společný žlutý filtr">
+      <nativeSize width="3496" height="4960" />
+      <creation version="1" kind="layout" subject="paper-filter" state="authored">
+        <draft>Jediný společný žlutý filtr celé sestavené stránky. Multiply nad kresbou, rámy a písmem; vypnutím zobrazit neutrální černobílý základ.</draft>
+        <storyboard width="1748" height="2480">
+          <entity id="paper-filter" kind="layout" x="0" y="0" width="1748" height="2480" />
+        </storyboard>
+      </creation>
+    </layer>
   </render>
+  <notes>Pracovní stránka pro šest oken ošetření. P2W1 obsahuje samostatné vrstvy Daniela, Petry a zdravotnice jako návrh prvního rozmístění před svlékáním; další okna mají zatím prázdnou kulisu. Sdílená projekce a všechny pohyblivé objekty jsou připravené pro frontend. Pozadí patří pod stan, postavy mezi prostor a přední stolek/plachtu. Příběh a dialogy nejsou hotová próza. První stránka si ponechává autorský děj a rámování.
+
+P2W5: kamerová studie po sloučení W5 a W6, vestavěný ImageGen, 2026-11-21. Nativní PNG 1870 × 841 px je uložené beze změny jako 03_composition/foglar/002_003/P2W5.png (SHA-256 01f41f119a264e997d7db477d677d52c723cc4a31b1e6db2193a517c07602009); původní zdroj /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-ad420fc2-88d7-4b13-85ad-93b551792957.png. Přesné zadání: prompts/P2W5-wide-camera-01.md (SHA-256 c0db85dbd0dc8be6010b65dd5b113f473993cbcd08377515fe2259ab08fb9657). Studie je dostupná v Composition a její renderová vrstva zůstává vypnutá; při plné šířce okna má přibližně 353.9 efektivních PPI. Pro výrobní kresbu platí cíl 600 PPI. Nejde o schválení kresby ani tisku.
+
+P2W5 revize 02 podle autorovy opravy: mírně rohový pohled, původní poloha veškerého vybavení (stolek s lavorem v pravém popředí), peskování Petry a Danielovo spokojené přihlížení. Vestavěný ImageGen, 2026-11-21. Nativní PNG 1870 × 841 px: 03_composition/foglar/002_003/P2W5-02.png (SHA-256 124989ef172ce3a2d82d44a03031d425bed0fc2e0d89ab5279ae783331a7a7a4), původní zdroj /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-ce85f51b-55ed-4f69-87f3-6ad7897b4bd3.png. Přesné zadání prompts/P2W5-corner-scolding-02.md (SHA-256 9df5b2cbe1eef961962a939584f290a72a80bd1c97e9e1c8e417541c076c298b). Nově vybraná kamerová studie zůstává vypnutá; přibližně 353.9 efektivních PPI při celé šířce, výrobní cíl 600 PPI. Předchozí studie, prompt i snapshot jsou zachované jako historie.
+
+P2W5 revize 03: cílená úprava dvou gest podle autora. Daniel si opatrně založil ruce, zraněnou pravou paži podpírá zdravým levým předloktím; zdravotnice při peskování Petry lehce gestikuluje i k němu. Kamera a vybavení navazují na studii 02. Vestavěný ImageGen, 2026-11-21; nativní PNG 1870 × 841 px, 03_composition/foglar/002_003/P2W5-03.png (SHA-256 cc56f948bc91ed7b376034ddc9a7b2c5c56b94967c19048dff5c21c19fa338ef), původní zdroj /Users/landrisek/.codex/generated_images/01a1f8fc-39ac-7ea1-a598-3e356b6b3965/exec-b9f33ea4-8e72-472f-916e-34d87f9dc81a.png. Jediný obrazový vstup 03_composition/foglar/002_003/P2W5-02.png (SHA-256 124989ef172ce3a2d82d44a03031d425bed0fc2e0d89ab5279ae783331a7a7a4); přesný prompt prompts/P2W5-folded-arms-03.md (SHA-256 4629871d54088a88d92b6e607a200c9ef73144604960d826337923bfbc50f004). Studie je nově vybraná, její produkční vrstva zůstává vypnutá. Přibližně 353.9 efektivních PPI při celé šířce; výrobní cíl je 600 PPI. Žádné schválení kresby ani tisku se neodvozuje.
+
+2026-11-21 — Autor výslovně schválil nový stan: „Ano, pouzij novy stan a pokracuj prevodem zidle do stejneho stylu.“ Sdílená kulisa P2W1-tent-02.png nyní nahrazuje původní zdroj pouze v živých scene/object a render/layer odkazech, při shodných umístěních, měřítkách, výřezech a viditelnostech. Historické snapshoty, kompozice a původní PNG zůstávají beze změny. Schválení se vztahuje na kresbu a předložené drobné změny obrysů; nedokládá tiskovou připravenost. Nativně 1536 × 1024 px, při současném použití přibližně 428 efektivních PPI, výrobní cíl 600 trvá. Úplná předchozí revize v cache/ink-style-chair-02/activation-before/.
+
+2026-11-21 — Autor schválil novou židli: „Ano, použij novou židli a pokračuj převodem přípravného stolku do stejného stylu.“ P2W1-zidle-03.png nahrazuje původní židli pouze v živých referencích a renderových vrstvách. Celý canvas, transformy, výřezy, viditelnost, ostatní obrazy a hashově vázané historické snapshoty jsou zachované. Původní židle i první neaktivní převod 02 zůstávají historií. Schválení kresby není tiskové schválení; nativně 1536 × 1024 px, přibližně 428 efektivních PPI, cíl 600 PPI trvá. Úplná předchozí revize je v cache/ink-style-table-02/activation-before/.
+
+2026-11-23 — Další revize podle auditu po dokončení P3W3–P3W5: existující nativní kandidáti společného přípravného stolku z 2026-11-21 předloženi v aktuálních scénách. Samostatné VYPNUTÉ karty, žádná aktivace ani nová tvorba/převzorkování. P2W1/P2W2 plné vybavení s lavorem a džbánem, P2W3/P2W4 bez lavoru, P3W2 bez lavoru i džbánu. Všechny inventáře, geometrie, kontaktní rekvizity postav a živé vrstvy beze změny. Přesné původní prompty: prompts/pripravny-stolek-ink-style-02.md; aktuální náhled/registrace: 00_draft/storyplot/ink-style-table-review-2026-11-23/review.json a exports/ink-style-table-review-2026-11-23/comparison.png. Kandidáti vyžadují vlastní schválení, cíl600PPI a tiskové schválení trvají.
+
+2026-11-23 — Autor „Aktivuj“ schválil předloženou rodinu přípravného stolku v aktuálních scénách. Aktivní samostatné nové vrstvy: P2W1/P2W2 plná varianta03 s lavorem a džbánem; P2W3/P2W4 varianta02 bez lavoru; P3W2 varianta04 bez lavoru i džbánu. Původní vrstvy vypnuté jako historie, živé scene/object zdroje a katalog synchronizované. Přesně předložené nativní bajty/alpha, umístění, měřítko, clip a pořadí beze změny. Lavor/voda/rukavice a všechny kontakty postav zůstávají v původních figurálních objektech. Ostatní okna, vrstvy a zmrazené snapshoty zachované. Aktivace: 00_draft/storyplot/ink-style-table-activation-2026-11-23/activation.json. Schválení této rodiny v pěti uvedených použitích neznamená schválení výroby; cíl600PPI pro všechny kresby trvá.
+
+2026-11-23 — Další návrh po schválených stolcích: samostatná společná přední plachta P2W1-plachta-02 podle skutečného tent_ink. VYPNUTÉ karty v P2W1–P2W4 a P3W2, zachované původní plátno1536×1024, polohy, měřítka, clip a pořadí; plachta se svým celým provazem zůstává jedním objektem. Výraznější vybrané černé stíny a řídká šrafura, drobné generované rozdíly kontur. Nativní bajty/alpha0–254 beze změny; testované okolí alpha0 (šedé uložené RGB se nevykresluje, stejná vlastnost byla i v původním souboru). Aktivní původní plachta, schválené stolky, figury a ostatní vrstvy/okna i snapshoty nezměněné. Žádná aktivace ani tiskové schválení; kolem428PPI, cíl600trvá. Přesný prompt/zdroje/registrace/náhled: prompts/P2W1-plachta-ink-02.md, 00_draft/storyplot/P2W1-plachta-ink-02/creation.json, exports/P2W1-plachta-ink-02/comparison.png.
+
+2026-11-23 — Autor „Pouzi“ schválil předloženou společnou přední plachtu02. Aktivní samostatná P2W1-plachta-02 v P2W1–P2W4 a P3W2, s celým vlastním provazem. Přesně předložené nativní bajty/alpha0–254, celé plátno1536×1024, umístění, měřítka, clip a pořadí beze změny; původní vrstvy vypnuté jako historie. Živé scene/object odkazy a katalog synchronizované. Ostatní vrstvy včetně schválených stolků, všechny figury, jiná okna a zmrazené snapshoty zachované. Záznam: 00_draft/storyplot/P2W1-plachta-02-activation/activation.json. Schválení této kresby/pěti použití není schválením budoucích návrhů ani výrobního tisku; kolem428PPI, cíl600trvá.
+
+
+2026-11-23 — Autor „Pouzi“ schválil předloženou P2W1 spojenou trojici07. P2W1-figures-ink-07 nyní aktivní; původní05 vypnutá historie,06 neaktivní světlý mezikrok. Daniel, Petra a Spike zůstávají jedním běžným objektem se všemi vlastními rukama, opěrnými kontakty, oděvem a botami; všichni přesně18. Nativní1024×1536 bajty/alpha0–254, x78/y190/scale0.31, clip i pořadí přesně dle náhledu, kolem968PPI pro tuto vrstvu. Živý scene/katalog synchronizován. Kulisa, schválená židle/stolek/plachta, ostatní okna/vrstvy a všechny neměnné snapshoty zachované. Aktivace: 00_draft/storyplot/P2W1-figures-07-activation/activation.json. Schválení kresby/P2W1 použití neznamená schválení budoucích převodů ani výrobního tisku stránky/knihy.
+
+
+2026-11-23 — Autor „Pouzi Navrhni bubliny ve smyslu Petra jak ti je? A jeho odpověď ty na mě nemluv“ schválil čerstvého Daniela04 v P2W2. Nový04 nyní aktivní při přesném schváleném x930.294921875/y180.025390625/scale0.47613281250000006/clip/order; nativní1536×1024RGBA a alpha beze změny. Původní02 vypnutá historie,03 překonaný návrh. Živé scene/katalog nyní04; popis lemu odpovídá schválené nové kresbě. Další dvě bubliny jsou samostatný návrh k posouzení, nikoli schválení dalších změn kresby nebo tisku. Ostatní vrstvy/okna, souběžné P2W5 lettering a všechny frozen snapshoty zachované. Aktivace: 00_draft/storyplot/P2W2-daniel-04-activation/activation.json.
+
+2026-11-23 — Na autorovu žádost nové samostatné návrhy Spike02/Petra02 z původních avatarů, skutečného tent_ink pro techniku a nových modrých map póz. Přesně18. Spike otáčí hlavu/ramena vlevo k přicházející zdravotnici, jedna vlastní paže je volně pokrčená; Petra se předklání k Danielovi, obě vlastní dlaně na vlastních stehnech. Staré prkenné postavy nebyly obrazovým vstupem. Dvě nové karty VYPNUTÉ do samostatného schválení; původní osoby zůstávají aktivní. Nativ1536×1024 RGBA bajty/alpha nezměněné. Spike původní x/y/scale/clip/order, Petra pouze XML x−60pagepx kvůli volné tváři, y/scale/clip/order stejné. Daniel04, zdravotnice, kulisa a ostatní okna/vrstvy/snapshoty nezměněné. Předchozí návrh „Jak ti je?“ / „Ty na mě nemluv.“ zůstává jen ve staged XML; nový geometrický ocásek03 míří k nové Petřině tváři. Žádné kanonické bubliny či dialog P2W2 nepřidány. Evidence/prompty/registrace/porovnání: 00_draft/storyplot/P2W2-spike-petra-poses-02/, prompts/P2W2-spike-petra-poses-02.md, exports/P2W2-spike-petra-poses-02/P2W2-candidate.png. Kolem630PPI těchto postav; bez schválení výrobního tisku.
+
+2026-11-24 — Autor pokynem „Pouzi“ schválil předloženou P2W2-petra-02.png. Petra02 je nyní aktivní v P2W2 v připraveném umístění x850.294921875/y180.025390625/uniformscale0.47613281250000006 a původním clip906,89,1668,806. Mírně se předklání k Danielovi, obě vlastní dlaně má opřené o přední stranu vlastních stehen nad koleny. Nativní1536×1024 PNG bytes/alpha0–254 zůstávají nezměněné, asi630efektivníchPPI. Původní Petra je vypnutou historií. Připravený obrys bubliny03 navazuje na novou polohu úst, její znění „Jak ti je?“, font, textová vrstva a poloha těla bubliny zůstávají. Původní obrys01 je zachovaný. Spike a jeho původní aktivní póza, Daniel04, zdravotnice, pevný nábytek, další lettering, ostatní okna a všechny frozen snapshoty zůstávají beze změny. Samostatný návrh Spike02 není tímto schválen ani aktivován. Neproběhlo generování, úprava alpha nebo rastrů. Schválení platí pro tuto Petru a její použití, nikoli výrobní tisk.
+
+
+2026-11-24 — Autor po náhledu devíti Foglar kandidátů výslovně ponechal tři spodní (P4W1-daniel-09, P4W1-daniel-10, P4W2-daniel-14) a požádal odstranit ostatních šest: P2W1-daniel-05/06, P2W2-daniel-02/03, P3W3-daniel-03/04. Jejich PNG a čtyři příslušné vypnuté karty jsou odstraněny; nepoužité tiskové položky odpojeny. Tvorbové prompty, původní schválení a provenance přešly do archived_styles; historické snapshoty a dřívější zmínky zůstaly beze změny a nejsou pokynem k obnově rastrů. Žádná nová PNG archivní kopie. Aktivní Daniel07/04/05, všechny ostatní kresby/transformy/okna, scény/příběh/dialogy a obě hlavní identity i zdroje extrakcí beze změny. Přesný rozsah/hashe/ověření: 00_draft/storyplot/daniel-foglar-six-cleanup-2026-11-24-01/cleanup.json.
+2026-12-01 — Před původní začátek vloženy dvě vlakové strany. Tato stránka je nyní 4 (dříve 2). Nativní PNG, historické názvy a frozen tvorbová data zůstávají původní.
+
+2026-12-02 — Autor přijímá již hotovou P4W1trojici12 a potvrzuje povinné výrazné hranaté brýle současného Daniela14. Jediný swap09OFF/12ACTIVE v obou režimech se stejnou transformací; P4W2–W5 se při této aktivaci nemění. Žádné generování/retuše, staré nativní obrazy a všechna skutečná schválení/frozen záznamy zachované. Další náhrady musí být celé podle14 a vizuálně projít kontrolou kanonických brýlí.
+2026-12-02 — Autor používá přesnou poslední P4W4Daniel14vrstvu01. JenoldDanielOFF/new01ACTIVE v obou režimech, vše ostatní stejné. Nová LOCALwholewindowreference+1trueLOCALsnapshot skutečnéhoXMLrenderu, žádný novýmodel/scéna. Další autorizovaná práce je návrh P4W5 s celýmDan14/brýlemi/zkříženými pažemi.
+2026-12-02 — Autor používá přesnou poslední P4W5Daniel14vrstvu01. JenoldDanielOFF/new01ACTIVE v obou režimech, vše ostatní stejné. Nová LOCALwholewindowreference+1trueLOCALsnapshot skutečnéhoXMLrenderu, žádný novýmodel/scéna. Další autorizovaná práce je návrh P4W2 s celýmDan14/brýlemi/poškozenoukošilí/LEVOUdlanínaexistujícímlehátku.
+2026-12-02 — Autor používá přesnou poslední P4W2Daniel14vrstvu01. JenoldDanielOFF/new01ACTIVE v obou režimech, vše ostatní stejné. Nová LOCALwholewindowreference+1trueLOCALsnapshot skutečnéhoXMLrenderu, žádný novýmodel/scéna. Další autorizovaná práce je celá spojená dvojice P4W3 Daniel14+Spike03 při svlékání jedné košile.
+2026-12-02 — Autor používá přesnou naposledy ukázanou celou dvojici P4W3 currentDaniel14/Spike03-01. Jenold08OFF/new01ACTIVE v obou režimech; celý zbytek přesný. P4 má nyní současného Daniela14 ve všech pěti oknech. Další autorizovaná práce P5W3 návrh, bez schválení dosud neviděných pixelů.</notes>
 </page>

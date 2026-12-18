@@ -1,0 +1,7 @@
+$kind: http-request
+name: 120 storyboard-get
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard'
+method: GET
+order: 120000
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

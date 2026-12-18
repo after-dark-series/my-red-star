@@ -1,0 +1,47 @@
+{
+  "status": "review-proposal-only-not-bound-to-any-page",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "adela",
+    "state": "authored",
+    "draft": "Adéla stojí zpředu s oběma vlastníma rukama volně podél těla. Košile s kapsami a šátkem, tmavá sukně, bosé nohy a náramek na levém kotníku. Zjednodušené obrysy a omezené šrafování; současnou vlastní podobu určuje kanonický avatar.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "image": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+      "entities": [
+        {
+          "id": "adela",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536,
+          "pose": "standing",
+          "facing": "front"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku adela (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nAdéla stojí zpředu s oběma vlastníma rukama volně podél těla. Košile s kapsami a šátkem, tmavá sukně, bosé nohy a náramek na levém kotníku. Zjednodušené obrysy a omezené šrafování; současnou vlastní podobu určuje kanonický avatar.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. CanonA-adela-own-whole-SAME-head-native-board01.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.",
+  "references": [
+    {
+      "role": "storyboard",
+      "image": "/my-red-star/cache/creation-inputs/a3a53c4638ea802b118f525b2d114264d0a6e5d38d4a981161d6e263fa16a8a1/storyboard.png",
+      "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005"
+    },
+    {
+      "role": "style",
+      "image": "/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    },
+    {
+      "role": "avatar:adela",
+      "image": "/my-red-star/04_objects/adela/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79"
+    }
+  ],
+  "actual_model_calls": 0,
+  "canon_changed": false
+}

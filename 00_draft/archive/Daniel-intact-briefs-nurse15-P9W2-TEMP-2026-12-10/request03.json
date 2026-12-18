@@ -1,0 +1,78 @@
+{
+  "task": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10",
+  "status": "requested",
+  "call_id": "Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10-call03",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-Daniel-intact-briefs-nurse15-nose-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-Daniel-intact-briefs-nurse15-nose-native02.png",
+      "sha256": "0b9cee3d706ca3ea0c9f491e851c79ee8d55e7be05f83820914a9b5bd943c746",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3513837,
+      "role": "EDIT TARGET actual native02; full scene retained, nurse head corrective request"
+    },
+    {
+      "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1531714,
+      "role": "Exact own approved nurse15 WHOLE"
+    },
+    {
+      "path": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-head-right-facing-lossless-reference.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-head-right-facing-lossless-reference.png",
+      "sha256": "2f1387b398c74ffd26b406ad57bc070212b0daa99b70c3272f57bdf82a4f0676",
+      "native_size": [
+        248,
+        260
+      ],
+      "mode": "RGB",
+      "bytes": 96436,
+      "role": "EXACT SAME own nurse15 native head, lossless horizontal reversal only; level pitch/identity"
+    },
+    {
+      "path": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-nose-right-facing-lossless-crop.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-nose-right-facing-lossless-crop.png",
+      "sha256": "4c819017b167968a575651d0bcccda68ab49807265bcd3d129cc118ad4220210",
+      "native_size": [
+        77,
+        117
+      ],
+      "mode": "RGB",
+      "bytes": 13288,
+      "role": "Native SAME own15 nose/lower-face crop in matching right direction"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/03-nurse15-level-right-profile-repair.txt",
+  "prompt_file_sha256": "fbb68d777316a2281864f965b616fe511945671ca9252f2836a46d59b49686a1",
+  "submitted_prompt_sha256": "636f54d1aad56df1a57a7a00f3226b6189334e429c3edff19089d60dfc080a15",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "requested_local_scope": "Nurse whole head/level pitch and exact own canonical nose, not a new canon face",
+  "native02_status": "assistant internal likeness QA parent, not author rejected",
+  "expected_output": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/P9W2-Daniel-intact-briefs-nurse15-level-profile-native03.png"
+}

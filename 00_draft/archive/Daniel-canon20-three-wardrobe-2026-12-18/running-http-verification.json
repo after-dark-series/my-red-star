@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "running_HTTP_server": true,
+  "checks": [
+    {
+      "url": "/foglar/daniel",
+      "filename": "Canon-Daniel.png",
+      "status": 200,
+      "sha256": "c13d95666e9974cd8022cc55e07d4a8d7619929b9674c6fa758c2a3522b691ed",
+      "native_exact": true
+    },
+    {
+      "url": "/foglar/daniel/shirtless",
+      "filename": "Canon-Daniel-shirtless.png",
+      "status": 200,
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_exact": true
+    },
+    {
+      "url": "/foglar/daniel/underwear",
+      "filename": "Canon-Daniel-underwear.png",
+      "status": 200,
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "native_exact": true
+    }
+  ]
+}

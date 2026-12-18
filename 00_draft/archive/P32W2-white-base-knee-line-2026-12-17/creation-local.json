@@ -1,0 +1,138 @@
+{
+  "task": "P32W2-white-base-knee-line-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "A proč je tam vidět ta bílá? To má nějaký filtr barevnej? Já jsem myslel, že ten filtr přikládáme až potom, jinak že je to černobílý. A je tam u jejího kolena ještě trošku nedostatečně odmazaná jedna linka",
+  "operation": "LOCAL neutral white-base first, then native white erase and knee remnant cleanup",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+  "actual_LOCAL_parent_sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+  "original_MODEL15": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+  "original_MODEL15_sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+  "intermediate": {
+    "task": "P32W2-white-base-knee-line-2026-12-17",
+    "operation": "LOCAL white-base using existing profile max-RGB neutral LUT96/240, no geometry change",
+    "actual_MODEL_calls": 0,
+    "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+    "actual_LOCAL_parent_sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+    "output": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+    "sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "recipe": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/white-base-recipe.json",
+    "profile": "docs/ink-white-base-profile.json",
+    "profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+    "scope": "whole-scene RGB normalization; original outside-mask RGB identity NOT claimed",
+    "dark_ink_support_up_to96_exact": true,
+    "alpha_exact_everywhere": true,
+    "source_resampled": false,
+    "actual_render_inventory": [
+      {
+        "source": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+        "sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "clip": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      }
+    ],
+    "actual_TTF_operations": []
+  },
+  "output": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+  "sha256": "8774070f13ba826450638039af25716689e0ce4f66a5a5ebc836737669a1c72b",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-white-base-knee-line-2026-12-17/white-base-edges-knee-LOCAL17-final02.png",
+  "recipe": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/erase-recipe02.json",
+  "effective_mask": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/effective-final02-L.png",
+  "protect_mask": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/protect-final-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+      "sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+      "role": "actual LOCAL parent/render view: neutral white-base LOCAL01, native1:1"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/target-final02-L.png",
+      "sha256": "0ade8ce2f8f8eeae934bba5c4d5b3d79050e9d6904fd7b75bae8cf33a31aeb27",
+      "role": "thin native edge/knee-remnant erase geometry"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-white-base-knee-line-2026-12-17/protect-final-L.png",
+      "sha256": "595bb26edac08ddda9b86e98b51a23d11ef184251b3e8227e3e1e9d13a39e208",
+      "role": "actual body/contact contour protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+      "sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_MODEL_calls": 0,
+  "actual_LOCAL_operations": 3,
+  "LOCAL_white_base_operations": 1,
+  "LOCAL_erase_operations": 2,
+  "internal_QA_erase_attempt01": "erase-recipe.json",
+  "final_selected_erase": "erase-recipe02.json from same white-base, not previous erase output",
+  "changed_pixels": 2122,
+  "changed_bbox": [
+    562,
+    527,
+    788,
+    655
+  ],
+  "white_base_changed_pixels_from_original15": 1390503,
+  "RGBA_outside_effective_mask_exact_TO_WHITE_BASE_ONLY": true,
+  "RGB_outside_mask_exact_to_original15_claimed": false,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact_to_white_base": true,
+  "dark_ink_support_white_base_up_to96_exact": true,
+  "all_output_RGB_neutral": true,
+  "white_point240_maps_to255": true,
+  "knee_boundary_strong_ink_connected_before_after": true,
+  "knee_boundary_test_endpoints": [
+    [
+      690,
+      660
+    ],
+    [
+      770,
+      643
+    ]
+  ],
+  "residual_line_test_pixels_white": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "paper_color_in_output": false,
+  "paper_filter_profile": {
+    "source": "04_objects/backgrounds/foglar/paper-warm.png",
+    "blend_mode": "multiply",
+    "scope": "one shared page layer after assembly, excluded from LOCAL context"
+  },
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "visual_QA": "Native full image and6x-nearest knee detail viewed: baked slight colored/gray base neutralized first, white erasure bands no longer contrast with bright planes. Original body-contact curve continuous; two old leg-hem stub tips cleaned. Whole-scene RGB normalization intentional, no original colored RGB identity claim. Final erased RGB outside mask exact to neutral white working base."
+}

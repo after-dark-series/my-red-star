@@ -1,0 +1,53 @@
+{
+  "task": "p11w2-daniel20-2026-12-18",
+  "stage": "illustrated-storyboard-preparation",
+  "draft": "Daniel, dospělý18, sedí mírně zakloněný a mluví k Petře vlevo. Bez košile, tmavé neprůhledné kraťasy s roztřepenými lemy a páskem. Pravé koleno zvednuté, pravé chodidlo bosé; levá noha stále v plátěnce. Pravá poraněná paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá dlaň podpírá tělo na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek. Sejmutá pravá bota patří Petře a do Danielovy vrstvy nepatří.",
+  "page": 11,
+  "window": 2,
+  "layer_key": "P9W3-daniel-black-hair05-active",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/p11w2-daniel.png",
+  "actual_parent_sha256": "9d9f9676f78c74d66949567957affff19da7ce79d80dc239d0e6e4372e6b0db9",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/p11w2-daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/board-01-p11w2-daniel.png",
+      "role": "EXPLICIT EDIT TARGET for storyboard preparation ONLY: current OWN Daniel seated drawing; pose/crop/two owned arm routes, never final-model input",
+      "sha256": "9d9f9676f78c74d66949567957affff19da7ce79d80dc239d0e6e4372e6b0db9",
+      "bytes": 491806,
+      "native_size": [
+        1295,
+        1215
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/board-02-canon-daniel-shirtless.png",
+      "role": "OWN exact approved20 adult likeness and natural proportions only, do not copy standing pose",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w2-daniel20-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink pen family only; this output is a simplified illustrated storyboard, no foreign identity/scene/tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: explicit own-drawing simplification into an ILLUSTRATED STORYBOARD. Image1 is the actual OWN seated Daniel edit target for P11W2 POSE/CAMERA/EXPRESSION/CONTACT POSITIONS only. Image2 is his OWN exact approved20 whole avatar for identity and NATURAL ADULT18 proportions; do not copy standing pose or two-shoe wardrobe. Image3 is FULL original tent_ink pen family only. Do NOT draw another person or environment.\nCreate ONE recognizable simplified contour drawing close to a real Graphic Novel/Foglar storyboard, not a skeleton, stick figure or geometric diagram. Preserve image1's slightly wider-than-square 1295x1215 canvas arrangement and full figure placement on its RIGHT, leaving the broad empty upper-left area. Do not recenter the man, crop the feet, add a frame or change camera. Keep head, pelvis, right raised knee, bare right toes, left shod foot and supporting left palm at the same relative positions, so they align with the existing separate seat and offscreen Petra. The seat itself is outside this layer.\nIMPORTANT FOOTWEAR/LEG ACTION: his OWN anatomical RIGHT thigh and bent knee project toward imageLEFT and UP; RIGHT shin slopes down-left, RIGHT ankle and whole bare RIGHT foot with five natural toes hover lower-left at the location where offscreen Petra has just removed his shoe. RIGHT is barefoot, no sock. His OWN LEFT leg on imageRIGHT descends naturally and still wears exactly ONE canvas shoe. Include the whole LEFT shoe. No detached shoe in this character asset; removed RIGHT shoe belongs to Petra's separate layer. Natural adult femur/shin/foot proportions, compact ordinary slim soft adult trunk, not an elongated torso over short lower limbs. Do not stretch isolated parts, enlarge head or feet, or idealize muscles.\nKeep his own face turned toward imageLEFT, head gently tilted and body slightly leaning back, eyelids lowered/relaxed while speaking, mouth slightly OPEN. Thick black rectangular glasses, dark loose waves. Simplify face interior with very little shading, but preserve adult likeness.\nRIGHT upper arm is imageLEFT with old dry scuffs; RIGHT elbow beside waist, RIGHT forearm passes diagonally UP across chest. RIGHT palm rests flat just BELOW his LEFT collarbone on imageRIGHT upper chest, ordinary connected fingers. Clean LEFT arm on imageRIGHT goes DOWN/BACK; LEFT palm braces on an unseen seat beside the hip. TWO complete own arms and TWO hands, no missing forearm, duplicated hand or borrowed Petra limb. Preserve chest-hand/support-hand gesture.\nSame opaque dark shorts with FRAYED leg hems and belt. Old dry abrasions only on anatomical RIGHT shoulder/arm/flank/front knee/shin; LEFT clean. A few fine short BLACK hairs mainly sternum and close to BOTH nipples, broad pectoral planes mostly white. Small unobtrusive flat nipple marks, no broad fur wings, repeated C/U honeycomb or faded gray hair.\nSIMPLIFY: complete precise contours, clear garment folds, broad white planes and sparse short hatches at overlaps. Quiet solid BLACK hair/shorts with white cuts; plain unpatterned cloth, NO faint lettering, words, signatures, watermarks or regular mesh, no photorealism. One coherent whole drawing, no pasted parts. WHITE neutral background; no scene, seat, other people, text, frame, arrows, construction marks or paper tint.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p11w2-daniel.png",
+  "final_generation_must_NOT_attach_old_finished_person": true
+}

@@ -1,0 +1,95 @@
+{
+  "id": "02-P10W1-Petra",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T11:46:51.455482+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná identity-preserve editace prvního obrázku pro My Red Star, P10W1. Všechny postavy jsou fiktivní dospělí ve věku18 let; jde o nesexualizovanou scénu běžného ošetřování. Druhý obrázek je platný společný kánon: Daniel první zleva, Petra druhá zleva; vlastní hlavové reference mají přednost pro tvář a účes. Přiložený tent_ink určuje pouze techniku pera. Poslední obrázek je současný náhled okna pro registraci a kontakty.\n\nPetra stojí u pravého okraje, dívá se dolů doleva, oběma rukama drží vlastní lahvičku dezinfekce před pasem. Zachovej celý původní vysoký canvas včetně velkého prázdného prostoru vlevo, umístění a velikost celé postavy, ruce a lahvičku, lehký úsměv, dvě náprsní kapsy, vyhrnuté rukávy, šátek, pásek, délku tmavé sukně a plátěnky. Tvář a světlé volné vlasy v nízkém ohonu uprav podle vlastní Petry; přirozená mladá tvář se středně velkýma očima, žádná stylizovaná pin-up modelka. Žádné další osoby ani kulisy.\n\nTechnicky: zachovej poměr stran a úplný canvas prvního obrázku 1151×1367 px, včetně původních prázdných okrajů; žádný těsný ořez, posun, změna měřítka uvnitř canvasu, kopírování hlav nebo natažení částí. Požadovaná nativní detailnost nejméně600 PPI při plánované vrstvě, ideálně 2302×2734 px, bez dopočítaného zvětšení. Pravá průhlednost výhradně mimo objekt, uvnitř kůže a bílého oblečení neprůhledná bílá; plná černá kresba, žádné šedé halo, černá výplň kůže ani průsvitné tělo.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01-white-base-LOCAL01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "/Users/landrisek/workspace/my-red-star/exports/P10-canon-correction-20261215/P10W1-before.png"
+    ],
+    "transparent_background": true
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01-white-base-LOCAL01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P7W1-shared01-petra-registered-extraction01-white-base-LOCAL01.png",
+      "sha256": "e023af96c8a7120a006ca85387dae8d33b1809ffbce22242f0e1ec4386d6ee4f",
+      "bytes": 359468,
+      "size": [
+        1151,
+        1367
+      ],
+      "role": "EDIT TARGET: exact existing whole native PNG, geometry and registration"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "bytes": 2122848,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "DIRECT current whole own visual canon: Daniel FIRST LEFT, Petra SECOND LEFT; other members not added"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "size": [
+        166,
+        184
+      ],
+      "role": "DIRECT own canonical face/head/hair"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Actual pen TECHNIQUE ONLY: no copying faces, arrangement or paper tint"
+    },
+    {
+      "index": 5,
+      "logical_path": "exports/P10-canon-correction-20261215/P10W1-before.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P10-canon-correction-20261215/P10W1-before.png",
+      "sha256": "1b0b4e441a0b0a9bdaddd30bc721b1ebe4e58aa484a2bcd8278f5ba7ac9eb712",
+      "bytes": 550916,
+      "size": [
+        758,
+        713
+      ],
+      "role": "Current page window ONLY for placement/contact/occlusion context; other layers are not newly depicted"
+    }
+  ],
+  "prompt_file": "prompts/P10-canon-correction-20261215/02-P10W1-Petra.txt",
+  "prompt_sha256": "6a6247620609b4af446d4ae35b582f714c022ec5c796c63fa1f53083a10672a4",
+  "source_page_before_sha256": "4d5622904ce822ce599451782ae7dab8cd5a2001aeb00481d5f838ba210d9887",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "returned-native-candidate",
+  "original_external_png": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-4e94c064-5d84-4c83-9fd7-7a97fcc4a1b4.png",
+  "output": "04_objects/petra/foglar/P10W1-petra.png",
+  "sha256": "7fa907d8e910e037955b9de14ade3721654b0db493d38c930ce484e251c93042",
+  "native_size": [
+    1085,
+    1449
+  ],
+  "mode": "RGBA",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false
+}

@@ -25,6 +25,8 @@ from .image_resolution import choose_size, require_no_upscale
 from .openai_usage import request as openai_request
 from .foglar import style_bundle
 from render.xml import confined, read
+from render.assets import resolve as asset_path
+from render.assets import occupied as asset_occupied
 
 ROOT = Path(__file__).resolve().parents[1]
 PROMPT = ROOT / 'prompts/foglar.md'
@@ -71,7 +73,7 @@ class ObjectStyleService:
         self.env = dict(env)
         self.client_factory = client_factory
 
-    def convert(self, object_id, body, *, variant=False, generation_ppi=600, expected_source=None, context_image=None):
+    def convert(self, object_id, body, *, variant=False, generation_ppi=600, expected_source=None, context_image=None, creation=None):
         if not isinstance(body, dict) or set(body) - {'type', 'name', 'width_mm', 'dry_run'} or not {'type', 'name', 'width_mm'} <= body.keys():
             raise ValueError('Zadej type, name, width_mm a volitelně dry_run.')
         if not isinstance(body['type'], str) or body['type'] not in (SOURCE_STYLES | ({STYLE} if variant else set())):
@@ -85,9 +87,9 @@ class ObjectStyleService:
         if not math.isfinite(generation_ppi) or generation_ppi < 600:
             raise ValueError('Generování vyžaduje alespoň 600 PPI.')
         with planning.locked(self.root):
-            return self._convert(object_id, body, width, dry, variant, generation_ppi, expected_source, context_image)
+            return self._convert(object_id, body, width, dry, variant, generation_ppi, expected_source, context_image, creation)
 
-    def _convert(self, object_id, body, width, dry, variant=False, generation_ppi=600, expected_source=None, context_image=None):
+    def _convert(self, object_id, body, width, dry, variant=False, generation_ppi=600, expected_source=None, context_image=None, creation=None):
         root = self.root
         source = catalog_path(root, object_id, body)
         output_rel = f'04_objects/{object_id}/{STYLE}/{source.name}'
@@ -95,7 +97,7 @@ class ObjectStyleService:
         catalog = safe_path(root, f'04_objects/{object_id}/{object_id}.yaml')
         if not catalog.is_file():
             raise FileNotFoundError('Chybí YAML katalog objektu.')
-        source_bytes, catalog_bytes = source.read_bytes(), catalog.read_bytes()
+        source_bytes, catalog_bytes = asset_path(root, source).read_bytes(), catalog.read_bytes()
         if expected_source is not None and digest(source_bytes) != expected_source:
             raise planning.ResourceConflict('source_changed', 'Zdrojový PNG se změnil před převodem; nic nebylo odesláno.')
         try:
@@ -132,12 +134,12 @@ class ObjectStyleService:
                 output = safe_path(root, f'04_objects/{object_id}/{STYLE}/{stem}-{number:02d}.png')
                 number += 1
             output_rel = output.relative_to(root).as_posix()
-        if output.exists() or output.stem in target_entries or any(v.get('image') == output_rel for v in target_entries.values() if isinstance(v, dict)):
+        if asset_occupied(root, output) or output.stem in target_entries or any(v.get('image') == output_rel for v in target_entries.values() if isinstance(v, dict)):
             raise planning.ResourceConflict('object_variant_exists', 'Varianta Foglar už existuje; nepřepisuje se.')
         require_unbound_output(root, output_rel)
         run, result, returned_size = self._raster(source, output, source_bytes, width, dry,
                                                  generation_ppi, object_id, catalog_bytes,
-                                                 identity_source=data.get('identity_reference'), identity_notes=data.get('identity_notes', ''), context_image=context_image)
+                                                 identity_source=data.get('identity_reference'), identity_notes=data.get('identity_notes', ''), context_image=context_image, creation=creation)
         if dry:
             return result
         request = json.loads((run / 'request.json').read_text())
@@ -154,12 +156,15 @@ class ObjectStyleService:
         record['provenance'].update(style_version=request['style_version'],
                                     style_manifest_sha256=request['style_manifest_sha256'],
                                     references=request['references'])
+        if request.get('recipe') == 'draft-storyboard-v1':
+            record['provenance'].update(type='draft-storyboard-generation', creation=request['creation'],
+                                        previous_artwork=request['previous_artwork'])
         for field in ('face', 'coverage', 'content', 'members'):
             if field in matches[0]:
                 record[field] = matches[0][field]
         styles.setdefault(STYLE, {})[output.stem] = record
         new_catalog = yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=110).encode()
-        if (catalog_path(root, object_id, body) != source or source.read_bytes() != source_bytes or
+        if (catalog_path(root, object_id, body) != source or asset_path(root, source).read_bytes() != source_bytes or
                 safe_path(root, str(catalog.relative_to(root))) != catalog or catalog.read_bytes() != catalog_bytes or
                 safe_path(root, output_rel) != output):
             raise planning.ResourceConflict('conversion_inputs_changed', 'Zdroj nebo katalog se mezitím změnil; nic nebylo publikováno.')
@@ -182,7 +187,10 @@ class ObjectStyleService:
             if catalog.read_bytes() == new_catalog:
                 planning.atomic(catalog, catalog_bytes)
             raise
-        return self._result(run, dict(result, status='generated', sha256=record['sha256']))
+        result = self._result(run, dict(result, status='generated', sha256=record['sha256']))
+        from .asset_storage import synchronize
+        synchronize(root)
+        return result
 
     def convert_composition(self, source_rel, output_rel, width_mm, *, generation_ppi=600,
                             expected_source=None, dry_run=False):
@@ -203,17 +211,17 @@ class ObjectStyleService:
             raise ValueError('Neplatná tisková šířka, dry_run nebo generování pod 600 PPI.')
         with planning.locked(root):
             source, output = safe_path(root, source_rel), safe_path(root, output_rel)
-            original = source.read_bytes()
+            original = asset_path(root, source).read_bytes()
             if expected_source is not None and digest(original) != expected_source:
                 raise planning.ResourceConflict('source_changed', 'Zdroj kompozice se změnil před převodem.')
-            if output.exists():
+            if asset_occupied(root, output):
                 raise planning.ResourceConflict('composition_variant_exists', 'Výstup kompozice už existuje.')
             require_unbound_output(root, output_rel)
             run, result, returned_size = self._raster(source, output, original, width_mm, dry_run,
                                                       generation_ppi, 'compositions')
             if dry_run:
                 return result
-            if source.read_bytes() != original:
+            if asset_path(root, source).read_bytes() != original:
                 raise planning.ResourceConflict('source_changed', 'Zdroj se během převodu změnil; výsledek zůstal v auditu.')
             require_unbound_output(root, output_rel)
             output.parent.mkdir(parents=True, exist_ok=True)
@@ -226,15 +234,30 @@ class ObjectStyleService:
             return self._result(run, dict(result, status='generated', sha256=digest(output.read_bytes())))
 
     def _raster(self, source, output, source_bytes, width, dry, generation_ppi, object_id,
-                catalog_bytes=None, *, identity_source=None, identity_notes='', context_image=None):
+                catalog_bytes=None, *, identity_source=None, identity_notes='', context_image=None, creation=None):
         """One registered API request and deterministic key cleanup; no activation."""
         root = self.root
         output_rel = output.relative_to(root).as_posix()
+        from . import creation_inputs
+        fresh = creation_inputs.enabled(root)
+        previous_artwork = None
+        inputs = None
+        if fresh:
+            recipe = creation_inputs.for_source(root, source.relative_to(root).as_posix(), creation)
+            if recipe['kind'] not in ('composition','character','background','prop'):
+                raise ValueError('Tato jednotka není samostatné obrazové zadání; uprav její draft/storyboard.')
+            inputs = creation_inputs.bundle(root, recipe)
+            previous_artwork = {'source': source.relative_to(root).as_posix(), 'sha256': digest(source_bytes)}
+            source = inputs['references'][0].local_path
+            source_bytes = source.read_bytes()
+            context_image = identity_source = None
         image = png(source_bytes)
         if image.getchannel('A').getbbox() is None:
             raise ValueError('Zdroj je zcela průhledný.')
-        cutout = image.getchannel('A').getextrema()[0] < 255
-        target = (math.ceil(width / 25.4 * generation_ppi), math.ceil(width / 25.4 * generation_ppi * image.height / image.width))
+        cutout = inputs['creation']['kind'] in ('character','prop') if fresh else image.getchannel('A').getextrema()[0] < 255
+        aspect = (inputs['creation']['storyboard']['height']/inputs['creation']['storyboard']['width']
+                  if fresh else image.height/image.width)
+        target = (math.ceil(width / 25.4 * generation_ppi), math.ceil(width / 25.4 * generation_ppi * aspect))
         model = self.env.get('OPENAI_IMAGE_MODEL', 'gpt-image-2.5-sunburst').strip()
         quality = self.env.get('OPENAI_IMAGE_QUALITY', 'high').strip()
         if not model or quality not in {'low', 'medium', 'high', 'xhigh', 'max', 'auto'}:
@@ -243,9 +266,20 @@ class ObjectStyleService:
         canvas_size = tuple(map(int, api_size.split('x')))
         left, top = ((canvas_size[i] - target[i]) // 2 for i in range(2))
         box = (left, top, left + target[0], top + target[1])
-        style_prompt = PROMPT.read_text()
-        bundle = style_bundle()
-        references = list(bundle['references'])
+        style_prompt = (creation_inputs.prompt(recipe,inputs['references'],output_rel,
+                       resolution={'output_px':list(target),'achieved_ppi':generation_ppi})
+                       if fresh else PROMPT.read_text())
+        if fresh:
+            config = (root/creation_inputs.POLICY).read_bytes()
+            bundle = {'version':'draft-storyboard-v1','manifest_sha256':digest(config)}
+            references = [{'source': ref.manifest_path.removeprefix('/my-red-star/'), 'sha256':ref.sha256,
+                           'role':ref.object_name, 'instruction':'Role je uvedena v hlavním draftu.', 'data':ref.local_path.read_bytes()}
+                          for ref in inputs['references'][1:]]
+            if any(digest(ref['data']) != ref['sha256'] for ref in references):
+                raise ValueError('Styl nebo vlastní avatar se změnil před zmrazením příloh; nic nebylo odesláno.')
+        else:
+            bundle = style_bundle()
+            references = list(bundle['references'])
         for relative, role, instruction in (
                 (identity_source, 'object-identity', 'Vlastní hlavní reference tohoto objektu, nikoli jiná postava. Určuje totožnost a charakteristické proporce; Vlastní avatar drží identitu; rukopis určuje hlavní stylová předloha Foglar. Pózu, stav oblečení, výřez a kontakty zachovej z přílohy 1; nekopíruj pózu ani jiné oblečení avatara. '+str(identity_notes)),
                 (context_image, 'scene-context', 'Pouze měřítko, kontakty a okolí v celém okně. Nevkládej okolní objekty, osoby ani rám do samostatného objektu.')):
@@ -253,7 +287,7 @@ class ObjectStyleService:
                 if not isinstance(relative, str):
                     raise ValueError('Reference identity a kontextu musí být relativní cesty PNG.')
                 relative = relative.removeprefix('/my-red-star/')
-                raw = safe_path(root, relative).read_bytes()
+                raw = asset_path(root, safe_path(root, relative)).read_bytes()
                 png(raw)
                 references.append({'source': relative, 'sha256': digest(raw), 'role': role,
                                    'instruction': instruction, 'data': raw})
@@ -273,6 +307,12 @@ class ObjectStyleService:
                   f'Preserve the source facial state: keep faceless heads completely blank, without eyes, nose or mouth. '
                   f'Planned full-canvas print width: {width:g} mm; required output: {target[0]} x {target[1]} native pixels '
                   f'at at least {generation_ppi:g} PPI. Draw legible selective pen strokes for this physical size. Do not add detail just to fill pixels.\n')
+        if fresh:
+            prompt = (style_prompt + f'\nVÝSTUPNÍ PLÁTNO: {api_size}, cílový obdélník {list(box)}. '
+                      f'Storyboard v příloze 1 vymezuje stejné souřadnice. '
+                      'Mimo cílový obdélník plná zelená RGB #00FF00. '
+                      + ('Také kolem samostatné postavy/rekvizity plná zelená pro následný výřez; bílé vnitřní plochy jsou neprůhledné. ' if cutout else 'Celý cílový obdélník je neprůhledný bílý s černou kresbou. ')
+                      + f'Požadovaná nativní kresba v cílovém obdélníku: {target[0]} × {target[1]} px.')
         parent = root / 'cache/openai/object-styles' / object_id
         parent.mkdir(parents=True, exist_ok=True)
         run = Path(tempfile.mkdtemp(prefix='foglar-', dir=parent))
@@ -284,6 +324,8 @@ class ObjectStyleService:
                    'output': output_rel, 'width_mm': width, 'height_mm': width * image.height / image.width,
                    'generation_ppi': generation_ppi, 'output_px': list(target), 'api_size': api_size, 'source_box': list(box),
                    'model': model, 'quality': quality, 'dry_run': dry}
+        if fresh:
+            request.update(creation=inputs['creation'], previous_artwork=previous_artwork, recipe='draft-storyboard-v1')
         request.update(style_version=bundle['version'], style_manifest_sha256=bundle['manifest_sha256'],
                        references=[{k: v for k, v in ref.items() if k != 'data'} for ref in references])
         (run / 'source.png').write_bytes(source_bytes)

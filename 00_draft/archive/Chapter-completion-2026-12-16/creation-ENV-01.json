@@ -1,0 +1,68 @@
+{
+  "key": "ENV",
+  "window": null,
+  "support": true,
+  "author_exact": "DokončI celou kapitolu",
+  "operation": "builtin FRESH whole chapter scene from current own identity/context/fullPEN refs",
+  "actual_MODEL_parent": null,
+  "prompt": "prompts/Chapter-completion-2026-12-16/ENV-whole-FRESH-01.md",
+  "prompt_sha256": "f685b19d362ad21c7f7f60f6246364141cf15bd5d4c2980a158293f6439a0b36",
+  "direct_inputs": [
+    {
+      "path": "04_objects/backgrounds/source/Chapter-completion-original-cottage-plan01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-completion-2026-12-16/inputs/ENV-01-1-Chapter-completion-original-cottage-plan01.png",
+      "sha256": "439c3a134864e368cbe36f3f2dd86c04102f11834163b9ad3c4ba0703a18ca3b",
+      "native_size": [
+        1800,
+        1200
+      ],
+      "bytes": 49732,
+      "role": "Task ORIGINAL qualitative plan1part, geometry only, not a measured site",
+      "native_components": 1
+    },
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-interior-background-working-white-LOCAL02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-completion-2026-12-16/inputs/ENV-01-2-Barn-tub-interior-background-working-white-LOCAL02.png",
+      "sha256": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 2130084,
+      "role": "FULL existing OWN bathing scene1part, ARCHITECTURE ONLY; includes people/tub to IGNORE, not identity or parent",
+      "native_components": 1
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-completion-2026-12-16/inputs/ENV-01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL original PEN PRIMARY technique1part, no clinic/story/props",
+      "native_components": 1
+    }
+  ],
+  "actual_input_files": 3,
+  "component_sources": 3,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "working_integration_authorized": true,
+  "exact_new_pixels_author_reviewed": false,
+  "working_dialogue": [],
+  "wordless": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "04_objects/backgrounds/foglar/Chapter-completion-ENV-native01.png",
+  "sha256": "d512ca18ac3bdbccd259aa3751a84a6a1ab60fb850aff14537c3e99850b5ec33",
+  "native_size": [
+    1672,
+    941
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-cf22497e-45f1-45b8-a86d-80a7b6fb3024.png",
+  "actual_MODEL_calls_this_native": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false
+}

@@ -1,0 +1,36 @@
+{
+  "actual_parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+  "actual_parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+  "actual_LOCAL_executions": [
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning of visible Daniel brief lines",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+      "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+      "output": "exports/reviews/daniel-brief-line-clean-2026-12-18/clean-v1.png",
+      "sha256": "74d433933f2798831b1101687acf6cf664fa39f8d044d9ad3c84c76973680ce6",
+      "recipe": "00_draft/archive/daniel-brief-line-clean-2026-12-18/cleaning-recipe-v1.json",
+      "recipe_sha256": "f57f51a59666391c1217bf116f90f36427e69993bfb6e9cb8a82eb07dabc89bd",
+      "selected_working": false,
+      "review": "intermediate QA; small waistband fragment separated from true torso hatching in v2",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning of visible Daniel brief lines",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+      "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+      "output": "exports/reviews/daniel-brief-line-clean-2026-12-18/clean-v2.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "recipe": "00_draft/archive/daniel-brief-line-clean-2026-12-18/cleaning-recipe-v2.json",
+      "recipe_sha256": "b259fef8c98ff0a38b9365242b795c42d19e77b2bb1457c838532e678b680e3e",
+      "selected_working": true,
+      "review": "final, shared anatomical ink protected; full image and enlarged detail reviewed",
+      "actual_MODEL_calls": 0
+    }
+  ],
+  "final_alias": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-12-LOCAL.png",
+  "final_alias_sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+  "cumulative_model_history": "00_draft/archive/daniel-adela-side-study-2026-12-18/lineage.json",
+  "new_MODEL_calls": 0
+}

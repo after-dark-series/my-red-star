@@ -1,0 +1,8 @@
+$kind: http-request
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"enabled\": true\n}"
+name: 137 page-paper-save
+url: '{{baseUrl}}/paper-filter'
+method: PATCH
+order: 137000

@@ -1,0 +1,67 @@
+{
+  "key": "P14W3",
+  "window": "P14W3",
+  "author_exact": "Oprav to",
+  "operation": "builtin EDIT actualwholeparent",
+  "actual_MODEL_parent": "03_composition/foglar/014_015/P14W3-existing-art-LOCAL-reference-before-canon-fix01.png",
+  "prompt": "prompts/Chapter-story-canon-fix-2026-12-16/P14W3-EDIT-01.md",
+  "prompt_sha256": "6e878758e3bf92a48ef9f0e5709f6d825369d4c0789b376be214e222b425a35c",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/014_015/P14W3-existing-art-LOCAL-reference-before-canon-fix01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P14W3-01-1-P14W3-existing-whole-art-LOCALref01.png",
+      "sha256": "5b844f61dc9c193f6a4b2ffde74f682fd1ef1eded0f358967c9bf8f83818eead",
+      "native_size": [
+        1070,
+        713
+      ],
+      "bytes": 1461176,
+      "role": "ACTUAL WHOLE edit parent: reference-only rendering of documented existing art layers; not a new identity board",
+      "native_components": 1,
+      "source_alias_record": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/parent-alias-P14W3.json"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P14W3-01-2-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "bytes": 1962154,
+      "role": "CURRENT ownD/P/S WHOLE+SAME6, draw ONLY those present in parent",
+      "native_components": 6
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Chapter-story-canon-fix-2026-12-16/inputs/P14W3-01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN1 mandatory PRIMARY technique",
+      "native_components": 1
+    }
+  ],
+  "actual_input_files": 3,
+  "component_sources": 8,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "working_integration_authorized": true,
+  "exact_new_pixels_author_reviewed": false,
+  "original_existing_art_preserved": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "03_composition/foglar/014_015/P14W3-story-canon-fix-native01.png",
+  "sha256": "14c2e90e581803ab57346835db67280ddbe17366861a54ab03e4ed28a4300cc2",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-4a64ea16-3141-4d13-bb9f-0c5aa474e670.png",
+  "actual_MODEL_calls_this_native": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false
+}

@@ -1,0 +1,64 @@
+{
+  "output": "03_composition/foglar/022_023/P22W5-pouring-vodka-both-girls-seated-A-native04.png",
+  "sha256": "7ca32143fab3b1460a817631766b878f6cefaf3e71edbad2df3b6e04bffd6609",
+  "native_size": [
+    1867,
+    842
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a274bd-33e9-75e0-a597-d57e4ef3a2f4/exec-293315cd-d460-4df3-8e7d-f5462bdd751b.png",
+  "operation": "builtin EDIT exact last shown whole03: D visibly pours vodka into one of3shots, BOTH girls seated; current A retained",
+  "prompt": "prompts/P22W5-pouring-girls-seated-A-2026-12-15/P22W5-Daniel-pours-vodka-both-girls-seated-edit-native04.md",
+  "prompt_sha256": "98a0adc287bfa5509546d7d4fb4b6f1107039d61fe3f6bdc34ca793f68583c6a",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/022_023/P22W5-canonA-vodka-three-beers-delivered-closed-gates-native03.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P22W5-pouring-girls-seated-A-2026-12-15/inputs/1-P22W5-canonA-vodka-three-beers-delivered-closed-gates-native03.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/022_023/P22W5-canonA-vodka-three-beers-delivered-closed-gates-native03.png",
+      "sha256": "5ca903899639ee41a2e3a1f82bda0639694a2c5b2bedf2e44e6e55fcbb2f8554",
+      "role": "EXACT last shown current native03 actual EDIT TARGET/PARENT; author corrects two actions: D pours vodka and BOTH girls SEATED",
+      "stable_byte_exact_input_copy": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P22W5-pouring-girls-seated-A-2026-12-15/inputs/2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "role": "CURRENT own Daniel A WHOLE/SAME head, identity/body only; same fully clothed pub outfit",
+      "stable_byte_exact_input_copy": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P22W5-pouring-girls-seated-A-2026-12-15/inputs/3-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "role": "CURRENT own Petra A WHOLE/SAME head",
+      "stable_byte_exact_input_copy": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P22W5-pouring-girls-seated-A-2026-12-15/inputs/4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "role": "CURRENT own Adela A WHOLE/SAME head",
+      "stable_byte_exact_input_copy": true
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P22W5-pouring-girls-seated-A-2026-12-15/inputs/5-hospoda-room-canon-reference-LOCAL05.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+      "role": "Fixed room/actual original NONCHARACTER PEN specimen, context/technique only",
+      "stable_byte_exact_input_copy": true
+    }
+  ],
+  "actual_MODEL_parent": "03_composition/foglar/022_023/P22W5-canonA-vodka-three-beers-delivered-closed-gates-native03.png",
+  "parent_sha256": "5ca903899639ee41a2e3a1f82bda0639694a2c5b2bedf2e44e6e55fcbb2f8554",
+  "actual_successful_returned_MODEL_calls": 1,
+  "actual_input_files": 5,
+  "native_bytes_exact_to_returned": true,
+  "production_native_pixel_alpha_resampling_headpaste": false,
+  "visual_QA": "mandatory pouring stream into one of3shots and both girls naturally seated succeeded;3new full beers retained/closed gates. Internal continuity QA: marks on image-right bracing LEFT forearm need clean skin; make right-only scuffs explicit on image-left POURING RIGHT forearm. Whole-model qualitative likeness/other content preservation, not pixel identity.",
+  "status": "internal-QA-parent-for-right-only-abrasion-refinement-not-author-rejected",
+  "activation": false
+}

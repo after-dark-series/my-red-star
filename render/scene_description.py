@@ -3,6 +3,9 @@ import xml.etree.ElementTree as ET
 
 
 def text(panel):
+    from .creation import read
+    creation=read(panel)
+    if creation is not None:return creation['draft']
     description = panel.find('description')
     if description is not None:
         return description.text or ''
@@ -14,6 +17,13 @@ def simplify(panel, value=None):
     value = text(panel) if value is None else value
     if not isinstance(value, str) or not value.strip():
         raise ValueError('Zadej neprázdný popis okna.')
+    from .creation import read,write
+    creation=read(panel)
+    if creation is not None:
+        creation.update(draft=value.strip(),state='authored')
+        write(panel,creation)
+        for node in list(panel.findall('description')):panel.remove(node)
+        return panel
     for node in list(panel):
         if node.tag in ('camera', 'description', 'notes'):
             panel.remove(node)

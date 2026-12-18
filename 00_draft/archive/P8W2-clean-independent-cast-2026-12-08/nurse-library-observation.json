@@ -1,0 +1,38 @@
+{
+  "catalog": "04_objects/nurse/nurse.yaml",
+  "identity_reference": "04_objects/nurse/foglar/nurse-avatar-01.png",
+  "face_identity": null,
+  "body_reference": null,
+  "original_global_canon_unchanged": true,
+  "reused_native_head_crop": {
+    "source": "04_objects/nurse/foglar/nurse-avatar-14.png",
+    "box": [
+      315,
+      0,
+      660,
+      290
+    ],
+    "existing_crop": "00_draft/archive/P6W6-canon-space-revision-2026-12-05/inputs/nurse-own-head-native.png",
+    "RGBA_match_verified": true
+  },
+  "existing_page8_render_sources": [
+    {
+      "source": "04_objects/nurse/foglar/P6W1-nurse14-01.png",
+      "sha256": "d711ca64552a738ddc1692813c50eef627aecd013c049974dd03bbd5a4c342ab",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Observed existing direct render source only; NOT an input to the new MODEL call; original creation ancestry not inferred."
+    },
+    {
+      "source": "04_objects/nurse/foglar/P9W2-approved-nurse14-native-grid-alias-LOCAL01.png",
+      "sha256": "d7d8734d6839d4bd2762870ea0bd46454a0bacc1227b03ffe9811fea6fac3d6e",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Observed existing direct render source only; NOT an input to the new MODEL call; original creation ancestry not inferred."
+    }
+  ]
+}

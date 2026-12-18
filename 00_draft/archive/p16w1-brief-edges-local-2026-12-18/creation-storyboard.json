@@ -1,0 +1,112 @@
+{
+  "type": "LOCAL",
+  "tool": "Python/Pillow",
+  "operation": "remove only redundant secondary brief edging inside two narrow seam strips",
+  "author_request": "Omdaz okraje slipu jemne pythonem pres skill",
+  "source": "04_objects/daniel/storyboard/p16w1-daniel-30.png",
+  "source_sha256": "a0593838264123bb00aebf353a3365e490717d20d1cdd2e5acb0d75902211927",
+  "output": "04_objects/daniel/storyboard/p16w1-daniel-40.png",
+  "sha256": "b954423a5e9a070c2fe218a0adc2b94481cd299266025faa30c2184640343539",
+  "native_size": [
+    1409,
+    1117
+  ],
+  "mode": "RGB",
+  "source_alpha_exact": true,
+  "native_grid_exact": true,
+  "changed_RGB_pixels": 736,
+  "changed_RGB_bbox": [
+    555,
+    777,
+    717,
+    956
+  ],
+  "RGB_outside_explicit_seam_strips_exact": true,
+  "full_opaque_cloth_coverage_preserved": true,
+  "anatomy_drawn": false,
+  "garment_alpha_or_body_outline_erased": false,
+  "headpaste_resample_crop": false,
+  "method": "Remove redundant secondary waistband and outer leg trim only: darkRGB<245 inside two explicit9px strips ending before the outer body contour; original17px median white texture with250whitefloor. A7px native-alpha interior guard protects silhouette pixels. Primary contours, interior cloth and all alpha remain. No raster resampling or new anatomy/lines.",
+  "paths": [
+    [
+      [
+        559,
+        920
+      ],
+      [
+        567,
+        900
+      ],
+      [
+        588,
+        876
+      ],
+      [
+        614,
+        854
+      ],
+      [
+        642,
+        833
+      ],
+      [
+        668,
+        814
+      ],
+      [
+        693,
+        794
+      ],
+      [
+        713,
+        774
+      ]
+    ],
+    [
+      [
+        670,
+        859
+      ],
+      [
+        655,
+        869
+      ],
+      [
+        640,
+        884
+      ],
+      [
+        632,
+        903
+      ],
+      [
+        630,
+        923
+      ],
+      [
+        635,
+        940
+      ],
+      [
+        645,
+        953
+      ]
+    ]
+  ],
+  "mask_stroke_width": 9,
+  "mask_sha256": "6868dcc6a078f44e4636cf9c069e96ed2183368dce22a2909e099fe561e10762",
+  "effective_change_mask_sha256": "eb3ede577ea5d49bd669c6a9f0bd28847febe5ec023874343c90da1f0c2b6e16",
+  "native_before_RGBA_sha256": "5bc6745415db8af394a854b624e100d2bef8015dd4ec7b492a09ad81849aeae2",
+  "native_after_RGBA_sha256": "1e2584286d957739eb3ac3603a47a74320e5c86f8ffd1629ff9fafdf5112cd7f",
+  "actual_model_calls": 0,
+  "actual_LOCAL_art_operations": 1,
+  "new_pixels_author_approved": false,
+  "edited_cache_path": "cache/codex/p16w1-brief-edges-local-2026-12-18/storyboard-edited.png",
+  "operation_code": "00_draft/archive/p16w1-brief-edges-local-2026-12-18/operation.py",
+  "operation_code_sha256": "2dcde8255b5ae8313c89e809a79f2393df51718f8c0af3a147253287bf4fa663",
+  "applied_skill": "docs/skills/my-red-star-generation/SKILL.md",
+  "explicit_author_override": "Requested local Python seam editing instead of MODEL regeneration; selected derivatives preserve source native grid/alpha.",
+  "selected_LOCAL_derivative_count": 2,
+  "internal_QA_mask_recipes_tested": 3,
+  "MODEL_calls_this_task": 0
+}

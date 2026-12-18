@@ -1,0 +1,3328 @@
+[
+  {
+    "page": "page4",
+    "source": "02_pages/page4.xml",
+    "canvas_px": [
+      1748,
+      2480
+    ],
+    "physical_mm": [
+      147.99733333333333,
+      209.97333333333333
+    ],
+    "output_ppi": 300.0,
+    "minimum_ppi": 300.0,
+    "target_ppi": 600.0,
+    "source_xml_sha256": "a6cbb19c112fb061e075e075e28f724cc58b5cb4bce6459b39093c179b79d688",
+    "layers": [
+      {
+        "path": "04_objects/backgrounds/neutral/paper-white.png",
+        "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+        "native_px": [
+          1580,
+          1490
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1580,
+          1490
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/neutral/paper-white.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-white-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            1580,
+            1490
+          ],
+          "returned_px": [
+            1580,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-paper",
+        "object": "P4W1-paper",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          66,
+          75,
+          856,
+          820
+        ],
+        "visible_alpha_sha256": "202836a6c9b9bf86ab9c1669e20ba0fcaf2b9cf96ca6cb4f71047593198d1346",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          790,
+          745
+        ],
+        "required_native_px_at_target": [
+          1580,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+        "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-tent",
+        "object": "P4W1-tent",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          82,
+          91,
+          840,
+          804
+        ],
+        "visible_alpha_sha256": "0ad24fde00b8e319d776451bb85e543b558abda9b017dbbc9c210fc761386f97",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+        "sha256": "3a7aad58035ef34cc5864a59a154c28fd11759a3fb27d94796ce30287f9802a0",
+        "native_px": [
+          1254,
+          1254
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1235,
+          1254
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P4W1-tent-ink-copy-trio-background-extracted01.png",
+          "operation": "observed",
+          "evidence": "Actual built-in ImageGen background extraction native RGBA; no retouch or native-resampling; not a pixel-identical deterministic cutout",
+          "output_px": [
+            1254,
+            1254
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-tent-ink-copy-extracted-trio01",
+        "object": "P4W1-tent-ink-copy-extracted-trio01",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          91,
+          200,
+          396,
+          658
+        ],
+        "visible_alpha_sha256": "7bcb710d8614351f3e5c963afca65dcc8957d11d3a05c54ba17e92a113670a8a",
+        "effective_ppi": [
+          821.3973799126637,
+          821.3973799126637
+        ],
+        "minimum_effective_ppi": 821.3973799126637,
+        "enlargement_headroom_at_300": 2.7379912663755457,
+        "required_native_px_at_minimum": [
+          458,
+          458
+        ],
+        "required_native_px_at_target": [
+          916,
+          916
+        ]
+      },
+      {
+        "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+        "sha256": "ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          7,
+          1506,
+          999
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-zidle",
+        "object": "P4W1-zidle",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          126,
+          106,
+          839,
+          789
+        ],
+        "visible_alpha_sha256": "18ab4b02ad9987b56b69a75283339e6369417385ee451a5fd937d1dc8761133a",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+        "sha256": "bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          49,
+          23,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-table-ink-03",
+        "object": "P4W1-table-ink-03",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          92,
+          108,
+          840,
+          804
+        ],
+        "visible_alpha_sha256": "d95c2a5da709e6c174d190e6cd77a5bde148d4eb7afbbcaa98d18938cce8a663",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+        "sha256": "e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          946,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-flap-ink-02",
+        "object": "P4W1-flap-ink-02",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          82,
+          91,
+          447,
+          804
+        ],
+        "visible_alpha_sha256": "98505efc6781aac3c824149b606a5d25ca47c88dc4600726c5f9fe7be9442a63",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "native_px": [
+          1611,
+          768
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          1607,
+          764
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-03.png",
+          "operation": "observed",
+          "evidence": "current-file-grid; historical-resampling-unknown",
+          "output_px": [
+            1611,
+            768
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W1-frame",
+        "object": "P4W1-frame",
+        "window": "P4W1",
+        "visible_bounds_px": [
+          70,
+          79,
+          852,
+          816
+        ],
+        "visible_alpha_sha256": "7bfccbc6604f2c5431a8eb463c1d571f458b2493af618ebff6d310d7dce3f62f",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1611,
+          768
+        ],
+        "required_native_px_at_target": [
+          3222,
+          1536
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/neutral/paper-white.png",
+        "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+        "native_px": [
+          1580,
+          1490
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1580,
+          1490
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/neutral/paper-white.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-white-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            1580,
+            1490
+          ],
+          "returned_px": [
+            1580,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-paper",
+        "object": "P4W2-paper",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          892,
+          75,
+          1682,
+          820
+        ],
+        "visible_alpha_sha256": "d2ddbed78bd02c16091756485616a3e0ac1229a3904e85d347215db530f7f8fe",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          790,
+          745
+        ],
+        "required_native_px_at_target": [
+          1580,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+        "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-tent",
+        "object": "P4W2-tent",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          908,
+          91,
+          1666,
+          804
+        ],
+        "visible_alpha_sha256": "af46e1325c2670ca83599f3379efff17dd65beb38635e42f0b55be6070a98fff",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P2W2-nurse14-02.png",
+        "sha256": "a62c7bb7a6ce05c80150e5c379d90cdb85158a6371446d5566106256636ec8c8",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          27,
+          39,
+          1376,
+          998
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P2W2-nurse14-02.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen-native transparency repair; source PNG/alpha byte-for-byte unchanged",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-nurse14-proposal",
+        "object": "P4W2-nurse14-proposal",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          922,
+          213,
+          1376,
+          561
+        ],
+        "visible_alpha_sha256": "4ebd594e6a057474eb71a72cf504c0d1923c90cae05b80f6b9c856d206246c77",
+        "effective_ppi": [
+          630.3693570451437,
+          629.5081967213115
+        ],
+        "minimum_effective_ppi": 629.5081967213115,
+        "enlargement_headroom_at_300": 2.098360655737705,
+        "required_native_px_at_minimum": [
+          731,
+          488
+        ],
+        "required_native_px_at_target": [
+          1462,
+          976
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P4W2-Petra03-dark-skirt-leaning-hands-knees-layer-01.png",
+        "sha256": "9d60510cc2dcd919174c632a04539ce5b52d2ebe25d035e269c90fa343552f6d",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          14,
+          1008,
+          1521
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P4W2-Petra03-dark-skirt-leaning-hands-knees-layer-01.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-Petra03-dark-skirt-leaning-proposal01",
+        "object": "P4W2-Petra03-dark-skirt-leaning-proposal01",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          933,
+          231,
+          1190,
+          666
+        ],
+        "visible_alpha_sha256": "05f06768c8a2419a0cf2b9534d55ce4e68c0f0cf3c7757873e5265b738eb8489",
+        "effective_ppi": [
+          1044.8979591836735,
+          1047.2727272727273
+        ],
+        "minimum_effective_ppi": 1044.8979591836735,
+        "enlargement_headroom_at_300": 3.4829931972789114,
+        "required_native_px_at_minimum": [
+          294,
+          440
+        ],
+        "required_native_px_at_target": [
+          588,
+          880
+        ]
+      },
+      {
+        "path": "04_objects/spike/foglar/P4W2-Spike-short-hair04-neutral-nape-layer-01.png",
+        "sha256": "1b47190b0baa28fe66be09c5d50500d8587e3bc7e24d23e2ffafb49d456dd8e4",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          89,
+          27,
+          904,
+          1518
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/spike/foglar/P4W2-Spike-short-hair04-neutral-nape-layer-01.png",
+          "operation": "observed",
+          "evidence": "00_draft/storyplot/P4W2-Spike-short-hair-nape-2026-12-03-08/creation01.json; prior actual builtin native, unchanged/no new model call",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-Spike-short-hair04-neutral-nape-proposal01",
+        "object": "P4W2-Spike-short-hair04-neutral-nape-proposal01",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          1125,
+          185,
+          1318,
+          657
+        ],
+        "visible_alpha_sha256": "6ab4926ba99c45ec627ba213981a06ff7002137cebe11a5f97b90bc7a262e188",
+        "effective_ppi": [
+          951.0835913312693,
+          952.0661157024792
+        ],
+        "minimum_effective_ppi": 951.0835913312693,
+        "enlargement_headroom_at_300": 3.1702786377708976,
+        "required_native_px_at_minimum": [
+          323,
+          484
+        ],
+        "required_native_px_at_target": [
+          646,
+          968
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P4W2-Daniel14-square-glasses-torn-shirt-cot-support-layer-01.png",
+        "sha256": "4db3a9d7f9edfc559f904618c0abdd80b1517257e6540836627bc69dc411d097",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          25,
+          21,
+          1514,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P4W2-Daniel14-square-glasses-torn-shirt-cot-support-layer-01.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-Daniel14-square-glasses-torn-shirt-cot-support-proposal01",
+        "object": "P4W2-Daniel14-square-glasses-torn-shirt-cot-support-proposal01",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          1155,
+          220,
+          1648,
+          641
+        ],
+        "visible_alpha_sha256": "a5bf2e0c2ca4dc0feb6218ee52491c70356e637ddaa6a837b322e017289fee3b",
+        "effective_ppi": [
+          714.4186046511628,
+          714.4186046511628
+        ],
+        "minimum_effective_ppi": 714.4186046511628,
+        "enlargement_headroom_at_300": 2.3813953488372093,
+        "required_native_px_at_minimum": [
+          645,
+          430
+        ],
+        "required_native_px_at_target": [
+          1290,
+          860
+        ]
+      },
+      {
+        "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+        "sha256": "ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          7,
+          1506,
+          999
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-zidle",
+        "object": "P4W2-zidle",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          911,
+          94,
+          1664,
+          777
+        ],
+        "visible_alpha_sha256": "6a4c1980c45b70bb9445b809af1d2ec672b55df0115b54e620460f01ba1fb548",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+        "sha256": "bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          49,
+          23,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-table-ink-03",
+        "object": "P4W2-table-ink-03",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          918,
+          214,
+          1666,
+          804
+        ],
+        "visible_alpha_sha256": "56d3ec00d9baee70350f75e408a15a291eb4ae13627d3a674fb5f2b8730068d6",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+        "sha256": "e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          946,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-flap-ink-02",
+        "object": "P4W2-flap-ink-02",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          908,
+          91,
+          1273,
+          804
+        ],
+        "visible_alpha_sha256": "7bb55155b760d152a7a8cb1d86eb152d0b703669ce7ace85f35b73bd0a7a5fa0",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W2-bublina03.png",
+        "sha256": "5b7cbb560013b8fe2280e385f286cabfad93e1f681b6f17bc2fc32a9afca0257",
+        "native_px": [
+          466,
+          396
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          461,
+          390
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W2-bublina03.png",
+          "operation": "fit",
+          "evidence": "deterministic-native-geometric-rasterization-at-600ppi",
+          "output_px": [
+            466,
+            396
+          ],
+          "returned_px": [
+            466,
+            396
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-bubble-petra-shape",
+        "object": "P4W2-bubble-petra-shape",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          961,
+          106,
+          1194,
+          304
+        ],
+        "visible_alpha_sha256": "955029afcfbba3b007db28edc9e623c2fe61ebef45a9e44584d260ccc9ecfbc5",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          233,
+          198
+        ],
+        "required_native_px_at_target": [
+          466,
+          396
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W2-bublina02.png",
+        "sha256": "ae4bf724f96436e3dbb1e8be19076d05725a34cc517f28ec42d642874928b58e",
+        "native_px": [
+          636,
+          364
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          631,
+          358
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W2-bublina02.png",
+          "operation": "fit",
+          "evidence": "deterministic-native-geometric-rasterization-at-600ppi",
+          "output_px": [
+            636,
+            364
+          ],
+          "returned_px": [
+            636,
+            364
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-bubble-daniel-shape",
+        "object": "P4W2-bubble-daniel-shape",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          1281,
+          101,
+          1599,
+          283
+        ],
+        "visible_alpha_sha256": "7477c7f425f90ceb08e739ce80013abdcdba0bf09ca5899f9560061447c6406e",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          318,
+          182
+        ],
+        "required_native_px_at_target": [
+          636,
+          364
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "native_px": [
+          1611,
+          768
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          1607,
+          764
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-03.png",
+          "operation": "observed",
+          "evidence": "current-file-grid; historical-resampling-unknown",
+          "output_px": [
+            1611,
+            768
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W2-frame",
+        "object": "P4W2-frame",
+        "window": "P4W2",
+        "visible_bounds_px": [
+          896,
+          79,
+          1678,
+          816
+        ],
+        "visible_alpha_sha256": "eeb418be0995192cdb71b7f9fb5904c11c448a77a085b7673df68f8165c0fd4a",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1611,
+          768
+        ],
+        "required_native_px_at_target": [
+          3222,
+          1536
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/neutral/paper-white.png",
+        "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+        "native_px": [
+          1580,
+          1490
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1580,
+          1490
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/neutral/paper-white.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-white-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            1580,
+            1490
+          ],
+          "returned_px": [
+            1580,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-paper",
+        "object": "P4W3-paper",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          66,
+          855,
+          856,
+          1600
+        ],
+        "visible_alpha_sha256": "419f399c11ccc04e5135a64cb55f8a17938973e0e16959c4ad2dc17f20baf295",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          790,
+          745
+        ],
+        "required_native_px_at_target": [
+          1580,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P8W3-camp-exterior-07.png",
+        "sha256": "5b4c794335e0af22c19594ea5d7e33f533c68abb87ef1069a1ab30880c57f9ef",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1024,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P8W3-camp-exterior-07.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-camp-exit02",
+        "object": "P4W3-camp-exit02",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          114,
+          1033,
+          258,
+          1261
+        ],
+        "visible_alpha_sha256": "4c3ae02069724d5f16a366419a4eecfae272b7ac4239752787f5bb9caf3d02fe",
+        "effective_ppi": [
+          1716.2011173184358,
+          1713.0111524163567
+        ],
+        "minimum_effective_ppi": 1713.0111524163567,
+        "enlargement_headroom_at_300": 5.710037174721189,
+        "required_native_px_at_minimum": [
+          179,
+          269
+        ],
+        "required_native_px_at_target": [
+          358,
+          538
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+        "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-tent",
+        "object": "P4W3-tent",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          82,
+          871,
+          840,
+          1584
+        ],
+        "visible_alpha_sha256": "cb8e8529566878ee47f6888d2cb983067e2cea4269f6d9db939e3cd98eb4848e",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P4W3-Petra03-dark-skirt-rear-exit-layer-01.png",
+        "sha256": "a50dab0e924d434e077cfa930bffbb5f0a4e14040258473b2ff8a985c7f5bfe9",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          1,
+          978,
+          1520
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P4W3-Petra03-dark-skirt-rear-exit-layer-01.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-Petra03-dark-skirt-rear-exit-proposal01",
+        "object": "P4W3-Petra03-dark-skirt-rear-exit-proposal01",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          164,
+          1038,
+          247,
+          1261
+        ],
+        "visible_alpha_sha256": "e85ae499d2ea84629393b9d9bb67fd9f6c55a49c17562edeec61d8a3bce38dde",
+        "effective_ppi": [
+          2061.7449664429532,
+          2066.3677130044844
+        ],
+        "minimum_effective_ppi": 2061.7449664429532,
+        "enlargement_headroom_at_300": 6.872483221476511,
+        "required_native_px_at_minimum": [
+          149,
+          223
+        ],
+        "required_native_px_at_target": [
+          298,
+          446
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P4W3-Daniel15-Spike04-short-hair-joint-shirt-pair-01.png",
+        "sha256": "6704b0300e6d45c18507cf2b036d4462753bbe55b08ba037bfb84a8b8fcf0b88",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          31,
+          8,
+          1492,
+          1016
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P4W3-Daniel15-Spike04-short-hair-joint-shirt-pair-01.png",
+          "operation": "observed",
+          "evidence": "00_draft/storyplot/P4W3-Spike-short-hair-shirt-pair-2026-12-03-10/creation01.json; prior actual builtin native, unchanged/no new model call",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-Daniel15-Spike04-short-hair-joint-shirt-proposal01",
+        "object": "P4W3-Daniel15-Spike04-short-hair-joint-shirt-proposal01",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          195,
+          977,
+          767,
+          1461
+        ],
+        "visible_alpha_sha256": "af68846619d2437f0a6d8dc09ec5a4ea9630a6a7ea334de54dbccfb5e284cc1b",
+        "effective_ppi": [
+          622.7027027027027,
+          623.1237322515213
+        ],
+        "minimum_effective_ppi": 622.7027027027027,
+        "enlargement_headroom_at_300": 2.075675675675676,
+        "required_native_px_at_minimum": [
+          740,
+          493
+        ],
+        "required_native_px_at_target": [
+          1480,
+          986
+        ]
+      },
+      {
+        "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+        "sha256": "ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          7,
+          1506,
+          999
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-zidle",
+        "object": "P4W3-zidle",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          85,
+          874,
+          831,
+          1557
+        ],
+        "visible_alpha_sha256": "d44ebfcce17fb44051c198d9ff078e2e9f229ee3e131e04daeb15588d56c8321",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png",
+        "sha256": "4e730da6d0901437d3875057ce5e53b1470297f8407a2356518fcf9779323752",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          247,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-table-ink-02",
+        "object": "P4W3-table-ink-02",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          256,
+          1294,
+          840,
+          1584
+        ],
+        "visible_alpha_sha256": "f5376e034ed9967b70ec6135a6c07a6aa7da2249a1a437c51f6ad0a8d19144d1",
+        "effective_ppi": [
+          611.9521912350598,
+          611.9521912350598
+        ],
+        "minimum_effective_ppi": 611.9521912350598,
+        "enlargement_headroom_at_300": 2.039840637450199,
+        "required_native_px_at_minimum": [
+          753,
+          502
+        ],
+        "required_native_px_at_target": [
+          1506,
+          1004
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P2W3-nurse14-02.png",
+        "sha256": "435a022603a13f34d450c9523e207f767ec57a90dfa01fe5a16e8f6d3e82314c",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          56,
+          995,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P2W3-nurse14-02.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen-native transparency repair; source PNG/alpha byte-for-byte unchanged",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-nurse14-proposal",
+        "object": "P4W3-nurse14-proposal",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          253,
+          1012,
+          646,
+          1584
+        ],
+        "visible_alpha_sha256": "c1df100a7589183c314eb2f09d8ae99fe93c989f8c893f8417660f0e8c51eb0e",
+        "effective_ppi": [
+          749.2682926829268,
+          750.4885993485342
+        ],
+        "minimum_effective_ppi": 749.2682926829268,
+        "enlargement_headroom_at_300": 2.497560975609756,
+        "required_native_px_at_minimum": [
+          410,
+          614
+        ],
+        "required_native_px_at_target": [
+          820,
+          1228
+        ]
+      },
+      {
+        "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+        "sha256": "e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          946,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-flap-ink-02",
+        "object": "P4W3-flap-ink-02",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          82,
+          871,
+          447,
+          1584
+        ],
+        "visible_alpha_sha256": "9f51694baffeff81b84a1f2f2d4339f7f7f4c6776867f07628bcc442d55f6e87",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W3-bublina.png",
+        "sha256": "011c30d63085cf24759f1c1434ee7b9735d0f5394191792803138dc344d54e98",
+        "native_px": [
+          796,
+          542
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          790,
+          536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W3-bublina.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; ellipse-and-curved-tail authored directly at600PPI; no AI or source interpolation",
+          "output_px": [
+            796,
+            542
+          ],
+          "returned_px": [
+            796,
+            542
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-bubble-01-shape",
+        "object": "P4W3-bubble-01-shape",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          94,
+          880,
+          492,
+          1151
+        ],
+        "visible_alpha_sha256": "1e2ab6b0707e32e5f27184f352c599f108674d335abfe02eb38565d3b98f5686",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          398,
+          271
+        ],
+        "required_native_px_at_target": [
+          796,
+          542
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W3-bublina-02.png",
+        "sha256": "9864c68d047794ef220fde09cbf7d598980cb16ba4397562d398226cd1391e2b",
+        "native_px": [
+          576,
+          354
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          571,
+          347
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W3-bublina-02.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; ellipse-and-curved-tail authored directly at600PPI; no AI or source interpolation",
+          "output_px": [
+            576,
+            354
+          ],
+          "returned_px": [
+            576,
+            354
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-bubble-02-shape",
+        "object": "P4W3-bubble-02-shape",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          542,
+          882,
+          830,
+          1058
+        ],
+        "visible_alpha_sha256": "21cc4f1551cb96e758900ba1a92a6b40b169fb9ca60147a64d8b047b2ee0283a",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          288,
+          177
+        ],
+        "required_native_px_at_target": [
+          576,
+          354
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "native_px": [
+          1611,
+          768
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          1607,
+          764
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-03.png",
+          "operation": "observed",
+          "evidence": "current-file-grid; historical-resampling-unknown",
+          "output_px": [
+            1611,
+            768
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W3-frame",
+        "object": "P4W3-frame",
+        "window": "P4W3",
+        "visible_bounds_px": [
+          70,
+          859,
+          852,
+          1596
+        ],
+        "visible_alpha_sha256": "5dcaad39dc8e7c33078e126fc4ee7b00c90b744d4b77526fa6af6d59b72bff42",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1611,
+          768
+        ],
+        "required_native_px_at_target": [
+          3222,
+          1536
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/neutral/paper-white.png",
+        "sha256": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+        "native_px": [
+          1580,
+          1490
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1580,
+          1490
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/neutral/paper-white.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-white-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            1580,
+            1490
+          ],
+          "returned_px": [
+            1580,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-paper",
+        "object": "P4W4-paper",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          892,
+          855,
+          1682,
+          1600
+        ],
+        "visible_alpha_sha256": "0b8984070ea97a7cda875ff83c672eced08429c2ee461155b5f93f0deb350a5f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          790,
+          745
+        ],
+        "required_native_px_at_target": [
+          1580,
+          1490
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P8W3-camp-exterior-07.png",
+        "sha256": "5b4c794335e0af22c19594ea5d7e33f533c68abb87ef1069a1ab30880c57f9ef",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1024,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P8W3-camp-exterior-07.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-camp-exit-consistent01",
+        "object": "P4W4-camp-exit-consistent01",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          940,
+          1033,
+          1084,
+          1261
+        ],
+        "visible_alpha_sha256": "448d8ed11c9290d3e81093787eda71412c15884686ffb78018c39583b646d3ff",
+        "effective_ppi": [
+          1716.2011173184358,
+          1713.0111524163567
+        ],
+        "minimum_effective_ppi": 1713.0111524163567,
+        "enlargement_headroom_at_300": 5.710037174721189,
+        "required_native_px_at_minimum": [
+          179,
+          269
+        ],
+        "required_native_px_at_target": [
+          358,
+          538
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+        "sha256": "80d26fec906d54017b0b0f545d6fe73db0bec876aeb68839c96f23e38c95a3e8",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P2W1-tent-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-tent",
+        "object": "P4W4-tent",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          908,
+          871,
+          1666,
+          1584
+        ],
+        "visible_alpha_sha256": "d770a213043ee330314327638752593491fb574b815929c8f9a9d100079f36c0",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P4W4-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+        "sha256": "5480824e4e397bb6ee92e74011e2ff7b0f373e4749c27f9f6e32dcef0c19f92c",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          33,
+          5,
+          1010,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P4W4-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P4W4-white-base01.json",
+          "parent_sha256": "f868be4a2e164a3936f146a2d96611708b5d73d7af40d42b523f6f4b8c7f258c",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-Petra03-canon-bulk-native01",
+        "object": "P4W4-Petra03-canon-bulk-native01",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          981,
+          1037,
+          1065,
+          1261
+        ],
+        "visible_alpha_sha256": "02fe1dde51d4ff2323c2edc470f5d5cd74598cc45f50badfda96814ff584ee75",
+        "effective_ppi": [
+          2061.7449664429532,
+          2057.142857142857
+        ],
+        "minimum_effective_ppi": 2057.142857142857,
+        "enlargement_headroom_at_300": 6.857142857142856,
+        "required_native_px_at_minimum": [
+          149,
+          224
+        ],
+        "required_native_px_at_target": [
+          298,
+          448
+        ]
+      },
+      {
+        "path": "04_objects/spike/foglar/P4W4-Spike-short-hair04-held-shirt-GAZE-at-Daniel-layer-02.png",
+        "sha256": "8aacd091bd415be8811c1843e4fefdd8488a388ae7f1ea855631ae45d0fd6780",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          7,
+          1010,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/spike/foglar/P4W4-Spike-short-hair04-held-shirt-GAZE-at-Daniel-layer-02.png",
+          "operation": "observed",
+          "evidence": "00_draft/storyplot/P4W4-Spike-gaze-Daniel-2026-12-03-13/creation02.json; prior actual builtin native, unchanged/no new model call",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-Spike-short-hair04-held-shirt-GAZE-Daniel-proposal02",
+        "object": "P4W4-Spike-short-hair04-held-shirt-GAZE-Daniel-proposal02",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          1276,
+          981,
+          1474,
+          1354
+        ],
+        "visible_alpha_sha256": "dfa6f40d9aecf451ccb97743ca03f5ef11a7deaed44a4a1bfec4985f02da0a6b",
+        "effective_ppi": [
+          1204.7058823529412,
+          1206.282722513089
+        ],
+        "minimum_effective_ppi": 1204.7058823529412,
+        "enlargement_headroom_at_300": 4.015686274509804,
+        "required_native_px_at_minimum": [
+          255,
+          382
+        ],
+        "required_native_px_at_target": [
+          510,
+          764
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P4W4-Daniel14-square-glasses-cot-support-layer-01.png",
+        "sha256": "3abc58ceebefdac19654c7f801c7d24660a122c0578c9c2c87920ef108bfea3e",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          41,
+          0,
+          1522,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P4W4-Daniel14-square-glasses-cot-support-layer-01.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-Daniel14-square-glasses-cot-support-proposal01",
+        "object": "P4W4-Daniel14-square-glasses-cot-support-proposal01",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          987,
+          960,
+          1605,
+          1444
+        ],
+        "visible_alpha_sha256": "b2715efedb7c646b8215c199e21ea30a51ba70633a0e1d878d26e2e9850dd67c",
+        "effective_ppi": [
+          630.3693570451437,
+          629.5081967213115
+        ],
+        "minimum_effective_ppi": 629.5081967213115,
+        "enlargement_headroom_at_300": 2.098360655737705,
+        "required_native_px_at_minimum": [
+          731,
+          488
+        ],
+        "required_native_px_at_target": [
+          1462,
+          976
+        ]
+      },
+      {
+        "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+        "sha256": "ae13d0e3bf389e62a35fbe57e71eebac509b33fe7e1ebce43ed0f607ec33a1de",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          7,
+          1506,
+          999
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/zidle/foglar/P2W1-zidle-03.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-zidle",
+        "object": "P4W4-zidle",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          911,
+          874,
+          1657,
+          1557
+        ],
+        "visible_alpha_sha256": "34fd63583748d318b569825478541cfe34fabe59ed3e4d4eb38c916969c72508",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png",
+        "sha256": "4e730da6d0901437d3875057ce5e53b1470297f8407a2356518fcf9779323752",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          247,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/pripravny-stolek/foglar/P2W3-pripravny-stolek-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-table-ink-02",
+        "object": "P4W4-table-ink-02",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          1082,
+          1294,
+          1666,
+          1584
+        ],
+        "visible_alpha_sha256": "4b56fd790db7490d305e93e71dda3592a6dafe9037105e19fb6012eb0ee7e687",
+        "effective_ppi": [
+          611.9521912350598,
+          611.9521912350598
+        ],
+        "minimum_effective_ppi": 611.9521912350598,
+        "enlargement_headroom_at_300": 2.039840637450199,
+        "required_native_px_at_minimum": [
+          753,
+          502
+        ],
+        "required_native_px_at_target": [
+          1506,
+          1004
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P2W4-nurse14-02.png",
+        "sha256": "607554fdc9ca569792e632388c9aec87ce3f6693cb1f5a8fd0a37d69daffa205",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          0,
+          10,
+          1023,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P2W4-nurse14-02.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen-native transparency repair; source PNG/alpha byte-for-byte unchanged",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-nurse14-proposal",
+        "object": "P4W4-nurse14-proposal",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          1072,
+          1005,
+          1475,
+          1584
+        ],
+        "visible_alpha_sha256": "f9ff8bc309ac4fd5c7c38c51fe41185a91291baef7730800f45c95626849d5df",
+        "effective_ppi": [
+          749.2682926829268,
+          750.4885993485342
+        ],
+        "minimum_effective_ppi": 749.2682926829268,
+        "enlargement_headroom_at_300": 2.497560975609756,
+        "required_native_px_at_minimum": [
+          410,
+          614
+        ],
+        "required_native_px_at_target": [
+          820,
+          1228
+        ]
+      },
+      {
+        "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+        "sha256": "e9c91d54cfef16a43c0c389fe13fda2a568dfefc8e4fa958ba4e0f3bcac76b42",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          946,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/plachta/foglar/P2W1-plachta-02.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-flap-ink-02",
+        "object": "P4W4-flap-ink-02",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          908,
+          871,
+          1227,
+          1584
+        ],
+        "visible_alpha_sha256": "94b07c97b14fba87f2b4fd1de5d89724fcfc3095e5672b95fa2bb4f84a2a60fc",
+        "effective_ppi": [
+          428.2527881040892,
+          428.45188284518827
+        ],
+        "minimum_effective_ppi": 428.2527881040892,
+        "enlargement_headroom_at_300": 1.4275092936802973,
+        "required_native_px_at_minimum": [
+          1076,
+          717
+        ],
+        "required_native_px_at_target": [
+          2152,
+          1434
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "native_px": [
+          1611,
+          768
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          1607,
+          764
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-03.png",
+          "operation": "observed",
+          "evidence": "current-file-grid; historical-resampling-unknown",
+          "output_px": [
+            1611,
+            768
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-frame",
+        "object": "P4W4-frame",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          896,
+          859,
+          1678,
+          1596
+        ],
+        "visible_alpha_sha256": "9fa4f2370b6b21eb9be2e31551edb892a3e8fdfa1067a3e4edd41d7c454544f6",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1611,
+          768
+        ],
+        "required_native_px_at_target": [
+          3222,
+          1536
+        ]
+      },
+      {
+        "path": "04_objects/tent/foglar/P2W5-empty-ink-01.png",
+        "sha256": "d589cda5403837bfe76c714555c3341491d98cd0efe0d852420844f96d869365",
+        "native_px": [
+          1870,
+          841
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1870,
+          841
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/tent/foglar/P2W5-empty-ink-01.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen native separate-layer PNG/alpha byte-exact, no production resampling or retouch",
+          "output_px": [
+            1870,
+            841
+          ],
+          "returned_px": [
+            1870,
+            841
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-independent-tent-review",
+        "object": "P4W5-independent-tent-review",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          84,
+          1651,
+          1663,
+          2364
+        ],
+        "visible_alpha_sha256": "9a521ad6c2b2c1ac09f08b1de8a5c7f710b6ac7efe0eb0fd990fc1c73a1c4848",
+        "effective_ppi": [
+          353.9432176656152,
+          353.8569424964937
+        ],
+        "minimum_effective_ppi": 353.8569424964937,
+        "enlargement_headroom_at_300": 1.179523141654979,
+        "required_native_px_at_minimum": [
+          1585,
+          713
+        ],
+        "required_native_px_at_target": [
+          3170,
+          1426
+        ]
+      },
+      {
+        "path": "04_objects/spike/foglar/P4W5-Spike-short-hair04-standing-listening-layer-01.png",
+        "sha256": "71d140f72664c5c80e34ee2ecda120b9e2f9370980501f7f0276c8e311848b9f",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          65,
+          9,
+          1004,
+          1520
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/spike/foglar/P4W5-Spike-short-hair04-standing-listening-layer-01.png",
+          "operation": "observed",
+          "evidence": "00_draft/storyplot/P4W5-Spike-short-hair-standing-2026-12-03-15/creation01.json; prior actual builtin native, unchanged/no new model call",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-Spike-short-hair04-standing-listening-proposal01",
+        "object": "P4W5-Spike-short-hair04-standing-listening-proposal01",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          315,
+          1724,
+          502,
+          2235
+        ],
+        "visible_alpha_sha256": "80348d8207349baa43eefa807e477b662c6b9012c1d0d21942d7cb43b752ef24",
+        "effective_ppi": [
+          893.0232558139535,
+          893.0232558139535
+        ],
+        "minimum_effective_ppi": 893.0232558139535,
+        "enlargement_headroom_at_300": 2.9767441860465116,
+        "required_native_px_at_minimum": [
+          344,
+          516
+        ],
+        "required_native_px_at_target": [
+          688,
+          1032
+        ]
+      },
+      {
+        "path": "04_objects/petra/foglar/P4W5-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+        "sha256": "9f1f063aa4ec079f2637c8e4ba2359133e0607849490e082858e01ef45a03f0b",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          103,
+          2,
+          998,
+          1521
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/petra/foglar/P4W5-Petra03-bulk-canonical-independent-white-LOCAL01.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/Petra14-canon-replacement-2026-12-08/P4W5-white-base01.json",
+          "parent_sha256": "6a47dd6290f2c55a49cb332ffe7c77ace7cd1db79bc0192c45977a5b79b2f3b0",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-Petra03-canon-bulk-native01",
+        "object": "P4W5-Petra03-canon-bulk-native01",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          613,
+          1781,
+          861,
+          2320
+        ],
+        "visible_alpha_sha256": "0e09174f9bea23697857515e222ce0cdc882933ac2e1716c0cf49118cd4df88e",
+        "effective_ppi": [
+          846.2809917355372,
+          847.0588235294117
+        ],
+        "minimum_effective_ppi": 846.2809917355372,
+        "enlargement_headroom_at_300": 2.8209366391184574,
+        "required_native_px_at_minimum": [
+          363,
+          544
+        ],
+        "required_native_px_at_target": [
+          726,
+          1088
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P4W5-Daniel14-square-glasses-crossed-own-arms-layer-01.png",
+        "sha256": "8c842c8a00868daa281cc6dc73a7091f79e52e6665bccf3b02698c50b2fb34b5",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          65,
+          8,
+          1024,
+          1536
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P4W5-Daniel14-square-glasses-crossed-own-arms-layer-01.png",
+          "operation": "fit",
+          "evidence": "decoded-api-response-and-pipeline-transform",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-Daniel14-square-glasses-crossed-own-arms-proposal01",
+        "object": "P4W5-Daniel14-square-glasses-crossed-own-arms-proposal01",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          1267,
+          1763,
+          1406,
+          2107
+        ],
+        "visible_alpha_sha256": "4726481958fc02a97838b6931aae4ba9c324ea5a26c88c11d798cd491da0b8aa",
+        "effective_ppi": [
+          942.3312883435583,
+          942.3312883435583
+        ],
+        "minimum_effective_ppi": 942.3312883435583,
+        "enlargement_headroom_at_300": 3.1411042944785277,
+        "required_native_px_at_minimum": [
+          326,
+          489
+        ],
+        "required_native_px_at_target": [
+          652,
+          978
+        ]
+      },
+      {
+        "path": "04_objects/nurse/foglar/P2W5-nurse-independent-01.png",
+        "sha256": "91f4c33513173ce85ac256eacc814aeef8fc889db5c7a0a372233f3a4e388b63",
+        "native_px": [
+          1024,
+          1536
+        ],
+        "alpha_bounds": [
+          19,
+          28,
+          1010,
+          1506
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/nurse/foglar/P2W5-nurse-independent-01.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen native separate-layer PNG/alpha byte-exact, no production resampling or retouch",
+          "output_px": [
+            1024,
+            1536
+          ],
+          "returned_px": [
+            1024,
+            1536
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-independent-nurse-review",
+        "object": "P4W5-independent-nurse-review",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          912,
+          1775,
+          1249,
+          2131
+        ],
+        "visible_alpha_sha256": "5096815a1804ec247f240badf79a71e11bb34095ea04876474296e2cae545ecf",
+        "effective_ppi": [
+          825.8064516129032,
+          825.8064516129032
+        ],
+        "minimum_effective_ppi": 825.8064516129032,
+        "enlargement_headroom_at_300": 2.7526881720430105,
+        "required_native_px_at_minimum": [
+          372,
+          558
+        ],
+        "required_native_px_at_target": [
+          744,
+          1116
+        ]
+      },
+      {
+        "path": "04_objects/pripravny-stolek/foglar/P2W5-foreground-ink-01.png",
+        "sha256": "f77009a66fcab6726495234fca37e3f96b760854216aa9e24b4cbb16f46c39c0",
+        "native_px": [
+          1870,
+          841
+        ],
+        "alpha_bounds": [
+          82,
+          22,
+          1870,
+          841
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/pripravny-stolek/foglar/P2W5-foreground-ink-01.png",
+          "operation": "observed",
+          "evidence": "builtin-imagegen native separate-layer PNG/alpha byte-exact, no production resampling or retouch",
+          "output_px": [
+            1870,
+            841
+          ],
+          "returned_px": [
+            1870,
+            841
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-independent-pripravny-stolek-review",
+        "object": "P4W5-independent-pripravny-stolek-review",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          542,
+          1846,
+          1663,
+          2364
+        ],
+        "visible_alpha_sha256": "99158afd0cddd11d99b28f303e4c43d356f08991533a9a897952150751b6c785",
+        "effective_ppi": [
+          471.82506307821694,
+          471.58878504672896
+        ],
+        "minimum_effective_ppi": 471.58878504672896,
+        "enlargement_headroom_at_300": 1.5719626168224299,
+        "required_native_px_at_minimum": [
+          1189,
+          535
+        ],
+        "required_native_px_at_target": [
+          2378,
+          1070
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W5-bublina-02.png",
+        "sha256": "8689c00e471dabd70fa91233c9381f7c3596412302c292df8ff2479456ffe081",
+        "native_px": [
+          756,
+          410
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          751,
+          405
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W5-bublina-02.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; ellipse-and-curved-tail authored directly at600PPI; no AI or source interpolation",
+          "output_px": [
+            756,
+            410
+          ],
+          "returned_px": [
+            756,
+            410
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-bubble-petra-shape",
+        "object": "P4W5-bubble-petra-shape",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          461,
+          1655,
+          839,
+          1860
+        ],
+        "visible_alpha_sha256": "ebe828e07d385c5903d379041337ce840cb5d50148ef2da922e1461c5773ac6a",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          378,
+          205
+        ],
+        "required_native_px_at_target": [
+          756,
+          410
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W5-bublina-03.png",
+        "sha256": "545c2f5c80345f906bfd731cebf6f646fa65e247913ad2685785c2177caa2c32",
+        "native_px": [
+          782,
+          366
+        ],
+        "alpha_bounds": [
+          7,
+          6,
+          777,
+          361
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W5-bublina-03.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; ellipse-and-curved-tail authored directly at600PPI; no AI or source interpolation",
+          "output_px": [
+            782,
+            366
+          ],
+          "returned_px": [
+            782,
+            366
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-bubble-daniel-shape",
+        "object": "P4W5-bubble-daniel-shape",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          1250,
+          1655,
+          1640,
+          1838
+        ],
+        "visible_alpha_sha256": "fed0e630bba734e692be86075b714a2b8ce2d424c7897a5ac622ab0fc1c2d549",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          391,
+          183
+        ],
+        "required_native_px_at_target": [
+          782,
+          366
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-03.png",
+        "sha256": "f36e2e8f8d9d2ddf629607716627676f54040793879b16c5c6c9cdab37d47e49",
+        "native_px": [
+          1611,
+          768
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          1607,
+          764
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-03.png",
+          "operation": "observed",
+          "evidence": "current-file-grid; historical-resampling-unknown",
+          "output_px": [
+            1611,
+            768
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-frame",
+        "object": "P4W5-frame",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          72,
+          1639,
+          1675,
+          2376
+        ],
+        "visible_alpha_sha256": "ba13fc6d92455d47ef9894860c1528a6732663a9de50cce0d7755db50a8e2122",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1611,
+          768
+        ],
+        "required_native_px_at_target": [
+          3222,
+          1536
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W5-bublina.png",
+        "sha256": "ab5b1cc0e0b1a05ed0115bdbd6f064ed227143f4c4770e4b4f54a01eaa2bd42e",
+        "native_px": [
+          1576,
+          1022
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          1571,
+          1017
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W5-bublina.png",
+          "operation": "observed",
+          "evidence": "direct-native-geometric-rasterization-at-2x; no source resampling",
+          "output_px": [
+            1576,
+            1022
+          ],
+          "returned_px": [
+            1576,
+            1022
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W5-bubble-nurse-shape",
+        "object": "P4W5-bubble-nurse-shape",
+        "window": "P4W5",
+        "visible_bounds_px": [
+          856,
+          1843,
+          1644,
+          2354
+        ],
+        "visible_alpha_sha256": "9f1e71e5a9675907f0ca609aab89d82920f847b16b799157b6849ad4312917cc",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          788,
+          511
+        ],
+        "required_native_px_at_target": [
+          1576,
+          1022
+        ]
+      },
+      {
+        "path": "04_objects/bublina/foglar/P2W4-bublina.png",
+        "sha256": "362d4db0802835ffd0e636a5ddb15dbcbda5ee2b665f18addbb3a8b80f11e67a",
+        "native_px": [
+          736,
+          540
+        ],
+        "alpha_bounds": [
+          6,
+          6,
+          731,
+          535
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/bublina/foglar/P2W4-bublina.png",
+          "operation": "observed",
+          "evidence": "direct-native-geometric-rasterization-at-2x; no source resampling",
+          "output_px": [
+            736,
+            540
+          ],
+          "returned_px": [
+            736,
+            540
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P4W4-bubble-nurse-shape",
+        "object": "P4W4-bubble-nurse-shape",
+        "window": "P4W4",
+        "visible_bounds_px": [
+          946,
+          876,
+          1314,
+          1146
+        ],
+        "visible_alpha_sha256": "917900a41e1ee1a591d0da714aaae4d479be1ba67b9523edbbe30abc5cbd7f98",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          368,
+          270
+        ],
+        "required_native_px_at_target": [
+          736,
+          540
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+        "native_px": [
+          3496,
+          4960
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          3496,
+          4960
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            3496,
+            4960
+          ],
+          "returned_px": [
+            3496,
+            4960
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "page4-paper-tone",
+        "object": "page4-paper-tone",
+        "window": null,
+        "visible_bounds_px": [
+          0,
+          0,
+          1748,
+          2480
+        ],
+        "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1748,
+          2480
+        ],
+        "required_native_px_at_target": [
+          3496,
+          4960
+        ]
+      }
+    ],
+    "failures": [],
+    "metadata_failures": [],
+    "unverified": [
+      "P4W4-bubble-nurse-shape",
+      "P4W5-bubble-nurse-shape",
+      "P4W5-frame",
+      "P4W5-independent-pripravny-stolek-review",
+      "P4W5-independent-nurse-review",
+      "P4W5-Petra03-canon-bulk-native01",
+      "P4W5-Spike-short-hair04-standing-listening-proposal01",
+      "P4W5-independent-tent-review",
+      "P4W4-frame",
+      "P4W4-nurse14-proposal",
+      "P4W4-Spike-short-hair04-held-shirt-GAZE-Daniel-proposal02",
+      "P4W4-Petra03-canon-bulk-native01",
+      "P4W3-frame",
+      "P4W3-nurse14-proposal",
+      "P4W3-Daniel15-Spike04-short-hair-joint-shirt-proposal01",
+      "P4W2-frame",
+      "P4W2-Spike-short-hair04-neutral-nape-proposal01",
+      "P4W2-nurse14-proposal",
+      "P4W1-frame",
+      "P4W1-tent-ink-copy-extracted-trio01"
+    ],
+    "reserve_shortfalls": [
+      "P4W5-frame",
+      "P4W5-independent-pripravny-stolek-review",
+      "P4W5-independent-tent-review",
+      "P4W4-frame",
+      "P4W4-flap-ink-02",
+      "P4W4-zidle",
+      "P4W4-tent",
+      "P4W3-frame",
+      "P4W3-flap-ink-02",
+      "P4W3-zidle",
+      "P4W3-tent",
+      "P4W2-frame",
+      "P4W2-flap-ink-02",
+      "P4W2-table-ink-03",
+      "P4W2-zidle",
+      "P4W2-tent",
+      "P4W1-frame",
+      "P4W1-flap-ink-02",
+      "P4W1-table-ink-03",
+      "P4W1-zidle",
+      "P4W1-tent"
+    ],
+    "has_artwork": true,
+    "sampling_minimum_pass": true,
+    "print_quality_pass": true,
+    "source_sampling_verified": false,
+    "reserve_pass": false
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "task": "Daniel-avatar-black-curly-chest-hair-2026-12-17",
+  "author_exact": "Hele, já mám pocit, že používáš pořád jako to samé, zkus nějakou jako, tohle vypadá, já nevím, ono to vypadá jako vrásněná kůže, jo, já bych to chtěl, podívej si, ten tinting a nějaký jako černý jako chloupky prostě. Tohle je zvrásněná kůže, spíš jako zatočený, možná lehce kudrnatý, tenčí černý linkou",
+  "operation": "builtin Imagegen whole EDIT original clean own avatar; distinct thin BLACK lightly curly chest hairs, not pale skin wrinkles",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+  "accepted_extent_context": "04_objects/daniel/foglar/Daniel-own-avatar-moderate-natural-chest-hair-native04.png",
+  "accepted_extent_image_NOT_submitted": true,
+  "previous06_NOT_parent_or_input": true,
+  "author_accepts_extent04_only": true,
+  "prompt": "prompts/Daniel-avatar-black-curly-chest-hair-2026-12-17/01-black-thin-loose-curly-hair.txt",
+  "prompt_sha256": "1288e629e249df256affdf4f9a9949953a14bc28b4a33d256c91edc9fa714dea",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-black-curly-chest-hair-2026-12-17/inputs/01-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "ACTUAL MODEL EDIT PARENT original clean own avatar,2 existing raster components"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-black-curly-chest-hair-2026-12-17/inputs/02-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique only,1 raster component"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 3,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false,
+  "output": "04_objects/daniel/foglar/Daniel-own-avatar-thin-black-curly-chest-hair-native07.png",
+  "sha256": "501ff0bd36a19aea51e98961ce4cf518789ad91f430474dd1f0010eeb5fd036e",
+  "native_size": [
+    901,
+    1744
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-e751701c-955c-4297-be84-7ed7e6afdbde.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "thin-black-curly-chest-hair-avatar-proposal",
+    "qualitative": "Separate visibly black thin loose curls and short bent strands across chest, central cluster stronger. Chest-wide extent comparable qualitatively, not measured pixel/area identity or calibrated naturalness. Whole own avatar/duplicate head view/pose/glasses/hair/clothes/shoes retained qualitatively.",
+    "limits": "Entire MODEL image edit, not pixel-exact outside-patch retention or a new lossless SAME-head board. No master/page/print approval inferred."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task": "p16w1-scale-gaze-underwear-2026-12-18",
+  "subject": "daniel",
+  "stage": "storyboard",
+  "page": 16,
+  "window": 1,
+  "output": "04_objects/daniel/storyboard/p16w1-daniel-20.png",
+  "draft": "Daniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy podle underwear kánonu, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.",
+  "prompt": "Use case: identity-preserve / illustrated storyboard edit. ONE independent adult character only.\nPIXEL AND PRINT CONTRACT: requested native PNG 1410x1116px WIDTHxHEIGHT, requested600PPI at planned physical placement. Keep aspect 1410:1116, no added margins/border, no upscaling smaller output. Storyboard planning coordinates 1410x1116px are NOT proof of actual returned resolution; actual returned dimensions will be measured.\nImage1 is the actual OWN simplified illustrated reclining storyboard, EDIT TARGET; keep its ENTIRE reclining body, head placement, torso/arms/hands, TWO bent knees, TWO complete long lower legs and TWO bare feet in exactly the same coherent spatial layout, relative lengths and framing. Image2 is CURRENT OWN canonical Daniel underwear: identity and OPAQUE WHITE BRIEFS wardrobe authority; Image3 FULL original tent_ink STYLE ONLY. Change garment from narrow thong to ordinary intact WHITE BRIEFS exactly like Image2, with broad side panels and full opaque front/seat coverage. Keep whole pelvis covered. Correct the eyes ONLY: pupils look SCREEN-RIGHT and slightly DOWN approx10degrees from horizontal on THIS native storyboard, not up at sky. This compensates the final whole-layer12degree counterclockwise XML rotation; final assembled eyes meet the nurse. Keep glasses, head angle, mature face, relaxed lips and all body landmarks. Do not copy standing avatar pose. No cot, pillow, nurse or environment; no exposure or intimate anatomy. Real illustrated board: broad white planes, very sparse black outlines/hatches; not skeleton/stick figure.\nCONCISE DRAFT: Daniel (18 let) leží na zádech, hlava vlevo; hledí doprava mírně dolů k očím zdravotnice. Obě kolena pokrčená, obě bosá chodidla na matraci. Bližší pravá paže visí přes přední hranu, prázdná ruka dolů; levá podél vzdálenější strany těla, dlaň zčásti zakrytá vlastním trupem. Neprůhledné bílé slipy podle underwear kánonu, přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, černé brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a kolem obou bradavek.\nNeutral WHITE background for the storyboard, black ink/white opaque interiors, no sepia/paper tint, text, frame or watermark. Preserve natural adult realistic proportions and recognizable complete anatomy. No photographic modeling, dense engraving, honeycomb or regular mesh.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p16w1-daniel-10.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/daniel-board-01-p16w1-daniel-10.png",
+      "role": "actual illustrated storyboard EDIT TARGET",
+      "sha256": "7f860c4073561fc2d8f1875dfb9d1b70615ed4e3bb9dad07ec4d2bb28559ba88",
+      "bytes": 675259,
+      "native_size": [
+        1410,
+        1116
+      ]
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/daniel-board-02-canon-daniel-underwear.png",
+      "role": "OWN current canonical identity and underwear wardrobe",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/daniel-board-03-tent_ink.png",
+      "role": "FULL original tent_ink STYLE ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "requested_resolution": {
+    "output_px": [
+      1410,
+      1116
+    ],
+    "achieved_ppi": 600
+  },
+  "actual_model_calls": 1,
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p16w1-daniel-10.png",
+  "transparent_background": false,
+  "old_finished_scene_attached": false,
+  "status": "generated-real-illustrated-storyboard",
+  "native_sha256": "230409b77c385b6447ba70f1be7d8291a71d38b779f4d6726ed6dc7f19dbc530",
+  "native_size": [
+    1409,
+    1116
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-10f4f391-3f6f-458c-a92f-f47bae6ae5c7.png",
+  "native_bytes_immutable": true,
+  "exact_new_pixels_author_approved": false,
+  "actual_return_dimensions_separately_observed": true
+}

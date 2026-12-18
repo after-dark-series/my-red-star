@@ -1,0 +1,8 @@
+$kind: http-request
+body:
+  type: json
+  content: "{\n  \"subject\": \"daniel\",\n  \"target\": {}\n}"
+name: 138 library-recommend
+url: '{{baseUrl}}/objects/lineage/recommend'
+method: POST
+order: 138000

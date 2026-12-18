@@ -1,0 +1,110 @@
+{
+  "canvas": [
+    1300,
+    1254
+  ],
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+    "sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "full_source_size": [
+      1254,
+      1254
+    ],
+    "source_alpha32_bbox": [
+      577,
+      9,
+      1164,
+      1254
+    ],
+    "whole_translation": [
+      -450,
+      0
+    ],
+    "scale": 1,
+    "rotation_degrees": 0,
+    "source_bytes_exact": true,
+    "all_alpha32_owned_figure_pixels_inside_viewport": true,
+    "all_source_rows_retained": true,
+    "original_full_source_in_ORA": true
+  },
+  "nurse": {
+    "native": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+    "native_sha256": "bbfa22234713b423ec1b6e4b5e46d0726f64e78818ccff29e92535d88c288a77",
+    "white_source": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-white-LOCAL01.png",
+    "white_sha256": "393a20d0bfe9e6c837c454d5ce6e445776270df5f8b9335ab3432bfbc147b762",
+    "native_alpha_preserved": true,
+    "rendering": "exports/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-nurse-UPRIGHT-whole-uniform-RENDERING01.png",
+    "rendering_size": [
+      1379,
+      1379
+    ],
+    "whole_uniform_scale": 1.0996810207336523,
+    "whole_translation": [
+      45,
+      22
+    ],
+    "rotation_degrees": 0,
+    "sampling": "whole uniform LANCZOS rendering only, no anatomical part transforms",
+    "pose": "upright standing rear/side, ONE left washing hand with ONE sponge, other right arm down"
+  },
+  "contacts": [
+    {
+      "label": "sponge-left-contact-surface",
+      "nurse_source": [
+        250,
+        620
+      ],
+      "canvas": [
+        319.9202551834131,
+        703.8022328548644
+      ],
+      "Daniel_source": [
+        770,
+        704
+      ],
+      "nurse_RGBA": [
+        94,
+        94,
+        94,
+        249
+      ],
+      "Daniel_RGBA": [
+        140,
+        140,
+        140,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    },
+    {
+      "label": "sponge-interior",
+      "nurse_source": [
+        265,
+        635
+      ],
+      "canvas": [
+        336.41547049441783,
+        720.2974481658692
+      ],
+      "Daniel_source": [
+        786,
+        720
+      ],
+      "nurse_RGBA": [
+        248,
+        248,
+        248,
+        253
+      ],
+      "Daniel_RGBA": [
+        253,
+        253,
+        253,
+        253
+      ],
+      "both_owned_alpha_at_least_200": true
+    }
+  ],
+  "visibility": "Open side-washing staging per latest request: selected Daniel original head/torso/hips/thigh crop remains visible. Existing opaque medical cloth remains visible, unlike prior tighter occlusion proposal. No claim that this side staging hides cloth.",
+  "manual_QA": "new nurse has connected shoulder-upper-arm-elbow-forearm-wrist-hand chain; one hand lowered at right thigh, no second support palm at sponge. Qualitative visual assessment, no calibrated anatomy/likeness certification."
+}

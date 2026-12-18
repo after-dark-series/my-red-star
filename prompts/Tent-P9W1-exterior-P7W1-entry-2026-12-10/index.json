@@ -1,0 +1,108 @@
+{
+  "task": "Tent-P9W1-exterior-P7W1-entry-2026-12-10",
+  "mode": "built-in image_gen",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful",
+      "prompt": "prompts/Tent-P9W1-exterior-P7W1-entry-2026-12-10/01-empty-exterior.txt",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Only architecture/pen/paper authority. Exterior geometry newly inferred from same interior."
+        }
+      ],
+      "native_output": "04_objects/tent/foglar/tent-P9W1-empty-exterior-canon-native01.png",
+      "native_sha256": "14f71b9a2dc671e3e99fa52bc71f4ef46c0bd000ac6c3c4304b774ab6750e80f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-1b36e59e-ae6b-47c6-927a-7c10555e31d9.png",
+      "native_pixel_alpha_operations": 0
+    },
+    {
+      "attempt": 2,
+      "status": "successful-internal-continuity-QA",
+      "prompt": "prompts/Tent-P9W1-exterior-P7W1-entry-2026-12-10/02-P7W1-entering-from-outside.txt",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-exterior-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-exterior-canon-native01.png",
+          "sha256": "14f71b9a2dc671e3e99fa52bc71f4ef46c0bd000ac6c3c4304b774ab6750e80f",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "ONLY exterior room/ink/paper authority"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "Own current three identities: whole-members/SAME heads; Adela not cast"
+        },
+        {
+          "path": "cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/entry-wardrobe-HEADLESS-native-crop01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/entry-wardrobe-HEADLESS-native-crop01.png",
+          "sha256": "56a9ed5217b99aa6c7f428ae994093abfef6c270b4095e04ec118c98cee431dc",
+          "native_size": [
+            580,
+            575
+          ],
+          "role": "HEADLESS native clothing/footwear/injury only"
+        }
+      ],
+      "native_output": "cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/P7W1-exterior-entry-native01.png",
+      "native_sha256": "15711d0617ab56609dc0282b1b9f3097a339f80175b4de9b1af850a0816b7a36",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-e95b3584-d6d7-4def-97d8-1456b8510cb2.png",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Rear-view right injury side needs correction; not author-rejected"
+    },
+    {
+      "attempt": 3,
+      "status": "successful",
+      "prompt": "prompts/Tent-P9W1-exterior-P7W1-entry-2026-12-10/03-rear-view-right-injury-correction.txt",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/P7W1-exterior-entry-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/P7W1-exterior-entry-native01.png",
+          "sha256": "15711d0617ab56609dc0282b1b9f3097a339f80175b4de9b1af850a0816b7a36",
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "Only EDIT TARGET, same scene; correct anatomical-right injury location in rear view"
+        }
+      ],
+      "native_output": "cache/codex/Tent-P9W1-exterior-P7W1-entry-2026-12-10/P7W1-exterior-entry-native02.png",
+      "native_sha256": "71d958f33dfc0dea5d8cd0bc5208aca39dd6fd09a56ef9dd78e628848dee8ccf",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-91e56d1b-0d8e-4a3c-8c8d-8ab19e0ebade.png",
+      "native_pixel_alpha_operations": 0
+    }
+  ],
+  "actual_calls": 3,
+  "actual_direct_image_uses": 5,
+  "successful_outputs": 3
+}

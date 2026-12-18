@@ -1,0 +1,133 @@
+{
+  "key": "P5W1-daniel-bike",
+  "window": "P5W1",
+  "page": 5,
+  "unit": {
+    "id": "daniel-bike",
+    "owner": "daniel",
+    "members": [
+      "daniel",
+      "first-bicycle",
+      "daniel-pack"
+    ],
+    "instruction": "JEN Daniel VLEVO, vlastní batoh, obě připojené vlastní paže/dlaně vedou JEDNO jeho celé kolo dle zdroje. Zachovej plné skutečně viditelné nohy/plátěnky a celé vlastní kolo/obě kola/rám/výplety/řídítka v přesné původní velikosti. Žádná Adéla, budovy nebo kus trávy.",
+    "transparent": true
+  },
+  "z": 4,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png",
+  "parent_sha256": "e9ae6d349cca5feebb441072410b4d95b10f7b90cbab94cc7c41eed1a7ab1efd",
+  "parent_native_size": [
+    1851,
+    850
+  ],
+  "old_layer": {
+    "key": "P5W1-economical-Daniel-active",
+    "id": "P5W1-economical-Daniel-active",
+    "window": "P5W1",
+    "image": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png",
+    "x": "81.3364705882",
+    "y": "82",
+    "scale": "0.856470588235",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/daniel/foglar/P5W1-daniel-bike-sparse-decomposed-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W1-1-P5W1-economical-own-Daniel-native01.png",
+      "sha256": "e9ae6d349cca5feebb441072410b4d95b10f7b90cbab94cc7c41eed1a7ab1efd",
+      "bytes": 3288405,
+      "native_size": [
+        1851,
+        850
+      ],
+      "role": "SKUTEČNÝ celý aktuální MODEL rodič: absolutní plátno, pózy, polohy a skutečně viditelné části",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W1-2-daniel-tent-ink-economical-canon-proposal-native01.png",
+      "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+      "bytes": 1509789,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "Přijatý nový vlastní zdravý Daniel: celá postava/tvář/brýle/tělesnost, ne stojící póza",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W1-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W1-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W1-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-daniel-bike.txt",
+  "prompt_sha256": "1ff214d6192980c38f4645a9ed4df9f8ec8ad3c6eeaa6bf24264f9529a620f62",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "sha256": "4fef954334223ce46771ba2d3f914dd6cf4233818dc509221704d44f87ea1cde",
+  "native_size": [
+    1850,
+    850
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-c126ae16-edcb-4d29-9e6e-eb80240e4ed8.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "exact_pixel_extraction_claim": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

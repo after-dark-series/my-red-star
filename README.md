@@ -1,7 +1,22 @@
 # My Red Star
 
+2026-12-17 — Aktuální sazba: **57 stran a všech 118 oken**, souvisle1–57. Od strany8 jsou převážně dvě větší okna na stránce; první sedm stran zůstává přesných. Stejné kresby, dialogy, vrstvy i historie, bez nového generování. [Nové rozložení a srovnání](exports/Larger-panels-from-P8-2026-12-17/index.html) · [Převod původních adres oken](00_draft/archive/Larger-panels-from-P8-2026-12-17/routing.json). Starší počty a číslování níže jsou historie.
+
+2026-12-16 — Oprava návaznosti a současných vlastních podob podle zadání „Oprav to“. Nová P17 výslovně otevře Spikovo zmizení a zahájení hledání; pachatel/motiv/výsledek nejsou vymyšlené. Hospoda začíná o dva dny později. Daniel při koupeli u pronajaté chalupy zůstává venku a připomene svůj zákaz, titulek zní Večer u chalupy. Závěrečné P32W3 vrací knihu a společnou dohodu navštívit Petru. Starší celé kresby mají současné vlastní podoby, P13W4 používá již existující02. Obě hvězdy naP29 zůstávají přesné a aktivní k pozdějšímu výběru; původní varianta záměrně uchovává starší kresbu. Celkem29 čtenářských stran a118 oken včetně této varianty. Nové kresby jsou pracovní generated/ACTIVE BOTH, nikoli nové přesné autorské nebo tiskové schválení. Čtení: exports/Chapter-story-canon-fix-2026-12-16/index.html; ověření: 00_draft/archive/Chapter-story-canon-fix-2026-12-16/verification-final.json.
+
+Current comparison: both existing star-painting versions are active side by side on P29 for the author to choose later.28 reader pages/114 windows including one alternative. No artwork regenerated or deleted. [Current chapter](exports/P29-both-star-versions-2026-12-16/index.html). Earlier state summaries below are historical.
+
+Current chapter: all113 windows on28 reader pages are illustrated. The final14 roadside/rental/private-cottage scenes are working-integrated in both render modes; original accepted bathing pages30–32 remain exact. [Read the complete chapter](exports/Chapter-completion-2026-12-16/index.html) · [Verification](00_draft/archive/Chapter-completion-2026-12-16/verification-final.json). New drawings remain generated working art, with print approval separate.
+
 Graphic novel authoring pipeline adapted from the neighboring `graphic-novel`
 project, with this book's own artwork, state and desktop/mobile frontend.
+
+Unused image variants stay on disk in the ignored mirrored `_local_assets/` store.
+Saving a page restores needed variants and archives inactive ones; logical XML paths
+stay unchanged. See [local asset storage](docs/local-assets.md).
+
+`make purge` runs one complete maintenance policy and reports protected files,
+manual decisions and deferred work separately. See [deterministic cleanup](docs/purge.md).
 
 Current P6W5 uses the exact author-approved raised07 framing. Daniel's right-profile artwork and the rear-facing nurse with sponge are separate editable native layers; the full available torso and navel remain visible. The nurse's instruction to wash lightly and then lie down stays editable in a smaller balloon with the original font size. The selected LOCAL12 context records seven actual raster views and one TTF operation, with frame and paper separate. Petra, towel handoff and P6W6 stay off. The existing background remains at 212 PPI, below the unchanged 300 PPI strict print minimum. Details: [approved independent layers](00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json).
 
@@ -25,11 +40,11 @@ docs/             XML format, attributes and print/sandbox documentation
 
 The flow is `01_chapters → 02_pages → 03_composition → 04_objects → 05_masks →
 06_print`. A complete composition can render directly; decomposition is optional.
-The current plot and visual sketches remain in `00_draft`. Page 1 has a planned
-six-window layout (two columns, three rows) with a scene proposal for the new
-Daniel/Petra story: a confrontation after sauna spying and a bicycle fall.
-The camp nurse's arrival ends the page; treatment and reconciliation follow.
-Page 1 currently displays descriptions pending artwork. Page 2 has six working
+The current plot and visual sketches remain in `00_draft`. The complete illustrated
+chapter follows the brigade arrival, bicycle fall and treatment, shared camp life,
+pub incident, Daniel's expulsion and the couple's private cottage stay. The reader
+contains28 pages and113 illustrated windows, with no active description placeholders.
+Earlier implementation notes below describe the historical assembly. Page 2 has six working
 interior views with separate tent, chair, preparation-table and foreground-canvas
 layers, without outdoor scenery. P2W1 adds one joined Daniel object containing
 Daniel, Petra and Spike: Petra and the taller Spike support Daniel as they enter the tent;
@@ -148,3 +163,5 @@ collection ownership does not establish a character's place in the current plot.
 The book’s active drawing style is **Foglar** (`foglar/`). Its primary reference
 is recorded in [the style brief](prompts/foglar.md). A separate multiply layer
 applies gentle warm paper to each page, preserving native PNGs and alpha.
+
+Nová kresba kompozic i samostatných Layers vychází z XML `creation`: krátký draft + skutečný obrazový storyboard (zjednodušená obrysová kresba, případně bez tváře; souřadnice/klouby jsou jen pomocná osnova), styl `tent_ink` a vlastní kanonické avatary. Hotové staré kresby zůstávají v historii. Podklady upravuje tlačítko **Draft a storyboard**. [Formát a export vstupů](docs/xml-format.md), [skill My Red Star generation](docs/skills/my-red-star-generation/SKILL.md).

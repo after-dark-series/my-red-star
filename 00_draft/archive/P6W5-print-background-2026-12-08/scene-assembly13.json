@@ -1,0 +1,40 @@
+{
+  "operation": "LOCAL13 actual XML assembly after background-only Slicer600 replacement",
+  "record": "00_draft/archive/P6W5-print-background-2026-12-08/scene-assembly13.json",
+  "output": "03_composition/foglar/006_007/P6W5-background-Slicer600-LOCAL13.png",
+  "sha256": "a254344bc17ed9218ccf2bf228bd35a432035b04a11ad97ff4eee5d2664f53d1",
+  "native_size": [
+    762,
+    717
+  ],
+  "bounds": [
+    80,
+    1649,
+    842,
+    2366
+  ],
+  "page": "02_pages/page6.xml",
+  "window": "P6W5",
+  "actual_raster_views": 5,
+  "unique_PNGs": 5,
+  "TTF_operations": 1,
+  "frame_single_page_paper_excluded": true,
+  "source_hashes": {
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "04_objects/backgrounds/foglar/P6W5-empty-tent-chair-curtain-Slicer600-native01.png": "fe8410ede8fb92402828be24744ed3e9cc4e835f205a264699c78a94bf2d81e4",
+    "04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png": "071e5fa66e75e1991e0a5a00b68aa7753655420c968726cca7a391c13f7af016",
+    "04_objects/nurse/foglar/P6W5-nurse14-rear-three-quarter-to-Daniel-back-independent-native04-white-LOCAL01.png": "6ab06919400c5e00f6bf145000b1e6aabca2aa0afe6779189fd91c96782ec076",
+    "04_objects/bublina/foglar/P6W5-gentle-wash-compact-balloon08.png": "249840653c98d05001197ac227d85cd930c34eb09e4b46f56159c2abffd3d2c2"
+  },
+  "views": [
+    "<layer key=\"P6W5-wider-white-underpaint04\" id=\"P6W5-wider-white-underpaint04\" window=\"P6W5\" image=\"04_objects/backgrounds/neutral/paper-white.png\" x=\"66\" y=\"1635\" scale=\".5\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Bílý podklad širšího záběru — stejná geometrická konstanta\">\n      <nativeSize width=\"1580\" height=\"1490\" />\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-empty-background-Slicer600-native01\" id=\"P6W5-empty-background-Slicer600-native01\" window=\"P6W5\" image=\"04_objects/backgrounds/foglar/P6W5-empty-tent-chair-curtain-Slicer600-native01.png\" x=\"80\" y=\"1649\" scale=\".5\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Stan, závěs a židle — nové nativní detaily Slicer, 600 PPI\" notes=\"Four actual native1254square tiles uniformly downsampled and stitched,1524square source; no interpolated detail claim. Original3views OFF BOTH retained; foreground/dialogues/frame unchanged. 00_draft/archive/P6W5-print-background-2026-12-08/background-creation01.json\"><nativeSize width=\"1524\" height=\"1524\" /><clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" /></layer>",
+    "<layer key=\"P6W5-daniel\" id=\"P6W5-daniel\" window=\"P6W5\" image=\"04_objects/daniel/foglar/P6W5-Daniel15-RIGHT-profile-upperbody-native01-white-LOCAL01.png\" x=\"452.75\" y=\"1661.875\" anchor=\"top_left\" kind=\"object\" label=\"Daniel15 — schválený pravý profil, samostatná vrstva\" disabled=\"false\" layersDisabled=\"false\" scale=\"0.4600000000000001\" notes=\"Author-approved exact independent profile source and last shown07 whole placement452.75,1661.875/.46. Source PNG/alpha unchanged; no new generation or global canon. 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"1024\" height=\"1536\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-nurse14-rear04-approved07\" id=\"P6W5-nurse14-rear04-approved07\" window=\"P6W5\" image=\"04_objects/nurse/foglar/P6W5-nurse14-rear-three-quarter-to-Daniel-back-independent-native04-white-LOCAL01.png\" x=\"132.18750000000006\" y=\"1643.75\" anchor=\"top_left\" kind=\"object\" label=\"Zdravotnice — schválený záběr zezadu, samostatná vrstva\" disabled=\"false\" layersDisabled=\"false\" notes=\"Author explicitly approves last shown07 and requires the nurse as a separate layer. Immutable native04 white source, whole132.1875,1643.75/.575. Own two gloves and sponge, no patient pixels. 00_draft/archive/P6W5-approved-raised-rear-nurse-2026-12-06/approval.json\" scale=\"0.5750000000000001\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"1024\" height=\"1536\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-nurse-left-flank-bubble34\" id=\"P6W5-nurse-left-flank-bubble34\" window=\"P6W5\" image=\"04_objects/bublina/foglar/P6W5-gentle-wash-compact-balloon08.png\" x=\"90\" y=\"1662\" scale=\"0.5\" anchor=\"top_left\" label=\"Zdravotnice — menší bublina pro kratší repliku\" disabled=\"false\" layersDisabled=\"false\" group=\"lettering\" notes=\"LOCAL procedural compact balloon08, body208x136 instead208x190 pagepx; same font50/.5, four unchanged lines and same tail tip304,1815. 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/balloon-creation08.json\">\n      <clip x0=\"80\" y0=\"1649\" x1=\"842\" y1=\"2366\" />\n      <nativeSize width=\"432\" height=\"310\" />\n    </layer>\n    ",
+    "<layer key=\"P6W5-whole-trio09-nurse-text-proposal04\" id=\"P6W5-whole-trio09-nurse-text-proposal04\" window=\"P6W5\" x=\"110.5\" y=\"1683.75\" scale=\".5\" anchor=\"top_left\" group=\"lettering\" label=\"Zdravotnice — omytí a pokyn ulehnout\" disabled=\"false\" notes=\"Exact same wording, wraps, LiberationSans50/.5 and lineSpacing6. Recentered vertically inside smaller body only. 00_draft/archive/P6W5-compact-gentle-wash-balloon-2026-12-06/balloon-creation08.json\" layersDisabled=\"false\">\n      <clip x0=\"82\" y0=\"1651\" x1=\"840\" y1=\"2364\" />\n      <text font=\"LiberationSans-Regular.ttf\" fontSize=\"50\" fill=\"#000000\" align=\"center\" lineSpacing=\"6\">Lehce to\numyjeme a pak\nsi lehnete\nna lůžko.</text>\n    </layer>\n    "
+  ],
+  "actual_MODEL_calls": 0,
+  "previous_context": "03_composition/foglar/006_007/P6W5-compact-gentle-wash-balloon-LOCAL12.png",
+  "native_people_lettering_frame_sources_transforms_exact": true
+}

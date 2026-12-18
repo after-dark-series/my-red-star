@@ -1,0 +1,65 @@
+{
+  "key": "P10W5-basin",
+  "window": "P10W5",
+  "page": 10,
+  "owner": "backgrounds",
+  "subject": "basin",
+  "unit": "basin",
+  "instruction": "ONLY the original ONE wide low circular metal BASIN and its visible WATER at source bottom-left. NO people/body parts/legs/feet/gloves/sponge/shoes, no floor or stool. Preserve EXACT source basin outer elliptical rim and water level/position/perspective. Naturally fill the two places where Daniel feet occluded water with simple matching water; those feet will be a separate foreground layer. Transparent surrounding and water/metal interior fully opaque white/black. Keep full original canvas/margins.",
+  "old_layer_key": "P9W3-approved-waist-detail-native01",
+  "old_layer": {
+    "key": "P9W3-approved-waist-detail-native01",
+    "id": "P9W3-approved-waist-detail-native01",
+    "window": "P10W5",
+    "anchor": "top_left",
+    "image": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+    "x": "184.5",
+    "y": "1651",
+    "scale": "0.56858054226475274",
+    "kind": "object",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Daniel od pasu, kotníky v lavoru, sestra myje bok"
+  },
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+  "parent_sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+  "parent_native_size": [
+    1254,
+    1254
+  ],
+  "output": "04_objects/backgrounds/foglar/P10W5-basin-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-basin-EDIT01.txt",
+  "prompt_sha256": "ff4d3b59ac5e30c35683a04029d8f4e1856cb162be726d6f1a7603c64c76e47d",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-basin-1-P9W3-waist-down-basin-nurse-sponge-native01.png",
+      "sha256": "3d20176a18a3fe7c7beec8919a462b1624c41579090c8eef4579de2b45260ba7",
+      "bytes": 2278798,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-basin-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": true,
+  "new_global_master": false
+}

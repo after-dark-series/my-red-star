@@ -1,0 +1,54 @@
+{
+  "task": "petra-skirts-2026-12-18",
+  "unit": "p6w3-petra",
+  "stage": "final",
+  "prompt_file": "prompts/petra-skirts-2026-12-18/p6w3-petra-final.txt",
+  "prompt": "Use case: sketch-to-render. Produce ONE final independent transparent black pen character layer of Petra, an adult woman18.\nPrimary requested change: replace ONLY HER WORN light rolled shorts with her canonical continuous DARK SKIRT, from waistband to above knees, ordinary natural fabric folds, single uninterrupted hem, no crotch seam/split or separate trouser legs/cuffs. The dark skirt is worn on her hips. Preserve actual illustrated storyboard pose, scale in canvas, camera crop, face direction, own complete arms/hands/legs and held props. Keep her clean RIGHT cheek and upper lip with white planes and no moustache-like shading/hatching.\nConcise factual DRAFT: Petra18 celá v předklonu doleva, hlava a oči dolů doleva. Obě vlastní holé paže směřují dolů doleva, obě ruce drží JEDEN svazek PRÁZDNÝCH cizích roztržených oděvů. Sama má světlou košili s vyhrnutými rukávy, tmavý šátek, pásek a souvislou tmavou SUKNI jako vlastní kánon; obě celé nohy v bílých plátěnkách. Světlé vlny, nízký culík, čistá pravá tvář bez vousové šrafury. Jen jedna postava.\nInput roles:\n1. p6w3-petra-02.png: Actual NEW own illustrated storyboard: pose/layout/wardrobe authority\n2. tent_ink.png: FULL original tent_ink; sparse black pen style only\n3. canon-petra.png: OWN current clean-faced adult Petra; identity and canonical dark skirt only\nHeld EMPTY garments are separate PROPS; if DRAFT says she holds a pair of torn dark shorts, KEEP that EMPTY pair exactly in her own hand, distinct from her WORN dark skirt. Keep towel whole and same hands when depicted. No new props or people.\nPixel contract: requested NATIVE PNG 2302x2734 px, requested print600 PPI, requested aspect/canvas 1151:1367. Original XML layout canvas is 1151x1367, separate from returned-art pixels. Preserve sparse placement with subject bbox approximately x7.1%-98.6%, y1.0%-98.4% and all original camera crops/margins. Do not recenter or enlarge figure. Native actual returned grid will be measured separately; no upscaling, resampling, stretching, bitmap crop, head/limb paste or normalization. One coherent whole native drawing.\nStyle: original tent_ink economical BLACK ink contours, sparse directional hatch groups, broad opaque WHITE skin/shirt planes, canonical dark skirt hatching; own light wavy hair in low ponytail, ordinary natural adult18 head/body proportions, same own blouse/scarf/belt/canvas shoes. TRUE TRANSPARENT background outside subject, transparent arm/leg gaps. All skin/clothes interiors opaque white/black, no gray matte, glow, floor shadow, paper tint, frame or text. Canonical avatar pose must not replace scene pose. No environment or another person.",
+  "output": "04_objects/petra/foglar/p6w3-petra-02.png",
+  "requested_native_px": [
+    2302,
+    2734
+  ],
+  "requested_PPI": 600,
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p6w3-petra-02.png",
+      "path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/petra/storyboard/p6w3-petra-02.png",
+      "role": "Actual NEW own illustrated storyboard: pose/layout/wardrobe authority",
+      "sha256": "6e76a4cb2adc1f7c11f4fc62523a64096d825e7373a637bb06101ba83a8acd0c",
+      "bytes": 1608817,
+      "native_size": [
+        1150,
+        1367
+      ],
+      "mode": "RGB"
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink; sparse black pen style only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "role": "OWN current clean-faced adult Petra; identity and canonical dark skirt only",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "actual_MODEL_calls": 1,
+  "transparent_background": true,
+  "finished_scene_or_history_attached": false
+}

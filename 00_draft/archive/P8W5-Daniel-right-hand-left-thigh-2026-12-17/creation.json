@@ -1,0 +1,102 @@
+{
+  "key": "P8W5-daniel-right-hand-left-thigh05",
+  "page": 8,
+  "window": "P8W5",
+  "owner": "daniel",
+  "subject": "daniel",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P8W5-daniel-right-forearm-hand-corrected-native04.png",
+  "parent_sha256": "f44636aefd3334ffad234a3c08f0189533d8753ca186f4672ae223f7c4390032",
+  "parent_native_size": [
+    1024,
+    1536
+  ],
+  "old_layer": {
+    "key": "P8W5-daniel-right-hand04-active",
+    "id": "P8W5-daniel-right-hand04-active",
+    "window": "P8W5",
+    "image": "04_objects/daniel/foglar/P8W5-daniel-right-forearm-hand-corrected-native04.png",
+    "x": "1131.39393321006",
+    "y": "1795.29311100307",
+    "scale": "0.501384071635544",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel",
+    "layersDisabled": "false"
+  },
+  "output": "04_objects/daniel/foglar/P8W5-daniel-right-hand-on-left-thigh-native05.png",
+  "prompt": "prompts/P8W5-Daniel-right-hand-left-thigh-2026-12-17/P8W5-Daniel-right-hand-left-thigh-native05.txt",
+  "prompt_sha256": "98074eba3e90996a8375a58c7ab9d6e52d5977bd9ca5d5cfe0fb3243ca18ce60",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P8W5-daniel-right-forearm-hand-corrected-native04.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W5-Daniel-right-hand-left-thigh-2026-12-17/inputs/1-P8W5-daniel-right-forearm-hand-corrected-native04.png",
+      "sha256": "f44636aefd3334ffad234a3c08f0189533d8753ca186f4672ae223f7c4390032",
+      "bytes": 2050914,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "Actual immutable last-shown standalone Daniel04 parent: only right forearm-hand route is criticized, full pose/canvas/identity preserved",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W5-Daniel-right-hand-left-thigh-2026-12-17/inputs/2-Daniel-own-avatar-softened-sternum-only-native15.png",
+      "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+      "bytes": 1532201,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "CURRENT OWN author-approved Daniel whole avatar15; own identity/natural build/chest-hair guard, NOT standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W5-Daniel-right-hand-left-thigh-2026-12-17/inputs/3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W5-Daniel-right-hand-left-thigh-2026-12-17/inputs/4-Daniel-approved15-own-head-native-crop01.png",
+      "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+      "bytes": 100468,
+      "native_size": [
+        260,
+        275
+      ],
+      "role": "SAME OWN author-approved native head from current avatar15; identity only, not a head paste or new expression",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false,
+  "author_request": "Pravou rukou na tom levém nezraněném stehnu; předchozí pravá ruka působí zdeformovaně.",
+  "current_own_canon15_used": true,
+  "sha256": "18fd260c658b4aa3d3a793f98abb23547734cd3bf60fcd85e6ef06beb2084831",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-23292f84-ab0c-4672-ae35-36c14230e40b.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

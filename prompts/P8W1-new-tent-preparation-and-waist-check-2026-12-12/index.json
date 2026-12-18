@@ -1,0 +1,238 @@
+{
+  "task": "P8W1-new-tent-preparation-and-waist-check-2026-12-12",
+  "mode": "built-in image_gen",
+  "intent": "Next P8W1 after approved P7W5, original two separate nurse replies; same own cast/current tent/corrected proportions. Whole construction then original tent_ink; preview only.",
+  "calls": [
+    {
+      "attempt": 1,
+      "stage": "next-scene-whole-contact-construction",
+      "status": "successful-construction-internal-QA-needs-contact-refinement",
+      "prompt": "prompts/P8W1-new-tent-preparation-and-waist-check-2026-12-12/01-next-preparation-whole-contact-construction.txt",
+      "submitted_prompt_sha256": "2df00785fd4d29150300ccf3712657d3541b9ea43d4371f7f9cd5f730175339c",
+      "direct_inputs": [
+        {
+          "path": "03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+          "sha256": "dad0cd5b82643ecb8a91f553c8d564fb04d3e23b4fc855ea2c5fbabe931b247b",
+          "native_size": [
+            1843,
+            853
+          ],
+          "role": "Exact ACTIVE author-approved P7W5 corrected proportions/previous-state/room continuity"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN current DPS whole/SAME heads identity/body only"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head plus exact SAME native RIGHT mirror"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-current-empty-room-LEFT-new-contact-guide-RIGHT-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-current-empty-room-LEFT-new-contact-guide-RIGHT-board.png",
+          "sha256": "c8849ce53abda3246f2777ff03445df18943f65667d3517be083e14470aaae5e",
+          "native_size": [
+            3380,
+            1024
+          ],
+          "role": "LEFT current empty room; RIGHT new three-action/contact/depth guide only"
+        },
+        {
+          "path": "cache/codex/P7W5-proportions-author-approved-2026-12-12/actual-external-storyboard-line-reference.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W5-proportions-author-approved-2026-12-12/actual-external-storyboard-line-reference.png",
+          "sha256": "e6e84f4aaf264c2b3b61393ba964280ade49fd3207a67977651a8aaf5261ea2b",
+          "native_size": [
+            1024,
+            1536
+          ],
+          "role": "Actual byte-identical graphic-novel storyboard LINE simplicity only; not identity/body"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-ed8ff10b-ab5a-4c57-9668-6ea7829bf875.png",
+      "native_output": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-contact-construction-native01.png",
+      "native_sha256": "a56021ca3f2bb79bb56d96cf0a190ba2f8e9184bad4f46a9d329784831e5c4d9",
+      "native_size": [
+        1844,
+        853
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Three actions/depth/current room/own nurse15 RIGHT-down head/Petra bottle and cap/Spike two curtain contacts succeed qualitatively. Waist cloth extends wrongly toward/around Daniel right wrist; final whole-scene ink pass explicitly removes that strip, keeps normal fastened waistband and gloved fingertips at outer SIDE seam only. Intermediate internalQA, not author-approved and not final parent claim for exact corrected contact."
+    },
+    {
+      "attempt": 2,
+      "stage": "whole-contact-refinement-to-original-tent-ink",
+      "status": "successful-ink-internal-QA-wrist-strip-not-fixed",
+      "prompt": "prompts/P8W1-new-tent-preparation-and-waist-check-2026-12-12/02-contact-refined-original-tent-ink.txt",
+      "submitted_prompt_sha256": "6e788065b028968d7908fee297f853baf852b60cd8c598c18c3f0a44f3f151a5",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-contact-construction-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-contact-construction-native01.png",
+          "sha256": "a56021ca3f2bb79bb56d96cf0a190ba2f8e9184bad4f46a9d329784831e5c4d9",
+          "native_size": [
+            1844,
+            853
+          ],
+          "role": "Actual whole construction geometry; remove erroneous waistband-to-wrist strip/contact during final"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original PRIMARY PEN only"
+        },
+        {
+          "path": "03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W5-proportions-corrected-tent-ink-native02.png",
+          "sha256": "dad0cd5b82643ecb8a91f553c8d564fb04d3e23b4fc855ea2c5fbabe931b247b",
+          "native_size": [
+            1843,
+            853
+          ],
+          "role": "Exact ACTIVE P7W5 corrected own proportions/room/injuries/dark wardrobe continuity"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN DPS whole/SAME heads identity/body only"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/original SAME head plus exact SAME native RIGHT mirror"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-88fd1f18-ca0e-4ee1-9e61-9b00be21ed18.png",
+      "native_output": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-original-ink-native02.png",
+      "native_sha256": "93fdd5168d0cab926a13da81f7bf6baea47395097dd6043c7af7d80070c89280",
+      "native_size": [
+        1844,
+        853
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Original economical pen/dark wardrobe/right injury map/three actions retained qualitatively, but erroneous waistband-to-wrist strip persists. Retained actual internalQA parent, not final or author-rejected. Next whole-scene edit changes Daniel own RIGHT forearm upward across upper chest to clear the lateral waist completely and separates gloved fingertips at actual side seam."
+    },
+    {
+      "attempt": 3,
+      "stage": "whole-pair-pose-contact-correction",
+      "status": "successful-final-unplaced-preview",
+      "prompt": "prompts/P8W1-new-tent-preparation-and-waist-check-2026-12-12/03-own-RIGHT-arm-up-clear-lateral-waist-contact.txt",
+      "submitted_prompt_sha256": "0e116eeccad36c61ada1c041928ac1beb30b6d62f1c544f01830a37dbc396731",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-original-ink-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-preparation-original-ink-native02.png",
+          "sha256": "93fdd5168d0cab926a13da81f7bf6baea47395097dd6043c7af7d80070c89280",
+          "native_size": [
+            1844,
+            853
+          ],
+          "role": "Whole ink02 EDIT target; replace entire patient RIGHT arm pose and wrong cloth-to-wrist contact"
+        },
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original pen only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "OWN DPS whole/SAME heads identity/body only"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+          "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+          "native_size": [
+            1272,
+            1536
+          ],
+          "role": "OWN nurse15 whole/SAME original and exact RIGHT mirror head"
+        },
+        {
+          "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-new-Daniel-RIGHT-arm-UP-whole-pair-clear-waist-guide03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-new-Daniel-RIGHT-arm-UP-whole-pair-clear-waist-guide03.png",
+          "sha256": "07c9367187f9453c3ed846975fad5c1fa15b7b91c2c8d5f57602fc183af58fc3",
+          "native_size": [
+            1844,
+            853
+          ],
+          "role": "NEW original whole-pair contact geometry: patient RIGHT forearm UP to chest/LEFT palm same stool, nurse fingertips actual outer SIDE seam"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-77bed14c-6692-4c25-b0eb-6fe6e38ed32a.png",
+      "native_output": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-clear-right-arm-up-side-contact-native03.png",
+      "native_sha256": "ec90855bf674790fa9ee91157ed645e9827ed44379032570fb68e71c10194915",
+      "native_size": [
+        1843,
+        853
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Actual third whole-scene correction raises Daniel own RIGHT forearm diagonally to upper chest/LEFT palm braces original low stool, two own arms/hands only. Erroneous hanging-wrist cuff/cloth strip gone. Own nurse15 RIGHT-down speaking face/low bun/normal nose, one gloved fingertip contact on actual outer RIGHT side hem of fastened dark shorts and other glove at own waist. Petra two bare hands open one original bottle/cap; remaining other bottle on same table. Spike two relaxed curtain contacts at same left entry, same one-table/basin/chests/towels/lamp/no cot. Original economical ink and right dry injury fields retained qualitatively, other regenerated pixels NOT identical. No baked balloon/text/frame. Pending exact author review; no global identity/canon promotion."
+    }
+  ],
+  "actual_calls": 3,
+  "actual_direct_image_uses": 15,
+  "LOCAL_geometry_mirror_and_board_model_calls": 0,
+  "activation": true,
+  "review_status": "author-approved-active",
+  "construction_author_approved": false,
+  "construction_inspected_internally": true,
+  "final_artwork_only_preview": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-new-tent-artwork-only-preview.png",
+  "final_original_lettered_preview": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-new-tent-original-balloons-preview.png",
+  "comparison": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/P8W1-current-before-new-proposal.png",
+  "review_history": [
+    {
+      "previous_status": "new-scene-pending-exact-author-review",
+      "new_status": "author-approved-active",
+      "date": "2026-12-12",
+      "author_instruction": "Ok a Podme dal"
+    }
+  ],
+  "author_approval": {
+    "date": "2026-12-12",
+    "request": "Ok a Podme dal",
+    "source_sha256": "ec90855bf674790fa9ee91157ed645e9827ed44379032570fb68e71c10194915",
+    "evidence": "00_draft/archive/P8W1-preparation-author-approved-2026-12-12/approval.json"
+  }
+}

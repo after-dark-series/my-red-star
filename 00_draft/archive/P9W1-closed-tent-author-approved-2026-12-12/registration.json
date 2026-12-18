@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "catalogs": [
+    {
+      "path": "04_objects/nurse/nurse.yaml",
+      "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+      "retired_current_use_flags": [
+        [
+          "foglar",
+          "P9W1-original-tent-three-cast-soft-abdomen-native01"
+        ]
+      ]
+    },
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+      "retired_current_use_flags": [
+        [
+          "foglar",
+          "P9W1-original-tent-three-cast-soft-abdomen-native01"
+        ]
+      ]
+    },
+    {
+      "path": "04_objects/tent/tent.yaml",
+      "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+      "retired_current_use_flags": [
+        [
+          "foglar",
+          "P9W1-original-tent-three-cast-soft-abdomen-native01"
+        ]
+      ]
+    },
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+      "retired_current_use_flags": [
+        [
+          "foglar",
+          "P9W1-original-tent-three-cast-soft-abdomen-native01"
+        ]
+      ]
+    },
+    {
+      "path": "04_objects/bublina/bublina.yaml",
+      "added_shared_entry": null,
+      "retired_current_use_flags": [
+        [
+          "foglar",
+          "P9W1-original-tent-nurse-speech-geometric01"
+        ]
+      ]
+    }
+  ],
+  "new_lettering_sources": 0,
+  "original_speech_thought_sources_reused": true,
+  "global_catalog_fields_and_character_masters_exact": true,
+  "actual_upstream_calls_registered": 1,
+  "lineage_added": {
+    "evidence": 3,
+    "nodes": 4,
+    "edges": 8
+  },
+  "lineage_warnings": [],
+  "old_lineage_roots_and_policy_exact": true,
+  "new_model_calls": 0,
+  "new_image_input_uses": 0,
+  "global_usage_recounted": false,
+  "post_registration_main_layer_correction": {
+    "from_layer": "P9W1-approved-white-lettering-roof",
+    "to_layer": "P9W1-approved-original-wide-closed-tent-whole01",
+    "catalogs": [
+      "04_objects/daniel/daniel.yaml",
+      "04_objects/petra/petra.yaml",
+      "04_objects/nurse/nurse.yaml",
+      "04_objects/tent/tent.yaml"
+    ],
+    "approval_hash_bound_lineage_record": "P9W1-closed-tent-approved-20261212-approval"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "task": "P9-canon-correction-20261215",
+  "actual_builtin_attempts": 5,
+  "actual_direct_input_file_uses": 21,
+  "returned_images": 4,
+  "usable_candidates": 3,
+  "technical_QA_output_not_used": 1,
+  "moderation_blocked_no_image": 1,
+  "new_cards": [
+    {
+      "key": "P9W1-canon-20261215-daniel-proposal01",
+      "old_key": "P9W1-approved-pulling-up-canon-briefs-whole02",
+      "window": "P9W1",
+      "image": "04_objects/daniel/foglar/P9W1-daniel.png",
+      "effective_ppi": 484.8284960422164,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "key": "P9W2-canon-20261215-petra-proposal01",
+      "old_key": "P9W2-approved-separated-petra01",
+      "window": "P9W2",
+      "image": "04_objects/petra/foglar/P9W2-petra.png",
+      "effective_ppi": 603.7760442835364,
+      "native_size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "key": "P9W6-canon-20261215-daniel-proposal01",
+      "old_key": "P9W5-approved-three-layer-D",
+      "window": "P9W6",
+      "image": "04_objects/daniel/foglar/P9W6-daniel.png",
+      "effective_ppi": 430.8555399719495,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "live_page_RGBA_unchanged": true,
+  "proposed_changes_only_in_windows": [
+    1,
+    2,
+    6
+  ],
+  "all_original_window_XML_and_snapshots_preserved": true,
+  "all_old_render_layers_unchanged": true,
+  "candidate_native_bytes_unchanged": true,
+  "old_current_canons_preserved": true,
+  "graph_acyclic": true,
+  "author_approval_required_before_activation": true,
+  "approval_rule": "AGENTS.md Artwork and naming: activate a replacement only after the author's approval of that candidate.",
+  "staged_proof": "exports/P9-canon-correction-20261215/proposal/page9.png",
+  "blocked_request_id": "278f1d8c-514c-425d-ad02-c7ae72af488f",
+  "canonical_page_sha256": "aacb3921b658ee18d6293d4480f720d942fe83e97ceb1f5dfb55278055e3693a",
+  "staged_page_sha256": "9e25eba3af4d921b9c323aea5bfa3056ca51e402c4612ce2f34d623bda4335c2",
+  "visual_review": {
+    "status": "reviewed-working-proposals-awaiting-author",
+    "proof_sha256": "3a0978d1f3b992c1940c91a98cef1ba1f27658b5b033bc264403ecb2e81b83d2",
+    "candidate_sha256": {
+      "04_objects/daniel/foglar/P9W1-daniel.png": "e8aee60348a6a5224b39129beacf24916692a1c163323404a8a848fb505f9487",
+      "04_objects/petra/foglar/P9W2-petra.png": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+      "04_objects/daniel/foglar/P9W6-daniel.png": "cfed0521cbc4c15117eed34494efe927909a3592eacff8ca1fab5c38d0baa8c7"
+    },
+    "reviewed": [
+      "complete staged page proof",
+      "P9W1 proposal crop",
+      "P9W2 proposal crop",
+      "P9W6 proposal crop"
+    ],
+    "P9W1": "Daniel hair has broader ink masses and reduced torso modelling; Petra identity and both waistband contacts read coherently at page size.",
+    "P9W2": "Petra carries two empty garments in separate hands; walking pose retained. Rear Daniel remains the original because the separate attempted edit was blocked.",
+    "P9W6": "Daniel raised arm, nurse supporting hand and sponge contacts align in staged proof. No distracting transparency halo visible at page size.",
+    "print_limitation": "P9W1 and P9W6 exceed 300 effective PPI but do not reach 600 effective PPI reserve. They remain unapproved working proposals; no upscaling or print certification was performed.",
+    "author_approval": false
+  }
+}

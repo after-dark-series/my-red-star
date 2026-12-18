@@ -1,0 +1,262 @@
+{
+  "task": "p16w1-approved71-decomposition-2026-12-18",
+  "status": "approved-whole-composition-active; partial-independent-decomposition-OFF",
+  "complete_decomposition": false,
+  "blocked_subject": "daniel",
+  "blocked_record": "00_draft/archive/p16w1-approved71-decomposition-2026-12-18/daniel-failure.json",
+  "active_composition": "03_composition/foglar/016/p16w1-daniel-petra-nurse-80.png",
+  "active_sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+  "exact_to_author_approved71": true,
+  "Petra_skirt_length_deferred": true,
+  "three_successful_native_units": {
+    "petra": {
+      "subject": "petra",
+      "tool": "built-in image_gen",
+      "operation": "one actual independent illustrated unit from author-approved shared storyboard",
+      "actual_MODEL_parent": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+      "actual_parent_sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+      "actual_input_files": [
+        {
+          "source": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/petra-01-p16w1-daniel-petra-nurse-71.png",
+          "role": "AUTHOR-APPROVED actual shared illustrated storyboard: sole camera/pose/gaze/wardrobe/frame authority",
+          "sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+          "bytes": 2922148,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/petra-02-canon-petra.png",
+          "role": "OWN current canonical identity/adult proportions only; do not copy avatar pose/gaze or override source71 wardrobe",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/petra-03-tent_ink.png",
+          "role": "FULL original tent_ink STYLE ONLY",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "actual_model_calls": 1,
+      "direct_file_uses": 3,
+      "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-20c5d798-d6a6-4835-864f-b6877369f0ac.png",
+      "native_size": [
+        849,
+        1851
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "52d8874bbe281654df0db566860345c557843e34bfdc60131b48586e7038e804",
+      "bytes": 3064713,
+      "requested_resolution": {
+        "page_dpi": 300.0,
+        "target_ppi": 600.0,
+        "achieved_ppi": 600.0,
+        "factor": 2,
+        "output_px": [
+          2372,
+          2232
+        ],
+        "style": "foglar"
+      },
+      "actual_native_bytes_and_alpha_immutable": true,
+      "real_storyboard_output": "04_objects/petra/storyboard/p16w1-petra-80.png",
+      "working_ink_same_native_output": "04_objects/petra/foglar/p16w1-petra-80.png",
+      "same_native_two_roles_not_two_calls": true,
+      "new_pixels_author_approved": false,
+      "registration_status": "provisional; not assembled; Daniel unavailable",
+      "future_recipe_is_own_new_board_not_a_fabricated_past_model_input": true,
+      "Petra_skirt_length_deferred": true
+    },
+    "nurse": {
+      "subject": "nurse",
+      "tool": "built-in image_gen",
+      "operation": "one actual independent illustrated unit from author-approved shared storyboard",
+      "actual_MODEL_parent": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+      "actual_parent_sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+      "actual_input_files": [
+        {
+          "source": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/nurse-01-p16w1-daniel-petra-nurse-71.png",
+          "role": "AUTHOR-APPROVED actual shared illustrated storyboard: sole camera/pose/gaze/wardrobe/frame authority",
+          "sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+          "bytes": 2922148,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/nurse/foglar/canon-nurse.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/nurse-02-canon-nurse.png",
+          "role": "OWN current canonical identity/adult proportions only; do not copy avatar pose/gaze or override source71 wardrobe",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "bytes": 1531714,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/nurse-03-tent_ink.png",
+          "role": "FULL original tent_ink STYLE ONLY",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "actual_model_calls": 1,
+      "direct_file_uses": 3,
+      "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-e95ce9df-d190-43e7-a89a-154ee3dc4abf.png",
+      "native_size": [
+        1293,
+        1217
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "0c1d7e9124831f0ffa000886cf7f2cf00c7a5e0134656868f249daf5c601240f",
+      "bytes": 1003923,
+      "requested_resolution": {
+        "page_dpi": 300.0,
+        "target_ppi": 600.0,
+        "achieved_ppi": 600.0,
+        "factor": 2,
+        "output_px": [
+          2372,
+          2232
+        ],
+        "style": "foglar"
+      },
+      "actual_native_bytes_and_alpha_immutable": true,
+      "real_storyboard_output": "04_objects/nurse/storyboard/p16w1-nurse-80.png",
+      "working_ink_same_native_output": "04_objects/nurse/foglar/p16w1-nurse-80.png",
+      "same_native_two_roles_not_two_calls": true,
+      "new_pixels_author_approved": false,
+      "registration_status": "provisional; not assembled; Daniel unavailable",
+      "future_recipe_is_own_new_board_not_a_fabricated_past_model_input": true,
+      "Petra_skirt_length_deferred": true
+    },
+    "backgrounds": {
+      "subject": "backgrounds",
+      "tool": "built-in image_gen",
+      "operation": "one actual independent illustrated unit from author-approved shared storyboard",
+      "actual_MODEL_parent": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+      "actual_parent_sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+      "actual_input_files": [
+        {
+          "source": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-71.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/backgrounds-01-p16w1-daniel-petra-nurse-71.png",
+          "role": "AUTHOR-APPROVED actual shared illustrated storyboard: sole camera/pose/gaze/wardrobe/frame authority",
+          "sha256": "f82229a1a6ceac917c72aba3d4539e0ceca29a486ed409b39f0a35bd59a830ea",
+          "bytes": 2922148,
+          "native_size": [
+            1293,
+            1216
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-approved71-decomposition-2026-12-18/inputs/backgrounds-02-tent_ink.png",
+          "role": "FULL original tent_ink STYLE ONLY",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "actual_model_calls": 1,
+      "direct_file_uses": 2,
+      "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-32a777ca-a69e-4ff9-ac58-4fcb42dcfb15.png",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "9f13202c4bd98ed3a312f704ce1fae0f58562087e94eef0bd12281053e821b83",
+      "bytes": 1931441,
+      "requested_resolution": {
+        "page_dpi": 300.0,
+        "target_ppi": 600.0,
+        "achieved_ppi": 600.0,
+        "factor": 2,
+        "output_px": [
+          2372,
+          2232
+        ],
+        "style": "foglar"
+      },
+      "actual_native_bytes_and_alpha_immutable": true,
+      "real_storyboard_output": "04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+      "working_ink_same_native_output": "04_objects/backgrounds/foglar/p16w1-backgrounds-80.png",
+      "same_native_two_roles_not_two_calls": true,
+      "new_pixels_author_approved": false,
+      "registration_status": "provisional; not assembled; Daniel unavailable",
+      "future_recipe_is_own_new_board_not_a_fabricated_past_model_input": true,
+      "Petra_skirt_length_deferred": true
+    }
+  },
+  "new_partial_layer_keys": [
+    "P16W1-backgrounds-decomposition-80",
+    "P16W1-petra-decomposition-80",
+    "P16W1-nurse-decomposition-80"
+  ],
+  "new_independent_units_OFF": true,
+  "old_remembered_Layers_preserved": true,
+  "all_old_source_bytes_exact": true,
+  "no_fake_independent_Daniel": true,
+  "actual_MODEL_calls": 4,
+  "successful_MODEL_returns": 3,
+  "failed_MODEL_calls": 1,
+  "actual_direct_file_uses": 11,
+  "no_retry_of_blocked_unit": true,
+  "whole_adoption_new_MODEL_calls": 0,
+  "native_asset_edits": 0,
+  "resampling_or_headpaste": 0,
+  "technical_lettering_operations": 2,
+  "guard": "PASS",
+  "outside_W1_RGBA_exact": true,
+  "W2_XML_and_render_nodes_exact": true,
+  "other_pages_exact_at_publication": true,
+  "global_graphs_policy_and_Daniel_catalog_exact": true,
+  "page16_before_sha256": "48858be01b2c814d4109acecaa4a93834608de591c8180e3472eb8622ffada4a",
+  "page16_after_sha256": "b5a1a8c6fd9fd97f104fbb74f613094a007c6927260ae4def21d63b03da4cc16",
+  "print_approval": false,
+  "snapshots_or_archived_XML": 0
+}

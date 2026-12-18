@@ -1,0 +1,51 @@
+{
+  "task": "p13w2-crop-gaze-2026-12-18",
+  "stage": "Petra illustrated storyboard preparation",
+  "page": 13,
+  "window": 2,
+  "inputs": [
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "native_size": [
+        728,
+        2159
+      ],
+      "bytes": 1702107,
+      "role": "OWN Petra identity/body/hair/clothes only",
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL original pen style only",
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: pose adaptation of OWN canonical avatar into one real illustrated storyboard for an independent character layer.\nImage 1 is Petra's own current canonical figure: identity, light wavy hair, low ponytail and ordinary natural adult proportions only. Image 2 is FULL original tent_ink: economical black pen technique only, never its people or scene.\n\nDraw ONE complete fictional ADULT18 Petra, alone on a plain white background. This is a real simplified illustrated storyboard with recognizable complete contours, natural limbs and hands, sparse interior lines and broad white planes. No stick figure, skeleton, joint diagram, lettering, frame, environment, other person or floor shadow.\n\nShe is walking toward imageLEFT while turning her neck and head BACK to imageRIGHT, looking at the eyes of an offscreen standing female conversational partner to the right. Her face is clearly turned RIGHT in three-quarter view and the visible pupil looks RIGHT, approximately level. The gaze is the essential correction: her eyes must not look at the viewer, left, down at clothes or behind the viewer. Keep her own oval face, small natural eyes, light wavy hair with front curl and LOW ponytail. Closed mouth, attentive neutral expression. Her torso and hips continue their natural walking motion LEFT; do not turn her entire body right or mirror the avatar. Both whole shoes remain visible, legs in an ordinary gentle walking stride.\n\nShe wears her own light two-pocket button blouse with sleeves rolled to elbows, dark neckerchief with two tails, dark belt with rectangular buckle, opaque dark knee-above A-line skirt, white canvas lace-up shoes. Exactly TWO own complete arms and TWO bare hands hang low. The hand on imageLEFT carries ONE EMPTY torn white garment; the hand on imageRIGHT carries ONE EMPTY pair of torn dark shorts with a belt. These are detached empty clothes, no body or wearer inside. Both garments hang at her sides below the hands, neither covers her face or eyes. No gloves, watches, new bag, extra clothes, extra hands or props. Hair and all feet/garments stay fully inside the canvas.\n\nCanvas contract: requested native PNG 1024 x 2048 px, requested print resolution 600 PPI, portrait aspect 1:2. Full coherent figure with narrow neutral white margins on every side, centered horizontally. Render real detail at the requested native pixels; no upscaling, resampling, stretching, head paste or normalization. The old XML storyboard coordinate grid 1254 x 1254 is only layout metadata, not this requested returned artwork size. Returned native pixels will be measured separately; 600 PPI is a request, not a claim about a returned image. White neutral paper R=G=B, no sepia or yellow tint. No old finished scene, old generated person, historical drawing or other character is attached.\n\nConcise draft: Petra, dospělá18, vlevo odchází krokem doleva a otáčí vlastní hlavu a otevřené oči doprava zpět na zdravotnici. Zavřená ústa, pozorný neutrální výraz. Světlé vlny v nízkém culíku, přirozené dospělé proporce. Světlá košile se dvěma kapsami a vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Dvě celé vlastní paže a holé ruce nízko: vlevo v obraze jeden prázdný potrhaný bílý oděv, vpravo jedny prázdné tmavé kraťasy s páskem. Obě celé nohy a boty, úsporný tent_ink.\n",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "finished_scene_attached": false,
+  "requested_native_px": [
+    1024,
+    2048
+  ],
+  "requested_ppi": 600,
+  "output": "04_objects/petra/storyboard/p13w2-petra.png",
+  "native_sha256": "7c9aa4a632ca971a2c216c47752df55065e1e8ff61bef8daca87bfa4b5d1e221",
+  "native_size": [
+    887,
+    1774
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-ddef8269-199a-4102-8390-52875a126b07.png",
+  "native_bytes_immutable": true,
+  "status": "QA: gaze correct, white detached garment requires precise correction to briefs"
+}

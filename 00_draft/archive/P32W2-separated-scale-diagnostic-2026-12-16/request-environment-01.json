@@ -1,0 +1,42 @@
+{
+  "task": "P32W2-separated-scale-diagnostic-2026-12-16",
+  "subject": "environment",
+  "operation": "MODEL empty environment extraction/inpainting from actual whole01; formerly occluded background newly inferred",
+  "actual_MODEL_parent": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+  "prompt": "prompts/P32W2-separated-scale-diagnostic-2026-12-16/01-environment.txt",
+  "prompt_sha256": "fa1dfb92d45e9baaf9f8a605b85b982093d489b2a6b0dce2be90552bd43f111a",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/environment-01-1-P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "sha256": "dc87e6f918f092b7856972dc3295e6b38fe5f36a652131e2ffd0637bf394a32f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 2829197,
+      "role": "EDIT TARGET: whole01 geometry, existing shed/door/yard/remaining props; remove both persons/towel and whole tub, infer formerly occluded backdrop"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/environment-01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL original PEN technique only"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 2,
+  "author_scope": "separate layers and correct tub/person physical scale after author rejected whole01 relation",
+  "hidden_parts_reconstructed": true,
+  "production_activation": false,
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

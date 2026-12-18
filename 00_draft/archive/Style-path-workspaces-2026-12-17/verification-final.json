@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "verified_at": "2026-12-17T22:44:25.372236+00:00",
+  "author_request": "Chtěl bych to window/1/foglar s tím že composition je vždy jen jedna a styl znamená automaticky vrstvy určitého stylu",
+  "repository": "my-red-star; graphic-novel reference repository not edited",
+  "routing": {
+    "composition": "/{profile}/page/{page}/window/{window}/composition",
+    "style_layers": "/{profile}/page/{page}/window/{window}/{foglar,storyboard,watercolor}",
+    "api": "same paths without profile",
+    "canonical_composition": "one current XML selection; legacy style query does not select another current Composition",
+    "compatibility": "legacy layers routes remain; historical explicitly selected PNGs retained"
+  },
+  "behavior": [
+    "One Composition choice and three style Layers choices",
+    "Preview, thumbnails, editable variants, order, visibility and Marker share the style context",
+    "Edits validate the full page revision and preserve other media/window slots",
+    "Missing style artwork shows an empty state; no fallback or generation",
+    "Current navigation preserves the style path",
+    "Non-Foglar views do not offer Foglar wash generation",
+    "Literal routes take priority over broad artwork/profile templates"
+  ],
+  "live_browser": {
+    "browser": "Chrome",
+    "phone_viewport": [
+      390,
+      844
+    ],
+    "page_window": "P12W1, former P9W4",
+    "foglar_units": [
+      "Pozadí",
+      "Petra",
+      "Daniel",
+      "Zdravotnice"
+    ],
+    "order_bar": "visible at top",
+    "next_window": "/iphone/page/12/window/2/foglar",
+    "chooser": "one Composition and three literal style paths",
+    "storyboard": "explicit empty state, no Foglar wash controls",
+    "final_tab": "/iphone/page/12/window/1/foglar",
+    "viewport_override": "reset",
+    "production_edits_for_QA": 0
+  },
+  "tests": {
+    "targeted_editor_and_styles": {
+      "tests": 99,
+      "result": "PASS"
+    },
+    "selection_after_final_UI_change": {
+      "tests": 28,
+      "result": "PASS",
+      "overlaps_targeted_suite": true
+    },
+    "API_workspace_layers_washes_composition_contracts": {
+      "tests": 79,
+      "result": "PASS"
+    },
+    "postman": {
+      "tests": 2,
+      "result": "PASS"
+    },
+    "javascript_unit": {
+      "tests": 12,
+      "result": "PASS"
+    },
+    "launch": {
+      "tests": 8,
+      "result": "PASS outside sandbox, isolated local port"
+    },
+    "javascript_syntax": "workspace, visibility-preview, composition and changed browser specs PASS",
+    "broader_regression": {
+      "renderer": "182 PASS",
+      "marker": "22 Python + 11 JS PASS; sandbox bind restriction resolved outside sandbox",
+      "orchestrator": "161 PASS",
+      "scripts": "93 run; 40 failures + 62 errors in existing production asset/catalog/storyboard checks",
+      "server": "446 run before final contract assertion updates; changed-contract assertions repaired and rerun in 79 PASS; unrelated CommandTests still expect older launch arguments",
+      "full_suite_green": false
+    },
+    "browser_automation": "Live CUA UI verification; Playwright CLI suite was not executed",
+    "counts_are_not_additive": "targeted selections and full suites overlap"
+  },
+  "production_data": {
+    "baseline_entries": 101,
+    "page_XML_checked": 66,
+    "all_baseline_page_XML_byteexact": true,
+    "catalogs_checked": 31,
+    "unchanged_catalogs": 30,
+    "concurrent_catalog_changes_preserved": [
+      {
+        "path": "04_objects/daniel/daniel.yaml",
+        "before": "a3ea65da5f733ae1df61727c831b25e7858d9864f845a6155650dc03bcf41a18",
+        "after": "bdfb02abbd80aff30012039517b99a86e7ff36d369b569e00f9773345eb03348"
+      }
+    ],
+    "concurrency_context": "Separate author-approved Daniel19 canon/semantic artwork task updated Daniel identity history. This route task did not write object catalogs; no rollback.",
+    "remaining_baseline_metadata_byteexact": true,
+    "page_writes_by_this_feature": 0,
+    "raster_generation_by_this_feature": 0,
+    "actual_paid_MODEL_calls": 0,
+    "usage_registry_writes": 0
+  },
+  "postman": {
+    "new_style_requests": 27,
+    "previously_missing_existing_operation_requests": 14,
+    "existing_authored_requests_rewritten": 0,
+    "all_operations_covered": 127,
+    "manifest": "postman-added.json"
+  },
+  "documentation": "docs/window-style-routes.md",
+  "iphone_url": "http://lubomirs-macbook-air.tail9b53ab.ts.net:8770/iphone/page/12/window/1/foglar",
+  "git": "working tree only; no commit or push",
+  "scratch_cleanup": "completed; empty tmp retained for the running owned server"
+}

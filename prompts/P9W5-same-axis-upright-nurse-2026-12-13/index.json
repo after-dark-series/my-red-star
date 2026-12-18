@@ -1,0 +1,119 @@
+{
+  "task": "P9W5-same-axis-upright-nurse-2026-12-13",
+  "author_request": "Nurse should stand basically on same axis as Daniel",
+  "mode": "built-in ImageGen independent nurse pose correction, then whole-layer LOCAL composition",
+  "selected_Daniel_native": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+  "selected_Daniel_native_sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+  "selected_Daniel_white": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+  "selected_Daniel_white_sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+  "previous_upright_nurse_parent": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+  "rejected_rear05_used_as_input": false,
+  "calls": [
+    {
+      "attempt": 1,
+      "prompt": "prompts/P9W5-same-axis-upright-nurse-2026-12-13/01-own-nurse15-SAME-AXIS-upright-BACK-forward-working-arm.txt",
+      "prompt_file_sha256": "a8fa30d73d56aae7b89df8d1a73ebd23696f90a7b0e03276c1da601a7fc7048f",
+      "submitted_prompt_sha256": "a8fa30d73d56aae7b89df8d1a73ebd23696f90a7b0e03276c1da601a7fc7048f",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+          "sha256": "bbfa22234713b423ec1b6e4b5e46d0726f64e78818ccff29e92535d88c288a77"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15"
+        },
+        {
+          "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37"
+        }
+      ],
+      "status": "successful-independent-close-arm-pose-internal-QA",
+      "native_output": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-close-arm-native01.png",
+      "native_sha256": "59d1d3ab1f408867b784ba5a05314030171801b343d6a5e853e98ea3fd4b6c19",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-a00f2347-393e-46d1-a2c5-100cba41598a.png",
+      "native_pixel_alpha_edits": 0,
+      "QA": "Upright close elbow, but visible lateral sponge is still offset too far for exact same-axis whole-layer placement. Actual real intermediate, retained as edit parent for depth occlusion correction."
+    },
+    {
+      "attempt": 2,
+      "prompt": "prompts/P9W5-same-axis-upright-nurse-2026-12-13/02-own-nurse15-SAME-AXIS-forward-working-forearm-naturally-occluded.txt",
+      "prompt_file_sha256": "9656a3307c65c6df02360f6d40b8bd41c9dee4138e05e8c31b269a1d15b86b59",
+      "submitted_prompt_sha256": "9656a3307c65c6df02360f6d40b8bd41c9dee4138e05e8c31b269a1d15b86b59",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-close-arm-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-close-arm-native01.png",
+          "sha256": "59d1d3ab1f408867b784ba5a05314030171801b343d6a5e853e98ea3fd4b6c19"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15"
+        },
+        {
+          "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37"
+        }
+      ],
+      "purpose": "Single depth-occlusion pose correction for same-axis placement, not local alpha/anatomy edit",
+      "status": "successful-independent-upright-working-forward-pose",
+      "native_output": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+      "native_sha256": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-14a67e6d-ecf5-43af-9a45-9ea3ee5f7eb9.png",
+      "native_pixel_alpha_edits": 0,
+      "QA": "Upright rear nurse, left elbow at body and forward working forearm/hand naturally hidden by own torso, right arm down. No fake lateral contact or patient strip."
+    }
+  ],
+  "actual_MODEL_calls": 2,
+  "actual_direct_file_uses": 10,
+  "activation": false,
+  "source_Daniel_pixel_edits": 0,
+  "final_status": "UNPLACED prior large same-axis blocking superseded by author overlap correction; source art and actual creation history retained",
+  "actual_LOCAL_white_base_calls": 1,
+  "final_nurse_white": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+  "final_ORA": "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-same-axis-two-editable-layers02.ora",
+  "final_review": "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-same-axis-review02.png",
+  "Daniel_standalone_review": "exports/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-Daniel-alone-full-original-crop-review.png",
+  "nurse_native_pixel_alpha_edits": 0,
+  "native_resampling": 0,
+  "whole_layer_resampling": 0,
+  "global_canon_changed": false,
+  "production_print_approval": false,
+  "whole_layer_uniform_renderings": 1,
+  "latest_author_feedback": "Prior02 covers too much; nurse silhouette should overlap roughly to the edges of existing cloth. Keep whole Daniel independent, reduce foreground occlusion."
+}

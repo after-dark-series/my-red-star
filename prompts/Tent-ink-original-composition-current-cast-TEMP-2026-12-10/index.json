@@ -1,0 +1,53 @@
+{
+  "task": "Tent-ink-original-composition-current-cast-TEMP-2026-12-10",
+  "mode": "built-in image_gen",
+  "actual_calls": 1,
+  "actual_direct_image_uses": 3,
+  "prompt": "prompts/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/01-original-composition-current-cast.txt",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "EDIT TARGET: exact original composition/camera/architecture/props/poses/contacts/paper AND original pen/shadow logic; replace own character identities only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "role": "Existing lossless native board, actual current own D/P/Spike whole and SAME native heads, identities/body/default wardrobe only; Adela unused",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "mode": "RGB",
+      "bytes": 1962154
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "role": "Existing lossless native board, approved own nurse15 whole plus SAME own head; identity/body/default uniform only",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1323941
+    }
+  ],
+  "native_output": "cache/codex/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/tent-ink-original-composition-current-cast-native01.png",
+  "native_sha256": "51673bed1f9d1b10099670efefaf2eea6c9af87310d3b6389d5e92b5ccc03ff8",
+  "comparison": "cache/codex/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/tent-ink-original-vs-current-cast-comparison.png",
+  "creation_record": "00_draft/archive/Tent-ink-original-composition-current-cast-TEMP-2026-12-10/creation01.json",
+  "source_reference_boards": "00_draft/archive/P7W1-vs-tent-ink-study-2026-12-10/native-reference-boards.json",
+  "production_tent_or_old_window_scene_inputs": [],
+  "canonical_changes": false,
+  "temp_only": true
+}

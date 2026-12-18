@@ -20,6 +20,12 @@ class LineageError(ValueError):
     pass
 
 
+def asset_key(root, source):
+    """Recorded byte-preserving renames do not change artwork identity."""
+    from render.assets import eligible, relocated
+    return relocated(root, source).as_posix() if isinstance(source, str) and eligible(source) else source
+
+
 def subject_path(root: Path, subject: str) -> Path:
     """Select an existing subject graph, never an arbitrary XML path."""
     if not isinstance(subject, str) or not re.fullmatch(r"[a-z][a-z0-9-]{0,63}", subject):
@@ -73,7 +79,8 @@ def project_path(root: Path, source: str) -> Path:
     path = (root / source).resolve()
     if not source or Path(source).is_absolute() or not path.is_relative_to(root.resolve()):
         raise LineageError(f"Cesta mimo projekt: {source}")
-    return path
+    from render.assets import resolve
+    return resolve(root, path)
 
 
 def check_element(item: ET.Element, required: set[str], optional: set[str], children: set[str]) -> None:
@@ -209,7 +216,12 @@ def load_lineage(root: Path, path: Path) -> dict:
             removed = item.get('removed') == 'true'
             node["archivedInput"] = local_archive or removed
             node["sourceAvailable"] = source.is_file()
-            if not source.is_file() and removed:
+            from render.assets import local_record
+            local = local_record(root, item.get('source'))
+            if not source.is_file() and local and local.get('sha256') == item.get('sha256'):
+                node['archivedInput'] = True
+                warnings.append(f'{key}: místní varianta není v tomto checkoutu dostupná; původ a hash jsou zachované.')
+            elif not source.is_file() and removed:
                 warnings.append(f"{key}: historický obrázek byl výslovně odstraněn; zachován původní název, hash a původ.")
             elif not source.is_file() and local_archive and not item.get("entry"):
                 # A superseded raster may be retained only in a local raw-input
@@ -225,9 +237,11 @@ def load_lineage(root: Path, path: Path) -> dict:
             elif any(not re.fullmatch(r"[1-9][0-9]*", item.get(axis, "")) for axis in ("width", "height")):
                 raise LineageError(f"Neplatné archivní rozměry obrázku: {key}")
             entry = catalog.get("styles", {}).get(item.get("style"), {}).get(item.get("entry"))
+            if entry is None:
+                entry = catalog.get("archived_styles", {}).get(item.get("style"), {}).get(item.get("entry"))
             node.update(status="unknown", review="unknown", face="unknown", approved=False)
             if item.get("entry"):
-                if not entry or entry.get("image") != item.get("source") or entry.get("sha256") != item.get("sha256"):
+                if not entry or asset_key(root, entry.get("image")) != asset_key(root, item.get("source")) or entry.get("sha256") != item.get("sha256"):
                     raise LineageError(f"Katalog neodpovídá konkrétnímu obrázku: {key}")
                 review = entry.get("provenance", {}).get("visual_review", {}).get("status", "unknown")
                 node.update(status=entry.get("status", "unknown"), review=review, face=entry.get("face") or "unknown")
@@ -285,14 +299,14 @@ def load_lineage(root: Path, path: Path) -> dict:
     expected = {"body-master": catalog.get("identity_reference"), "face-master": catalog.get("face_identity", {}).get("image")}
     for role, source in expected.items():
         selected = [r for r in references if r["role"] == role]
-        if source and (len(selected) != 1 or nodes[selected[0]["node"]]["source"] != source):
+        if source and (len(selected) != 1 or asset_key(root, nodes[selected[0]["node"]]["source"]) != asset_key(root, source)):
             raise LineageError(f"Určená reference neodpovídá aktuálnímu katalogu: {role}")
     uses = defaultdict(list)
     scope_paths = set()
     for page in doc.find("scope").findall("page"):
         check_element(page, {"source"}, set(), set())
         scope_paths.add(project_path(root, page.get("source", "")))
-    known_sources = {n.get("source") for n in nodes.values() if n["type"] == "image"}
+    known_sources = {asset_key(root, n.get("source")) for n in nodes.values() if n["type"] == "image"}
     # Usage is about the whole comic, independent of this lineage's chapter scope.
     # Only direct render/layer instances count; scene reference inputs do not.
     from render.resolution import read_registry
@@ -302,22 +316,23 @@ def load_lineage(root: Path, path: Path) -> dict:
         page = ET.parse(path).getroot()
         for layer in page.findall("render/layer"):
             source = layer.get("image")
-            if path in scope_paths and source and source.startswith(f"04_objects/{doc.get('subject')}/") and source not in known_sources:
+            source_key = asset_key(root, source)
+            if path in scope_paths and source and source.startswith(f"04_objects/{doc.get('subject')}/") and source_key not in known_sources:
                 # Deleted raster history may survive as disabled cards. Never restore
                 # those files or treat them as available generation references.
                 if layer.get("disabled") == "true" and not project_path(root, source).is_file():
                     warnings.append(f"{path.stem}/{layer.get('id')}: vypnutá historická karta bez PNG ({source}).")
                     continue
                 raise LineageError(f"V rodokmenu chybí obrázek použitý v kapitole: {source}")
-            if source not in known_sources:
+            if source_key not in known_sources:
                 continue
-            uses[source].append({"page": path.stem, "sourceXml": path.relative_to(root.resolve()).as_posix(),
+            uses[source_key].append({"page": path.stem, "sourceXml": path.relative_to(root.resolve()).as_posix(),
                                  "window": layer.get("window"), "key": layer.get("key"),
                                  "active": layer.get("disabled") != "true",
                                  "layersActive": layer.get("layersDisabled", layer.get("disabled")) != "true",
                                  "print": print_placement(root, page, layer, source, registry)})
     for node in nodes.values():
-        node["uses"] = uses.get(node.get("source"), []) if node["type"] == "image" else []
+        node["uses"] = uses.get(asset_key(root, node.get("source")), []) if node["type"] == "image" else []
         if node["type"] == "image":
             node["usageState"] = "used" if node["uses"] else "unused"
     from .object_construction import read as read_construction, zoom_policy

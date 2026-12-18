@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-11",
+  "author_feedback": "Nema Petra zkraceny trup a nurse nefyziologicky velkou hlavu? Premyslim, ze bychom presli nejdriv na storyboard typ, ktery je v repu graphic-novel, ale nevim jestli by to ty problemy vyresili. Jinak i tak je to 1000x lepsi nez to co je tam ted",
+  "status": "changes-requested-proportions; not activation approval",
+  "inputs": {
+    "P7W5": {
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W5-tent-ink-new-tent-dialogue-2026-12-11/P7W5-wide-dialogue-no-balloons-native01.png",
+      "sha256": "ddf0738d703cc3b42e22198e94137e0718bc5596343705c564304cbab1683ce7"
+    },
+    "Petra-own-canon": {
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f"
+    },
+    "nurse15-own-canon": {
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+    }
+  },
+  "manual_native_landmark_estimates": {
+    "Petra-canon": {
+      "image": "Petra-own-canon",
+      "crown_y": 127,
+      "chin_y": 248,
+      "sternal_notch": [
+        586,
+        278
+      ],
+      "belt_center": [
+        581,
+        421
+      ],
+      "projected_head_height_px": 121,
+      "projected_notch_to_belt_px": 143.0873858870865,
+      "torso_proxy_per_head": 1.1825403792321199
+    },
+    "Petra-P7W5": {
+      "image": "P7W5",
+      "crown_y": 118,
+      "chin_y": 281,
+      "sternal_notch": [
+        497,
+        321
+      ],
+      "belt_center": [
+        458,
+        486
+      ],
+      "projected_head_height_px": 163,
+      "projected_notch_to_belt_px": 169.5464538113375,
+      "torso_proxy_per_head": 1.040162293321089
+    },
+    "nurse15-canon": {
+      "image": "nurse15-own-canon",
+      "crown_y": 40,
+      "chin_y": 247,
+      "sternal_notch": [
+        510,
+        315
+      ],
+      "belt_center": [
+        508,
+        581
+      ],
+      "projected_head_height_px": 207,
+      "projected_notch_to_belt_px": 266.00751869073173,
+      "torso_proxy_per_head": 1.28506047676682
+    },
+    "nurse-P7W5": {
+      "image": "P7W5",
+      "crown_y": 111,
+      "chin_y": 274,
+      "sternal_notch": [
+        948,
+        316
+      ],
+      "belt_center": [
+        940,
+        501
+      ],
+      "projected_head_height_px": 163,
+      "projected_notch_to_belt_px": 185.17289218457435,
+      "torso_proxy_per_head": 1.1360300134022967
+    }
+  },
+  "measurement_limits": "Manually estimated 2D image-space proxies, NOT a calibrated anatomy/height measurement. Posture, projection, hair and clothing change ratios. Do not prescribe an exact percentage correction from these alone.",
+  "visual_findings": {
+    "Petra": "Visually compressed chest-to-waist area/high belt; forward bend explains some but does not convincingly account for the whole impression. Whole figure revision candidate.",
+    "nurse": "Milder imbalance head/neck/chest compared with own15. Own canon also has a substantial hair/bun silhouette. Revise whole figure proportion/connection; do not infer physiological abnormality from this drawing."
+  },
+  "graphic_novel_checked_sources": [
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/prompts/final_storyboard.md",
+      "sha256": "4dffc99602107d8725917a63dd2c8f5f71199ed5c929b3630e1aef236593f1bd"
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/prompts/storyboard_final.md",
+      "sha256": "5937bcc3bc1c5fe94cc7c0c5860d89ce2815a82565055229810398e3b27a3045"
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/prompts/foglar.md",
+      "sha256": "e220e17739150ecdf7efd89f219e4a504bb3ae509059bd33743b8c29660a9fee"
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/docs/object-lineage.md",
+      "sha256": "6778f14214eb9f655504c123506111f0bda9ab425f50c98bda34f6a57443818e"
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/docs/xml-attributes.md",
+      "sha256": "9ab632a6fab0ae69c99f16c863176962a7eb4e99c811dea57b08ed3cd81fb0ab"
+    }
+  ],
+  "workflow_finding": "Existing final->storyboard conversion explicitly preserves proportions; applying it blindly to flawed P7W5 would carry the flaws. Useful pilot would be a newly corrected construction storyboard in actual frame, own body proportions/volume and perspective, plus original separate lettering, then one tent_ink conversion bound to that accepted geometry and own face identity.",
+  "recommendation_scope": "Pilot only P7W5; preserve current candidate/composition/new tent/approved own canons and activeP7W4. No global migration or generation authorized/inferred from this exploratory question.",
+  "model_calls": 0,
+  "new_image_input_uses": 0,
+  "live_XML_asset_catalog_lineage_changes": 0
+}

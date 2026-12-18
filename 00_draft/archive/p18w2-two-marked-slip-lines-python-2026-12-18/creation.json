@@ -1,0 +1,206 @@
+{
+  "task": "p18w2-two-marked-slip-lines-python-2026-12-18",
+  "operation": "LOCAL Python same-native-grid garment ink-line removal only",
+  "author_exact_query": "Myslim pythonem",
+  "source": "04_objects/daniel/foglar/p18w2-daniel-150.png",
+  "source_board": "04_objects/daniel/storyboard/p18w2-daniel-150.png",
+  "source_sha256": "3e7dfad6ff3cf5e19edd72f8e9a1eacfe512fe74da7fb7e4fe2e0a7831e6cee0",
+  "source_native_size": [
+    1254,
+    1254
+  ],
+  "paths": [
+    {
+      "mark": 1,
+      "name": "upper-waistband",
+      "width": 12,
+      "points": [
+        [
+          557,
+          697
+        ],
+        [
+          575,
+          698
+        ],
+        [
+          590,
+          701
+        ],
+        [
+          610,
+          706
+        ],
+        [
+          630,
+          711
+        ],
+        [
+          650,
+          714
+        ],
+        [
+          672,
+          714.5
+        ],
+        [
+          692,
+          714
+        ],
+        [
+          703,
+          711
+        ]
+      ]
+    },
+    {
+      "mark": 1,
+      "name": "lower-waistband",
+      "width": 12,
+      "points": [
+        [
+          547,
+          715
+        ],
+        [
+          558,
+          712
+        ],
+        [
+          571,
+          711
+        ],
+        [
+          590,
+          715
+        ],
+        [
+          610,
+          721
+        ],
+        [
+          631,
+          725
+        ],
+        [
+          651,
+          727.5
+        ],
+        [
+          671,
+          727
+        ]
+      ]
+    },
+    {
+      "mark": 2,
+      "name": "left-leg-opening",
+      "width": 13,
+      "points": [
+        [
+          537,
+          732
+        ],
+        [
+          552,
+          739
+        ],
+        [
+          566,
+          748
+        ],
+        [
+          579,
+          762
+        ],
+        [
+          589,
+          780
+        ],
+        [
+          596,
+          799
+        ],
+        [
+          599,
+          812
+        ]
+      ]
+    },
+    {
+      "mark": 2,
+      "name": "short-associated-fabric-fold",
+      "width": 8,
+      "points": [
+        [
+          543,
+          726
+        ],
+        [
+          553,
+          729
+        ],
+        [
+          566,
+          733
+        ],
+        [
+          578,
+          738
+        ]
+      ]
+    }
+  ],
+  "shirt_contour_protection_px": 7,
+  "arm_contour_protection_px": 5,
+  "abdomen_hatch_protection_polygon": [
+    [
+      608,
+      674
+    ],
+    [
+      615,
+      673
+    ],
+    [
+      624,
+      705
+    ],
+    [
+      620,
+      707
+    ]
+  ],
+  "native_RGB_changed_pixels": 4480,
+  "native_RGB_diff_bbox": [
+    530,
+    692,
+    707,
+    818
+  ],
+  "ALL_alpha_exact": true,
+  "all_protected_contours_hatching_exact": true,
+  "entire_hand_and_forearm_interior_protected": true,
+  "all_pixels_outside_analytic_line_mask_exact": true,
+  "clothing_opaque_white_fill_retained": true,
+  "no_new_anatomy": true,
+  "fill": "per-pixel local median of clean near-white neighbors, original alpha exact",
+  "internal_QA": "broader antialias coverage and preserved exact abdomen hatch/arm junction after first white-fill QA",
+  "MODEL_calls": 0,
+  "native_resampling_crop_headpaste": 0,
+  "previous_blocked_model_not_retried_or_recounted": true,
+  "disposable_preview_cache_reclaimed_bytes": 202353703,
+  "disposable_preview_cache_files": 408,
+  "outputs": [
+    "04_objects/daniel/storyboard/p18w2-daniel-160.png",
+    "04_objects/daniel/foglar/p18w2-daniel-160.png"
+  ],
+  "output_sha256": "01bf11dabecb168ad7a058915a75c285a0cce1a1ff75fa4bf36bb61d67dda1c2",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "sampling_inherited_unchanged": true,
+  "source_native_never_overwritten": true
+}

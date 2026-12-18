@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "review_complete": true,
+  "audit_wrote_production_or_canon": false,
+  "selected_identity_fields_own_heads_and_comparison_native_sources_exact": true,
+  "page9_and_pub_page_XML_exact": true,
+  "protected_files_exact": 26,
+  "concurrent_metadata_drift_preserved": [
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "before_sha256": "053ca21cc19eafd196e195b9b625be78685688fe86801124b821ad31f0be9284",
+      "current_sha256": "39fd4b3f70b2c96b6aff4b43939693741ca56ef53e20a365c50093b71136fe39",
+      "reason": "observed concurrent metadata change; this review scripts write only archive/exports"
+    },
+    {
+      "path": "orchestrator/usage.json",
+      "before_sha256": "3e27ae944d2aaa5c97cd80520650d3d9b47f67636ed1dea3dc36187e52e7ad12",
+      "current_sha256": "46b2569c92445ce48066982a6b88daeaf618b91eebc542e46a9ac01febda2af1",
+      "reason": "observed concurrent metadata change; this review scripts write only archive/exports"
+    },
+    {
+      "path": "orchestrator/raster_provenance.xml",
+      "before_sha256": "b1310ac15d8cba3045d69150d7ec69e0205eafb425bdfb955a587fad76af790f",
+      "current_sha256": "d95190a9641b2b2f6ed2fb7ecfb221d8a334b15abff76cf5e649e857c565098a",
+      "reason": "observed concurrent metadata change; this review scripts write only archive/exports"
+    }
+  ],
+  "new_MODEL_calls": 0,
+  "appearance_choice": "pending author",
+  "review_report": "exports/reviews/Petra-Daniel-canon-review-2026-12-15/review-cs.md"
+}

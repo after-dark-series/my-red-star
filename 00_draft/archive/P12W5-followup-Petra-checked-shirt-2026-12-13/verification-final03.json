@@ -1,0 +1,63 @@
+{
+  "status": "PASS native preservation and isolated unplaced proposal",
+  "actual_new_builtin_calls": 1,
+  "actual_new_direct_image_inputs": 5,
+  "task_cumulative_actual_calls": 3,
+  "task_cumulative_direct_uses": 15,
+  "native_size": [
+    1536,
+    1024
+  ],
+  "native_mode": "RGB",
+  "native_sha256": "1e556c21a3334c80981d51a22e800c3452c57d47f855e83a68e0dd2cecd8e83b",
+  "native_and_export_byteexact_builtin_source": true,
+  "ORA_layer_count": 1,
+  "ORA_source_layer_and_merged_byteexact_native": true,
+  "python_raster_edits": 0,
+  "whitebase_or_erase_operations": 0,
+  "controlled_files_checked": 75,
+  "controlled_files_exact_count": 75,
+  "target_page12_byteexact_baseline": true,
+  "concurrent_unrelated_drift_preserved_without_rewrite": [],
+  "direct_inputs_unchanged": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "exact": true
+    },
+    {
+      "path": "03_composition/foglar/012_013/P12W5-followup-Petra-profile-open-checked-shirt-native02.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "exact": true
+    }
+  ],
+  "previous_native02_byteexact": true,
+  "prior_creation01_and02_history_rewritten": false,
+  "page_activation": false,
+  "new_live_windows_or_snapshots": 0,
+  "global_canon_writes": 0,
+  "page_placement_effective_ppi_or_print_approval_assigned": false,
+  "visual_QA": {
+    "two_adult_own_characters_only": true,
+    "Petra_near_profile_toward_Spike_retained": true,
+    "collar_and_front_gap_visibly_wider_than02": true,
+    "opaque_cloth_covers_intimate_parts_and_lap": true,
+    "gentle_mutual_gaze": true,
+    "four_owned_hands": true,
+    "same_small_tent_floor_blanket_lantern_qualitatively": true
+  },
+  "native": "03_composition/foglar/012_013/P12W5-followup-Petra-profile-more-open-checked-shirt-native03.png",
+  "review": "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-profile-more-open-checked-shirt-native03.png",
+  "ora": "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-profile-more-open-shirt-one-scene-layer03.ora",
+  "prompt": "prompts/P12W5-followup-Petra-checked-shirt-2026-12-13/prompt03.txt"
+}

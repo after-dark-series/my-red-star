@@ -1,0 +1,64 @@
+{
+  "task": "P9W3-Petra-at-entry-speaks-Spike-2026-12-14",
+  "attempt": 1,
+  "author_request": "Do pozadí bych dal Petru ktera se vyklání za stanu, částečně kolem sebe má celtu a mluví se Spikem",
+  "interpretation": "Petra leans OUT LEFT at same entrance with attached canvas partly around her. Spike remains offscreen outside LEFT following existing P9W6 continuity; no invented dialogue.",
+  "mode": "RGB",
+  "scope": "ONLY background joined Petra+tent+attached flap; existing approved foreground protected.",
+  "prompt": "prompts/P9W3-Petra-at-entry-speaks-Spike-2026-12-14/01-Petra-leaning-out-attached-canvas-speaking-left.txt",
+  "prompt_sha256": "51641c55424012217fbff28983d27481aaba34f345c25f365c44834f53daf706",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "original pen only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/P9W3-empty-tent-close-background-native01.png",
+      "sha256": "68af196e26faaec5e0838ca7620925f0af2ca7c4d6eca592e29e562fa06d5883",
+      "role": "exact current EMPTY background EDIT TARGET"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "DIRECT own whole current canonical Petra only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "role": "SAME own approved Petra head"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W3-Petra-at-entry-speaks-Spike-2026-12-14/P9W3-entry-left-layout-GEOMETRY-ONLY01.png",
+      "sha256": "b615b107908b7fe2a79a08338af7740862c7ce4857def762239027fbe15c6d17",
+      "role": "ORIGINAL pure geometry-only layout, no old people pixels"
+    }
+  ],
+  "transparent_background": false,
+  "previous_people_scene_or_trial_inputs": false,
+  "foreground_Daniel_nurse_basin_image_attached": false,
+  "status": "successful available; placement review pending",
+  "created_at_utc": "2026-12-14T13:20:01.209634+00:00",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 5,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2743e-788b-7181-8806-b695036eff78/exec-655a22b1-0f8d-4ab9-963d-7a92c5db161c.png",
+  "project_native": "04_objects/tent/foglar/P9W3-Petra-speaking-out-left-attached-canvas-background-native01.png",
+  "native_export": "exports/P9W3-Petra-at-entry-speaks-Spike-2026-12-14/P9W3-Petra-at-entry-speaking-Spike-background-native01.png",
+  "native_sha256": "d09134ef520168df569b62367aa90e68afe18c7e2c5dc6a38ebce83e510cfe0a",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "native_byteexact": true,
+  "visual_review": {
+    "own_Petra_at_LEFT_entry": true,
+    "looks_OUT_LEFT_gently_parted_speaking_lips": true,
+    "attached_canvas_partly_overlaps_waist_side_skirt_and_leg": true,
+    "own_hand_grips_actual_attached_edge": true,
+    "Spike_offscreen_outside_LEFT": true,
+    "same_background_wall_floor_partial_chests_qualitative": true,
+    "no_new_words_or_other_people_generated": true,
+    "foreground_not_supplied_to_generation": true,
+    "canonical_likeness_and_geometry_qualitative_not_calibrated": true
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "task": "Daniel-right-briefs-tear-correction-2026-12-10",
+  "date": "2026-12-10",
+  "phase": "standing-state-clothing-tear-edit",
+  "status": "succeeded",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 2,
+  "call_id": "Daniel-right-briefs-tear-correction-2026-12-10-call01",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/daniel-current-shared-canon-injured-white-briefs-proposal-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-current-shared-canon-injured-white-briefs-proposal-native01.png",
+      "role": "Exact current standing state EDIT TARGET; preserve identity/body/pose/style, change right-side clothing tear only",
+      "sha256": "934edbed8b9d3400efe14413451039a81fc6b8dbb49bfde1232fe456b03c7a71",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1473531
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-original-approved-right-briefs-TEAR-ONLY-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/Daniel-original-approved-right-briefs-TEAR-ONLY-native01.png",
+      "role": "Actual historical approved03 native garment-only right-tear crop, pattern only, no identity/body authority",
+      "sha256": "59879bbe713d98647df6cf5e485b9cfb508676e8596247b4983d2636e1da00af",
+      "native_size": [
+        178,
+        142
+      ],
+      "mode": "RGBA",
+      "bytes": 35430
+    }
+  ],
+  "prompt": "prompts/Daniel-right-briefs-tear-correction-2026-12-10/01-standing-state-tear.txt",
+  "prompt_file_sha256": "89a540d2560d8a855407e67736670ca416c55dd1d6308b97daa9361ae46a80ea",
+  "submitted_prompt_sha256": "3d07e15c8654313bd60301df5b219e7ee96cabbe1fd53551e12c2460ec268934",
+  "expected_output": "04_objects/daniel/foglar/daniel-current-shared-canon-injured-torn-white-briefs-proposal-native02.png",
+  "transparent_background": false,
+  "author_feedback_verbatim": "Chybí tam roztržení ?",
+  "scope": "Explicit local garment-tear correction to own adult neutral briefs state; full opaque front remains. Main current approved shared identity unchanged.",
+  "author_approved_new_pixels": false,
+  "page_activation": false,
+  "unplaced": true,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-1414cbea-38ea-416a-8cf3-72cfdf85b90d.png",
+  "native_output": "04_objects/daniel/foglar/daniel-current-shared-canon-injured-torn-white-briefs-proposal-native02.png",
+  "native_sha256": "b60a26ac45f603a50c310e6cc911634fd9ad24363caf7296abc4d26b9a6c571f",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "token_usage_unavailable": true,
+  "assistant_review": "Obvious ragged anatomical-right outer-hip brief tear with hanging flap; opaque front retained. Other body/face/pose qualitatively retained, exact new pixels await author review.",
+  "edit_scope_QA": {
+    "same_grid": true,
+    "exact_pixels_outside_tear_claimed": false,
+    "actual_full_difference_bbox": [
+      0,
+      0,
+      1024,
+      1536
+    ],
+    "outside_garment_region_exact": false
+  }
+}

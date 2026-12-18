@@ -228,7 +228,7 @@ class WindowRenderTests(unittest.TestCase):
             html = self.client.get('/mac/page/1/window/1/'+mode).text
             self.assertIn('data-workspace-loading', html)
             self.assertIn('aria-busy="true" inert', html)
-            self.assertIn('data-ready-parts="' + ('layers lazura' if mode == 'layers' else 'composition') + '"', html)
+            self.assertIn('data-ready-parts="' + ('layers' if mode == 'layers' else 'composition') + '"', html)
             if mode == 'layers':
                 self.assertIn('data-source-url=', html)
             else:
@@ -238,12 +238,12 @@ class WindowRenderTests(unittest.TestCase):
             self.assertNotIn('data-render-mode', html)
             self.assertNotIn('data-component-view', html)
             self.assertNotIn('data-source-mode=', html)
-            self.assertIn('data-workspace-chooser href="/mac/page/1/window/1?', html)
+            self.assertIn('data-workspace-chooser href="/mac/page/1/window/1"', html)
         html = self.client.get('/mac/page/1').text
         self.assertIn('href="/mac/page/1/window/1"', html)
         before = self.path.read_bytes()
         chooser = self.client.get('/mac/page/1/window/1').text
-        self.assertIn('<strong>Layers</strong><small>Naposledy použito</small>', chooser)
+        self.assertIn('data-source-mode="layers" href="/mac/page/1/window/1/storyboard"', chooser)
         self.assertEqual(self.path.read_bytes(), before)
         self.save()
         self.assertIn('href="/mac/page/1/window/1"', self.client.get('/mac/page/1').text)

@@ -1,0 +1,109 @@
+{
+  "key": "P8W3-spike-medical-independent01",
+  "window": "P8W3",
+  "page": 8,
+  "owner": "spike",
+  "subject": "spike",
+  "unit": "spike",
+  "instruction": "VZADU VPRAVO stojí a vlastníma dvěma rukama drží JEDNU právě sejmutou Danielovu světlou košili. Zahrň celý držený jeden oděv do tohoto jednoho objektu se Spikem, není v pozadí nebo u Daniela. Vlastní kostkovaná košile/kraťasy/nohy/plátěnky dle výřezu.",
+  "sourcekey": "P8W3",
+  "old_layer_key": "P8W3-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W3-economical-Daniel-active",
+    "id": "P8W3-economical-Daniel-active",
+    "window": "P8W3",
+    "image": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png",
+    "x": "81.0267489711935",
+    "y": "871",
+    "scale": "0.586831275720165",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png",
+  "parent_sha256": "706984eabc5b5fe6a3c95a9a67a3bd05f252683bb49b98b385facf1dd865dfc9",
+  "parent_native_size": [
+    1295,
+    1215
+  ],
+  "output": "04_objects/spike/foglar/P8W3-spike-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-spike-medical-independent01.txt",
+  "prompt_sha256": "0d2b1b266ede4f77d70a5e549f87aee875176608c0745b0c0e0a805ef816b865",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W3-spike-medical-independent01-1-P8W3-economical-own-Daniel-native01.png",
+      "sha256": "706984eabc5b5fe6a3c95a9a67a3bd05f252683bb49b98b385facf1dd865dfc9",
+      "bytes": 2832117,
+      "native_size": [
+        1295,
+        1215
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W3-spike-medical-independent01-2-Spike-own-approved-WHOLE-native-crop.png",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W3-spike-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W3-spike-medical-independent01-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "bytes": 54263,
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "33e4a1a1362ccf30678a80b1230bedd7eeb3dbdcd13ec5dd91aae0f70ce294e1",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-255f6e25-5421-4f9c-8d05-0d7b8273e5aa.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

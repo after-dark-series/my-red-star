@@ -1,0 +1,105 @@
+{
+  "author_exact": "Skus tak, aby se nedívali do očí, aby se opravdu jako aby se sevřeli jako v objetí. On byl trochu vejš než ona.",
+  "operation": "MODEL edit: genuine close clasped hug, no eye contact, Adela head nestled on Daniel shoulder/upper chest, Daniel slightly higher; same side view/roomy bath/right scuffs/both legs inside",
+  "prompt": "prompts/Bath-close-embrace-no-eye-contact-height-2026-12-15/edit07.txt",
+  "prompt_sha256": "3691c0007c825bf167b6eef05fb0fcd8f49a866e3e468fd9488632673185217f",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png",
+      "role": "exact last-shown whole06 actual EDIT parent, clasp close/no eye contact/Daniel a little higher; same own bodies/tub/right scuffs",
+      "sha256": "9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT approved own Daniel FIRST/Adela THIRD WHOLE visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "role": "SAME own native Daniel LEFT/Adela RIGHT head pair, no resampling; two original native components",
+      "sha256": "e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb",
+      "size": [
+        440,
+        240
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "role": "actual adult metal tub shape/proportions ONLY, larger interpretation requested",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "size": [
+        891,
+        900
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "requested_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "native_component_sources": 6,
+  "head_board_recipe": "00_draft/archive/Bath-both-profiles-larger-tub-abrasions-2026-12-15/head-board01.json",
+  "head_board_reused_byteexact": true,
+  "MODEL_preprocessing_calls": 0,
+  "actual06_EDIT_parent": true,
+  "previous_calls_not_recounted": true,
+  "unplaced_review": true,
+  "actual_tool_physical_inputs": [
+    {
+      "logical_source": "03_composition/foglar/020_021/Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/020_021/Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-close-embrace-no-eye-contact-height-2026-12-15/inputs/01-Bath-next-profile-embrace-larger-tub-right-abrasions-native06.png",
+      "sha256": "9dc3252039631696768ff2dca5122f976b891a8afba37d7ab73510ee45ef5915",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-close-embrace-no-eye-contact-height-2026-12-15/inputs/02-Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-close-embrace-no-eye-contact-height-2026-12-15/inputs/03-Bath-current-own-Daniel-Adela-heads-native-board01.png",
+      "sha256": "e1fd0a6f8dff90852bb79aba0264aa0e2a913ab14b8ab0094406a67954fbe6eb",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/tent/ink/tent_ink.png",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-close-embrace-no-eye-contact-height-2026-12-15/inputs/04-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "byteexact": true
+    },
+    {
+      "logical_source": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "resolved_original": "/Users/landrisek/workspace/my-red-star/04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "actual_tool_copy": "/Users/landrisek/workspace/my-red-star/cache/codex/Bath-close-embrace-no-eye-contact-height-2026-12-15/inputs/05-stara-stodola-171x70x40-b3299.jpg",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "byteexact": true
+    }
+  ],
+  "stable_byteexact_input_copies_no_image_edit": true
+}

@@ -1,0 +1,44 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "nurse",
+  "stage": "illustrated-storyboard",
+  "page": 18,
+  "window": 2,
+  "owner": "nurse",
+  "draft": "Zdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.",
+  "prompt": "Create a real simplified illustrated storyboard for ONE independent nurse unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE adult18 nurse in RIGHT foreground, leaning slightly over an unseen worktable to imageRIGHT. Own canonical face/nose, dark smooth hair in LOW bun, white uniform dress with two pockets and medical cross, rolled sleeves and belt. Eyes DOWN-RIGHT at work, closed mouth. TWO complete own visible arms and gloved hands: RIGHT hand on imageLEFT holds ONE slim forceps angled into ONE shallow metal bowl, LEFT hand on imageRIGHT steadies that SAME bowl at its rim. Bowl/forceps belong to nurse layer. No table, other person, extra basin, clothing or background drawn. Logical1254 square: hair top(1110,375), face/nose(1190,500), torso across x970..1254,y550..1020, right hand(1070,1080), left hand(1215,1020), metal bowl centered(1135,1120), forceps tip(1130,1110). Her lower dress and legs naturally continue beyond RIGHT/BOTTOM canvas edges, as a foreground crop; head and both visible hands/arms are complete within view. No new hat or costume changes.\nConcise draft: Zdravotnice18 vpravo vpředu v mírném předklonu připravuje potřeby u stolku. Vlastní tvář, tmavý nízký drdol a bílá uniforma se dvěma kapsami a křížem, pásek, vyhrnuté rukávy. Hledí dolů doprava. Obě vlastní ruce v rukavicích: pravá drží pinzetu nad jednou vlastní kovovou miskou, levá misku jistí. Stolek a ostatní osoby jsou mimo tuto vrstvu; dolní část postavy je za pravým a dolním okrajem záběru.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+  "inputs": [
+    {
+      "source": "04_objects/nurse/foglar/canon-nurse.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-nurse.png",
+      "role": "OWN current canonical identity/body only",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "bytes": 1531714,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+      "role": "FULL original tent_ink pen technique only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false
+}

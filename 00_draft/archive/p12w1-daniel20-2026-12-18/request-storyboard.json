@@ -1,0 +1,53 @@
+{
+  "task": "p12w1-daniel20-2026-12-18",
+  "stage": "illustrated-storyboard-preparation",
+  "draft": "Daniel, dospělý18, stojí bosý bez košile a hledí dolů doleva. Neprůhledné bílé slipy, jediné malé roztržení na pravém vnějším boku; střed plně zakrytý. Pravá poraněná paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá paže volně visí s prázdnou dlaní. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek. Tmavé kraťasy patří pouze do vrstvy zdravotnice.",
+  "page": 12,
+  "window": 1,
+  "layer_key": "P9W4-daniel-black-hair05-active",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/p12w1-daniel.png",
+  "actual_parent_sha256": "1eb1dca70372a9a7327c3e714f8d1f9a68e639553b9dcacaaa58d270714886a5",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/p12w1-daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w1-daniel20-2026-12-18/inputs/board-01-p12w1-daniel.png",
+      "role": "EXPLICIT EDIT TARGET for storyboard preparation ONLY: current OWN Daniel standing drawing; current opaque briefs/pose/two owned arm routes, never final-model input",
+      "sha256": "1eb1dca70372a9a7327c3e714f8d1f9a68e639553b9dcacaaa58d270714886a5",
+      "bytes": 412696,
+      "native_size": [
+        1086,
+        1448
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w1-daniel20-2026-12-18/inputs/board-02-canon-daniel-shirtless.png",
+      "role": "OWN exact approved20 adult likeness and natural proportions only, do not copy standing pose",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w1-daniel20-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink pen family only; this output is a simplified illustrated storyboard, no foreign identity/scene/tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: explicit own-drawing simplification into an ILLUSTRATED STORYBOARD. Image1 is the actual OWN standing Daniel edit target for this P12W1 POSE/CAMERA/GAZE/CLOTHING STATE only. Image2 is his OWN exact approved20 whole avatar for identity and NATURAL ADULT18 proportions only; do not copy its black shorts, footwear or straight arms. Image3 is FULL original tent_ink pen family only. Do NOT draw another person or environment.\nCreate ONE recognizable simplified contour drawing close to a real Graphic Novel/Foglar storyboard, not a skeleton, stick figure, joints or geometric diagram. Preserve image1's 1086x1448 portrait canvas arrangement, complete standing figure from whole wavy hair to BOTH full bare feet. Same relative head/shoulder/pelvis/feet placements and ordinary weight on both feet; do not recenter, change camera or crop limbs. One coherent natural adult slim soft body, natural head/body ratio and long thighs/shins; no giant cartoon head, bodybuilder chest or elongated trunk over short legs.\nHead tilted DOWN toward imageLEFT, eyes looking down-left at offscreen nurse/old leg scuffs. Mouth CLOSED/relaxed, quietly uncomfortable, not speaking and not looking at viewer. Preserve own20 face, thick BLACK rectangular glasses and dark loose waves. Simplify face interior with very little shading.\nARMS: own anatomical RIGHT upper arm on imageLEFT with old dry scuffs; RIGHT elbow beside waist, RIGHT forearm passes diagonally UP across chest. RIGHT palm rests flat just BELOW his LEFT collarbone on imageRIGHT upper chest, ordinary connected fingers. His clean LEFT arm on imageRIGHT hangs naturally DOWN beside body, LEFT wrist and EMPTY relaxed palm/fingers fully visible. TWO complete own arms and TWO hands. No object in either hand; left hand does not rest on a bench, hold clothing, support an elbow or disappear.\nWARDROBE: torso bare, BOTH feet bare, exactly the current opaque WHITE briefs from image1. Preserve ONE small existing tear ONLY at the anatomical RIGHT outer hip on imageLEFT; keep the entire central front panel opaque and intact, ordinary covered underwear. No other hole, garment removal, transparency or additional exposed anatomy. Do not copy avatar shorts/shoes. Detached dark shorts are held ONLY by the separate nurse, and are not part of this Daniel-only drawing. No clothing heap, towel or props in this asset.\nOld dry abrasions only on anatomical RIGHT shoulder/arm/flank/front thigh/knee/shin where visible; LEFT clean. A few fine short BLACK chest hairs mainly sternum and close to BOTH nipples, broad pectoral planes mostly white. Small unobtrusive flat nipple marks, no broad fur wings, repeated C/U honeycomb or faded gray hair.\nSIMPLIFY: complete precise contours, clear garment seams/folds, broad white planes and very sparse short directional hatches at overlaps. Quiet solid BLACK hair with white cuts; no repeated mesh, photorealism, lettering, signatures, watermarks or fabric print. One whole coherent drawing, no pasted parts. WHITE neutral background; no scene, bench, other people, text, frame, arrows, construction marks or paper tint.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p12w1-daniel.png",
+  "final_generation_must_NOT_attach_old_finished_person": true
+}

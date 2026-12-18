@@ -1,0 +1,52 @@
+{
+  "operation": "built-in MODEL hair-only transparent asset; XML registration and safe clipping only",
+  "actual_model_calls": 1,
+  "direct_model_file_uses": 3,
+  "actual_inputs": [
+    {
+      "source": "cache/codex/p16w2-generated-hair-overlay-2026-12-18/hair-layout-white-reference.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w2-generated-hair-overlay-2026-12-18/hair-layout-white-reference.png",
+      "role": "hair-only-layout-reference-on-white-for-legibility",
+      "sha256": "5611e8f4126c06c14b7b8be53622a8167ffe2cd31513ee45cb14c1f49a5b5394",
+      "bytes": 30380,
+      "native_size": [
+        2586,
+        2432
+      ],
+      "source_native": "05_masks/daniel/foglar/p16w2-chest-hair-python-02.png",
+      "source_native_sha256": "7c90b40f86d79bff9f4b94f672f3c29c501c20da931fc41603d3de30d7c5292a",
+      "preprocessing": "native-grid alpha-over-white reference packaging only; no source resampling or production pixel changes"
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "role": "current-own-canon-hair-type-reference-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full-original-pen-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_dispatched_prompt_sha256": "c406e387dc23a28f23550baa5aa84ca4d5fe658e41415ac6705fb50ed306e841",
+  "actual_output_native": "05_masks/daniel/foglar/p16w2-chest-hair-generated.png",
+  "native_sha256": "63f7a07ce843aaa721fd09518151bad32df398e85872402368a3e0cbf41ba384",
+  "geometry_and_skin_clip_reference_only": "03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png",
+  "whole_scene_was_model_attachment": false,
+  "native_pixels_alpha_crop_resample_or_local_art_edit": false,
+  "whole_source_views": 5,
+  "placement_record": "placement.json",
+  "existing_body_source_bytes_untouched": true
+}

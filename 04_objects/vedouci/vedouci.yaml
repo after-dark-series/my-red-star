@@ -1,0 +1,255 @@
+version: 1
+name: Vedoucí chmelové brigády — první scénický návrh
+kind: character
+path_base: repository
+story_role: vedouci
+adult: true
+identity_status: first-original-scene-proposal-unapproved-no-independent-avatar-or-global-master
+description: 'Pracovní původní návrh vedoucího kolem45let: oholený, krátké rovné prošedivělé
+  vlasy s pěšinkou a kouty, širší klidná tvář, tmavší košile s jednou kapsou a vyhrnutými
+  dlouhými rukávy. U prostého stolu pracuje se seznamem brigádníků. Tato nová místní
+  výtvarná volba není samostatně schválený globální identitní kánon.'
+first_scene_design:
+  role: vedouci
+  age_working_proposal: 45
+  design_status: FIRST ORIGINAL scene appearance, provisional and unapproved; no existing
+    own image reference and no borrowed person identity
+  appearance: ordinary slightly stocky45-year-old clean-shaven man, short straight
+    greying side-part hair/receding temples, broad quiet roundish face/blunt nose;
+    no glasses/moustache/vest or military badges
+  costume: plain darker long-sleeve cotton work shirt rolled to forearms, one breast
+    pocket, practical dark trousers
+  authority: New local drawing choice within authored brigade-leader role; not a global
+    canon promotion and not an independent extracted avatar
+first_original_native: 03_composition/foglar/024_025/p25w1-daniel.png
+current_first_scene_proposal: 03_composition/foglar/024_025/p41w1-daniel-vedouci-02.png
+independent_avatar_exists: false
+styles:
+  foglar:
+    P25W1-morning-summons-original-leader-current-own-Daniel-native01:
+      image: 03_composition/foglar/024_025/p25w1-daniel.png
+      sha256: b9a88da3bbc6451089638e168347db49ae489683058276d6b412378ac80e1282
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      whole_scene_not_independent_avatar: true
+      status: internal-first-scene01-QA-baked-blank-balloon-frame-unplaced-not-author-rejected
+      referenced_in: []
+      provenance:
+        operation: builtin FRESH morning summons with current own Daniel and FIRST
+          ORIGINAL provisional brigade-leader design
+        record: 00_draft/archive/P24-complete-approved-P25W1-brigade-leader-2026-12-16/creation-P25W1-01.json
+        request: 00_draft/archive/P24-complete-approved-P25W1-brigade-leader-2026-12-16/request-P25W1-01.json
+        prompt: prompts/P24-complete-approved-P25W1-brigade-leader-2026-12-16/P25W1-morning-summons-original-leader-current-own-Daniel-FRESH-native01.md
+        actual_MODEL_parent: null
+        actual_input_files: 3
+        native_components: 4
+        native_bytes_alpha_immutable: true
+        leader_origin: original text design first appearing in native01, retained
+          by actual whole EDIT02; no borrowed identity reference or independent avatar
+      review:
+        activation: false
+        exact_new_pixels_author_reviewed: false
+        internal_QA: true
+        author_rejected: false
+        new_leader_design_provisional: true
+        global_canon_promoted: false
+        production_print_approved: false
+    P25W1-morning-summons-original-leader-current-own-Daniel-native02:
+      image: 03_composition/foglar/024_025/p41w1-daniel-vedouci-03.png
+      sha256: aff648a023c655ade9926ff8b484702b8094c16aeddddf357ddff177dbae1156
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      whole_scene_not_independent_avatar: true
+      status: retained-original-leader02-background-superseded-by-mixed-base03
+      referenced_in:
+      - page: 02_pages/page25.xml
+        window: P25W1
+        object: P25W1-morning-summons02
+        active: false
+        role: whole-two-person-scene-first-original-leader-proposal
+      provenance:
+        operation: builtin EDIT actual first-original P25W1 native01 parent, remove
+          baked empty balloon and outer frame only
+        record: 00_draft/archive/P24-complete-approved-P25W1-brigade-leader-2026-12-16/creation-P25W1-02.json
+        request: 00_draft/archive/P24-complete-approved-P25W1-brigade-leader-2026-12-16/request-P25W1-02.json
+        prompt: prompts/P24-complete-approved-P25W1-brigade-leader-2026-12-16/P25W1-remove-baked-empty-balloon-and-frame-EDIT-native02.md
+        actual_MODEL_parent: 03_composition/foglar/024_025/P25W1-morning-summons-original-leader-current-own-Daniel-native01.png
+        actual_input_files: 4
+        native_components: 5
+        native_bytes_alpha_immutable: true
+        leader_origin: original text design first appearing in native01, retained
+          by actual whole EDIT02; no borrowed identity reference or independent avatar
+      review:
+        activation: false
+        exact_new_pixels_author_reviewed: false
+        internal_QA: false
+        author_rejected: false
+        new_leader_design_provisional: true
+        global_canon_promoted: false
+        production_print_approved: false
+        environment_changes_requested: true
+        not_identity_rejection: true
+        superseded_current_background_proposal: 03_composition/foglar/024_025/P25W1-mixed-base-stoop-native03.png
+    P25W1-mixed-base-stoop-native03:
+      image: 03_composition/foglar/024_025/p41w1-daniel-vedouci-02.png
+      sha256: d9ca1e0ffbeec086624dce9f15fae7fe9f3faf34659f89dbb14e22196de60b63
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      whole_scene_not_independent_avatar: true
+      status: P25W1-exact-author-approved-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page25.xml
+        window: P25W1
+        object: P25W1-mixed-base-stoop03
+        active: false
+        role: whole-native-scene-proposal
+      provenance:
+        operation: builtin whole EDIT actual P25W1 native02 parent, mixed brigade-base
+          dormitory-stoop environment only
+        record: 00_draft/archive/Mixed-brigade-base-arrival-insert-2026-12-16/creation-PILOT03.json
+        request: 00_draft/archive/Mixed-brigade-base-arrival-insert-2026-12-16/request-PILOT03.json
+        prompt: prompts/Mixed-brigade-base-arrival-insert-2026-12-16/P25W1-mixed-base-stoop-environment-EDIT-native03.md
+        actual_MODEL_parent: 03_composition/foglar/024_025/P25W1-morning-summons-original-leader-current-own-Daniel-native02.png
+        actual_input_files: 4
+        native_components: 6
+        native_bytes_alpha_immutable: true
+      review:
+        activation: true
+        exact_new_pixels_author_reviewed: true
+        environment_direction_author_adopted: true
+        global_canon_promoted: false
+        production_print_approved: false
+        author_explicitly_accepted: true
+        current_author_approval_record: 00_draft/archive/Mixed-brigade-base-author-use-2026-12-16/author-approval.json
+      author_approval:
+        instruction: Ano, zapoj
+        record: 00_draft/archive/Mixed-brigade-base-author-use-2026-12-16/author-approval.json
+        scope: Exact lastshown native whole drawing/lettering and same registered
+          placement
+        global_canon_promoted: false
+        production_print_approved: false
+    P25W2-Daniel-explains-protecting-girls-native01:
+      image: 03_composition/foglar/024_025/p41w2-daniel-vedouci-02.png
+      sha256: 66d3bb63cb782a5a44ab7525c5989baca41fe1334e8d230d6bf841d2b1ade8e1
+      native_size:
+      - 1294
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      whole_scene_not_independent_avatar: true
+      status: P25W2-exact-author-approved-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page25.xml
+        window: P25W2
+        object: P25W2-Daniel-explains01
+        active: false
+        role: whole-new-reply-scene-proposal
+      provenance:
+        operation: builtin FRESH-context tighter Daniel reply from current own identity,
+          accepted own leader scene, mixed-base geometry and FULL original PEN
+        record: 00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/creation-W2-01.json
+        request: 00_draft/archive/P25W2-Daniel-explains-protecting-girls-2026-12-16/request-W2-01.json
+        prompt: prompts/P25W2-Daniel-explains-protecting-girls-2026-12-16/P25W2-Daniel-explains-protecting-girls-FRESH-context01.md
+        actual_MODEL_parent: null
+        accepted_own_W1_context_NOT_parent: 03_composition/foglar/024_025/P25W1-mixed-base-stoop-native03.png
+        actual_input_files: 4
+        native_components: 6
+        native_bytes_alpha_immutable: true
+      review:
+        activation: true
+        exact_new_pixels_author_reviewed: true
+        own_leader_appearance_from_accepted_scene: true
+        independent_avatar_exists: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_explicitly_accepted: true
+        current_author_approval_record: 00_draft/archive/P25W3-brigade-expulsion-2026-12-16/author-approval-W2.json
+      author_approval:
+        instruction: Super, zapoj to a pojďme dál na to, jak ho vedoucí vyhodí z brigády.
+        record: 00_draft/archive/P25W3-brigade-expulsion-2026-12-16/author-approval-W2.json
+        scope: Exact lastshown whole scene and separate lettering at same placement
+        global_canon_promoted: false
+        production_print_approved: false
+    P25W3-leader-ends-brigade-native01:
+      image: 03_composition/foglar/024_025/p42w1-daniel-vedouci-02.png
+      sha256: e5df9b7eb00fdb7e649546b400d54277b5045e92faca67432f087730b0cc2996
+      native_size:
+      - 1295
+      - 1215
+      mode: RGB
+      generated: true
+      canonical: false
+      whole_scene_not_independent_avatar: true
+      status: P25W3-exact-author-accepted-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page25.xml
+        window: P25W3
+        object: P25W3-leader-expulsion01
+        active: false
+        role: whole-new-reply-scene-proposal
+      provenance:
+        operation: builtin FRESH-context reverse closer leader decision from own identity,
+          accepted own leader scene, mixed-base geometry and FULL original PEN
+        record: 00_draft/archive/P25W3-brigade-expulsion-2026-12-16/creation-W3-01.json
+        request: 00_draft/archive/P25W3-brigade-expulsion-2026-12-16/request-W3-01.json
+        prompt: prompts/P25W3-brigade-expulsion-2026-12-16/P25W3-leader-ends-brigade-FRESH-context01.md
+        actual_MODEL_parent: null
+        accepted_own_W1_context_NOT_parent: 03_composition/foglar/024_025/P25W1-mixed-base-stoop-native03.png
+        actual_input_files: 4
+        native_components: 6
+        native_bytes_alpha_immutable: true
+      review:
+        activation: true
+        exact_new_pixels_author_reviewed: true
+        own_leader_appearance_from_accepted_scene: true
+        independent_avatar_exists: false
+        global_canon_promoted: false
+        production_print_approved: false
+        author_accepted_by_continuation: true
+        current_author_approval_record: 00_draft/archive/P25W4-packing-after-expulsion-2026-12-16/author-approval-W3.json
+      author_approval:
+        instruction: muzes pokracovat
+        record: 00_draft/archive/P25W4-packing-after-expulsion-2026-12-16/author-approval-W3.json
+        scope: Exact lastshown verdict whole and separate lettering at same placement,
+          contextual continuation
+        global_canon_promoted: false
+        production_print_approved: false
+    P5W2-leader-sparse-decomposed-native02-white-base-LOCAL01:
+      image: 04_objects/vedouci/foglar/p5w2-daniel-petra-adela-spike-vedouci.png
+      description: LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky,
+        kresby a alfa.
+      status: generated
+      canonical: false
+      provenance:
+        operation: LOCAL white-base
+        task: Neutral-white-sources-shared-paper-filter-2026-12-17
+        actual_LOCAL_parent: 04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native02.png
+        parent_sha256: 157aad38bc96586728fedaa7df268796ae3b6d83a92de3d15e64ac0e9b89e079
+        output_sha256: 3479b88ba35f5b3ea8d16c1f7f0634718b3a856f95966dd1cba1c07e37744529
+        recipe: 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/157aad38bc96586728fedaa7df268796ae3b6d83a92de3d15e64ac0e9b89e079.json
+        profile: docs/ink-white-base-profile.json
+        new_MODEL_calls: 0
+        actual_LOCAL_parent_available: false
+        actual_LOCAL_parent_cleanup_record: 00_draft/archive/vedouci-active-only-cleanup-2026-12-18/verification-final.json
+      referenced_in:
+      - page: 02_pages/page5.xml
+        window: P5W2
+        object: P5W2-leader-decomposed
+        role: active-or-remembered-render
+        active: true
+      current_use_note: One independent existing leader with own held paper; author-requested
+        working scene unit. No independent neutral avatar/global canon or exact new-pixel
+        approval invented.

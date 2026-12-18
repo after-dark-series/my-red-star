@@ -1,0 +1,93 @@
+{
+  "key": "P8W2-spike-medical-independent01",
+  "window": "P8W2",
+  "page": 8,
+  "owner": "spike",
+  "subject": "spike",
+  "unit": "spike",
+  "instruction": "VPRAVO stojí za Danielem, vlastní kostkovaná košile/světlé kraťasy a vlastní ruce právě pomáhající u Danielovy košile dle zdroje. Zahrň pouze Spikeovy vlastní ruce a právě držený oděv, žádný Danielův trup/paže.",
+  "sourcekey": "P8W2",
+  "old_layer_key": "P8W2-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W2-economical-Daniel-active",
+    "id": "P8W2-economical-Daniel-active",
+    "window": "P8W2",
+    "image": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png",
+    "x": "907.026748971193",
+    "y": "90.1546997285161",
+    "scale": "0.587738980709678",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png",
+  "parent_sha256": "7f8eb2a4cd286aa46f41d1eb92502e2f09385094dac602c8a4f56fcf97a11cf0",
+  "parent_native_size": [
+    1293,
+    1216
+  ],
+  "output": "04_objects/spike/foglar/P8W2-spike-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-spike-medical-independent01.txt",
+  "prompt_sha256": "efce91108ac8cb2e2c6a44179bb461d3e047adb007f835d222bc4a649470dc05",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W2-spike-medical-independent01-1-P8W2-economical-own-Daniel-native01.png",
+      "sha256": "7f8eb2a4cd286aa46f41d1eb92502e2f09385094dac602c8a4f56fcf97a11cf0",
+      "bytes": 2511266,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W2-spike-medical-independent01-2-Spike-own-approved-WHOLE-native-crop.png",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W2-spike-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W2-spike-medical-independent01-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "bytes": 54263,
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false
+}

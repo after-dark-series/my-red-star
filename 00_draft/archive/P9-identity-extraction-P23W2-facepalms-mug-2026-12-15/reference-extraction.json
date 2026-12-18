@@ -1,0 +1,226 @@
+{
+  "author_exact": "Halá, ukáž mi, podívej se na page... page devět. A tam je podle mě použitý už jiný kánon, jak Petri, tak Daniel. A tyhle bychom měli vytrhnout a použít. Ty jsou takový méně komiksový.",
+  "finding": "page9 already uses current author-approved shared-photo/tent-ink canon; earlier pub D15/P03 boards were old identity references and now superseded for pending correction",
+  "page9_native_heads": [
+    {
+      "member": "petra",
+      "output": "04_objects/workday-refs/foglar/Page9-petra-author-selected-head-native01.png",
+      "sha256": "b81f84cff9f071249ab7e533a8a07ecc22cd427b7ceb4ed465bc195c73e13ba1",
+      "native_size": [
+        180,
+        185
+      ],
+      "mode": "RGB",
+      "source": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "source_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+      "source_crop": [
+        220,
+        245,
+        400,
+        430
+      ],
+      "source_window": "P9W4",
+      "operation": "LOCAL native crop only/no resampling/no redrawing/exact RGBA",
+      "MODEL_calls": 0,
+      "author_selected_reference_direction": true,
+      "global_canon_replaced": false
+    },
+    {
+      "member": "daniel",
+      "output": "04_objects/workday-refs/foglar/Page9-daniel-author-selected-head-native01.png",
+      "sha256": "f10ccfd9fd3c53403b85d6189101d349414ccd243a7df2aa0c6603072328993e",
+      "native_size": [
+        420,
+        425
+      ],
+      "mode": "RGBA",
+      "source": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+      "source_sha256": "754e811c889799e9d4f9fa8501abbf68fd4d32e08dcb20ae6641adb693f93bc9",
+      "source_crop": [
+        1015,
+        0,
+        1435,
+        425
+      ],
+      "source_window": "P9W6",
+      "operation": "LOCAL native crop only/no resampling/no redrawing/exact RGBA",
+      "MODEL_calls": 0,
+      "author_selected_reference_direction": true,
+      "global_canon_replaced": false
+    }
+  ],
+  "current_own_reference_boards": [
+    {
+      "member": "petra",
+      "output": "04_objects/workday-refs/foglar/Page9-petra-current-whole-same-head-reference-board01.png",
+      "sha256": "85c912cb298bede0f5c4bce01ebdbdb43430debd2c9f1e9a129a123ff72f7364",
+      "native_size": [
+        825,
+        1040
+      ],
+      "mode": "RGBA",
+      "operation": "LOCAL unscaled native reference crops/board only; not production character montage",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "role": "CURRENT approved own WHOLE member, identity/body only",
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            435,
+            103,
+            730,
+            977
+          ],
+          "xy": [
+            20,
+            55
+          ]
+        },
+        {
+          "role": "SAME own approved canonical head",
+          "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "crop": [
+            0,
+            0,
+            166,
+            184
+          ],
+          "xy": [
+            350,
+            620
+          ]
+        },
+        {
+          "role": "author-selected own page9 appearance, likeness/rendering priority over old pub03",
+          "source": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+          "source_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+          "crop": [
+            220,
+            245,
+            400,
+            430
+          ],
+          "xy": [
+            350,
+            85
+          ],
+          "page_window": "P9W4"
+        }
+      ],
+      "current_global_identity_contract_unchanged": true
+    },
+    {
+      "member": "daniel",
+      "output": "04_objects/workday-refs/foglar/Page9-daniel-current-whole-same-head-reference-board01.png",
+      "sha256": "354493e5157b61ade5a98fe875a6182b51be0e07171cba581381818b38a3b580",
+      "native_size": [
+        812,
+        1040
+      ],
+      "mode": "RGBA",
+      "operation": "LOCAL unscaled native reference crops/board only; not production character montage",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "role": "CURRENT approved own WHOLE member, identity/body only",
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            170,
+            60,
+            452,
+            977
+          ],
+          "xy": [
+            20,
+            55
+          ]
+        },
+        {
+          "role": "SAME own approved canonical head",
+          "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "crop": [
+            0,
+            0,
+            155,
+            183
+          ],
+          "xy": [
+            337,
+            620
+          ]
+        },
+        {
+          "role": "author-selected own page9 appearance, likeness/rendering priority over old pub03",
+          "source": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+          "source_sha256": "754e811c889799e9d4f9fa8501abbf68fd4d32e08dcb20ae6641adb693f93bc9",
+          "crop": [
+            1015,
+            0,
+            1435,
+            425
+          ],
+          "xy": [
+            337,
+            85
+          ],
+          "page_window": "P9W6"
+        }
+      ],
+      "current_global_identity_contract_unchanged": true
+    },
+    {
+      "member": "adela",
+      "output": "04_objects/workday-refs/foglar/Page9-adela-current-whole-same-head-reference-board01.png",
+      "sha256": "675c64896be2994a5662c9d655aecbf5fd015cdd00e5e1c072465444cf17e6a0",
+      "native_size": [
+        815,
+        1040
+      ],
+      "mode": "RGBA",
+      "operation": "LOCAL unscaled native reference crops/board only; not production character montage",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "role": "CURRENT approved own WHOLE member, identity/body only",
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            740,
+            108,
+            1025,
+            977
+          ],
+          "xy": [
+            20,
+            55
+          ]
+        },
+        {
+          "role": "SAME own approved canonical head",
+          "source": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+          "crop": [
+            0,
+            0,
+            192,
+            182
+          ],
+          "xy": [
+            340,
+            620
+          ]
+        }
+      ],
+      "current_global_identity_contract_unchanged": true
+    }
+  ],
+  "all_component_pixels_exact": true,
+  "native_resampling_or_face_redraw": false,
+  "MODEL_calls": 0,
+  "page9_XML_or_art_changed": false,
+  "previous_submitted_interrupted_image_call": "no successful returned source; backend completion unknown, not inferred"
+}

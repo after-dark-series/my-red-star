@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "catalogs": [
+    {
+      "path": "04_objects/nurse/nurse.yaml",
+      "before_sha256": "f68bf01aa00ea3cb705774efeab5f8d974289314dad905ee4d05605692f50856",
+      "after_sha256": "6fb85f3313838c31f16b5457d3f39a62bb119e8e8653101808bb929440de1237",
+      "changed_current_uses": [
+        "P9W1-Daniel15-covered-shirt-LOCAL05"
+      ],
+      "added_entries": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/daniel/daniel.yaml",
+      "before_sha256": "bea79cbf09532140004aeefe93427166a72dbcf00d1ddf801080a141d73c7e69",
+      "after_sha256": "97514645d953677d9b9cbd259b8ac684dd1673ef1994735789807464f3850bfb",
+      "changed_current_uses": [
+        "P9W1-Daniel15-covered-shirt-LOCAL05",
+        "P9W1-Daniel15-hands-head-covered-front-Spike-check-shirt-independent-native01",
+        "P9W1-Daniel15-hands-head-covered-front-Spike-check-shirt-independent-white-LOCAL01"
+      ],
+      "added_entries": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06",
+        "P9W1-Daniel15-hands-head-open-Spike-shirt-covered-independent-native02",
+        "P9W1-Daniel15-hands-head-open-Spike-shirt-covered-independent-white-LOCAL02"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/tent/tent.yaml",
+      "before_sha256": "7e9f7dc1fc776007b30fccb6ef43ce81eac7eeaa52332f43d8864c44c7c05943",
+      "after_sha256": "d814947afe255e887c8c897bf270ebf081cd79dbc43b5625675036cb88f5a19f",
+      "changed_current_uses": [
+        "P9W1-Daniel15-covered-shirt-LOCAL05"
+      ],
+      "added_entries": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    },
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "before_sha256": "d12cd5297731a186bd74c3c55c100e7227010e47bcd76be7f067b562feb262f6",
+      "after_sha256": "8bbdcb41e235a35ca03c0db511d173d7639129d117f8db74c4a1f10f1435d0df",
+      "changed_current_uses": [
+        "P9W1-Daniel15-covered-shirt-LOCAL05"
+      ],
+      "added_entries": [
+        "P9W1-Daniel15-open-shirt-covered-LOCAL06"
+      ],
+      "old_actual_provenance_reviews_and_global_root_exact": true
+    }
+  ],
+  "old_actual_creation_provenance_reviews_preserved": true,
+  "global_master_roots_unchanged": true,
+  "body_hair_catalog_unchanged_already_OFF": true,
+  "graph": "04_objects/daniel/lineage.xml",
+  "graph_before_sha256": "9e6d8e6e740fd1ebb8deb6b8fab05aff46434e253b7304f46932d3b5511e60de",
+  "graph_after_sha256": "95f71b4e2a35137415f8015a715803bfd2cc532aee1d5ada28c08c2c120a5e36",
+  "evidence_added": 5,
+  "nodes_added": 4,
+  "true_edges_added": 17,
+  "old_graph_nodes_edges_reference_policy_exact": true,
+  "new_ids_unique_endpoints_valid": true,
+  "actual_model_usage_counted_once_in_creation_receipt": true
+}

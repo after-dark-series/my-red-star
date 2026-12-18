@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-09",
+  "status": "succeeded",
+  "call_id": "P16-17-postcard-tent-ink-pilot-2026-12-09-call06",
+  "actual_builtin_calls": 1,
+  "prompt": "prompts/P16-17-postcard-tent-ink-pilot-2026-12-09/06-back-water-fresh-original-ink.txt",
+  "prompt_sha256": "a8e6315604bce647c98129dbf4efd39bdbf9105aff263455a425f53fe088ec76",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink primary DRAWING HAND ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P16-17-original-tent-ink-native-stroke-board01.png",
+      "role": "native crops of SAME tent_ink technique ONLY",
+      "sha256": "29147793c656f4511cd6d5be8a149509ea3ebfa39edfc6a0bb545bcea366e309",
+      "size": [
+        1240,
+        590
+      ],
+      "mode": "RGB",
+      "bytes": 1177981
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Daniel15 whole/same head identity/body ONLY",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c",
+      "size": [
+        1418,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1332769
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Adela11 whole/same head identity/body ONLY",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "size": [
+        1448,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1514230
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P16-17-postcard-geometry03.png",
+      "role": "new authored abstract geometry; no old scene or candidate pixels",
+      "sha256": "c5577d8f07d79ac28a3af2d71f1306a445b1d9f2607d3b4d1bed8ad83cfea99a",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 24413
+    }
+  ],
+  "expected_output": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-fresh-native02.png",
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "previous_people_scene_inputs": false,
+  "previous_candidate_inputs": false,
+  "distinct_from_blocked_call02": "medium upper-back water scene; independent permitted call03 style development, not a bathing-entry retry",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-8ecdcbb3-351b-4cfc-bf67-4fd60ccf4245.png",
+  "native_output": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-fresh-native02.png",
+  "native_sha256": "39fbaa8b650429a3b910ea8071c8c63717a1bd5356f61f0dbb05461f6b1eebf8",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "bytes": 2765094,
+  "native_byteexact_copy": true,
+  "native_retouch_resize_alpha_repair": false,
+  "token_usage_unavailable": true,
+  "actual_direct_input_uses": 5
+}

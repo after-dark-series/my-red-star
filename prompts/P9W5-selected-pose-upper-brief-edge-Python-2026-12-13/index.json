@@ -1,0 +1,47 @@
+{
+  "task": "P9W5-selected-pose-upper-brief-edge-Python-2026-12-13",
+  "mode": "LOCAL deterministic Python cleaning skill",
+  "author_request": "odmaz horni ookraj slipu skillem a pythonem",
+  "source": "cache/codex/P9W5-Daniel-upload-same-pose-RIGHT-abrasions-2026-12-13/P9W5-Daniel-exact-selected-pose-RIGHT-flank-abrasions-native01.png",
+  "source_sha256": "57865447649251f0c89a31fd397dca911e919ff2d05e36e46b77dc787b6fb46f",
+  "actual_MODEL_calls": 0,
+  "actual_new_direct_image_inputs": 0,
+  "whitebase_profile": "docs/ink-white-base-profile.json",
+  "white_base_recipe": "00_draft/archive/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/white-base-recipe01.json",
+  "actual_white_base_operations": 1,
+  "actual_erase_operations": 3,
+  "operations": [
+    {
+      "recipe": "00_draft/archive/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/erase-recipe02.json",
+      "source_sha256": "d44f3e30898f6eac82924f898dbebb76324144cf7ac6bb507cfd9a031e93bc8e",
+      "output_sha256": "27881b6e0f84a8236b9edfa9f97b613e1d2f316f94cd659934263264850a16ca",
+      "effective_mask_sha256": "240f33be5272e17f6aced31673f4448f0df12b7f51881722d2e5b61a0c9f8a37",
+      "protected_pixels_exact": true,
+      "outside_effective_exact": true
+    },
+    {
+      "recipe": "00_draft/archive/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/erase-refinement-recipe03.json",
+      "source_sha256": "27881b6e0f84a8236b9edfa9f97b613e1d2f316f94cd659934263264850a16ca",
+      "output_sha256": "4ca1cfdb518e4c80e445fe41ec7b2b2ff5016d078ce2f08fcbb275b3264769b8",
+      "effective_mask_sha256": "1d27a41e8370c8322c663372eeadbce80e7b3703717a05f69e35a6da424c260f",
+      "protected_pixels_exact": true,
+      "outside_effective_exact": true
+    },
+    {
+      "recipe": "00_draft/archive/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/erase-last-AA-recipe04.json",
+      "source_sha256": "4ca1cfdb518e4c80e445fe41ec7b2b2ff5016d078ce2f08fcbb275b3264769b8",
+      "output_sha256": "2566005d8fc08e7f06213e4cccd7e57e96531e28c7c376af8e26a71aaac01f13",
+      "effective_mask_sha256": "cfff7e0c8b84603eeea55cc09727918c044ee5c3c175dda19ca386529a10f126",
+      "protected_pixels_exact": true,
+      "outside_effective_exact": true
+    }
+  ],
+  "final_LOCAL": "exports/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/P9W5-selected-pose-upper-brief-edge-cleaned-PythonLOCAL04.png",
+  "final_sha256": "2566005d8fc08e7f06213e4cccd7e57e96531e28c7c376af8e26a71aaac01f13",
+  "ORA": "exports/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/P9W5-upper-brief-edge-cleaned-PythonLOCAL04-ONE-editable-layer.ora",
+  "verification": "00_draft/archive/P9W5-selected-pose-upper-brief-edge-Python-2026-12-13/verification-final.json",
+  "activation": false,
+  "review_status": "UNPLACED cleaned source ready for review",
+  "global_canon_changed": false,
+  "production_print_approved": false
+}

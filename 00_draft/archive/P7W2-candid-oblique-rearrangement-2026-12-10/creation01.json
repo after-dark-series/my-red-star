@@ -1,0 +1,69 @@
+{
+  "attempt": 2,
+  "status": "successful-internal-room-QA",
+  "prompt": "prompts/P7W2-candid-oblique-rearrangement-2026-12-10/02-oblique-candid-five-file-request.txt",
+  "submitted_prompt_sha256": "b9fb47da79049331ad42eb443469f01dd9424d166082621158329aaf73ba732d",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/P7W2-original-right-injuries-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-original-right-injury-map-correction-2026-12-10/P7W2-original-right-injuries-native01.png",
+      "sha256": "416065f8a735b8e8b1d67b217fa3e39756a2f86d30981a412a92424f46c66cf0",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Latest own content/state/injury/single-sleeve authority ONLY; old stage layout must change"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original pen and incidental spatial observation authority ONLY"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Current own D/P/Spike whole members + SAME heads, Adela unused"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "role": "Own approved nurse15 WHOLE + SAME head"
+    },
+    {
+      "path": "cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/LOCAL-room-LEFT-new-oblique-guide-RIGHT-native-board01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/LOCAL-room-LEFT-new-oblique-guide-RIGHT-native-board01.png",
+      "sha256": "94ef9cbf975cb82c548b78e0b29d0f2e106c27d4dfdaa74b2850d174b11a001c",
+      "native_size": [
+        2830,
+        1216
+      ],
+      "role": "LEFT current empty room geometry; RIGHT new oblique depth/overlap guide, native unscaled"
+    }
+  ],
+  "actual_model_call": true,
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-ef98db43-4764-416a-84ac-df66a36fca9a.png",
+  "native_output": "cache/codex/P7W2-candid-oblique-rearrangement-2026-12-10/P7W2-oblique-candid-native01.png",
+  "native_sha256": "c0413ea84092e1df69a0baf551a4bdb448633f77a6a4d5f36b412d7a592cb55c",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "New oblique near-Petra/deeper nurse/overlapping D-Spike placement achieved. Generator introduced an extra small background work surface at nurse; assistant correction required, not author-rejected. Native immutable."
+}

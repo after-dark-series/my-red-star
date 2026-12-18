@@ -1,0 +1,148 @@
+{
+  "old_nurse_native": "04_objects/nurse/foglar/p16w1-nurse-10.png",
+  "old_nurse_sha256": "f19f8fe3c7ee75df7a479441aca239368273684dc93b5398da57b55170c6f106",
+  "old_Daniel_native": "04_objects/daniel/foglar/p16w1-daniel-10.png",
+  "old_Daniel_sha256": "011a2196fb02e802f2aabd15c1cd68e2d94a6cb371fcd5ab0db4116f3c9f28e9",
+  "old_catalog_rows_metadata_only": [
+    {
+      "subject": "daniel",
+      "key": "p16w1-daniel-10",
+      "entry": {
+        "image": "04_objects/daniel/foglar/p16w1-daniel-10.png",
+        "sha256": "011a2196fb02e802f2aabd15c1cd68e2d94a6cb371fcd5ab0db4116f3c9f28e9",
+        "native_size": [
+          1452,
+          1083
+        ],
+        "mode": "RGBA",
+        "canonical": false,
+        "generated": false,
+        "status": "working-local-white-thong-active-Layers",
+        "members": [
+          "daniel"
+        ],
+        "age_years": 18,
+        "description": "Daniel (18 let) leží na zádech, hlava vlevo na polštáři mimo jeho vrstvu, hledí doprava vzhůru na zdravotnici. Obě kolena pokrčená, obě bosá chodidla na matraci vpravo. Bližší pravá paže volně přes hranu lehátka, prázdná ruka visí; levá paže podél vzdálenější strany trupu, dlaň zčásti zakrytá vlastním tělem. Neprůhledný bílý thong s úzkými bočními pásky a zakrytým předním dílem, měkká přirozená dospělá postava. Staré suché oděrky jen vpravo. Vlastní tvář20, brýle a volné tmavé vlny, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.",
+        "referenced_in": [
+          {
+            "page": "02_pages/page16.xml",
+            "window": "P16W1",
+            "object": "P16W1-daniel-thong-local-current",
+            "role": "active-render-object"
+          }
+        ],
+        "provenance": {
+          "tool": "Python/Pillow",
+          "type": "LOCAL",
+          "operation": "garment-seams-to-narrow-white-thong",
+          "actual_parent": "04_objects/daniel/foglar/p16w1-daniel.png",
+          "actual_parent_sha256": "a75d4062140452827c41346c9e87c27067fd3efed408457b8ed11901b4052ddc",
+          "record": "00_draft/archive/p16w1-daniel-thong-local-2026-12-18/creation-native.json",
+          "actual_model_calls": 0,
+          "actual_local_art_operations": 1,
+          "native_size_alpha_unchanged": true,
+          "RGB_outside_effective_patch_exact": true,
+          "headpaste_resampling": false
+        },
+        "review": {
+          "exact_new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "subject": "nurse",
+      "key": "p16w1-nurse-10",
+      "entry": {
+        "image": "04_objects/nurse/foglar/p16w1-nurse-10.png",
+        "sha256": "f19f8fe3c7ee75df7a479441aca239368273684dc93b5398da57b55170c6f106",
+        "native_size": [
+          1294,
+          1216
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "canonical": false,
+        "generated": true,
+        "status": "working-first-window-review-active-Layers",
+        "members": [
+          "nurse"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page16.xml",
+            "window": "P16W1",
+            "object": "P16W1-nurse-current",
+            "role": "active-render-object"
+          }
+        ],
+        "description": "Zdravotnice (18 let) klečí v popředí u lehátka, trup a hlava skloněné doleva, oči na ošetřovaném pravém boku Daniela. Vlastní pravá rukavice drží kleštičky s vatou proti boku, levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty s vyhrnutými rukávy, kapsy a zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní hladké tmavé vlasy v nízkém drdolu a tvář podle kánonu. Bez pacienta, lehátka a pozadí ve vlastní vrstvě.",
+        "provenance": {
+          "tool": "built-in image_gen",
+          "operation": "fresh-independent-unit-from-illustrated-storyboard-draft-own-canon-FULLPEN",
+          "actual_MODEL_parent": "04_objects/nurse/storyboard/p16w1-nurse.png",
+          "actual_parent_sha256": "9cf2a9fb21f0f6d62d6589bd1920a8fb763dadbba46642e87a716f5bad3b6ff8",
+          "actual_input_files": [
+            {
+              "source": "cache/creation-inputs/97abcc05b8305686419e4f1925130da4d46f9a7bc4bf8935f2a5812fdb3cc7d4/storyboard.png",
+              "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/nurse-final-01-storyboard.png",
+              "role": "storyboard",
+              "sha256": "9cf2a9fb21f0f6d62d6589bd1920a8fb763dadbba46642e87a716f5bad3b6ff8",
+              "bytes": 1789686,
+              "native_size": [
+                1293,
+                1216
+              ],
+              "native_components": 1
+            },
+            {
+              "source": "04_objects/tent/ink/tent_ink.png",
+              "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/nurse-final-02-tent_ink.png",
+              "role": "style",
+              "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+              "bytes": 3391704,
+              "native_size": [
+                1536,
+                1024
+              ],
+              "native_components": 1
+            },
+            {
+              "source": "04_objects/nurse/foglar/canon-nurse.png",
+              "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/nurse-final-03-canon-nurse.png",
+              "role": "avatar:nurse",
+              "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+              "bytes": 1531714,
+              "native_size": [
+                1024,
+                1536
+              ],
+              "native_components": 1
+            }
+          ],
+          "record": "00_draft/archive/p16w1-daniel20-2026-12-18/nurse-creation-final.json",
+          "prompt": "prompts/p16w1-daniel20-2026-12-18/nurse-02-final.txt",
+          "actual_model_calls": 1,
+          "direct_input_files": 3,
+          "native_bytes_alpha_immutable": true,
+          "native_pixel_edit_resampling_headpaste": false,
+          "actual_requested_output_name_at_generation": "04_objects/nurse/foglar/p16w1-nurse-03.png",
+          "current_native_name_receipt": "00_draft/archive/p16w1-daniel20-2026-12-18/native-name-collision-resolved.json"
+        },
+        "review": {
+          "exact_new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false,
+          "qualitative_QA": "Zdravotnice (18 let) klečí v popředí u lehátka, trup a hlava skloněné doleva, oči na ošetřovaném pravém boku Daniela. Vlastní pravá rukavice drží kleštičky s vatou proti boku, levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty s vyhrnutými rukávy, kapsy a zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní hladké tmavé vlasy v nízkém drdolu a tvář podle kánonu. Bez pacienta, lehátka a pozadí ve vlastní vrstvě. Celá samostatná kresba z vlastního skutečného storyboardu a kánonu; přirozené proporce a úsporný tent_ink posouzeny kvalitativně. Nativní bajty a alfa nezměněné, umístění celým objektem v XML."
+        },
+        "age_years": 18
+      }
+    }
+  ],
+  "new_native": "04_objects/nurse/foglar/p16w1-nurse-20.png",
+  "no_history_native_copy_or_alias": true
+}

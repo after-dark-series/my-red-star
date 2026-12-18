@@ -1,0 +1,222 @@
+{
+  "plan": {
+    "version": 1,
+    "source": "/Users/landrisek/workspace/my-red-star/cache/codex/P6W5-print-background-2026-12-08/background-reference.png",
+    "source_sha256": "fa582c22d596a0ab1d4455c518f5fc504336f3986395483ac582bb23f2be3534",
+    "source_size": [
+      762,
+      762
+    ],
+    "factor": 2,
+    "columns": 2,
+    "rows": 2,
+    "overlap": 12,
+    "tiles": [
+      {
+        "id": "r1c1",
+        "core": [
+          0,
+          0,
+          381,
+          381
+        ],
+        "box": [
+          0,
+          0,
+          393,
+          393
+        ]
+      },
+      {
+        "id": "r1c2",
+        "core": [
+          381,
+          0,
+          762,
+          381
+        ],
+        "box": [
+          369,
+          0,
+          762,
+          393
+        ]
+      },
+      {
+        "id": "r2c1",
+        "core": [
+          0,
+          381,
+          381,
+          762
+        ],
+        "box": [
+          0,
+          369,
+          393,
+          762
+        ]
+      },
+      {
+        "id": "r2c2",
+        "core": [
+          381,
+          381,
+          762,
+          762
+        ],
+        "box": [
+          369,
+          369,
+          762,
+          762
+        ]
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "r1c1",
+      "core": [
+        0,
+        0,
+        381,
+        381
+      ],
+      "box": [
+        0,
+        0,
+        393,
+        393
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "fitted_size": [
+        786,
+        786
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "placed_size": [
+        786,
+        786
+      ],
+      "generated_silhouette_iou": 1.0,
+      "raw_sha256": "0e6942de5f0fa482f5db1d859c0cf7007b6073e4a3968f2359b297069c86fd3f",
+      "silhouette_iou": 1.0
+    },
+    {
+      "id": "r1c2",
+      "core": [
+        381,
+        0,
+        762,
+        381
+      ],
+      "box": [
+        369,
+        0,
+        762,
+        393
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "fitted_size": [
+        786,
+        786
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "placed_size": [
+        786,
+        786
+      ],
+      "generated_silhouette_iou": 1.0,
+      "raw_sha256": "b4b95e7d9b33471866614959525ceb6d967bb3f28de73202565432fc0353b2c8",
+      "silhouette_iou": 1.0
+    },
+    {
+      "id": "r2c1",
+      "core": [
+        0,
+        381,
+        381,
+        762
+      ],
+      "box": [
+        0,
+        369,
+        393,
+        762
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "fitted_size": [
+        786,
+        786
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "placed_size": [
+        786,
+        786
+      ],
+      "generated_silhouette_iou": 1.0,
+      "raw_sha256": "c7b693b3fedb3f41978f92648ed7f6e1422a67d2f07e59e28372dfd8962ebffb",
+      "silhouette_iou": 1.0
+    },
+    {
+      "id": "r2c2",
+      "core": [
+        381,
+        381,
+        762,
+        762
+      ],
+      "box": [
+        369,
+        369,
+        762,
+        762
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "fitted_size": [
+        786,
+        786
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "placed_size": [
+        786,
+        786
+      ],
+      "generated_silhouette_iou": 1.0,
+      "raw_sha256": "3b43e7b78a0dc83d53e48e238188297c6409a2801a7f4ecbb0db574a51c403e1",
+      "silhouette_iou": 1.0
+    }
+  ],
+  "alpha": "generated",
+  "output_size": [
+    1524,
+    1524
+  ],
+  "output_sha256": "fe8410ede8fb92402828be24744ed3e9cc4e835f205a264699c78a94bf2d81e4",
+  "method": "uniform downsample only; minimum-error overlap ownership; no print certification"
+}

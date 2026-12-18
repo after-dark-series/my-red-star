@@ -1,0 +1,25 @@
+{
+  "operation_id": "adela-white-swimwear-2026-12-18-call01",
+  "operation": "one actual built-in white-swimwear edit",
+  "output": {
+    "path": "04_objects/adela/foglar/canon-adela-swimwear-white.png",
+    "sha256": "5f682a24dedd17e761354649b06ce21aec6622d093293937f81745fdaf8dcd55"
+  },
+  "MODEL_edges": [
+    {
+      "source": "04_objects/adela/foglar/canon-adela-swimwear.png",
+      "source_sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb",
+      "role": "actual whole-own dark swimwear edit parent",
+      "target_sha256": "5f682a24dedd17e761354649b06ce21aec6622d093293937f81745fdaf8dcd55"
+    }
+  ],
+  "not_model_inputs": [
+    {
+      "path": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "model_input": false
+    }
+  ],
+  "global_graphs_rewritten": false,
+  "source_creation_approvals_rewritten": false
+}

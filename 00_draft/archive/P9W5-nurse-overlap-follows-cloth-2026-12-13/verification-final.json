@@ -1,0 +1,55 @@
+{
+  "task": "P9W5-nurse-overlap-follows-cloth-2026-12-13",
+  "status": "UNPLACED reduced nurse overlap01, author exact review pending",
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "actual_whitebase_or_erase": 0,
+  "local_source_files_byteexact": true,
+  "selected_Daniel_native_and_white_byteexact": true,
+  "nurse_native_and_white_byteexact": true,
+  "all_Daniel_owned_figure_and_original_rows_retained": true,
+  "ORA_editable_art_layers": 2,
+  "ORA_Daniel_member_byteexact_to_original_source": true,
+  "ORA_nurse_member_byteexact_to_whole_uniform_rendering": true,
+  "ORA_reconstruction_RGBA_equals_merged": true,
+  "only_whole_uniform_nurse_scale_and_translation": true,
+  "native_pixel_or_part_edits": 0,
+  "overlap_QA": {
+    "method": "same unchanged Daniel alpha>=32 intersect foreground alpha>=32 above source-cloth top865; this is manual scene-space QA, not segmentation/anatomy calibration",
+    "region": [
+      0,
+      0,
+      900,
+      865
+    ],
+    "before_patient_pixels_covered": 154288,
+    "after_patient_pixels_covered": 101547,
+    "reduction_fraction": 0.34183475059628743
+  },
+  "qualitative_limits": "Smaller entire upright nurse and lower placement: her torso/skirt lateral edges approximately follow cloth area, more Daniel flank and torso visible. Original opaque cloth retained behind nurse; no exact-contour/total-cloth-occlusion claim. Working hand and sponge remain naturally hidden in front of own body. No source body/head modifications.",
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "no_activation_new_snapshots_catalog_lineage_globalcanon_usage_writes": true,
+  "no_restoration_of_cleanup_removed_rasters": true,
+  "no_effectivePPI_or_production_print_certification": true,
+  "exports": {
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-cloth-edge-overlap-two-layers-merged01.png": "c3ff33ec0a000d34485ae25a8ed12682f810614e38e1fc58cf21f3528e09235c",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-selected-Daniel-EXACT-white-LOCAL02.png": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-cloth-edge-overlap-review01.png": "ac0c0fd012eaa131f9ac60665881cdaebbf7cf8977421391b30b23591482b32e",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-existing-same-axis-EXACT-white-LOCAL02.png": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-selected-Daniel-EXACT-native02.png": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-cloth-edge-overlap-two-editable-layers01.ora": "757144627a49d575f54908588a7f29579c1cd3751bdf14669089329dba5bc747",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-smaller-overlap-whole-RENDERING01.png": "37e0b1ca75891d434f1b9649c4a9d8c95bb1db5d8f43549ce48d13e112989622",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-existing-same-axis-EXACT-native02.png": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+    "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-Daniel-alone-original-crop-review.png": "2595de4bcf392fe8a6425f7eaf8d46d35b9e72ee9090e6a947ec4faf2b44c65b"
+  },
+  "actual_final_export_visually_inspected": true,
+  "visual_final_observation": "Same upright rear nurse reduced and lower; her waist/skirt lateral edges approximately follow original cloth region and some cloth border remains visible. More unchanged Daniel side/chest/torso visible above. Exact complete Daniel source remains separately editable. This is placement only, no new anatomy or model output."
+}

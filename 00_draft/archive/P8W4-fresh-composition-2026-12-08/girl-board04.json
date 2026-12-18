@@ -1,0 +1,32 @@
+{
+  "operation": "LOCAL exact native reference boards concatenated, no resampling; own repeated views are not extra characters",
+  "output": "04_objects/camp-girl/foglar/camp-girl-whole-and-SAME-head-native-board04.png",
+  "sha256": "f60e3bdc8494ac255a8d8e3c4e5975cf6fee149b82b18b0ea9c388a920e9c60d",
+  "native_size": [
+    1399,
+    1606
+  ],
+  "parents": [
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-canon-white-LOCAL02.png",
+      "sha256": "cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311",
+      "xy": [
+        10,
+        55
+      ],
+      "native_RGBA_exact": true,
+      "role": "WHOLE new own camp girl canon02"
+    },
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-canon-SAME-own-head-native03.png",
+      "sha256": "581b6ca01584e842a08f9128bd801de0d7e6e539c21d5332c1588d04ef7edc10",
+      "xy": [
+        1034,
+        55
+      ],
+      "native_RGBA_exact": true,
+      "role": "SAME own native head, not another person"
+    }
+  ],
+  "actual_model_calls": 0
+}

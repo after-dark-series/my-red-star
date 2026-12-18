@@ -42,7 +42,14 @@ def data(root, page, window):
 def reference_available(root, source):
     if not source:
         return False
-    path = asset(root, source)
+    from render.assets import resolve
+    if source.startswith('/my-red-star/00_draft/storyplot/'):
+        # Retain old creation-board provenance without exposing it through the
+        # current reference library. Confinement still rejects escaped paths.
+        legacy = xml.confined(root, source.removeprefix('/my-red-star/'))
+        if legacy.suffix.lower() == '.png':
+            return False
+    path = resolve(root, asset(root, source))
     if not path.is_file():
         return False
     try:
@@ -163,7 +170,8 @@ def apply_patch(root, obj, patch):
                 if value is None:
                     obj.attrib.pop('source', None)
                     continue
-                path = asset(root, value)
+                from render.assets import resolve
+                path = resolve(root, asset(root, value))
                 if not path.is_file():
                     raise ValueError(f'Referenční obrázek neexistuje: {value}')
                 try:
@@ -290,8 +298,9 @@ def add_member(root, node, object_id, body):
         while True:
             suffix = '' if index == 1 else f'-{index:02d}'
             layer_id = f'{identifier.lower()}-{object_id}{suffix}'
-            output = f'/my-red-star/04_objects/{object_id}/{style}/{identifier}-{object_id}{suffix}.png'
-            if output not in occupied and layer_id not in ids and not asset(root, output).exists():
+            output = f'/my-red-star/04_objects/{object_id}/{style}/{identifier.lower()}-{object_id}{suffix}.png'
+            from render.assets import resolve
+            if output not in occupied and layer_id not in ids and not resolve(root,asset(root, output)).exists():
                 break
             index += 1
         layer = ET.SubElement(plan, 'layer', id=layer_id, output=output)

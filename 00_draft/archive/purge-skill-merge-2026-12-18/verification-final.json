@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "author_instruction": "Jo, sluc to do purge, presun tam postup i auditni skript a samostatny canon-cleanup pak smaz z projektu i z instalace.",
+  "maintained_skill": "purge",
+  "source": "/Users/landrisek/workspace/my-red-star/docs/skills/purge",
+  "installed": "/Users/landrisek/.codex/skills/purge",
+  "source_installed_byteexact": true,
+  "files_sha256": {
+    "SKILL.md": "c3d7f74010bd7828c4e54722ef897bdd7d494b787e996824c676a7ca6fe23dfd",
+    "references/graphic-novel.md": "73f2490f8da383ad1c2d804a444a1d939ba3dea35a0bd4f94672c5a594b42897",
+    "references/working-files.md": "972fca68629bbee0242328534753f57a82d88065c735d35af222a857dc6b386a",
+    "scripts/audit_library.py": "dba772ab035e596967c1b0e8664733f05247a8573c7c3bbe335c1b88c7ef94c2"
+  },
+  "removed_project_skill": "/Users/landrisek/workspace/my-red-star/docs/skills/canon-cleanup",
+  "removed_project_skill_files_sha256": {
+    "SKILL.md": "b64c42045767d856860cffb31303e789fc81bba81dc88fc18aff50759c099493",
+    "agents/openai.yaml": "91bef5cb72abce4a4d8e27cdd303964eb6fb4e658c03593bebe6cc4e59863953",
+    "scripts/audit_library.py": "dba772ab035e596967c1b0e8664733f05247a8573c7c3bbe335c1b88c7ef94c2"
+  },
+  "removed_installed_skill": "/Users/landrisek/.codex/skills/canon-cleanup",
+  "removed_installed_skill_files_sha256": {
+    "SKILL.md": "b64c42045767d856860cffb31303e789fc81bba81dc88fc18aff50759c099493",
+    "agents/openai.yaml": "91bef5cb72abce4a4d8e27cdd303964eb6fb4e658c03593bebe6cc4e59863953",
+    "scripts/audit_library.py": "dba772ab035e596967c1b0e8664733f05247a8573c7c3bbe335c1b88c7ef94c2"
+  },
+  "audit_script_moved_byteexact": true,
+  "procedure_merged_into": "references/graphic-novel.md",
+  "unrelated_purge_working_files_reference_byteexact": true,
+  "skill_validator": "PASS: project source and installation",
+  "relative_resource_links": "PASS",
+  "moved_auditor_Spike_smoke": {
+    "preserve": 24,
+    "logical_PNGs": 24,
+    "physical_PNGs": 24,
+    "physical_logical_bytes": 12205849
+  },
+  "original_unchanged_auditor_behavioral_verification": "00_draft/archive/canon-cleanup-skill-2026-12-18/verification-final.json",
+  "active_project_routing_updated": true,
+  "standalone_skill_directories_absent": true,
+  "production_page_or_art_mutations": 0,
+  "temporary_helpers_removed": true
+}

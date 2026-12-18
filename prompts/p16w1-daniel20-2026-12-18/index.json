@@ -1,0 +1,60 @@
+{
+  "tool": "built-in image_gen",
+  "actual_model_calls": 8,
+  "actual_direct_file_uses": 20,
+  "storyboard_calls": 4,
+  "independent_final_calls": 4,
+  "whole_scene_MODEL_calls": 0,
+  "prompt_files": [
+    "backgrounds-01-storyboard.txt",
+    "backgrounds-02-final.txt",
+    "daniel-01-storyboard.txt",
+    "daniel-02-final.txt",
+    "nurse-01-storyboard.txt",
+    "nurse-02-final.txt",
+    "petra-01-storyboard.txt",
+    "petra-02-final.txt"
+  ],
+  "requested_native_px": [
+    2376,
+    2233
+  ],
+  "requested_print_ppi": 600,
+  "actual_returned_outputs": {
+    "backgrounds": {
+      "image": "04_objects/backgrounds/foglar/p16w1-backgrounds.png",
+      "native_px": [
+        1294,
+        1216
+      ],
+      "placement_ppi": 300.0
+    },
+    "petra": {
+      "image": "04_objects/petra/foglar/p16w1-petra.png",
+      "native_px": [
+        1294,
+        1216
+      ],
+      "placement_ppi": 375.0
+    },
+    "daniel": {
+      "image": "04_objects/daniel/foglar/p16w1-daniel.png",
+      "native_px": [
+        1452,
+        1083
+      ],
+      "placement_ppi": 600.0
+    },
+    "nurse": {
+      "image": "04_objects/nurse/foglar/p16w1-nurse-10.png",
+      "native_px": [
+        1294,
+        1216
+      ],
+      "placement_ppi": 750.0,
+      "actual_requested_output_name_at_generation": "04_objects/nurse/foglar/p16w1-nurse-03.png"
+    }
+  },
+  "native_upscale_or_pixel_edit": false,
+  "finals_only_actual_storyboard_draft_own_avatar_FULLPEN": true
+}

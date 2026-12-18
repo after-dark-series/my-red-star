@@ -1,0 +1,48 @@
+{
+  "task": "p18w2-long-shirt-composition-decomposition-2026-12-18",
+  "stage": "daniel",
+  "prompt": "Use case: sketch-to-render. Render ONE TRUE INDEPENDENT LAYER from the actual NEW shared illustrated storyboard image1. Image2 is full original tent_ink BLACK pen style only. Image3 is ONLY this depicted unit's OWN canonical identity (or empty environment structure for background), not its clothing/standing pose. The shared storyboard gives concrete pose/camera/garments/owned hands and exact scene registration.\nUNIT DANIEL ONLY. Concise draft: Daniel18 sedí čelem mírně doleva, hlava a otevřená ústa k Petře. Vlastní tvář20, jemný nos, hranaté brýle a volné tmavé vlny. Dlouhá rozepnutá Spikeova kostkovaná košile se dvěma kapsami, přední poloviny volně po stranách boků a stehen. Uprostřed jasně viditelné neporušené neprůhledné bílé slipy; žádný spojený látkový díl přes klín. Pravá vlastní dlaň nízko vzhůru doleva, levá na vlastním levém stehně. Obě celé bosé nohy na podlaze, staré suché oděrky pouze vpravo, jemné černé ochlupení hrudi.\nReproduce ONE complete seated adult18 DANIEL ONLY. Keep original own20 face/glasses/loosewaves, narrow fine original nose (do not broaden/bulb the tip), ordinary slim softly built adult body, sparse BLACK center/periareolar chest hairs. Exact shared-board pose/visible long open borrowed plaid shirt and intact opaque WHITE cotton briefs. The LONG side/back shirt hems fall down OUTSIDES of hips/thighs; TWO separate front plackets, NO middle bib/apron/triangle joining across lap. Briefs clearly visible at center with waistband/two leg openings and full opaque coverage. Right open upward palm low left toward offscreen Petra; LEFT palm rests on OWN thigh; both bare feet on floor. All OWN hands/arms/legs/feet complete. Old RIGHT dry scuffs only. Do not copy identity avatar dark shorts or standing pose. NO Spike hands, other person/body part, cot/chair/table/floor, bowl, shadows, text or bubbles. Spike hands from storyboard are OMITTED, never attached to Daniel. Opaque figure white interiors, genuine transparent background/gaps.\nCRITICAL CANVAS REGISTRATION: keep this subject in EXACT same RELATIVE POSITION/SIZE and full square canvas as shared storyboard. Do not zoom/center the isolated subject, crop to alpha bounds, spread it as flat-lay, change pose or normalize figure size. Source canvas logical1254square layout; actual returned canvas may differ but keep relative scene coordinates. Sparse BLACK pen/large white planes/selective hatching, no gray airbrush, cream paper or halos. PIXEL CONTRACT: requested actual native PNG2508x2508px/square1:1/600PPI, native detail generated directly; logical shared board coordinates are distinct from returned native size. Actual return dimensions/PPI measured separately; no upscaling/native resampling/cropping/alpha cleanup/headpaste. No added margins, text or border.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/ac1871f94639-p18w2-daniel-spike-shirt-100.png",
+      "role": "actual-NEW-shared-illustrated-storyboard-target-registration",
+      "sha256": "ac1871f946390a24c60550fea2c92b7c85c75fe413fa65a7a808f9220369f8fe",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 3094761
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-tent_ink-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "OWN-daniel-canon-identity-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 0,
+  "protected_checked_false": true
+}

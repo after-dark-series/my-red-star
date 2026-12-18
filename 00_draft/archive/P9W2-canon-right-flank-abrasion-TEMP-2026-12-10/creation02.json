@@ -1,0 +1,88 @@
+{
+  "task": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10",
+  "status": "succeeded",
+  "call_id": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-original-canon-right-flank-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-original-canon-right-flank-native01.png",
+      "sha256": "8200fffcaecc67b276184db6c0d40e93beee054e33d25156aff61988f06ef68b",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 3230564,
+      "role": "EDIT TARGET new broad anatomically correct right-flank native01; injury stays"
+    },
+    {
+      "path": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/LOCAL-own-single-rim-garment-and-speaking-nurse-crops.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/LOCAL-own-single-rim-garment-and-speaking-nurse-crops.png",
+      "sha256": "9edc88bd3614b2cafae1833ec6cb6116e77811bc4caf3ec45a5d70c399f72a63",
+      "native_size": [
+        513,
+        280
+      ],
+      "mode": "RGB",
+      "bytes": 231114,
+      "role": "Actual LOCAL own previous single-line worn garment +own approved nurse15 speaking-head detail crops only"
+    },
+    {
+      "path": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "sha256": "e14b4c301bd01660821fb94555e86315fe53dcdf2f349f23e07c06a2841d8f5b",
+      "native_size": [
+        2877,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 2936049,
+      "role": "OWN current cast whole/SAME heads identity only; reduced flank patch NOT map"
+    },
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3005358,
+      "role": "Current required empty tent architecture reference"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/02-keep-canon-flank-single-rim-speaking-mouth.txt",
+  "prompt_file_sha256": "09038d2abc78b4711864d8f790757ac46ebac8ce42109d0287541d7857c6caf9",
+  "submitted_prompt_sha256": "273938c7622cbe5d89c24cb381dd15fec39f9ad4c4fcf9740afa8f9308157505",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "expected_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-1eaf60ee-66b6-45e5-8eb0-2b09bd7345d2.png",
+  "native_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+  "native_sha256": "caae60c954dcb3d611aa4dcb641cd3822d668838d5aedd0cd7dad002e8ed2171",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "post_tool_pixel_alpha_operations": 0,
+  "token_usage_unavailable": true,
+  "assistant_QA": "Broad irregular dry right lateral flank abrasion extends lower ribs to hip above briefs, follows near-side curved torso and partly disappears behind hanging RIGHT arm. Central-back small isolated patch removed. One upper-rim contour restored, opaque snug cloth/coherent shading retained, nurse15 speaking mouth visibly parted again. Same two Daniel arms/direct torn pair to Petra. Other native pixels regenerated, not claimed exact. Pending author review, unplaced."
+}

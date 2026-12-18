@@ -1,0 +1,78 @@
+{
+  "task": "P7W1-vs-tent-ink-study-2026-12-10",
+  "date": "2026-12-10",
+  "status": "succeeded",
+  "use_case": "style-transfer",
+  "call_id": "P7W1-vs-tent-ink-study-2026-12-10-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-tent-ink-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-tent-ink-native01.png",
+      "role": "First actual TEMP full image EDIT TARGET, same layout/actions/props; second-pass rendering only",
+      "sha256": "2247e9044cad485ac6b7cb84b608adae45c7b1c30bac9d99898c767a5d7335b2",
+      "native_size": [
+        1864,
+        844
+      ],
+      "mode": "RGB",
+      "bytes": 2797320
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "Actual original pen and selective shadow logic ONLY; no identity or layout use",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "role": "Current own approved D/P/Spike whole and SAME native heads; ignore unused Adela",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "mode": "RGB",
+      "bytes": 1962154
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "role": "Current own approved nurse15 whole and SAME native head",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1323941
+    }
+  ],
+  "prompt": "prompts/P7W1-vs-tent-ink-study-2026-12-10/02-reduced-hatching-shadow-shapes-temp.txt",
+  "prompt_file_sha256": "f6bc327d8b054613943818a90b7f27b435c17b9a616cd679f4d4763c6e86541e",
+  "submitted_prompt_sha256": "b64ed4e4d629b576c0c989625698360ab5b3d856070f4b7a7b325473b362e198",
+  "expected_temp_output": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-tent-ink-native02.png",
+  "transparent_background": false,
+  "scope": "Second TEMP style pass only; current approved own canons and same existing scene. No live XML, selection, catalog, global lineage or master activation.",
+  "new_pixels_author_approved": false,
+  "page_activation": false,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-0c65c5f3-b54e-4ca6-b2c1-581abe9a17b7.png",
+  "native_output": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-tent-ink-native02.png",
+  "native_sha256": "57b34b49fd3e1a65a682f9662ecc2828f1ea26d9a3db4bb21808fd3ac7573f5c",
+  "native_size": [
+    1864,
+    844
+  ],
+  "mode": "RGB",
+  "native_byteexact_copy": true,
+  "post_tool_pixel_operations": 0,
+  "assistant_review": "TEMP02: more decisive broken ink, fewer descriptive hatch marks and larger selected shadows, closer to original technique than TEMP01. Geometry/actions broadly retained; current approved own canons supplied. Faces/anatomy remain somewhat tidier and flatter than tent_ink; not an exact style match or approved production replacement."
+}

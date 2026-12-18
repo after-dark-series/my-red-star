@@ -1,0 +1,61 @@
+{
+  "task": "Daniel-avatar-photostudy-to-ink-2026-12-17",
+  "author_exact": "Dobrý, tohle je studie, ale jak to teda bude vypadat v tom komiksovém provedení?",
+  "operation": "builtin Imagegen direct STYLE-TRANSFER whole photographic torso study to sparse black comic pen; no avatar identity claim",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+  "morphology_reference": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+  "author_reference_selection": "positive study response authorizes comic translation; not global identity/body canon or approval of new pixels",
+  "prompt": "prompts/Daniel-avatar-photostudy-to-ink-2026-12-17/02-photostudy-direct-comic-torso-translation.txt",
+  "prompt_sha256": "371b9a927a8310f4055075f1fe5c3c6db2b7827cc3273f98dc3e6775d83219ba",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/Daniel-chest-hair-photoreal-morphology-study-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-01-Daniel-chest-hair-photoreal-morphology-study-native01.png",
+      "sha256": "44e4d9006a2e0d5559017d2900325b5995203b12b030b299c6b6cdfbc05c74d3",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 2451385,
+      "role": "ACTUAL MODEL EDIT PARENT selected photoreal HAIR MORPHOLOGY study;1 native component"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-photostudy-to-ink-2026-12-17/inputs/02-02-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique only;1 native component"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 2,
+  "old_hair_avatars_NOT_submitted": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false,
+  "QA08_NOT_parent_or_input": true,
+  "selected_output_scope": "torso-only comic morphology study, not a new whole avatar",
+  "output": "04_objects/daniel/foglar/Daniel-chest-hair-photostudy-to-comic-ink-native09.png",
+  "sha256": "5aa586a9681ae83d20cc1c143e8fb6be838c17292d3c61e7b83d1a0f30b92007",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-05797f62-905e-478f-92fe-73cb898c9fa1.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "comic-hair-growth-study-UNPLACED",
+    "qualitative": "Black pen torso study with gently curving overlapping unbranched strands in related growth directions, central concentration and visible paper. Direct photographic-morphology translation is qualitative, not exact strand tracing, measured area or calibrated naturalness.",
+    "limits": "Anonymous adult torso comic morphology study, not a new whole Daniel avatar or identity/body canon; no calibrated biological claim or author approval of new pixels inferred."
+  }
+}

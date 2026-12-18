@@ -1,0 +1,51 @@
+{
+  "task": "Daniel-original-tent-ink-shading-2026-12-17",
+  "variant": "original-tent-ink-shading19",
+  "author_exact": "A neco využívajici ten druh stínování ? Podívej se na tent ink puvodni obraz",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png",
+  "actual_parent_sha256": "7f6a5e4116a65f0fbbce32e9f7f501cc757f05b18a721887899458d3a6b184ab",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/01-Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png",
+      "role": "ACTUAL OWN18 whole avatar edit target: sole Daniel, pose/wardrobe/scuffs and irregular black chest hair",
+      "sha256": "7f6a5e4116a65f0fbbce32e9f7f501cc757f05b18a721887899458d3a6b184ab",
+      "bytes": 1095715,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/02-tent_ink.png",
+      "role": "FULL ORIGINAL tent_ink: primary authority for actual pen contour, directional hatch bundles, contact shadows and cloth shading ONLY; never its characters, poses or paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/03-Daniel-own-avatar-softened-sternum-only-native15.png",
+      "role": "OWN approved15 identity/face/glasses/body proportions ONLY; do not restore its older chest-hair or fabric texture",
+      "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+      "bytes": 1532201,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: identity-preserve / style-transfer. Create ONE further OWN Daniel avatar proposal, explicitly EDITING image1, a fictional ADULT male aged18. Same complete standing figure, from hair through both shoes, plain neutral WHITE background.\nREFERENCE ROLES: Image1 is the actual OWN18 whole avatar edit TARGET; preserve its own face, pose, wardrobe, abrasions and new irregular black chest hair. Image2 is the FULL ORIGINAL tent_ink drawing: use its ACTUAL visible pen-and-ink SHADING METHOD as primary style authority. Its other people are NOT identity or pose sources. Image3 is Daniel's OWN approved15 likeness, head/glasses and natural adult proportions authority ONLY; ignore image3's older chest-hair pattern and fabric rendering.\nSPECIFIC STYLE CHANGE, BASED ON IMAGE2: observe the largely white planes, lively variable pen contours, selected groups of straight or slightly bent parallel diagonal hatches, uneven hand-drawn spacing, and denser directional strokes merging into dark contact-shadow wedges. Most hatching has ONE local direction; a second direction is occasional and limited to the deepest overlaps. Gradations come from spacing/length/density of actual black strokes, not gray washes or exhaustive rendered anatomy. Apply this same clear economical drawing grammar to Daniel, especially his CLOTH. Slightly angular/tapered shadow shapes and broken edges are appropriate. Keep broad quiet white skin planes; place hatch bundles only under jaw, at armpits, side torso, elbows, knees and real overlaps. No new muscles or polished photorealistic modeling.\nSHORTS ARE STILL OPAQUE BLACK CLOTH, SAME belt/buckle, waistband, pockets, length and silhouette. Replace image1's almost uniformly flat vector-like fill and large decorative white slash marks with TENT_INK'S HAND-DRAWN DIRECTIONAL SHADING: coherent black contact shadows in fold valleys, balanced with narrow/broader WHITE lit fold planes and visible restrained parallel pen strokes on the turning planes. Black must remain the local cloth color and dominate its dark portions. Integrate black areas and hatch bundles into a few legible natural fabric folds. Do not blanket the fabric with marks. No repeated mesh, grids, checker cells, honeycomb, scallops, microscopic scratch texture or ornamental textile pattern. Use the same ink logic as image2's shorts/skirt/trouser folds, translated to BLACK fabric. It should look drawn by the same hand as the original tent_ink, with modest detail and practical cloth shadows.\nKeep image1's irregular BLACK directional chest hair tufts, white gaps and lighter sternum; retain soft darker concentrations near both nipples. Do not redesign hair density or return to rows of repeated C/U arches or honeycomb. Small unobtrusive flat nipple marks, no rings or protruding knobs.\nPreserve SAME OWN adult face, black rectangular glasses, loose dark head waves, natural adult head/body ratio, ordinary slim soft-bodied build and relaxed front standing pose. Both complete OWN arms/hands/legs/feet, SAME shorts and canvas shoes. SAME old dry scuffs only on anatomical RIGHT shoulder/arm/outer side and RIGHT front knee/shin; LEFT clean. Keep scuffs distinct from shading. No added wounds, blood, props, other people, text, frame or comparison panels. One whole coherent native illustration, no pasted parts. Output neutral BLACK/WHITE: R=G=B, white planes #FFFFFF, no cream, sepia, paper grain or paper tint from image2. Review proposal only, not a new canon activation.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "new_pixels_author_approved": false,
+  "status": "dispatch-pending",
+  "output": "04_objects/daniel/foglar/Daniel-own15-original-tent-ink-shading-proposal-native19.png"
+}

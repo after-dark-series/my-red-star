@@ -1,0 +1,37 @@
+{
+  "task": "Tent-P9W1-empty-environment-canon-2026-12-10",
+  "mode": "built-in image_gen",
+  "intent": "Author-requested new environment canon anchored to exact approved P9W1; new empty derivative exact pixels await review",
+  "actual_calls": 1,
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful",
+      "prompt": "prompts/Tent-P9W1-empty-environment-canon-2026-12-10/01-empty-master.txt",
+      "direct_inputs": [
+        {
+          "path": "03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/006_007/P9W1-original-tent-three-cast-soft-abdomen-native01.png",
+          "sha256": "eadd644e2a355b17dcccb2be383692d1e355f667fc3658613dde3e8a01bf28ae",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "ONLY edit target and approved environment/camera/pen/paper authority"
+        }
+      ],
+      "native_output": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "native_sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-392304f2-df87-4824-bc40-5a6dd4dc950c.png",
+      "native_pixel_alpha_operations": 0
+    }
+  ],
+  "actual_direct_image_uses": 1,
+  "successful_outputs": 1,
+  "repository_usage_receipt": "00_draft/archive/Tent-P9W1-empty-environment-canon-2026-12-10/usage-receipt.json"
+}

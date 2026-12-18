@@ -1,0 +1,68 @@
+{
+  "task": "P7W1-vs-tent-ink-study-2026-12-10",
+  "date": "2026-12-10",
+  "status": "requested",
+  "use_case": "style-transfer",
+  "call_id": "P7W1-vs-tent-ink-study-2026-12-10-call01",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-current-art-neutral.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-current-art-neutral.png",
+      "role": "Actual current P7W1 art-only XML render, geometry/action/props only; old character identities not authority",
+      "sha256": "f4b917b8bc14eca03281837f3a574a71ee701656d5dc5fed194deaaf9e75c552",
+      "native_size": [
+        1584,
+        717
+      ],
+      "mode": "RGB",
+      "bytes": 1867527
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "Actual original pen/stroke/shadow logic ONLY; no reference character identity or layout transfer",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "role": "Native board: approved current shared whole plus SAME own D/P/Spike heads, own identities only, no Adela cast",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "mode": "RGB",
+      "bytes": 1962154
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+      "role": "Native board: current own nurse15 whole plus SAME exact head, sole nurse identity/body/default uniform",
+      "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+      "native_size": [
+        1296,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 1323941
+    }
+  ],
+  "prompt": "prompts/P7W1-vs-tent-ink-study-2026-12-10/01-whole-window-temp.txt",
+  "prompt_file_sha256": "c80a25a7370b2debbbb48cce3c4d74b6c5b3f217b70c087e7b9bb9f65375a92f",
+  "submitted_prompt_sha256": "b327477922e32599b8e6459442f5447f83834faf5e064bca014665dcc4940d4a",
+  "expected_temp_output": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/P7W1-tent-ink-native01.png",
+  "transparent_background": false,
+  "author_request": "udelej studii mezi P7W1 a ink_tent, proc jsou jine a pripadne zkus i udelat jen nahled, temp, kde P7W1 bude odpovidat ink tent",
+  "scope": "TEMP only, no canonical XML/canon/catalog/lineage activation; preserve geometry/actions with current already-approved own character identities. Not pure old-face identity preservation.",
+  "new_pixels_author_approved": false,
+  "page_activation": false
+}

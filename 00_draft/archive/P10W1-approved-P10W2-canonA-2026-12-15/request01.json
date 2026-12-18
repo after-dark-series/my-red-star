@@ -1,0 +1,50 @@
+{
+  "operation": "builtin EDIT whole nonexplicit P10W2 nape-view medical scene, Daniel own saved A / nurse15 / Petra own A; same medical contact, fully covered lower body",
+  "author_exact": "Pojďme dál",
+  "prompt": "prompts/P10W1-approved-P10W2-canonA-2026-12-15/P10W2-canonA-nape-care-scene-native01.md",
+  "prompt_sha256": "7aced4538c0d8a8975ac92acc37b9da0eec250edc0f402ed882f7f437874b6a5",
+  "direct_inputs": [
+    {
+      "path": "exports/P10W1-approved-P10W2-canonA-2026-12-15/P10W2-current-panel-reference.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-approved-P10W2-canonA-2026-12-15/inputs/01-P10W2-current-panel-reference.png",
+      "sha256": "70c489410fdc9067cc74f44d196157debd8f9fb09ab22f1f63f564f2f3bc5e7e",
+      "role": "actual whole current P10W2 nape-view care panel EDIT target; original pose/contacts/context, no isolated nude source"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-approved-P10W2-canonA-2026-12-15/inputs/02-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "role": "daniel current approved own WHOLE and SAME head; existing saved canon A / nurse15"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-approved-P10W2-canonA-2026-12-15/inputs/03-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "role": "petra current approved own WHOLE and SAME head; existing saved canon A / nurse15"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-approved-P10W2-canonA-2026-12-15/inputs/04-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "role": "nurse current approved own WHOLE and SAME head; existing saved canon A / nurse15"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W1-approved-P10W2-canonA-2026-12-15/inputs/05-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "actual original PEN technique only"
+    }
+  ],
+  "actual_MODEL_parent": "exports/P10W1-approved-P10W2-canonA-2026-12-15/P10W2-current-panel-reference.png",
+  "parent_sha256": "70c489410fdc9067cc74f44d196157debd8f9fb09ab22f1f63f564f2f3bc5e7e",
+  "actual_input_files": 5,
+  "native_component_sources": 8,
+  "MODEL_preprocessing_calls": 0,
+  "all_three_boards_reused_byteexact": true,
+  "earlier_P10_attempts_NOT_recounted": true,
+  "approval_of_W1_new_MODEL_calls": 0,
+  "activation": false,
+  "global_canon_changed": false,
+  "scope": "next reviewable P10W2 whole medical scene; approved W1/W3 exact and other windows preserved",
+  "prior_isolated_nude_Daniel_sources_NOT_inputs": true
+}

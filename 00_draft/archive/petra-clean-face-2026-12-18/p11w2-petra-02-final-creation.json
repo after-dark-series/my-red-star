@@ -1,0 +1,68 @@
+{
+  "task": "petra-clean-face-2026-12-18",
+  "unit": "p11w2-petra-02",
+  "stage": "final",
+  "prompt": "Use case: sketch-to-render. Task: Draw ONE final independent Petra character layer from the actual illustrated storyboard.\nDRAFT: Kneeling low on LEFT, facing imageRIGHT and looking down; both knees and shoes visible. Lean forward with both own arms reaching down-right, both own hands holding ONE removed empty white canvas shoe by its collar/laces at floor height. No foot inside shoe. No watch or unrelated accessory.\nIdentity: fictional adult woman exactly18, OWN canon-petra reference only, light wavy hair in low ponytail and loose front curl, ordinary natural adult body and head proportions. CLEAN smooth cheek beside nose and upper lip, especially her own RIGHT/imageLEFT side; white skin plane, delicate nose/lip contours. No moustache, beard, stubble, dark triangle/nasolabial wedge, or repeated hatch marks resembling a moustache. Keep recognizable own face, nose, eyes and hair.\nReferences by role:\n1. p11w2-petra-02-board.png: illustrated storyboard: actual pose/layout drawing\n2. tent_ink.png: full original pen style only; no people copied\n3. canon-petra.png: current OWN adult18 Petra canonical identity; clean right cheek/upper lip\nCanvas/layout: requested NATIVE PNG 2590x2430 px, requested print600 PPI, landscape/portrait aspect EXACTLY 1295:1215. These are requested returned-art pixels, not XML coordinate dimensions; original layout coordinate canvas is 1295x1215. Keep sparse subject occupancy and deliberately EMPTY margins; target complete subject bounding box approximately x1.5%-50.7%, y34.8%-96.7% of canvas. Head, hands/props and feet stay within that original layout, no centering/enlarging a small background figure to fill canvas. Preserve intentional scene crop. No crop of supplied board, stretching, upscale/resampling, headpaste or limb paste; one coherent native illustration. Use the actual provided storyboard as layout/pose authority when present, canonical avatar is identity only and must not overwrite scene pose/wardrobe.\nStyle: original tent_ink economical black-pen contours, broad white planes, sparse short directional hatch groups; no engraving, gray airbrush, heavy facial modeling, honeycomb or photorealism. All native skin/clothes interiors opaque white and black. True TRANSPARENT background outside subject and arm gaps, no white matte rectangle. No other people, borrowed limbs, unrequested environment/props, paper tint, text, frame or floor shadow. Default outfit is light two-pocket rolled-sleeve shirt, dark neckerchief, belt, dark skirt and white canvas shoes; the explicit DRAFT scene wardrobe and crop take precedence.",
+  "output": "04_objects/petra/foglar/p11w2-petra.png",
+  "requested_native_px": [
+    2590,
+    2430
+  ],
+  "requested_ppi": 600,
+  "inputs": [
+    {
+      "source": "/Users/landrisek/workspace/my-red-star/cache/codex/petra-clean-face-2026-12-18/native/p11w2-petra-02-board.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/petra-clean-face-2026-12-18/native/p11w2-petra-02-board.png",
+      "role": "illustrated storyboard: actual pose/layout drawing",
+      "sha256": "9b4fc04cd16ac706fe18a7a677600fee94d2a836b6618e41d2c326b5bf6ccbb4",
+      "bytes": 1472049,
+      "native_size": [
+        1295,
+        1215
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full original pen style only; no people copied",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "role": "current OWN adult18 Petra canonical identity; clean right cheek/upper lip",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ]
+    }
+  ],
+  "actual_model_calls": 1,
+  "transparent_background": true,
+  "finished_scene_attached": false,
+  "exact_new_pixels_author_approved": false,
+  "native_path": "/Users/landrisek/workspace/my-red-star/cache/codex/petra-clean-face-2026-12-18/native/p11w2-petra-02-final.png",
+  "library_published": true,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288da-5017-7cb3-939d-e3893ef1e91f/exec-446393e1-ce76-4711-abdf-fc95ec5abd8a.png",
+  "sha256": "16f4c3baef2a36953923542bc491042450c2491dfbe74c4bb90f310000afa903",
+  "native_size": [
+    1295,
+    1215
+  ],
+  "mode": "RGBA",
+  "native_bytes_alpha_immutable": true,
+  "local_pixel_alpha_edit_resampling_headpaste": false,
+  "status": "generated-unplaced-review",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "current_library_source": "04_objects/petra/foglar/p11w2-petra.png"
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "status": "sent-to-builtin",
+  "call_id": "Daniel-P8-face-tent-ink-new-canon-2026-12-09-call01",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 3,
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P8W2-daniel-canon-05-02.png",
+      "role": "SOLE new face/hair identity explicitly requested by author",
+      "sha256": "effe2512c4b30cca9ea88a9275c9b603657a54eeaf8a2fa694d43da6a745a3cb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 1773523
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink primary drawing-hand ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-GLASSES-ONLY-native01.png",
+      "role": "native former15 GLASSES DESIGN ONLY; no old head/face identity",
+      "sha256": "33dd9f570836969b63d4e7db34e1a0a64a052f22104e92aa7bec280ba4bc3734",
+      "size": [
+        235,
+        69
+      ],
+      "mode": "RGBA",
+      "bytes": 30636
+    }
+  ],
+  "prompt": "prompts/Daniel-P8-face-tent-ink-new-canon-2026-12-09/01-head-face-glasses.txt",
+  "prompt_file_sha256": "82418c89d7e1894145ad4560e68a6e868ea5ae8eba7913fc615c5d75b387ddd4",
+  "submitted_prompt_sha256": "ad53353fe14342033a55a19494461aa92de57a2ce4c7af873e6a2eb9e9a986e1",
+  "expected_output": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+  "transparent_background": true,
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "global_master_changed": false
+}

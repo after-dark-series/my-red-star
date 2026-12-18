@@ -1,0 +1,780 @@
+{
+  "page": "page22",
+  "source": "cache/codex/P22W2-approved-P22W3-Adela-decision-2026-12-14/stage/page22.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "572a140aca4290eeadcdffc5dea5eebc0d2fb0a3eb08c98af5f1cae4f4dca630",
+  "layers": [
+    {
+      "path": "03_composition/foglar/022_023/P22W1-Tak-jdeme-Daniel-RIGHT-dry-abrasions-native03.png",
+      "sha256": "327b428fa5c252b086b8743d552995e6e5a383ce3c7ed415d02b6cfb993fc71c",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/022_023/P22W1-Tak-jdeme-Daniel-RIGHT-dry-abrasions-native03.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W1-Daniel-RIGHT-abrasions-correction-2026-12-14/creation01.json",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "returned_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W1-Tak-jdeme-RIGHT-abrasions-proposal-native03",
+      "object": "P22W1-Tak-jdeme-RIGHT-abrasions-proposal-native03",
+      "window": "P22W1",
+      "visible_bounds_px": [
+        82,
+        91,
+        840,
+        804
+      ],
+      "visible_alpha_sha256": "d1d0e1eb56346e206cae30185d836f0743b8697b89f01654925b0b41c3c6de46",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P22W1-Tak-jdeme-connected-600-native01.png",
+      "sha256": "540cc5dc0e541172de59825edbe3f984c3e276cd5185b935a88e47da22b95112",
+      "native_px": [
+        430,
+        360
+      ],
+      "alpha_bounds": [
+        12,
+        12,
+        413,
+        345
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P22W1-Tak-jdeme-connected-600-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W1-pub-Tak-jdeme-first-proposal-2026-12-14/lettering01.json",
+        "output_px": [
+          430,
+          360
+        ],
+        "returned_px": [
+          430,
+          360
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W1-Tak-jdeme-balloon-proposal01",
+      "object": "P22W1-Tak-jdeme-balloon-proposal01",
+      "window": "P22W1",
+      "visible_bounds_px": [
+        101,
+        101,
+        307,
+        273
+      ],
+      "visible_alpha_sha256": "78199b14912c59e88bbf38f95d3e3d48738564597c64ecabfc3c6fa903124683",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        215,
+        180
+      ],
+      "required_native_px_at_target": [
+        430,
+        360
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W1-frame",
+      "object": "P22W1-frame",
+      "window": "P22W1",
+      "visible_bounds_px": [
+        67,
+        76,
+        855,
+        819
+      ],
+      "visible_alpha_sha256": "f5b161c236b22b4af7db3adb567bdd43b5bf1a45e97f97f8397cb098f7217199",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/022_023/P22W2-seated-A-threat-over-Daniel-left-shoulder-native01.png",
+      "sha256": "bb9fd04c09634eab21e0fc1c0b32c45d559bc6c2073092fc1f019cac2379b2c6",
+      "native_px": [
+        1335,
+        1178
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1335,
+        1178
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/022_023/P22W2-seated-A-threat-over-Daniel-left-shoulder-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W1-approved-P22W2-threat-2026-12-14/P22W2-creation01.json",
+        "output_px": [
+          1335,
+          1178
+        ],
+        "returned_px": [
+          1335,
+          1178
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W2-seated-A-threat-proposal-native01",
+      "object": "P22W2-seated-A-threat-proposal-native01",
+      "window": "P22W2",
+      "visible_bounds_px": [
+        908,
+        91,
+        1666,
+        804
+      ],
+      "visible_alpha_sha256": "040ce47220ccf158cf885d32a3e2b5b4981abe8497e9521cc69f01f1d5ed2f52",
+      "effective_ppi": [
+        495.66831683168317,
+        495.6521739130435
+      ],
+      "minimum_effective_ppi": 495.6521739130435,
+      "enlargement_headroom_at_300": 1.6521739130434783,
+      "required_native_px_at_minimum": [
+        808,
+        713
+      ],
+      "required_native_px_at_target": [
+        1616,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P22W2-A-threat-connected-600-native01.png",
+      "sha256": "90ab6fa6f1aae8cf1785e86f5a1fe3035f1dc94f6d11d76aa8632c19ddc572dd",
+      "native_px": [
+        930,
+        840
+      ],
+      "alpha_bounds": [
+        20,
+        12,
+        859,
+        803
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P22W2-A-threat-connected-600-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W1-approved-P22W2-threat-2026-12-14/P22W2-lettering01.json",
+        "output_px": [
+          930,
+          840
+        ],
+        "returned_px": [
+          930,
+          840
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W2-A-threat-balloon-proposal01",
+      "object": "P22W2-A-threat-balloon-proposal01",
+      "window": "P22W2",
+      "visible_bounds_px": [
+        933,
+        101,
+        1358,
+        502
+      ],
+      "visible_alpha_sha256": "3ba4f613228a3ec9bf9990ef0919c6493ac54c8cdf077b24ef09377ce5913644",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        465,
+        420
+      ],
+      "required_native_px_at_target": [
+        930,
+        840
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W2-frame",
+      "object": "P22W2-frame",
+      "window": "P22W2",
+      "visible_bounds_px": [
+        893,
+        76,
+        1681,
+        819
+      ],
+      "visible_alpha_sha256": "e5e55f3be7af12ff357fcb528f53c4dc119cf3aa0e7529dcd193b1fca6d5430b",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "03_composition/foglar/022_023/P22W3-Adela-Jdeme-s-nim-A-ignores-fixed-seats-native01.png",
+      "sha256": "e2058aa4749cbc43452fb5e73c3fe2571ba7ee936e67729f11d230aa0019ca5a",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/022_023/P22W3-Adela-Jdeme-s-nim-A-ignores-fixed-seats-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W2-approved-P22W3-Adela-decision-2026-12-14/W3-creation01.json",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "returned_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W3-Adela-decision-proposal-native01",
+      "object": "P22W3-Adela-decision-proposal-native01",
+      "window": "P22W3",
+      "visible_bounds_px": [
+        82,
+        871,
+        840,
+        1584
+      ],
+      "visible_alpha_sha256": "431ee13d6ba8885a20bea6306016f31c9a55b04f87a3fa9c3a21cf050a8cf93e",
+      "effective_ppi": [
+        511.74142480211077,
+        511.64095371669003
+      ],
+      "minimum_effective_ppi": 511.64095371669003,
+      "enlargement_headroom_at_300": 1.7054698457223,
+      "required_native_px_at_minimum": [
+        758,
+        713
+      ],
+      "required_native_px_at_target": [
+        1516,
+        1426
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P22W3-Adela-Jdeme-s-nim-connected-600-native01.png",
+      "sha256": "c49ac7fffda683573177d4061d21ee6d0b4b583a44fe047d03f115519377ead2",
+      "native_px": [
+        596,
+        510
+      ],
+      "alpha_bounds": [
+        18,
+        14,
+        585,
+        482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P22W3-Adela-Jdeme-s-nim-connected-600-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P22W2-approved-P22W3-Adela-decision-2026-12-14/W3-lettering01.json",
+        "output_px": [
+          596,
+          510
+        ],
+        "returned_px": [
+          596,
+          510
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W3-Adela-Jdeme-s-nim-balloon-proposal01",
+      "object": "P22W3-Adela-Jdeme-s-nim-balloon-proposal01",
+      "window": "P22W3",
+      "visible_bounds_px": [
+        549,
+        882,
+        837,
+        1120
+      ],
+      "visible_alpha_sha256": "5d46a252959575134ab5674e28df83e1447f55a85ddf714c722207eb39888989",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        298,
+        255
+      ],
+      "required_native_px_at_target": [
+        596,
+        510
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W3-frame",
+      "object": "P22W3-frame",
+      "window": "P22W3",
+      "visible_bounds_px": [
+        67,
+        856,
+        855,
+        1599
+      ],
+      "visible_alpha_sha256": "586f0e626493e9a3f86d402dc7bb22c1057f67fb73c20135400739c50136950d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W4-frame",
+      "object": "P22W4-frame",
+      "window": "P22W4",
+      "visible_bounds_px": [
+        893,
+        856,
+        1681,
+        1599
+      ],
+      "visible_alpha_sha256": "e1f2d4b0b19b0b6232572537da5bb1b62d31ed3ceebdefce64388db595138394",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P22W5-frame",
+      "object": "P22W5-frame",
+      "window": "P22W5",
+      "visible_bounds_px": [
+        67,
+        1636,
+        1681,
+        2379
+      ],
+      "visible_alpha_sha256": "8111df236a5d2b38b8a89812bb65eac390f204b826ce21d98b33112f4f6f3bb2",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1616,
+        745
+      ],
+      "required_native_px_at_target": [
+        3232,
+        1490
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page22-paper-tone",
+      "object": "page22-paper-tone",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [
+    "P22W5-composition: description placeholder is still active",
+    "P22W4-composition: description placeholder is still active"
+  ],
+  "metadata_failures": [
+    "page22-paper-tone: missing XML printQuality asset",
+    "P22W5-frame: missing XML printQuality asset",
+    "P22W4-frame: missing XML printQuality asset",
+    "P22W3-frame: missing XML printQuality asset",
+    "P22W2-frame: missing XML printQuality asset",
+    "P22W1-frame: missing XML printQuality asset"
+  ],
+  "unverified": [
+    "P22W3-Adela-Jdeme-s-nim-balloon-proposal01",
+    "P22W3-Adela-decision-proposal-native01",
+    "P22W2-A-threat-balloon-proposal01",
+    "P22W2-seated-A-threat-proposal-native01",
+    "P22W1-Tak-jdeme-balloon-proposal01",
+    "P22W1-Tak-jdeme-RIGHT-abrasions-proposal-native03"
+  ],
+  "reserve_shortfalls": [
+    "P22W3-Adela-decision-proposal-native01",
+    "P22W2-seated-A-threat-proposal-native01",
+    "P22W1-Tak-jdeme-RIGHT-abrasions-proposal-native03"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": false,
+  "print_quality_pass": false,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

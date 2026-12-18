@@ -1,0 +1,48 @@
+{
+  "operation": "builtin image_gen EDIT submitted, no native output returned",
+  "request": "00_draft/archive/P9-identity-extraction-P23W2-facepalms-mug-2026-12-15/request01.json",
+  "result": "http400 moderation_blocked",
+  "moderation_stage": "output",
+  "categories": [
+    "other"
+  ],
+  "request_id": "9f62ca2a-6582-4998-8779-8eb26e5f0eb6",
+  "successful_returned_images": 0,
+  "prompt_sha256": "d97045c390f3249daef401893f5a5a85ff23d8bb5297fad46b500be93e48b3c3",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/022_023/P23W2-retort-laughing-locals-standing-C-continuous-room-native03.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/022_023/P23W2-retort-laughing-locals-standing-C-continuous-room-native03.png",
+      "sha256": "d05844c2564870bdd4d3d8d31edc8982c4d472d99cf155bd6f5f42b7d383d3bf",
+      "role": "EXACT current pub native03 actual EDIT TARGET/PARENT; blocking/room/men/positions ONLY, old P/D face style superseded"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Page9-petra-current-whole-same-head-reference-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/Page9-petra-current-whole-same-head-reference-board01.png",
+      "sha256": "85c912cb298bede0f5c4bce01ebdbdb43430debd2c9f1e9a129a123ff72f7364",
+      "role": "Own CURRENT approved whole+SAME head and actual author-selected P9W4 native head crop, primary Petra likeness/rendering"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Page9-daniel-current-whole-same-head-reference-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/Page9-daniel-current-whole-same-head-reference-board01.png",
+      "sha256": "354493e5157b61ade5a98fe875a6182b51be0e07171cba581381818b38a3b580",
+      "role": "Own CURRENT approved whole+SAME head and actual author-selected P9W6 native head crop, primary Daniel likeness/rendering"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Page9-adela-current-whole-same-head-reference-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/workday-refs/foglar/Page9-adela-current-whole-same-head-reference-board01.png",
+      "sha256": "675c64896be2994a5662c9d655aecbf5fd015cdd00e5e1c072465444cf17e6a0",
+      "role": "Own CURRENT approved Adela whole+SAME own head, own identity only"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "Actual ORIGINAL NONCHARACTER PEN technique used on page9, not room architecture"
+    }
+  ],
+  "actual_submitted_calls": 1,
+  "actual_input_files": 5,
+  "page_or_native_art_changed": false,
+  "no_token_or_billing_claim": true
+}

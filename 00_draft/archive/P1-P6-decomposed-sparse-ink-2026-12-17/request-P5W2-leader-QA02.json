@@ -1,0 +1,117 @@
+{
+  "key": "P5W2-leader-QA02",
+  "window": "P5W2",
+  "page": 5,
+  "unit": {
+    "id": "leader",
+    "owner": "vedouci",
+    "members": [
+      "existing-adult-leader",
+      "held-paper"
+    ],
+    "instruction": "JEN skutečný stávající vedoucí kolem45let VLEVO, stejné vlastní šedé vlasy/tvář a běžné dlouhé kalhoty/tmavá košile dle zdroje, vlastní PRAVOU otevřenou rukou ukazuje vlevo ke stanům a druhou drží jeden původní papír. Všechny vlastní připojené paže/dlaně a skutečně viditelné tělo ve stejné velikosti a póze. Nesmí to být mladý Spike ani jiná postava, žádné zápraží/zeď.",
+    "transparent": true
+  },
+  "z": 1,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native01.png",
+  "parent_sha256": "3f6b268b0193ef87b8b9142c4706a97e8090fa00bb13be96251458fc0042705f",
+  "parent_native_size": [
+    1880,
+    836
+  ],
+  "old_layer": {
+    "key": "P5W2-economical-Daniel-active",
+    "id": "P5W2-economical-Daniel-active",
+    "window": "P5W2",
+    "image": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png",
+    "x": "81.2966507177",
+    "y": "899",
+    "scale": "0.843301435407",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native02.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native01.png",
+      "sha256": "3f6b268b0193ef87b8b9142c4706a97e8090fa00bb13be96251458fc0042705f",
+      "bytes": 409553,
+      "native_size": [
+        1881,
+        836
+      ],
+      "role": "SKUTEČNÝ native01 rodič pro opravu neprůhlednosti vlastního těla/košile vedoucího",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W2-1-P5W2-economical-own-Daniel-native01.png",
+      "sha256": "119c8be5d711dac25cf74b978df6822e919762f35589c473f8b8872602e7dd82",
+      "bytes": 3667005,
+      "native_size": [
+        1880,
+        836
+      ],
+      "role": "Původní celá scéna pouze kontext vlastní podoby/oděvu/gesta vedoucího, ne MODEL rodič",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W2-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W2-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W2-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-leader-QA02.txt",
+  "prompt_sha256": "b4c03924562d201e2c5c0f21bd6a9ecec8465c430c5c65cde476303898e5e338",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "internal_QA_reason": "native01 dark-shirt alpha let background lines show through; fix native alpha through actual MODEL edit, no local pixel cleanup",
+  "output_version": "02"
+}

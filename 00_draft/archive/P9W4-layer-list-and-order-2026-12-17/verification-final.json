@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "window": "P9W4",
+  "active_artwork": [
+    "Pozadí",
+    "Petra",
+    "Zdravotnice",
+    "Daniel"
+  ],
+  "inactive_artwork_count": 18,
+  "all_30_render_nodes_retained": true,
+  "native_source_bytes_unchanged": true,
+  "page9_XML_RAW_unchanged": true,
+  "all_current_pages_RAW_unchanged": true,
+  "concurrent_page_differences": [],
+  "MODEL_calls": 0,
+  "raster_edits": 0,
+  "new_generations": 0,
+  "source_deletions": 0,
+  "unit_tests_passed": 18,
+  "browser_QA": {
+    "profile": "iphone",
+    "viewport": "390x844, reset after test",
+    "main_cards": [
+      "Pozadí",
+      "Petra",
+      "Zdravotnice",
+      "Daniel"
+    ],
+    "inactive_toggle": "18 variants expand/collapse verified",
+    "move": "Daniel moved backward one displayed layer, before Zdravotnice",
+    "reset": "Original order restored with Zrušit změny vrstev",
+    "saved_book_change": false
+  },
+  "changes": [
+    "Default panel hides explicitly disabled remembered variants, still available by expansion",
+    "Live grouped units and legacy washes retain their independent controls",
+    "Inline card order buttons move among displayed units; Save/Reset stays explicit",
+    "Layer API exposes remembered disabled state read-only",
+    "Layer edits/additions serialize preserving every old raw creation snapshot"
+  ],
+  "validation_limit": "Native phone-layout desktop Chrome check; actual remote Tailscale network and iOS Safari not separately tested."
+}

@@ -2,6 +2,7 @@
 from pathlib import Path
 
 from render import xml
+from render import assets
 from render.composition import path_style, STYLES
 from render.edit import save_page, validate_page_change
 from .composition import atomic_bytes
@@ -21,7 +22,7 @@ def reset_missing(root, doc, identifier):
     for node in list(render):
         source = node.get('image', '')
         if (node.get('window') == identifier and _scene(source)
-                and not xml.confined(root, source).exists()):
+                and not assets.resolve(root, source).exists() and not assets.local_record(root, source)):
             missing.append(source)
             active |= node.get('disabled') != 'true'
             render.remove(node)
@@ -29,7 +30,7 @@ def reset_missing(root, doc, identifier):
     if composition is not None:
         for node in composition.findall('selected'):
             source = node.get('source', '').removeprefix('/my-red-star/')
-            if not xml.confined(root, source).exists():
+            if not assets.resolve(root, source).exists() and not assets.local_record(root, source):
                 composition.remove(node)
         if active:
             composition.set('status', 'planned')
@@ -90,7 +91,8 @@ def publish(root, path, doc, before, identifier, output, audit):
     """Retire old drafts only with a successfully validated new inactive result."""
     from . import composition_jobs as jobs
     with jobs.locked(root):
-        old = replacements(root, doc, identifier, output)
+        from .asset_storage import enabled
+        old = [] if enabled(root) else replacements(root, doc, identifier, output)
         sources = {target.relative_to(root).as_posix() for _, _, target, _ in old}
         for node in list(doc.find('render')):
             if node.get('window') == identifier and node.get('image') in sources:
@@ -100,7 +102,7 @@ def publish(root, path, doc, before, identifier, output, audit):
             for node in list(quality):
                 if node.get('image') in sources:
                     quality.remove(node)
-        proposed = xml.serialize(doc).encode()
+        proposed = xml.serialize_preserving_snapshots(doc,before,allow_new=True).encode()
         validate_page_change(root, path, proposed, before=before,
                              files={target:None for _, _, target, _ in old})
         # Retain a recoverable local copy, separate from the canonical artwork.

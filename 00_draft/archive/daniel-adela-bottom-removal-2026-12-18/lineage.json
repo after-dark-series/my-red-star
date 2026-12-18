@@ -1,0 +1,49 @@
+{
+  "actual_parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+  "actual_parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+  "actual_LOCAL_executions": [
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v2.png",
+      "sha256": "a33f71d3c3b28fc97b9d38bae3ce612d9ef83fa639307eec34ad12bf4a7e8534",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v2.json",
+      "recipe_sha256": "bf2234490d207a7cde9309e0cb51d37bf5535f489e4ae6e5e20ef9d8032ea308",
+      "selected_working": false,
+      "review": "intermediate cleanup QA",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v3.png",
+      "sha256": "9cfb28836384c433177acd76d663f9c47e7791e87d9a677e2281095489c523f8",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v3.json",
+      "recipe_sha256": "e736aab28c6a804997e334e6a0ffc96394648a11967ed5591094297bdb90f5da",
+      "selected_working": false,
+      "review": "intermediate cleanup QA",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning erase",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+      "parent_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+      "output": "exports/reviews/daniel-adela-bottom-removal-2026-12-18/clean-v4.png",
+      "sha256": "81b8f7f4f3208af191947009cd530df08cfc2ff353fc0f4a749c153edab29ad8",
+      "recipe": "00_draft/archive/daniel-adela-bottom-removal-2026-12-18/cleaning-recipe-v4.json",
+      "recipe_sha256": "aa3fa866e84abf03bbd15c166d9ab81bc3ca49f70b7f471e1d2d06dce880dd1e",
+      "selected_working": true,
+      "review": "v2 visible residual gray edges; v3 clean but anatomical AA protection strengthened in v4; v4 selected",
+      "actual_MODEL_calls": 0
+    }
+  ],
+  "final_alias": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-09-LOCAL.png",
+  "final_alias_sha256": "81b8f7f4f3208af191947009cd530df08cfc2ff353fc0f4a749c153edab29ad8",
+  "cumulative_model_history": "00_draft/archive/daniel-adela-side-study-2026-12-18/lineage.json",
+  "new_MODEL_calls": 0
+}

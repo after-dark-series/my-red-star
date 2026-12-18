@@ -1,0 +1,53 @@
+{
+  "task": "P9W5-Daniel-basin-instead-of-cloth-2026-12-14",
+  "created_at_utc": "2026-12-14T07:17:46.672558+00:00",
+  "mode": "built-in image_gen",
+  "author_request": "Replace the cloth with a basin at groin level; adult artistic washing scene; preserve exact appearance",
+  "prompt": "prompts/P9W5-Daniel-basin-instead-of-cloth-2026-12-14/01-Daniel-opaque-basin-edit.txt",
+  "prompt_sha256": "854bea4389168ffd00d790ca11a8af6bc2f1e724c2c75d720f623f7dc8fe8595",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only"
+    },
+    {
+      "actual_path": "/tmp/codex-remote-attachments/01a27368-2178-7ae0-af2c-0b90d03d1c9a/35AB158B-5A5B-401D-96E9-BEA6E3E87B50/1-Vložený-obrázek-1.jpg",
+      "sha256": "7e8c5db9acef8170e5d0edf7693612ad64821ea3fa18dd1a4075c3461b2c8593",
+      "role": "exact current author JPEG edit target"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "direct own whole Daniel, first man at far left only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "role": "same own approved head"
+    }
+  ],
+  "archived_exact_target": "00_draft/archive/P9W5-Daniel-basin-instead-of-cloth-2026-12-14/author-upload-EXACT-target.jpg",
+  "archived_target_byte_exact": true,
+  "transparent_background": false,
+  "activation": false,
+  "status": "submitted once; output moderation blocked; no returned image",
+  "submitted_prompt_sha256": "854bea4389168ffd00d790ca11a8af6bc2f1e724c2c75d720f623f7dc8fe8595",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "tool_result": {
+    "http_status": 400,
+    "type": "image_generation_user_error",
+    "code": "moderation_blocked",
+    "moderation_stage": "output",
+    "categories": [
+      "sexual"
+    ],
+    "request_id": "cba62de0-c7bb-4f2c-969c-f0fd641de91b",
+    "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID cba62de0-c7bb-4f2c-969c-f0fd641de91b. safety_violations=[sexual].",
+    "returned_image": false,
+    "returned_native": false
+  },
+  "native_output": null,
+  "finished_at_utc": "2026-12-14T07:19:03.081227+00:00"
+}

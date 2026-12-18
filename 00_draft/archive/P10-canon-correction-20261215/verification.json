@@ -1,0 +1,110 @@
+{
+  "task": "P10-canon-correction-20261215",
+  "actual_builtin_attempts": 6,
+  "actual_direct_input_file_uses": 30,
+  "returned_images": 2,
+  "usable_candidates": 2,
+  "moderation_blocked_no_image": 4,
+  "local_tool_argument_rejection_no_API": 1,
+  "new_cards": [
+    {
+      "key": "P10W1-canon-20261215-petra-proposal01",
+      "old_key": "P7W1-shared01-petra-layer",
+      "window": "P10W1",
+      "image": "04_objects/petra/foglar/P10W1-petra.png",
+      "sha256": "7fa907d8e910e037955b9de14ade3721654b0db493d38c930ce484e251c93042",
+      "effective_ppi": 636.3131073103638,
+      "native_size": [
+        1085,
+        1449
+      ],
+      "registration": {
+        "type": "whole-figure-uniform-registration",
+        "source_transform": {
+          "x": "256.65748355263145",
+          "y": "96.277138157894797",
+          "scale": "0.4983963815789474"
+        },
+        "no_resampling_or_local_pixel_edits": true,
+        "reason": "Model returned1085x1449 instead of original1151x1367; align entire figure height/top/right edge without stretching or modifying pixels.",
+        "alpha_threshold": 128,
+        "old_bounds": [
+          820,
+          61,
+          1151,
+          1339
+        ],
+        "new_bounds": [
+          731,
+          65,
+          1085,
+          1416
+        ]
+      }
+    },
+    {
+      "key": "P10W2-canon-20261215-petra-proposal01",
+      "old_key": "P7W2-Petra03-leaning-behind-native02",
+      "window": "P10W2",
+      "image": "04_objects/petra/foglar/P10W2-petra.png",
+      "sha256": "872f9e5add3a88f1a9614865084fd17acdc3379984c6e4e721259fba5534579c",
+      "effective_ppi": 545.4545454545454,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "registration": {
+        "type": "same-whole-canvas-and-transform",
+        "source_transform": {
+          "x": "1190",
+          "y": "155",
+          "scale": "0.55"
+        },
+        "no_resampling_or_local_pixel_edits": true
+      }
+    }
+  ],
+  "old_current_canons_preserved": true,
+  "graph_acyclic": true,
+  "all_old_render_layers_unchanged": true,
+  "all_original_window_XML_and_snapshots_preserved": true,
+  "candidate_native_bytes_unchanged": true,
+  "author_approval_required_before_activation": true,
+  "canonical_page_sha256": "82760980144648b1847e0904862bb82792a8c5d7da78568f54fe47e5bfa4fde3",
+  "staged_page_sha256": "cd7543b8c3b03f48154e5eca3b576609c3278b7e551473200b7d418025091bd0",
+  "staged_proof": "exports/P10-canon-correction-20261215/proposal/page10.png",
+  "live_page_RGBA_unchanged": true,
+  "pending_corrections": [
+    "P10W1 Daniel",
+    "P10W2 Daniel",
+    "P10W3 Daniel",
+    "P10W6 joined Daniel and Petra"
+  ],
+  "approval_rule": "AGENTS.md Artwork and naming: activate a replacement only after the author's approval of that candidate.",
+  "proposed_changes_only_in_windows": [
+    1,
+    2
+  ],
+  "comparison": "exports/P10-canon-correction-20261215/comparison.png",
+  "visual_review": {
+    "status": "reviewed-working-proposals-awaiting-author",
+    "proof_sha256": "f91158863a7b94b3caacbabeb2bdbafc640bc9ace4e2c5b8502ae5be304ff9f3",
+    "candidate_sha256": {
+      "04_objects/petra/foglar/P10W1-petra.png": "7fa907d8e910e037955b9de14ade3721654b0db493d38c930ce484e251c93042",
+      "04_objects/petra/foglar/P10W2-petra.png": "872f9e5add3a88f1a9614865084fd17acdc3379984c6e4e721259fba5534579c"
+    },
+    "reviewed": [
+      "complete staged page proof",
+      "both native returned images"
+    ],
+    "P10W1": "Whole figure fits original height and reader-right extent uniformly; bottle held by both hands, footwear and occlusion read coherently. Own head/hair rendering revised. No drawing stretched or resampled.",
+    "P10W2": "Same native canvas and transform; bent pose and bottle contact retained. Nurse and cot occlusions retained through unchanged clip and layer order.",
+    "author_approval": false,
+    "print_limitation": "P10W1 measures636.3 effective PPI; P10W2 measures545.5, below600 reserve. No production print approval or pixel upscaling."
+  },
+  "generation_method": "built-in image_gen",
+  "successful_prompt_files": [
+    "prompts/P10-canon-correction-20261215/02-P10W1-Petra.txt",
+    "prompts/P10-canon-correction-20261215/04-P10W2-Petra.txt"
+  ]
+}

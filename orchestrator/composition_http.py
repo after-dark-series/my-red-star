@@ -58,6 +58,11 @@ def main():
             result['error']['audit'] = str(args.result.parent.relative_to(args.root))
         from .composition_jobs import write
         write(args.result, result)
+    if not args.dry_run and 'error' not in result:
+        from .asset_storage import synchronize
+        from .planning import locked
+        with locked(args.root):
+            synchronize(args.root)
 
 
 

@@ -1,0 +1,37 @@
+{
+  "window": "P18W2",
+  "method": "source-only table EDIT; new pixels used only in registered table view",
+  "output": "03_composition/foglar/018_019/P18W2-straight-table-edit-native05.png",
+  "sha256": "beef96dec84f5c833a80d902ef4c01ff394d451d9c7c33dbedd372b4943e4f70",
+  "native_size": [
+    1292,
+    1218
+  ],
+  "mode": "RGB",
+  "prompt": "prompts/P18-pub-blocking-revision-2026-12-08/P18W2-revision03.md",
+  "prompt_file_sha256": "02fca84eee103d5a150ebf97894659060796c06521af7ddfaa6b2d52cf75f7ae",
+  "actual_prompt_sha256": "5b6d2f78c86cead47dbf49c01f2a501a00c67ce1daee4f1257f9635e82f048f9",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/020_021/P21W2-triangle-staging-canon-whole-white-LOCAL04.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/020_021/P21W2-triangle-staging-canon-whole-white-LOCAL04.png",
+      "sha256": "65a64252e8c85a234767572f3e932006a093781ad63b757e8d705c6bc1c03681",
+      "role": "exact current W2 whole-scene PRIMARY EDIT TARGET; ONLY TABLE geometry may change"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png",
+      "sha256": "daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41",
+      "role": "actual NONCHARACTER pen only"
+    }
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a23d44-dd05-7a00-a87b-6c07d0f56883/exec-ac1dc3aa-d8c9-49f3-a167-c9a2cf1fee3c.png",
+  "actual_model_calls": 1,
+  "actual_image_inputs": 2,
+  "native_original_immutable": true,
+  "usage_counted_once": true,
+  "working_author_requested": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

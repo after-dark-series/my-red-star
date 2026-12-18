@@ -1,0 +1,63 @@
+{
+  "operation": "MODEL",
+  "kind": "new isolated Petra whole figure from actual own illustrated board",
+  "tool": "builtin image_gen",
+  "actual_direct_files": [
+    {
+      "image": "cache/creation-inputs/adea120d9abf9b725d82401efb5811eed76b8e5592750b0330f1f819669664bd/storyboard.png",
+      "sha256": "e2e076c783807c9c4d3aec67cb95cc5d21c1efea185b4bbdf6f5d305b9b9d1ee"
+    },
+    {
+      "image": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    },
+    {
+      "image": "04_objects/petra/foglar/canon-petra.png",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625"
+    }
+  ],
+  "prompt": "cache/codex/petra-outside-wash-repairs-2026-12-18/final-prompt.txt",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra18 sedí na lavici s oběma koleny přitaženými k tělu vpravo. Obě vlastní předloktí objímají holeně; bližší ruka drží druhé zápěstí nad kotníky. Dvě bílé tenisky stojí vedle sebe na sedátku. Světlé vlny v nízkém culíku, čistá vlastní tvář hledí nahoru doprava a přirozeně promlouvá. Bílá košile se dvěma kapsami a ohrnutými rukávy, tmavý šátek, opasek a tmavá neprůsvitná sukně. Úsporná černá linka, bílé plochy. Bez lavice a okolí.",
+    "storyboard": {
+      "width": 1086,
+      "height": 1448,
+      "image": "04_objects/petra/storyboard/p8w3-petra-170.png",
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448,
+          "pose": "seated",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "output": "04_objects/petra/foglar/p8w3-petra-170.png",
+  "sha256": "6823b4c6aa1a452546c3f690ad428306e75bb88ed8b540a5fee4c7a4068503fb",
+  "native_size": [
+    1086,
+    1448
+  ],
+  "native_mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "native_bytes_alpha_immutable": true,
+  "paid_model_calls": 1,
+  "file_uses": 3,
+  "author_approved_pixels": false,
+  "requested_size": [
+    1536,
+    2048
+  ]
+}

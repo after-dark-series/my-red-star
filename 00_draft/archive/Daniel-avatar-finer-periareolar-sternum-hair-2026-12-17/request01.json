@@ -1,0 +1,55 @@
+{
+  "task": "Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17",
+  "author_exact": "Ale mně na tom něco nesedí. Já bych zkusil ještě jednou toho avatara s tím, že to ochlupení je jemnější a spíš silnější kolem bradavek. A kolem prostředku hrudě. A na hrudí jemnější. Takže teď je naopak jako úplně vynechaný kolem bradavek, což podle mě neodpovídá reálné fyziologii",
+  "operation": "builtin Imagegen whole EDIT clean-chest own avatar; finer hair with soft local periareolar/sternum concentrations",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-shorts-proposal-native02.png",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-shorts-proposal-native02.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/inputs/01-daniel-tent-ink-scuffs-shorts-proposal-native02.png",
+      "sha256": "20c0a7661c4439dfa7618d049ce64f1bbc46b5650598de0b1529eb7b6c3ffdd1",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1465201,
+      "role": "ACTUAL MODEL EDIT PARENT original clean-chest own injured-shorts state,1 native component"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/inputs/02-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "current own WHOLE+SAME HEAD identity only,2 native components"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/inputs/03-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN,1 native component"
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 4,
+  "prompt": "prompts/Daniel-avatar-finer-periareolar-sternum-hair-2026-12-17/01-finer-hair-nipples-sternum-density.txt",
+  "prompt_sha256": "c9e617bd76b254553cc06e843be82607f9ad37c44338dbcde741c35493d5b3cf",
+  "previous10_before_comparison_only": "04_objects/daniel/foglar/daniel-canon-chest-hair-scuffs-shorts-native10.png",
+  "previous10_and11_NOT_parent_or_input": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "scope": "one avatar review TRY, no new page replacements or automatic master adoption"
+}

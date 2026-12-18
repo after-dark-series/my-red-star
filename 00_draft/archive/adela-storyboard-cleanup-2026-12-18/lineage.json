@@ -1,0 +1,30 @@
+{
+  "output": {
+    "source": "04_objects/adela/storyboard/canon-adela.png",
+    "sha256": "f82120ad1b4bbb345cae3f46f6b89e724b2c45ee3a44f92271eba55091bd3fab"
+  },
+  "actual_direct_inputs": [
+    {
+      "source": "04_objects/adela/foglar/canon-adela.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/adela-storyboard-cleanup-2026-12-18/inputs/01-own-canon-adela.png",
+      "sha256": "66cfbeb4518d633a799eaecde0ec379dc2cd2ef74e80806bd450e715bcdc7b3f",
+      "bytes": 393872,
+      "role": "Explicit whole own canonical drawing to simplify; sole identity, body, pose and wardrobe authority",
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/adela-storyboard-cleanup-2026-12-18/inputs/02-full-original-tent-ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL original pen technique only; no borrowed identity, pose, scenery or paper tint",
+      "native_components": 1
+    }
+  ],
+  "prompt": "prompts/adela-storyboard-cleanup-2026-12-18/storyboard.txt",
+  "actual_model_calls": 1,
+  "direct_input_files": 2,
+  "native_components": 2,
+  "no_other_character_storyboard_attached": true,
+  "identity_preprocess_calls": 0
+}

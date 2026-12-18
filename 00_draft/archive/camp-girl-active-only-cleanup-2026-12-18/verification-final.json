@@ -1,0 +1,344 @@
+{
+  "result": "PASS",
+  "skill_used": "purge",
+  "author_instruction": "Teď stejně přes purge vyčisti camp-girl/foglar. Nech aktuální kánon a používané kresby, staré odkazy přepoj a nepoužívané varianty i history smaž.",
+  "retained_current_working_canon": {
+    "path": "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png",
+    "sha256": "cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311",
+    "bytes": 809064,
+    "role": "existing author-requested working canon; exact-pixel approval remains pending, no new approval",
+    "native_bytes_alpha_canvases_exact": true
+  },
+  "retained_PNG_count": 1,
+  "removed_native_unique_count": 4,
+  "physical_PNG_files_deleted": 4,
+  "removed_PNG_logical_bytes": 2637008,
+  "all_removed_files": [
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-canon-native01.png",
+      "sha256": "2bb23c9d2768e1663522d347d54651d00251913149bd53bbe26cd25e47cacf7b",
+      "bytes": 1564057,
+      "reason": "unused noncanonical source/proposal; obsolete editable references rebound to current own canon"
+    },
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-canon-same-own-head-native03.png",
+      "sha256": "581b6ca01584e842a08f9128bd801de0d7e6e539c21d5332c1588d04ef7edc10",
+      "bytes": 83942,
+      "reason": "unused noncanonical source/proposal; obsolete editable references rebound to current own canon"
+    },
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-original06-own-identity-native-crop01.png",
+      "sha256": "3594a512fdb9619a526734a45997cffdca7793fcc2c2ff74b95d7d526fd39d86",
+      "bytes": 140274,
+      "reason": "unused noncanonical source/proposal; obsolete editable references rebound to current own canon"
+    },
+    {
+      "path": "04_objects/camp-girl/foglar/camp-girl-whole-and-same-head-native-board04.png",
+      "sha256": "f60e3bdc8494ac255a8d8e3c4e5975cf6fee149b82b18b0ea9c388a920e9c60d",
+      "bytes": 848735,
+      "reason": "unused noncanonical source/proposal; obsolete editable references rebound to current own canon"
+    }
+  ],
+  "catalog_cards_removed": [
+    {
+      "catalog": "04_objects/camp-girl/camp-girl.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "camp-girl-original06-own-identity-native-crop01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/camp-girl/foglar/camp-girl-original06-own-identity-native-crop01.png",
+        "sha256": "3594a512fdb9619a526734a45997cffdca7793fcc2c2ff74b95d7d526fd39d86",
+        "native_size": [
+          195,
+          386
+        ],
+        "canonical": false,
+        "status": "working-source-unapproved",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL lossless native crop ONLY the existing background woman, from original unpatched whole06, not current patched composition",
+          "record": "00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-original-identity-crop01.json",
+          "shared_creation_id": "P8W4-fresh-composition-2026-12-08-girl-original-identity-crop01",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": [
+            "03_composition/foglar/006_007/P6W4-night-fire-original-avatars-06.png"
+          ]
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "activated": false,
+          "global_main_character_canon_changed": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/camp-girl/camp-girl.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "camp-girl-canon-native01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/camp-girl/foglar/camp-girl-canon-native01.png",
+        "sha256": "2bb23c9d2768e1663522d347d54651d00251913149bd53bbe26cd25e47cacf7b",
+        "native_size": [
+          1024,
+          1536
+        ],
+        "canonical": false,
+        "status": "working-source-unapproved",
+        "referenced_in": [],
+        "provenance": {
+          "type": "builtin new whole18year-old rear camp girl canon, ONLY own original06 native crop + actual pen, no Petra/Adela/nurse identity inputs",
+          "record": "00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-creation01.json",
+          "shared_creation_id": "P8W4-fresh-composition-2026-12-08-girl-creation01",
+          "actual_model_calls": 1,
+          "actual_direct_image_uses": 2,
+          "parent_images": [
+            "04_objects/camp-girl/foglar/camp-girl-original06-own-identity-native-crop01.png",
+            "04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png"
+          ]
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "activated": false,
+          "global_main_character_canon_changed": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/camp-girl/camp-girl.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "camp-girl-canon-SAME-own-head-native03",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/camp-girl/foglar/camp-girl-canon-same-own-head-native03.png",
+        "sha256": "581b6ca01584e842a08f9128bd801de0d7e6e539c21d5332c1588d04ef7edc10",
+        "native_size": [
+          335,
+          282
+        ],
+        "canonical": false,
+        "status": "working-source-unapproved",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL exact lossless own head crop from SAME whole girl02, no new face",
+          "record": "00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-own-head03.json",
+          "shared_creation_id": "P8W4-fresh-composition-2026-12-08-girl-own-head03",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": [
+            "04_objects/camp-girl/foglar/camp-girl-canon-white-LOCAL02.png"
+          ]
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "activated": false,
+          "global_main_character_canon_changed": false,
+          "production_print_approved": false
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/camp-girl/camp-girl.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "camp-girl-whole-and-SAME-head-native-board04",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/camp-girl/foglar/camp-girl-whole-and-same-head-native-board04.png",
+        "sha256": "f60e3bdc8494ac255a8d8e3c4e5975cf6fee149b82b18b0ea9c388a920e9c60d",
+        "native_size": [
+          1399,
+          1606
+        ],
+        "canonical": false,
+        "status": "working-source-unapproved",
+        "referenced_in": [],
+        "provenance": {
+          "type": "LOCAL exact native reference boards concatenated, no resampling; own repeated views are not extra characters",
+          "record": "00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-board04.json",
+          "shared_creation_id": "P8W4-fresh-composition-2026-12-08-girl-board04",
+          "actual_model_calls": 0,
+          "actual_direct_image_uses": 0,
+          "parent_images": [
+            "04_objects/camp-girl/foglar/camp-girl-canon-white-LOCAL02.png",
+            "04_objects/camp-girl/foglar/camp-girl-canon-SAME-own-head-native03.png"
+          ]
+        },
+        "review": {
+          "author_requested": true,
+          "exact_new_pixels_author_reviewed": false,
+          "activated": false,
+          "global_main_character_canon_changed": false,
+          "production_print_approved": false
+        }
+      }
+    }
+  ],
+  "identity_face_age_status_and_canonical_card_values_exact": true,
+  "composition_reference_rebindings": [
+    {
+      "page": "02_pages/page21.xml",
+      "window": "P21W1",
+      "from": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-whole-and-same-head-native-board04.png",
+      "to": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png",
+      "covered_by": "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png"
+    },
+    {
+      "page": "02_pages/page21.xml",
+      "window": "P21W2",
+      "from": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-whole-and-same-head-native-board04.png",
+      "to": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png",
+      "covered_by": "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png"
+    },
+    {
+      "page": "02_pages/page22.xml",
+      "window": "P22W1",
+      "from": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-whole-and-same-head-native-board04.png",
+      "to": "/my-red-star/04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png",
+      "covered_by": "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png"
+    }
+  ],
+  "removed_disabled_render_nodes": 0,
+  "removed_quality_declarations": 0,
+  "lineage_nodes_retired": {
+    "04_objects/daniel/lineage.xml": 1,
+    "04_objects/adela/lineage.xml": 1,
+    "04_objects/camp-girl/lineage.xml": 4,
+    "04_objects/spike/lineage.xml": 1
+  },
+  "actual_lineage_edges_evidence_sources_SHA_preserved": true,
+  "local_asset_index_rows_removed": [],
+  "changed_page_count": 2,
+  "all_other_page_XML_byteexact_count": 64,
+  "full_page_RGBA_exact": {
+    "02_pages/page21.xml": {
+      "sha256": "4233156aa34ab5997aa38d0841f9b66a04fc38d857f174a22beb89432c7a7d0f",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    },
+    "02_pages/page22.xml": {
+      "sha256": "1ade428339fce44ff1d121baf2697f579d3f39e349f2dfcba6d6d25237a0d1b5",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "all_remaining_render_nodes_geometry_creation_order_visibility_selection_exact": true,
+  "protected_shared_catalog_art_and_other_current_canons_pins": {
+    "04_objects/nurse/foglar/canon-nurse.png": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+    "04_objects/tabor/foglar/mixed-brigade-base-full-native-and-plan-local01.png": "c932eede4c66cdfd421f524029840207f192d460bf285fec471bf86416f072f8",
+    "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9",
+    "04_objects/daniel/foglar/canon-daniel-shirtless.png": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+    "04_objects/daniel/foglar/canon-daniel-underwear.png": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+    "04_objects/daniel/foglar/canon-daniel.png": "c13d95666e9974cd8022cc55e07d4a8d7619929b9674c6fa758c2a3522b691ed",
+    "04_objects/daniel/storyboard/canon-daniel-shirtless.png": "9cac2136a5781a6dc40df56261078a8a3309a760f60eb0c4a611587d40805c4d",
+    "04_objects/daniel/storyboard/canon-daniel.png": "6bcfb8a3dae0d8baa3ba11a6c98b60a55f4a742e3b12247ce4c6ae134518e074",
+    "04_objects/daniel/storyboard/canon-daniel-underwear.png": "7c08a87c44c05273dc1473f48f9f5c154c9b74162c866e983b20d07ae4c814db",
+    "04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-local06.png": "bda91e19badc88611ffa3b0ed89fd253d8c86d165904e9bfc49a6cd150c0d2a4",
+    "04_objects/adela/foglar/canon-adela.png": "66cfbeb4518d633a799eaecde0ec379dc2cd2ef74e80806bd450e715bcdc7b3f",
+    "04_objects/adela/storyboard/canon-adela.png": "f82120ad1b4bbb345cae3f46f6b89e724b2c45ee3a44f92271eba55091bd3fab",
+    "04_objects/tent/foglar/p9w1-tent-02.png": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+    "04_objects/tent/ink/tent_ink.png": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+    "04_objects/petra/foglar/canon-petra.png": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+    "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png": "cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311",
+    "03_composition/foglar/008_009/p21w1-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "dcd16447775b0c59345fb237482ec793cc70a3751384b4f67863cd1413a3c0b3",
+    "03_composition/foglar/008_009/p21w1-daniel-petra-adela-spike-camp-girl.png": "5555ac7ff02896c3d8edb68443ca50fff50a4c9317472cdffdcc462b2b63497e",
+    "03_composition/foglar/009_010/p21w2-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "9cd8f446da702aa52fd68b5cf650474d9ab3c041e509b3a9717086d6d47f75d6",
+    "03_composition/foglar/009_010/p21w2-daniel-petra-adela-spike-camp-girl.png": "1f8c79e206ddfdf4e9eb40cc8db6d443a288807378251c9fad359edd888fcc39",
+    "03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl-03.png": "0256e6732c466be65a19ce3b81f647d3f02bcf235e954b9a2239407a510f2e43",
+    "03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl.png": "98947b081ad75eed6c549e6d68c541c85a0c567bf61fda23da720be5b35143b4",
+    "03_composition/foglar/009_010/p9w2-daniel-petra-adela-spike-camp-girl.png": "ec384a3197fafc0cd16be6943562fba7cb445dc1891e351579d0fd568af58765",
+    "03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl-04.png": "632c2ddfccd25bfbbeeed75dd4503c3faac7db9594e32ed3cbada3938f255915",
+    "03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl-02.png": "bdc164ed46e49d1cb0df831fb887352e166f8dd2a7db1aebec5697af6d56a1a9",
+    "03_composition/foglar/012_013/p12w1-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "b5ef1d8df9ba571d74da1448db210a326ce41b62fdf18d74ff485721e5e20d69",
+    "03_composition/foglar/012_013/p21w1-daniel-petra-adela-spike-camp-girl-02.png": "66f896bc78d5a3ba257fc3a5e512cc29c3cf1c3b39f36558a42f576d048e4a1b",
+    "03_composition/foglar/012_013/p12w2-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "2cae1ceef9629c3f67b3b9fb28991eed8a4c19f6b62df56fb43d266c562adcb8",
+    "03_composition/foglar/012_013/p21w2-daniel-petra-adela-spike-camp-girl-02.png": "1530b46a20d605f50520de6de4bf7425ae0c215649892b358faf464dfef3a918",
+    "03_composition/foglar/012_013/p12w3-daniel-petra-adela-spike-camp-girl.png": "dd731f0117b046ee2149f2eb665b953f529aa5afaf4c338b52af72dc607a7e56",
+    "03_composition/foglar/012_013/p22w1-daniel-petra-adela-spike-camp-girl-02.png": "f74a07eaf380852de97b19923fdb66f84a65428b101eb9ab188a371b7c64a160",
+    "03_composition/foglar/012_013/p12w4-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "a9a9b91b2460ec38db68d7cda8ae434a6ec3c8dd1e8e11f2c5893b2b0b48684a",
+    "03_composition/foglar/012_013/p22w2-daniel-petra-adela-spike-02.png": "03e9f59257c69a0796e4172c47d367ad6778ac94257bdb1cf2dfdc2a1a9b369e",
+    "03_composition/foglar/012_013/p21w1-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "3afd611c6da87add03b0a8782d4bd62641a5430952b6fd1669e8e4028cbe59c6",
+    "03_composition/foglar/012_013/p21w2-daniel-petra-adela-spike-camp-girl-camp-listener-left-camp-listener-right.png": "931830f0643d10515cd999e07cfde64a3b1965eda0a058c0cdf7d0500153b5a6",
+    "03_composition/foglar/012_013/p22w1-daniel-petra-adela-spike-camp-girl-03.png": "b66f0ecdbfe2a7ee28417b98e4ecf9fee05bef3cbba931c1beb96025cabc526f",
+    "03_composition/foglar/012_013/p22w2-daniel-petra-adela-spike-03.png": "93c3d6ba178e2b8f7d2625ff21bb3bf82b0549fcd20f4ac554eb18f998479c61",
+    "04_objects/spike/foglar/canon-spike.png": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+    "04_objects/mistni-b/foglar/mistni-b-distinct-head-proposal-white-local08.png": "824df13581632d3ddbc1424bad95650af6ee1f5aa5a3dcf08010ea9e41d1df30",
+    "04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-white-local06.png": "bde971f37d6d6f03b0617dd846193b1b4dcb2caa571d93cf7549b57dc46b5500",
+    "04_objects/daniel/artdeco/basin.png": "030f4bf82a7e852e2ca93e9b14fd38d465cded4467cdf7c855c49edc85b5e1bf",
+    "04_objects/daniel/realistic/daniel.png": "39c3ea7395be20e131a726b7715e5f4fb42ec0310c48fda2cc44bcda16f1f1db",
+    "04_objects/daniel/realistic/daniel2.png": "6429583e6d7326f76dcb50400ab5f101ca445c81bc19ec26cc73b493efa4be28",
+    "04_objects/daniel/realistic/daniel3.png": "b9ad94b7f1ab50505fab11997bae5046fdf1e8764a6ef955b49a60a7d3f9bb31",
+    "04_objects/daniel/realistic/ewa.png": "639914424a944a07c4c5a4f037c20b99ac41cda30cbf44e339fb480610d24b80",
+    "04_objects/ewa/artdeco/curly.png": "c7f463ff2ef07121e6f7da262af90d40b68311b5a777e37002f519de1eaf1cf7",
+    "04_objects/ewa/artdeco/straight.png": "3c834725ab30d88a056fd7cf513d78da5d8528ff4b17fb0ad912efdf6742be44",
+    "04_objects/ewa/realistic/ewa1.png": "5893b036ea0ad02628c252681fb06d5c776f14d22303dddf5c88fc4f8a7d37b5",
+    "04_objects/ewa/realistic/ewa10.png": "6e27deae28e0d51fa09c8d0e6f7ca6909c900c0ab1f443e4afff1f25103f166d",
+    "04_objects/ewa/realistic/ewa11.png": "61a544888d02249cad69837f30068955a1bb2102735552d7ec54b5d91fa1e093",
+    "04_objects/ewa/realistic/ewa13.png": "6ac2de6243861d959dd6dcb428d84db3d133ae1dbdf1ab74c2b85ed779e72edf",
+    "04_objects/ewa/realistic/ewa14.png": "27ae46205197ec49deb02eaeeda46f30cabf20cb94c55e2e9cc6ca2304183c45",
+    "04_objects/ewa/realistic/ewa15.png": "6b3f49dc453a3c1bb5786a7e99306ff6431876fae1b8a32699b573a65d068912",
+    "04_objects/ewa/realistic/ewa16.png": "711a814379edb553d6e086d5c87bb86b797d628604be6575e9661d2eeb71d778",
+    "04_objects/ewa/realistic/ewa17.png": "029296996c8997b67b62b9de054d25241dc9b78e571d6181f785d38dd7eedcf0",
+    "04_objects/ewa/realistic/ewa18.png": "4e320da83bb295081c1befcb019d6376a8e7f5203ea0344697b5bf2929462667",
+    "04_objects/ewa/realistic/ewa19.png": "3cc5da73e9bacc21d1628e42950b9a2659c0f850cea93b9b28a69a4b6c27602a",
+    "04_objects/ewa/realistic/ewa2.png": "43d94ddd238f393b8214ceeeac480b2a96d1d2d62453f993d29f90bdb0f9dff7",
+    "04_objects/ewa/realistic/ewa20.png": "2c1545b7c60c5872cbf322d1c1775785aef6579fee67b6346ea7947c0aaf38c4",
+    "04_objects/ewa/realistic/ewa22.png": "ff24190f132335f14c53c40ab6c0e3a55f40860ee5ce0e0cafcc0c829c6a3cbb",
+    "04_objects/ewa/realistic/ewa23.png": "05dcdedf632f7a483dada38a4f4549db41527d8698640c3d35642e9fedfe09ed",
+    "04_objects/ewa/realistic/ewa24.png": "708f351d9bbdf1ec44a192a3d0d46354bec21a963364537606e7af2355107e76",
+    "04_objects/ewa/realistic/ewa25.png": "2b72d6fe0adf446213ff69813cf31d69f34ce04e4792780aae84c8275f44e1c4",
+    "04_objects/ewa/realistic/ewa26.png": "fafa774c6335c2f31734a3407f34479f9562c24f2d6f437df2ed98822d343104",
+    "04_objects/ewa/realistic/ewa27.png": "40125d94edb651ca7bc3552a3fd9ac78dd883c6cdaf519cb3f076c6ddd6c17d6",
+    "04_objects/ewa/realistic/ewa3.png": "c5e52a8aabcafcd5ed347497f71a815a077bec7494024ed3db9a0a957fb1c814",
+    "04_objects/ewa/realistic/ewa4.png": "df19820695fa3a83b4a7cc71a7b1408ff3b8586af5febe8dae49fe52474704ab",
+    "04_objects/ewa/realistic/ewa5.png": "f7ecdd8a6f38717cb5934493317469bce063d6ee208e1b3de98542922990883e",
+    "04_objects/ewa/realistic/ewa6.png": "1664a97f8f701101598a782063d90870b011d86f703fe5c854d5cd9b51f822fb",
+    "04_objects/ewa/realistic/ewa7.png": "657d97f0c0e16d95e8a31ef3adf940473d5ae8058be0b0c2dbd2093d765f41ce",
+    "04_objects/ewa/realistic/ewa8.png": "66fcaa7eb66ea630bd1d319016afe3e6de1016692b519958b14d34f2f8786474",
+    "04_objects/ewa/realistic/ewa9.png": "dc2a5ae1afb459627746a13e3922650d9fec0acb347efa2850eaee80318b1257"
+  },
+  "protected_other_subject_styles_and_sources": {},
+  "policy_paper_storage_pins_relocations_exact": true,
+  "existing_sampling_registry_records_unchanged": true,
+  "registry_and_usage_not_written_by_purge": true,
+  "concurrent_global_evidence_updates_preserved": true,
+  "history_preexisting_PNG_count": 0,
+  "history_directories_absent": true,
+  "final_bundled_read_only_audit": {
+    "summary": {
+      "preserve": 1,
+      "logical_PNGs": 1,
+      "physical_PNGs": 1,
+      "physical_logical_bytes": 809064
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "final_API_verification": [
+    {
+      "Objects_API_PNG_count": 1,
+      "canonical_native_HTTP": 200,
+      "sha256": "cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311",
+      "native_bytes_exact": true
+    }
+  ],
+  "new_model_calls": 0,
+  "new_local_art_operations": 0,
+  "snapshots_reintroduced": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "temporary_helpers_removed": true,
+  "documentation_updated": true,
+  "final_verification": "PASS"
+}

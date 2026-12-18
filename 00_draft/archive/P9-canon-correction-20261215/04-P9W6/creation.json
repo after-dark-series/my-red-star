@@ -1,0 +1,97 @@
+{
+  "id": "04-P9W6",
+  "window": "P9W6",
+  "subject": "daniel",
+  "members": [
+    "daniel"
+  ],
+  "target_layer": "P9W5-approved-three-layer-D",
+  "target_image": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+  "target_transform": {
+    "key": "P9W5-approved-three-layer-D",
+    "id": "P9W5-approved-three-layer-D",
+    "window": "P9W6",
+    "image": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+    "x": "730.666015625",
+    "y": "1651",
+    "scale": "0.6962890625",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Daniel — hotová samostatná tříčtvrteční vrstva"
+  },
+  "output": "04_objects/daniel/foglar/P9W6-daniel.png",
+  "arguments": "cache/codex/P9-canon-correction-20261215/04-P9W6/arguments.json",
+  "prompt_file": "prompts/P9-canon-correction-20261215/04-P9W6.txt",
+  "prompt_sha256": "0a61ed568f522a615d2ecacde78e48f288793e82be0eb82cc0b6a1a2da7c519a",
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/P9W5-Daniel-threequarter-regenerated-white-LOCAL01.png",
+      "sha256": "754e811c889799e9d4f9fa8501abbf68fd4d32e08dcb20ae6641adb693f93bc9",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 792873
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "bytes": 44080
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "status": "returned-visual-technical-failure",
+  "attempt_counted": true,
+  "submitted_utc": "2026-12-15T11:16:21.946531+00:00",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-422c9e90-6fde-4a24-9d84-66710988357e.png",
+  "native_output": "cache/codex/P9-canon-correction-20261215/04-P9W6/native01-unusable-dark-output.png",
+  "native_sha256": "ef6f2ad8cbae5e4390bbd26d9ddfcd904a30a0e04f34b5a77042508ba467e37a",
+  "native_bytes_unchanged": true,
+  "review": "RGB channels max 53/51/46; foreground is nearly black and unusable as white-filled ink character. Do not activate; not a new identity reference.",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "channel_extrema": [
+    [
+      0,
+      53
+    ],
+    [
+      0,
+      51
+    ],
+    [
+      0,
+      46
+    ],
+    [
+      0,
+      254
+    ]
+  ]
+}

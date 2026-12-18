@@ -1,0 +1,91 @@
+{
+  "key": "P9W5",
+  "page": 9,
+  "window": "P9W5",
+  "owner": "daniel",
+  "subject": "daniel",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+  "parent_sha256": "309c0ddffb5dee0f9ed58a15285a556892a5574b0027664242af92b656d4528f",
+  "parent_native_size": [
+    1152,
+    1365
+  ],
+  "old_layer": {
+    "key": "P9W5-daniel-medical-independent01-layer",
+    "id": "P9W5-daniel-medical-independent01-layer",
+    "window": "P9W5",
+    "image": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+    "x": "1035.67148302447",
+    "y": "1651.95915505802",
+    "scale": "0.519287770264108",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel",
+    "layersDisabled": "false"
+  },
+  "output": "04_objects/daniel/foglar/P9W5-daniel-own15-sparse-ink-native04.png",
+  "prompt": "prompts/P9-complete-own15-sparse-ink-2026-12-17/P9W5-Daniel-own15-sparse-ink-native04.txt",
+  "prompt_sha256": "94177d3ee7ee8f739aa55f5e79dc686ae82db00f9e6c91749e6d76afab62b7e3",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-1-P9W5-daniel-current-chest-hair-independent-native03.png",
+      "sha256": "309c0ddffb5dee0f9ed58a15285a556892a5574b0027664242af92b656d4528f",
+      "bytes": 816071,
+      "native_size": [
+        1152,
+        1365
+      ],
+      "role": "Actual immutable current independent Daniel native03 parent; exact pose/canvas/wardrobe/owned limbs and feet, not the older chest-hair/face master",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "bytes": 1405290,
+      "native_size": [
+        1344,
+        1536
+      ],
+      "role": "CURRENT OWN author-approved Daniel15 WHOLE+SAME HEAD native board,2 unscaled existing components; identity/adult ordinary build/chest-hair only, NOT pose/outfit/shoes",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/daniel/foglar/Daniel-approved15-own-head-native-crop01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-complete-own15-sparse-ink-2026-12-17/inputs/P9W5-4-Daniel-approved15-own-head-native-crop01.png",
+      "sha256": "a0d26e986bd96925d546afdce69181d769b0fe71d2624e185844ec82b523a680",
+      "bytes": 100468,
+      "native_size": [
+        260,
+        275
+      ],
+      "role": "SAME OWN author-approved native head from current avatar15; own identity only, not a head paste or frontal expression",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "author_request": "Ok dokončí celou stránku",
+  "specific_action": "He STANDS BAREFOOT with exactly the same head angle toward the talking nurse at IMAGE LEFT, own full legs/feet/weight/pelvis position as source. Bare chest, SAME FULLY OPAQUE WHITE BRIEFS remaining ON with ONLY the same small anatomical RIGHT OUTER HIP tear (IMAGE LEFT); central front/rear coverage intact and opaque. Ignore reference2's black shorts/canvas shoes. RIGHT injured arm crosses his own chest and its RIGHT hand holds his own LEFT shoulder. Clean LEFT arm hangs alongside his clean LEFT thigh and its EMPTY LEFT hand is fully connected and readable; it is NOT supporting a bench in this standing scene. Two owned complete arms/two distinct hands. No borrowed nurse fingers, shorts, prop, bench or other person. Do not remove underwear or add exposure, larger tears or genital detail. Ordinary nonsexual medical care of an18adult.",
+  "current_own_canon15_used": true
+}

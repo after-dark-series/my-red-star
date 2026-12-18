@@ -1,0 +1,33 @@
+{
+  "task": "P19W2-Adela-swimsuit-underwater-angle-variants-2026-12-13",
+  "variant": {
+    "id": "03",
+    "slug": "opposite-high-side-no-hat-stem",
+    "title": "Opačná horní strana, bez klobouku, se stéblem",
+    "direction": "KAMERA03: JINÝ VYSOKÝ ŠIKMÝ POHLED ZE SHORA přibližně65–70° dolů z OPAČNÉ DLOUHÉ STRANY vany než obvyklé předchozí záběry. Hlava promítnutá vpravo nahoře, nohy vlevo dole; není to jen zrcadlení obrazu, jde o novou prostorově správnou kameru. Vlastní LEVÝ kotník a náramek nesmějí změnit anatomickou stranu. Celé plnější nohy i vlastní plavky jasně viditelné pod čirou vodou. BEZ KLOBOUKU NA HLAVĚ; v koutku úst JEDNO tenké stéblo obilí s malým klasem. Jeden slamák na suché přepravce.",
+    "prompt_file": "prompts/P19W2-Adela-swimsuit-underwater-angle-variants-2026-12-13/03-opposite-high-side-no-hat-stem.txt"
+  },
+  "method": "builtin image_gen fresh generate",
+  "requested_builtin_requests_this_variant": 1,
+  "submitted_direct_file_uses": 3,
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "DIRECT current own WHOLE Adela member only, THIRD from LEFT",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own approved HEAD",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c"
+    }
+  ],
+  "old_scene_or_candidate_used_as_input": false,
+  "author_direction": "New clothed swimsuit variants, body visibly under clear water, own thicker thighs/calves and narrow hips, different high angles/hat/stem combinations.",
+  "page_placement": "UNPLACED review series; live page/canon unchanged"
+}

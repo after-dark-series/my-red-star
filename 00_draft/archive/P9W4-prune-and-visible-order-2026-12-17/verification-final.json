@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "removed_XML_nodes": 23,
+  "target_page": "02_pages/page12.xml",
+  "target_window": "P12W1",
+  "remaining_window_nodes": 20,
+  "current_artwork": [
+    "Pozadí",
+    "Petra",
+    "Zdravotnice",
+    "Daniel"
+  ],
+  "deleted_PNGs": 12,
+  "deleted_bytes": 24064910,
+  "retained_shared_or_selected_PNGs": 7,
+  "removed_catalog_entries": 26,
+  "trimmed_obsolete_catalog_usage_rows": 5,
+  "retired_lineage_image_nodes": 11,
+  "removed_unused_quality_records": 16,
+  "page_full_RGBA_exact": true,
+  "page_RGBA_sha256": "067f01ec3fc28403356ca183247a8618c0db0a4f53296a1889813b04cc542840",
+  "all_prior_RAW_snapshots_exact": true,
+  "all_remaining_render_nodes_geometry_order_exact": true,
+  "current_Composition_selection_exact": true,
+  "all_other_current_and_deferred_page_XML_exact": true,
+  "raster_registry_byteexact": true,
+  "MODEL_calls": 0,
+  "new_raster_archives": 0,
+  "tests": {
+    "backend_and_browser_cache": "22 tests PASS",
+    "JS_syntax": "PASS"
+  },
+  "browser_QA": {
+    "url": "http://my-red-star.localhost/iphone/page/12/window/1/layers?style=foglar",
+    "viewport": "390x844 Chrome, reset after test",
+    "main_cards": [
+      "Pozadí",
+      "Petra",
+      "Zdravotnice",
+      "Daniel"
+    ],
+    "inactive_toggle_removed": true,
+    "toolbar": "Pořadí vrstev, selector and Dozadu/Dopředu at top of screen",
+    "toolbar_rectangle": {
+      "x": 2,
+      "y": 54,
+      "width": 386,
+      "height": 66.59375
+    },
+    "button_height_px": 44,
+    "move": "select Daniel, click Dozadu: 4.Daniel -> 3.Daniel, Zdravotnice -> 4",
+    "reset": "Zrušit změny restored original order; no saved test reorder",
+    "styles_scripts": "content-hash URLs force latest workspace code on reload"
+  },
+  "live_references_to_deleted_PNGs": 0,
+  "original_requested_window": "P9W4, moved concurrently by authorized repagination to P12W1; newest layout preserved",
+  "shared_kept": [
+    {
+      "source": "04_objects/frames/storyboard/rectangle-03.png",
+      "uses": [
+        "02_pages/deferred/swimming-invitation/page6.xml:layer@image",
+        "02_pages/page1.xml:layer@image",
+        "02_pages/page10.xml:layer@image",
+        "02_pages/page11.xml:layer@image",
+        "02_pages/page12.xml:layer@image",
+        "02_pages/page13.xml:layer@image",
+        "02_pages/page14.xml:layer@image",
+        "02_pages/page15.xml:layer@image",
+        "02_pages/page16.xml:layer@image",
+        "02_pages/page2.xml:layer@image",
+        "02_pages/page3.xml:layer@image",
+        "02_pages/page4.xml:layer@image",
+        "02_pages/page6.xml:layer@image",
+        "02_pages/page7.xml:layer@image",
+        "02_pages/page8.xml:layer@image",
+        "02_pages/page9.xml:layer@image"
+      ]
+    },
+    {
+      "source": "04_objects/tent/foglar/P3W4-tent-02.png",
+      "uses": [
+        "02_pages/deferred/swimming-before-Spike-disappearance/page10.xml:object@source"
+      ]
+    },
+    {
+      "source": "04_objects/bublina/foglar/P3W4-bublina-02.png",
+      "uses": [
+        "02_pages/page12.xml:layer@image"
+      ]
+    },
+    {
+      "source": "03_composition/foglar/008_009/P9W4-Daniel-adopted-chest-hair-native01-white-base-LOCAL01.png",
+      "uses": [
+        "02_pages/page12.xml:generation@output",
+        "02_pages/page12.xml:selected@source"
+      ]
+    },
+    {
+      "source": "04_objects/tent/foglar/P5W4-tent-08.png",
+      "uses": [
+        "02_pages/deferred/swimming-ban/page8.xml:layer@image",
+        "02_pages/deferred/swimming-ban/page8.xml:object@source",
+        "02_pages/page19.xml:layer@image",
+        "02_pages/page19.xml:object@source",
+        "02_pages/page20.xml:object@source",
+        "retained deterministic white-base parent: 04_objects/tent/foglar/P5W4-tent-08-white-base-LOCAL01.png"
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/P7W6-Petra03-canonical-skirt-empty-hands-independent-white-LOCAL01.png",
+      "uses": [
+        "02_pages/page19.xml:layer@image",
+        "02_pages/page19.xml:object@source"
+      ]
+    },
+    {
+      "source": "04_objects/backgrounds/neutral/paper-white.png",
+      "uses": [
+        "02_pages/deferred/P8-hidden-after-P7-compaction-2026-12-06/page8.xml:layer@image",
+        "02_pages/deferred/second-check/page17.xml:layer@image",
+        "02_pages/deferred/swimming-ban/page8.xml:layer@image",
+        "02_pages/deferred/swimming-invitation/page6.xml:layer@image",
+        "02_pages/page1.xml:layer@image",
+        "02_pages/page13.xml:layer@image",
+        "02_pages/page15.xml:layer@image",
+        "02_pages/page17.xml:layer@image",
+        "02_pages/page18.xml:layer@image",
+        "02_pages/page19.xml:layer@image",
+        "02_pages/page20.xml:layer@image",
+        "02_pages/page21.xml:layer@image",
+        "02_pages/page22.xml:layer@image",
+        "02_pages/page23.xml:layer@image",
+        "02_pages/page55.xml:layer@image",
+        "02_pages/page6.xml:layer@image",
+        "02_pages/page8.xml:layer@image",
+        "02_pages/page9.xml:layer@image"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "task": "p12w2-daniel20-2026-12-18",
+  "stage": "final-independent-Daniel-from-illustrated-storyboard",
+  "page": 12,
+  "window": 2,
+  "layer_key": "P9W5-daniel-black-hair05-active",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18, vpravo stojí bosý bez košile, trup mírně natočený doleva; hledí na zdravotnici a mluví. Neprůhledné bílé slipy s jediným malým roztržením na pravém vnějším boku, střed plně zakrytý. Pravá poraněná paže šikmo přes hruď, pravá dlaň na vlastním levém rameni; čistá levá paže volně visí s prázdnou dlaní. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.",
+    "storyboard": {
+      "width": 1055,
+      "height": 1491,
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1055,
+          "height": 1491,
+          "pose": "standing",
+          "facing": "front"
+        }
+      ],
+      "image": "04_objects/daniel/storyboard/p12w2-daniel.png"
+    }
+  },
+  "exported_manifest": "cache/creation-inputs/3adbcb1f90630b81570094f496a1ebe850b9b334d7d1dd13293da1c0864f35f5/generation-inputs.json",
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p12w2-daniel.png",
+  "actual_parent_sha256": "b212577a8a5cf2d8e90f9b8aeb9a07d8afc7acd0bb294b30165c4f61996b4e7f",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/94f3ba5647fd1f2ac9dc37c9177fb087d99ba8f41abfe39cd390cc62d140229a/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w2-daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "b212577a8a5cf2d8e90f9b8aeb9a07d8afc7acd0bb294b30165c4f61996b4e7f",
+      "bytes": 1057186,
+      "native_size": [
+        1055,
+        1491
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w2-daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p12w2-daniel20-2026-12-18/inputs/final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nDaniel, dospělý18, vpravo stojí bosý bez košile, trup mírně natočený doleva; hledí na zdravotnici a mluví. Neprůhledné bílé slipy s jediným malým roztržením na pravém vnějším boku, střed plně zakrytý. Pravá poraněná paže šikmo přes hruď, pravá dlaň na vlastním levém rameni; čistá levá paže volně visí s prázdnou dlaní. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Přirozené dospělé proporce, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL OUTPUT: ONE independent fictional ADULT18 Daniel character layer, genuine TRANSPARENT background (no bench, room, other people, text, frame or floor shadow). Internal skin and clothes remain opaque WHITE/BLACK; the space outside his silhouette and the gaps are truly transparent. No visible halo or rectangular backdrop. Follow this actual edited illustrated storyboard: complete standing adult on FAR RIGHT of portrait canvas, broad empty LEFT area, mild three-quarter turn toward imageLEFT. Keep entire hair, both hands and both bare feet INSIDE the canvas. Natural adult slim soft body, realistic head/body ratio and naturally long thighs/shins; no giant cartoon head, muscular idealization or elongated torso over short legs. One coherent drawing, do not stretch isolated parts.\nHis head is raised and turned toward imageLEFT to address the offscreen seated nurse; eyes OPEN looking left, mouth slightly OPEN mid-speech. Preserve own20 face, thick BLACK rectangular glasses and dark loose waves. Economical facial lines.\nARMS: anatomical RIGHT upper arm on imageLEFT bears old dry scuffs; RIGHT elbow bent beside waist, RIGHT forearm passes diagonally UP across chest. RIGHT palm rests ON TOP/FRONT OF HIS OWN LEFT SHOULDER on imageRIGHT, fingers naturally draping over that shoulder. Clean LEFT arm on imageRIGHT hangs naturally DOWN beside body; LEFT wrist and EMPTY relaxed palm/fingers fully visible inside right canvas edge. TWO complete own arms and TWO hands. No object in either hand, no bench support or elbow cradling, no missing arm, duplicated hand, borrowed nurse limb or pasted parts.\nWARDROBE: both feet bare, current opaque WHITE briefs like storyboard. Preserve ONE small existing tear ONLY at the anatomical RIGHT outer hip on imageLEFT; keep the entire central front panel opaque and intact, ordinary covered underwear. No other hole, garment removal, transparency or additional exposed anatomy. Do NOT copy avatar's black shorts or shoes. No detached clothing, towel, held item, heap or props in this asset.\nOld dry abrasions only on anatomical RIGHT shoulder/arm/flank/front thigh/knee/shin where visible; LEFT clean. Fine crisp BLACK chest hairs mainly sternum and close to BOTH nipples, sparse elsewhere and broad WHITE pectoral planes like exact own20; no broad furry wings, faded gray hair or repeated C/U honeycomb. Small flat unobtrusive nipple marks.\nOriginal tent_ink economical variable pen, broad white planes, sparse short directional hatches at overlaps. Quiet solid BLACK hair with white cuts; WHITE brief cloth with simple seams and a few restrained fold lines. Absolutely no lettering, words, signatures, repeated logo-like marks, watermark-like texture or decorative motifs anywhere. No cellular mesh, engraving or photorealistic shading. Neutral RGB black/white only, no cream/sepia/paper tint; book's shared paper filter applied separately. One coherent whole native drawing. Current finished Foglar and all old snapshot history are NOT attached; this fresh artwork uses only this actual illustrated storyboard, concise draft, full tent_ink and OWN20 avatar.",
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/foglar/p12w2-daniel-02.png",
+  "old_finished_person_attached": false,
+  "status": "generated-working-P12W2-page-completion",
+  "sha256": "063eec774b9903af0a5ad08f5b291127eeaf7b445e4f609095aceb77f7f1fb79",
+  "native_size": [
+    1055,
+    1491
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "alpha_bbox": [
+    98,
+    12,
+    1046,
+    1465
+  ],
+  "native_samples_RGBA": {
+    "(0, 0)": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "(50, 500)": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "(100, 600)": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "(500, 700)": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "(1023, 500)": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "(20, 1100)": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-f8cfb2c7-cfba-4fc3-980a-90cd2e689d4c.png",
+  "direct_input_files": 3,
+  "native_components": 3,
+  "native_bytes_alpha_immutable": true,
+  "resampling_pixel_alpha_edit_headpaste": false,
+  "qualitative_QA": "One independent standing adult Daniel, speaking to imageLEFT with open eyes and slightly open mouth. RIGHT palm rests on his OWN LEFT shoulder; clean LEFT arm hangs freely with EMPTY relaxed hand. Two complete own arms/hands, BOTH full bare feet. Opaque WHITE briefs with ONE small existing tear only on RIGHT outer hip, entire central front opaque/intact; no removed clothing or props in this asset. Ordinary slim soft adult body and natural leg/head proportions, own20-guided face/glasses/waves, fine BLACK centre/periareolar hair, sparse broad pectoral planes and economical directional ink hatches. Old RIGHT scuffs only. Qualitative visual continuity, not calibrated dimensions or exact edited-body pixels. Native RGBA and alpha retained exactly without normalization. Changed returned canvas is registered only with ONE uniform whole-object XML scale/XY; no bitmap stretch, crop, resampling, alpha edit or headpaste.",
+  "exact_new_pixels_author_approved": false,
+  "whole_object_XML_registration": {
+    "x": 593.6788057185369,
+    "y": 1312.4967683911652,
+    "scale": 0.7373189150061318,
+    "old": {
+      "key": "P9W5-daniel-black-hair05-active",
+      "id": "P9W5-daniel-black-hair05-active",
+      "window": "P12W2",
+      "image": "04_objects/daniel/foglar/p12w2-daniel.png",
+      "x": "560.03313695132",
+      "y": "1284.9620573864",
+      "scale": "0.76295417529608",
+      "anchor": "top_left",
+      "kind": "panel",
+      "disabled": "false",
+      "label": "Daniel",
+      "layersDisabled": "false"
+    },
+    "new_native_size": [
+      1055,
+      1491
+    ],
+    "method": "ONE uniform whole-object scale/XY from observed mouth and floor height; no production bitmap change",
+    "observed_native_landmarks": {
+      "old_mouth": [
+        766,
+        240
+      ],
+      "new_mouth": [
+        747,
+        211
+      ],
+      "old_floor_y": 1448,
+      "new_floor_y": 1461
+    },
+    "landmarks_qualitative_not_calibrated": true
+  },
+  "composition_snapshot_history_retained": false
+}

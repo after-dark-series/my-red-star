@@ -1,0 +1,95 @@
+{
+  "key": "P4W2-spike-own-canon02",
+  "window": "P4W2",
+  "page": 4,
+  "owner": "spike",
+  "subject": "spike",
+  "unit": "spike-bike",
+  "sourcekey": "P4W2-spike-petra-bike",
+  "source": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+  "instruction": "JEN vlastní Spike A JEDNO JEHO CELÉ KOLO. Vynech celou Petru a její vlastní ruce/oděvy/batoh/nohy; všechny skutečně viditelné Spikeovy vlastní končetiny, jeho batoh a jeho celé kolo s otevřenými výplety zůstanou v původní přesné poloze. Jeho vlastní paže/ruce a celé kolo zůstávají spojené v jednom objektu. Nově pokračuj jen v drobných překrytých částech Spikeova těla/kola jako souvislé kresbě, neměň pózu nebo úhel kola. Žádná další žena, zem či vlak.",
+  "old_layer_key": "P4W2-spike-petra-bike-decomposed",
+  "actual_MODEL_parent": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+  "parent_sha256": "d57356aabc50ada25dc916cd2a88e86843633b7a9d5b4e11bdd7e7e6e78214ee",
+  "parent_native_size": [
+    1544,
+    1019
+  ],
+  "output": "04_objects/spike/foglar/P4W2-spike-bike-own-canon-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-spike-own-canon02.txt",
+  "prompt_sha256": "4945116ca89459a4e434081a7af3d80d0ef1446e3ed2c0d349730dac04bb21d7",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-spike-own-canon02-1-P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+      "sha256": "d57356aabc50ada25dc916cd2a88e86843633b7a9d5b4e11bdd7e7e6e78214ee",
+      "bytes": 525342,
+      "native_size": [
+        1544,
+        1019
+      ],
+      "role": "Actual EDIT parent: isolated one-person or explicitly split connected group, pose/grid/contacts ONLY",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-spike-own-canon02-2-Spike-own-approved-WHOLE-native-crop.png",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "role": "OWN approved whole reference: own identity/proportions/hairstyle, not pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-spike-own-canon02-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN only, no its people or setting",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-spike-own-canon02-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "bytes": 54263,
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "OWN exact approved native HEAD emphasis only, not a head-paste insert",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "f2550d06cadd270a6a2e2bf856439995da80c6854b6a36f5f5e65f4e8c986e25",
+  "native_size": [
+    1540,
+    1021
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-5daca7b0-a291-459e-b61c-03afbc61d38a.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

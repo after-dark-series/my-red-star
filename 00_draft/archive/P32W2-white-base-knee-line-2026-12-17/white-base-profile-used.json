@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "my-red-star-neutral-ink-v1",
+  "scope": "layered-monochrome-pen-ink",
+  "keep_dark_up_to": 96,
+  "white_point": 240,
+  "channels": "max-RGB to neutral gray with recorded cleaning white-base LUT",
+  "white_fill_RGB": [
+    255,
+    255,
+    255
+  ],
+  "alpha_policy": "preserve-byteexact",
+  "native_grid": "preserve-no-resampling",
+  "paper_filter": {
+    "source": "04_objects/backgrounds/foglar/paper-warm.png",
+    "blend_mode": "multiply",
+    "scope": "one shared page layer after assembly, excluded from LOCAL context"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "petra",
+  "stage": "illustrated-storyboard",
+  "page": 18,
+  "window": 2,
+  "owner": "petra",
+  "draft": "Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.",
+  "prompt": "Create a real simplified illustrated storyboard for ONE independent petra unit. Image1 is its OWN current canonical reference, identity/body/hair or empty architecture only, NOT a pose substitute. Image2 is FULL original tent_ink technique only: economical black pen, broad white planes, sparse short directional hatching. Do not borrow the people or scene from the style image.\nONE complete adult18 Petra standing on LEFT, three-quarter/profile facing RIGHT toward an offscreen seated man. Own light waves, front curl and LOW ponytail, own clean smooth oval face without beard-like marks. White two-pocket blouse with rolled sleeves, dark neckerchief with two tails, dark belt and opaque A-line skirt, white canvas lace-up shoes. TWO own complete arms and bare hands relaxed empty at sides; no held garment or other props. Closed mouth, restrained attentive expression, eyes RIGHT slightly down. Layout on logical1254 square: hair top around(240,200), eyes(270,280), skirt hem around y850, feet(200,1210) and(310,1210). Figure mainly x140..355. Do not copy avatar front-facing pose.\nConcise draft: Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.\nThis must be a real coherent illustrated drawing with concrete natural adult anatomy, visible hands/limbs/clothes/props, not a stick figure, joints, boxes or geometry diagram. Plain neutral WHITE background; no paper tint, gray wash, border, letters, measurement marks or floor shadow. No other people or environment in this character asset. Keep all requested object positions relative to a SQUARE canvas and leave other areas blank. Layout coordinates above are a 1254 x 1254 logical grid only. REQUESTED NATIVE PNG 2428 x 2428 px, requested print 600 PPI, square1:1 aspect; draw detail natively, no upscaling, resampling, stretching, head paste or local normalization. Actual returned native pixels and print placement will be measured separately; 600PPI is a request, not proof. No old finished scene, history, old posed person or rendered page is attached.",
+  "inputs": [
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/canon-petra.png",
+      "role": "OWN current canonical identity/body only",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/tent_ink.png",
+      "role": "FULL original tent_ink pen technique only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false,
+  "output": "04_objects/petra/storyboard/p18w2-petra-10.png",
+  "native_sha256": "e76d345c9f340fe5695a982c3e748f8540294594cd99196a83eaee591c372c0d",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-9d0930a8-4e0f-46a2-9bdf-5fa37d922279.png",
+  "native_bytes_alpha_immutable": true,
+  "exact_new_pixels_author_approved": false,
+  "status": "generated-for-visual-review"
+}

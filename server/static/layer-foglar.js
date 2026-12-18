@@ -1,5 +1,5 @@
 'use strict';
-// One saved layer is the binding reference. Generation and explicit selection
+// The saved draft/storyboard is the generation recipe. Generation and explicit selection
 // are separate operations; reconnecting never repeats a paid request.
 function layerFoglarControls(workspace, url, getState, blocked, refresh, message) {
   const dialog = workspace.querySelector('[data-layer-foglar-review]');
@@ -61,7 +61,7 @@ function layerFoglarControls(workspace, url, getState, blocked, refresh, message
     const current = latest(key);
     if (current?.status === 'ready') { show(current); return; }
     if (jobs.some(job => job.status === 'running')) return;
-    busy = true; controls(); message('Spouštím převod vybrané vrstvy do Foglaru…');
+    busy = true; controls(); message('Generuji vrstvu z draftu a storyboardu…');
     try {
       const result = await read(await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({revision: getState().revision, key})}));
@@ -105,11 +105,11 @@ function layerFoglarControls(workspace, url, getState, blocked, refresh, message
       button.hidden = !layer.foglar_conversion;
       button.disabled = locked || busy || !ready || jobs.some(job => job.status === 'running');
       button.textContent = pending ? 'Foglar · generuje se…' : review ? 'Zobrazit návrh Foglar'
-        : failed ? 'Zkusit převod znovu' : 'Storyboard do Foglaru';
+        : failed ? 'Zkusit převod znovu' : layer.creation ? 'Generovat z draftu' : 'Storyboard do Foglaru';
       button.setAttribute('aria-label', button.textContent + ' · ' + layer.name);
       button.title = failed ? job.error
         : locked ? 'Nejdřív ulož nebo zruš změny vrstev.' : review ? 'Prohlédnout nový návrh před použitím.'
-          : 'Placený převod tohoto PNG. Výsledek nejdřív nabídne k prohlédnutí.';
+          : layer.creation ? 'Placená nová kresba z draftu, storyboardu, stylu a vlastního avatara. Výsledek nejdřív nabídne k prohlédnutí.' : 'Placený převod tohoto PNG. Výsledek nejdřív nabídne k prohlédnutí.';
       let feedback = button.parentElement.querySelector('[data-layer-foglar-feedback]');
       if (!feedback) {
         feedback = document.createElement('p'); feedback.dataset.layerFoglarFeedback = '';

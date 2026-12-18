@@ -1,0 +1,379 @@
+{
+  "scope": "No source-art or page XML edits by this cleanup. Existing pending repository work is committed as requested; full suites are reported accurately, without changing artwork or legacy contracts merely to satisfy tests.",
+  "projects": {
+    "my-red-star": {
+      "source_files_verified": 1545,
+      "all_source_hashes_exact": true,
+      "source_hash_mismatches": [],
+      "all_page_xml_count": 61,
+      "tests": {
+        "tests.log": {
+          "sha256": "9c175d78ccc348c35f81a3e1c52c1f347c8a8eb6a3f8bb85b5e704499428142b",
+          "suite_results": [
+            "Ran 192 tests in 2.294s",
+            "OK",
+            "Ran 22 tests in 0.370s",
+            "OK",
+            "Ran 162 tests in 10.783s",
+            "OK",
+            "Ran 93 tests in 11.636s",
+            "FAILED (failures=419, errors=61)"
+          ],
+          "failing_test_names": [
+            "ERROR: test_every_window_can_attach_its_reference_images",
+            "ERROR: test_window_catalog_ids_and_python_png_paths_resolve",
+            "FAIL: test_every_window_can_attach_its_reference_images",
+            "FAIL: test_window_catalog_ids_and_python_png_paths_resolve"
+          ]
+        },
+        "remaining-tests.log": {
+          "sha256": "d51940448ba35e9397a8cab31b4147766399e712dffdca60b6ccb32f7b029cf2",
+          "suite_results": [
+            "Ran 162 tests in 14.057s",
+            "OK",
+            "Ran 468 tests in 189.322s",
+            "FAILED (failures=10)"
+          ],
+          "failing_test_names": [
+            "FAIL: test_add_and_remove_maintain_decomposition_and_clear_incoming_relationships",
+            "FAIL: test_api_contains_documented_operations",
+            "FAIL: test_carousel_concurrent_xml_edit_is_retained",
+            "FAIL: test_carousel_generation_appends_inactive_variant_preserving_originals",
+            "FAIL: test_concurrent_output_is_never_overwritten",
+            "FAIL: test_server_and_restart_delegate_loaded_environment_and_propagate_failure",
+            "FAIL: test_server_explicit_environment_wins"
+          ]
+        }
+      },
+      "additional_ignored_source_files_explicitly_versioned": [
+        "03_composition/foglar/018_019/barn-tub-original-foreground-interior-background-edit-native01.png",
+        "04_objects/bubbles/foglar/workday-scarf-zavri-oci-geometry89.png",
+        "04_objects/bublina/foglar/p7w4-waiting-petra-first-04.svg",
+        "04_objects/bublina/foglar/p7w4-waiting-spike-04.svg",
+        "04_objects/bublina/foglar/p7w4-waiting-petra-last-04.svg",
+        "04_objects/petra/foglar/p4w2-petra.png",
+        "04_objects/backgrounds/source/csd-354.195-vsudybylka-operator-reference.jpg",
+        "04_objects/backgrounds/source/m262-0-cd-technical-reference.jpg",
+        "04_objects/frames/storyboard/p2-six-window-wide-frame-native71.png",
+        "04_objects/frames/storyboard/p2-six-window-tall-frame-native71.png",
+        "05_masks/adela/foglar/p18w1-adela-briefs-effective-native03.png",
+        "05_masks/adela/foglar/p18w1-adela-arm-contour-restore-native04.png",
+        "05_masks/adela/foglar/p18w1-adela-briefs-protected-native03.png",
+        "05_masks/adela/foglar/p18w1-adela-right-thigh-line-protected-native05.png",
+        "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-target-native06.png",
+        "05_masks/adela/foglar/p18w1-adela-briefs-target-native03.png",
+        "05_masks/adela/foglar/p18w1-adela-right-thigh-line-effective-native05.png",
+        "05_masks/adela/foglar/p18w1-adela-arm-contour-effective-native04.png",
+        "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-effective-native06.png",
+        "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-protected-native06.png",
+        "05_masks/adela/foglar/p18w1-adela-right-thigh-line-target-native05.png",
+        "05_masks/daniel/foglar/p7w3-lower-hems-target-native03.png",
+        "05_masks/daniel/foglar/p7w3-lower-hems-protected-native03.png",
+        "05_masks/daniel/foglar/p7w3-lower-hems-effective-native04.png",
+        "05_masks/daniel/foglar/p7w3-lower-hems-protected-native04.png",
+        "05_masks/daniel/foglar/p7w3-lower-hems-effective-native03.png",
+        "05_masks/daniel/foglar/p7w3-upper-waist-target-native02.png",
+        "05_masks/daniel/foglar/p7w3-upper-waist-protected-native02.png",
+        "05_masks/daniel/foglar/p7w3-upper-waist-effective-native02.png"
+      ],
+      "non_source_finder_metadata_not_versioned": [
+        "04_objects/.DS_Store",
+        "04_objects/daniel/.DS_Store",
+        "04_objects/mistni-a/.DS_Store",
+        "04_objects/adela/.DS_Store",
+        "04_objects/petra/.DS_Store",
+        "04_objects/daniel/storyboard/.DS_Store"
+      ],
+      "print_gate": {
+        "result": "failed",
+        "details_sha256": "30900efb4e3a1a5a212b55267cf2452780152c3a51c2c60ca74362e2d6a1be3b",
+        "notes": "Existing work includes low-PPI lettering and legacy aliases in protected-retained documents that the staged gate cannot resolve. One missing staged source p4w2-petra.png is now explicitly added. No art, protected page, sampling claims or print policy altered by cleanup.",
+        "error_count": 31,
+        "errors": [
+          "Unknown XML fields on layout: {'targetWindowsPerPage', 'approvedThroughPage', 'firstSpread', 'frame'}",
+          "02_pages/page1.xml: P1W2-backpacks07-Petra-balloon: 287.1 DPI < 300",
+          "02_pages/page1.xml: P1W2-backpacks07-Petra-text: 286.4 DPI < 300",
+          "02_pages/page1.xml: P1W2-backpacks07-Spike-balloon: 287.3 DPI < 300",
+          "02_pages/page1.xml: P1W2-backpacks07-Spike-text: 287.0 DPI < 300",
+          "02_pages/page1.xml: P1W3-backpacks02-Daniel-balloon: 287.2 DPI < 300",
+          "02_pages/page1.xml: P1W3-backpacks02-Daniel-text: 286.4 DPI < 300",
+          "02_pages/page1.xml: P1W3-backpacks02-Adela-balloon: 287.0 DPI < 300",
+          "02_pages/page1.xml: P1W3-backpacks02-Adela-text: 287.5 DPI < 300",
+          "02_pages/page13.xml: P9W1-approved-white-lettering-roof: 191.4 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Daniel-balloon: 287.1 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Daniel-text: 287.2 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Petra-balloon: 287.3 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Petra-text: 286.4 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Spike-balloon: 286.8 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Spike-text: 287.1 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Adela-balloon: 287.0 DPI < 300",
+          "02_pages/page2.xml: P1W4-before-loan10-Adela-text: 286.3 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-adela-question-bubble01: 286.9 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-adela-question-text01: 286.8 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-daniel-answer-bubble01: 287.2 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-daniel-answer-text01: 287.2 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-spike-offscreen-bubble01: 286.9 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-spike-offscreen-text01: 286.4 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-adela-answer-bubble01: 286.8 DPI < 300",
+          "02_pages/page3.xml: P3W1-studies-adela-answer-text01: 286.6 DPI < 300",
+          "02_pages/page4.xml: 04_objects/petra/foglar/p4w2-petra.png: PNG není v kontrolované verzi Gitu (git add).",
+          "02_pages/page6.xml: P5W2-sound-prask-text: 278.6 DPI < 300",
+          "02_pages/protected-retained/second-check.xml: 04_objects/tent/foglar/P8W3-tent-06.png: PNG není v kontrolované verzi Gitu (git add).",
+          "02_pages/protected-retained/swimming-before-Spike-disappearance.xml: 04_objects/spike/foglar/P9W2-group-05B-01.png: PNG není v kontrolované verzi Gitu (git add).",
+          "02_pages/protected-retained/swimming-invitation.xml: 04_objects/bublina/foglar/P4W4-bublina-06.png: PNG není v kontrolované verzi Gitu (git add)."
+        ]
+      },
+      "git_index_spelling_aligned_to_existing_filesystem": [
+        {
+          "index_before": "03_composition/foglar/018_019/Barn-tub-original-foreground-interior-background-edit-native01.png",
+          "index_after": "03_composition/foglar/018_019/barn-tub-original-foreground-interior-background-edit-native01.png"
+        },
+        {
+          "index_before": "04_objects/bubbles/foglar/Workday-scarf-Zavri-oci-geometry89.png",
+          "index_after": "04_objects/bubbles/foglar/workday-scarf-zavri-oci-geometry89.png"
+        },
+        {
+          "index_before": "04_objects/bublina/foglar/P7W4-waiting-petra-first-04.svg",
+          "index_after": "04_objects/bublina/foglar/p7w4-waiting-petra-first-04.svg"
+        },
+        {
+          "index_before": "04_objects/bublina/foglar/P7W4-waiting-spike-04.svg",
+          "index_after": "04_objects/bublina/foglar/p7w4-waiting-spike-04.svg"
+        },
+        {
+          "index_before": "04_objects/bublina/foglar/P7W4-waiting-petra-last-04.svg",
+          "index_after": "04_objects/bublina/foglar/p7w4-waiting-petra-last-04.svg"
+        },
+        {
+          "index_before": "04_objects/petra/foglar/P4W2-petra.png",
+          "index_after": "04_objects/petra/foglar/p4w2-petra.png"
+        },
+        {
+          "index_before": "04_objects/backgrounds/source/CSD-354.195-Vsudybylka-operator-reference.jpg",
+          "index_after": "04_objects/backgrounds/source/csd-354.195-vsudybylka-operator-reference.jpg"
+        },
+        {
+          "index_before": "04_objects/backgrounds/source/M262-0-CD-technical-reference.jpg",
+          "index_after": "04_objects/backgrounds/source/m262-0-cd-technical-reference.jpg"
+        },
+        {
+          "index_before": "04_objects/frames/storyboard/P2-six-window-wide-frame-native71.png",
+          "index_after": "04_objects/frames/storyboard/p2-six-window-wide-frame-native71.png"
+        },
+        {
+          "index_before": "04_objects/frames/storyboard/P2-six-window-tall-frame-native71.png",
+          "index_after": "04_objects/frames/storyboard/p2-six-window-tall-frame-native71.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-briefs-effective-native03.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-briefs-effective-native03.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-arm-contour-restore-native04.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-arm-contour-restore-native04.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-briefs-protected-native03.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-briefs-protected-native03.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-right-thigh-line-protected-native05.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-right-thigh-line-protected-native05.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-target-native06.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-target-native06.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-briefs-target-native03.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-briefs-target-native03.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-right-thigh-line-effective-native05.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-right-thigh-line-effective-native05.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-arm-contour-effective-native04.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-arm-contour-effective-native04.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-effective-native06.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-effective-native06.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-confirmed-thigh-torso-arc-protected-native06.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-confirmed-thigh-torso-arc-protected-native06.png"
+        },
+        {
+          "index_before": "05_masks/adela/foglar/P18W1-Adela-right-thigh-line-target-native05.png",
+          "index_after": "05_masks/adela/foglar/p18w1-adela-right-thigh-line-target-native05.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-lower-hems-target-native03.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-lower-hems-target-native03.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-lower-hems-protected-native03.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-lower-hems-protected-native03.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-lower-hems-effective-native04.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-lower-hems-effective-native04.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-lower-hems-protected-native04.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-lower-hems-protected-native04.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-lower-hems-effective-native03.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-lower-hems-effective-native03.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-upper-waist-target-native02.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-upper-waist-target-native02.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-upper-waist-protected-native02.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-upper-waist-protected-native02.png"
+        },
+        {
+          "index_before": "05_masks/daniel/foglar/P7W3-upper-waist-effective-native02.png",
+          "index_after": "05_masks/daniel/foglar/p7w3-upper-waist-effective-native02.png"
+        }
+      ],
+      "staged_visible_source_check": {
+        "nodes": 2228,
+        "missing_sources": [],
+        "resolved_sources_not_in_index": []
+      }
+    },
+    "graphic-novel": {
+      "source_files_verified": 2729,
+      "all_source_hashes_exact": false,
+      "source_hash_mismatches": [
+        "02_pages/page34.xml",
+        "04_objects/eli/eli.yaml",
+        "04_objects/eli/generations.xml"
+      ],
+      "source_files_missing_from_git_index": [
+        "04_objects/.DS_Store",
+        "04_objects/daniel/.DS_Store",
+        "04_objects/daniel/edits/.DS_Store",
+        "05_masks/heike/corbusier/P2W2-heike-03-mask.png",
+        "05_masks/heike/corbusier/P1W5-heike-02-mask.png",
+        "05_masks/heike/corbusier/P2W2-heike-05-mask.png",
+        "05_masks/heike/corbusier/P1W5-heike-mask.png",
+        "05_masks/eli/corbusier/P12W3-eli-mask.png",
+        "05_masks/eli/corbusier/P1W5-eli-06-mask.png",
+        "05_masks/eli/corbusier/P12W2-eli-12-mask.png",
+        "05_masks/eli/corbusier/P1W5-eli-wash-mask.png",
+        "05_masks/kitchen/corbusier/P12W3-kitchen-mask.png",
+        "05_masks/skinny-swimmer/corbusier/P1W4-skinny-swimmer-shading-mask.png",
+        "05_masks/rocks/corbusier/P2W2-rocks-shading-mask.png",
+        "05_masks/rocks/corbusier/P1W5-rocks-wash-mask.png",
+        "05_masks/astrid/corbusier/P1W5-astrid-wash-mask.png",
+        "05_masks/swimmer/corbusier/P1W4-swimmer-shading-mask.png",
+        "05_masks/max/corbusier/P1W2-max-shading-mask.png",
+        "05_masks/max/corbusier/P1W1-max-shading-mask.png",
+        "05_masks/daniel/corbusier/P1W4-daniel-shading-mask.png",
+        "05_masks/water/corbusier/P6W1-water-07-mask.png",
+        "05_masks/wreck/corbusier/P1W3-wreck-shading-mask.png"
+      ],
+      "all_page_xml_count": 40,
+      "tests": {
+        "tests.log": {
+          "sha256": "056d0ef444a1b1e13e9ecbdee33cb1e706aa34e55278e5ecce62046aadd501b4",
+          "suite_results": [
+            "Ran 199 tests in 1.977s",
+            "OK",
+            "Ran 22 tests in 0.318s",
+            "OK",
+            "Ran 228 tests in 18.456s",
+            "OK",
+            "Ran 81 tests in 15.366s",
+            "OK",
+            "Ran 446 tests in 126.182s",
+            "FAILED (failures=9)"
+          ],
+          "failing_test_names": [
+            "FAIL: test_background_server_outlives_make_and_restart_replaces_it",
+            "FAIL: test_carousel_keeps_exact_object_source_bindings_with_reordered_shared_and_extra_references",
+            "FAIL: test_direct_script_stays_foreground_for_supervisors",
+            "FAIL: test_failed_background_start_returns_error_and_keeps_log",
+            "FAIL: test_restart_loads_environment_then_starts_server_only_after_successful_stop",
+            "FAIL: test_server_explicit_environment_wins"
+          ]
+        }
+      },
+      "staged_visible_source_check": {
+        "nodes": 1500,
+        "missing_sources": [],
+        "resolved_sources_not_in_index": [
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/wreck/corbusier/P1W3-wreck-shading-mask.png",
+            "resolved": "05_masks/wreck/corbusier/P1W3-wreck-shading-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/rocks/corbusier/P1W5-rocks-wash-mask.png",
+            "resolved": "05_masks/rocks/corbusier/P1W5-rocks-wash-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/heike/corbusier/P1W5-heike-02-mask.png",
+            "resolved": "05_masks/heike/corbusier/P1W5-heike-02-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/skinny-swimmer/corbusier/P1W4-skinny-swimmer-shading-mask.png",
+            "resolved": "05_masks/skinny-swimmer/corbusier/P1W4-skinny-swimmer-shading-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/swimmer/corbusier/P1W4-swimmer-shading-mask.png",
+            "resolved": "05_masks/swimmer/corbusier/P1W4-swimmer-shading-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/astrid/corbusier/P1W5-astrid-wash-mask.png",
+            "resolved": "05_masks/astrid/corbusier/P1W5-astrid-wash-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/daniel/corbusier/P1W4-daniel-shading-mask.png",
+            "resolved": "05_masks/daniel/corbusier/P1W4-daniel-shading-mask.png"
+          },
+          {
+            "page": "02_pages/page1.xml",
+            "image": "05_masks/eli/corbusier/P1W5-eli-06-mask.png",
+            "resolved": "05_masks/eli/corbusier/P1W5-eli-06-mask.png"
+          },
+          {
+            "page": "02_pages/page12.xml",
+            "image": "05_masks/eli/corbusier/P12W2-eli-12-mask.png",
+            "resolved": "05_masks/eli/corbusier/P12W2-eli-12-mask.png"
+          },
+          {
+            "page": "02_pages/page12.xml",
+            "image": "05_masks/kitchen/corbusier/P12W3-kitchen-mask.png",
+            "resolved": "05_masks/kitchen/corbusier/P12W3-kitchen-mask.png"
+          },
+          {
+            "page": "02_pages/page2.xml",
+            "image": "05_masks/heike/corbusier/P2W2-heike-05-mask.png",
+            "resolved": "05_masks/heike/corbusier/P2W2-heike-05-mask.png"
+          }
+        ]
+      },
+      "concurrent_working_edits_retained_unstaged": [
+        "02_pages/page34.xml",
+        "04_objects/eli/eli.yaml",
+        "04_objects/eli/generations.xml",
+        "orchestrator/raster_provenance.xml",
+        "orchestrator/usage.json"
+      ]
+    }
+  },
+  "free_bytes_before_commits": 66844299264
+}

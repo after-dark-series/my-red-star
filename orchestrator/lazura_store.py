@@ -168,7 +168,8 @@ def wash_path(root, folder, result=None):
                     break
     output = (result or {}).get('output', '')
     if output.startswith('03_composition/lazura/'):
-        return xml.confined(root, output)
+        from render.assets import resolve
+        return resolve(root, output)
     return Path(folder) / 'wash.png'
 
 

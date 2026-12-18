@@ -13,10 +13,10 @@ from . import preview_cache, proof_cache
 from .planning import ResourceConflict
 from .preview_images import encode
 
-VERSION = 'registered-v7'
+VERSION = 'registered-v8-style'
 
 
-def plan(root, page, window, source_mode):
+def plan(root, page, window, source_mode, style=None):
     if source_mode not in ('layers', 'composition'):
         raise ValueError('Neplatný režim náhledu.')
     root = Path(root).resolve()
@@ -27,6 +27,13 @@ def plan(root, page, window, source_mode):
         from .window_render import restore_description
         reset_missing(root, doc, identifier)
         restore_description(root, doc, identifier)
+    from .window_styles import view, accepts
+    if source_mode=='layers':
+        if style is not None:
+            from .window_render import mode,managed
+            if mode(doc,identifier)!='layers':
+                for node in managed(doc,identifier):node.set('disabled',node.get('layersDisabled','true'))
+        view(doc,identifier,style)
     from .workspace import window_shape
     bounds = window_shape(doc.find(f"windows/window[@id='{identifier}']"))['bounds']
     crop = tuple(fn(v) for fn, v in zip((math.floor, math.floor, math.ceil, math.ceil), bounds))
@@ -49,6 +56,8 @@ def plan(root, page, window, source_mode):
         node, obj = snapshot['node'], snapshot['object']
         key = node.get('key')
         own = node.get('window') == identifier
+        if own and source_mode=='layers' and not accepts(node,style):
+            continue
         source = node.get('image', '')
         legacy_wash = own and is_legacy_wash(node)
         controlled = own and (key in selected or (source_mode == 'layers' and
@@ -64,7 +73,8 @@ def plan(root, page, window, source_mode):
         if source.startswith('05_masks/') and not xml.confined(root, source).is_file():
             from render.masks import ensure
             ensure(root, source)
-        available = not source or xml.confined(root, source).is_file()
+        from render.assets import resolve
+        available = not source or resolve(root,source).is_file()
         valid = available and (not node.get('lazuraSourceMode') or compatible(root, compatible_doc, node, {}))
         # Current same-mode washes remain inspectable after artwork changes.
         # Explicit persistence records acceptance of the current source hash;
@@ -97,11 +107,12 @@ def _revision(root, path, before, doc, passes):
     bound = {node.get('image') for node in doc.findall('render/layer')}
     extra = {obj.png_path for item in passes for obj in item['nodes'] if obj._png_path} - bound
     return preview_cache.key(VERSION, proof_cache.screen_key(root,path,before,max_size=64) or revision(before),
+                             [item['key'] for item in passes],
                              [preview_cache.image_key(xml.confined(root,name)) for name in sorted(extra)])
 
 
-def state(root, page, window, source_mode='layers'):
-    root, path, before, doc, crop, passes, local = plan(root, page, window, source_mode)
+def state(root, page, window, source_mode='layers', style=None):
+    root, path, before, doc, crop, passes, local = plan(root, page, window, source_mode,style)
     return {'revision': _revision(root,path,before,doc,passes), 'local': local, 'width': crop[2]-crop[0], 'height': crop[3]-crop[1],
             'passes': [{k: v for k, v in item.items() if k != 'nodes'} for item in passes]}
 
@@ -115,7 +126,7 @@ def visibility_flags(passes, flags):
 
 def render_view(root, page, window, view, *, full_page=False, max_size=0):
     """Render the browser's visibility snapshot without changing authored XML."""
-    root, path, before, doc, crop, passes, _ = plan(root, page, window, view['source_mode'])
+    root, path, before, doc, crop, passes, _ = plan(root, page, window, view['source_mode'],view.get('style'))
     flags = visibility_flags(passes, view['visibility'])
     result = _render(root, doc, None if full_page else crop, passes, flags, max_size=max_size)
     if path.read_bytes() != before:
@@ -123,10 +134,10 @@ def render_view(root, page, window, view, *, full_page=False, max_size=0):
     return result
 
 
-def image(root, page, window, source_mode='layers', key=None, revision_id=None, visibility=None, max_size=1200):
+def image(root, page, window, source_mode='layers', key=None, revision_id=None, visibility=None, max_size=1200, style=None):
     if type(max_size) is not int or not 64 <= max_size <= 1800:
         raise ValueError('Neplatná velikost náhledu.')
-    root, path, before, doc, crop, passes, local = plan(root, page, window, source_mode)
+    root, path, before, doc, crop, passes, local = plan(root, page, window, source_mode,style)
     current_revision = _revision(root,path,before,doc,passes)
     if revision_id != current_revision:
         raise ResourceConflict('page_changed', 'Stránka se změnila. Obnov náhled.', [page])
@@ -151,7 +162,9 @@ def _render(root, doc, crop, passes, flags, *, key=None, max_size=0):
         previous = renderer.ROOT
         try:
             renderer.ROOT = root
-            canvas = Page(size=(int(doc.get('width')), int(doc.get('height'))), dpi=float(doc.get('dpi', 300)))
+            from render.filmstrip import windows
+            canvas = Page(size=(int(doc.get('width')), int(doc.get('height'))), dpi=float(doc.get('dpi', 300)),
+                          frame_windows=windows(doc,Path(root)/'02_pages'/f'{doc.get("id")}.xml'))
             if key is not None:
                 canvas.canvas = Image.new('RGBA', canvas.size)
             for item in passes:
@@ -161,6 +174,8 @@ def _render(root, doc, crop, passes, flags, *, key=None, max_size=0):
                     continue
                 for obj in item['nodes']:
                     canvas.draw(obj)
+            if key is None:
+                canvas.finish()
             result = canvas.canvas.crop(crop) if crop else canvas.canvas
         finally:
             renderer.ROOT = previous

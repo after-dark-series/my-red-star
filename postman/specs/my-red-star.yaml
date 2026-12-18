@@ -13,6 +13,168 @@ servers:
     baseUrl:
       default: http://my-red-star.localhost
 paths:
+  /{style}/{object_id}/{variant}:
+    parameters:
+    - &artworkStyle
+      name: style
+      in: path
+      required: true
+      schema: {type: string, pattern: '^[a-z][a-z0-9-]{0,79}$'}
+    - &artworkObject
+      name: object_id
+      in: path
+      required: true
+      schema: {type: string, pattern: '^[a-z][a-z0-9-]{0,79}$'}
+    - name: variant
+      in: path
+      required: true
+      schema: {type: string, pattern: '^[a-z][a-z0-9-]{0,79}$'}
+    get:
+      operationId: artwork.variant
+      summary: Schválený vlastní kánon jako nativní PNG, například /foglar/daniel/shirtless
+      responses: &artworkResponses
+        '200':
+          description: Původní PNG bez změny rozlišení, barvy nebo alpha; čitelný název v Content-Disposition.
+          content:
+            image/png:
+              schema: {type: string, format: binary}
+        '304': {description: Obraz od posledního načtení nezměnil obsah.}
+        '400': {$ref: '#/components/responses/Error'}
+        '403': {$ref: '#/components/responses/Error'}
+        '404': {$ref: '#/components/responses/Error'}
+        '409': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
+        '500': {$ref: '#/components/responses/Error'}
+  /{style}/{object_id}:
+    parameters:
+    - *artworkStyle
+    - *artworkObject
+    get:
+      operationId: artwork.default
+      summary: Výchozí vlastní kánon; /foglar/daniel je běžně oblečený Canon-Daniel.png
+      responses: *artworkResponses
+  /{style}/{object_id}/page/{page}/window/{window}:
+    parameters:
+    - *artworkStyle
+    - *artworkObject
+    - name: page
+      in: path
+      required: true
+      schema: {type: integer, minimum: 0, maximum: 100000}
+    - name: window
+      in: path
+      required: true
+      schema: {type: integer, minimum: 1, maximum: 100000}
+    get:
+      operationId: artwork.scene
+      summary: Aktuální samostatná vrstva podle XML jako objekt-p1w5.png
+      description: Používá současné číslování a aktivní Layers, při zvolené Composition zapamatované Layers. Nikdy nenahrazuje postavu celou scénou nebo skupinou. Neexistující okno či samostatná vrstva vrací 404, nejednoznačná vrstva 409.
+      responses: *artworkResponses
+  /page/{page}/window/{window}/creation:
+    parameters: &creation010
+    - &creation002
+      name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+    - &creation003
+      name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+    - name: key
+      in: query
+      schema:
+        type: string
+        maxLength: 240
+    get:
+      operationId: layers.creation_get
+      summary: Draft a storyboard vrstvy nebo kompozice
+      responses: &creation001
+        '200':
+          description: Stručný draft a geometrický storyboard.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400': &creation004
+          $ref: '#/components/responses/Error'
+        '403': &creation005
+          $ref: '#/components/responses/Error'
+        '404': &creation006
+          $ref: '#/components/responses/Error'
+        '409': &creation007
+          $ref: '#/components/responses/Error'
+        '422': &creation008
+          $ref: '#/components/responses/Error'
+        '500': &creation009
+          $ref: '#/components/responses/Error'
+    put:
+      operationId: layers.creation_save
+      summary: Uložit draft a storyboard bez změny kresby
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses: *creation001
+  /page/{page}/window/{window}/creation/preview:
+    parameters:
+    - *creation002
+    - *creation003
+    post:
+      operationId: layers.creation_preview
+      summary: Náhled storyboardu bez uložení a bez modelu
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Vektorový storyboard.
+          content:
+            image/svg+xml:
+              schema:
+                type: string
+        '400': *creation004
+        '403': *creation005
+        '404': *creation006
+        '409': *creation007
+        '422': *creation008
+        '500': *creation009
+  /page/{page}/window/{window}/creation/inputs:
+    parameters: *creation010
+    get:
+      operationId: layers.creation_inputs
+      summary: Přesné budoucí obrazové vstupy bez volání modelu
+      responses: *creation001
+  /paper-filter:
+    get:
+      operationId: page.paper_get
+      summary: Stav společného žlutého filtru komiksu
+      responses: *creation001
+    patch:
+      operationId: page.paper_save
+      summary: Zapnout nebo vypnout žlutý filtr bez změny kresby
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [revision, enabled]
+              properties:
+                revision: {type: string, pattern: '^[a-f0-9]{64}$'}
+                enabled: {type: boolean}
+      responses: *creation001
   /export:
     get:
       operationId: export.page
@@ -691,6 +853,9 @@ paths:
         enum:
         - composition
         - layers
+        - storyboard
+        - watercolor
+        - foglar
     get:
       operationId: web.profile_workspace
       summary: Samostatný Composition nebo Layers pro iPhone či Mac
@@ -718,6 +883,50 @@ paths:
           $ref: '#/components/responses/Error'
       parameters:
       - $ref: '#/components/parameters/CompositionStyle'
+  /page/{page}/window/{window}/protection:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema: {type: integer, minimum: 0, maximum: 100000}
+    - name: window
+      in: path
+      required: true
+      schema: {type: integer, minimum: 1, maximum: 100000}
+    get:
+      operationId: layers.protection_get
+      summary: Stav výslovné ochrany kresby okna
+      responses:
+        '200':
+          description: Aktuální revision, protected a počet chráněných podkladů.
+          content:
+            application/json:
+              schema: {type: object}
+        '404': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
+    put:
+      operationId: layers.protection_save
+      summary: Výslovně uzamknout nebo odemknout kresbu, bez současné změny obrázku
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [revision, protected]
+              properties:
+                revision: {type: string, pattern: '^[a-f0-9]{64}$'}
+                protected: {type: boolean}
+      responses:
+        '200':
+          description: Nový stav ochrany a revision.
+          content:
+            application/json:
+              schema: {type: object}
+        '404': {$ref: '#/components/responses/Error'}
+        '409': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
   /page/{page}/window/{window}/layers:
     parameters: &id001
     - name: page
@@ -1596,7 +1805,9 @@ paths:
         enum:
         - workspace.css
         - workspace.js
+        - creation.js
         - page-preview.js
+        - paper-filter.js
         - annotations.js
         - window-render.js
         - composition.js
@@ -1618,6 +1829,11 @@ paths:
         - genealogy.css
         - genealogy.js
         - genealogy-construction.js
+    - name: v
+      in: query
+      schema:
+        type: string
+        pattern: '^[a-f0-9]{12}$'
     get:
       operationId: web.static
       summary: Styly a klient autorské dílny
@@ -3412,6 +3628,1648 @@ paths:
         '422':
           $ref: '#/components/responses/Error'
 
+  /page/{page}/window/{window}/storyboard:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: storyboard.styled_get
+      summary: 'Layers: editor a stav renderových vrstev'
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+            text/html:
+              schema:
+                type: string
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - html
+          - json
+        description: HTML pracovní pohled; bez parametru se respektuje Accept a API výchozí formát.
+      description: Pro prohlížeč HTML Layers. format=json nebo API výchozí vrací skutečné renderové vrstvy včetně pozic, pořadí
+        a viditelnosti. name respektuje XML label, group je název UI skupiny nebo prázdný řetězec.
+    patch:
+      operationId: storyboard.styled_save
+      summary: Uložit změny renderových vrstev do XML
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+    post:
+      operationId: storyboard.styled_add
+      summary: Přidat samostatnou vrstvu z Objects
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ObjectLibrarySelection'
+      responses:
+        '201':
+          description: Výběr uložený do XML; zdrojový PNG zůstává v Objects.
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/storyboard/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: storyboard.styled_image
+      summary: Miniatura vrstvy okna, její varianty nebo reference objektu scény
+      parameters:
+      - name: max_size
+        in: query
+        description: Delší strana náhledu; větší detail se načítá až na vyžádání.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 480
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: image
+        in: query
+        schema:
+          type: string
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '304':
+          description: Soubor se nezměnil; použij kopii uloženou v prohlížeči.
+        '200':
+          description: Náhled PNG nebo WebP, výchozí maximum 480 pixelů, detail nejvýše 1800. Bez zvětšování zdroje nebo zápisu
+            XML.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+    delete:
+      operationId: storyboard.styled_delete
+      summary: Odebrat pouze jednu renderovou vrstvu z XML
+      description: Odstraní pouze vybranou render/layer a obnoví tiskový render. Zachová PNG, katalog, reference scény i ostatní
+        použití obrázku. Bez těla.
+      parameters:
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+          minLength: 1
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+      responses:
+        '200':
+          description: Odebraná XML vrstva, retained_image a aktuální stav ostatních vrstev.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/storyboard/preview:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    post:
+      operationId: storyboard.styled_preview
+      summary: Pracovní náhled změn bez zápisu XML
+      parameters:
+      - name: crop
+        in: query
+        description: Výřez okna z hotového renderu zachovává i přesahy jiných vrstev. Výchozí page zachovává původní API.
+        schema:
+          type: string
+          enum:
+          - page
+          - window
+          default: page
+      - name: max_size
+        in: query
+        description: Nejdelší strana pracovního PNG; neovlivňuje uložený tiskový render.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1800
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+  /page/{page}/window/{window}/storyboard/preview-stack:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: storyboard.styled_preview_stack
+      summary: Registrované vrstvy a uložená viditelnost, bez zápisu XML
+      description: Aktuální lazura stejného režimu se starším otiskem má stale=true, available=true při existujícím PNG a enabled=false.
+        Zapnutí přes PATCH visibility uloží její výslovné použití nad současným podkladem. Chybějící PNG a lazury druhého režimu
+        se tím nezpřístupňují. Tisk vyžaduje původní nebo výslovně přijatý otisk podkladu.
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      responses:
+        '200':
+          description: Pořadí průchodů, počáteční viditelnost a revize XML i obrazových podkladů.
+          content:
+            application/json:
+              schema:
+                type: object
+  /page/{page}/window/{window}/storyboard/preview-stack/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: storyboard.styled_pass
+      summary: Kešovaný registrovaný PNG průchod společného rendereru, pouze náhled
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: key
+        in: query
+        schema:
+          type: string
+      - name: visibility
+        in: query
+        description: JSON mapa dočasné viditelnosti pro efekty závislé na podkladu.
+        schema:
+          type: string
+      - name: max_size
+        in: query
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1200
+      responses:
+        '200':
+          description: PNG se zachovaným ořezem, transformy a alfa kanálem.
+          content:
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '409':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/storyboard/visibility:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    patch:
+      operationId: storyboard.styled_visibility
+      summary: Uložit viditelnost vrstev a přepočítat celou stránku
+      description: Samostatný zápis checkboxů bez umístění a jiných konceptů. Skupina se uloží atomicky. Výslovné zapnutí starší
+        lazury zaznamená přijatý současný podklad bez změny původního otisku generování.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - source_mode
+              - visibility
+              properties:
+                revision:
+                  type: string
+                  description: Revize z GET preview-stack včetně obrázků.
+                source_mode:
+                  type: string
+                  enum:
+                  - layers
+                  - composition
+                visibility:
+                  type: object
+                  minProperties: 1
+                  maxProperties: 128
+                  additionalProperties:
+                    type: boolean
+      responses:
+        '200':
+          description: Uložené průchody preview-stack, nová revision a page_revision pro další editace XML.
+          content:
+            application/json:
+              schema:
+                type: object
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/watercolor:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: watercolor.styled_get
+      summary: 'Layers: editor a stav renderových vrstev'
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+            text/html:
+              schema:
+                type: string
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - html
+          - json
+        description: HTML pracovní pohled; bez parametru se respektuje Accept a API výchozí formát.
+      description: Pro prohlížeč HTML Layers. format=json nebo API výchozí vrací skutečné renderové vrstvy včetně pozic, pořadí
+        a viditelnosti. name respektuje XML label, group je název UI skupiny nebo prázdný řetězec.
+    patch:
+      operationId: watercolor.styled_save
+      summary: Uložit změny renderových vrstev do XML
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+    post:
+      operationId: watercolor.styled_add
+      summary: Přidat samostatnou vrstvu z Objects
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ObjectLibrarySelection'
+      responses:
+        '201':
+          description: Výběr uložený do XML; zdrojový PNG zůstává v Objects.
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/watercolor/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: watercolor.styled_image
+      summary: Miniatura vrstvy okna, její varianty nebo reference objektu scény
+      parameters:
+      - name: max_size
+        in: query
+        description: Delší strana náhledu; větší detail se načítá až na vyžádání.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 480
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: image
+        in: query
+        schema:
+          type: string
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '304':
+          description: Soubor se nezměnil; použij kopii uloženou v prohlížeči.
+        '200':
+          description: Náhled PNG nebo WebP, výchozí maximum 480 pixelů, detail nejvýše 1800. Bez zvětšování zdroje nebo zápisu
+            XML.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+    delete:
+      operationId: watercolor.styled_delete
+      summary: Odebrat pouze jednu renderovou vrstvu z XML
+      description: Odstraní pouze vybranou render/layer a obnoví tiskový render. Zachová PNG, katalog, reference scény i ostatní
+        použití obrázku. Bez těla.
+      parameters:
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+          minLength: 1
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+      responses:
+        '200':
+          description: Odebraná XML vrstva, retained_image a aktuální stav ostatních vrstev.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/watercolor/preview:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    post:
+      operationId: watercolor.styled_preview
+      summary: Pracovní náhled změn bez zápisu XML
+      parameters:
+      - name: crop
+        in: query
+        description: Výřez okna z hotového renderu zachovává i přesahy jiných vrstev. Výchozí page zachovává původní API.
+        schema:
+          type: string
+          enum:
+          - page
+          - window
+          default: page
+      - name: max_size
+        in: query
+        description: Nejdelší strana pracovního PNG; neovlivňuje uložený tiskový render.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1800
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+  /page/{page}/window/{window}/watercolor/preview-stack:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: watercolor.styled_preview_stack
+      summary: Registrované vrstvy a uložená viditelnost, bez zápisu XML
+      description: Aktuální lazura stejného režimu se starším otiskem má stale=true, available=true při existujícím PNG a enabled=false.
+        Zapnutí přes PATCH visibility uloží její výslovné použití nad současným podkladem. Chybějící PNG a lazury druhého režimu
+        se tím nezpřístupňují. Tisk vyžaduje původní nebo výslovně přijatý otisk podkladu.
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      responses:
+        '200':
+          description: Pořadí průchodů, počáteční viditelnost a revize XML i obrazových podkladů.
+          content:
+            application/json:
+              schema:
+                type: object
+  /page/{page}/window/{window}/watercolor/preview-stack/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: watercolor.styled_pass
+      summary: Kešovaný registrovaný PNG průchod společného rendereru, pouze náhled
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: key
+        in: query
+        schema:
+          type: string
+      - name: visibility
+        in: query
+        description: JSON mapa dočasné viditelnosti pro efekty závislé na podkladu.
+        schema:
+          type: string
+      - name: max_size
+        in: query
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1200
+      responses:
+        '200':
+          description: PNG se zachovaným ořezem, transformy a alfa kanálem.
+          content:
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '409':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/watercolor/visibility:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    patch:
+      operationId: watercolor.styled_visibility
+      summary: Uložit viditelnost vrstev a přepočítat celou stránku
+      description: Samostatný zápis checkboxů bez umístění a jiných konceptů. Skupina se uloží atomicky. Výslovné zapnutí starší
+        lazury zaznamená přijatý současný podklad bez změny původního otisku generování.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - source_mode
+              - visibility
+              properties:
+                revision:
+                  type: string
+                  description: Revize z GET preview-stack včetně obrázků.
+                source_mode:
+                  type: string
+                  enum:
+                  - layers
+                  - composition
+                visibility:
+                  type: object
+                  minProperties: 1
+                  maxProperties: 128
+                  additionalProperties:
+                    type: boolean
+      responses:
+        '200':
+          description: Uložené průchody preview-stack, nová revision a page_revision pro další editace XML.
+          content:
+            application/json:
+              schema:
+                type: object
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/foglar:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: foglar.styled_get
+      summary: 'Layers: editor a stav renderových vrstev'
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+            text/html:
+              schema:
+                type: string
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - html
+          - json
+        description: HTML pracovní pohled; bez parametru se respektuje Accept a API výchozí formát.
+      description: Pro prohlížeč HTML Layers. format=json nebo API výchozí vrací skutečné renderové vrstvy včetně pozic, pořadí
+        a viditelnosti. name respektuje XML label, group je název UI skupiny nebo prázdný řetězec.
+    patch:
+      operationId: foglar.styled_save
+      summary: Uložit změny renderových vrstev do XML
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+    post:
+      operationId: foglar.styled_add
+      summary: Přidat samostatnou vrstvu z Objects
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ObjectLibrarySelection'
+      responses:
+        '201':
+          description: Výběr uložený do XML; zdrojový PNG zůstává v Objects.
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/foglar/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: foglar.styled_image
+      summary: Miniatura vrstvy okna, její varianty nebo reference objektu scény
+      parameters:
+      - name: max_size
+        in: query
+        description: Delší strana náhledu; větší detail se načítá až na vyžádání.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 480
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: image
+        in: query
+        schema:
+          type: string
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '304':
+          description: Soubor se nezměnil; použij kopii uloženou v prohlížeči.
+        '200':
+          description: Náhled PNG nebo WebP, výchozí maximum 480 pixelů, detail nejvýše 1800. Bez zvětšování zdroje nebo zápisu
+            XML.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+    delete:
+      operationId: foglar.styled_delete
+      summary: Odebrat pouze jednu renderovou vrstvu z XML
+      description: Odstraní pouze vybranou render/layer a obnoví tiskový render. Zachová PNG, katalog, reference scény i ostatní
+        použití obrázku. Bez těla.
+      parameters:
+      - name: key
+        in: query
+        required: true
+        schema:
+          type: string
+          minLength: 1
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+      responses:
+        '200':
+          description: Odebraná XML vrstva, retained_image a aktuální stav ostatních vrstev.
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/foglar/preview:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    post:
+      operationId: foglar.styled_preview
+      summary: Pracovní náhled změn bez zápisu XML
+      parameters:
+      - name: crop
+        in: query
+        description: Výřez okna z hotového renderu zachovává i přesahy jiných vrstev. Výchozí page zachovává původní API.
+        schema:
+          type: string
+          enum:
+          - page
+          - window
+          default: page
+      - name: max_size
+        in: query
+        description: Nejdelší strana pracovního PNG; neovlivňuje uložený tiskový render.
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1800
+      - name: format
+        in: query
+        schema:
+          type: string
+          enum:
+          - png
+          - webp
+          default: png
+      responses:
+        '200':
+          description: Aktuální stav nebo pracovní náhled.
+          content:
+            image/webp:
+              schema:
+                type: string
+                format: binary
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '500':
+          $ref: '#/components/responses/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - changes
+              properties:
+                revision:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                changes:
+                  type: array
+                  minItems: 0
+                  maxItems: 64
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required:
+                    - key
+                    properties:
+                      key:
+                        type: string
+                      image:
+                        type: string
+                      x:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      y:
+                        type: number
+                        minimum: -100000
+                        maximum: 100000
+                      scale:
+                        type: number
+                        minimum: 0
+                        exclusiveMinimum: true
+                        maximum: 100
+                      disabled:
+                        type: boolean
+                      brightness:
+                        type: number
+                        minimum: -1
+                        maximum: 1
+                        description: Světlost RGB směrem k černé (−1) nebo bílé (1), 0 původní. Alpha se nemění.
+                      rotation:
+                        type: number
+                        minimum: -36000
+                        maximum: 36000
+                        description: Otočení celé vrstvy ve stupních kolem jejího uloženého kotevního bodu.
+                order:
+                  type: array
+                  description: Všechny key vrstev daného okna právě jednou, od pozadí k popředí. Ostatní vrstvy stránky zůstávají
+                    ve svých pozicích.
+                  maxItems: 512
+                  uniqueItems: true
+                  items:
+                    type: string
+  /page/{page}/window/{window}/foglar/preview-stack:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: foglar.styled_preview_stack
+      summary: Registrované vrstvy a uložená viditelnost, bez zápisu XML
+      description: Aktuální lazura stejného režimu se starším otiskem má stale=true, available=true při existujícím PNG a enabled=false.
+        Zapnutí přes PATCH visibility uloží její výslovné použití nad současným podkladem. Chybějící PNG a lazury druhého režimu
+        se tím nezpřístupňují. Tisk vyžaduje původní nebo výslovně přijatý otisk podkladu.
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      responses:
+        '200':
+          description: Pořadí průchodů, počáteční viditelnost a revize XML i obrazových podkladů.
+          content:
+            application/json:
+              schema:
+                type: object
+  /page/{page}/window/{window}/foglar/preview-stack/image:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    get:
+      operationId: foglar.styled_pass
+      summary: Kešovaný registrovaný PNG průchod společného rendereru, pouze náhled
+      parameters:
+      - name: source_mode
+        in: query
+        schema:
+          type: string
+          enum:
+          - layers
+          - composition
+          default: layers
+      - name: revision
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: key
+        in: query
+        schema:
+          type: string
+      - name: visibility
+        in: query
+        description: JSON mapa dočasné viditelnosti pro efekty závislé na podkladu.
+        schema:
+          type: string
+      - name: max_size
+        in: query
+        schema:
+          type: integer
+          minimum: 64
+          maximum: 1800
+          default: 1200
+      responses:
+        '200':
+          description: PNG se zachovaným ořezem, transformy a alfa kanálem.
+          content:
+            image/png:
+              schema:
+                type: string
+                format: binary
+        '409':
+          $ref: '#/components/responses/Error'
+  /page/{page}/window/{window}/foglar/visibility:
+    parameters:
+    - name: page
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 0
+        maximum: 100000
+    - name: window
+      in: path
+      required: true
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100000
+    patch:
+      operationId: foglar.styled_visibility
+      summary: Uložit viditelnost vrstev a přepočítat celou stránku
+      description: Samostatný zápis checkboxů bez umístění a jiných konceptů. Skupina se uloží atomicky. Výslovné zapnutí starší
+        lazury zaznamená přijatý současný podklad bez změny původního otisku generování.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - revision
+              - source_mode
+              - visibility
+              properties:
+                revision:
+                  type: string
+                  description: Revize z GET preview-stack včetně obrázků.
+                source_mode:
+                  type: string
+                  enum:
+                  - layers
+                  - composition
+                visibility:
+                  type: object
+                  minProperties: 1
+                  maxProperties: 128
+                  additionalProperties:
+                    type: boolean
+      responses:
+        '200':
+          description: Uložené průchody preview-stack, nová revision a page_revision pro další editace XML.
+          content:
+            application/json:
+              schema:
+                type: object
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+
 components:
   parameters:
     PreviewSize:
@@ -3477,6 +5335,9 @@ components:
         source_mode:
           type: string
           enum: [layers, composition]
+        style:
+          type: string
+          enum: [storyboard, watercolor, foglar]
         visibility:
           type: object
           additionalProperties: {type: boolean}

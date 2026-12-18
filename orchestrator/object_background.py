@@ -123,7 +123,7 @@ def save(root, body):
             return saved
         original_bytes = source(root, body['image'], body['revision'])
         original = object_library.confined(root, body['image'], image=True)
-        parts = original.relative_to(root).parts
+        parts = Path(body['image']).parts
         if len(parts) < 4:
             raise ValueError('Objekt musí být ve složce subjektu a stylu.')
         subject, style = parts[1:3]
@@ -188,8 +188,17 @@ def save(root, body):
                     quality.remove(node)
             quality.append(asset_node(digest(png), sampling))
             page_after = xml.serialize(page).encode()
-            validate_page_change(root, path, page_after, before=page_before, files={original: png})
+            validate_page_change(root, path, page_after, before=page_before, files={root/image: png})
             changes[path], observed[path] = page_after, page_before
+        from render import assets
+        local = assets.local_record(root, image)
+        if local:
+            index = root/assets.INDEX
+            old_index = index.read_bytes()
+            document = json.loads(old_index)
+            document['assets'][image] = {'sha256':digest(png),'bytes':len(png)}
+            changes[index] = (json.dumps(document,ensure_ascii=False,indent=2)+'\n').encode()
+            observed[index] = old_index
         for path, old in observed.items():
             if (path.read_bytes() if path.exists() else None) != old:
                 raise planning.ResourceConflict('source_changed', 'Podklady se mezitím změnily. Otevři objekt znovu.')

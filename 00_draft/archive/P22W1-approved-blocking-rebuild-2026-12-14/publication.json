@@ -1,0 +1,34 @@
+{
+  "status": "approved staging applied to script/plans; new P22W1 illustration saved OFF BOTH for review",
+  "guarded_locked_save": "PASS",
+  "changed_controlled_paths": [
+    "02_pages/page22.xml",
+    "02_pages/page23.xml",
+    "orchestrator/usage.json",
+    "04_objects/hospoda/hospoda.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/hospoda/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "docs/hospoda-canon.md",
+    "AGENTS.md"
+  ],
+  "new_catalog_entries": {
+    "hospoda": [
+      "P22W1-approved-blocked-girls-Daniel-outside-native01"
+    ],
+    "bublina": [
+      "P22W1-approved-blocking-Tak-jdeme-RIGHT-connected-600-native01"
+    ]
+  },
+  "graph_append": {
+    "evidence": 3,
+    "nodes": 3,
+    "edges": 6
+  },
+  "lineage_catalog_link_fix": "new balloon node is support owned by bublina catalog, not a Hospoda entry; old nodes unchanged",
+  "actual_MODEL_calls": 1,
+  "actual_input_files": 5,
+  "candidate_OFF_BOTH": true,
+  "glass_question_pending": true
+}

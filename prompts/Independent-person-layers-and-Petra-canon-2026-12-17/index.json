@@ -1,0 +1,516 @@
+{
+  "method": "builtin image_gen",
+  "actual_calls": 72,
+  "direct_input_files": 264,
+  "native_components": 294,
+  "new_active_single_units": 61,
+  "active_unique_new_native_outputs": 60,
+  "active_independent_units": 101,
+  "windows": 22,
+  "prompts": [
+    {
+      "key": "P1W2-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P1W2-petra-own-canon02.txt",
+      "sha256": "40ee42d0eead6134e9634afab19baaae8896073db80ff0e6e683d141b64d75fb",
+      "output": "04_objects/petra/foglar/P1W2-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P1W2-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P1W3-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P1W3-petra-own-canon02.txt",
+      "sha256": "f412a52cb24597c1b27c786c91f5eb56203e26568149e7445a7d648e17debef0",
+      "output": "04_objects/petra/foglar/P1W3-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P1W3-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P2W1-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P2W1-petra-own-canon02.txt",
+      "sha256": "aeb83ca826b982a24afd2ed47586f67d0de537396197d33c04460385b79c9026",
+      "output": "04_objects/petra/foglar/P2W1-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P2W1-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P2W2-adela-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P2W2-adela-own-canon02.txt",
+      "sha256": "b5f672419f55bc1d2b7a21315fdc91862000cf94109f960578df8e8ff87af598",
+      "output": "04_objects/adela/foglar/P2W2-adela-book-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png"
+    },
+    {
+      "key": "P2W2-daniel-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P2W2-daniel-own-canon02.txt",
+      "sha256": "281ebd8cff7f0188dabb2f4059de4e02a0b101c697ffa2431e1345ff48c40963",
+      "output": "04_objects/daniel/foglar/P2W2-daniel-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png"
+    },
+    {
+      "key": "P3W3-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P3W3-petra-own-canon02.txt",
+      "sha256": "0d39aa145fca6a5c3df43260316311e2df7ea4f7efb8cfb747c5cfe09a1b13ae",
+      "output": "04_objects/petra/foglar/P3W3-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P3W3-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W1-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W1-petra-own-canon02.txt",
+      "sha256": "7060a8ddb57b57c8ed9405f21245d0b9a43a1af01b85c7332d7eab8b8dfb12c8",
+      "output": "04_objects/petra/foglar/P4W1-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/spike/foglar/P4W1-spike-petra-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W1-spike-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W1-spike-own-canon02.txt",
+      "sha256": "3549f217f59b2f919223da676138719b5c1735797bdc858c9b0c825644d232af",
+      "output": "04_objects/spike/foglar/P4W1-spike-bike-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/spike/foglar/P4W1-spike-petra-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W2-adela-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-adela-own-canon02.txt",
+      "sha256": "3b75739c60c5c1e0d939b5e1d8efb0405562ed502746d83150fd5b33bee31b8f",
+      "output": "04_objects/adela/foglar/P4W2-adela-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W2-daniel-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-daniel-own-canon02.txt",
+      "sha256": "1acf3c38143fb33894fca1a40b064720884c79417da918ad8ad230503714ad2c",
+      "output": "04_objects/daniel/foglar/P4W2-daniel-bike-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W2-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-petra-own-canon02.txt",
+      "sha256": "a3d1c9f0d5018e281d69fb4f5087c41d9e3f26f4df5a62875f92577a4194add0",
+      "output": "04_objects/petra/foglar/P4W2-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P4W2-spike-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-spike-own-canon02.txt",
+      "sha256": "4945116ca89459a4e434081a7af3d80d0ef1446e3ed2c0d349730dac04bb21d7",
+      "output": "04_objects/spike/foglar/P4W2-spike-bike-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W1-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-petra-own-canon02.txt",
+      "sha256": "717794b34701431f41020df5ad16b95116e84ab85e7c9ea3332b7b534b71bae9",
+      "output": "04_objects/petra/foglar/P5W1-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P5W1-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W1-worker-left-independent02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-left-independent02.txt",
+      "sha256": "e17692ecaa633a8e096432d61896cecfce3e20c3c7d3b5f714ef03c16b869cdf",
+      "output": "04_objects/workday-refs/foglar/P5W1-worker-left-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W1-worker-right-independent02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-right-independent02.txt",
+      "sha256": "72ae0a4030d78cac214cb94b3abea4e355eb06ce540f119b54540eb89b3d149d",
+      "output": "04_objects/workday-refs/foglar/P5W1-worker-right-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W2-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W2-petra-own-canon02.txt",
+      "sha256": "fb66bb08d91fac8a98e72cc5a225a9c5ac286da5b5506aeee420b64b04971930",
+      "output": "04_objects/petra/foglar/P5W2-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P5W2-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W3-petra-own-canon02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W3-petra-own-canon02.txt",
+      "sha256": "6841d5fbdc4296968ed924ed397323f55596216511eefaf4b61a3b00973cbfc4",
+      "output": "04_objects/petra/foglar/P5W3-petra-own-canon-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P5W3-petra-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P8W1-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-background-medical-independent01.txt",
+      "sha256": "890419993af4df206049b0819099a6a773b5d8264e7617713903f4d934b2b4b3",
+      "output": "04_objects/backgrounds/foglar/P8W1-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W1-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-daniel-medical-independent01.txt",
+      "sha256": "6a10120670db79d833137f8442f9adf26c9c95eafbbcc3da8a82b1124eb86216",
+      "output": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W1-daniel-medical-independent02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-daniel-medical-independent02.txt",
+      "sha256": "46271618b23d3cbeb10c8cce9e1c564009d260825d0e6f47714e3fbbfb469bc9",
+      "output": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P8W1-daniel-medical-independent-native01.png"
+    },
+    {
+      "key": "P8W1-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-petra-medical-independent01.txt",
+      "sha256": "2d40922c14e33b0bc5517ce1638121d5aeba32a7f339bddc8c9a44e86057c4f3",
+      "output": "04_objects/petra/foglar/P8W1-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W1-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W1-spike-medical-independent01.txt",
+      "sha256": "e1a720fd32ba3423df5c01aa7da587cfee7998c02c51989bdaeef6e3dad9eba0",
+      "output": "04_objects/spike/foglar/P8W1-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W2-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-background-medical-independent01.txt",
+      "sha256": "967bf3b098b0781c51a8ce335e77952321926fe13110378c3a2a42bd3c878d16",
+      "output": "04_objects/backgrounds/foglar/P8W2-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W2-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-daniel-current-hair-independent03.txt",
+      "sha256": "eb7fa4779132e0b148afb43cf59df510528d520ced5f9c63f62b001e663f8dc0",
+      "output": "04_objects/daniel/foglar/P8W2-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P8W2-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-daniel-medical-independent01.txt",
+      "sha256": "42ca2d23b9b19de328e578d6a4e6b12842e7e87b0fe7f5db60854997ec0d0824",
+      "output": "04_objects/daniel/foglar/P8W2-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W2-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-nurse-medical-independent01.txt",
+      "sha256": "5f102edbafeaea22aedcb21c100fc2efb254512589adb5c9e74cd6216a386dbf",
+      "output": "04_objects/nurse/foglar/P8W2-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W2-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-petra-medical-independent01.txt",
+      "sha256": "972514e6a4d569ac0e87b710fb11cff1ddcc91e725c615615672af8d58770723",
+      "output": "04_objects/petra/foglar/P8W2-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W2-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W2-spike-medical-independent01.txt",
+      "sha256": "efce91108ac8cb2e2c6a44179bb461d3e047adb007f835d222bc4a649470dc05",
+      "output": "04_objects/spike/foglar/P8W2-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W3-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-background-medical-independent01.txt",
+      "sha256": "d9825bd9897791df6fef3bbc11778a4509b85d0c7f0e11de2847db2fb3e26730",
+      "output": "04_objects/backgrounds/foglar/P8W3-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W3-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-daniel-current-hair-independent03.txt",
+      "sha256": "cd2ec41a539f8732a5df1cbd0658cc9d37c53eec8c8d59a71518d53ff9212c8c",
+      "output": "04_objects/daniel/foglar/P8W3-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P8W3-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-daniel-medical-independent01.txt",
+      "sha256": "dccfbc9aa6739138f4b305a925f2a97a0e9ac5bbda91743469ce8c8ac435c1e5",
+      "output": "04_objects/daniel/foglar/P8W3-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W3-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-nurse-medical-independent01.txt",
+      "sha256": "f3584c05fa071eaa8de9d52c70cfa2590e54d8cd69cceabac8c13c6be03c0453",
+      "output": "04_objects/nurse/foglar/P8W3-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W3-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-petra-medical-independent01.txt",
+      "sha256": "2adc61e4934b2771a99fda82a8ea4b3a9de89d090430dda2eeb1ad796d2dc8b2",
+      "output": "04_objects/petra/foglar/P8W3-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W3-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W3-spike-medical-independent01.txt",
+      "sha256": "0d2b1b266ede4f77d70a5e549f87aee875176608c0745b0c0e0a805ef816b865",
+      "output": "04_objects/spike/foglar/P8W3-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W4-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-background-medical-independent01.txt",
+      "sha256": "6be7b90aadb4c93a206bf9e1bc2aad568a4320713789dee719bccf95744ae251",
+      "output": "04_objects/backgrounds/foglar/P8W4-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W4-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-daniel-current-hair-independent03.txt",
+      "sha256": "94494d8f3e9e2d7578662a9b4b069e63672e8bd93cc553ccca883f3eb7087ce8",
+      "output": "04_objects/daniel/foglar/P8W4-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P8W4-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-daniel-medical-independent01.txt",
+      "sha256": "22bc430134bd23d24298f06dc2829cf11bd52c10e40b40388510b8ce9a23ca21",
+      "output": "04_objects/daniel/foglar/P8W4-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W4-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-nurse-medical-independent01.txt",
+      "sha256": "5df9d7abc7c7e333f95a01212d0bdbf3b10f37ecb96c7b7257951ccf8a2917dd",
+      "output": "04_objects/nurse/foglar/P8W4-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W4-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-petra-medical-independent01.txt",
+      "sha256": "1e5d5bb406a279c9a18d6e32b273791863007c81ab6022720c826c6b7da38752",
+      "output": "04_objects/petra/foglar/P8W4-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W4-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W4-spike-medical-independent01.txt",
+      "sha256": "15baa4d6538a948c6cec50db37992389af6088c377621dfb05e9bc43d9376acf",
+      "output": "04_objects/spike/foglar/P8W4-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W5-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-background-medical-independent01.txt",
+      "sha256": "68cd7ac0820fed9a6d7e037384548c3570af64182201be6eecfc6fd5093b1b82",
+      "output": "04_objects/backgrounds/foglar/P8W5-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W5-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-daniel-current-hair-independent03.txt",
+      "sha256": "997fb96f37523e71f5697fd44198ea7a5b8b0add739d8fe2c34f34f1147ba915",
+      "output": "04_objects/daniel/foglar/P8W5-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P8W5-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-daniel-medical-independent01.txt",
+      "sha256": "7f7afe3b90f9859be76ae9e11fdfed3555c598aa1fef4a76a3c3cb8faf29df8e",
+      "output": "04_objects/daniel/foglar/P8W5-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W5-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-nurse-medical-independent01.txt",
+      "sha256": "53bcc28c3dc09dddd1f374b95ba60e82e1611a30b7f63120234f5a73e4f7be5e",
+      "output": "04_objects/nurse/foglar/P8W5-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W5-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-petra-medical-independent01.txt",
+      "sha256": "9bb5fe48cb1c9aa6335e51d3228de8adedfcb967dd02a48d5b623f62769a17b7",
+      "output": "04_objects/petra/foglar/P8W5-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P8W5-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-spike-medical-independent01.txt",
+      "sha256": "a12cb5ea4963e8788ea74e88c944159bc0a378ef4b2e1ed1260c9a595f97d966",
+      "output": "04_objects/spike/foglar/P8W5-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W1-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-background-medical-independent01.txt",
+      "sha256": "ac69df259debafe977ca9a17e52eb754361e9e7ef0098cc7f19d76584e07ad76",
+      "output": "04_objects/backgrounds/foglar/P9W1-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W1-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-daniel-current-hair-independent03.txt",
+      "sha256": "29b27c06f9cefe387de06bde59b8a5b6803b614ca39bc06d226f9dab48ea9e3e",
+      "output": "04_objects/daniel/foglar/P9W1-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P9W1-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-daniel-medical-independent01.txt",
+      "sha256": "6f02815ebfc5f380701a39201fc055ea5048ea24cdd5971719922efeb37c51d2",
+      "output": "04_objects/daniel/foglar/P9W1-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W1-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-nurse-medical-independent01.txt",
+      "sha256": "e48126537c1ab335c41ade384106f387a9178a085484e6d315de7f3483c93e18",
+      "output": "04_objects/nurse/foglar/P9W1-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W1-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-petra-medical-independent01.txt",
+      "sha256": "1bd20fd17e4749f18b31fb903f6a7c5c6e09fd796bb4a33b1a13351b71f1b0dc",
+      "output": "04_objects/petra/foglar/P9W1-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W1-spike-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W1-spike-medical-independent01.txt",
+      "sha256": "c66f94c1e0d89c5f20fcf10144f52a9076357de6aaac62a47a5c8315fabb0af5",
+      "output": "04_objects/spike/foglar/P9W1-spike-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W2-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W2-background-medical-independent01.txt",
+      "sha256": "796d078c259b52065b0f38493c5ef494cf02715b949b9d114b268c6baccabcc6",
+      "output": "04_objects/backgrounds/foglar/P9W2-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W2-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W2-daniel-current-hair-independent03.txt",
+      "sha256": "8ee37f654a39cd43b16bed15d02424fdebf66bad10355a741f75d76696a44810",
+      "output": "04_objects/daniel/foglar/P9W2-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W2-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P9W2-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W2-daniel-medical-independent01.txt",
+      "sha256": "b32ecf2d8b2c698361d6b05cf1b1cc7020bc364efaa7ccaa0a4d103329906341",
+      "output": "04_objects/daniel/foglar/P9W2-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W2-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W2-nurse-medical-independent01.txt",
+      "sha256": "0426e84c445b36bab0bdb7dd2198c46c4a2cab2f11082abada63cea94f7c76e1",
+      "output": "04_objects/nurse/foglar/P9W2-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W2-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W2-petra-medical-independent01.txt",
+      "sha256": "b3ca371258e74376b007b01ed8e8196732d8153c50fcf515758943ed70a3e1cc",
+      "output": "04_objects/petra/foglar/P9W2-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W3-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W3-background-medical-independent01.txt",
+      "sha256": "6af6566970a078f8f531dda483536466a95209e33701902dda926c4f584e3740",
+      "output": "04_objects/backgrounds/foglar/P9W3-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P9W3-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W3-daniel-current-hair-independent03.txt",
+      "sha256": "f282aad13692b63d951898746d31cecc352ac5993556817052fdf654c6f8e32d",
+      "output": "04_objects/daniel/foglar/P9W3-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W3-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P9W3-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W3-daniel-medical-independent01.txt",
+      "sha256": "7d6a292bd7fd91c6dad779fe8803827dd2b504ea0906702426427e2176b6d9d4",
+      "output": "04_objects/daniel/foglar/P9W3-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P9W3-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W3-petra-medical-independent01.txt",
+      "sha256": "fb61faf9e07dc8db1b924065a9a20f3c6c73a4779262225c764f661ab0176b06",
+      "output": "04_objects/petra/foglar/P9W3-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P9W4-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-background-medical-independent01.txt",
+      "sha256": "b85a14cc85d820afc5cf5a7dab04877bfb0da2d6b8a3ee2f0a77e04cbf47e0b2",
+      "output": "04_objects/backgrounds/foglar/P9W4-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W4-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-daniel-current-hair-independent03.txt",
+      "sha256": "0f9f61b5a5174e8611084c7653ab8295f72fc66ededaf61a12739aebc4ab73a3",
+      "output": "04_objects/daniel/foglar/P9W4-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W4-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P9W4-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-daniel-medical-independent01.txt",
+      "sha256": "c2d77e9939c9441d86cfea5e4b767e012f7813f285ac1b9113bff1200ac2b6d4",
+      "output": "04_objects/daniel/foglar/P9W4-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W4-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-nurse-medical-independent01.txt",
+      "sha256": "a9211b72d8e5812cf178ba9fde8468fd697fe32b723c933cb59d718f7c00ae34",
+      "output": "04_objects/nurse/foglar/P9W4-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W4-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-petra-medical-independent01.txt",
+      "sha256": "0358606fdbbf1ed59f8dbf575250a1e4aa3f14bf68227b20b437bc8ddaf4bfba",
+      "output": "04_objects/petra/foglar/P9W4-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W4-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W4-petra-medical-independent02",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W4-petra-medical-independent02.txt",
+      "sha256": "3dce391a02039acbda3102f1fd328f318ae421df5cec82c3595982daf33806a5",
+      "output": "04_objects/petra/foglar/P9W4-petra-medical-independent-native02.png",
+      "actual_parent": "04_objects/petra/foglar/P9W4-petra-medical-independent-native01.png"
+    },
+    {
+      "key": "P9W5-background-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-background-medical-independent01.txt",
+      "sha256": "ac73db89fe46e9d7aac13c55e52afa1d2fcd2420e035a6a19f84d45cabcb18ca",
+      "output": "04_objects/backgrounds/foglar/P9W5-background-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W5-daniel-current-hair-independent03",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-daniel-current-hair-independent03.txt",
+      "sha256": "97951d6627bde7d66f708fc766dd77986a962805ba6843cdb1a1e9ee56b203b6",
+      "output": "04_objects/daniel/foglar/P9W5-daniel-current-chest-hair-independent-native03.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W5-Daniel-adopted-chest-hair-native01.png"
+    },
+    {
+      "key": "P9W5-daniel-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-daniel-medical-independent01.txt",
+      "sha256": "efe116010a4f38eff2ef3c29d1aec8de4a27fde22abfaa8f17d593deae18ad19",
+      "output": "04_objects/daniel/foglar/P9W5-daniel-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W5-nurse-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-nurse-medical-independent01.txt",
+      "sha256": "fbd33b7634a42653465e6b96f0f89f9ec5f3ed27b01f3c4a3e478384c9cf951a",
+      "output": "04_objects/nurse/foglar/P9W5-nurse-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P9W5-petra-medical-independent01",
+      "path": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-petra-medical-independent01.txt",
+      "sha256": "e309c0447844d7b16f7f57e30eb26a58bd4cbcc938c39b2a79f0ba23b5b95c37",
+      "output": "04_objects/petra/foglar/P9W5-petra-medical-independent-native01.png",
+      "actual_parent": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "task": "p16w1-petra-canon-skirt-2026-12-18",
+  "author_exact": "Ukaž mi Petru, sestru a pozadí samostatně vedle sebe, ať zkontroluju dekompozici. Oprav jeji sukni podle kanonu",
+  "kind": "character",
+  "subject": "petra",
+  "page": 16,
+  "window": 1,
+  "previous_layer_key": "P16W1-petra-decomposition-80",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra (18) sama stojí a lehce se naklání vlevo; oči doleva dolů k Danielově tváři mimo vrstvu. Vlastní pravá holá ruka drží hrdlo jedné tmavé lahvičky, levá její dno. Světlé vlny, nízký ohon, čistá tvář, světlá dvoukapsová košile s vyhrnutými rukávy, šátek a pásek. Krátká tmavá mírně rozšířená sukně vysoko nad koleny jako vlastní kánon; žádná dlouhá skládaná látka. Pod lemem vlastní přirozené nohy, níže běžný hranový ořez. Bez dalších postav a prostředí.",
+    "storyboard": {
+      "width": 849.0,
+      "height": 1851.0,
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 849.0,
+          "height": 1851.0,
+          "pose": "standing",
+          "facing": "left"
+        }
+      ],
+      "image": "04_objects/petra/storyboard/p16w1-petra-80.png"
+    }
+  },
+  "prompt": "Use case: identity-preserve / precise wardrobe edit.\nEdit ONLY the independent adult Petra in Image1. Image1 is her explicitly selected actual illustrated pose/storyboard: preserve her natural adult proportions, own face, low ponytail and waves, head angle, eyes looking downLEFT, slight forward lean, shirt/scarf/belt and TWO own hands holding ONE dark bottle (right hand at neck, left supporting bottom). Image2 FULL original tent_ink sets sparse black pen STYLE ONLY. Image3 is Petra's OWN current canonical identity AND the requested skirt design/length authority.\nCHANGE: replace the long floor-length pleated skirt below the existing belt by the canonical SHORT dark, simple, slightly A-line skirt ending well ABOVE BOTH knees at upper/mid-thigh, matching Image3 hem-to-waist/body proportion and coherent dark directional hatch groups. No long pleats or apron, no trousers/shorts, no stockings. Draw the naturally visible ordinary bare legs below the short hem within the existing framing. The lower leg crop may continue out of the original lower canvas edge: do not shrink/recenter the whole person to fit shoes/full-body avatar. No underwear visibility; normal opaque skirt. Keep the existing bottle and fingers exactly in their original relationships in front of the waistband/skirt.\nCanvas/frame: preserve Image1 tall aspect849:1851 and its subject/head/torso scale and position, no additional margins/frame. Requested native output 717x1563px WIDTHxHEIGHT at600PPI for actual planned placement; actual returned dimensions will be measured and retained without raster upscaling. This one independent simplified pen drawing serves directly as working ink layer AND its own real illustrated storyboard; do not do a second redraw. Keep same level of simple outlines, white planes and limited hatching, never add photorealistic gradients or dense engraving. SINGLE fully clothed adult woman18 and her OWN bottle ONLY. Genuine transparent surroundings/limb gaps; opaque white skin and shirt interiors, black ink. No environment, nurse, patient, chair/cot, floor/cast shadow, lettering, label, frame, cream/sepia/paper tint. Native pixels/alpha remain immutable. No pose copied from canon.\nConcise draft: Petra (18) sama stojí a lehce se naklání vlevo; oči doleva dolů k Danielově tváři mimo vrstvu. Vlastní pravá holá ruka drží hrdlo jedné tmavé lahvičky, levá její dno. Světlé vlny, nízký ohon, čistá tvář, světlá dvoukapsová košile s vyhrnutými rukávy, šátek a pásek. Krátká tmavá mírně rozšířená sukně vysoko nad koleny jako vlastní kánon; žádná dlouhá skládaná látka. Pod lemem vlastní přirozené nohy, níže běžný hranový ořez. Bez dalších postav a prostředí.",
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p16w1-petra-80.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-petra-canon-skirt-2026-12-18/inputs/01-p16w1-petra-80.png",
+      "role": "EDIT TARGET: own actual independent illustrated Petra80 storyboard; pose, face direction, torso, BOTH owned hands and ONE bottle. Replace ONLY lower wardrobe by own canon skirt.",
+      "sha256": "52d8874bbe281654df0db566860345c557843e34bfdc60131b48586e7038e804",
+      "bytes": 3064713,
+      "native_size": [
+        849,
+        1851
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-petra-canon-skirt-2026-12-18/inputs/02-tent_ink.png",
+      "role": "FULL original tent_ink; pen style ONLY, no reference cast or composition",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-petra-canon-skirt-2026-12-18/inputs/03-canon-petra.png",
+      "role": "OWN current canonical identity AND explicit skirt wardrobe/hem/styling authority for this request; do not copy frontal avatar pose",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ]
+    }
+  ],
+  "outputs": {
+    "storyboard": "04_objects/petra/storyboard/p16w1-petra-90.png",
+    "foglar": "04_objects/petra/foglar/p16w1-petra-90.png"
+  },
+  "requested_resolution": {
+    "output_px": [
+      717,
+      1563
+    ],
+    "achieved_ppi": 600.0,
+    "target_ppi": 600.0,
+    "page_dpi": 300.0,
+    "factor": 2
+  },
+  "actual_model_calls": 1,
+  "direct_file_uses": 3,
+  "same_native_board_and_ink_no_second_redraw": true,
+  "nurse_background_unchanged": true,
+  "Daniel_not_requested_or_attached": true,
+  "new_pixels_not_author_approved": true
+}

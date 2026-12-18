@@ -31,12 +31,22 @@ def catalog_path(root, object_id, body):
         path = path / part
         if path.is_symlink():
             raise ValueError('Obrázek ani jeho katalogové složky nesmí být symbolický odkaz.')
-    if not path.is_file():
+    from render.assets import resolve
+    if not resolve(root, path).is_file():
         raise FileNotFoundError('Katalogový PNG neexistuje.')
     return path
 
 
 def remove_background(root, object_id, body):
+    try:
+        return _remove_background(root, object_id, body)
+    finally:
+        from .asset_storage import synchronize
+        with planning.locked(root):
+            synchronize(root)
+
+
+def _remove_background(root, object_id, body):
     if type(body) is not dict or set(body) != {'type', 'name', 'rgb'}:
         raise ValueError('Tělo musí obsahovat právě type, name a rgb.')
     rgb = body['rgb']
@@ -44,7 +54,8 @@ def remove_background(root, object_id, body):
         raise ValueError('rgb musí být hexadecimální RGB kód ve tvaru #00FF00.')
     rgb = tuple(int(rgb[index:index + 2], 16) for index in (1, 3, 5))
     with planning.locked(root):
-        path = catalog_path(root, object_id, body)
+        from .asset_storage import promote
+        path = promote(root, catalog_path(root, object_id, body))
         before = path.read_bytes()
         mode = path.stat().st_mode & 0o777
         try:

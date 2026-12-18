@@ -1,0 +1,109 @@
+{
+  "task": "Daniel-shirtless-photo-to-tent-ink-2026-12-10",
+  "status": "shirtless-method-proposal-unplaced-author-review-pending",
+  "actual_builtin_calls": 2,
+  "actual_direct_input_uses": 8,
+  "actual_call_input_counts": [
+    3,
+    5
+  ],
+  "actual_intermediate_photo_used": true,
+  "actual_native_outputs": [
+    {
+      "logical": "04_objects/daniel/foglar/daniel-head01-shirtless-photographic-study-native01.png",
+      "physical": "_local_assets/04_objects/daniel/foglar/daniel-head01-shirtless-photographic-study-native01.png",
+      "sha256": "4cb17c0efeb19c3016e0e4c77d4755914ae3d09968917931f15182cc23e4abd0",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "logical": "04_objects/daniel/foglar/daniel-head01-shirtless-tent-ink-proposal-native02.png",
+      "physical": "_local_assets/04_objects/daniel/foglar/daniel-head01-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "6b37e06e6236bca738dec7d358363a04cb48a444df5596f78bcd49eecf9b1252",
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "native_byteexact_to_builtin": true,
+  "native_pixel_edits": false,
+  "local_white_operations": 0,
+  "all_direct_input_hashes_preserved": true,
+  "catalogs": {
+    "daniel": {
+      "added_entries": [
+        "daniel-head01-shirtless-photographic-study-native01",
+        "daniel-head01-shirtless-tent-ink-proposal-native02"
+      ],
+      "feedback_updated": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "petra": {
+      "added_entries": [],
+      "feedback_updated": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "adela": {
+      "added_entries": [],
+      "feedback_updated": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    },
+    "spike": {
+      "added_entries": [],
+      "feedback_updated": [
+        "Cast-four-coarse-ink-mature-Daniel-proposal-native01"
+      ],
+      "other_entries_preserved": true,
+      "top_master_fields_unchanged": true,
+      "top_fields_match_request_baseline": true
+    }
+  },
+  "lineage_added_nodes": 4,
+  "lineage_added_edges": 10,
+  "lineage_added_evidence": 3,
+  "old_graph_elements_policy_scope_references_construction_preserved": true,
+  "lineage_validation_before": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "lineage_validation_after": {
+    "status": "existing-error",
+    "type": "LineageError",
+    "message": "Duplicitní note v image"
+  },
+  "page_writes": 0,
+  "page_xml_unchanged_during_registration": true,
+  "page_xml_changes_since_request_baseline": [],
+  "new_snapshots": 0,
+  "activation": false,
+  "global_master_promotion": false,
+  "production_print_approval": false,
+  "prompts": [
+    "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/01-photographic-study.txt",
+    "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/02-tent-ink-from-photographic-study.txt"
+  ],
+  "style_draft": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/style-draft02.txt",
+  "assistant_review": {
+    "subject": "One complete adult18 Daniel shirtless in original dark shorts/belt/canvas shoes, both hands/shoes visible, no injuries.",
+    "method": "Actual call01 photographic study supplies observed anatomy/light/weight; original full tent_ink controls pen, head01 and HEADLESS body15/clothes15 remain direct original inputs.",
+    "observed_improvement": "Finer broken silhouette and more observed bodily volume than shared lineup.",
+    "remaining_limits": "Eyes/hair remain more polished/stylized than original tent_ink; hatching still somewhat regular. Qualitative trial, not an exact style/likeness certification.",
+    "author_approval": "Pending review; no current head/body/wardrobe master promotion."
+  }
+}

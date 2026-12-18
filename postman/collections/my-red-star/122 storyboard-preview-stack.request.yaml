@@ -1,0 +1,7 @@
+$kind: http-request
+name: 122 storyboard-preview-stack
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard/preview-stack'
+method: GET
+order: 122000
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

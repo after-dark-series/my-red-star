@@ -1,0 +1,197 @@
+{
+  "status": "PASS_WORKING_REVIEW",
+  "two_new_units": {
+    "petra": {
+      "storyboard": "04_objects/petra/storyboard/p16w1-petra-100.png",
+      "foglar": "04_objects/petra/foglar/p16w1-petra-100.png"
+    },
+    "nurse": {
+      "storyboard": "04_objects/nurse/storyboard/p16w1-nurse-100.png",
+      "foglar": "04_objects/nurse/foglar/p16w1-nurse-100.png"
+    }
+  },
+  "native_records": {
+    "petra": {
+      "tool": "built-in image_gen",
+      "task": "p16w1-tent-ink-eyes-2026-12-18",
+      "subject": "petra",
+      "operation": "OWN independent illustrated storyboard eye simplification",
+      "actual_MODEL_parent": "04_objects/petra/storyboard/p16w1-petra-90.png",
+      "actual_input_files": [
+        {
+          "source": "04_objects/petra/storyboard/p16w1-petra-90.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-01-p16w1-petra-90.png",
+          "role": "EDIT TARGET: OWN current independent illustrated storyboard; preserve exact identity, gaze, pose, owned hands and current wardrobe. Only iris/pupil interiors change.",
+          "sha256": "97fd7c5f581bd7480add82f97c568795a85a2ba6cc788fb5accb0be69a01ff08",
+          "bytes": 2219056,
+          "native_size": [
+            780,
+            2017
+          ]
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-02-tent_ink.png",
+          "role": "FULL original tent_ink; sparse black eye markmaking STYLE ONLY, do not borrow its characters or pose",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "source": "04_objects/petra/foglar/canon-petra.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-03-canon-petra.png",
+          "role": "OWN canonical identity/proportions ONLY; no canonical pose/gaze/wardrobe replacement",
+          "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+          "bytes": 1702107,
+          "native_size": [
+            728,
+            2159
+          ]
+        }
+      ],
+      "actual_model_calls": 1,
+      "direct_file_uses": 3,
+      "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-bc6e2393-509c-49f0-9c14-70d1f1707981.png",
+      "native_size": [
+        932,
+        1688
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "a063ea1663a2cdd0423ec80a447dfcffe61f840d835940e6bfaafebca603e132",
+      "requested_resolution": {
+        "output_px": [
+          717,
+          1854
+        ],
+        "achieved_ppi": 600.0,
+        "target_ppi": 600.0,
+        "page_dpi": 300.0,
+        "factor": 2
+      },
+      "native_bytes_alpha_immutable": true,
+      "local_native_edit_resampling_headpaste": false,
+      "same_native_storyboard_and_ink": {
+        "storyboard": "04_objects/petra/storyboard/p16w1-petra-100.png",
+        "foglar": "04_objects/petra/foglar/p16w1-petra-100.png"
+      },
+      "one_MODEL_native_not_two_calls": true,
+      "new_pixels_author_approved": false,
+      "qualitative_QA": {
+        "eyes": "Visible iris and pupil form one compact solid dark shape, white sclera retained, no detailed inner ring/catchlight.",
+        "identity_gaze": "Own current face/hair/head angle and down-left gaze retained qualitatively.",
+        "wardrobe_pose": "Petra short dark canonical skirt, natural legs and two hands holding one bottle; nurse kneels with own forceps/cotton and bowl retained qualitatively.",
+        "native_registration": "MODEL returned different native framing; original outside-eye pixel equality is NOT claimed. Whole-object XML registration is provisional."
+      }
+    },
+    "nurse": {
+      "tool": "built-in image_gen",
+      "task": "p16w1-tent-ink-eyes-2026-12-18",
+      "subject": "nurse",
+      "operation": "OWN independent illustrated storyboard eye simplification",
+      "actual_MODEL_parent": "04_objects/nurse/storyboard/p16w1-nurse-80.png",
+      "actual_input_files": [
+        {
+          "source": "04_objects/nurse/storyboard/p16w1-nurse-80.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/nurse-01-p16w1-nurse-80.png",
+          "role": "EDIT TARGET: OWN current independent illustrated storyboard; preserve exact identity, gaze, pose, owned hands and current wardrobe. Only iris/pupil interiors change.",
+          "sha256": "0c1d7e9124831f0ffa000886cf7f2cf00c7a5e0134656868f249daf5c601240f",
+          "bytes": 1003923,
+          "native_size": [
+            1293,
+            1217
+          ]
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/nurse-02-tent_ink.png",
+          "role": "FULL original tent_ink; sparse black eye markmaking STYLE ONLY, do not borrow its characters or pose",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "source": "04_objects/nurse/foglar/canon-nurse.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/nurse-03-canon-nurse.png",
+          "role": "OWN canonical identity/proportions ONLY; no canonical pose/gaze/wardrobe replacement",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "bytes": 1531714,
+          "native_size": [
+            1024,
+            1536
+          ]
+        }
+      ],
+      "actual_model_calls": 1,
+      "direct_file_uses": 3,
+      "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-a9c9df7e-654d-4abf-82b7-e43c10c87369.png",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "c8abfac2ee392da709fec8e04f5b8192d4ea721499552db153aae56c546342b2",
+      "requested_resolution": {
+        "output_px": [
+          2018,
+          1899
+        ],
+        "achieved_ppi": 600.0,
+        "target_ppi": 600.0,
+        "page_dpi": 300.0,
+        "factor": 2
+      },
+      "native_bytes_alpha_immutable": true,
+      "local_native_edit_resampling_headpaste": false,
+      "same_native_storyboard_and_ink": {
+        "storyboard": "04_objects/nurse/storyboard/p16w1-nurse-100.png",
+        "foglar": "04_objects/nurse/foglar/p16w1-nurse-100.png"
+      },
+      "one_MODEL_native_not_two_calls": true,
+      "new_pixels_author_approved": false,
+      "qualitative_QA": {
+        "eyes": "Visible iris and pupil form one compact solid dark shape, white sclera retained, no detailed inner ring/catchlight.",
+        "identity_gaze": "Own current face/hair/head angle and down-left gaze retained qualitatively.",
+        "wardrobe_pose": "Petra short dark canonical skirt, natural legs and two hands holding one bottle; nurse kneels with own forceps/cotton and bowl retained qualitatively.",
+        "native_registration": "MODEL returned different native framing; original outside-eye pixel equality is NOT claimed. Whole-object XML registration is provisional."
+      }
+    }
+  },
+  "new_keys": [
+    "P16W1-petra-decomposition-100",
+    "P16W1-nurse-decomposition-100"
+  ],
+  "new_units_OFF_both": true,
+  "author_review_pending": true,
+  "current_whole_page_RGBA_exact": true,
+  "all_old_native_bytes_exact": true,
+  "all_windows_XML_exact": true,
+  "existing_render_nodes_exact_except_two_OFF_labels": true,
+  "all_other_pages_at_publication_exact": true,
+  "all_canons_policy_other_catalogs_and_graphs_exact": true,
+  "actual_MODEL_calls": 2,
+  "actual_direct_file_uses": 6,
+  "registry_adds": 2,
+  "catalog_adds": 4,
+  "no_second_redraw_for_board_and_ink": true,
+  "native_edit_resampling_headpaste": false,
+  "outside_eye_pixel_equality_of_new_MODEL_returns_NOT_claimed": true,
+  "Daniel_not_generated_or_retried": true,
+  "global_canon_or_print_approval": false,
+  "snapshots_or_archived_XML": 0,
+  "page16_before_sha256": "2d48bb2c18fd388cd7b270990fe6dee67d97eec7a81e6c0dedc24c5911690c15",
+  "page16_after_sha256": "56b7fc6cf3a1d26ab4817ef35757b6f9f940d4745084a002416c3e5a26736866"
+}

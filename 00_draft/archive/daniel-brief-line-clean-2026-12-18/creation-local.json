@@ -1,0 +1,80 @@
+{
+  "kind": "LOCAL native-grid Python cleaning of Daniel brief contours/seams/folds",
+  "author_request": "Ted osma opatrně linku jeho slipů",
+  "source": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+  "source_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-12-LOCAL.png",
+  "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+  "selected_actual_helper_result": "exports/reviews/daniel-brief-line-clean-2026-12-18/clean-v2.png",
+  "selected_actual_helper_result_sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_exact": true,
+  "all_changed_pixels_RGB": [
+    255,
+    255,
+    255
+  ],
+  "source_resampled": false,
+  "new_anatomy_or_line_drawn": false,
+  "head_or_body_pasted": false,
+  "helper": "/Users/landrisek/.codex/skills/cleaning/scripts/pixel_clean.py",
+  "helper_sha256": "b08a523bbd723698242cfca85279dd7e3458e73b77c4313f05f47368695a8a43",
+  "actual_local_cleanup_executions": [
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning of visible Daniel brief lines",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+      "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+      "output": "exports/reviews/daniel-brief-line-clean-2026-12-18/clean-v1.png",
+      "sha256": "74d433933f2798831b1101687acf6cf664fa39f8d044d9ad3c84c76973680ce6",
+      "recipe": "00_draft/archive/daniel-brief-line-clean-2026-12-18/cleaning-recipe-v1.json",
+      "recipe_sha256": "f57f51a59666391c1217bf116f90f36427e69993bfb6e9cb8a82eb07dabc89bd",
+      "selected_working": false,
+      "review": "intermediate QA; small waistband fragment separated from true torso hatching in v2",
+      "actual_MODEL_calls": 0
+    },
+    {
+      "kind": "LOCAL",
+      "operation": "Python cleaning of visible Daniel brief lines",
+      "parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-11-LOCAL-keep-line.png",
+      "parent_sha256": "06d98e9f554bd321b2b3fb5080f86544568dd8d98b444e9ad9736b3735a13f1a",
+      "output": "exports/reviews/daniel-brief-line-clean-2026-12-18/clean-v2.png",
+      "sha256": "cf5728a624530ef27facdd5552f3d9c7e48386e5b90b2e2fde3638aa0d2499f1",
+      "recipe": "00_draft/archive/daniel-brief-line-clean-2026-12-18/cleaning-recipe-v2.json",
+      "recipe_sha256": "b259fef8c98ff0a38b9365242b795c42d19e77b2bb1457c838532e678b680e3e",
+      "selected_working": true,
+      "review": "final, shared anatomical ink protected; full image and enlarged detail reviewed",
+      "actual_MODEL_calls": 0
+    }
+  ],
+  "actual_LOCAL_executions": 2,
+  "published_final_LOCAL_variant": 1,
+  "actual_MODEL_calls": 0,
+  "actual_MODEL_input_file_uses": 0,
+  "mask": "00_draft/archive/daniel-brief-line-clean-2026-12-18/target-mask-v2.png",
+  "mask_sha256": "eab450b1014959e17908ba610ff7b4d345d96731b1bd2bd0706226395858b55a",
+  "protection_mask": "00_draft/archive/daniel-brief-line-clean-2026-12-18/protect-mask-v2.png",
+  "protection_mask_sha256": "739e82206ea57444fd6f806204aceb301d481c8c378be7068d2fb6d59621bfd9",
+  "anatomical_guard": "00_draft/archive/daniel-brief-line-clean-2026-12-18/anatomical-contours-guard-v2.png",
+  "anatomical_guard_sha256": "68ebac4b608f5745190ff4dd9a7305cc7d56bbc3292a0c726bae6d2935fbc8e3",
+  "effective_mask": "00_draft/archive/daniel-brief-line-clean-2026-12-18/effective-mask-v2.png",
+  "effective_mask_sha256": "102b75b9e4ad1acf9a5433aefa8350e0fe65c70bdf598d6a624282b59dc004e4",
+  "recipe": "00_draft/archive/daniel-brief-line-clean-2026-12-18/cleaning-recipe-v2.json",
+  "changed_pixels": 6391,
+  "changed_bbox": [
+    330,
+    604,
+    481,
+    721
+  ],
+  "outside_effective_mask_RGB_exact": true,
+  "all_protected_anatomical_pixels_exact": true,
+  "shared_garment_body_joins": "original anatomical outline takes priority; no contour reshaping",
+  "target_window": null,
+  "page_placement": false,
+  "new_pixel_global_canon_print_approval": false
+}

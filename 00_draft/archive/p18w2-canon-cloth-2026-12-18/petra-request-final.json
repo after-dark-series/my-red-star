@@ -1,0 +1,79 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "petra",
+  "stage": "final",
+  "page": 18,
+  "window": 2,
+  "owner": "petra",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.",
+    "storyboard": {
+      "width": 1254,
+      "height": 1254,
+      "image": "04_objects/petra/storyboard/p18w2-petra-10.png",
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254,
+          "pose": "standing",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku petra (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPetra18 stojí vlevo, vlastní světlé vlny a nízký culík, čistá tvář; hledí vpravo na sedícího Daniela, mírný pozorný výraz a zavřená ústa. Košile se dvěma kapsami, vyhrnuté rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Obě vlastní holé ruce jsou prázdné a volně nízko; obě celé nohy stojí na podlaze.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-petra.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT PETRA: ONE complete adult18 Petra standing on LEFT, three-quarter/profile facing RIGHT toward an offscreen seated man. Own light waves, front curl and LOW ponytail, own clean smooth oval face without beard-like marks. White two-pocket blouse with rolled sleeves, dark neckerchief with two tails, dark belt and opaque A-line skirt, white canvas lace-up shoes. TWO own complete arms and bare hands relaxed empty at sides; no held garment or other props. Closed mouth, restrained attentive expression, eyes RIGHT slightly down. Layout on logical1254 square: hair top around(240,200), eyes(270,280), skirt hem around y850, feet(200,1210) and(310,1210). Figure mainly x140..355. Do not copy avatar front-facing pose.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/0e80f101fca4e85f16eeae6994ac5744727925cecddcab2e319b15431a8a8fb7/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/e76d345c9f34-storyboard.png",
+      "role": "storyboard",
+      "sha256": "e76d345c9f340fe5695a982c3e748f8540294594cd99196a83eaee591c372c0d",
+      "bytes": 1406566,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/f22f27a0007d-canon-petra.png",
+      "role": "avatar:petra",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false
+}

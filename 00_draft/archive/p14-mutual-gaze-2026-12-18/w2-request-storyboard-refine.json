@@ -1,0 +1,54 @@
+{
+  "task": "p14-mutual-gaze-2026-12-18",
+  "stage": "illustrated-storyboard-head-pitch-refinement",
+  "page": 14,
+  "window": 2,
+  "layer_key": "P10W4-petra-own-ink-independent-active",
+  "draft": "Petra, dospělá18, vlevo stojí ve vstupu do stanu; hlava otočená doprava, otevřené oči mírně dolů doprava na oči sedícího Spikea. Mluví. Levá vlastní ruka vpravo na obraze drží u hrudníku díl závěsu, který zakrývá část sukně a levé nohy; pravá paže vlevo volně visí s prázdnou dlaní. Světlá košile s vyhrnutými rukávy, tmavý šátek, pásek a sukně, bílé plátěnky. Závěs součástí její vrstvy; bez pytle a oděvů. Vlastní světlé vlny v nízkém culíku, přirozené dospělé proporce, jednoduchý tent_ink.",
+  "actual_MODEL_parent": "04_objects/petra/storyboard/p14w2-petra.png",
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p14w2-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w2-refine-board-01-p14w2-petra.png",
+      "role": "EDIT TARGET actual current illustrated storyboard; preserve whole pose/layout/hand/curtain, change only head pitch and gaze",
+      "sha256": "157dad3ab784f3519bd0b36c035c9407d9d87241e400994859e4641b634596cc",
+      "bytes": 1380673,
+      "native_size": [
+        1294,
+        1216
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w2-refine-board-02-canon-petra.png",
+      "role": "OWN canonical Petra identity only; do not copy gaze",
+      "sha256": "e51bba6e9e6678ca40025d84a63165502cd8047ab824e430dbe3890d4928f932",
+      "bytes": 382297,
+      "native_size": [
+        295,
+        874
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p14-mutual-gaze-2026-12-18/inputs/w2-refine-board-03-tent_ink.png",
+      "role": "FULL original drawing style only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: precise local head/gaze edit to the actual illustrated storyboard in Image1. Preserve image1 whole body, standing posture, hand ownership, curtain grip/drape, clothes, shoes, scale, canvas1294x1216 and placement. One adult18 Petra only; Image2 OWN identity only, Image3 FULL tent_ink pen family only. Do not copy Image2's gaze or standing position.\nOnly change HEAD PITCH and EYE DIRECTION: her current eyes look a little UP to imageRIGHT, which is incorrect. She is standing taller than a seated conversation partner. Tilt her entire face/head gently DOWN toward imageRIGHT, about15degrees lower than current. Chin a little nearer chest, eyes point DOWN-RIGHT about10degrees BELOW horizontal, toward someone far to the RIGHT and a little LOWER. Keep her face turned right in the same three-quarter angle. Both eyes OPEN and visible, upper lids a little lowered; pupils clearly near lower-right inside eye openings, never upper-right. Do not lower eyelids into closed eyes, roll eyes, look at her own hand, curtain or the viewer. Keep her own oval face, nose, light waves/front curl/low ponytail and small speaking mouth recognizable.\nAll below-neck drawing stays the same qualitative pose/layout. TWO complete own arms: right empty hand hangs on imageLEFT; left hand on imageRIGHT grips one light curtain at chest. Opaque dark skirt, rolled-sleeve light two-pocket shirt, dark neckerchief and belt, both white canvas shoes. Quiet complete illustrated storyboard contours, white planes and sparse directional hatching. WHITE background, broad blank right margin, no second person, scene, text, frame, shadow or tint. No skeleton/diagram/pasted head or part stretch.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/petra/storyboard/p14w2-petra-02.png",
+  "finished_scene_attached": false,
+  "quality_reason": "First final gaze still points above desired seated eye line; refine actual board before new final",
+  "prior_calls_NOT_recounted": true
+}

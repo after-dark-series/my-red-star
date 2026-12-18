@@ -1,0 +1,95 @@
+{
+  "id": "01-P11W1",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T12:51:19.899374+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná editace celého prvního obrázku pro My Red Star P11W1. Hlavním požadavkem je sjednotit Daniela s jeho platným vlastním kánonem A ve druhé příloze: jeho VLASTNÍ tvář, silné černé hranaté brýle a volné tmavé nepravidelné vlny, několik větších černých hmot s bílými průseky, nikoli hladké opakované lesklé lokny. Všechny tři osoby jsou přesně18letí fiktivní dospělí. Vlastní Petra a zdravotnice mají reference ve třetí a čtvrté příloze; zachovej jejich současné gesto, výraz, kostým a pozici z prvního editovaného okna. Pátá příloha je výhradně technika pera.\n\nDaniel stojí uprostřed v dlouhé rozepnuté vypůjčené Spikově kostkované košili, vlastní pravou paži má volně dolů vlevo v obraze, vlastní levou rukou vpravo drží límec u hrudi. Omluvně mluví a dívá se doleva k Petře. Petra vlevo má obě prázdné ruce spojené před sebou a hledí vzhůru k Danielovi. Zdravotnice vpravo se dívá na Daniela a vlastní rukou pracuje s pinzetou u misky na původním stolku. Zachovej přesný současný úhel Danielovy hlavy, výraz očí, směr úst a pohledu, ruce na límci, všechny siluety, vzdálenosti, košile i zranění. Daniel má přirozenou štíhlou měkkou tělesnost podle vlastního A, bez nového výrazného svalového reliéfu. Žádné nové anatomické podrobnosti. Stejné původní oděrky, levá polovina těla čistá. Ostatní osoby a zařízení ponech v současné podobě a nepřidávej nikoho ani nic dalšího.\n\nVrať jednu souvislou úplnou kresbu celého tohoto okna na NEPRŮHLEDNÉ ČISTĚ BÍLÉ ploše, RGB255 bílá mezi černými tahy i uvnitř postav, bez průhlednosti, šedého závoje, tónovaného papíru, fotografického modelování nebo viditelných spojů. Žádné texty, bubliny, rámy a popisky; ty zůstanou samostatnými existujícími stránkovými vrstvami. Zachovej jejich současný volný prostor nad hlavami a u úst. Zachovej přesný poměr stran 758:758, celou kompozici a měřítko, nic těsně neořezávej. Cílová skutečná nativní detailnost nejméně600 PPI při apertuře 758×758 stránkových px, tedy nejméně 1516×1516 px, bez interpolovaného zvětšování.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-1-P11W1-current-art-reference.png",
+      "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-3-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-4-Nurse15-own-whole-SAME-head-native-board01.png",
+      "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-5-tent_ink.png"
+    ],
+    "transparent_background": false
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "exports/P11-Daniel-canonA-W1-W2-20261215/P11W1-current-art-reference.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-1-P11W1-current-art-reference.png",
+      "sha256": "d62a3c5417f2be0edc569806e7b2dd4b9c30c04481ff3006b9e840bfbca613f9",
+      "bytes": 729021,
+      "size": [
+        758,
+        758
+      ],
+      "role": "EDIT TARGET: exact current whole ART-only window render; current composition/poses/contacts, no isolated person source"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "size": [
+        517,
+        1000
+      ],
+      "role": "DIRECT current own Daniel A WHOLE and SAME head; six exact native board components verified"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-3-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "bytes": 454730,
+      "size": [
+        541,
+        1000
+      ],
+      "role": "DIRECT current own Petra A WHOLE and SAME head; supports preserving her actual current identity"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-4-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "bytes": 1566387,
+      "size": [
+        1352,
+        1616
+      ],
+      "role": "DIRECT current own nurse15 WHOLE and SAME head; supports preserving her identity and facial state"
+    },
+    {
+      "index": 5,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11-Daniel-canonA-W1-W2-20261215/inputs/01-P11W1-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Original tent_ink pen TECHNIQUE ONLY; do not copy persons/arrangement/paper"
+    }
+  ],
+  "prompt_file": "prompts/P11-Daniel-canonA-W1-W2-20261215/01-P11W1.txt",
+  "prompt_sha256": "098e4f2ec61f651490c0a83904e15f2fd42aa79b1faf597016b84c299eb98498",
+  "source_page_before_sha256": "9bcea09ae6225d7f7cb9281c6d72fb8b2f9b3f53312345dc7587644c45193398",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "returned-native-candidate",
+  "original_external_png": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-0f42824c-a72a-43c8-a689-12a672de4c29.png",
+  "output": "04_objects/daniel/foglar/P11W1-daniel-02.png",
+  "sha256": "96ad662fe10ba1058566b76894353cd0678168cb5de2f9071065c2fc6c25bf2d",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false
+}

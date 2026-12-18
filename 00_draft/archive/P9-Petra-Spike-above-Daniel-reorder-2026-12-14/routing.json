@@ -1,0 +1,37 @@
+{
+  "author_instruction": "page9 window3 dolů; window4 a5 nahoru; dva obrázky s Danielem dolů a Petra se Spikem nahoru",
+  "new_order_from_old": [
+    1,
+    2,
+    4,
+    5,
+    3,
+    6
+  ],
+  "routes": [
+    {
+      "old": "P9W3",
+      "new": "P9W5",
+      "dx": 0,
+      "dy": 780
+    },
+    {
+      "old": "P9W4",
+      "new": "P9W3",
+      "dx": -826,
+      "dy": 0
+    },
+    {
+      "old": "P9W5",
+      "new": "P9W4",
+      "dx": 826,
+      "dy": -780
+    }
+  ],
+  "unchanged": [
+    "P9W1",
+    "P9W2",
+    "P9W6"
+  ],
+  "scope": "whole existing windows, all live active and disabled layers, geometry and lettering; no source or historical snapshot rewrite"
+}

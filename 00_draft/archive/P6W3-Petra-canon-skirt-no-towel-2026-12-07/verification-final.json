@@ -1,0 +1,112 @@
+{
+  "status": "active",
+  "page": "02_pages/page6.xml",
+  "window": "P6W3",
+  "canonical_identity": "Petra03",
+  "changes": [
+    "dark A-line skirt",
+    "Pioneer neckerchief",
+    "no towel",
+    "three required empty torn garments redrawn coherently with two own hands/whole person and placed into original bag"
+  ],
+  "generation": {
+    "actual_builtin_calls": 2,
+    "actual_image_inputs_total": 10,
+    "old_people_scene_inputs": 0,
+    "candidate01_to02_input": false,
+    "first01_internal_fit_QA_not_author_rejected": true,
+    "native_raws_immutable": true,
+    "once_only_white_base": true,
+    "alpha_exact": true,
+    "master_sha256_exact": true
+  },
+  "placement": "00_draft/archive/P6W3-Petra-canon-skirt-no-towel-2026-12-07/placement02.json",
+  "activation": {
+    "page": "02_pages/page6.xml",
+    "before_sha256": "49a20cc6912dc1e10291db9c160ad4c0ffd1b16eddead48332ed9034c166a188",
+    "after_sha256": "d79236623e3cdacc83eda66c64320fb041e1f7b6aa96ddee0c114322ab0d3850",
+    "selected": "03_composition/foglar/006_007/P6W3-Petra03-canon-skirt-three-clothes-LOCAL03.png",
+    "active_mode": "layers",
+    "native_layers_primary": true,
+    "actualComposition_equals_Layers_fullRGBA": true,
+    "composition_saveguard": "PASS",
+    "native_saveguard": "PASS",
+    "all_other_live_render_nodes_RAW_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "old_frozen_count": 105,
+    "new_frozen_count": 106,
+    "page_change_bbox": [
+      365,
+      966,
+      749,
+      1565
+    ],
+    "all_pixels_outside_Petra_and_contact_region_RGBA_exact": true,
+    "Spike_head_and_left_body_RGBA_exact": true,
+    "Spike_whole_source_and_transform_RAW_exact": true,
+    "all_lettering_RAW_exact": true,
+    "all_other_windows_RAW_exact": true,
+    "master_sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd"
+  },
+  "assembly": "00_draft/archive/P6W3-Petra-canon-skirt-no-towel-2026-12-07/assembly03.json",
+  "catalog_lineage": {
+    "catalogs": [
+      "04_objects/petra/petra.yaml",
+      "04_objects/tent/tent.yaml",
+      "04_objects/spike/spike.yaml"
+    ],
+    "new_graph_evidence": 7,
+    "new_graph_nodes": 8,
+    "new_graph_edges": 18,
+    "old_graph_nodes_edges_policy_reference_RAW_exact": true,
+    "new_endpoints_unique_and_valid": true,
+    "new_image_hashes_exact": true,
+    "canon_master_entry_and_root_exact": true,
+    "actual_model_calls_counted_once_in_Petra_only": 2,
+    "shared_context_actual_model_calls": 0,
+    "NO_candidate01_to02_model_edge": true,
+    "local_asset_storage_reconciled": true
+  },
+  "checks": {
+    "render": "PASS",
+    "frame": "PASS",
+    "native_saveguard": "PASS",
+    "Composition_saveguard": "PASS",
+    "P6W3_resolution": "PASS >=300PPI, no new failures",
+    "whole_page_strict_print": "SAME 3 preexisting P6W5 background failures as baseline; zero new resolution/layout failures and zero XML metadata failures",
+    "preexisting_failures": [
+      "P6W5-zidle: 211.6 DPI < 300",
+      "P6W5-tent-curtain: 211.6 DPI < 300",
+      "P6W5-tent: 211.6 DPI < 300"
+    ],
+    "history_warnings_before": 28,
+    "history_warnings_after": 30,
+    "Layers_equals_actualComposition_fullRGBA": true,
+    "HTTP": {
+      "/mac/page/6/window/3": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1789
+      },
+      "/page/6?format=png&max_size=0": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 4616653,
+        "fullRGBA_equals_current_page": true,
+        "P6W3_preview_equals_HTTP": true
+      }
+    },
+    "source_hashes_exact": true,
+    "Spike_source_transform_and_other_render_RAW_exact": true,
+    "all_lettering_RAW_exact": true,
+    "all_old_frozen_RAW_exact": true
+  },
+  "native_Petra_PPI": 769.2307692307692,
+  "whole600reserve_certified": false,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "preview": "exports/P6W3-Petra-canon-skirt-no-towel-2026-12-07/P6W3-Petra-canon-skirt-no-towel-active.png",
+  "final_layer": "04_objects/petra/foglar/P6W3-Petra03-canonical-skirt-COMPACT-three-garments-no-towel-independent-white-LOCAL02.png",
+  "prompt": "prompts/P6W3-Petra03-canonical-skirt-lean-COMPACT-three-garments-no-towel-independent02.md"
+}

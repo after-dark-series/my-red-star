@@ -1,0 +1,66 @@
+{
+  "task": "P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13",
+  "author_request": "Upright standing nurse from rear/side, ordinary arm physiology, washing flank from side; keep full selected Daniel independent",
+  "mode": "built-in ImageGen independent nurse; whole-layer LOCAL composition only afterwards",
+  "selected_Daniel_native": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+  "selected_Daniel_native_sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+  "selected_Daniel_white": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+  "selected_Daniel_white_sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+  "rejected_rear05_used_as_input": false,
+  "calls": [
+    {
+      "attempt": 1,
+      "prompt": "prompts/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/01-own-nurse15-UPRIGHT-back-side-one-washing-arm-other-arm-down.txt",
+      "prompt_file_sha256": "9ab7acbbea21ce015af13611d6c4a6da7dd8b9d457538be9746a992916b08204",
+      "submitted_prompt_sha256": "9ab7acbbea21ce015af13611d6c4a6da7dd8b9d457538be9746a992916b08204",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68"
+        },
+        {
+          "path": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15"
+        },
+        {
+          "path": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+          "sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37"
+        }
+      ],
+      "status": "successful-independent-upright-nurse",
+      "native_output": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-native01.png",
+      "native_sha256": "bbfa22234713b423ec1b6e4b5e46d0726f64e78818ccff29e92535d88c288a77",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-26653a09-5ec9-4709-878a-5f36fba83499.png",
+      "native_pixel_alpha_edits": 0,
+      "QA": "Upright spine, one left washing arm with sponge, other right arm down. Clear distinct hands, no patient pixels. Visual qualitative assessment, pending author review."
+    }
+  ],
+  "actual_MODEL_calls": 1,
+  "actual_direct_file_uses": 4,
+  "activation": false,
+  "source_Daniel_pixel_edits": 0,
+  "final_status": "UNPLACED prior open side study; author requests same-axis blocking correction, not identity rejection",
+  "final_nurse_white": "cache/codex/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-own-nurse15-UPRIGHT-one-washing-arm-white-LOCAL01.png",
+  "final_ORA": "exports/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-Daniel-upright-nurse-two-editable-layers01.ora",
+  "final_review": "exports/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-Daniel-upright-nurse-review01.png",
+  "Daniel_standalone_review": "exports/P9W5-upright-rear-nurse-clear-one-washing-arm-2026-12-13/P9W5-Daniel-alone-full-figure-review01.png",
+  "actual_LOCAL_white_base_calls": 1,
+  "nurse_native_pixel_alpha_edits": 0,
+  "global_canon_changed": false,
+  "production_print_approval": false,
+  "prior_cloth_occlusion_not_delivered_in_new_open_side_staging": true,
+  "latest_author_feedback": "Nurse should stand basically on same axis as Daniel, not separately beside him. Retain upright pose and full independent Daniel."
+}

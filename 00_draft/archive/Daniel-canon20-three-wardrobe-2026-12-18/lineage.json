@@ -1,0 +1,69 @@
+{
+  "parent": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+  "parent_sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+  "independent_children": {
+    "underwear": {
+      "image": "04_objects/daniel/foglar/Canon-Daniel-underwear.png",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "actual_inputs": [
+        {
+          "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/01-Canon-Daniel-shirtless.png",
+          "role": "Actual author-approved OWN20 whole avatar EDIT TARGET, sole own identity/body/chest-hair/pose authority; change wardrobe only",
+          "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+          "bytes": 1427347,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/02-tent_ink.png",
+          "role": "FULL original tent_ink STYLE ONLY, no identity/scene/garment or paper-tint borrowing",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ]
+    },
+    "clothed": {
+      "image": "04_objects/daniel/foglar/Canon-Daniel.png",
+      "sha256": "c13d95666e9974cd8022cc55e07d4a8d7619929b9674c6fa758c2a3522b691ed",
+      "actual_inputs": [
+        {
+          "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/01-Canon-Daniel-shirtless.png",
+          "role": "Actual author-approved OWN20 whole avatar EDIT TARGET, sole own identity/body/chest-hair/pose authority; change wardrobe only",
+          "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+          "bytes": 1427347,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/02-tent_ink.png",
+          "role": "FULL original tent_ink STYLE ONLY, no identity/scene/garment or paper-tint borrowing",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ]
+    }
+  },
+  "actual_model_calls": 2,
+  "no_chain_between_wardrobe_variants": true,
+  "global_graphs_untouched": true
+}

@@ -1,0 +1,391 @@
+{
+  "status": "review-complete/no-production-mutations",
+  "scope": "Petra and Daniel current canonical identity metadata/approval/own-head pixels, page9 selected representations and latest pub proposal; live identity references inventoried separately from frozen history",
+  "canonical_files_valid": {
+    "petra": {
+      "identity_reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "identity_status": "author-approved-shared-photo-tent-ink-visual-canon",
+      "face_identity": {
+        "image": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+        "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+        "member": "petra",
+        "age_years": 18,
+        "date": "2026-12-10",
+        "status": "author-approved-own-head-from-shared-photo-tent-ink-canon",
+        "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+        "whole_canonical_reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "source_crop": [
+          510,
+          103,
+          676,
+          287
+        ],
+        "native_crop_no_resampling": true,
+        "production_print_approved": false
+      },
+      "face_canon_alias_matches": true,
+      "exact_own_head_crop_matches_master": true,
+      "visual_canon": {
+        "image": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+        "member": "petra",
+        "head_reference": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+        "status": "author-approved",
+        "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+        "date": "2026-12-10",
+        "native_source_immutable": true,
+        "page_activation": false,
+        "production_print_approved": false
+      },
+      "style_direction": {
+        "id": "my-red-star-vintage-ink-v1",
+        "status": "approved",
+        "prompt": "prompts/petra-pioneer-leader-shorter-skirt-03.md",
+        "notes": "Současná schválená jednoduchá černobílá ink kresba03: široké bílé plochy, úsporné proměnlivé tahy a plné černé plochy sukně/šátku. Původní schválení zůstává historicky platné.",
+        "approval_scope": "Exact approved Petra03 appearance, shorter-skirt Pioneer wardrobe and simple ink rendering; no unseen-scene or production print approval.",
+        "reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "reference_scope": "Actual NONCHARACTER pen technique ONLY; direct whole approved Petra03 supplies own face and body.",
+        "approved_character_rendering": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+        "approval_record": "00_draft/storyplot/petra-pioneer-canon-activation-2026-11-28-04/approval.json",
+        "original_pen": "04_objects/tent/ink/tent_ink.png",
+        "current_technique_revision": {
+          "date": "2026-12-10",
+          "status": "author-approved-shared-photo-to-tent-ink-canon",
+          "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+          "style_prompt": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/style-draft02.txt"
+        }
+      }
+    },
+    "daniel": {
+      "identity_reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "identity_status": "author-approved-shared-photo-tent-ink-visual-canon",
+      "face_identity": {
+        "image": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+        "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+        "member": "daniel",
+        "age_years": 18,
+        "date": "2026-12-10",
+        "status": "author-approved-own-head-from-shared-photo-tent-ink-canon",
+        "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+        "whole_canonical_reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "source_crop": [
+          245,
+          60,
+          400,
+          243
+        ],
+        "native_crop_no_resampling": true,
+        "production_print_approved": false
+      },
+      "face_canon_alias_matches": true,
+      "exact_own_head_crop_matches_master": true,
+      "visual_canon": {
+        "image": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+        "member": "daniel",
+        "head_reference": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+        "status": "author-approved",
+        "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+        "date": "2026-12-10",
+        "native_source_immutable": true,
+        "page_activation": false,
+        "production_print_approved": false
+      },
+      "style_direction": {
+        "id": "my-red-star-vintage-ink-v1",
+        "status": "approved",
+        "reference": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "approval_scope": "Exact clean clothed frontal06 ink avatar approved; original pen target and style family unchanged. No blanket scene or print approval.",
+        "record": "00_draft/storyplot/Daniel-frontal-clothed06-canon-activation-2026-11-29-10/approval.json",
+        "current_technique_revision": {
+          "date": "2026-12-10",
+          "status": "author-approved-shared-photo-to-tent-ink-canon",
+          "record": "00_draft/archive/Cast-four-author-approved-2026-12-10/approval.json",
+          "style_prompt": "prompts/Daniel-shirtless-photo-to-tent-ink-2026-12-10/style-draft02.txt"
+        },
+        "original_pen": "04_objects/tent/ink/tent_ink.png"
+      }
+    }
+  },
+  "approval_record": {
+    "date": "2026-12-10",
+    "instruction": "Ok, uloz to jako kanon a zkus udelat jen nahled dvojstrany http://my-red-star.localhost/mac/page/6",
+    "selected_native": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+    "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "scope": "Exact last-shown shared full native visual canon of Daniel, Petra, Adela, Spike: identities, heads/hair/body appearance and shared pen rendering. Current scene wardrobes/medical states remain scene-dependent; Daniel shirtless study does not require every future scene to be shirtless.",
+    "current_age_years": 18,
+    "head_derivatives": "Lossless native rectangular own-head crops, no resampling/drawing/alpha edits; approval inherited only from exact approved source pixels.",
+    "page_activation": false,
+    "production_print_approval": false,
+    "model_calls_in_promotion": 0,
+    "preview_separate": true
+  },
+  "hard_findings": [
+    {
+      "id": "F1",
+      "finding": "Canonical whole/native heads and aliases are internally consistent; source hashes/crops are exact own members, not swapped/corrupt."
+    },
+    {
+      "id": "F2",
+      "finding": "Petra style_direction still declares old Petra03 as own face/body source while primary identity/face fields declare shared Dec10 canon; Daniel style approval scope still names old frontal06."
+    },
+    {
+      "id": "F3",
+      "finding": "LIVE pub scene/object identity sources still point to old Petra03/Daniel15; this is outside frozen historical snapshots. Latest actual P23W2 call used direct page9 heads, but future live-config generation can pull old references again.",
+      "live_pub_legacy_object_count": 26,
+      "live_pub_windows": [
+        "P21W1",
+        "P21W2",
+        "P21W3",
+        "P21W4",
+        "P21W5",
+        "P22W1",
+        "P22W2",
+        "P22W3",
+        "P22W4",
+        "P22W5",
+        "P23W1",
+        "P23W2",
+        "P23W3",
+        "P23W4",
+        "P23W5"
+      ],
+      "rows": [
+        {
+          "page": "page21",
+          "window": "P21W1",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W1",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W2",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W3",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W4",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W5",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page21",
+          "window": "P21W5",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W1",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W1",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W2",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W3",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W3",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W4",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W4",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W5",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page22",
+          "window": "P22W5",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W1",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W1",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W2",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W2",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W3",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W3",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W4",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W4",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W5",
+          "member": "daniel",
+          "source": "04_objects/daniel/foglar/Daniel14-slightly-fuller-thighs-avatar-proposal15.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        },
+        {
+          "page": "page23",
+          "window": "P23W5",
+          "member": "petra",
+          "source": "04_objects/petra/foglar/petra-avatar-pioneer-short-skirt-03.png",
+          "classification": "legacy_identity",
+          "historical_snapshot": false
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "finding": "Page9 representations are approved scene renderings derived from shared canon; latest pub is an unactivated generated interpretation, not a new approved master. Reference use cannot guarantee identical faces."
+    }
+  ],
+  "visual_findings_pending_confirmation": "A vs B vs C differ in gaze/view/expression; author preference needed before declaring a replacement master. No calibrated facial-similarity claim.",
+  "recommended_next": "Choose explicit appearance for each member (likely B given prior author request), then make one authoritative reference direction and align LIVE identity source/style instructions while retaining immutable art, snapshots and historical approvals. No automatic redraw or global promotion.",
+  "comparison": "exports/reviews/Petra-Daniel-canon-review-2026-12-15/Petra-Daniel-A-canon-B-page9-C-pub.png",
+  "new_MODEL_calls": 0,
+  "pages_or_canons_changed": false,
+  "visual_findings": [
+    {
+      "member": "petra",
+      "finding": "A, B and C are visibly different renderings. B has more angular/natural facial planes; C adds smoother bold outlines, decorative waves and prominent lashes. The facepalm/closed eyes in C hide landmarks, so exact likeness cannot be assessed from that view alone.",
+      "confidence": "visual judgment, not calibrated; view/expression differ"
+    },
+    {
+      "member": "daniel",
+      "finding": "C remains more caricatured than B: more regular ring-like curls, simplified profile and pronounced projecting nose. A is a frontal stored master; B is a downward three-quarter approved scene rendering, so pose contributes to differences.",
+      "confidence": "visual judgment, not calibrated; no facial biometrics"
+    }
+  ],
+  "appearance_choice": "pending author answers for Petra and Daniel separately; A current stored master/B page9/C latest unactivated pub/new appearance"
+}

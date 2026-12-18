@@ -4,6 +4,7 @@ import math
 from pathlib import Path
 
 from render import xml
+from render import assets
 from render.edit import save_page, validate_page_change
 from . import planning
 from .layer_editor import load, revision, artwork
@@ -43,7 +44,7 @@ def restore_description(root, doc, identifier):
     # only a genuinely empty/missing composition needs an automatic text fallback.
     if any(node.get('image', '').startswith('03_composition/')
            and node.get('description') != 'true'
-           and xml.confined(root, node.get('image')).is_file() for node in layers):
+           and assets.resolve(root, node.get('image')).is_file() for node in layers):
         return False
     panel = doc.find(f"windows/window[@id='{identifier}']")
     from render.scene_description import text
@@ -131,7 +132,7 @@ def edit(root, page, window, body, *, preview=False, crop='window', max_size=180
                 node.set('disabled', node.get('layersDisabled', 'true'))
         panel.set('renderMode', body['mode'])
         restore_description(root, doc, identifier)
-        proposed = xml.serialize(doc).encode()
+        proposed = xml.serialize_preserving_snapshots(doc,before).encode()
         bounds = None
         if preview and crop == 'window':
             from .workspace import window_shape

@@ -1,0 +1,103 @@
+{
+  "key": "P10W6-petra",
+  "window": "P10W6",
+  "page": 10,
+  "owner": "petra",
+  "subject": "petra",
+  "unit": "petra",
+  "instruction": "ONLY source Petra at far LEFT in depth at real tent entry, own light low ponytail/approved face, white rolled blouse/scarf/belt/darkA-line skirt and original actually visible limbs/crop. Same head looks OUTWARD to IMAGE LEFT with speaking mouth, not toward inside. Own hand at original curtain-grip point, only her owned fingers/arm; OMIT whole curtain/tent/doorpole/background, nurse and Daniel. Keep original small subject size and left position, no added feet below crop.",
+  "old_layer_key": "P9W5-Petra-outward-speaking-joint-approved",
+  "old_layer": {
+    "key": "P9W5-Petra-outward-speaking-joint-approved",
+    "id": "P9W5-Petra-outward-speaking-joint-approved",
+    "window": "P10W6",
+    "image": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+    "x": "738",
+    "y": "1651",
+    "scale": "0.6962890625",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Schváleno — Petra hledí ven a mluví ke Spikeovi — společná kompozice se stanem"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+  "parent_sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+  "parent_native_size": [
+    1536,
+    1024
+  ],
+  "output": "04_objects/petra/foglar/P10W6-petra-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W6-petra-EDIT01.txt",
+  "prompt_sha256": "67dc576fcb61637bc5d830c998e56048e8499f28d5c9fd0d4839abad1dc68f1d",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-1-P9W5-Petra-looks-out-speaking-Spike-JOINT-white-LOCAL01.png",
+      "sha256": "c7d8e792bf645813a87674dedf7ffb50c56d4933fc5838ced740b2d9a2494e7a",
+      "bytes": 907996,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "bytes": 454730,
+      "native_size": [
+        541,
+        1000
+      ],
+      "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W6-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "SAME OWN approved native head, facial identity only, never head paste",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "62faacf6019c1227694d8fb7d92fe6d9a3d958eacaa5506269fa250e3df8395a",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-e0554213-c1e8-4bf8-ac36-8486911d6aee.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

@@ -1,0 +1,123 @@
+version: 2
+name: body-hair
+kind: object
+path_base: repository
+styles:
+  foglar:
+    P9W1-dense-irregular-short-hairs-standalone-native02:
+      image: 04_objects/body-hair/foglar/p19w2-body-hair.png
+      sha256: 994595548160d0beb13c03dc000d966af11cea4d778991dfdc3ed9d516a7a3b5
+      native_size:
+      - 1254
+      - 1254
+      mode: RGBA
+      canonical: false
+      status: approved
+      description: Hustší nepravidelný shluk krátkých chloupků, proměnlivá hustota, volné okraje; náhrada půlkruhu
+        v P9W1.
+      provenance:
+        type: builtin-imagegen
+        record: 00_draft/archive/P9W1-dense-irregular-hairs-2026-12-07/creation02.json
+        prompt: prompts/P9W1-dense-irregular-short-hairs-standalone02.md
+        actual_model_calls: 1
+        actual_direct_image_uses: 1
+        source_pixel_edit: false
+      current_review:
+        author_reviewed_exact_pixels: true
+        activated: false
+        production_print_approved: false
+        approval_record: 00_draft/archive/P9W1-approved-dense-hairs-emphasis-2026-12-07/activation03.json
+        approved_render_gain: 3
+        current_render_gain: 8
+        current_emphasis_author_requested: true
+        current_emphasis_exact_pixels_reviewed: false
+        current_placement_author_requested: true
+        current_placement_exact_pixels_reviewed: false
+      current_use:
+        active: false
+        role: retained-approved-generic-texture-reference
+        image: 04_objects/body-hair/foglar/p19w2-body-hair.png
+        record: 00_draft/archive/body-hair-active-only-cleanup-2026-12-18/verification-final.json
+        global_canon_promoted: false
+        production_print_approved: false
+      placement_history:
+      - record: 00_draft/archive/P8W1-slightly-down-2026-12-08/placement21.json
+        previous_current_use:
+          active: true
+          page: 02_pages/page8.xml
+          window: P8W1
+          layer: P9W1-dense-irregular-short-hairs-root02
+          xy:
+          - 406.407782929936
+          - 754.219460212314
+          scale: 0.0639429299363057
+          clip:
+          - 80.0
+          - 139.138853503185
+          - 842.0
+          - 804.0
+          rendering:
+            silhouetteFill: '#000000'
+            silhouetteAlphaGain: 8
+          reference_placement_restored: true
+          separate_layer: true
+          record: 00_draft/archive/P8-top-80percent-2026-12-08/P8W1-assembly.json
+          global_canon_promoted: false
+          production_print_approved: false
+          current_crop_request: 00_draft/archive/P9W1-slightly-higher-crop-2026-12-08/crop10.json
+          resize_factor: 1.2
+          center_page:
+          - 446.49999999999966
+          - 794.3116772823776
+          disabled_both_modes: false
+          registered_to_current_Daniel: true
+          native_layers_primary: true
+          whole_translation:
+          - 0
+          - 164
+          native_source_and_actual_creation_retained: true
+          uniform_enlargement_factor: 1.21104033970276
+          vertical_anchor_y: 804
+          all_source_RGBA_unchanged: true
+          views:
+          - key: P9W1-dense-irregular-short-hairs-root02
+            id: P9W1-dense-irregular-short-hairs-root02
+            window: P8W1
+            image: 04_objects/body-hair/foglar/P9W1-dense-irregular-short-hairs-standalone-native02.png
+            x: '406.407782929936'
+            y: '754.219460212314'
+            scale: '0.0639429299363057'
+            anchor: top_left
+            kind: object
+            group: Detaily Daniela
+            disabled: 'false'
+            layersDisabled: 'false'
+            label: Hustší nepravidelné chloupky — schválené02, zvýrazněné
+            notes: Author explicitly approves source02 and same whole placement on2026-12-07 and requests stronger
+              rendering. Only existing silhouetteAlphaGain3->8, black fill unchanged. Native RGBA bytes/alpha/whole
+              transform exact; no MODEL or anatomy editing. Independent active layer; former ring OFF both modes.
+              Approval 00_draft/archive/P9W1-approved-dense-hairs-emphasis-2026-12-07/activation03.json Author2026-12-08
+              restores exact uploaded-reference placement .04 at421.42,586.92 and includes hair in lower crop, no
+              new pixels. 00_draft/archive/P9W1-lower-crop-hairs-2026-12-08/request09.json Author2026-12-08 slightly
+              enlarges the WHOLE hair texture10percent about same canvas center; native PNG/alpha exact. 00_draft/archive/P9W1-hairs-slightly-larger-2026-12-08/resize11.json
+              Author2026-12-08 enlarges WHOLE hair texture another20percent about same canvas center, source pixels
+              exact. 00_draft/archive/P9W1-hairs-plus20-2026-12-08/resize12.json Author2026-12-08 restores last
+              .0528 size and body-relative placement from resize12, lower crop640. No native edits.
+            silhouetteFill: '#000000'
+            silhouetteAlphaGain: '8'
+            clip:
+              x0: '80'
+              y0: '139.138853503185'
+              x1: '842'
+              y1: '804'
+            clip_polygon: null
+            nine_slice: null
+      historical_referenced_in:
+      - page: 02_pages/page19.xml
+        window: P19W2
+        object: P11W1-dense-irregular-short-hairs-root02
+        active: true
+      referenced_in: []
+      current_use_note: Current P19W2 uses a whole shared scene. Old separate detail is OFF and retired; source
+        pixels retain their original exact approval. No current placement, Daniel chest-hair authority or global
+        default inferred.

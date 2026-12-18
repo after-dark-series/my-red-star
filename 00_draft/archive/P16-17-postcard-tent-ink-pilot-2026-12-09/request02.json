@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-09",
+  "status": "sent-to-builtin",
+  "call_id": "P16-17-postcard-tent-ink-pilot-2026-12-09-call02",
+  "actual_builtin_calls": 1,
+  "prompt": "prompts/P16-17-postcard-tent-ink-pilot-2026-12-09/02-entry-style-transfer.txt",
+  "prompt_sha256": "98600d48e5aa3630f26c5fa2b1f8ffbd9148c64584b7c29dd58e95555c1b52f7",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink primary DRAWING HAND ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "03_composition/foglar/018_019/Barn-tub-interior-right-black-arc-cleaned-LOCAL13.png",
+      "role": "existing whole scene content EDIT target",
+      "sha256": "9cbdd24928d3be35a58b45989633df875a3b92cc9037d540e19aebc9fb411f6a",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2176677
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Daniel15 whole/same head identity/body",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c",
+      "size": [
+        1418,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1332769
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Adela11 whole/same head identity/body",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "size": [
+        1448,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1514230
+    },
+    {
+      "path": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-style-native01.png",
+      "role": "new unapproved style trial01 consistency ONLY; no identity/master authority",
+      "sha256": "bfd38754b1110e81e81ecc8357babceab84bfe07fcfc6635b44645d501547d9d",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 2721162
+    }
+  ],
+  "expected_output": "03_composition/foglar/016_017/P16W2-postcard-full-tent-ink-style-native01.png",
+  "author_approved_new_pixels": false,
+  "unplaced": true
+}

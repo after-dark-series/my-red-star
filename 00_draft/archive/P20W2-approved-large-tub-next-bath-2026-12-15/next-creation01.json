@@ -1,0 +1,76 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "fresh next shared-bath scene: Adela rests both elbows on rim at right, Daniel lowers into water at other end left, both own adult canon",
+  "output": "03_composition/foglar/020_021/Bath-next-Adela-elbows-Daniel-lowering-native01.png",
+  "sha256": "e5e6b84da2c2485c462d51ec4810c06feaae4e9f3a431300c0db2b1293ad5612",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-c086d293-bb67-4927-b216-2ab4ab54cdab.png",
+  "prompt": "prompts/P20W2-approved-large-tub-next-bath-2026-12-15/next-bath01.txt",
+  "prompt_sha256": "8e0a8b393f9c859b1a83b59f2e52f6d12b8184b7321c42175dd46db29546b3d7",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT own Daniel FIRST and Adela THIRD whole visual canon",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Daniel head/glasses/hair",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Adela head/face/hair",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+      "size": [
+        192,
+        182
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/vana/reference/stara-stodola-171x70x40-b3299.jpg",
+      "role": "actual adult tub shape/proportions ONLY",
+      "sha256": "91cfe9a116c16e1ef4cfee92019e12f38ee1c03b5e029a43b77ed6ab0d52fa18",
+      "size": [
+        891,
+        900
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 5,
+  "previous_people_scene_inputs": 0,
+  "native_bytes_exact_to_returned": true,
+  "native_pixel_resampling_alpha_edit": false,
+  "unplaced": true,
+  "author_exact_pixels_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "visual_QA": "one long adult bath; Adela right both elbows on rim and black opaque top, Daniel left braced with bent elbows lowering into water, mutual gaze and own square glasses; lower bodies underwater/opaque wall. Model adds thin drawn border and lantern; retained honestly, no extra lettered balloon."
+}

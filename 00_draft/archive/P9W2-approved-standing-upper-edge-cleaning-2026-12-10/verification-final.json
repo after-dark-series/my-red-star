@@ -1,0 +1,155 @@
+{
+  "task": "P9W2-approved-standing-upper-edge-cleaning-2026-12-10",
+  "status": "actual-activation-and-local-cleanup-completed-then-author-withdrew-local-change",
+  "approved_native_activation": {
+    "status": "exact-reviewed-native-activated-before-cleaning",
+    "page_sha256": "871b80599d5c233c33f0b167db25f961ec0c858d1c97763177e60aeb6971bfd6",
+    "source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+    "primary_mode": "layers",
+    "source_native_byteexact": true,
+    "approved_fullpage_RGBA_exact": true,
+    "Layers_equals_actual_Composition": true,
+    "outside_P9W2_aperture_pixels_exact": true,
+    "all_old_frozenRAW_exact": true,
+    "new_snapshots": 0,
+    "frame_and_both_saveguards": "PASS",
+    "art_effective_ppi": 496.30606860158315,
+    "global_character_canons_changed": false,
+    "new_model_calls": 0
+  },
+  "actual_local_cleaning": {
+    "status": "active-author-requested-local-cleaning",
+    "source_parent": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+    "source_parent_sha256": "4d3b3ed881f51da7227f755063d5f8cb1946bc1e79a662aca11cbe7fbf584ff8",
+    "source": "03_composition/foglar/006_007/P9W2-standing-upper-waist-erased-PythonLOCAL02.png",
+    "sha256": "aa228e7c39af4b7a98de6f93e22f37d958d689b7cc4b6c86a1a234b3e9feecbb",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "mask_sources": {
+      "target": "05_masks/daniel/foglar/P9W2-upper-waist-target-native01.png",
+      "protect": "05_masks/daniel/foglar/P9W2-upper-waist-protect-native02.png",
+      "effective": "05_masks/daniel/foglar/P9W2-upper-waist-effective-native02.png"
+    },
+    "native_changed_pixels": 4124,
+    "native_changed_bbox": [
+      528,
+      640,
+      702,
+      681
+    ],
+    "outside_effective_native_mask_exact": true,
+    "all_protected_native_pixels_exact": true,
+    "original_MODELnative_unchanged": true,
+    "whole_transform_order_clip_and_flags_exact": true,
+    "all_other_renderRAW_exact": true,
+    "page_delta_bbox": [
+      1225,
+      468,
+      1335,
+      497
+    ],
+    "P9W1_framed_RGBA_exact": true,
+    "Layers_equals_actual_Composition_equals_print": true,
+    "frame_and_both_saveguards": "PASS",
+    "all_old_frozenRAW_exact": true,
+    "new_snapshots": 1,
+    "snapshot_inventory": "ONE parent whole native art raster +THREE geometry mask operands; 0TTF/0frame/0paper inside native, unchanged live lettering outside",
+    "new_model_calls": 0,
+    "new_direct_input_uses": 0,
+    "local_pixel_author_review_pending": true,
+    "activation_authorized": true,
+    "global_canon_promoted": false,
+    "production_print_approved": false,
+    "receipt_recovery": "All assertions/save_page/print/export completed. Final receipt initially referenced original physical path relocated by save_page storage sync. Resolved logical parent rechecked and receipt recovered without repeating activation or snapshot."
+  },
+  "catalog_lineage_registration": {
+    "status": "complete",
+    "catalogs": {
+      "daniel": {
+        "added": [
+          "P9W2-standing-slight-lean-intact-briefs-native01",
+          "P9W2-standing-upper-waist-erased-PythonLOCAL02"
+        ],
+        "retired_current_use_flags": [],
+        "global_fields_unchanged": true
+      },
+      "petra": {
+        "added": [
+          "P9W2-standing-slight-lean-intact-briefs-native01",
+          "P9W2-standing-upper-waist-erased-PythonLOCAL02"
+        ],
+        "retired_current_use_flags": [],
+        "global_fields_unchanged": true
+      },
+      "nurse": {
+        "added": [
+          "P9W2-standing-slight-lean-intact-briefs-native01",
+          "P9W2-standing-upper-waist-erased-PythonLOCAL02"
+        ],
+        "retired_current_use_flags": [],
+        "global_fields_unchanged": true
+      },
+      "tent": {
+        "added": [
+          "P9W2-standing-slight-lean-intact-briefs-native01",
+          "P9W2-standing-upper-waist-erased-PythonLOCAL02"
+        ],
+        "retired_current_use_flags": [],
+        "global_fields_unchanged": true
+      },
+      "bublina": {
+        "added": [
+          "P9W2-nurse-speech-geometric01"
+        ],
+        "retired_current_use_flags": [],
+        "global_fields_unchanged": true
+      }
+    },
+    "mask_entries": 3,
+    "lineage_added": {
+      "evidence": 5,
+      "nodes": 11,
+      "edges": 11
+    },
+    "all_old_graph_elements_and_global_roots_exact": true,
+    "shared_actual_historical_call_id": "P9W2-standing-slight-lean-intact-briefs-TEMP-2026-12-10-call01",
+    "actual_new_model_calls": 0,
+    "actual_new_direct_image_uses": 0,
+    "no_usage_counter_recount": true,
+    "source_storage_sync": {
+      "archived": [],
+      "promoted": [
+        "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+        "05_masks/daniel/foglar/P9W2-upper-waist-effective-native02.png",
+        "05_masks/daniel/foglar/P9W2-upper-waist-protect-native02.png",
+        "05_masks/daniel/foglar/P9W2-upper-waist-target-native01.png"
+      ],
+      "bytes_local": 577683813
+    },
+    "known_preexisting_Daniel_lineage_error": "Duplicitní note v image"
+  },
+  "author_withdrawal": {
+    "author_request": {
+      "author_instruction": "Tohle zrus a nech navrhnout generator slipy tak, aby stinovani patere a hyzdi plynule bylo videt na latce",
+      "scope": "Withdraw Python waistband erase only, keep exact prior approved standing/opaque-briefs P9W2 active. Generator garment-shading redesign will be preview only. No sheer cloth/undressing requested.",
+      "cancelled_local_source": "03_composition/foglar/006_007/P9W2-standing-upper-waist-erased-PythonLOCAL02.png",
+      "restored_approved_source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png"
+    },
+    "restoration": "00_draft/archive/P9W2-continuous-fabric-shading-TEMP-2026-12-10/restoration.json",
+    "status": "local-cleanup-withdrawn-after-actual-activation; original-approved-native-restored",
+    "retain_actual_native_recipes_masks_lineage_and_snapshot_history": true
+  },
+  "current_active_source": "03_composition/foglar/006_007/P9W2-standing-slight-lean-intact-briefs-native01.png",
+  "local_source": "03_composition/foglar/006_007/P9W2-standing-upper-waist-erased-PythonLOCAL02.png",
+  "local_currently_active": false,
+  "actual_new_model_calls": 0,
+  "actual_new_direct_image_uses": 0,
+  "actual_LOCAL_erase_operations": 2,
+  "all_old_frozenRAW_preserved": true,
+  "new_actual_LOCAL_history_snapshots": 1,
+  "global_canon_changed": false,
+  "original_native_and_all_retained_sources_preserved": true,
+  "final_state_evidence": "00_draft/archive/P9W2-continuous-fabric-shading-TEMP-2026-12-10/verification-final.json"
+}

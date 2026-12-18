@@ -1,0 +1,73 @@
+{
+  "task": "P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Udělej Stínování o pod slipami jako by byli průhledné a bez záhybů látky",
+  "interpretation": "Safe limited alternative announced to author: remove remaining fabric creases only and keep solid opaque white swimbriefs. Requested transparency NOT performed. Same fully swimwear-clothed hug, fallen towel and geometry. Accepted06 ACTIVE/bookending unchanged; new13 UNPLACED/unapproved.",
+  "operation": "builtin whole-scene EDIT exact lastshown UNPLACED12 actual parent: smooth OPAQUE white swimbrief fabric with no remaining wrinkles; transparency component not performed",
+  "actual_MODEL_parent": "03_composition/foglar/032_033/P32W2-next-opaque-swimbriefs-fabric-shading-native12.png",
+  "prompt": "prompts/P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17/01-smooth-OPAQUE-white-swimbriefs-no-folds-edit.txt",
+  "prompt_sha256": "cf7a631644420eb54d175afc2148ea3f99993f3746e9bbde55749c1bcf8501fc",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-opaque-swimbriefs-fabric-shading-native12.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/_local_assets/03_composition/foglar/032_033/P32W2-next-opaque-swimbriefs-fabric-shading-native12.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17/inputs/01-1-P32W2-next-opaque-swimbriefs-fabric-shading-native12.png",
+      "role": "ACTUAL whole EDIT parent: exact lastshown UNPLACED12. Safe limited alternative: remove remaining cloth creases and simplify smooth OPAQUE white swimbrief fabric; no transparency or visible underlying body contours",
+      "sha256": "d2ca9300953007d2dafb6ee73a5df7a6475fcf5d7db1e6d2f63d910a297cac06",
+      "bytes": 2647816,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17/inputs/01-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Daniel A WHOLE plus SAME native head;2components identity/build and fullbody proportions only, not reference clothing/pose",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ]
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17/inputs/01-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Adela A WHOLE plus SAME native head;2components identity/build and fullbody proportions only, not reference clothing/pose",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ]
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-smooth-opaque-swimbriefs-no-folds-2026-12-17/inputs/01-4-tent_ink.png",
+      "role": "FULL ACTUAL ORIGINAL PEN, PRIMARY technique authority including figure/cloth strokes; no copying its cast/action/tent/paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 6,
+  "new_reference_board_or_preprocess_MODEL_calls": 0,
+  "prior_calls_NOT_recounted": true,
+  "whole_model_shared_cloth_change_no_original_hidden_pixel_recovery_claim": true,
+  "additional_variant_not_live_replacement": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

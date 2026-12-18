@@ -3,6 +3,8 @@ import io
 
 
 def thumbnail(root, path, max_size, image_format='PNG', *, trim=False):
+    from render.assets import resolve
+    path = resolve(root, path)
     from PIL import Image
     from . import preview_cache
     if not path.is_file():

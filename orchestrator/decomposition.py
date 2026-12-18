@@ -18,6 +18,8 @@ from .pipeline import decompose
 def prepare(root, page, window, style=None, objects=None, image=None):
     """Resolve only the selected PNG's creation snapshot; never the current scene."""
     root = Path(root).resolve()
+    from .creation_inputs import enabled, decomposition_entry
+    fresh = enabled(root)
     path = xml.confined(root, f'02_pages/page{page}.xml')
     if not path.is_file():
         raise FileNotFoundError('Stránka neexistuje.')
@@ -35,9 +37,16 @@ def prepare(root, page, window, style=None, objects=None, image=None):
             raise ValueError('image a style musí odkazovat na stejný styl kompozice.')
     else:
         remembered = node.find(f"generation/composition/selected[@style='{style}']") if style else None
-        selected = (remembered.get('source') if remembered is not None else
-                    select_path(generation.get('output') if generation is not None else None, style))
+        planned = generation.get('output') if generation is not None else None
+        if planned is None and fresh:
+            first=page//2*2
+            planned=f'/my-red-star/03_composition/foglar/{first:03d}_{first+1:03d}/{identifier}.png'
+        selected = (remembered.get('source') if remembered is not None else select_path(planned, style))
     source = xml.confined(root, selected.removeprefix(PREFIX))
+    if fresh:
+        return path, source, decomposition_entry(root,path,xml.read(path),node,source,objects,pipeline.gen)
+    from render.assets import resolve
+    source = resolve(root, source)
     if not source.is_file():
         raise FileNotFoundError('Kompozice neexistuje; nejprve vytvoř kompozici okna.')
     try:
@@ -47,7 +56,7 @@ def prepare(root, page, window, style=None, objects=None, image=None):
             image.verify()
     except (OSError, UnidentifiedImageError) as exc:
         raise ValueError('Kompozice není čitelný PNG.') from exc
-    snapshot = composition_snapshot.find(node, selected, hashlib.sha256(source.read_bytes()).hexdigest())
+    snapshot = composition_snapshot.find(node, selected, hashlib.sha256(source.read_bytes()).hexdigest(), root=root)
     if snapshot is None or snapshot['Entry'] is None:
         raise ValueError('Kompozice nemá uložený seznam objektů z doby svého vzniku. '
                          'Dekompozice nemůže použít dnešní scénu jako náhradu; nebylo odesláno žádné OpenAI volání.')
@@ -73,6 +82,10 @@ def prepare(root, page, window, style=None, objects=None, image=None):
 
 def check_creation(root, page, window, style=None, objects=None, image=None):
     """Read-only create-only preflight, before starting any paid worker."""
+    from .layer_editor import load
+    from render.protection import assert_unlocked
+    _, _, document = load(root, page, window)
+    assert_unlocked(document, f'P{page}W{window}')
     path, source, entry = prepare(root, page, window, style, objects, image)
     outputs = [xml.confined(root, layer['Output'].removeprefix(PREFIX))
                for layer in entry.raw['Decomposition']['Layers']]

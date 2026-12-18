@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-15",
+  "instruction": "Schvaluji Podme na stránku 10",
+  "scope": "Exact three last-shown P9 candidates, unchanged native source and whole placement; page use approval only.",
+  "approved_proof": "exports/P9-canon-correction-20261215/proposal/page9.png",
+  "approved_proof_sha256": "3a0978d1f3b992c1940c91a98cef1ba1f27658b5b033bc264403ecb2e81b83d2",
+  "candidate_sha256": {
+    "04_objects/daniel/foglar/P9W1-daniel.png": "e8aee60348a6a5224b39129beacf24916692a1c163323404a8a848fb505f9487",
+    "04_objects/petra/foglar/P9W2-petra.png": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+    "04_objects/daniel/foglar/P9W6-daniel.png": "cfed0521cbc4c15117eed34494efe927909a3592eacff8ca1fab5c38d0baa8c7"
+  },
+  "page_before_sha256": "aacb3921b658ee18d6293d4480f720d942fe83e97ceb1f5dfb55278055e3693a",
+  "page_after_sha256": "3f95dab2a8cbd2d6fe9de71fec0e520548391a6657cc6967ac73120248528629",
+  "replacements": [
+    {
+      "key": "P9W1-canon-20261215-daniel-proposal01",
+      "old_key": "P9W1-approved-pulling-up-canon-briefs-whole02",
+      "window": "P9W1",
+      "image": "04_objects/daniel/foglar/P9W1-daniel.png",
+      "effective_ppi": 484.8284960422164,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "key": "P9W2-canon-20261215-petra-proposal01",
+      "old_key": "P9W2-approved-separated-petra01",
+      "window": "P9W2",
+      "image": "04_objects/petra/foglar/P9W2-petra.png",
+      "effective_ppi": 603.7760442835364,
+      "native_size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "key": "P9W6-canon-20261215-daniel-proposal01",
+      "old_key": "P9W5-approved-three-layer-D",
+      "window": "P9W6",
+      "image": "04_objects/daniel/foglar/P9W6-daniel.png",
+      "effective_ppi": 430.8555399719495,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "global_canon_changed": false,
+  "production_print_approved": false,
+  "P9W2_rear_Daniel": "Unchanged original; blocked generation not retried.",
+  "native_bytes_unchanged": true,
+  "activation_verification": {
+    "rendered_proof": "06_print/page9.png",
+    "RGBA_exact_approved_proof": true,
+    "native_candidates_unchanged": true
+  }
+}

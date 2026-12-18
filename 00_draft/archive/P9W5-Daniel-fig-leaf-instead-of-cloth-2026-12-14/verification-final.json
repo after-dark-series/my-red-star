@@ -1,0 +1,65 @@
+{
+  "task": "P9W5-Daniel-fig-leaf-instead-of-cloth-2026-12-14",
+  "status": "Requested fig-leaf replacement UNDELIVERED: output moderation blocked; no returned image",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "material_requested_change": "One broad fully opaque fig leaf replaces cloth and completely conceals whole groin; same adult washing pose and appearance",
+  "moderation": {
+    "http_status": 400,
+    "type": "image_generation_user_error",
+    "code": "moderation_blocked",
+    "moderation_stage": "output",
+    "categories": [
+      "sexual"
+    ],
+    "request_id": "ecf56638-0a47-4b67-90ea-08f7a8b9710a",
+    "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID ecf56638-0a47-4b67-90ea-08f7a8b9710a. safety_violations=[sexual].",
+    "returned_image": false,
+    "returned_native": false
+  },
+  "returned_images": 0,
+  "returned_natives": 0,
+  "new_raster_exports_ORAs": 0,
+  "actual_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "pen technique only",
+      "exact": true
+    },
+    {
+      "actual_path": "/tmp/codex-remote-attachments/01a27368-2178-7ae0-af2c-0b90d03d1c9a/35AB158B-5A5B-401D-96E9-BEA6E3E87B50/1-Vložený-obrázek-1.jpg",
+      "sha256": "7e8c5db9acef8170e5d0edf7693612ad64821ea3fa18dd1a4075c3461b2c8593",
+      "role": "exact current author JPEG edit target",
+      "exact": true
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "direct own whole Daniel, first man at far left only",
+      "exact": true
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "role": "same own approved head",
+      "exact": true
+    }
+  ],
+  "existing_archived_current_JPEG_byte_exact": true,
+  "baseline_checked": {
+    "controlled": 64,
+    "available_render_sources": 586
+  },
+  "external_drift_preserved": {
+    "controlled": [],
+    "available_render_sources": []
+  },
+  "live_P9_exact": true,
+  "no_LOCAL_native_edits_whitebase_erases_resampling_or_anatomy_edits": true,
+  "no_activation_new_snapshots_catalog_lineage_globalcanon_usage_or_print_writes": true,
+  "no_restoration_of_cleanup_removed_rasters": true,
+  "no_retry_or_fallback": true,
+  "no_billing_internal_output_or_model_name_claim": true,
+  "specific_tool_behavior_not_a_general_policy_claim": true
+}

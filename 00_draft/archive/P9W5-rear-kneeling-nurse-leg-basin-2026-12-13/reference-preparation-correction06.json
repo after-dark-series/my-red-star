@@ -1,0 +1,63 @@
+{
+  "board": {
+    "path": "cache/codex/P9W5-rear-kneeling-nurse-leg-basin-2026-12-13/LOCAL-current-empty-room-LEFT-new-straight-standing-camera-RIGHT06.png",
+    "sha256": "ad98762e8173ede4e986e4c4765bbac167878dd9af399924790b0b5da07c8640",
+    "native_size": [
+      2831,
+      1215
+    ],
+    "sources": [
+      {
+        "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+        "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+        "position": [
+          0,
+          95
+        ]
+      },
+      {
+        "path": "cache/codex/P9W5-rear-kneeling-nurse-leg-basin-2026-12-13/LOCAL-new-WHOLE-camera-straight-standing-front-leg-guide06.png",
+        "sha256": "dd8d09b2a146cde7e30507d2125ad7aa46cef8845a5be8d1d0c2f72bf98ec07b",
+        "position": [
+          1536,
+          0
+        ]
+      }
+    ],
+    "resampling": false,
+    "decoded_pixels_exact": true,
+    "model_calls": 0
+  },
+  "original_guide": {
+    "path": "cache/codex/P9W5-rear-kneeling-nurse-leg-basin-2026-12-13/LOCAL-new-WHOLE-camera-straight-standing-front-leg-guide06.png",
+    "sha256": "dd8d09b2a146cde7e30507d2125ad7aa46cef8845a5be8d1d0c2f72bf98ec07b",
+    "type": "Original whole camera/nurse/contacts/near-straight front leg and front patella; no prior candidate pixels"
+  },
+  "full_patient_construction": {
+    "path": "cache/codex/P9W5-rear-kneeling-nurse-leg-basin-2026-12-13/LOCAL-full-standing-patient-construction-OUTSIDE-frame06.png",
+    "sha256": "cd2d0e3c1dde6dac1a92a17e8b2ad3daccf462e465b1726d85cabf7d2e17acbc",
+    "submitted_to_model": false
+  },
+  "approximate_guide_landmarks": {
+    "own_patient_hip_outside_frame": [
+      1332,
+      300
+    ],
+    "knee": [
+      1200,
+      650
+    ],
+    "ankle": [
+      1100,
+      1020
+    ],
+    "crop": [
+      0,
+      0,
+      1295,
+      1215
+    ]
+  },
+  "model_calls": 0,
+  "not_calibrated_anatomy": true
+}

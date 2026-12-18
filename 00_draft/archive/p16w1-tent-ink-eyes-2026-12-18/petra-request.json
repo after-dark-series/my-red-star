@@ -1,0 +1,90 @@
+{
+  "task": "p16w1-tent-ink-eyes-2026-12-18",
+  "subject": "petra",
+  "page": 16,
+  "window": 1,
+  "kind": "character",
+  "previous_layer_key": "P16W1-petra-decomposition-90",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "petra",
+    "state": "authored",
+    "draft": "Petra (18) sama stojí a lehce se naklání vlevo; oči doleva dolů k Danielově tváři mimo vrstvu. Vlastní pravá holá ruka drží hrdlo jedné tmavé lahvičky, levá její dno. Světlé vlny, nízký ohon, čistá tvář, světlá dvoukapsová košile s vyhrnutými rukávy, šátek a pásek. Krátká tmavá mírně rozšířená sukně vysoko nad koleny jako vlastní kánon; žádná dlouhá skládaná látka. Pod lemem vlastní přirozené nohy, níže běžný hranový ořez. Bez dalších postav a prostředí. Duhovka a zornice splývají v jednoduchou plnou tmavou značku; bílé bělmo, bez vnitřních kroužků a odlesků.",
+    "storyboard": {
+      "width": 780.0,
+      "height": 2017.0,
+      "entities": [
+        {
+          "id": "petra",
+          "kind": "character",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 780.0,
+          "height": 2017.0,
+          "pose": "standing",
+          "facing": "left"
+        }
+      ],
+      "image": "04_objects/petra/storyboard/p16w1-petra-90.png"
+    }
+  },
+  "prompt": "Use case: precise-object-edit / identity-preserve. ONE MICRO EDIT to the eyes of the SINGLE independent adult18 petra in Image1, the OWN actual illustrated storyboard. Do not redraw/reinterpret the person.\nImage1 fixes the CURRENT face/likeness, head angle, eyelids, gaze direction, body, clothes, hand positions, own props and camera. Image2 FULL original tent_ink fixes BLACK PEN EYE markmaking only. Image3 fixes ONLY OWN identity/proportions, never avatar pose/gaze/clothes.\nCHANGE ONLY the visible IRIS/PUPIL interiors: merge iris and pupil into ONE SIMPLE SOLID BLACK ink shape per visible eye. Fill the existing ring/light interior; no detailed iris ring/texture, no separate pupil outline, no gray gradient, no white catchlight. Retain the WHITE SCLERA and existing eyelid/eye-corner silhouette. Keep existing iris centres/boundaries so she looks in EXACTLY the SAME direction as Image1: downLEFT toward offscreen Daniel. Do not enlarge eyes/irises, make a black whole eyeball, add a second eye to a profile, thicken eyeliner/eyelashes, change brow/mouth/expression/face shape, change pose or restyle the rest of the drawing.\nPreserve the newly corrected SHORT dark slightly A-line skirt ending well ABOVE knees, its actual hem and hatch folds, bare legs below it and the same lower-frame crop. Both own bare hands hold ONE dark bottle: right hand at neck, left underneath. No returning to long skirt.\nReturn ONE complete independent person on GENUINE transparent surroundings/limb gaps with opaque WHITE skin/clothes interiors and BLACK ink. Preserve the full Image1 canvas aspect 780:2017, natural crop and existing subject placement/apparent size. Do not crop to face, recenter or zoom. Requested native output 717x1854px WIDTHxHEIGHT for nominal600PPI current planned placement; actual returned grid will be measured and retained unchanged, no raster upscaling. Same returned independent pen native serves the real illustrated storyboard and working ink role, no second redraw. No environment/other person/ground/shadow/text/frame/paper tint. Keep sparse original tent_ink pen family; no added photorealistic detail. Existing own hair, shirt, neck/scarf, nose/lips/eyebrows, torso, arms/hands/props, legs and clothes are invariants.\nCONCISE UNIT DRAFT: Petra (18) sama stojí a lehce se naklání vlevo; oči doleva dolů k Danielově tváři mimo vrstvu. Vlastní pravá holá ruka drží hrdlo jedné tmavé lahvičky, levá její dno. Světlé vlny, nízký ohon, čistá tvář, světlá dvoukapsová košile s vyhrnutými rukávy, šátek a pásek. Krátká tmavá mírně rozšířená sukně vysoko nad koleny jako vlastní kánon; žádná dlouhá skládaná látka. Pod lemem vlastní přirozené nohy, níže běžný hranový ořez. Bez dalších postav a prostředí. Duhovka a zornice splývají v jednoduchou plnou tmavou značku; bílé bělmo, bez vnitřních kroužků a odlesků.",
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p16w1-petra-90.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-01-p16w1-petra-90.png",
+      "role": "EDIT TARGET: OWN current independent illustrated storyboard; preserve exact identity, gaze, pose, owned hands and current wardrobe. Only iris/pupil interiors change.",
+      "sha256": "97fd7c5f581bd7480add82f97c568795a85a2ba6cc788fb5accb0be69a01ff08",
+      "bytes": 2219056,
+      "native_size": [
+        780,
+        2017
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-02-tent_ink.png",
+      "role": "FULL original tent_ink; sparse black eye markmaking STYLE ONLY, do not borrow its characters or pose",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-tent-ink-eyes-2026-12-18/inputs/petra-03-canon-petra.png",
+      "role": "OWN canonical identity/proportions ONLY; no canonical pose/gaze/wardrobe replacement",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ]
+    }
+  ],
+  "outputs": {
+    "storyboard": "04_objects/petra/storyboard/p16w1-petra-100.png",
+    "foglar": "04_objects/petra/foglar/p16w1-petra-100.png"
+  },
+  "requested_resolution": {
+    "output_px": [
+      717,
+      1854
+    ],
+    "achieved_ppi": 600.0,
+    "target_ppi": 600.0,
+    "page_dpi": 300.0,
+    "factor": 2
+  },
+  "actual_model_calls": 1,
+  "direct_file_uses": 3,
+  "native_two_roles_one_call": true,
+  "new_pixels_author_approved": false,
+  "target_window_protected": false,
+  "only_eye_interiors_requested": true,
+  "global_canon_change": false,
+  "Daniel_not_attached_or_generated": true
+}

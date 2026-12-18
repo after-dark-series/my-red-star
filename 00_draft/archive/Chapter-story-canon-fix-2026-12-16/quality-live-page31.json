@@ -1,0 +1,646 @@
+{
+  "page": "page31",
+  "source": "02_pages/page31.xml",
+  "canvas_px": [
+    1748,
+    2480
+  ],
+  "physical_mm": [
+    147.99733333333333,
+    209.97333333333333
+  ],
+  "output_ppi": 300.0,
+  "minimum_ppi": 300.0,
+  "target_ppi": 600.0,
+  "source_xml_sha256": "701081ed980452ca9f2bbab47cb24c7c0d3cf92be82235f46bc477a1e5a54303",
+  "layers": [
+    {
+      "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W1-story-white-ground",
+      "object": "P31W1-story-white-ground",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        90,
+        75,
+        1658,
+        1200
+      ],
+      "visible_alpha_sha256": "3bc0420116cce6dc80ad598e17a5f9c7dbc97979739f5b96b0f78b7ccd5d8a58",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    },
+    {
+      "path": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+      "sha256": "bc732ddbca7b326c2c352bb686487f683f529cb8e275c021b823b8a29b4338fe",
+      "native_px": [
+        1488,
+        1057
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1488,
+        1057
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/030_031/P31W1-story-canon-fix-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/creation-P31W1-01.json",
+        "output_px": [
+          1488,
+          1057
+        ],
+        "returned_px": [
+          1488,
+          1057
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W1-story-canon-fix-01",
+      "object": "P31W1-story-canon-fix-01",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        130,
+        109,
+        1618,
+        1166
+      ],
+      "visible_alpha_sha256": "f52a450c37d67d53de352edcc755af93fba083ad86b54a752c4b3a3486ddf3ac",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1488,
+        1057
+      ],
+      "required_native_px_at_target": [
+        2976,
+        2114
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/Chapter-story-canon-fix-2026-12-16-P31W1-adela-connected-600-native02.png",
+      "sha256": "3453bf4c89d9ebaa241dafae0edf6a4c2b18ddb4b6d204770e95dcb20428abd5",
+      "native_px": [
+        824,
+        394
+      ],
+      "alpha_bounds": [
+        12,
+        12,
+        814,
+        384
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/Chapter-story-canon-fix-2026-12-16-P31W1-adela-connected-600-native02.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/lettering-P31W1-adela-02.json",
+        "output_px": [
+          824,
+          394
+        ],
+        "returned_px": [
+          824,
+          394
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W1-chapter-adela-balloon02",
+      "object": "P31W1-chapter-adela-balloon02",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        157,
+        116,
+        563,
+        308
+      ],
+      "visible_alpha_sha256": "73fe2a5a240803ebb294dee4853b9b07a3af2c0930a7d9c20fef7a1dc9d91f6d",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        412,
+        197
+      ],
+      "required_native_px_at_target": [
+        824,
+        394
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/Chapter-story-canon-fix-2026-12-16-P31W1-daniel-connected-600-native02.png",
+      "sha256": "35898c6d8dd54a46f61accb2a4ddba187cc11192cc2f4b877f1544aecbb594fe",
+      "native_px": [
+        724,
+        364
+      ],
+      "alpha_bounds": [
+        12,
+        12,
+        713,
+        353
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/Chapter-story-canon-fix-2026-12-16-P31W1-daniel-connected-600-native02.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/lettering-P31W1-daniel-02.json",
+        "output_px": [
+          724,
+          364
+        ],
+        "returned_px": [
+          724,
+          364
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W1-chapter-daniel-balloon02",
+      "object": "P31W1-chapter-daniel-balloon02",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        777,
+        116,
+        1133,
+        292
+      ],
+      "visible_alpha_sha256": "d9006e41bb03c0c23fc1ba516aece061a81ed69109152e9cecb279fc2fe61268",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        362,
+        182
+      ],
+      "required_native_px_at_target": [
+        724,
+        364
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P19W1-return93-frame",
+      "object": "P19W1-return93-frame",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        91,
+        76,
+        1657,
+        1199
+      ],
+      "visible_alpha_sha256": "7d0a58059032c322c43696a1efcb75274d1504cb6abef814a617137e097b0472",
+      "effective_ppi": [
+        600.0,
+        391.3998170173833
+      ],
+      "minimum_effective_ppi": 391.3998170173833,
+      "enlargement_headroom_at_300": 1.3046660567246111,
+      "required_native_px_at_minimum": [
+        1616,
+        1143
+      ],
+      "required_native_px_at_target": [
+        3232,
+        2285
+      ]
+    },
+    {
+      "path": "04_objects/bublina/foglar/P14W1-reflow93-time-caption.png",
+      "sha256": "126c6cdd9d04d34466f56c93cef1b4ddada45fe921bb73abcfedc8cf2626db86",
+      "native_px": [
+        820,
+        96
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        820,
+        96
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/bublina/foglar/P14W1-reflow93-time-caption.png",
+        "operation": "observed",
+        "evidence": "LOCAL original geometric caption box at2xpage, no MODELcall or image editing; stage.py",
+        "output_px": [
+          820,
+          96
+        ],
+        "returned_px": [
+          820,
+          96
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P19W1-time93-box",
+      "object": "P19W1-time93-box",
+      "window": "P31W1",
+      "visible_bounds_px": [
+        122,
+        1132,
+        532,
+        1180
+      ],
+      "visible_alpha_sha256": "657bec6e55b05ddc7f303eec284b9e36c0e25f657f343ddef18c3f0a112a7bcb",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        410,
+        48
+      ],
+      "required_native_px_at_target": [
+        820,
+        96
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+      "sha256": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/Chapter-story-canon-fix-white-ground-native600.png",
+        "operation": "fit",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/white-ground.json",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W2-story-white-ground",
+      "object": "P31W2-story-white-ground",
+      "window": "P31W2",
+      "visible_bounds_px": [
+        90,
+        1275,
+        1658,
+        2331
+      ],
+      "visible_alpha_sha256": "48b57b4f6124e5fbfa902af51f5849e4fcc6d720fe2119f95013bee3e3fdd907",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    },
+    {
+      "path": "03_composition/foglar/030_031/P31W2-story-canon-fix-native02.png",
+      "sha256": "b8ea53cc59a7ba9938a1d137c5a1b7216a2e5d68920993acd6c89ba8739687bb",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/030_031/P31W2-story-canon-fix-native02.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/Chapter-story-canon-fix-2026-12-16/creation-P31W2-02.json",
+        "output_px": [
+          1536,
+          1024
+        ],
+        "returned_px": [
+          1536,
+          1024
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P31W2-story-canon-fix-02",
+      "object": "P31W2-story-canon-fix-02",
+      "window": "P31W2",
+      "visible_bounds_px": [
+        106,
+        1291,
+        1642,
+        2315
+      ],
+      "visible_alpha_sha256": "f37c7ec607322386454cf755a6004c7e7528cd26a93a9edfe7dcf1230d29a156",
+      "effective_ppi": [
+        300.0,
+        300.0
+      ],
+      "minimum_effective_ppi": 300.0,
+      "enlargement_headroom_at_300": 1.0,
+      "required_native_px_at_minimum": [
+        1536,
+        1024
+      ],
+      "required_native_px_at_target": [
+        3072,
+        2048
+      ]
+    },
+    {
+      "path": "04_objects/frames/storyboard/rectangle-04.png",
+      "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+      "native_px": [
+        3232,
+        1490
+      ],
+      "alpha_bounds": [
+        8,
+        8,
+        3224,
+        1482
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "operation": "fit",
+        "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+        "output_px": [
+          3232,
+          1490
+        ],
+        "returned_px": [
+          3232,
+          1490
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P19W2-entry-frame",
+      "object": "P19W2-entry-frame",
+      "window": "P31W2",
+      "visible_bounds_px": [
+        91,
+        1276,
+        1657,
+        2330
+      ],
+      "visible_alpha_sha256": "5bc148c93734931360998e90abb7ad6526e87b1e21ee405b564f8a6b7acafcfc",
+      "effective_ppi": [
+        600.0,
+        417.7734375
+      ],
+      "minimum_effective_ppi": 417.7734375,
+      "enlargement_headroom_at_300": 1.392578125,
+      "required_native_px_at_minimum": [
+        1616,
+        1070
+      ],
+      "required_native_px_at_target": [
+        3232,
+        2140
+      ]
+    },
+    {
+      "path": "04_objects/backgrounds/foglar/paper-warm.png",
+      "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+      "native_px": [
+        3496,
+        4960
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        3496,
+        4960
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": true,
+      "ppi_interpretation": "verified-pipeline-sampling",
+      "evidence": {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "operation": "fit",
+        "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+        "output_px": [
+          3496,
+          4960
+        ],
+        "returned_px": [
+          3496,
+          4960
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "page17-paper-tone-reflow93",
+      "object": "page17-paper-tone-reflow93",
+      "window": null,
+      "visible_bounds_px": [
+        0,
+        0,
+        1748,
+        2480
+      ],
+      "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+      "effective_ppi": [
+        600.0,
+        600.0
+      ],
+      "minimum_effective_ppi": 600.0,
+      "enlargement_headroom_at_300": 2.0,
+      "required_native_px_at_minimum": [
+        1748,
+        2480
+      ],
+      "required_native_px_at_target": [
+        3496,
+        4960
+      ]
+    }
+  ],
+  "failures": [],
+  "metadata_failures": [],
+  "unverified": [
+    "P31W2-story-canon-fix-02",
+    "P19W1-time93-box",
+    "P31W1-story-canon-fix-01"
+  ],
+  "reserve_shortfalls": [
+    "P19W2-entry-frame",
+    "P31W2-story-canon-fix-02",
+    "P19W1-return93-frame",
+    "P31W1-story-canon-fix-01"
+  ],
+  "has_artwork": true,
+  "sampling_minimum_pass": true,
+  "print_quality_pass": true,
+  "source_sampling_verified": false,
+  "reserve_pass": false
+}

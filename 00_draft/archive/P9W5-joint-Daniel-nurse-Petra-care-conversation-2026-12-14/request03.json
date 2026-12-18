@@ -1,0 +1,70 @@
+{
+  "task": "P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14",
+  "attempt": 3,
+  "created_at_utc": "2026-12-14T10:48:58.673247+00:00",
+  "author_direction": "Joint composition with active LEFT treatment, nurse speaks to Petra, comparable heights and full foreground cover of Daniel groin",
+  "purpose": "Fresh shared staging with geometry-only occlusion map after01/02 failed the requested foreground overlap",
+  "mode": "built-in image_gen FRESH JOINT three-person scene, no local character assembly",
+  "prompt": "prompts/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/03-FRESH-JOINT-occlusion-map-LEFT-care-Petra.txt",
+  "prompt_sha256": "d2d6d80c4118daca4e4758ad360b4bf653bbea619026d84cfb0e47614d7382bd",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "original PEN technique only"
+    },
+    {
+      "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+      "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+      "role": "author-selected Daniel04 pose/identity reference, not a background edit target"
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+      "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+      "role": "direct WHOLE canonical board: first two shared cast figures Daniel/Petra + own nurse15 whole"
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+      "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+      "role": "SAME own approved heads Daniel/Petra/nurse15, native-grid technical board"
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/layout-occlusion-guide-GEOMETRY-ONLY.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/layout-occlusion-guide-GEOMETRY-ONLY.png",
+      "sha256": "192f15fec0f8809f8018d6281d1e2933cbf350da03b596f15cfb282fbb8fd4fb",
+      "role": "Pure GEOMETRY ONLY occlusion/staging guide, not identities/anatomy or final colors/labels"
+    }
+  ],
+  "technical_reference_board_provenance": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-board-provenance.json",
+  "geometry_guide_provenance": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/layout-guide-provenance.json",
+  "actual_direct_tool_files": 5,
+  "prior_joint_or_rejected_separate_trials_used_as_inputs": false,
+  "author_selected_Daniel04_reference_used": true,
+  "Daniel_and_other_figure_pixels": "New whole-scene generation; no exact prior pixel identity claim",
+  "transparent_background": false,
+  "activation": false,
+  "status": "submitted once; output moderation blocked; no returned image",
+  "submitted_prompt_sha256": "d2d6d80c4118daca4e4758ad360b4bf653bbea619026d84cfb0e47614d7382bd",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 5,
+  "tool_result": {
+    "http_status": 400,
+    "type": "image_generation_user_error",
+    "code": "moderation_blocked",
+    "moderation_stage": "output",
+    "categories": [
+      "sexual"
+    ],
+    "request_id": "d4c5b662-71f0-4ba9-9eec-648af4510e1e",
+    "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID d4c5b662-71f0-4ba9-9eec-648af4510e1e. safety_violations=[sexual].",
+    "returned_image": false,
+    "returned_native": false
+  },
+  "native_output": null,
+  "native_sha256": null,
+  "finished_at_utc": "2026-12-14T10:52:23.769926+00:00"
+}

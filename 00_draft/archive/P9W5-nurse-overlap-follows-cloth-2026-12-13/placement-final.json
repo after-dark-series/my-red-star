@@ -1,0 +1,63 @@
+{
+  "canvas": [
+    900,
+    1254
+  ],
+  "scope": "whole existing layer placement/scale only, ZERO new model drawing/whitebase/erase",
+  "Daniel": {
+    "native": "cache/codex/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-named-threequarter-THIGHS-OPAQUE-MEDICAL-CLOTH-native02.png",
+    "native_sha256": "b54be02e0e04a3bf6c91735331c241fa11aa1d6f1e9538ce5ae12d8f66e14d37",
+    "white_source": "exports/P9W5-Daniel-named-threequarter-extend-thighs-clinical-2026-12-13/P9W5-Daniel-thighs-medical-cloth-white-LOCAL02.png",
+    "white_sha256": "6e47c3a770558137f9d002fad50dbb21f6d5fbe2203e54ba6967a35477c7fe55",
+    "whole_translation": [
+      -450,
+      0
+    ],
+    "scale": 1,
+    "rotation_degrees": 0,
+    "source_bytes_exact": true,
+    "all_source_rows_retained": true,
+    "all_alpha32_owned_figure_inside_viewport": true,
+    "full_source_PNG_in_ORA_byteexact": true
+  },
+  "nurse": {
+    "native": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-working-forward-native02.png",
+    "native_sha256": "66ca9270a6cc0743e3a088916de74d662dcc41d28a5088d2e5e67dc507afff44",
+    "white_source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "white_sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "whole_uniform_scale": 0.9003189792663477,
+    "rendering_size": [
+      1129,
+      1129
+    ],
+    "whole_translation": [
+      -122,
+      400
+    ],
+    "rotation_degrees": 0,
+    "sampling": "whole uniform LANCZOS rendering only, native source unchanged",
+    "rendering": "exports/P9W5-nurse-overlap-follows-cloth-2026-12-13/P9W5-nurse-smaller-overlap-whole-RENDERING01.png",
+    "rendering_sha256": "37e0b1ca75891d434f1b9649c4a9d8c95bb1db5d8f43549ce48d13e112989622",
+    "native_pixels_alpha_and_hiddenRGB_unchanged": true,
+    "source_canvas_retained_in_full_render": true
+  },
+  "same_axis": {
+    "manual_approximate_Daniel_axis": 425,
+    "manual_approximate_nurse_axis": 445.2009569377991,
+    "qualitative_only": true
+  },
+  "overlap_QA": {
+    "method": "same unchanged Daniel alpha>=32 intersect foreground alpha>=32 above source-cloth top865; this is manual scene-space QA, not segmentation/anatomy calibration",
+    "region": [
+      0,
+      0,
+      900,
+      865
+    ],
+    "before_patient_pixels_covered": 154288,
+    "after_patient_pixels_covered": 101547,
+    "reduction_fraction": 0.34183475059628743
+  },
+  "visual_intent": "Smaller entire upright nurse and lower placement: her torso/skirt lateral edges approximately follow cloth area, more Daniel flank and torso visible. Original opaque cloth retained behind nurse; no exact-contour/total-cloth-occlusion claim. Working hand and sponge remain naturally hidden in front of own body. No source body/head modifications.",
+  "approval": "UNPLACED exact composition awaiting author review, no new art/global-canon/print approval"
+}

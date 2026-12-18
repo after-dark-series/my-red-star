@@ -1,0 +1,112 @@
+{
+  "window": "P3W3",
+  "page": 3,
+  "author_exact": "Rovnou pokračovat ve výměně",
+  "operation": "builtin whole EDIT correcting native01 wrong aspect back to original portrait framing",
+  "actual_MODEL_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native01.png",
+  "old_layer": {
+    "key": "P3W3-story-canon-fix-01",
+    "id": "P3W3-story-canon-fix-01",
+    "window": "P3W3",
+    "image": "03_composition/foglar/002_003/P3W3-story-canon-fix-native01.png",
+    "x": "816.0",
+    "y": "1365.8752196836554",
+    "scale": "0.7469244288224957",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Současný vlastní kánon — celá pracovní kresba"
+  },
+  "old_geometry": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"816\" y=\"1366\" />\n        <size width=\"850\" height=\"1032\" />\n        <clip x0=\"816\" y0=\"1366\" x1=\"1666\" y1=\"2398\" />\n      </geometry>\n      ",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-economical-Daniel-2026-12-17/inputs/P3W3-QA02-1-P3W3-economical-own-Daniel-native01.png",
+      "sha256": "cc41301dd6b9652b7717e4916a5c3897b1257c4c4607518e11ce39798265cabd",
+      "bytes": 2996752,
+      "native_size": [
+        1322,
+        1190
+      ],
+      "role": "SKUTEČNÝ nový native01 MODEL rodič: přijatý vlastní Daniel/styl/čtyři vlastní osoby; uchovat při svislém přerámování",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "03_composition/foglar/002_003/P3W3-story-canon-fix-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-economical-Daniel-2026-12-17/inputs/P3W3-QA02-2-P3W3-story-canon-fix-native01.png",
+      "sha256": "1648de8485f22dfa883d03aacbd62dec5b40bf8745dfcfe774710e57ae4fad45",
+      "bytes": 2871708,
+      "native_size": [
+        1138,
+        1382
+      ],
+      "role": "Původní skutečné Svislé plátno1138x1382 pouze FRAMING/GEOMETRY kontext, NENÍ MODELovým rodičem a nemá vracet staré kreslení",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-economical-Daniel-2026-12-17/inputs/P3W3-QA02-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME board4části, zachovat vlastní identity",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-economical-Daniel-2026-12-17/inputs/P3W3-QA02-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, zachovat její identitu",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-economical-Daniel-2026-12-17/inputs/P3W3-QA02-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN pouze pro pero",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-economical-Daniel-2026-12-17/P3W3-QA02-portrait-framing.txt",
+  "prompt_sha256": "f9dddf6dc6ee8ac657c61bf64222ad1448d495861e889b765f4fdcbbb1b12be0",
+  "state_reference": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+  "scope": "P1–P6 working replacement explicitly authorized; new exact scene pixels not author-approved",
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "output_version": "02",
+  "internal_QA_reason": "Native01 returned1322x1190 instead of required portrait1138x1382; internal framing correction, not author rejection",
+  "state_reference_role": "New Daniel style inherited through actual native01 parent, not a separate direct avatar input on QA02",
+  "output": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png",
+  "sha256": "b4f74773184f1e2b18d2955271116b6ff251de377fd81394d8d0ff22ab4677b3",
+  "native_size": [
+    1080,
+    1457
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-207ecf80-74d8-4b71-b739-24fb8d4661be.png",
+  "actual_MODEL_calls": 1
+}

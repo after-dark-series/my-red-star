@@ -74,6 +74,36 @@ class ObjectLineageTests(unittest.TestCase):
         with self.assertRaisesRegex(LineageError, 'Katalog neodpovídá'):
             self.load()
 
+    def test_recorded_rename_keeps_hash_bound_history_and_current_usage(self):
+        import json
+        old = '04_objects/eli/1.png'
+        new = '04_objects/eli/storyboard/p1w1-eli.png'
+        target = self.root/new
+        target.parent.mkdir()
+        (self.root/old).rename(target)
+        (self.root/'orchestrator').mkdir()
+        (self.root/'orchestrator/asset_relocations.json').write_text(json.dumps({'version':1,'assets':{old:{'target':new}}}))
+        self.catalog['styles']['storyboard']['1']['image'] = new
+        (self.root/'02_pages/page1.xml').write_text(f'<page><render><layer id="current" image="{new}"/></render></page>')
+        node = next(n for n in self.load()['nodes'] if n['id'] == 'img1')
+        self.assertEqual(node['source'], old)
+        self.assertTrue(node['approved'])
+        self.assertEqual(node['uses'][0]['page'], 'page1')
+        self.catalog['styles']['storyboard']['1']['sha256'] = '0'*64
+        with self.assertRaisesRegex(LineageError, 'Katalog neodpovídá'):
+            self.load()
+
+    def test_archived_catalog_entry_keeps_its_history_and_exact_hash(self):
+        entry = self.catalog['styles']['storyboard'].pop('2')
+        entry['status'] = 'historical-withdrawn'
+        self.catalog['archived_styles'] = {'storyboard': {'2': entry}}
+        node = next(n for n in self.load()['nodes'] if n['id'] == 'img2')
+        self.assertEqual(node['status'], 'historical-withdrawn')
+        self.assertFalse(node['approved'])
+        entry['sha256'] = '0' * 64
+        with self.assertRaisesRegex(LineageError, 'Katalog neodpovídá'):
+            self.load()
+
     def test_reconstructed_prompt_cannot_be_historical_evidence(self):
         self.edges.find("edge[@id='recipe']").set('certainty', 'documented')
         with self.assertRaisesRegex(LineageError, 'není historický doklad'):

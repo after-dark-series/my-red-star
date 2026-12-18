@@ -1,0 +1,94 @@
+{
+  "id": "01-P9W1",
+  "window": "P9W1",
+  "subject": "daniel",
+  "members": [
+    "daniel",
+    "petra"
+  ],
+  "target_layer": "P9W1-approved-pulling-up-canon-briefs-whole02",
+  "target_image": "03_composition/foglar/008_009/P9W1-Daniel-pulling-up-canon-briefs-native02.png",
+  "target_transform": {
+    "key": "P9W1-approved-pulling-up-canon-briefs-whole02",
+    "id": "P9W1-approved-pulling-up-canon-briefs-whole02",
+    "window": "P9W1",
+    "image": "03_composition/foglar/008_009/P9W1-Daniel-pulling-up-canon-briefs-native02.png",
+    "x": "17.028571428571425",
+    "y": "181.51183673469393",
+    "scale": "0.6187755102040816",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Schváleno — Daniel natahuje slipy v předklonu, opravený kanonický střih",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/daniel/foglar/P9W1-daniel.png",
+  "arguments": "cache/codex/P9-canon-correction-20261215/01-P9W1/arguments.json",
+  "prompt_file": "prompts/P9-canon-correction-20261215/01-P9W1.txt",
+  "prompt_sha256": "c8f7a851cc7bd5cac936427447550e197e6d3c8158a02edbe5f4b45e9041cc47",
+  "inputs": [
+    {
+      "path": "03_composition/foglar/008_009/P9W1-Daniel-pulling-up-canon-briefs-native02.png",
+      "sha256": "3f79cab964c70ff2c95b057117184d39b8a63abc1a6870400ccfaf975041a14d",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2386828
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2122848
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "size": [
+        155,
+        183
+      ],
+      "bytes": 44080
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "size": [
+        166,
+        184
+      ],
+      "bytes": 47032
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    }
+  ],
+  "status": "returned-unapproved-candidate",
+  "attempt_counted": true,
+  "submitted_utc": "2026-12-15T11:12:19.026911+00:00",
+  "returned_utc": "2026-12-15T11:14:01.671777+00:00",
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-f2aa3d09-d0c6-4529-a152-40d86cd0e7ad.png",
+  "native_output": "04_objects/daniel/foglar/P9W1-daniel.png",
+  "native_sha256": "e8aee60348a6a5224b39129beacf24916692a1c163323404a8a848fb505f9487",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false,
+  "activated": false,
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null
+}

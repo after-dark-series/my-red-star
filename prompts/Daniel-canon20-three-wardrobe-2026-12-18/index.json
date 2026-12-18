@@ -1,0 +1,68 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "two independent whole-own20 wardrobe edits",
+  "prompts": {
+    "underwear": "underwear.txt",
+    "clothed": "clothed.txt"
+  },
+  "outputs": {
+    "underwear": "04_objects/daniel/foglar/Canon-Daniel-underwear.png",
+    "clothed": "04_objects/daniel/foglar/Canon-Daniel.png"
+  },
+  "actual_inputs": {
+    "underwear": [
+      {
+        "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+        "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/01-Canon-Daniel-shirtless.png",
+        "role": "Actual author-approved OWN20 whole avatar EDIT TARGET, sole own identity/body/chest-hair/pose authority; change wardrobe only",
+        "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+        "bytes": 1427347,
+        "native_size": [
+          1024,
+          1536
+        ],
+        "native_components": 1
+      },
+      {
+        "source": "04_objects/tent/ink/tent_ink.png",
+        "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/02-tent_ink.png",
+        "role": "FULL original tent_ink STYLE ONLY, no identity/scene/garment or paper-tint borrowing",
+        "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+        "bytes": 3391704,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "native_components": 1
+      }
+    ],
+    "clothed": [
+      {
+        "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+        "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/01-Canon-Daniel-shirtless.png",
+        "role": "Actual author-approved OWN20 whole avatar EDIT TARGET, sole own identity/body/chest-hair/pose authority; change wardrobe only",
+        "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+        "bytes": 1427347,
+        "native_size": [
+          1024,
+          1536
+        ],
+        "native_components": 1
+      },
+      {
+        "source": "04_objects/tent/ink/tent_ink.png",
+        "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-canon20-three-wardrobe-2026-12-18/inputs/02-tent_ink.png",
+        "role": "FULL original tent_ink STYLE ONLY, no identity/scene/garment or paper-tint borrowing",
+        "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+        "bytes": 3391704,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "native_components": 1
+      }
+    ]
+  },
+  "actual_calls": 2,
+  "prior20_call_NOT_recounted": true
+}

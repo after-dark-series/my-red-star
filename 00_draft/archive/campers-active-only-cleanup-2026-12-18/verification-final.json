@@ -1,0 +1,747 @@
+{
+  "result": "PASS",
+  "final_verification": "PASS",
+  "skill_used": "purge",
+  "author_instruction": "Teď stejně přes purge vyčisti campers/foglar. Nech aktuální kánony a používané kresby, staré odkazy přepoj a nepoužívané varianty i history smaž.",
+  "retained_current_used_figures": [
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers.png",
+      "sha256": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da",
+      "bytes": 47596,
+      "uses": [
+        {
+          "page": "02_pages/page5.xml",
+          "window": "P5W1",
+          "key": "P5W1-worker-left-independent02-independent",
+          "attr": "image",
+          "disabled": "false",
+          "layersDisabled": "false",
+          "role": "active-or-remembered-render"
+        }
+      ],
+      "native_size": [
+        1850,
+        850
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers-02.png",
+      "sha256": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f",
+      "bytes": 46610,
+      "uses": [
+        {
+          "page": "02_pages/page5.xml",
+          "window": "P5W1",
+          "key": "P5W1-worker-right-independent02-independent",
+          "attr": "image",
+          "disabled": "false",
+          "layersDisabled": "false",
+          "role": "active-or-remembered-render"
+        }
+      ],
+      "native_size": [
+        1850,
+        850
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "no_new_global_default_or_canonical_approval_invented": true,
+  "retained_PNG_count": 2,
+  "removed_native_unique_count": 6,
+  "physical_PNG_files_deleted": 6,
+  "removed_PNG_logical_bytes": 1260932,
+  "all_removed_files": [
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers-04.png",
+      "sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+      "bytes": 104568,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "_local_assets/04_objects/campers/foglar/p6w4-campers-02.png",
+      "sha256": "82729129ddfd4d438ac1b7b8d09cba69cfaaae4a59d1e57115b9fe76906fa8fa",
+      "bytes": 329954,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers-03.png",
+      "sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+      "bytes": 140344,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "_local_assets/04_objects/campers/foglar/p6w4-campers-03.png",
+      "sha256": "408ebbdd3278adfbb80c73fe7b24a7b048810e19d3e60a4973a94ff3f596e305",
+      "bytes": 389436,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "_local_assets/04_objects/campers/foglar/p6w4-campers.png",
+      "sha256": "f81691227855513077823af95f1e9c9b216c60230c739ea6ea02247c31567736",
+      "bytes": 195625,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    },
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers-05.png",
+      "sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+      "bytes": 101005,
+      "reason": "unused predecessor, old joined layer or author-withdrawn campfire extraction; zero live/deferred/remembered/selected/storyboard/mask uses"
+    }
+  ],
+  "catalog_cards_removed": [
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-distant-workers-sparse-decomposed-native01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-03.png",
+        "sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-decomposed-sparse-ink-working-ACTIVE-LAYERS",
+        "content": "whole-visible-character-or-connected-contact-group-native-RGBA",
+        "members": [
+          "two-original-anonymous-adults",
+          "their-rolls"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-distant-workers-decomposed",
+            "active": false,
+            "role": "working-decomposed-scene-unit",
+            "current_layers_replaced_by": "Independent-person-layers-and-Petra-canon-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL whole-object EDIT from actual parent; new author-ordered decomposition and sparser pen",
+          "record": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P5W1-distant-workers.json",
+          "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-distant-workers.txt",
+          "actual_MODEL_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png",
+          "direct_input_files": 5,
+          "native_components": 9,
+          "shared_actual_call_id": "P1-P6-decomposed-sparse-ink-2026-12-17-P5W1-distant-workers",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "author_plan": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_independent_person_replacement": {
+          "windows": [
+            "P5W1"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author requests each person separate, empty environment separate, Petra own canon. Original art retained OFF, not deleted or globally rejected."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-worker-left-own-canon-independent-native02",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-04.png",
+        "sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "worker-left"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-worker-left-independent02-independent",
+            "active": true,
+            "role": "working-independent-scene-unit"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-left-independent02.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-left-independent02.txt",
+          "actual_MODEL_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+          "direct_input_files": 2,
+          "native_components": 2,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P5W1-worker-left-independent02",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml"
+      }
+    },
+    {
+      "catalog": "04_objects/backgrounds/backgrounds.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-worker-right-own-canon-independent-native02",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-05.png",
+        "sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "worker-right"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-worker-right-independent02-independent",
+            "active": true,
+            "role": "working-independent-scene-unit"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-right-independent02.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-right-independent02.txt",
+          "actual_MODEL_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+          "direct_input_files": 2,
+          "native_components": 2,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P5W1-worker-right-independent02",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml"
+      }
+    },
+    {
+      "catalog": "04_objects/campers/campers.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-distant-workers-sparse-decomposed-native01",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-03.png",
+        "sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-decomposed-sparse-ink-working-ACTIVE-LAYERS",
+        "content": "whole-visible-character-or-connected-contact-group-native-RGBA",
+        "members": [
+          "two-original-anonymous-adults",
+          "their-rolls"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-distant-workers-decomposed",
+            "active": false,
+            "role": "working-decomposed-scene-unit",
+            "current_layers_replaced_by": "Independent-person-layers-and-Petra-canon-2026-12-17"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL whole-object EDIT from actual parent; new author-ordered decomposition and sparser pen",
+          "record": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P5W1-distant-workers.json",
+          "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-distant-workers.txt",
+          "actual_MODEL_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png",
+          "direct_input_files": 5,
+          "native_components": 9,
+          "shared_actual_call_id": "P1-P6-decomposed-sparse-ink-2026-12-17-P5W1-distant-workers",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "author_plan": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml",
+        "current_independent_person_replacement": {
+          "windows": [
+            "P5W1"
+          ],
+          "active_in_layers": false,
+          "original_creation_and_approvals_unchanged": true,
+          "reason": "Author requests each person separate, empty environment separate, Petra own canon. Original art retained OFF, not deleted or globally rejected."
+        }
+      }
+    },
+    {
+      "catalog": "04_objects/campers/campers.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-worker-left-own-canon-independent-native02",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-04.png",
+        "sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "worker-left"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-worker-left-independent02-independent",
+            "active": true,
+            "role": "working-independent-scene-unit"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-left-independent02.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-left-independent02.txt",
+          "actual_MODEL_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+          "direct_input_files": 2,
+          "native_components": 2,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P5W1-worker-left-independent02",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml"
+      }
+    },
+    {
+      "catalog": "04_objects/campers/campers.yaml",
+      "section": "styles",
+      "style": "foglar",
+      "key": "P5W1-worker-right-own-canon-independent-native02",
+      "actual_retired_catalog_metadata": {
+        "image": "04_objects/campers/foglar/p5w1-campers-05.png",
+        "sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+        "native_size": [
+          1850,
+          850
+        ],
+        "mode": "RGBA",
+        "generated": true,
+        "canonical": false,
+        "status": "author-requested-each-person-independent-working-ACTIVE-LAYERS",
+        "content": "one-independent-whole-person-with-own-visible-hands-and-personally-held-prop",
+        "members": [
+          "worker-right"
+        ],
+        "referenced_in": [
+          {
+            "page": "02_pages/page5.xml",
+            "window": "P5W1",
+            "object": "P5W1-worker-right-independent02-independent",
+            "active": true,
+            "role": "working-independent-scene-unit"
+          }
+        ],
+        "provenance": {
+          "operation": "actual builtin MODEL single-unit EDIT from actual immutable parent; never new whole-scene generation",
+          "record": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-right-independent02.json",
+          "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P5W1-worker-right-independent02.txt",
+          "actual_MODEL_parent": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+          "direct_input_files": 2,
+          "native_components": 2,
+          "shared_actual_call_id": "Independent-person-layers-and-Petra-canon-2026-12-17-P5W1-worker-right-independent02",
+          "counted_once_globally": true,
+          "native_bytes_alpha_immutable": true,
+          "production_pixel_alpha_cleanup_resampling_headpaste": false,
+          "exact_original_pixel_extraction_claim": false,
+          "historical_creation_inventory_added": false,
+          "own_canon_reference_role": "direct own whole and SAME native face, no other-person identity ref"
+        },
+        "review": {
+          "working_activation_explicitly_authorized": true,
+          "new_pixels_author_approved": false,
+          "global_canon_promoted": false,
+          "production_print_approved": false
+        },
+        "shared_lineage": "04_objects/backgrounds/lineage.xml"
+      }
+    }
+  ],
+  "historical_derivation_parent_availability_marks": [
+    {
+      "catalog": "04_objects/campers/campers.yaml",
+      "key": "P5W1-worker-left-own-canon-independent-native02-white-base-LOCAL01",
+      "actual_original_provenance_fields": {
+        "operation": "LOCAL white-base",
+        "task": "Neutral-white-sources-shared-paper-filter-2026-12-17",
+        "actual_LOCAL_parent": "04_objects/campers/foglar/P5W1-worker-left-own-canon-independent-native02.png",
+        "parent_sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+        "output_sha256": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da",
+        "recipe": "00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77.json",
+        "profile": "docs/ink-white-base-profile.json",
+        "new_MODEL_calls": 0
+      }
+    },
+    {
+      "catalog": "04_objects/campers/campers.yaml",
+      "key": "P5W1-worker-right-own-canon-independent-native02-white-base-LOCAL01",
+      "actual_original_provenance_fields": {
+        "operation": "LOCAL white-base",
+        "task": "Neutral-white-sources-shared-paper-filter-2026-12-17",
+        "actual_LOCAL_parent": "04_objects/campers/foglar/P5W1-worker-right-own-canon-independent-native02.png",
+        "parent_sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+        "output_sha256": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f",
+        "recipe": "00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22.json",
+        "profile": "docs/ink-white-base-profile.json",
+        "new_MODEL_calls": 0
+      }
+    }
+  ],
+  "native_grid_and_alpha_identity_pairs": [
+    {
+      "historical_parent": "04_objects/campers/foglar/p5w1-campers-04.png",
+      "current_own_drawing": "04_objects/campers/foglar/p5w1-campers.png",
+      "same_native_grid_and_alpha": true
+    },
+    {
+      "historical_parent": "04_objects/campers/foglar/p5w1-campers-05.png",
+      "current_own_drawing": "04_objects/campers/foglar/p5w1-campers-02.png",
+      "same_native_grid_and_alpha": true
+    }
+  ],
+  "actual_MODEL_LOCAL_inputs_paths_SHA_call_accounting_approval_records_exact": true,
+  "removed_OFF_BOTH_nodes": [
+    {
+      "page": "02_pages/page5.xml",
+      "key": "P5W1-distant-workers-decomposed",
+      "actual_retired_node": "<layer key=\"P5W1-distant-workers-decomposed\" id=\"P5W1-distant-workers-decomposed\" window=\"P5W1\" image=\"04_objects/campers/foglar/p5w1-campers-03.png\" x=\"81.3364705882\" y=\"82\" scale=\"0.856933545309722\" anchor=\"top_left\" kind=\"panel\" disabled=\"true\" layersDisabled=\"true\" label=\"Dva brigádníci – dosud spojení — původní vypnutá varianta\">\n      <nativeSize width=\"1850\" height=\"850\" />\n      <clip x0=\"82\" y0=\"82\" x1=\"1666\" y1=\"810\" />\n      <creation version=\"1\" kind=\"composition\" subject=\"campers\" state=\"derived\">\n        <draft>Příjezd do brigádnického areálu u lesa. Čtyři vlastní dospělí přicházejí mezi nízké dlouhé DŘEVĚNÉ UBIKACE a do dvora: Daniel vlevo vede vlastní kolo, vedle něj tmavý culík Adély; Spike vpravo vede druhé vlastní kolo, vedle něj světlý culík Petry. Ve vzdálené hloubce zůstávají pouze původní dva dospělí brigádníci s dekami/brašnami, jejich role/tváře z cíle.</draft>\n        <storyboard width=\"1584\" height=\"728\">\n          <entity id=\"environment\" kind=\"background\" x=\"0\" y=\"0\" width=\"1584\" height=\"728\" pose=\"none\" facing=\"front\" />\n          <entity id=\"campers\" kind=\"prop\" x=\"206.714\" y=\"168.816\" width=\"1297.4\" height=\"379.622\" pose=\"none\" facing=\"front\" />\n          <entity id=\"worker-left\" kind=\"character\" x=\"79.2\" y=\"87.36\" width=\"224.4\" height=\"582.4\" pose=\"none\" facing=\"front\" />\n          <entity id=\"worker-right\" kind=\"character\" x=\"303.6\" y=\"87.36\" width=\"224.4\" height=\"582.4\" pose=\"none\" facing=\"front\" />\n          <entity id=\"adela\" kind=\"character\" x=\"60.179\" y=\"84.836\" width=\"1321.39\" height=\"643.164\" pose=\"none\" facing=\"front\" />\n          <entity id=\"petra\" kind=\"character\" x=\"0\" y=\"167.959\" width=\"1332.53\" height=\"560.041\" pose=\"none\" facing=\"front\" />\n          <entity id=\"daniel\" kind=\"character\" x=\"79.2\" y=\"87.36\" width=\"475.2\" height=\"582.4\" pose=\"none\" facing=\"front\" />\n          <entity id=\"spike\" kind=\"character\" x=\"871.2\" y=\"87.36\" width=\"475.2\" height=\"582.4\" pose=\"none\" facing=\"front\" />\n        </storyboard>\n      </creation>\n    </layer>"
+    }
+  ],
+  "removed_quality_declarations": [
+    {
+      "page": "02_pages/page5.xml",
+      "sha256": "9c3eebb8379028badb07b83fa2f35e014366244a936ad0ae73f68efb7f6565b5",
+      "image": "04_objects/campers/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+      "operation": "observed",
+      "evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/creation-P5W1-distant-workers.json",
+      "width": "1850",
+      "height": "850",
+      "returnedWidth": "1850",
+      "returnedHeight": "850",
+      "samplesX": "1",
+      "samplesY": "1"
+    },
+    {
+      "page": "02_pages/page5.xml",
+      "sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+      "image": "04_objects/campers/foglar/P5W1-worker-left-own-canon-independent-native02.png",
+      "operation": "observed",
+      "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-left-independent02.json",
+      "width": "1850",
+      "height": "850",
+      "returnedWidth": "1850",
+      "returnedHeight": "850",
+      "samplesX": "1",
+      "samplesY": "1"
+    },
+    {
+      "page": "02_pages/page5.xml",
+      "sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+      "image": "04_objects/campers/foglar/P5W1-worker-right-own-canon-independent-native02.png",
+      "operation": "observed",
+      "evidence": "00_draft/archive/Independent-person-layers-and-Petra-canon-2026-12-17/creation-P5W1-worker-right-independent02.json",
+      "width": "1850",
+      "height": "850",
+      "returnedWidth": "1850",
+      "returnedHeight": "850",
+      "samplesX": "1",
+      "samplesY": "1"
+    }
+  ],
+  "identity_rebindings": [
+    {
+      "page": "02_pages/page5.xml",
+      "window": "P5W1",
+      "object": "P5W1-worker-left-independent02-independent",
+      "from": "/my-red-star/04_objects/campers/foglar/p5w1-campers-04.png",
+      "to": "/my-red-star/04_objects/campers/foglar/p5w1-campers.png"
+    },
+    {
+      "page": "02_pages/page5.xml",
+      "window": "P5W1",
+      "object": "P5W1-worker-right-independent02-independent",
+      "from": "/my-red-star/04_objects/campers/foglar/p5w1-campers-05.png",
+      "to": "/my-red-star/04_objects/campers/foglar/p5w1-campers-02.png"
+    }
+  ],
+  "same_SHA_locator_rebindings": [
+    {
+      "page": "02_pages/page5.xml",
+      "from": "04_objects/campers/foglar/P5W1-worker-left-own-canon-independent-native02-white-base-LOCAL01.png",
+      "to": "04_objects/campers/foglar/p5w1-campers.png",
+      "same_sha256": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da"
+    },
+    {
+      "page": "02_pages/page5.xml",
+      "from": "04_objects/campers/foglar/P5W1-worker-right-own-canon-independent-native02-white-base-LOCAL01.png",
+      "to": "04_objects/campers/foglar/p5w1-campers-02.png",
+      "same_sha256": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f"
+    }
+  ],
+  "all_remaining_render_nodes_geometry_creation_order_visibility_selection_exact": true,
+  "lineage_nodes_retired": {
+    "04_objects/backgrounds/lineage.xml": 3
+  },
+  "actual_lineage_sources_SHA_edges_evidence_exact": true,
+  "unaffected_lineage_graphs_byteexact": true,
+  "local_asset_index_rows_removed": [
+    {
+      "path": "04_objects/campers/foglar/p6w4-campers-02.png",
+      "sha256": "82729129ddfd4d438ac1b7b8d09cba69cfaaae4a59d1e57115b9fe76906fa8fa",
+      "bytes": 329954
+    },
+    {
+      "path": "04_objects/campers/foglar/p6w4-campers-03.png",
+      "sha256": "408ebbdd3278adfbb80c73fe7b24a7b048810e19d3e60a4973a94ff3f596e305",
+      "bytes": 389436
+    },
+    {
+      "path": "04_objects/campers/foglar/p6w4-campers.png",
+      "sha256": "f81691227855513077823af95f1e9c9b216c60230c739ea6ea02247c31567736",
+      "bytes": 195625
+    }
+  ],
+  "full_page_RGBA_dimensions_DPI_exact": {
+    "02_pages/page5.xml": {
+      "sha256": "2febb4150e6ddf6592c60b0329968d2a92d52627556130f1de932bd58b6248f2",
+      "size": [
+        1748,
+        2480
+      ],
+      "dpi": 300.0
+    }
+  },
+  "other_page_XML_byteexact_count": 65,
+  "protected_current_native_hashes": {
+    "03_composition/foglar/018_019/p55w2-daniel-adela-02.png": "9cbdd24928d3be35a58b45989633df875a3b92cc9037d540e19aebc9fb411f6a",
+    "04_objects/bublina/foglar/p5w3-bublina-05.png": "87877ca8d894c1672b79abb48b902f4e42089c1b5c20eed790b949d51d19f38d",
+    "04_objects/frames/storyboard/rectangle-04.png": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+    "03_composition/foglar/010_011/p55w1-daniel-adela.png": "6c566fe40c094eafa303ed72e392689b66a3d52094c97ebfe435caa9892865cf",
+    "03_composition/foglar/004_005/p5w3-daniel-petra-adela-spike.png": "920ed6d4550af9089f909a5038ae6f18d62535100a6420bae1f6841bfed89144",
+    "04_objects/spike/foglar/p5w2-spike.png": "601878b7646661b3cfaeb6b9528493bd1298a2a19e6b79ed86c6675f0e1a40f1",
+    "04_objects/campers/foglar/p5w1-campers-02.png": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f",
+    "04_objects/bublina/foglar/p55w1-bublina.png": "3453bf4c89d9ebaa241dafae0edf6a4c2b18ddb4b6d204770e95dcb20428abd5",
+    "04_objects/daniel/foglar/p5w1-daniel-petra-adela-spike.png": "1f023e3d13f1118afa54d03a18b8c359a699b676bd65543cc45043059d660f40",
+    "04_objects/petra/foglar/p5w2-petra-02.png": "87a526c8aebc6747d69ae0c888cacafcbc00aaad807cbeb91d1d4986b367f1a4",
+    "04_objects/backgrounds/foglar/chapter-story-canon-fix-white-ground-native600.png": "2540f215bff6c2e4acf23eed350278d5137fff0adb965a4beb57179963a2fb4f",
+    "04_objects/adela/foglar/p5w1-adela.png": "8cc6ca213ea8b0a5fb67c298b351ed3641b82850e6ab4979ef574491f28fd65e",
+    "04_objects/petra/foglar/p5w1-petra-02.png": "b3640fba28d60ad2d4b91600923f06f11e6237cb958df5aff66de9d26324a0c0",
+    "04_objects/frames/storyboard/film-c-border-600-white-base-local01.png": "cc989c378ff05f541a43223b9e5ff06ee6d1c469b0ff0d72188e7719158e0ae0",
+    "04_objects/adela/foglar/p5w2-adela.png": "b2ba36a03cf44f2a430c62a57cfc3c419e5bb4ac68bed2df85ccf015a64becc2",
+    "04_objects/backgrounds/neutral/paper-white.png": "1fc06f98717a150d632115f60cde44df1b66806d747a77ae01a4cacfb0c86f25",
+    "04_objects/daniel/foglar/p5w2-daniel.png": "78111f744452edd0ec28a839402ed02c452ac29979446703cebfaa84da3b5b4f",
+    "04_objects/spike/foglar/p5w3-daniel-petra-adela-spike.png": "9d5efa80d28d886cc0ebb08b7e60a75da08928e87e180ee00e9969d838e1fa99",
+    "03_composition/foglar/010_011/p55w1-daniel-adela-02.png": "7a8d59567d56a32890cba11f303afd2e04903f41bca8a8be979d239db0d81155",
+    "04_objects/bublina/foglar/p5w2-bublina-05.png": "05ae8797c42c0aa65f999bd87e48601fddb1efd1c01a47722990997ba04c9bd3",
+    "04_objects/frames/storyboard/film-c-perforation-600.png": "d4ce2973baae9daddada00172c00d53e2b6bd481cdc768734e74170da5e9a6d5",
+    "03_composition/foglar/004_005/p5w2-daniel-petra-adela-spike-vedouci-02.png": "49cbca789efdddf5926a89b05204b13a848b1b21ac8e25c73a2d08ff43145574",
+    "03_composition/foglar/004_005/p5w1-daniel-petra-adela-spike-02.png": "bc241a457b74789f8bc384d7ae392fdcc9abaa7ec4393ed28ddd19d8203ee655",
+    "04_objects/bublina/foglar/p5w1-bublina-02.png": "3fefafbd479618c7c3dcd92bd3313298864a073539a32be769bdecf984f2e406",
+    "03_composition/foglar/018_019/p55w1-daniel-adela-02.png": "e03fdd723ad335fcfc3e887495427893dcb66bd700dd49c53878ee3ddbc8aaef",
+    "03_composition/foglar/004_005/p5w3-daniel-petra-adela-spike-02.png": "c121568e746407ea8b07ea985cec6f45516ac968389621a2938ab7f8e8074222",
+    "03_composition/foglar/030_031/p55w1-daniel-adela-02.png": "bc732ddbca7b326c2c352bb686487f683f529cb8e275c021b823b8a29b4338fe",
+    "03_composition/foglar/004_005/p5w2-daniel-petra-adela-spike-vedouci.png": "998c4d486325feb7cd0ad8c4e91299e59cafd564fb73417ea2e1fd4f78bb55aa",
+    "04_objects/campers/foglar/p5w1-campers.png": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da",
+    "03_composition/foglar/030_031/p55w1-daniel-adela.png": "b13e3dfdca4b0a4878247b3dccf56ff49146e3f521aa9f9188f62ee8734dc2e5",
+    "03_composition/foglar/018_019/p55w1-daniel-adela.png": "56504d90a31c069350f16ea391d9d56d8ac38cb1a02d3b62c656bcfaf66d2df0",
+    "04_objects/petra/foglar/p5w3-petra-02.png": "c38d46aba2d54b3a23d79f4e7c45c7efea49abd9d639e9ddb8840416f217cfe0",
+    "03_composition/foglar/018_019/p55w2-daniel-adela.png": "2d9b11c5d380f5e37d27a6a52ea87ce12f558a0454c606d90533a0ad5453b376",
+    "04_objects/bublina/foglar/p55w1-bublina-03.png": "126c6cdd9d04d34466f56c93cef1b4ddada45fe921bb73abcfedc8cf2626db86",
+    "04_objects/spike/foglar/p5w1-daniel-petra-adela-spike.png": "792697350c26661368c56fb6aeb679c111eb49a3ed5ba264478f5840e0708b2b",
+    "04_objects/backgrounds/foglar/p5w3-pozadi.png": "d0039e980bd5d94270014d9ad379238b019e46ab63e211dbdf3b11ee2310a3e2",
+    "03_composition/foglar/030_031/p55w2-daniel-adela-02.png": "b8ea53cc59a7ba9938a1d137c5a1b7216a2e5d68920993acd6c89ba8739687bb",
+    "03_composition/foglar/030_031/p55w2-daniel-adela.png": "06e277fe541173e1d74935f120f63df5e4fd9c33ca101d10449afa6730f86c44",
+    "03_composition/foglar/016_017/p55w1-daniel-adela.png": "cf67cb2ccd9da0b8c855b3ee1e1a3c2aca4396d75031ae8c1475fb265540dec6",
+    "04_objects/daniel/foglar/p5w3-daniel-petra-adela-spike.png": "cf1d0f66286aec0114085847ccabcc0212e559a42542df59f42f1f041b4bc234",
+    "03_composition/foglar/018_019/p55w2-daniel-adela-03.png": "07f5f409a457786a28e5ef55cbcfe13dd921ea914be112d06b673460ec66a977",
+    "04_objects/adela/foglar/p5w3-adela.png": "77bb5ba1bfa23e2afd8ae8d5874eeabdfeb65c940cc751eb134b40d1d5b83197",
+    "04_objects/bublina/foglar/p55w1-bublina-02.png": "35898c6d8dd54a46f61accb2a4ddba187cc11192cc2f4b877f1544aecbb594fe",
+    "04_objects/backgrounds/foglar/p5w2-pozadi.png": "a37878a429bd0a0f31a930527301e3d04742a4f296d9ae763ff5abb1fe8fedc3",
+    "04_objects/backgrounds/foglar/p5w1-pozadi.png": "577969ee5080e4cacf9da539a66549b63358dc7710ba6f2630043b23e344646e",
+    "04_objects/backgrounds/foglar/p10w1-pozadi-02.png": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+    "04_objects/vedouci/foglar/p5w2-daniel-petra-adela-spike-vedouci.png": "3479b88ba35f5b3ea8d16c1f7f0634718b3a856f95966dd1cba1c07e37744529",
+    "03_composition/foglar/004_005/p5w1-daniel-petra-adela-spike.png": "cce1446d69f6be24b2a5805953cc8fbd444255984bffe76d38ab8f7b76bd3d28"
+  },
+  "shared_whole_scenes_and_protected_windows_preserved": true,
+  "other_catalogs_policies_paper_pins_relocations_exact": true,
+  "registry_and_usage_not_written": true,
+  "existing_registry_and_usage_evidence_preserved": true,
+  "current_sampling_values_exact": {
+    "04_objects/campers/foglar/p5w1-campers.png": {
+      "path": "04_objects/campers/foglar/p5w1-campers.png",
+      "sha256": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da",
+      "native_px": [
+        1850,
+        850
+      ],
+      "alpha_bounds": [
+        242,
+        197,
+        1756,
+        640
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/campers/foglar/P5W1-worker-left-own-canon-independent-native02-white-base-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77.json; inherited source sampling, no new MODEL",
+        "parent_sha256": "9c0b402e3e22ef259fbadec961dcd05548abb539d8a59c4d7f2274d58a758b77",
+        "output_px": [
+          1850,
+          850
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "04_objects/campers/foglar/p5w1-campers-02.png": {
+      "path": "04_objects/campers/foglar/p5w1-campers-02.png",
+      "sha256": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f",
+      "native_px": [
+        1850,
+        850
+      ],
+      "alpha_bounds": [
+        59,
+        159,
+        1661,
+        826
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "04_objects/campers/foglar/P5W1-worker-right-own-canon-independent-native02-white-base-LOCAL01.png",
+        "operation": "observed",
+        "evidence": "deterministic-native-grid-white-base; 00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22.json; inherited source sampling, no new MODEL",
+        "parent_sha256": "947ce5bd6cc572893a93df4e8d1417f4510c990c57d7af57ca7725f4faf56f22",
+        "output_px": [
+          1850,
+          850
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "history_preexisting_PNG_count": 0,
+  "history_directories_absent": true,
+  "final_bundled_audit": {
+    "summary": {
+      "preserve": 2,
+      "logical_PNGs": 2,
+      "physical_PNGs": 2,
+      "physical_logical_bytes": 94206
+    },
+    "issues": [],
+    "already_missing_XML_references": {},
+    "unclassified_non_PNG_files": []
+  },
+  "Objects_API_PNG_count": 2,
+  "native_API_verification": [
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers.png",
+      "HTTP": 200,
+      "sha256": "bd244d7fd731781d88ad239626522eb5eae7d596f195594f24eb94c647cd27da",
+      "native_bytes_exact": true
+    },
+    {
+      "path": "04_objects/campers/foglar/p5w1-campers-02.png",
+      "HTTP": 200,
+      "sha256": "934a5798ea04fd9c61454187027d12800c4a9a1a925f7d69e370dc111d2b446f",
+      "native_bytes_exact": true
+    }
+  ],
+  "semantic_default": "preexisting absent global default; none invented",
+  "new_MODEL_calls": 0,
+  "new_LOCAL_art_operations": 0,
+  "new_PNG_or_XML_history_backups": 0,
+  "snapshots_reintroduced": 0,
+  "temporary_helpers_removed": true,
+  "documentation_updated": true
+}

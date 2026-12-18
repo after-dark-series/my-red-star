@@ -1,0 +1,104 @@
+{
+  "key": "P10W2-petra",
+  "window": "P10W2",
+  "page": 10,
+  "owner": "petra",
+  "subject": "petra",
+  "unit": "petra",
+  "instruction": "ONLY actual existing Petra walking LEFT to entry, same source pose/head angle/ordinary adult proportions. Own light low ponytail/approved face/white rolled2pocket blouse/scarf/belt/darkA-line skirt/canvas shoes. OWN TWO BARE hands each hold ONE original empty torn garment (one torn white briefs, one dark shorts) at original source locations. No gloves, extra garments, tent or other person. Keep current feet/canvas/shoe positions; sparse originalPEN.",
+  "old_layer_key": "P9W2-canon-20261215-petra-proposal01",
+  "old_layer": {
+    "key": "P9W2-canon-20261215-petra-proposal01",
+    "id": "P9W2-canon-20261215-petra-proposal01",
+    "window": "P10W2",
+    "image": "04_objects/petra/foglar/P9W2-petra.png",
+    "x": "904.97767145135572",
+    "y": "156.0289734745059",
+    "scale": "0.4968729760651425",
+    "anchor": "top_left",
+    "kind": "object",
+    "disabled": "false",
+    "label": "Schváleno — petra podle současného vlastního kánonu",
+    "layersDisabled": "false",
+    "group": "Kánon 2026-12-15 · schváleno"
+  },
+  "actual_MODEL_parent": "04_objects/petra/foglar/P9W2-petra.png",
+  "parent_sha256": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+  "parent_native_size": [
+    1254,
+    1254
+  ],
+  "output": "04_objects/petra/foglar/P10W2-petra-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W2-petra-EDIT01.txt",
+  "prompt_sha256": "c5b469c389e8069814697df802040e6ac6735755fa361d9989c72e68460d3a52",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/petra/foglar/P9W2-petra.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-1-P9W2-petra.png",
+      "sha256": "ffdfce484afcbdf7187b9be85b14ab2a75b98312f4f25418c84bda1bcf85e969",
+      "bytes": 918819,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-2-CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "bytes": 454730,
+      "native_size": [
+        541,
+        1000
+      ],
+      "role": "CURRENT OWN petra WHOLE+SAME identity board; own face/adult build only, not a pose/wardrobe substitute",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W2-petra-4-petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "SAME OWN approved native head, facial identity only, never head paste",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 5,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "8c13599216031e7bca1defe26c53b329eb982567eb0096becb7d713bde2c4aae",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-f29e3945-d897-484b-a0fa-f6d473740c33.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

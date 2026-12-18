@@ -1,0 +1,37 @@
+{
+  "reason": "Replaced own requested gaze layers; preserve latest explicit active-only Petra cleanup, no PNG/XML history",
+  "actual_old_entries": {
+    "P10W3-petra-own-canon-sparse-independent-native01-white-base-LOCAL01": {
+      "image": "04_objects/petra/foglar/p14w1-petra.png",
+      "description": "LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky, kresby a alfa.",
+      "status": "generated",
+      "canonical": false,
+      "provenance": {
+        "operation": "LOCAL white-base",
+        "task": "Neutral-white-sources-shared-paper-filter-2026-12-17",
+        "actual_LOCAL_parent": "04_objects/petra/foglar/P10W3-petra-own-canon-sparse-independent-native01.png",
+        "parent_sha256": "a33ce5751f037b155a47d905d494deafb9f499e238882766a981798fc3e4856a",
+        "output_sha256": "d17ab137ae6aafbe8c89f24a8ff7ef65b980de14ca3a545eca6e3fd9b87f1b08",
+        "recipe": "00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/a33ce5751f037b155a47d905d494deafb9f499e238882766a981798fc3e4856a.json",
+        "profile": "docs/ink-white-base-profile.json",
+        "new_MODEL_calls": 0
+      }
+    },
+    "P10W4-petra-own-canon-sparse-independent-native01-white-base-LOCAL01": {
+      "image": "04_objects/petra/foglar/p14w2-petra.png",
+      "description": "LOCAL neutrální bílý základ; barevné sjednocení beze změny mřížky, kresby a alfa.",
+      "status": "generated",
+      "canonical": false,
+      "provenance": {
+        "operation": "LOCAL white-base",
+        "task": "Neutral-white-sources-shared-paper-filter-2026-12-17",
+        "actual_LOCAL_parent": "04_objects/petra/foglar/P10W4-petra-own-canon-sparse-independent-native01.png",
+        "parent_sha256": "c354843dd4632628561e6b14b128ded53d7232b70757f72cb83de70aa292551e",
+        "output_sha256": "e480f92fe8429656bc19d034c84c34bba341015d34d012b6d93d3eb2e3178fff",
+        "recipe": "00_draft/archive/Neutral-white-sources-shared-paper-filter-2026-12-17/recipes/c354843dd4632628561e6b14b128ded53d7232b70757f72cb83de70aa292551e.json",
+        "profile": "docs/ink-white-base-profile.json",
+        "new_MODEL_calls": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task": "p18w2-long-shirt-composition-decomposition-2026-12-18",
+  "stage": "environment",
+  "prompt": "Use case: sketch-to-render. Render ONE TRUE INDEPENDENT LAYER from the actual NEW shared illustrated storyboard image1. Image2 is full original tent_ink BLACK pen style only. Image3 is ONLY this depicted unit's OWN canonical identity (or empty environment structure for background), not its clothing/standing pose. The shared storyboard gives concrete pose/camera/garments/owned hands and exact scene registration.\nUNIT ENVIRONMENT ONLY. Concise draft: Prázdná stanová ošetřovna ve stejném čtvercovém pohledu: plátno, středový sloup, vodorovná tyč a zavěšená petrolejka vpravo nahoře. Vlevo truhly se složenými ručníky, za pacientovou pozicí nízké polní lehátko jako sedadlo, vpravo nízký stolek a dřevěná podlaha. Správná perspektiva a opory nábytku. Bez jakékoli osoby, částí těla, oděvu, stínů lidí, pinzety či misky v rukou, bez písma, bublin a rámů.\nEMPTY environment ONLY. Recreate exact shared-board tent/cot seat/furniture/floor/lamp perspective with ALL people, all person shadows and hand-held bowl/forceps REMOVED; complete true tent/furniture contours behind every omitted person naturally from own empty board. The field cot seat must support the shared-board Daniel hips and both feet meet coherent floor. No person, limb, garment, body shadow, text, frame or balloon. Neutral opaque WHITE surroundings/interiors and BLACK lines.\nCRITICAL CANVAS REGISTRATION: keep this subject in EXACT same RELATIVE POSITION/SIZE and full square canvas as shared storyboard. Do not zoom/center the isolated subject, crop to alpha bounds, spread it as flat-lay, change pose or normalize figure size. Source canvas logical1254square layout; actual returned canvas may differ but keep relative scene coordinates. Sparse BLACK pen/large white planes/selective hatching, no gray airbrush, cream paper or halos. PIXEL CONTRACT: requested actual native PNG2508x2508px/square1:1/600PPI, native detail generated directly; logical shared board coordinates are distinct from returned native size. Actual return dimensions/PPI measured separately; no upscaling/native resampling/cropping/alpha cleanup/headpaste. No added margins, text or border.",
+  "inputs": [
+    {
+      "source": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/ac1871f94639-p18w2-daniel-spike-shirt-100.png",
+      "role": "actual-NEW-shared-illustrated-storyboard-target-registration",
+      "sha256": "ac1871f946390a24c60550fea2c92b7c85c75fe413fa65a7a808f9220369f8fe",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 3094761
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-tent_ink-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/backgrounds/storyboard/p18w2-pozadi-10.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-long-shirt-composition-decomposition-2026-12-18/inputs/2c9fab52dc12-p18w2-pozadi-10.png",
+      "role": "actual-own-empty-environment-illustrated-reference",
+      "sha256": "2c9fab52dc121d7676e2285657e2d845f95f88571f25b91578de6d5a820a2ed6",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 2219300
+    }
+  ],
+  "transparent_background": false,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 0,
+  "protected_checked_false": true
+}

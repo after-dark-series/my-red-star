@@ -1,0 +1,82 @@
+{
+  "status": "active",
+  "P6_active_windows": 6,
+  "P7_active_windows": 5,
+  "last_P7_window": "P7W5",
+  "last_aperture": [
+    82,
+    1651,
+    1666,
+    2364
+  ],
+  "old_P6W6_layers_remain_OFF": true,
+  "old_frozen_snapshots_RAW_exact": 183,
+  "actual_new_LOCAL_snapshots": 6,
+  "actual_MODEL_calls": 0,
+  "actual_native_pixel_edits": 0,
+  "original_native_source_hashes_verified": 66,
+  "native_Layers_equals_Composition_both_pages": true,
+  "catalogs_updated": [
+    "04_objects/nurse/nurse.yaml",
+    "04_objects/plachta/plachta.yaml",
+    "04_objects/daniel/daniel.yaml",
+    "04_objects/frames/frames.yaml",
+    "04_objects/zidle/zidle.yaml",
+    "04_objects/tent/tent.yaml",
+    "04_objects/backgrounds/backgrounds.yaml",
+    "04_objects/petra/petra.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+    "04_objects/spike/spike.yaml",
+    "04_objects/lehatko/lehatko.yaml",
+    "04_objects/rucnik/rucnik.yaml"
+  ],
+  "graph_new_evidence": 6,
+  "graph_new_nodes": 6,
+  "graph_new_edges": 25,
+  "current_foreground_scales_unchanged": true,
+  "all_scoped_words_fonts_dialogues_retained": true,
+  "source_ancestors_retained_in_resolvable_store": true,
+  "storage_promoted": 0,
+  "storage_archived": 0,
+  "production_print_approved": false,
+  "wide_scene_author_reviewed": false,
+  "http": {
+    "pages": [
+      {
+        "page": 6,
+        "status": 200,
+        "live_RGBA_equals_print": true
+      },
+      {
+        "page": 7,
+        "status": 200,
+        "live_RGBA_equals_print": true
+      }
+    ],
+    "routes": [
+      {
+        "path": "/mac/page/6/window/6",
+        "status": 200
+      },
+      {
+        "path": "/mac/page/7/window/5",
+        "status": 200
+      }
+    ]
+  },
+  "render_both_pages": "PASS; P6 reports preexisting resolution warnings",
+  "frame_checks_both_pages": "PASS",
+  "P7_print_check": "PASS",
+  "P6_print_check": "same preexisting 3 background failures as baseline",
+  "P6_unchanged_resolution_failures": [
+    "P6W5-tent-curtain: 211.6 DPI < 300",
+    "P6W5-tent: 211.6 DPI < 300",
+    "P6W5-zidle: 211.6 DPI < 300"
+  ],
+  "final_document_sha256": {
+    "6": "49a20cc6912dc1e10291db9c160ad4c0ffd1b16eddead48332ed9034c166a188",
+    "7": "d3df3fe61005710299b352a109a21bad8fb0eb6b5c7e599cc99fe5c43fd2a365"
+  },
+  "all_old_frozen_RAW_verified_after_editor_metadata": 183
+}

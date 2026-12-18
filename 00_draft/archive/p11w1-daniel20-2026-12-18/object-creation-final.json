@@ -1,0 +1,92 @@
+{
+  "kind": "MODEL single-character drawing",
+  "page": 11,
+  "window": 1,
+  "layer": "P11W1-daniel20-current",
+  "image": "04_objects/daniel/foglar/p11w1-daniel-03.png",
+  "native_sha256": "b94a5a576813dc92b38c45efc3cf43ddb0d6c1c52ea987bc44c75419f95d70d1",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "actual_creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18, sedí bez košile na sedátku a hledí dolů doleva na Petru a vodu. Tmavé neprůhledné kraťasy s roztřepenými lemy, pásek a obě plátěnky na nohou. Přirozené dospělé proporce, kompaktní trup, dostatečně dlouhá stehna a holeně. Poraněná pravá paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá paže dozadu dolů, levá dlaň na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Brýle, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536,
+          "pose": "seated",
+          "facing": "front"
+        }
+      ],
+      "image": "04_objects/daniel/storyboard/p11w1-daniel.png"
+    }
+  },
+  "actual_inputs": [
+    {
+      "source": "cache/creation-inputs/ae2a5b2b84140066d72e10811bf910d00d6c5b0268bb8878220ce8c03de91703/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w1-daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "f3bc88e3e0833d54f3aadb1dd8835f7eb4ffe9a06f6f7b9307aba92147149ef9",
+      "bytes": 1238984,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w1-daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p11w1-daniel20-2026-12-18/inputs/final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nDRAFT:\nDaniel, dospělý18, sedí bez košile na sedátku a hledí dolů doleva na Petru a vodu. Tmavé neprůhledné kraťasy s roztřepenými lemy, pásek a obě plátěnky na nohou. Přirozené dospělé proporce, kompaktní trup, dostatečně dlouhá stehna a holeně. Poraněná pravá paže přes hruď, pravá dlaň pod levým klíčkem; čistá levá paže dozadu dolů, levá dlaň na sedátku. Dvě celé vlastní paže a ruce. Staré suché oděrky jen vpravo. Brýle, jemné černé ochlupení hlavně uprostřed hrudi a u bradavek.\nPŘÍLOHY:\n1. final-01-storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. final-02-tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. final-03-canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL OUTPUT: ONE independent fictional ADULT18 Daniel character layer, genuine TRANSPARENT background (no bench, room, other people, text, frame or floor shadow). All internal skin/clothes remain opaque WHITE/BLACK; the space outside his silhouette and the gaps are truly transparent. No visible glow, halo or white rectangular backdrop. Follow this actual illustrated storyboard's seated pose/canvas placement from entire wavy hair through BOTH complete canvas shoes at bottom. Preserve the two shoes' relative positions and ground contact plane, seated knee/pelvis positions and supportive LEFT hand level. BOTH shoes stay ON, neither removed. Do not copy avatar standing pose. No duplicated shoes or detached props in this character asset.\nPreserve Daniel20's own face, strong black rectangular glasses, dark loose waves, ordinary slim soft adult body and realistic head/body ratio; avoid a large cartoon head or extra muscles. IMPORTANT: compact ordinary adult trunk and naturally long thighs and shins in seated foreshortening, not a long barrel torso perched over short lower limbs. Do not stretch isolated parts. Head tilted slightly DOWN toward imageLEFT, gaze DOWN-LEFT at offscreen Petra pouring water. Mouth CLOSED or softly relaxed, quietly uncomfortable, not speaking and not looking at viewer.\nHANDS: own anatomical RIGHT upper arm on imageLEFT with old scuffs, RIGHT elbow bent beside waist. Own RIGHT forearm passes diagonally UP across chest to imageRIGHT, RIGHT palm resting flat just BELOW his LEFT collarbone on imageRIGHT upper chest, ordinary connected fingers. Own LEFT arm on imageRIGHT is clean and runs DOWN/BACK beside torso, LEFT palm braced on an unseen seat beside his hip. TWO complete own arms and TWO hands. Follow this chest-hand and support-hand pose: no elbow-cradling or lap hand. No missing forearm, duplicated hand, reverse joint or pasted parts. Same dark opaque shorts with FRAYED leg hems and belt, both complete canvas shoes ON; no socks or garments invented, no undressing, book or held cloth. Only old dry RIGHT-side scuffs on shoulder/arm/flank/front knee/shin; LEFT clean.\nFine crisp BLACK chest hairs concentrated mainly over sternum and close to BOTH nipples, sparse elsewhere and broad WHITE pectoral planes like exact own20; no broad furry wings, faded gray hair or repeated C/U honeycomb. Small flat unobtrusive nipple marks. Original tent_ink economical variable pen, broad white planes, selective short directional body hatches; dark shorts rendered with coherent black fold valleys, white lit planes and restrained parallel hatches, no cellular mesh or engraving. No photorealistic shading. Neutral RGB black/white only, no cream/sepia/paper tint; book's shared paper filter applied separately. One coherent whole native drawing.\nCLOTH REQUIREMENT: plain unpatterned BLACK shorts. Absolutely no lettering, words, signatures, repeated logo-like marks, watermark-like texture or gray decorative motifs anywhere, even faintly inside black fabric. Use quiet solid black fold shadow planes and a few clear directional hatch lines/white crease cuts only, as on the storyboard. No fabric print. All skin contours, pose, face identity, gaze down-left, both shoes ON and whole seated adult proportions follow this actual storyboard.\n",
+  "registration": {
+    "key": "P11W1-daniel20-current",
+    "id": "P11W1-daniel20-current",
+    "window": "P11W1",
+    "image": "04_objects/daniel/foglar/p11w1-daniel-03.png",
+    "x": "865.12363610828",
+    "y": "202.26494805013",
+    "scale": "0.63894219277425",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel — kánon20, návrh",
+    "layersDisabled": "false"
+  },
+  "whole_object_uniform_transform_only": true,
+  "old_layer_retained_OFF": "P9W2-daniel-black-hair05-active",
+  "new_pixels_author_approved": false
+}

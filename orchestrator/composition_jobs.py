@@ -73,7 +73,8 @@ def status(path, job):
             return {**value, 'status': 'failed', 'error': result['error']['message']}
         source = result['result']['output']
         from render import xml
-        available = xml.confined(path.parents[3], source).is_file()
+        from render.assets import resolve
+        available = resolve(path.parents[3], source).is_file()
         resolved = bool(job.get('decision')) or not available
         return {**value, 'status': 'resolved' if resolved else 'ready', 'image': source,
                 'decision': job.get('decision') or (None if available else 'discarded')}
@@ -144,6 +145,8 @@ def start(root, env, page, window, body):
                     return {'status': 'accepted', 'job': current}
                 raise planning.ResourceConflict('planning_busy', 'Jiné generování právě probíhá.')
         _, before, doc = load(root, page, window)
+        from render.protection import assert_unlocked
+        assert_unlocked(doc, f'P{page}W{window}')
         if body['carousel'].get('revision') != revision(before):
             # A retry of the original submission reconnects after completion.
             # A new submission with the current page revision requests a new draft.

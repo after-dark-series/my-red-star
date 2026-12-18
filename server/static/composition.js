@@ -35,7 +35,7 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
   },async proposal=>{
     busy=true; controls();
     try {
-      const current=await read(await fetch(base+'/composition?format=json&style=foglar'));
+      const current=await read(await fetch(base+'/composition?format=json'));
       if(current.revision!==proposal.revision)throw new Error('Stránka se změnila. Obnov detail před zahozením návrhu.');
       const item=current.variants.flatMap(group=>group.items).find(item=>item.image===proposal.job.image);
       if(!item?.layer_key || item.active)throw new Error('Tento návrh už není nepoužitou kompozicí. Obnov detail.');
@@ -135,7 +135,7 @@ for (const panel of document.querySelectorAll('[data-components-url]')) {
   function fit() { fitWindowCarousel(track,stage,proof); }
   new ResizeObserver(fit).observe(stage);
   async function references() {
-    const refs=await read(await fetch(base+'/composition?format=json&style=foglar'));
+    const refs=await read(await fetch(base+'/composition?format=json'));
     inspector.hide(); track.replaceChildren(drawingReview.card,...washCards);
     for (const ref of refs.references) {
       const card=document.createElement('div'); card.className='layer-card';

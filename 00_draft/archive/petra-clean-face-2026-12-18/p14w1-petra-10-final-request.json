@@ -1,0 +1,51 @@
+{
+  "task": "petra-clean-face-2026-12-18",
+  "unit": "p14w1-petra-10",
+  "stage": "final",
+  "prompt": "Use case: sketch-to-render. Task: Draw ONE final independent Petra character layer from the actual illustrated storyboard.\nDRAFT: Full figure leaning RIGHT, feet under LEFT hip, head above outstretched hands. Both own hands hold ONE hanging bundle of THREE empty torn clothes: light shirt, dark belted shorts and opaque WHITE briefs nestled in bundle. No bag; offscreen partner owns bag. Head tilted slightly down; open eyes look DOWN-RIGHT at seated partner, speaking small mouth. Skirt and shoes. No watch or unrelated accessory.\nIdentity: fictional adult woman exactly18, OWN canon-petra reference only, light wavy hair in low ponytail and loose front curl, ordinary natural adult body and head proportions. CLEAN smooth cheek beside nose and upper lip, especially her own RIGHT/imageLEFT side; white skin plane, delicate nose/lip contours. No moustache, beard, stubble, dark triangle/nasolabial wedge, or repeated hatch marks resembling a moustache. Keep recognizable own face, nose, eyes and hair.\nReferences by role:\n1. p14w1-petra-02.png: illustrated storyboard: actual pose/layout drawing\n2. tent_ink.png: full original pen style only; no people copied\n3. canon-petra.png: current OWN adult18 Petra canonical identity; clean right cheek/upper lip\nCanvas/layout: requested NATIVE PNG 2818x2232 px, requested print600 PPI, landscape/portrait aspect EXACTLY 1409:1116. These are requested returned-art pixels, not XML coordinate dimensions; original layout coordinate canvas is 1409x1116. Keep sparse subject occupancy and deliberately EMPTY margins; target complete subject bounding box approximately x3.8%-51.3%, y2.0%-98.4% of canvas. Head, hands/props and feet stay within that original layout, no centering/enlarging a small background figure to fill canvas. Preserve intentional scene crop. No crop of supplied board, stretching, upscale/resampling, headpaste or limb paste; one coherent native illustration. Use the actual provided storyboard as layout/pose authority when present, canonical avatar is identity only and must not overwrite scene pose/wardrobe.\nStyle: original tent_ink economical black-pen contours, broad white planes, sparse short directional hatch groups; no engraving, gray airbrush, heavy facial modeling, honeycomb or photorealism. All native skin/clothes interiors opaque white and black. True TRANSPARENT background outside subject and arm gaps, no white matte rectangle. No other people, borrowed limbs, unrequested environment/props, paper tint, text, frame or floor shadow. Default outfit is light two-pocket rolled-sleeve shirt, dark neckerchief, belt, dark skirt and white canvas shoes; the explicit DRAFT scene wardrobe and crop take precedence.",
+  "output": "04_objects/petra/foglar/p14w1-petra.png",
+  "requested_native_px": [
+    2818,
+    2232
+  ],
+  "requested_ppi": 600,
+  "inputs": [
+    {
+      "source": "04_objects/petra/storyboard/p14w1-petra-02.png",
+      "path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/petra/storyboard/p14w1-petra-02.png",
+      "role": "illustrated storyboard: actual pose/layout drawing",
+      "sha256": "6558b04fafc1b154f4063a8df7cba73c2e5ff729be523a138954cbf3d3a9fb56",
+      "bytes": 1547190,
+      "native_size": [
+        1410,
+        1116
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full original pen style only; no people copied",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "role": "current OWN adult18 Petra canonical identity; clean right cheek/upper lip",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ]
+    }
+  ],
+  "actual_model_calls": 1,
+  "transparent_background": true,
+  "finished_scene_attached": false,
+  "exact_new_pixels_author_approved": false
+}

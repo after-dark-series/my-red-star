@@ -1,0 +1,67 @@
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+import json,hashlib,io
+from render import xml
+from orchestrator.composition import render_preview
+R=Path.cwd();T='P8W5-new-tent-engineer-dialogue-2026-12-12';A=R/'00_draft/archive'/T;C=R/'cache/codex'/T;P=R/'prompts'/T
+for p in (A,C,P):p.mkdir(parents=True,exist_ok=True)
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+write=lambda p,d:p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+paths=list((R/'02_pages').glob('*.xml'))+list((R/'04_objects').glob('*/*.yaml'))+list((R/'04_objects').glob('*/lineage.xml'))+[R/'layout.xml']
+write(A/'baseline.json',dict(author_request='Dalsi ok o',scope='After exact approved P8W4, next actual P8W5 original three-turn engineer dialogue. White briefs remain fully worn; Petra holds empty dark shorts/nurse own hands back on lap. Same own adults/current no-cot tent/original pen; preview only.',controlled={str(p.relative_to(R)):sha(p) for p in paths if p.is_file()}))
+page=R/'02_pages/page8.xml';raw=page.read_bytes();doc=xml.parse(raw);w=doc.find("windows/window[@id='P8W5']")
+assert [n.findtext('text') for n in w.findall('generation/bubbles/bubble')]==['Pane inženýre, máte to hodně odřené. Slipy taky.','Já ještě nemám titul.','To na to nemá vliv. Slipy musí dolů.']
+letters=[n for n in doc.findall('render/layer') if n.get('window')=='P8W5' and n.get('disabled')!='true' and n.get('group')=='lettering'];assert len(letters)==6
+write(A/'original-lettering.json',dict(semantic_bubbles=[xml.serialize(n) for n in w.findall('generation/bubbles/bubble')],layers=[xml.serialize(n) for n in letters]))
+Image.open(io.BytesIO(render_preview(R,page,raw))).crop((892,1635,1682,2380)).save(C/'P8W5-before.png')
+# Newly drawn medium-view whole-visible-figure/contact construction, not art.
+im=Image.new('RGB',(1296,1214),'white');d=ImageDraw.Draw(im);f=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',18)
+d.text((18,10),'NEW MEDIUM VIEW GEOMETRY ONLY. FINAL: NO TEXT / BALLOONS / FRAME.',font=f,fill='black')
+for box in [(317,18,886,262),(755,336,1266,509),(40,1010,552,1190)]:d.rectangle(box,outline='lightgray',width=2)
+d.text((330,40),'Quiet upper/middle/lower areas for 3 ORIGINAL separate replies',font=f,fill='gray')
+def line(points,color,width=5):d.line(points,fill=color,width=width)
+b='#215fa4';d.ellipse((100,160,280,360),outline=b,width=4);line([(193,360),(205,510),(220,690),(225,837)],b);line([(105,413),(291,420)],b)
+for path in [[(107,414),(125,652),(327,822)],[(290,421),(314,668),(456,835)]]:line(path,b)
+d.polygon([(143,798),(294,800),(326,1115),(106,1118)],outline=b,width=3)
+o='#bd7024';d.polygon([(326,824),(461,837),(477,1055),(423,1084),(397,959),(379,1075),(322,1058)],outline=o,width=4)
+d.text((15,100),'Petra looks RIGHT at Daniel / two BARE hands hold EMPTY dark shorts',font=f,fill=b)
+g='#248248';d.ellipse((1005,98,1205,307),outline=g,width=5);line([(1112,309),(1116,459),(1120,690),(1125,967)],g);line([(976,371),(1250,396)],g)
+for path in [[(977,373),(946,702),(965,1050)],[(1251,398),(1267,710),(1250,1045)]]:line(path,g)
+d.polygon([(1019,955),(1253,963),(1248,1098),(1128,1142),(1010,1098)],outline=g,width=3)
+line([(1050,1106),(1026,1214)],g);line([(1215,1110),(1224,1214)],g)
+d.text((935,48),'Daniel looks LEFT at Petra',font=f,fill=g)
+d.text((895,1174),'White briefs STAY ON at waist; crop upper thighs.',font=f,fill=g)
+n='#795093';d.ellipse((422,509,607,706),outline=n,width=5);line([(516,708),(526,822),(540,979),(555,1120)],n);line([(403,762),(667,797)],n)
+for path in [[(406,764),(421,964),(578,1042)],[(665,799),(708,979),(645,1050)]]:line(path,n)
+d.polygon([(435,1116),(699,1126),(723,1167),(412,1158)],outline='gray',width=3)
+d.text((320,453),'Nurse15 looks UP/RIGHT, two own gloves EMPTY on own lap',font=f,fill=n)
+d.text((18,1190),'Same room/one seat; nurse touches NO patient/briefs. No feet/floor/cot in this closer view.',font=f,fill='black')
+guide=C/'LOCAL-new-P8W5-medium-view-three-whole-visible-figures-guide.png';im.save(guide)
+room=R/'04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png';board=Image.new('RGB',(2832,1214),'white');board.paste(Image.open(room),(0,0));board.paste(im,(1536,0));bp=C/'LOCAL-current-empty-room-LEFT-new-engineer-dialogue-guide-RIGHT-board.png';board.save(bp)
+write(A/'reference-preparation.json',dict(operation='LOCAL newly drawn three-whole-visible-figure/empty-shorts/lap-hands/medium-camera guide and lossless original empty-room/guide board; zero MODEL, not final scene artwork',guide=dict(path=str(guide.relative_to(R)),sha256=sha(guide),size=list(im.size)),board=dict(path=str(bp.relative_to(R)),sha256=sha(bp),size=list(board.size),sources=[dict(path=str(p.relative_to(R)),sha256=sha(p),placement=xy) for p,xy in [(room,[0,0]),(guide,[1536,0])]])))
+lead=(R/'prompts/P8W4-new-tent-inspection-2026-12-12/01-original-inspection-dark-outer-shorts-white-briefs-new-tent.txt').read_text().split('\n\n')[0]
+prompt=lead+'''
+
+Použití illustration-story. NOVÉ P8W5 po schválené prohlídce v2, jeden klidný rozhovor tří vlastních přesně18letých dospělých v téže táborové ošetřovně. TŘI původní repliky přidá editor odděleně: v nativním obrázku ŽÁDNÉ BUBLINY/OVÁLY/OCÁSKY/PÍSMENA/POPISKY/RÁM! Černá úsporná perokresba na BÍLÉM; jediný teplý papír přidá stránka.
+
+PĚT VSTUPŮ:1 skutečný originální tent_ink — PRIMÁRNÍ RUKOPIS PERA, ne cizí identita nebo nábytek. 2 přesné AKTIVNÍ AUTOREM SCHVÁLENÉ P8W4 — vlastní tváře/větší nepravidelné Danielovy vlny/měkké obyčejné tělo/pravé suché odřeniny/oblečení/nový stan a jediný sedák; předchozí držení vnějších kraťasů sestrou se už NEOPAKUJE. 3 vlastní současní CELÍ Daniel/Petra/Spike se STEJNÝMI vlastními hlavami — pouze vlastní identity/obyčejná tělesnost a dospělé proporce, ne jejich stojící póza; Spike a Adéla se NEKRESLÍ. 4 VLEVO vlastní schválená CELÁ zdravotnice15/VPRAVO vlastní původní STEJNÁ hlava a nativně přesně zrcadlená STEJNÁ hlava DOPRAVA — jen vlastní tvář/normální nos/pěšinka/nízký drdol a celé vyvážené tělo, ne hlavová vložka nebo jiná14/16. 5 VLEVO současný PRÁZDNÝ nový stan / VPRAVO NOVÝ abstraktní plán tří CELÝCH VIDITELNÝCH figur, dvou Petřiných rukou s prázdným oděvem a dvou vlastních rukavic na klíně; pouze místnost a orientační konstrukce, ne popisky/barvy/obrysy rámečků nebo slepě kopírované kloubové úhly. Hladké mladé vlastní tváře a obyčejné měkké postavy, bez svalů/karikatury.
+
+KAMERA BLÍŽ než2, přirozený střední záběr stejnou stranou osy, téměř čtvercový1296:1214. Stojící Daniel VPRAVO je vidět od celé vlastní hlavy po horní stehna, spodní nohy/chodidla/podlaha mimo tento bližší výřez. Petra stojí vlevo za sedící sestrou, vlastní hlava VLEVO nahoře a celé obě ruce s oděvem čitelné. Sestra sedí vpředu uprostřed/vlevo, hlava níž, viditelné celé vlastní paže/rukavice na klíně a část téhož dřevěného sedátka. Klidné úsporně šrafované plátno pro tři samostatné původní bubliny nahoře uprostřed, vpravo pod Danielovou tváří a dole vlevo; prostory v5 jsou jen orientační a v konečné kresbě se NEKRESLÍ. Hlavy/ruce/kontakty nesmí být useknuté, spodní okraj je přirozený výřez horních stehen a sedátka, ne krátké celé nohy přilepené k velkému trupu.
+
+DANIEL: vlastní větší NEPRAVIDELNÉ VOLNÉ tmavé vlny/volná ofina jako2/3, několik černých vlasových hmot s řídkými širšími bílými průřezy, ne těsné opakované malé spirálky nebo Spikeovy kudrlinky. Hranaté černé brýle/vlastní rysy/měkčí obyčejný holý trup, žádný sixpack. Mírně ztuhlá ramena, hlava i oči DOLEVA přímo do PETŘINÝCH OČÍ, vážně zaskočená vlastní tvář a trochu pootevřená ústa při odpovědi o titulu; žádný povýšený úsměv, hraná bolest, pláč nebo pohled k sestře místo Petry. Přesně dvě vlastní paže, nyní uvolněně nízko při vlastních bocích/zevních stehnech, pravá poraněná paže obrazověVLEVO jen s přirozeným odstupem od odřenin. Dvě celé vlastní prázdné ruce, nic nesvléká a nikam za pas nesahá. Stejná široká suchá nekrvavá anatomickyPRAVÁ mapa odřenin na rameni/paži/předloktí/boku od dolních žeber k pasu a kyčli/zevním stehně, opačná strana zdravá, žádná krev nebo nové obvazy.
+
+Stejné BÍLÉ NEPRŮHLEDNÉ běžné bavlněné SLIPY zůstávají PL NĚ V PASE a plným předním dílem kryjí pánev a rozkrok. Na anatomickyPRAVÉM VNĚJŠÍM BOČNÍM dílu u kyčle jen menší suché odřené/roztřepené poškození látky, které bylo zjištěné při prohlídce; žádná díra vpředu/intimní anatomie nebo modelování rozkroku. Nikdo bílé slipy nedrží/nestahuje, obraz končí tímto rozhovorem před jakýmkoli dalším svlékáním. TMAVÉ VNĚJŠÍ KRAŤASY jsou už ÚPLNĚ SVLEČENÉ a má je Petra, NEJSOU zároveň na Danielových stehnech/kolenech nebo pod bílým prádlem. Žádné nové světlé kraťasy, ručník nebo další oděv.
+
+ZDRAVOTNICE15 stále sedí na TÉMŽ JEDINÉM dřevěném sedátku, vlastní světlá uniforma/kříž/opasek, přirozená vyvážená CELÁ hlava/krk/ramena/hrudník a celé sedící tělo z4, vlastní hladká boční pěšinka/kompaktní nízký drdol/vlastní obočí a oči/čelist/brada/jemně přirozeně konvexní NE orlí karikaturní nos. ZVEDLA HLAVU DOPRAVA NAHORU k Danielově tváři a klidně věcně mluví s mírně pootevřenými vlastními ústy, bez pobaveného úšklebku nebo hrozby. OBĚ vlastní celé RUKAVICE už stažené ZPĚT na její VLASTNÍ klín/před vlastní pas, prázdné a uvolněné. Celé normální paže/lokty/předloktí, žádné dlouhé tyče, třetí prsty nebo rukavice na pacientovi. NEDOTÝKÁ SE Daniela/jeho prádla/odřenin ani oděvu v Petřiných rukou, nemá nástroj/mističku/tampon. Její uniforma kryje její vlastní pánev.
+
+PETRA stojí ve stejné levé zóně za sestrou, vlastní světlé vlny/nízký culík/vlastní tvář z3, světlá vyhrnutá dvoukapsová košile/šátek/opasek a na vlastním těle stále KRÁTKÁ TMAVÁ ÁČKOVÁ SUKNĚ, žádné kraťasy nebo prodloužená sukně. OČI DOPRAVA zachytí Danielův pohled; její tvář je vidět, je pozorná a klidná se zavřenými ústy, nemluví/nevysmívá se/nepózuje divákovi. Normální souvislý vlastní hrudník/břicho/pánev. Dvě celé vlastní HOLÉ ruce drží před vlastním pasem trochu směrem ke středu JEDNY CELÉ PRÁZDNÉ ROZTRHANÉ DANIELOVY TMAVÉ KRAŤASY za nabraný pas; dvě prázdné potrhané nohavice VISÍ dolů, částečně za sestrou. Zřetelně odděl její vlastní sukni od držených prázdných nohavic. Žádná bílá látka/ručník/čisté slipy/nová bota v jejích rukou, nevytvářej druhé Danielovy kraťasy. Sama nikoho nesvléká a nedotýká se prádla na Danielovi.
+
+STEJNÝ NOVÝ STAN: jediný původní levý vstup ZAVŘENÝ, Spike stále VENKU na zavedené lavičce a není vidět. Stejné vázané dřevěné tyče/plátno/zadní truhly s ručníky/JEDNA horní pravá petrolejka (může být částečně oříznutá)/JEDEN dřevěný sedák pod sestrou. Jediný původní levý přípravný stolek/kufřík/dvě lahvičky/látka, lavor s vodou na podlaze i dvě Danielovy odložené boty zůstávají mimo tento bližší výřez, nepřidávej je jako druhou sadu vpravo. Žádné lehátko/postel/vnitřní lavice/další židle/dveře nebo nové místo. Stejné ukotvení nábytku promítni do bližší kamery, nepřebírej starý stan.
+
+JEDNA souvislá kresba tří CELÝCH VIDITELNÝCH dospělých/šesti vlastních rukou/jediných držených prázdných kraťasů/stanu, žádné lepené hlavy/oddělené části těl/pixelové opravy nebo deformace. Úsporné původní tent_ink1: nepravidelně přerušovaná proměnlivá kontura/hrubší ŘÍDCE seskupené směrové šrafy/několik výrazných černých akcentů/velké bílé plochy, přirozená asymetrie/zaváhání pera. Bez fotografického mikromodelování/husté gravírované sítě/šedé malby/AI lesku/anatomické učebnicové pózy. ČERNÁ NA BÍLÉM bez žlutého papíru; ŽÁDNÉ BUBLINY/OVÁLY/OCÁSKY/TEXT/RÁM! Poměr1296:1214, pokud možno skutečný nativ2048x1920 bez upscalu.
+'''
+prompt=prompt.replace('PL NĚ','PLNĚ');pp=P/'01-original-engineer-dialogue-medium-view-new-tent.txt';pp.write_text(prompt)
+refs=[(R/'04_objects/tent/ink/tent_ink.png','Actual original PRIMARY PEN only'),(R/'03_composition/foglar/008_009/P8W4-original-inspection-new-tent-native01.png','Exact ACTIVE P8W4 continuity/own loose waves/ordinary proportions/current no-cot room; previous glove-cloth action not repeated'),(R/'cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png','OWN whole D/P body/identity/SAME heads; Spike and Adela NOT depicted'),(R/'cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png','OWN nurse15 whole/original SAME head and exact RIGHT mirror; no14/16'),(bp,'LEFT actual empty current tent / RIGHT new medium-camera/whole-visible-figures/empty-shorts/lap-hands guide only')]
+call=dict(attempt=1,stage='original-engineer-dialogue-medium-view-new-tent',status='prepared-not-counted',prompt=str(pp.relative_to(R)),submitted_prompt_sha256=hashlib.sha256(prompt.rstrip().encode()).hexdigest(),direct_inputs=[dict(path=str(p.relative_to(R)),actual_path=str(p),sha256=sha(p),native_size=list(Image.open(p).size),role=role) for p,role in refs])
+write(P/'index.json',dict(task=T,mode='built-in image_gen',author_request='Dalsi ok o',intent='Next original P8W5 engineer dialogue, medium view/current tent/own identities/original pen: white briefs fully worn, Petra holds empty outer dark shorts, nurse own gloves back on own lap; three original separate replies. Preview only.',calls=[call],actual_calls=0,actual_direct_image_uses=0,activation=False,visible_members=['daniel','petra','nurse','tent'],offstage_members=['spike'],spoken_turns=3))
+print('Prepared next actual P8W5 / 5 direct inputs, original three replies recorded, new medium-view room/contact guide0MODEL. No live changes.')

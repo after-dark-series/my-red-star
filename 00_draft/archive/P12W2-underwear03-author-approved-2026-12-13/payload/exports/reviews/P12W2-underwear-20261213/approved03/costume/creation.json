@@ -1,0 +1,63 @@
+{
+  "status": "generated-review-unplaced",
+  "operation": "garment-only-style-transfer",
+  "tool": "built-in image_gen",
+  "actual_calls": 1,
+  "actual_direct_inputs": 2,
+  "inputs": [
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/04_objects/eli/realistic/eli-set.png",
+      "sha256": "0d097f60f27520e2135e8d1b291a567380a7340f2bd4affdb51fbeb73f3b344c",
+      "size": [
+        1122,
+        1402
+      ],
+      "sha256_after": "0d097f60f27520e2135e8d1b291a567380a7340f2bd4affdb51fbeb73f3b344c"
+    },
+    {
+      "path": "/Users/landrisek/workspace/graphic-novel/prompts/references/foglar/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256_after": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+    }
+  ],
+  "prompt": "prompts/Eli-underwear-foglar-from-realistic-2026-12-13/01-two-garments.txt",
+  "assumption": "realistic means source folder; two empty garments first, depiction preference asked asynchronously",
+  "publication": "unplaced review; no catalog/page/reference repository writes",
+  "output": {
+    "external_original": "/Users/landrisek/.codex/generated_images/01a26ee8-cccb-7c02-bd32-41b869c746eb/exec-c1483eb8-735f-4659-a8ab-c4ff6849ff51.png",
+    "workspace_native": "cache/codex/Eli-underwear-foglar-from-realistic-2026-12-13/Eli-underwear-two-garments-Foglar-native01.png",
+    "export": "exports/Eli-underwear-foglar-from-realistic-2026-12-13/Eli-underwear-two-garments-Foglar-native01.png",
+    "sha256": "80bc6b280c78395222540ee24f7a519e2d466268f99be85219c16545c506f8c4",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "alpha_bbox": [
+      0,
+      8,
+      1021,
+      1522
+    ],
+    "copy_byte_exact": true,
+    "transparent_pixels": 681812,
+    "near_opaque_pixels": 834590
+  },
+  "visual_qa": {
+    "two_empty_garments": true,
+    "front_button_bodice": true,
+    "high_waisted_short_drawers": true,
+    "no_people_labels_frame": true,
+    "native_no_edits_no_resize": true,
+    "review": "Plausible cloth seams/folds translated from author source into black ink. A generated interpretation, not pixel-exact to costume source."
+  },
+  "prompt_sha256": "3a4899ec2b09ec3355cccfc7c0f4c71f74448402a6f5d355a7540ba25cd2b388"
+}

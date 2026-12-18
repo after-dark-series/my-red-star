@@ -1,0 +1,67 @@
+{
+  "key": "P9W5-background-medical-independent01",
+  "window": "P9W5",
+  "page": 9,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "PRÁZDNÝ stejný vnitřek zdravotnického stanu s původní lavicí/lucernou/plachtami/tyčemi/léky/ručníky/podlahou, bez všech tří lidí a právě držených věcí. Nic moderního nepřidávej.",
+  "sourcekey": "P9W5",
+  "old_layer_key": "P9W5-economical-Daniel-active",
+  "old_layer": {
+    "key": "P9W5-economical-Daniel-active",
+    "id": "P9W5-economical-Daniel-active",
+    "window": "P9W5",
+    "image": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png",
+    "x": "906.106347897774",
+    "y": "1651",
+    "scale": "0.587798845836768",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png",
+  "parent_sha256": "87bab1f985d76414968b85829f48eb4fca411cc3fe4c492dec89e24f90db4293",
+  "parent_native_size": [
+    1296,
+    1213
+  ],
+  "output": "04_objects/backgrounds/foglar/P9W5-background-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P9W5-background-medical-independent01.txt",
+  "prompt_sha256": "ac73db89fe46e9d7aac13c55e52afa1d2fcd2420e035a6a19f84d45cabcb18ca",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P9W5-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W5-background-medical-independent01-1-P9W5-economical-own-Daniel-native01.png",
+      "sha256": "87bab1f985d76414968b85829f48eb4fca411cc3fe4c492dec89e24f90db4293",
+      "bytes": 2593683,
+      "native_size": [
+        1296,
+        1213
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P9W5-background-medical-independent01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false
+}

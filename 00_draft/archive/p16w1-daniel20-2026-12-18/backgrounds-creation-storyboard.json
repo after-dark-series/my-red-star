@@ -1,0 +1,67 @@
+{
+  "task": "p16w1-daniel20-2026-12-18",
+  "stage": "actual-illustrated-storyboard-preparation",
+  "subject": "backgrounds",
+  "kind": "background",
+  "page": 16,
+  "window": 1,
+  "draft": "Prázdný vnitřek zdravotnického stanu, bez osob a jejich držených rekvizit. Lehátko napříč od levého okraje doprava, bílá matrace a polštář vlevo. Dřevěné bedny za levým čelem, část židle u levého okraje, lavor na podlaze vlevo pod lehátkem. Celta a tyče stanu, zavěšená petrolejka nahoře vlevo, prkenná podlaha. Volný prostor před lehátkem pro klečící zdravotnici a vpravo pro stojící Petru. Jednoduchá perspektiva, úsporný tent_ink, bez lahviček, misky a nástrojů postav.",
+  "requested_resolution": {
+    "output_px": [
+      2376,
+      2233
+    ],
+    "achieved_ppi": 600.0,
+    "target_ppi": 600.0,
+    "page_dpi": 300.0,
+    "factor": 2
+  },
+  "planning_coordinates": [
+    1294,
+    1216
+  ],
+  "actual_MODEL_parent": "04_objects/tent/foglar/p9w1-tent-02.png",
+  "inputs": [
+    {
+      "source": "04_objects/tent/foglar/p9w1-tent-02.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/backgrounds-board-01-p9w1-tent-02.png",
+      "role": "Current OWN canonical EMPTY clinic tent; architecture/material reference only, change camera/furniture layout",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "bytes": 3005358,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-daniel20-2026-12-18/inputs/backgrounds-board-02-tent_ink.png",
+      "role": "FULL original pen style only; OMIT all its people",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: edit/prepare ONE actual recognizable illustrated Graphic Novel storyboard for an independent unit, not a joined scene.\nPIXEL AND PRINT CONTRACT: requested native PNG 2376x2233 px (WIDTHxHEIGHT), requested print sampling 600 PPI at planned physical placement. Near-square landscape aspect 2376:2233, no added borders/margins. Storyboard planning coordinates below are1294x1216 and are NOT automatically the returned artwork resolution; scale all stated positions coherently to requested native canvas. Do not upscale/resample a smaller raster to pretend these pixels; details must be drawn natively. Actual returned dimensions will be verified separately.\nEdit ONLY this requested unit into the described pose/layout, using its own current reference as specified. Keep adult natural anatomy/proportions and entire own limbs/hands/garments, complete concrete contours, broad white planes and sparse interior detail. This is a real simplified drawing, never a stick figure, joints, geometric boxes or diagram. WHITE neutral background for storyboard. No letters, signatures, watermarks, logos, construction lines, measurements or frames. No baked paper/cream/sepia; the book has a separate paper switch. The current finished scene and old history are comparison only and are NOT attached.\nImage1 is the OWN current canonical EMPTY clinic tent, architecture/material ONLY; change camera and cot layout. Image2 FULL original tent_ink pen technique only, OMIT every person/body/held tool from it. Draw ONE completely EMPTY environment, absolutely no people, silhouettes, limbs, hair, human-shaped gaps or medical attendants.\nStoryboardcoords1294x1216, near-square wide interior view at eye level. Opaque WHITE background with quiet pen contours. Canvas walls and roof run diagonally above, vertical tent supports and horizontal ropes. Hanging kerosene lamp at upper LEFT around (280,130). Keep upper middle x320..950,y60..420 comparatively quiet wall/roof for existing balloon added later, no drawn text or frame.\nOne simple low wooden medical cot lies horizontally LEFT to RIGHT: mattress surface spans about x10..1135 and y700..885 in mild perspective, head on LEFT and foot on RIGHT. One white pillow at left around (140,710). Near front mattress edge slopes gently from (20,830) to (1130,900); wooden bed legs down to floor near y1030. Mattress EMPTY, no person-shaped cutout. Leave clear foreground floor space x370..880,y900..1180 for kneeling nurse and at far RIGHT for standing observer.\nOne or two wooden medical crates behind LEFT head end at x65..290,y570..760, part of simple empty chair at far LEFT x0..65,y420..750. ONE round shallow enamel washbasin on FLOOR below LEFT bed around x150..360,y1000..1110. No second basin on mattress, bottle, held bowl, forceps, cotton, clothes, towel pile, bag or invented medicine props. Plain plank floor recedes diagonally with a few sparse seams and nail marks, no dense texture. No windows/trees in main wall; maintain the modest same clinic tent material. Simplified actual illustrated storyboard contours, complete concrete furniture shapes and perspective, very sparse selective hatching, broad white planes. No skeleton/diagram/labels/arrows or construction marks.\nCONCISE UNIT DRAFT: Prázdný vnitřek zdravotnického stanu, bez osob a jejich držených rekvizit. Lehátko napříč od levého okraje doprava, bílá matrace a polštář vlevo. Dřevěné bedny za levým čelem, část židle u levého okraje, lavor na podlaze vlevo pod lehátkem. Celta a tyče stanu, zavěšená petrolejka nahoře vlevo, prkenná podlaha. Volný prostor před lehátkem pro klečící zdravotnici a vpravo pro stojící Petru. Jednoduchá perspektiva, úsporný tent_ink, bez lahviček, misky a nástrojů postav.\nSparse original tent_ink pen family; keep large quiet white planes and coherent simple forms. One unit only, no unrequested people or props.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/backgrounds/storyboard/p16w1-backgrounds.png",
+  "finished_scene_or_history_attached": false,
+  "status": "generated-real-illustrated-storyboard",
+  "native_sha256": "08c25815441ddad24375f5b87be66c42521d23d920554b4fc9053eccdfec06c9",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-c9df50d0-e919-42a6-b23f-5280e6fc0f1a.png",
+  "native_bytes_immutable": true,
+  "exact_new_pixels_author_approved": false,
+  "requested_pixels_not_certified_as_returned": true,
+  "qualitative_QA": "Real recognizable complete illustrated unit, concrete anatomy or furniture, sparse contours and white planes. Own current canonical inputs only, no old finished scene/history. New exact pixels generated, not author-approved; requested pixel budget separately recorded from actual native."
+}

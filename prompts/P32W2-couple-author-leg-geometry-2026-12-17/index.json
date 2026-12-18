@@ -1,0 +1,22 @@
+{
+  "task": "P32W2-couple-author-leg-geometry-2026-12-17",
+  "actual_calls": [
+    {
+      "prompt": "prompts/P32W2-couple-author-leg-geometry-2026-12-17/GENERATE01.txt",
+      "request": "00_draft/archive/P32W2-couple-author-leg-geometry-2026-12-17/request01.json",
+      "outcome": "00_draft/archive/P32W2-couple-author-leg-geometry-2026-12-17/creation01-internal-QA.json"
+    },
+    {
+      "prompt": "prompts/P32W2-couple-author-leg-geometry-2026-12-17/GENERATE02.txt",
+      "request": "00_draft/archive/P32W2-couple-author-leg-geometry-2026-12-17/request02.json",
+      "outcome": "00_draft/archive/P32W2-couple-author-leg-geometry-2026-12-17/failure02.json"
+    }
+  ],
+  "totals": {
+    "calls": 2,
+    "returned_native_assets": 1,
+    "failed_calls": 1,
+    "direct_file_submissions": 6,
+    "prior_NOT_recounted": true
+  }
+}

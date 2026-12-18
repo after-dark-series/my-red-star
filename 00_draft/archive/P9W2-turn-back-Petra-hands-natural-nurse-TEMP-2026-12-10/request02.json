@@ -1,0 +1,54 @@
+{
+  "task": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10",
+  "status": "requested",
+  "call_id": "P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 3,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-turn-back-hands-natural-nurse-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-turn-back-hands-natural-nurse-native01.png",
+      "sha256": "0e5295094f33d71d4b172bb4524ca4576703c07de191925bc4a645dde8c42572",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 3667311,
+      "role": "EDIT TARGET actual internal native01; remove only extra horizontal floating hand/forearm"
+    },
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3005358,
+      "role": "Current required empty original tent background authority"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/02-remove-extra-floating-hand.txt",
+  "prompt_file_sha256": "89ef44b0f6bd5708f8d002565b6fd905ea6c73fbdb4d94675da4bb45680bd110",
+  "submitted_prompt_sha256": "7df0767380265b235739a2644d5384c6bc595c25d703fb3ed9880be342b266f3",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "scope": "Extra floating horizontal hand/forearm removal only; two correct down arms/other poses remain",
+  "native01_status": "internal anatomy QA parent, not author rejected",
+  "expected_output": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-turn-back-two-hands-natural-nurse-native02.png"
+}

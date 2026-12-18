@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-09",
+  "status": "succeeded",
+  "call_id": "Daniel-P8-face-tent-ink-new-canon-2026-12-09-call03",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-compact-canon-proposal-native02.png",
+      "role": "NEW current unapproved head02 identity/hair/glasses proposal",
+      "sha256": "e064308f640410b5ee9e118bba6087ffdd5d9781b1192ffa481850c631c4fa70",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1255049
+    },
+    {
+      "path": "04_objects/daniel/foglar/P8W2-daniel-canon-05-02.png",
+      "role": "author-requested ORIGINAL P8 face identity anchor",
+      "sha256": "effe2512c4b30cca9ea88a9275c9b603657a54eeaf8a2fa694d43da6a745a3cb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 1773523
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "role": "own old15 HEADLESS clothes/body ONLY; zero old head/face/hair",
+      "sha256": "add918ae3be349e14a7bfaf0b62101b30b9ebc740a171475e7a09898aba41af4",
+      "size": [
+        1024,
+        1206
+      ],
+      "mode": "RGBA",
+      "bytes": 1147679
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink drawing-hand only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    }
+  ],
+  "prompt": "prompts/Daniel-P8-face-tent-ink-new-canon-2026-12-09/03-whole-clothed-new-head.txt",
+  "prompt_file_sha256": "d7deffe9e0e2e58ba30a1db14e0f5e73b3913ef65788517cea870db5276e4a51",
+  "submitted_prompt_sha256": "5d84ee5736a885c8f0aae86808f343a67d5ef319a43b767b1b8307d47aaa0b58",
+  "expected_output": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-whole-clothed-canon-proposal-native03.png",
+  "transparent_background": true,
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "global_master_changed": false,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-7950e722-aa3f-4bc0-8b95-0df711b1be47.png",
+  "native_output": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-whole-clothed-canon-proposal-native03.png",
+  "native_sha256": "a07fcfa843f553a1f67a701e5882f72506b317676e65b642ee92adf40cf1f359",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "native_byteexact_copy": true,
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "native_pixel_edits": false,
+  "token_usage_unavailable": true,
+  "assistant_review": "Whole clothed proposal with new P8 face and compact hair. Check exterior alpha before delivery."
+}

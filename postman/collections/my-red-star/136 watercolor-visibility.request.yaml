@@ -1,0 +1,12 @@
+$kind: http-request
+name: 136 watercolor-visibility
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor/visibility'
+method: PATCH
+order: 136000
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"source_mode\": \"layers\",\n\
+    \  \"visibility\": {\n    \"P12W3-backgrounds-quick\": false,\n    \"P12W3-backgrounds\"\
+    : true\n  }\n}"

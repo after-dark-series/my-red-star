@@ -1,0 +1,112 @@
+{
+  "key": "P28W5",
+  "window": "P28W5",
+  "page": 28,
+  "parent": "03_composition/foglar/028_029/P28W5-chapter-completion-native02.png",
+  "parent_sha256": "8fa005a4a039d4aa111c544656e998294ca9085b7cf43e7dd843b0ea546ea3dc",
+  "native_size": [
+    1278,
+    1231
+  ],
+  "mode": "RGB",
+  "transparent": false,
+  "bbox": [
+    0,
+    0,
+    1278,
+    1231
+  ],
+  "old_layer": {
+    "key": "P28W5-chapter-completion-native02",
+    "id": "P28W5-chapter-completion-native02",
+    "window": "P28W5",
+    "image": "03_composition/foglar/028_029/P28W5-chapter-completion-native02.png",
+    "x": "908.0",
+    "y": "1642.4381846635367",
+    "scale": "0.593114241001565",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Dokončená kapitola — pracovní celá kresba"
+  },
+  "layer_XML": "<layer key=\"P28W5-chapter-completion-native02\" id=\"P28W5-chapter-completion-native02\" window=\"P28W5\" image=\"03_composition/foglar/028_029/P28W5-chapter-completion-native02.png\" x=\"908.0\" y=\"1642.4381846635367\" scale=\"0.593114241001565\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Dokončená kapitola — pracovní celá kresba\"><nativeSize width=\"1278\" height=\"1231\" /><clip x0=\"908\" y0=\"1651\" x1=\"1666\" y1=\"2364\" />\n      </layer>\n",
+  "geometry_XML": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"908\" y=\"1651\" />\n        <size width=\"758\" height=\"713\" />\n        <clip x0=\"908\" y0=\"1651\" x1=\"1666\" y1=\"2364\" />\n      </geometry>\n      ",
+  "description": "Pod stromem v uzavřené zahradě spočívají vedle sebe na jedné dece a čtou jednu knihu v obou Danielových rukou. Adéla vlevo v bílé halence a neprůhledných bílých kalhotkách, Daniel vpravo bez košile v tmavých kraťasech. Celá bosá chodidla, Adélin levý náramek. Staré oděrky na Danielově nataženém pravém koleni a holeni; zdvižené levé koleno čisté, pravé předloktí z větší části zakryté knihou a halenkou. Klidná civilní blízkost, bez hvězdy.\n\nCelá pracovní kresba podle současných vlastních referencí; kvalitativní podoba, pero, choreografie a prostředí. Nativní PNG a alfa beze změny, bez čištění/převzorkování/lepení hlav. Nové pixely jsou pracovní nasazení dle zadání dokončit kapitolu, nikoli nové přesné autorské nebo tiskové schválení.",
+  "whole": true,
+  "owners": [
+    {
+      "owner": "backgrounds",
+      "key": "P28W5-chapter-completion-native02",
+      "members": []
+    }
+  ],
+  "members": [
+    "daniel"
+  ],
+  "status": "PENDING",
+  "operation": "builtin whole native unit EDIT to exact author-approved own Daniel15",
+  "actual_MODEL_parent": "03_composition/foglar/028_029/P28W5-chapter-completion-native02.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/028_029/P28W5-chapter-completion-native02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P28W5-1-P28W5-chapter-completion-native02.png",
+      "sha256": "8fa005a4a039d4aa111c544656e998294ca9085b7cf43e7dd843b0ea546ea3dc",
+      "native_size": [
+        1278,
+        1231
+      ],
+      "bytes": 3961601,
+      "role": "ACTUAL WHOLE TARGET / immutable current native object or fused scene; source pose, crop, contacts and wardrobe",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P28W5-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "native_size": [
+        1344,
+        1536
+      ],
+      "bytes": 1405290,
+      "role": "EXACT author-approved15 own Daniel WHOLE+SAME HEAD, two unscaled native views; identity/proportions/chest-hair only, NOT standing pose or injuries/outfit",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P28W5-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "native_size": [
+        557,
+        1000
+      ],
+      "bytes": 469896,
+      "role": "Own Adela WHOLE+SAME HEAD identity only, keep her unchanged;2 native components",
+      "native_components": 2
+    },
+    {
+      "index": 4,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P28W5-4-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, medium only; never its characters, poses or tent scene",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 6,
+  "prompt": "prompts/Daniel-approved15-all-depictions-2026-12-17/P28W5-EDIT-whole-specific.txt",
+  "prompt_sha256": "f169ea2925c40f5286f9f210118e0209b5461bf316e9bedd978b702099ff3b66",
+  "new_pixels_author_approved": false,
+  "working_activation_authorized": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "scene_context_policy": "actual visible whole target only, historical descriptions excluded to avoid scene transfer"
+}

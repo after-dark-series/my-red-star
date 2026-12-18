@@ -1,0 +1,80 @@
+{
+  "key": "P8W5-background-medical-independent01",
+  "window": "P8W5",
+  "page": 8,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "PRÁZDNÝ stejný široký vnitřek zdravotnického stanu: vchod vlevo/původní stůl/umyvadlo/lékárnička/nádoby/ručníky/lavice/tyče/plachty/podlaha/lucerna. Odstraň všechny čtyři lidi i právě držené osobní věci.",
+  "sourcekey": "P8W5",
+  "old_layer_key": "P8W5-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W5-economical-Daniel-active",
+    "id": "P8W5-economical-Daniel-active",
+    "window": "P8W5",
+    "image": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+    "x": "84.4999999999999",
+    "y": "1642.09386869235",
+    "scale": "0.856755290287575",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+  "parent_sha256": "23b2688df3d2b3abc9aba7fa79fe493d34eec4cafc4527ab827c1b88b8960065",
+  "parent_native_size": [
+    1843,
+    853
+  ],
+  "output": "04_objects/backgrounds/foglar/P8W5-background-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-background-medical-independent01.txt",
+  "prompt_sha256": "68cd7ac0820fed9a6d7e037384548c3570af64182201be6eecfc6fd5093b1b82",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-background-medical-independent01-1-P8W5-economical-own-Daniel-native01.png",
+      "sha256": "23b2688df3d2b3abc9aba7fa79fe493d34eec4cafc4527ab827c1b88b8960065",
+      "bytes": 2313577,
+      "native_size": [
+        1843,
+        853
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-background-medical-independent01-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false,
+  "sha256": "34b7fcd006e636d634994fe5455d72ab8a7616c5c33c24f0cafeccac8bad8bed",
+  "native_size": [
+    1843,
+    853
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-d8f298d6-244c-4292-bd8e-cd0336915193.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

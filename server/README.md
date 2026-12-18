@@ -16,14 +16,17 @@ actual operands and immutable snapshot; the original PNGs remain editable.
 
 - `/`, `/mac`, `/iphone`: page index with desktop or phone presentation.
 - `/objects`, `/mac/objects`, `/iphone/objects`: existing shared asset library.
+- `/foglar/daniel`: the normal-outfit `Canon-Daniel.png`; `/foglar/daniel/shirtless`: exact approved20 `Canon-Daniel-shirtless.png`; `/foglar/daniel/underwear`: `Canon-Daniel-underwear.png`. All responses retain native bytes and literal filenames.
+- `/{style}/{object_id}/page/{page}/window/{window}`: current individual XML artwork as `p<page>w<window>-<object_id>.png`, with byte-based ETag revalidation. Composition mode uses remembered Layers; absent individual art returns404. See [Daniel canon and PNG API](../docs/daniel-canon.md).
 - `/page/N` with HTML Accept, or `/mac/page/N`: page reader.
 - The Mac reader pairs ordinary pages as 2–3, 4–5, etc., matching `graphic-novel`.
   Cover 0 and opening page 1 stay single. Both page URLs open the same pair;
   navigation turns by pairs, and each panel still links to its own page/window.
   A missing partner stays blank. An authored `throughPage` spread is shown whole
   once. `/iphone/page/N` and explicit PNG/WebP requests keep single-page behavior.
-- `/mac/page/N/window/M`: Composition/Layers selection.
-- `/mac/page/N/window/M/composition` and `/mac/page/N/window/M/layers`: authoring views.
+- `/mac/page/N/window/M`: one Composition and three drawing styles.
+- `/mac/page/N/window/M/composition`: the one current Composition.
+- `/mac/page/N/window/M/foglar`, `/storyboard`, `/watercolor`: Layers filtered by style.
 - `/iphone/page/N/window/M/...`: the same tools with phone presentation.
 - `/git`: current checkout's changes and explicit commit/push actions.
 - `/export`, `/mac/export`, `/iphone/export`: download comic pages as PDF or current scripts as TXT.
@@ -37,6 +40,8 @@ Composition supports image references, text proposals, reviewed drawing drafts,
 original-object decomposition and soft/splattered pigment layers. Layers supports
 placement, stacking order, clipping, visibility and brightness. Both include
 Marker notes. These controls call the same API/domain logic as CLI commands.
+The API uses the same style paths without the device profile. See
+[window style routes](../docs/window-style-routes.md) for compatibility and history.
 GET does not activate artwork or trigger paid generation. New composition drafts
 are applied explicitly after review. XML writes check the whole-page revision
 and effective image resolution; conflicting writes retain the existing page.

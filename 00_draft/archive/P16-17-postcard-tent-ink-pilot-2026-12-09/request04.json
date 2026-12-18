@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "status": "sent-to-builtin",
+  "call_id": "P16-17-postcard-tent-ink-pilot-2026-12-09-call04",
+  "actual_builtin_calls": 1,
+  "prompt": "prompts/P16-17-postcard-tent-ink-pilot-2026-12-09/04-fill-fresh-original-ink.txt",
+  "prompt_sha256": "f427d1c5f138107c96f0bf40e579dcbb7bac1b1d2a3c6871bfdb2f62b0a87448",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink primary DRAWING HAND ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P16-17-original-tent-ink-native-stroke-board01.png",
+      "role": "native crops of SAME tent_ink technique ONLY",
+      "sha256": "29147793c656f4511cd6d5be8a149509ea3ebfa39edfc6a0bb545bcea366e309",
+      "size": [
+        1240,
+        590
+      ],
+      "mode": "RGB",
+      "bytes": 1177981
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Daniel15 whole/same head identity/body ONLY",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c",
+      "size": [
+        1418,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1332769
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Adela11-whole-and-own-head-NATIVE-board01.png",
+      "role": "own original Adela11 whole/same head identity/body ONLY",
+      "sha256": "4c17f16addb3faf46a13609c6c239f097bbbad828274b4be1397e649fb0e97ea",
+      "size": [
+        1448,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 1514230
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P16-17-postcard-geometry01.png",
+      "role": "new authored abstract geometry; no old scene or candidate pixels",
+      "sha256": "cbb20628687ca3d75822aa5364dacdb128846d1fa38eb6018969626d7f1318a1",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 26458
+    }
+  ],
+  "expected_output": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-fresh-native02.png",
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "previous_people_scene_inputs": false,
+  "previous_candidate_inputs": false
+}

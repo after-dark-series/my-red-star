@@ -1,0 +1,49 @@
+{
+  "task": "P9W2-waist-down-basin-nurse-sponge-2026-12-14",
+  "latest_native": "exports/P9W2-waist-down-basin-nurse-sponge-2026-12-14/P9W2-waist-down-basin-nurse-sponge-native01.png",
+  "latest_ORA": "exports/P9W2-waist-down-basin-nurse-sponge-2026-12-14/P9W2-waist-down-basin-nurse-sponge-ONE-layer01.ora",
+  "prompt": "prompts/P9W2-waist-down-basin-nurse-sponge-2026-12-14/01-waist-down-both-ankles-basin-nurse-washes-right-flank.txt",
+  "prompt_sha256": "b3cc5c20b191c5b4e3d1fe376f00277c3423f34b099d6cc30ec0816de2921892",
+  "request": "00_draft/archive/P9W2-waist-down-basin-nurse-sponge-2026-12-14/request01.json",
+  "creation": "00_draft/archive/P9W2-waist-down-basin-nurse-sponge-2026-12-14/creation01.json",
+  "verification": "00_draft/archive/P9W2-waist-down-basin-nurse-sponge-2026-12-14/verification-final.json",
+  "status": "author-approved-active-as-P9W3",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "original PEN technique only"
+    },
+    {
+      "path": "04_objects/daniel/foglar/P9W2-Daniel-rear-independent-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P9W2-Daniel-rear-independent-native01.png",
+      "sha256": "a9bfebe8ed4af0a6c28431ec2cf00a9314501a2e7d476c00744cf869dce6e41a",
+      "role": "exact current P9W2 Daniel layer EDIT TARGET"
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+      "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+      "role": "whole own Daniel far left and nurse15 right; other people ignored"
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+      "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+      "role": "same own heads, nurse15 right; Daniel head out of shot"
+    }
+  ],
+  "creation_status_before_activation": "successful-UNPLACED-awaiting-author-pixel-review",
+  "current_use": {
+    "page": 9,
+    "window": "P9W3",
+    "object": "04_objects/daniel/foglar/P9W3-waist-down-basin-nurse-sponge-native01.png",
+    "composition_alias": "03_composition/foglar/008_009/P9W3-waist-down-basin-nurse-sponge-native01.png",
+    "activation_record": "00_draft/archive/P9W3-approved-waist-detail-insertion-reflow-2026-12-14/activation.json",
+    "verification": "00_draft/archive/P9W3-approved-waist-detail-insertion-reflow-2026-12-14/verification-final.json",
+    "new_model_calls_at_activation": 0
+  }
+}

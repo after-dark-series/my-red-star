@@ -194,6 +194,8 @@ def generate(service, page, window, body):
     wash_type = lazura_types.validate(body.get('washType','soft'))
     root = service.root
     _, before, doc = load(root, page, window)
+    from render.protection import assert_unlocked
+    assert_unlocked(doc, f'P{page}W{window}')
     if body['revision'] != revision(before):
         raise planning.ResourceConflict('page_changed', 'Stránka se změnila. Obnov detail.', [page])
     role = body['component']

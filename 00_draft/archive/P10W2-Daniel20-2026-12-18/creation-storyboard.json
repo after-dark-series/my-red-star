@@ -1,0 +1,63 @@
+{
+  "task": "P10W2-Daniel20-2026-12-18",
+  "stage": "illustrated-storyboard-preparation",
+  "draft": "Daniel, dospělý18, sedí bez košile v tmavých kraťasech s páskem a obou plátěnkách, hlavu otáčí doleva. Pravá poraněná paže vede přes hruď, pravá dlaň pod levým klíčkem. Čistá levá paže vede dozadu dolů, levá dlaň se opírá o sedátko. Dvě celé vlastní paže a ruce. Staré suché oděrky pouze anatomicky vpravo. Přirozená štíhlá měkká postava, brýle, jemné černé ochlupení hlavně uprostřed hrudi a blízko obou bradavek podle kánonu20.",
+  "page": 10,
+  "window": 2,
+  "layer_key": "P9W1-daniel-black-hair05-active",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/p10w2-daniel.png",
+  "actual_parent_sha256": "ee51e386ca84113f678445a9d88e6d494c1b18e2bc1ad7822c0dbb3488d9611a",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/p10w2-daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W2-Daniel20-2026-12-18/inputs/board-01-p10w2-daniel.png",
+      "role": "EXPLICIT EDIT TARGET for storyboard preparation ONLY: current OWN Daniel seated drawing; pose/crop/two owned arm routes, never final-model input",
+      "sha256": "ee51e386ca84113f678445a9d88e6d494c1b18e2bc1ad7822c0dbb3488d9611a",
+      "bytes": 903560,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W2-Daniel20-2026-12-18/inputs/board-02-Canon-Daniel-shirtless.png",
+      "role": "OWN exact approved20 adult likeness and natural proportions only, do not copy standing pose",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W2-Daniel20-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink pen family only; this output is a simplified illustrated storyboard, no foreign identity/scene/tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: explicit own-drawing simplification into an ILLUSTRATED STORYBOARD. Image1 is the actual OWN seated Daniel edit target for POSE/CROP/OWN HAND ROUTING only. Image2 is his OWN exact approved20 whole avatar for identity and NATURAL ADULT18 proportions only; don't copy its standing pose. Image3 is FULL original tent_ink pen family ONLY. Do NOT draw any other person or environment.\nCreate ONE recognizable simplified contour drawing close to a real Graphic Novel/Foglar storyboard, not a skeleton, stick figure, joints, geometric diagram or bounding box. Keep the SAME seated pose and 1024x1536 portrait canvas arrangement from top of wavy hair through BOTH complete canvas shoes at the bottom, as in image1. Keep head size/placement and seated knees, both shoes ON. The figure sits naturally but the bench/environment are outside this character layer.\nCritical arm anatomy: his OWN anatomical RIGHT upper arm is on imageLEFT with old dry scuffs; RIGHT elbow bent beside waist, RIGHT forearm passes diagonally UP across chest toward imageRIGHT. His RIGHT palm rests flat just BELOW his LEFT collarbone on imageRIGHT upper chest, with ordinary connected fingers. His OWN LEFT arm on imageRIGHT is clean, goes DOWN and slightly BACK beside torso; LEFT palm is braced flat on an unseen seat beside his hip. TWO complete connected own arms, TWO owned hands. Preserve this chest-hand/support-hand pose, not a hand in the lap, not holding his elbow. No missing forearm, duplicated hand, reverse joint or third arm. Both bent knees and canvas shoes natural.\nHead turned toward imageLEFT, slight speaking posture, natural adult head/body ratio of own20 (avoid enlarged cartoon head). Keep dark loose head waves, intact thick black rectangular glasses and clear jaw/head contours. Face can have restrained simple indications, with almost no internal shading. Ordinary slim soft adult body, not muscular idealization. Torso bare, same opaque dark shorts, belt and both canvas shoes, no props, no book, no cloth held. Old dry abrasions only on anatomical RIGHT shoulder/arm/flank/front knee/shin where visible; LEFT clean. A few fine short BLACK chest hairs near sternum/both nipples suffice, broad pectoral planes white. No broad fur patches/honeycomb.\nSIMPLIFY: clear complete contours and clothing folds, broad white planes, very few selected short hatches at jaw/overlaps. Much less interior hatching than image1; no grayscale modeling/photorealism. Dark hair and shorts use quiet BLACK shapes and a few clear white cuts, no repeated mesh. One whole coherent drawing, no pasted parts. WHITE background, neutral black/white ink, no paper tint/sepia/grain, no text, panel frame, arrows or construction marks.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p10w2-daniel.png",
+  "final_generation_must_NOT_attach_old_finished_person": true,
+  "status": "generated-illustrated-storyboard",
+  "native_sha256": "f3671dbb880e379f2f3641469446a6637720903b8ca56651a01af81d359ead7d",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-6b6b594c-99b7-451f-941f-de3b18add861.png",
+  "native_bytes_immutable": true,
+  "qualitative_QA": "Real simplified complete contours, seated torso/knees, own two arms/hands, RIGHT palm below LEFT collarbone and LEFT palm braced on unseen seat; both shoes ON; not geometry/stick art. Simplified fine centre/periareolar hair. Not author-approved pixels or exact original pose/identity."
+}

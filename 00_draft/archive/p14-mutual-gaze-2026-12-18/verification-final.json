@@ -1,0 +1,189 @@
+{
+  "status": "PASS_BOTH_WINDOWS_WORKING_MUTUAL_GAZE",
+  "page": 14,
+  "windows": [
+    1,
+    2
+  ],
+  "selected_outputs": {
+    "1": {
+      "image": "04_objects/petra/foglar/p14w1-petra-10.png",
+      "sha256": "6825f42b4ac9220f214d42385ebba40376aff1cbeafa949db59791aef5bd0e69",
+      "native_size": [
+        1409,
+        1116
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "storyboard": "04_objects/petra/storyboard/p14w1-petra.png",
+      "registration": {
+        "x": 327.80184820489427,
+        "y": 318.4253701386719,
+        "scale": 0.7740271557543377,
+        "new_native_size": [
+          1409,
+          1116
+        ],
+        "old": {
+          "key": "P10W3-petra-own-ink-independent-active",
+          "id": "P10W3-petra-own-ink-independent-active",
+          "window": "P14W1",
+          "image": "04_objects/petra/foglar/p14w1-petra.png",
+          "x": "280.66611842105",
+          "y": "82.431221020094",
+          "scale": "0.9170539127959",
+          "anchor": "top_left",
+          "kind": "object",
+          "disabled": "false",
+          "label": "Petra",
+          "layersDisabled": "false"
+        },
+        "observed_native_landmarks": {
+          "old_top": 270,
+          "new_top": 15,
+          "old_sole": 1190,
+          "new_sole": 1105,
+          "x_pairs": [
+            [
+              490,
+              510
+            ],
+            [
+              575,
+              630
+            ]
+          ]
+        },
+        "method": "Uniform whole-native XML scale/XY from observed head/sole and face/grip centres; qualitative, no local pixel edit"
+      }
+    },
+    "2": {
+      "image": "04_objects/petra/foglar/p14w2-petra-11.png",
+      "sha256": "b030e1b8448932181af20219ddd87c4a6b5dd9bf332bd03cb97030f24b2d54ae",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "storyboard": "04_objects/petra/storyboard/p14w2-petra-02.png",
+      "registration": {
+        "x": 364.0705906624012,
+        "y": 1497.8598341553438,
+        "scale": 0.6917432531865625,
+        "new_native_size": [
+          1294,
+          1216
+        ],
+        "old": {
+          "key": "P10W4-petra-own-ink-independent-active",
+          "id": "P10W4-petra-own-ink-independent-active",
+          "window": "P14W2",
+          "image": "04_objects/petra/foglar/p14w2-petra.png",
+          "x": "280.66611842105",
+          "y": "1282.4312210201",
+          "scale": "0.9170539127959",
+          "anchor": "top_left",
+          "kind": "object",
+          "disabled": "false",
+          "label": "Petra",
+          "layersDisabled": "false"
+        },
+        "observed_native_landmarks": {
+          "old_top": 250,
+          "new_top": 20,
+          "old_sole": 1125,
+          "new_sole": 1180,
+          "x_pairs": [
+            [
+              330,
+              330
+            ],
+            [
+              395,
+              390
+            ]
+          ]
+        },
+        "method": "Uniform whole-native XML scale/XY from observed head/sole and face/grip centres; qualitative, no local pixel edit"
+      }
+    }
+  },
+  "Spike_native_transform_and_render_order_exact": true,
+  "environment_lettering_frame_native_render_nodes_exact": true,
+  "only_Petra_whole_native_drawings_and_XML_registration_changed": true,
+  "all_current_drafts_describe_mutual_gaze": true,
+  "native_bytes_alpha_immutable": true,
+  "local_production_pixel_edit_headpaste_resampling": false,
+  "same_three_independent_units_each_window": true,
+  "outside_both_windows_full_RGBA_exact": true,
+  "other65_current_deferred_pages_XML_exact_during_own_publication": true,
+  "current_composition_selection_scene_geometry_dialogue_unchanged": true,
+  "actual_model_calls": 6,
+  "actual_direct_file_uses": 16,
+  "actual_storyboard_calls": 3,
+  "actual_final_calls": 3,
+  "final_W2_quality_refinement_not_model_safety_retry": true,
+  "whole_scene_MODEL_calls": 0,
+  "observed_registry_rows_this_task": 6,
+  "latest_active_only_Petra_library_preserved": true,
+  "current_foglar_native_count": 37,
+  "retired_files_deleted_without_PNG_XML_history": [
+    {
+      "path": "04_objects/petra/foglar/p14w1-petra.png",
+      "sha256": "d17ab137ae6aafbe8c89f24a8ff7ef65b980de14ca3a545eca6e3fd9b87f1b08",
+      "bytes": 361024
+    },
+    {
+      "path": "04_objects/petra/foglar/p14w2-petra-10.png",
+      "sha256": "304da72e34c07655539857e03b85b7742b1414e4fb9f1c05a7a5592cc26cd9db",
+      "bytes": 715018
+    },
+    {
+      "path": "04_objects/petra/foglar/p14w2-petra.png",
+      "sha256": "e480f92fe8429656bc19d034c84c34bba341015d34d012b6d93d3eb2e3178fff",
+      "bytes": 319129
+    }
+  ],
+  "retired_catalog_rows": [
+    "P10W3-petra-own-canon-sparse-independent-native01-white-base-LOCAL01",
+    "P10W4-petra-own-canon-sparse-independent-native01-white-base-LOCAL01"
+  ],
+  "old_actual_creation_approval_metadata_preserved": true,
+  "retired_graph_nodes": [
+    {
+      "graph": "04_objects/backgrounds/lineage.xml",
+      "id": "neutralwhite20261217-local203-output",
+      "source": "04_objects/petra/foglar/P10W3-petra-own-canon-sparse-independent-native01-white-base-LOCAL01.png",
+      "sha256": "d17ab137ae6aafbe8c89f24a8ff7ef65b980de14ca3a545eca6e3fd9b87f1b08"
+    },
+    {
+      "graph": "04_objects/backgrounds/lineage.xml",
+      "id": "neutralwhite20261217-local205-output",
+      "source": "04_objects/petra/foglar/P10W4-petra-own-canon-sparse-independent-native01-white-base-LOCAL01.png",
+      "sha256": "e480f92fe8429656bc19d034c84c34bba341015d34d012b6d93d3eb2e3178fff"
+    }
+  ],
+  "local_index_rows_removed": [
+    "04_objects/petra/foglar/p14w2-petra-10.png"
+  ],
+  "composition_snapshot_nodes": 0,
+  "new_pixels_author_approved": false,
+  "global_canon_or_print_approval": false,
+  "preview": "exports/reviews/p14-mutual-gaze-2026-12-18/page14.png",
+  "API_verified": true,
+  "all66_pages_no_snapshot_history": true,
+  "temporary_pre_change_comparisons_removed": [
+    "before.xml",
+    "p14w1-before.png",
+    "p14w2-before.png",
+    "w1-candidate.png",
+    "w2-candidate.png"
+  ],
+  "concurrent_cleanup_evidence": "00_draft/archive/p14-mutual-gaze-2026-12-18/concurrent-petra-cleanup-preserved.json",
+  "other_pages_check_scope": "Exact during own publication; separately authorized concurrent Petra active-only cleanup preserved"
+}

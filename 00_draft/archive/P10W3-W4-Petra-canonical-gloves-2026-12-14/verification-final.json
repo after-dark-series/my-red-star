@@ -1,0 +1,119 @@
+{
+  "task": "P10W3-W4-Petra-canonical-gloves-2026-12-14",
+  "status": "ACTIVE author-requested working glove corrections; exact new pixels pending author review",
+  "actual_builtin_requests": 3,
+  "actual_direct_file_uses": 12,
+  "successful_natives": 3,
+  "final_selected_attempts": {
+    "P10W3": 3,
+    "P10W4": 2
+  },
+  "internal_trial01_reason": "supporting glove rested on near thigh; not used as input or selected",
+  "inputs_and_outputs": [
+    {
+      "attempt": 1,
+      "direct_file_uses": 4,
+      "all_inputs_exact": true,
+      "native_exact": true,
+      "status": "successful internal contact-QA; supporting hand on thigh, not selected"
+    },
+    {
+      "attempt": 2,
+      "direct_file_uses": 4,
+      "all_inputs_exact": true,
+      "native_exact": true,
+      "status": "successful available, placement review pending"
+    },
+    {
+      "attempt": 3,
+      "direct_file_uses": 4,
+      "all_inputs_exact": true,
+      "native_exact": true,
+      "status": "successful available; calf contact and both gloves qualitatively verified"
+    }
+  ],
+  "tracked_old_render_source_paths": 586,
+  "precall_logically_present_hashed_sources": 475,
+  "all_previously_hashed_native_bytes_exact_via_shared_asset_resolver": true,
+  "already_logically_absent_before_task_not_falsely_counted_as_hashed": 111,
+  "repository_storage_automatically_relocated_old_unused_sources_byteexact": [
+    {
+      "logical_path": "03_composition/foglar/006_007/P7W3-filled-pages-layout-art-LOCAL01.png",
+      "preserved_storage_path": "_local_assets/03_composition/foglar/006_007/P7W3-filled-pages-layout-art-LOCAL01.png",
+      "sha256": "a30adae25b879f972cefe3321ce8260610dbd106b393b30aff8eb5095b4c42f1",
+      "byteexact": true
+    },
+    {
+      "logical_path": "04_objects/petra/foglar/P7W5-Petra03-tweezers-speaking-white-LOCAL01.png",
+      "preserved_storage_path": "_local_assets/04_objects/petra/foglar/P7W5-Petra03-tweezers-speaking-white-LOCAL01.png",
+      "sha256": "a8f732ada7b594bbdfcd4feab96e7863f610063a420a9d09f61317080c1024b2",
+      "byteexact": true
+    },
+    {
+      "logical_path": "03_composition/foglar/006_007/P7W4-filled-pages-layout-art-LOCAL01.png",
+      "preserved_storage_path": "_local_assets/03_composition/foglar/006_007/P7W4-filled-pages-layout-art-LOCAL01.png",
+      "sha256": "b6021dadc8f8c86447c8b9457f9c2fa64c0636777cd11baa9775ab28bb01adb1",
+      "byteexact": true
+    }
+  ],
+  "controlled_drift": [
+    {
+      "path": "02_pages/page10.xml",
+      "before": "b9a47808923be6a71b7a637d8ff3e07e0964afbdba3a9d8b64fc640a0833d486",
+      "after": "1debbf4323e275957f78209a4995618d2d7906b08fe6189bea242843bfde568c"
+    },
+    {
+      "path": "04_objects/petra/petra.yaml",
+      "before": "ec6cf85dc9fc4017fc81e3a3d339218397ecfdc6902110da7ddd8f1438025459",
+      "after": "6faacce12206e4001f9f4e7b31478282f91a9e0e03e5c09dee2baaec8589393d"
+    },
+    {
+      "path": "orchestrator/usage.json",
+      "before": "c2cdf475570ce0d6bdf94bda5f71b4c1256112da3b52af06368bb1133ab87cd8",
+      "after": "8faa3b3893207b559372f65fa59f2ed62c649263b1b0c912f8b773e16fb39445"
+    },
+    {
+      "path": "00_draft/plot.md",
+      "before": "facf8ba446e22593c76e60c61e5d2147652b609b68d0d5a698ac8e744b1089b1",
+      "after": "51e4e0df54d2fb87c5998791aa6ccb18b96fe935742c19fd5bf7400ad96d497c"
+    }
+  ],
+  "all_other_controlled_paths_exact": true,
+  "native_pixel_alpha_edit_whitebase_headpaste_or_body_part_assembly": false,
+  "W3_whole_joined_contact_group_regenerated_not_pixelidentical_previous_Daniel": true,
+  "W4_whole_independent_Petra_layer": true,
+  "W4_original_Daniel_legs_and_bed_XML_and_source_exact": true,
+  "all_existing_lettering_and_shared_paper_XML_exact": true,
+  "outside_W3_W4_RGBA_exact": true,
+  "HTTP_8770_equals_print_RGBA": true,
+  "old_frozen_snapshots_raw_exact": true,
+  "old_frozen_count": 94,
+  "new_LOCAL_art_only_snapshots": 2,
+  "guard": "PASS render.edit.save_page under planning lock",
+  "print_check": "PASS — 0 resolution/layout failures, 0 metadata failures; 28 existing history warnings",
+  "frame_check": "PASS",
+  "new_layer_minimum_effective_PPI": [
+    {
+      "layer": "P10W3-Petra-canonical-gloves-contact02",
+      "minimum_effective_ppi": 430.6542056074766
+    },
+    {
+      "layer": "P10W4-Petra-canonical-two-gloves-independent01",
+      "minimum_effective_ppi": 740.2409638554217
+    }
+  ],
+  "exact_author_new_pixel_approval": false,
+  "global_canon_changed": false,
+  "lineage_graphs_changed": false,
+  "production_print_approval": false,
+  "usage_counted_once": "usage-update.json",
+  "final_proof": "exports/P10W3-W4-Petra-canonical-gloves-2026-12-14/P10W3-W4-canonical-gloves-current.png",
+  "visual_QA": {
+    "both_Petra_gloves_in_both_windows": true,
+    "W3_right_tweezers_at_inner_right_calf_left_glove_support_same_calf": true,
+    "W3_left_wrist_naturally_behind_knee_not_fully_visible": true,
+    "W4_right_gloved_palm_on_cot_left_glove_holds_one_tweezer": true,
+    "canonical_Petra_likeness_and_build_qualitative_not_calibrated": true,
+    "W5_W6_bare_after_treatment_unchanged": true
+  }
+}

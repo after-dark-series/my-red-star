@@ -1,0 +1,140 @@
+{
+  "boards": [
+    {
+      "member": "daniel",
+      "output": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "mode": "RGBA",
+      "operation": "lossless native reference crops/board; no resampling; not production head paste",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            170,
+            60,
+            452,
+            977
+          ],
+          "xy": [
+            20,
+            65
+          ],
+          "role": "current approved own whole member"
+        },
+        {
+          "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "crop": [
+            0,
+            0,
+            155,
+            183
+          ],
+          "xy": [
+            332,
+            80
+          ],
+          "role": "SAME own approved head"
+        }
+      ]
+    },
+    {
+      "member": "petra",
+      "output": "04_objects/workday-refs/foglar/CanonA-petra-own-whole-SAME-head-native-board01.png",
+      "sha256": "ea9f4914ab274fe08153be9a011f1c138764d39388b4b41efdfe6e289a250658",
+      "native_size": [
+        541,
+        1000
+      ],
+      "mode": "RGBA",
+      "operation": "lossless native reference crops/board; no resampling; not production head paste",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "crop": [
+            435,
+            103,
+            730,
+            977
+          ],
+          "xy": [
+            20,
+            65
+          ],
+          "role": "current approved own whole member"
+        },
+        {
+          "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+          "source_sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+          "crop": [
+            0,
+            0,
+            166,
+            184
+          ],
+          "xy": [
+            345,
+            80
+          ],
+          "role": "SAME own approved head"
+        }
+      ]
+    },
+    {
+      "member": "nurse",
+      "output": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "native_size": [
+        1352,
+        1616
+      ],
+      "mode": "RGBA",
+      "operation": "lossless unscaled same-own whole/head technical reference only",
+      "MODEL_calls": 0,
+      "parts": [
+        {
+          "source": "04_objects/nurse/foglar/nurse-current-shared-ink-new-canon-proposal-native15.png",
+          "source_sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+          "crop": [
+            0,
+            0,
+            1024,
+            1536
+          ],
+          "xy": [
+            20,
+            50
+          ]
+        },
+        {
+          "source": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+          "source_sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+          "crop": [
+            0,
+            0,
+            248,
+            260
+          ],
+          "xy": [
+            1074,
+            50
+          ]
+        }
+      ]
+    }
+  ],
+  "reused_Daniel_Petra_boards": true,
+  "new_nurse_board_MODEL_calls": 0,
+  "all_native_component_pixels_exact": true,
+  "not_production_head_paste": true,
+  "all_three_boards_reused_byteexact": true,
+  "new_board_preprocessing_MODEL_calls": 0
+}

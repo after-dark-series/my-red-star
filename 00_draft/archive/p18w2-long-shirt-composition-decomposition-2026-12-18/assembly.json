@@ -1,0 +1,74 @@
+{
+  "outputs": [
+    "03_composition/storyboard/018/p18w2-daniel-spike-shirt-110.png",
+    "03_composition/foglar/018/p18w2-daniel-spike-shirt-110.png"
+  ],
+  "sha256": "b269f395ecbca38fb14872284ae20c1c914a178d2604396cedbdb58dc934d76e",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "operation": "LOCAL ordinary whole-object scene render assembly",
+  "source_inputs": [
+    {
+      "unit": "environment",
+      "source": "04_objects/backgrounds/foglar/p18w2-pozadi-100.png",
+      "sha256": "6e037e022b46b23d30e2d53fb75db6cd4c1bb1c3c091ed6b9b505d9e864264d8",
+      "logical_transform": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "unit": "petra",
+      "source": "04_objects/petra/foglar/p18w2-petra-100.png",
+      "sha256": "ad1dfd8a2eb361c16d1f2c5127a83df24bd19f9b21989bd9477fa394c75282f3",
+      "logical_transform": [
+        15,
+        75,
+        0.94
+      ]
+    },
+    {
+      "unit": "spike",
+      "source": "04_objects/spike/foglar/p18w2-spike-100.png",
+      "sha256": "1d385dd6722276fb09a0a1dc5508fc4b555be6633d912f15bb6805057b676ccc",
+      "logical_transform": [
+        100,
+        110,
+        0.82
+      ]
+    },
+    {
+      "unit": "daniel",
+      "source": "04_objects/daniel/foglar/p18w2-daniel-110.png",
+      "sha256": "515d5a29451c8ebe767c77ecf1170b70e0fcd63aab6fd5ec9014d04b92905f7f",
+      "logical_transform": [
+        175,
+        250,
+        0.76
+      ]
+    },
+    {
+      "unit": "nurse",
+      "source": "04_objects/nurse/foglar/p18w2-nurse-100.png",
+      "sha256": "b8500d57a917ba10050c9b6b31721a01bbca2903faf241bc6cd39fcd49617daa",
+      "logical_transform": [
+        365,
+        352,
+        0.72
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "native_sources_unchanged": true,
+  "source_pixel_alpha_edits": 0,
+  "no_fake_independent_units": true,
+  "camera_prep": "03_composition/storyboard/018/p18w2-daniel-spike-shirt-100.png",
+  "refined_daniel_actual_board": "04_objects/daniel/storyboard/p18w2-daniel-110.png",
+  "requested_ppi": 600,
+  "actual_minimum_effective_ppi": 309.9878091514901,
+  "exact_new_pixels_author_approved": false
+}

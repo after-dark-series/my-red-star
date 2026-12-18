@@ -1,0 +1,37 @@
+{
+  "operation": "LOCAL whole native side-by-side placement only, zero MODEL/resampling",
+  "output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+  "sha256": "9690e8b1ab203ac40c1e28b764592ea4a442f02cc5c4a9d3bb32a0fb5d46efaf",
+  "native_size": [
+    2830,
+    1216
+  ],
+  "sources": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "placement": [
+        0,
+        0
+      ],
+      "role": "LEFT actual original tent_ink PEN only"
+    },
+    {
+      "path": "03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+      "sha256": "60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "placement": [
+        1536,
+        0
+      ],
+      "role": "RIGHT exact approved P7W1 pen/clothing/exterior bench continuity, not camera/pose"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "task": "p18w2-daniel-imagen-regeneration-2026-12-18",
+  "stage": "refine",
+  "prompt": "Use case: precise-object-edit. Image1 is the actual NEW OWN illustrated seated Daniel board, edit target. Image2 is FULL tent_ink BLACK pen style only, image3 OWN original20 adult18 identity only. Keep the one adult figure in image1, same pose/canvas/registration and genuine transparent surroundings.\nMake only a garment GRAPHIC LINE SIMPLIFICATION: on the plain opaque WHITE cotton briefs, erase the TWO parallel elastic-waistband lines immediately below the navel (native1254 coordinates approx bbox530,695-715,745) and the curved internal leg-opening seam on IMAGE-LEFT of the relaxed hand (approx bbox525,730-615,830). Keep the existing opaque white fabric panel intact and continuous; remove these drawn seam strokes, do not remove fabric or clothing. Do not add skin detail, anatomy underneath clothing, modeled pouch, folds, a replacement waistband or seam. This is a plain seam-free WHITE garment design, fully covered as before.\nPreserve the complete relaxed LEFT hand/wrist/fingers/forearm hanging freely IN FRONT of the clothing, its clean white skin and sparse black hatches, ordinary natural adult hand size. Preserve all body/thigh/arm outlines and alpha silhouette, navel/belly hatches, shirt/checks/pockets/cuffs/two long outside fronts, other open palm, face/nose/glasses/waves/chest hairs/scuffs and both bare feet. NO honeycomb/cellular mesh/mottling/gray texture. No additional person, background, prop, text or bubble.\nExactly same full square canvas and scale as image1, no recenter/zoom/crop/resample/headpaste. Requested actual native2508x2508px/600PPI, source logical1254square; actual return measured separately. Only the two garment seam indicators change, all opaque coverage retained.",
+  "draft": "Daniel18 sedí v dlouhé rozepnuté Spikeově kostkované košili a hladkých bílých neprůhledných slipech se zjednodušenými lemy. Levá vlastní ruka volně visí před klínem, měkké zápěstí a mírně pokrčené přiložené prsty zakrývají přední střed; netlačí na látku. Pravá dlaň nízko vzhůru doleva. Vlastní tvář20, jemný nos, hranaté brýle a volné tmavé vlny, obě bosé nohy na podlaze, staré oděrky jen vpravo. Bílé plochy a jednoduché černé šrafy.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-170.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/60a79b9b4b14-p18w2-daniel-170.png",
+      "role": "actual-NEW-own-illustrated-board-small-garment-line-refinement",
+      "sha256": "60a79b9b4b14247bbc0e2553d10865473cebe7a64a94ccebbf48080fbd0ada47",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 986994
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "FULL-original-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-daniel-imagen-regeneration-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "OWN-original20-identity-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "protected_checked_false": true,
+  "reason": "first fresh regeneration returned garment seam lines; ordinary quality refinement",
+  "MODEL_calls": 0
+}

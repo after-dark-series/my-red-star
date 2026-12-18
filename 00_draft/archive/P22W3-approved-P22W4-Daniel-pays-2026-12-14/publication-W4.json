@@ -1,0 +1,34 @@
+{
+  "status": "P22W4 single-bar payment proposal02 saved OFF BOTH; exact approved P22W1-W3 remain active",
+  "guarded_locked_save": "PASS",
+  "changed_controlled_paths": [
+    "02_pages/page22.xml",
+    "orchestrator/usage.json",
+    "04_objects/hospoda/hospoda.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/hospoda/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "AGENTS.md"
+  ],
+  "new_catalog_entries": {
+    "hospoda": [
+      "P22W4-Daniel-pays-including-regulars-at-bar-native01",
+      "P22W4-Daniel-pays-including-regulars-SINGLE-bar-native02"
+    ],
+    "bublina": [
+      "P22W4-Daniel-pays-connected-600-native02"
+    ]
+  },
+  "all_old_catalog_entries_global_identity_exact": true,
+  "graph_append": {
+    "new_evidence": 3,
+    "new_nodes": 5,
+    "new_edges": 6,
+    "old_scope_policy_references_construction_and_every_old_child_exact": true,
+    "valid": true,
+    "warnings": []
+  },
+  "MODEL_calls_this_install": 0,
+  "P22W4_activation": false
+}

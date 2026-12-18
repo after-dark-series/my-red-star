@@ -1,0 +1,43 @@
+{
+  "task": "P6W1-speaking-gaze-bubble-preview-2026-12-10",
+  "mode": "built-in image_gen",
+  "actual_calls": 4,
+  "actual_direct_image_uses": 4,
+  "calls": [
+    {
+      "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call01",
+      "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/01-nurse-speaking-mouth.txt",
+      "input": "04_objects/nurse/foglar/P6W1-original-own-nurse14-shared-pen-whole-proposal-native01.png",
+      "output": "04_objects/nurse/foglar/P6W1-own-nurse14-speaking-mouth-edit-native02.png",
+      "record": "00_draft/archive/P6W1-speaking-gaze-bubble-preview-2026-12-10/creation01.json",
+      "final_in_preview": false
+    },
+    {
+      "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call02",
+      "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/02-petra-unified-gaze.txt",
+      "input": "04_objects/petra/foglar/P6W1-current-shared-canon-Petra-whole-proposal-native01.png",
+      "output": "04_objects/petra/foglar/P6W1-own-Petra-unified-right-down-gaze-edit-native02.png",
+      "record": "00_draft/archive/P6W1-speaking-gaze-bubble-preview-2026-12-10/creation02.json",
+      "final_in_preview": false
+    },
+    {
+      "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call03",
+      "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/03-nurse-transparent-surround.txt",
+      "input": "04_objects/nurse/foglar/P6W1-own-nurse14-speaking-mouth-edit-native02.png",
+      "output": "04_objects/nurse/foglar/P6W1-own-nurse-speaking-gaze-transparent-edit-native03.png",
+      "record": "00_draft/archive/P6W1-speaking-gaze-bubble-preview-2026-12-10/creation03.json",
+      "final_in_preview": true
+    },
+    {
+      "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call04",
+      "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/04-petra-transparent-surround.txt",
+      "input": "04_objects/petra/foglar/P6W1-own-Petra-unified-right-down-gaze-edit-native02.png",
+      "output": "04_objects/petra/foglar/P6W1-own-petra-speaking-gaze-transparent-edit-native03.png",
+      "record": "00_draft/archive/P6W1-speaking-gaze-bubble-preview-2026-12-10/creation04.json",
+      "final_in_preview": true
+    }
+  ],
+  "staged_xml": "exports/P6W1-speaking-gaze-bubble-preview-2026-12-10/page7-staged-speaking-gaze-bubble.xml",
+  "preview": "exports/P6W1-speaking-gaze-bubble-preview-2026-12-10/P6W1-speaking-gaze-bubble-preview.png",
+  "balloon_operation": "XML nineSlice/clip/position/TTF only, no new raster asset"
+}

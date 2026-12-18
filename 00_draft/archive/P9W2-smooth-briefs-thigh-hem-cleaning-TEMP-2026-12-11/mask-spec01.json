@@ -1,0 +1,61 @@
+{
+  "native_size": [
+    1254,
+    1254
+  ],
+  "points": [
+    [
+      613,
+      781
+    ],
+    [
+      620,
+      773
+    ],
+    [
+      630,
+      764
+    ],
+    [
+      640,
+      755.5
+    ],
+    [
+      650,
+      748
+    ],
+    [
+      660,
+      741.5
+    ],
+    [
+      670,
+      736
+    ],
+    [
+      680,
+      731
+    ],
+    [
+      690,
+      728
+    ],
+    [
+      700,
+      725.5
+    ],
+    [
+      709,
+      725
+    ],
+    [
+      713,
+      726
+    ]
+  ],
+  "corridor": "floor(center)-2 through ceil(center)+2; only maxRGB<249 ink/AA",
+  "protected": "All non-target pixels, left shadow/body junction x<=612, right arm/body boundary x>=714",
+  "fill": "#fdedd9",
+  "no_global_white_conversion": true,
+  "preserve_all_other_hatches_injuries_and_opaque_coverage": true
+}

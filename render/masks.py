@@ -87,11 +87,12 @@ def ensure(root, name):
     root = Path(root).resolve()
     name = Path(name)
     relative = name.resolve().relative_to(root).as_posix() if name.is_absolute() else name.as_posix()
-    target = xml.confined(root, relative)
+    from .assets import resolve
+    target = resolve(root, relative)
     if target.is_file() or not relative.startswith('05_masks/'):
         return target
     def read(value):
-        path = xml.confined(root, value)
+        path = resolve(root, value)
         return path.read_bytes() if path.is_file() else None
     data = reconstruct(relative, read)
     from orchestrator.composition import atomic_bytes
@@ -126,7 +127,8 @@ def _source(root, name):
     if (len(path.parts) != 4 or path.parts[0] != '04_objects' or path.parts[1] == 'frames'
             or path.suffix != '.png' or '..' in path.parts):
         raise ValueError('Zdroj masky musí být PNG v 04_objects/<objekt>/<styl>/.')
-    return xml.confined(root, name)
+    from .assets import resolve
+    return resolve(root, name)
 
 
 def generate(root, path):

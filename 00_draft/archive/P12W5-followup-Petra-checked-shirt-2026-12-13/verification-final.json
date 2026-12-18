@@ -1,0 +1,72 @@
+{
+  "status": "PASS native preservation and target-page isolation; concurrent unrelated drift preserved",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_files": 5,
+  "native_size": [
+    1536,
+    1024
+  ],
+  "native_mode": "RGB",
+  "native_sha256": "c46f37d52ab8e64b792148f45b1cb7762427ac91ce7c15673895054b3cea71f3",
+  "native_and_export_byteexact_builtin_source": true,
+  "ORA_source_layer_and_merged_byteexact_native": true,
+  "python_raster_edits": 0,
+  "whitebase_or_erase_operations": 0,
+  "controlled_files_checked": 75,
+  "controlled_live_pages_catalogs_lineages_plot_unchanged": false,
+  "direct_inputs_unchanged": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "exact": true
+    },
+    {
+      "path": "04_objects/tent/source/P7W5-empty-shadow-canvas-native-reference-01.png",
+      "exact": true
+    }
+  ],
+  "page_activation": false,
+  "new_live_windows_or_snapshots": 0,
+  "global_canon_writes": 0,
+  "page_placement_effective_ppi_or_print_approval_assigned": false,
+  "visual_QA": {
+    "two_adult_own_characters_only": true,
+    "Petra_in_opaque_long_check_shirt_only": true,
+    "shallow_open_collar_and_closed_lower_placket": true,
+    "clothed_seated_lap_no_intimate_details": true,
+    "gentle_mutual_gaze": true,
+    "four_owned_hands": true,
+    "small_canvas_tent_plank_floor_lantern": true,
+    "one_complete_joint_scene": true
+  },
+  "native": "03_composition/foglar/012_013/P12W5-followup-Petra-Spike-checked-shirt-native01.png",
+  "review": "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-Spike-checked-shirt-native01.png",
+  "ora": "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-Spike-checked-shirt-one-scene-layer01.ora",
+  "prompt": "prompts/P12W5-followup-Petra-checked-shirt-2026-12-13/prompt01.txt",
+  "controlled_files_exact_count": 73,
+  "target_page12_byteexact_baseline": true,
+  "concurrent_unrelated_drift_preserved_without_rewrite": [
+    "02_pages/page20.xml",
+    "00_draft/plot.md"
+  ],
+  "task_mutated_files": [
+    "03_composition/foglar/012_013/P12W5-followup-Petra-Spike-checked-shirt-native01.png",
+    "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-Spike-checked-shirt-native01.png",
+    "exports/P12W5-followup-Petra-checked-shirt-2026-12-13/P12W5-followup-Petra-Spike-checked-shirt-one-scene-layer01.ora",
+    "prompts/P12W5-followup-Petra-checked-shirt-2026-12-13/prompt01.txt",
+    "prompts/P12W5-followup-Petra-checked-shirt-2026-12-13/index.json",
+    "00_draft/archive/P12W5-followup-Petra-checked-shirt-2026-12-13/"
+  ],
+  "ORA_merged_RGBA_exact_to_source_layer": true
+}

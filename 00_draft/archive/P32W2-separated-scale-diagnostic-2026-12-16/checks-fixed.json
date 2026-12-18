@@ -1,0 +1,595 @@
+{
+  "quality": {
+    "page": "page32",
+    "source": "02_pages/page32.xml",
+    "canvas_px": [
+      1748,
+      2480
+    ],
+    "physical_mm": [
+      147.99733333333333,
+      209.97333333333333
+    ],
+    "output_ppi": 300.0,
+    "minimum_ppi": 300.0,
+    "target_ppi": 600.0,
+    "source_xml_sha256": "bde0e8e3488067777eeb1cf06ac2221643d1a44c83eec9f4ff8fad6c86592c4d",
+    "layers": [
+      {
+        "path": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+        "sha256": "366de4497a9b73a7b23a406e8200e64f237978bf7af9fa34e2e717a484a35062",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "03_composition/foglar/018_019/P18W2-restart-side-mug-Adela11-Daniel15-white-LOCAL09.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P18W2-restart-2026-12-06/LOCAL-color-creation09.json",
+          "parent_sha256": "aa84724d24a057cd49e59b7e91be28bfd1e49a444a5bb4bc5549a2da0d930db9",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P18W2-fresh-side-mug-white09",
+        "object": "P18W2-fresh-side-mug-white09",
+        "window": "P32W1",
+        "visible_bounds_px": [
+          106,
+          101,
+          1642,
+          1115
+        ],
+        "visible_alpha_sha256": "def9bb8c045a34e1451d19afb2d4ea493306e9a04c2df4c5257f1b2e7d672fcb",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1536,
+          1024
+        ],
+        "required_native_px_at_target": [
+          3072,
+          2048
+        ]
+      },
+      {
+        "path": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+        "sha256": "ed50b26b6931aecfa87976659e3353298ac7135c28c0ad7ac06a44c3f4ffbc69",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          370
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "03_composition/foglar/018_019/P20W1-upper-barn-wall-transparent-patch-LOCAL03b.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P20W1-complete-barn-wall-2026-12-06/LOCAL03b-creation.json",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P20W1-complete-upper-wall-patch03b",
+        "object": "P20W1-complete-upper-wall-patch03b",
+        "window": "P32W1",
+        "visible_bounds_px": [
+          106,
+          91,
+          1642,
+          461
+        ],
+        "visible_alpha_sha256": "5d0439a8a3db6c66c40ce063628f75404d094e5314eaf6b86d17fb1751a2ef8f",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1536,
+          1024
+        ],
+        "required_native_px_at_target": [
+          3072,
+          2048
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P18W2-frame",
+        "object": "P18W2-frame",
+        "window": "P32W1",
+        "visible_bounds_px": [
+          91,
+          76,
+          1657,
+          1130
+        ],
+        "visible_alpha_sha256": "49177e8130dff07b41f4ace84443b7db80a67ac86965eea1ad7ab0773084e2c5",
+        "effective_ppi": [
+          600.0,
+          417.7734375
+        ],
+        "minimum_effective_ppi": 417.7734375,
+        "enlargement_headroom_at_300": 1.392578125,
+        "required_native_px_at_minimum": [
+          1616,
+          1070
+        ],
+        "required_native_px_at_target": [
+          3232,
+          2140
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/P32W2-separated-scale-environment-native01.png",
+        "sha256": "f74636bcf9d5a7155c6cb2f3d2d5c8bc5ce51efd6f07ab29345bfda48cc27c17",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/P32W2-separated-scale-environment-native01.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P32W2-separated-scale-diagnostic-2026-12-16/creation-environment-01.json",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P32W2-separated-scale-ENV",
+        "object": "P32W2-separated-scale-ENV",
+        "window": "P32W2",
+        "visible_bounds_px": [
+          106,
+          1291,
+          1642,
+          2315
+        ],
+        "visible_alpha_sha256": "de7626cab11cd3e055829035437c04fca8ee32ba03e779a942f1e34035171bde",
+        "effective_ppi": [
+          300.0,
+          300.0
+        ],
+        "minimum_effective_ppi": 300.0,
+        "enlargement_headroom_at_300": 1.0,
+        "required_native_px_at_minimum": [
+          1536,
+          1024
+        ],
+        "required_native_px_at_target": [
+          3072,
+          2048
+        ]
+      },
+      {
+        "path": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native03.png",
+        "sha256": "34673a499ea393753b1c48653dbd78509876d4170fbcadcfcbaf67999d08b0f2",
+        "native_px": [
+          973,
+          1616
+        ],
+        "alpha_bounds": [
+          56,
+          35,
+          959,
+          1584
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/daniel/foglar/P32W2-separated-scale-daniel-native03.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P32W2-separated-scale-diagnostic-2026-12-16/creation-daniel-03.json",
+          "output_px": [
+            973,
+            1616
+          ],
+          "returned_px": [
+            973,
+            1616
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P32W2-separated-scale-D3",
+        "object": "P32W2-separated-scale-D3",
+        "window": "P32W2",
+        "visible_bounds_px": [
+          355,
+          1481,
+          785,
+          2254
+        ],
+        "visible_alpha_sha256": "622a119a2807175d59abaa3925ae906af8706c8127a9e0945827bdeb65592948",
+        "effective_ppi": [
+          600.6172839506172,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          486,
+          808
+        ],
+        "required_native_px_at_target": [
+          972,
+          1616
+        ]
+      },
+      {
+        "path": "04_objects/adela/foglar/P32W2-separated-scale-adela-native01.png",
+        "sha256": "4fc80ea65fbac490917a3c587be1c575e3a72bac29e934040dc10ed78252bdcc",
+        "native_px": [
+          973,
+          1616
+        ],
+        "alpha_bounds": [
+          0,
+          15,
+          959,
+          1616
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/adela/foglar/P32W2-separated-scale-adela-native01.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P32W2-separated-scale-diagnostic-2026-12-16/creation-adela-01.json",
+          "output_px": [
+            973,
+            1616
+          ],
+          "returned_px": [
+            973,
+            1616
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P32W2-separated-scale-A1",
+        "object": "P32W2-separated-scale-A1",
+        "window": "P32W2",
+        "visible_bounds_px": [
+          856,
+          1329,
+          1380,
+          2192
+        ],
+        "visible_alpha_sha256": "99766329972068a87a83e6df16d1d38b1ba9267b4fca84671e780d7adf7edd57",
+        "effective_ppi": [
+          545.607476635514,
+          545.3318335208099
+        ],
+        "minimum_effective_ppi": 545.3318335208099,
+        "enlargement_headroom_at_300": 1.8177727784026998,
+        "required_native_px_at_minimum": [
+          535,
+          889
+        ],
+        "required_native_px_at_target": [
+          1070,
+          1778
+        ]
+      },
+      {
+        "path": "04_objects/vana/foglar/P20W2-long-adult-tub-photo-informed-native03.png",
+        "sha256": "356d830a3115f667c3e65032647482c634e9d74d218b03064efece896f4b7a20",
+        "native_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds": [
+          18,
+          117,
+          1494,
+          1024
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": false,
+        "ppi_interpretation": "upper-bound-from-current-file-grid",
+        "evidence": {
+          "path": "04_objects/vana/foglar/P20W2-long-adult-tub-photo-informed-native03.png",
+          "operation": "observed",
+          "evidence": "00_draft/archive/P20W2-approved-large-tub-next-bath-2026-12-15/tub-creation03.json",
+          "output_px": [
+            1536,
+            1024
+          ],
+          "returned_px": [
+            1536,
+            1024
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P32W2-separated-scale-TUB",
+        "object": "P32W2-separated-scale-TUB",
+        "window": "P32W2",
+        "visible_bounds_px": [
+          517,
+          2037,
+          1478,
+          2229
+        ],
+        "visible_alpha_sha256": "1376c0d6cc5f3d8ddcc0d553bb89a45abe3ae61c0b47562633d0a976107dfdfb",
+        "effective_ppi": [
+          461.7234468937875,
+          461.26126126126127
+        ],
+        "minimum_effective_ppi": 461.26126126126127,
+        "enlargement_headroom_at_300": 1.5375375375375375,
+        "required_native_px_at_minimum": [
+          998,
+          666
+        ],
+        "required_native_px_at_target": [
+          1996,
+          1332
+        ]
+      },
+      {
+        "path": "04_objects/frames/storyboard/rectangle-04.png",
+        "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+        "native_px": [
+          3232,
+          1490
+        ],
+        "alpha_bounds": [
+          8,
+          8,
+          3224,
+          1482
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "operation": "fit",
+          "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+          "output_px": [
+            3232,
+            1490
+          ],
+          "returned_px": [
+            3232,
+            1490
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "P20W2-towel-frame",
+        "object": "P20W2-towel-frame",
+        "window": "P32W2",
+        "visible_bounds_px": [
+          91,
+          1276,
+          1657,
+          2330
+        ],
+        "visible_alpha_sha256": "5bc148c93734931360998e90abb7ad6526e87b1e21ee405b564f8a6b7acafcfc",
+        "effective_ppi": [
+          600.0,
+          417.7734375
+        ],
+        "minimum_effective_ppi": 417.7734375,
+        "enlargement_headroom_at_300": 1.392578125,
+        "required_native_px_at_minimum": [
+          1616,
+          1070
+        ],
+        "required_native_px_at_target": [
+          3232,
+          2140
+        ]
+      },
+      {
+        "path": "04_objects/backgrounds/foglar/paper-warm.png",
+        "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+        "native_px": [
+          3496,
+          4960
+        ],
+        "alpha_bounds": [
+          0,
+          0,
+          3496,
+          4960
+        ],
+        "samples_per_pixel": [
+          1.0,
+          1.0
+        ],
+        "sampling_verified": true,
+        "ppi_interpretation": "verified-pipeline-sampling",
+        "evidence": {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "operation": "fit",
+          "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+          "output_px": [
+            3496,
+            4960
+          ],
+          "returned_px": [
+            3496,
+            4960
+          ],
+          "samples_per_output_pixel": [
+            1.0,
+            1.0
+          ]
+        },
+        "layer": "page20-bath-paper-tone",
+        "object": "page20-bath-paper-tone",
+        "window": null,
+        "visible_bounds_px": [
+          0,
+          0,
+          1748,
+          2480
+        ],
+        "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+        "effective_ppi": [
+          600.0,
+          600.0
+        ],
+        "minimum_effective_ppi": 600.0,
+        "enlargement_headroom_at_300": 2.0,
+        "required_native_px_at_minimum": [
+          1748,
+          2480
+        ],
+        "required_native_px_at_target": [
+          3496,
+          4960
+        ]
+      }
+    ],
+    "failures": [],
+    "metadata_failures": [],
+    "unverified": [
+      "P32W2-separated-scale-TUB",
+      "P32W2-separated-scale-A1",
+      "P32W2-separated-scale-D3",
+      "P32W2-separated-scale-ENV",
+      "P20W1-complete-upper-wall-patch03b",
+      "P18W2-fresh-side-mug-white09"
+    ],
+    "reserve_shortfalls": [
+      "P20W2-towel-frame",
+      "P32W2-separated-scale-TUB",
+      "P32W2-separated-scale-A1",
+      "P32W2-separated-scale-ENV",
+      "P18W2-frame",
+      "P20W1-complete-upper-wall-patch03b",
+      "P18W2-fresh-side-mug-white09"
+    ],
+    "has_artwork": true,
+    "sampling_minimum_pass": true,
+    "print_quality_pass": true,
+    "source_sampling_verified": false,
+    "reserve_pass": false
+  },
+  "frames": []
+}

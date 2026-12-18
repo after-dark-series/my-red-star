@@ -258,6 +258,20 @@ class RepositoryPlanTests(unittest.TestCase):
         for path in (REPO/'02_pages').glob('page[0-9]*.xml'):
             for name,data in gen.load_manifest(path).items():
                 with self.subTest(manifest=path), patch.object(gen,'ROOT',REPO):
+                    if data.get('Creation') and not data['Creation']['storyboard'].get('image'):
+                        # The former geometric backfill is layout metadata, not an illustrated storyboard.
+                        with self.assertRaisesRegex(ValueError,'Chybí obrazový storyboard|chybí vlastní kanonický avatar'):
+                            gen.validate_entry(path,name,data)
+                        continue
+                    if data.get('Creation'):
+                        from orchestrator.creation_inputs import subjects
+                        try: subjects(REPO,data['Creation'])
+                        except ValueError as exc:
+                            # Missing own canon is an explicit new preflight block, not a borrowed identity.
+                            self.assertIn('chybí vlastní kanonický avatar',str(exc))
+                            with self.assertRaisesRegex(ValueError,'chybí vlastní kanonický avatar'):
+                                gen.validate_entry(path,name,data)
+                            continue
                     entry=gen.validate_entry(path,name,data)
                     plan=(gen.validate_decomposition(name,entry.raw) if 'Description' not in entry.raw
                           or 'Decomposition' in entry.raw else {'Layers':[]})

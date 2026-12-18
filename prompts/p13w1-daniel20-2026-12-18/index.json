@@ -1,0 +1,52 @@
+{
+  "tool": "built-in image_gen",
+  "stages": [
+    "01-storyboard.txt",
+    "02-final-daniel.txt"
+  ],
+  "actual_model_calls": 2,
+  "actual_direct_file_uses": 6,
+  "storyboard": "04_objects/daniel/storyboard/p13w1-daniel.png",
+  "output": "04_objects/daniel/foglar/p13w1-daniel-02.png",
+  "final_inputs": [
+    {
+      "source": "cache/creation-inputs/d9c8cd4ac7670d57c7067247e6f30d0ac848fd38d9a2bcef433fa2cc77947999/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-01-storyboard.png",
+      "role": "storyboard",
+      "sha256": "86f60d14a3540b90493e69cf8242bd44c22ef9c8499a56bb4ed57c797f509782",
+      "bytes": 969231,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-02-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w1-daniel20-2026-12-18/inputs/final-03-canon-daniel-shirtless.png",
+      "role": "avatar:daniel",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "final_drawing_does_not_attach_old_finished_person": true,
+  "page": 13,
+  "window": 1
+}

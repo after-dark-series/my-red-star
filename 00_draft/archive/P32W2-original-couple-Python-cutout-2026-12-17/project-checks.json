@@ -1,0 +1,15 @@
+{
+  "frame_check": {
+    "command": "make frame-check FRAME_PAGE=32",
+    "exit_code": 0
+  },
+  "print_check": {
+    "command": "make print-check PRINT_PAGE=32",
+    "exit_code": 0
+  },
+  "reader_render": "task-scoped live/baseline full-page RGBA exact",
+  "alpha_extraction": "all source RGB exact; protected original body interiors alpha255; source background samples alpha0",
+  "new_MODEL_calls": 0,
+  "shared_lineage": "Canonical strict loader has preexisting owner-alias mismatch; all affected old paths/catalog fields unchanged, byteidentical aliases verified in QA copy only. See preexisting-lineage-owner-alias-limit.json.",
+  "verification": "verification-final.json"
+}

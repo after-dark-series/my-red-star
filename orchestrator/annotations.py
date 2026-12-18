@@ -48,16 +48,20 @@ def resolve_view(root, page, window, view):
     if view is None:
         view = (latest(root, page, window) or {}).get('view')
         # Retired review views remain historical; do not reinterpret unsupported preferences.
-        if isinstance(view, dict) and set(view) - {'source_mode', 'visibility'}:
+        if isinstance(view, dict) and set(view) - {'source_mode', 'visibility','style'}:
             return None
     elif isinstance(view, str):
         view = json.loads(view)
     if view is not None:
-        if (not isinstance(view, dict) or set(view) != {'source_mode', 'visibility'}
+        if (not isinstance(view, dict) or set(view)-{'source_mode','visibility','style'} or not {'source_mode','visibility'}<=set(view)
                 or view['source_mode'] not in ('layers', 'composition')
                 or not isinstance(view['visibility'], dict)
                 or any(type(v) is not bool for v in view['visibility'].values())):
             raise ValueError('Neplatný podklad Markeru.')
+        if 'style' in view:
+            from render.composition import validate_style
+            if view['source_mode']!='layers':raise ValueError('Styl patří pouze vrstvám.')
+            validate_style(view['style'])
     return view
 
 
@@ -65,7 +69,7 @@ def state(root, page, window, view=None):
     explicit = view is not None
     view = resolve_view(root, page, window, view)
     if explicit and view is not None:
-        passes = visibility_preview.state(root, page, window, view['source_mode'])['passes']
+        passes = visibility_preview.state(root, page, window, view['source_mode'],view.get('style'))['passes']
         visibility_preview.visibility_flags(passes, view['visibility'])
     _, _, info = context(root, page, window, view)
     annotation = latest(root, page, window)

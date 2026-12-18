@@ -1,0 +1,12 @@
+$kind: http-request
+queryParams:
+- key: subject
+  value: daniel
+- key: node
+  value: '{{node}}'
+- key: revision
+  value: '{{revision}}'
+name: 112 library-lineage-image
+url: '{{baseUrl}}/objects/lineage/image'
+method: GET
+order: 112000

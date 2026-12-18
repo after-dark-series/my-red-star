@@ -1,0 +1,282 @@
+{
+  "task": "P7W2-new-tent-Spike-outside-2026-12-10",
+  "mode": "built-in image_gen",
+  "intent": "Final steering: Spike still inside helping Daniel out of shirt, later outside bench; explicitly sparse fallible tent_ink hand, preserve original two balloons.",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful-internal-layout-QA-superseded-by-author-blocking-steering",
+      "prompt": "prompts/P7W2-new-tent-Spike-outside-2026-12-10/01-fresh-interior-original-balloons.txt",
+      "submitted_prompt_sha256": "215526bc034a4c9458523825523b3e2ac6cf937e3784a0df029338dfd3820a51",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Approved EMPTY current tent geometry/continuity only, not paper tint"
+        },
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+          "sha256": "9690e8b1ab203ac40c1e28b764592ea4a442f02cc5c4a9d3bb32a0fb5d46efaf",
+          "native_size": [
+            2830,
+            1216
+          ],
+          "role": "LEFT actual original pen +RIGHT approved P7W1 pen/clothes/exterior bench continuity; no actor pose transfer"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "Own current D/P/Spike whole-members plus SAME own heads; Adela not cast"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+          "native_size": [
+            1296,
+            1536
+          ],
+          "role": "Only approved own nurse15 whole +SAME own head, no rejected16"
+        }
+      ],
+      "native_output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-new-tent-Spike-outside-native01.png",
+      "native_sha256": "5f2cf4dc9b59a0aa6c00ad4b97601c4f42672e27c3fbac91a4729db6649f4612",
+      "native_size": [
+        1410,
+        1116
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-cd8aa21e-9527-4163-a129-cb4f0487cfa0.png",
+      "native_pixel_alpha_operations": 0,
+      "qa": "New room/bench/cast retained; wider canvas and left speaker position require recomposition for original balloons, not author-rejected"
+    },
+    {
+      "attempt": 2,
+      "status": "successful-internal-layout-QA-superseded-by-author-blocking-steering",
+      "prompt": "prompts/P7W2-new-tent-Spike-outside-2026-12-10/02-near-square-original-speaker-positions.txt",
+      "submitted_prompt_sha256": "ef4678d2af413bfcb308b801d958b834697fed658ac4ee1b2b959d3dbaddb5fe",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-new-tent-Spike-outside-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-new-tent-Spike-outside-native01.png",
+          "sha256": "5f2cf4dc9b59a0aa6c00ad4b97601c4f42672e27c3fbac91a4729db6649f4612",
+          "native_size": [
+            1410,
+            1116
+          ],
+          "role": "EDIT target current new room/action only; recompose to original mouth positions"
+        },
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-speaker-and-depth-guide-LOCAL01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-speaker-and-depth-guide-LOCAL01.png",
+          "sha256": "432fc9c7477856ba985a12a51520e4f8ec024321bdc8b37e6e5e4c006b0da290",
+          "native_size": [
+            1294,
+            1216
+          ],
+          "role": "New abstract layout only; exact original balloon mouth targets, no old actor tracing"
+        },
+        {
+          "path": "03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+          "sha256": "60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b",
+          "native_size": [
+            1294,
+            1216
+          ],
+          "role": "Approved P7W1 pen and white working base only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "Own current three identities WHOLE/SAME heads, Adela unused"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+          "native_size": [
+            1296,
+            1536
+          ],
+          "role": "Own approved nurse15 WHOLE/SAME head, no rejected16"
+        }
+      ],
+      "native_output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-new-tent-Spike-outside-native02.png",
+      "native_sha256": "e9b75752065194619641a869deded34247a0cc5cadd3744cc06c656c5770ff52",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-bfa36c05-53b9-4354-8c51-c2f5126639ef.png",
+      "native_pixel_alpha_operations": 0
+    },
+    {
+      "attempt": 3,
+      "status": "successful-internal-own-identity-QA",
+      "prompt": "prompts/P7W2-new-tent-Spike-outside-2026-12-10/03-fresh-Spike-shirt-help-sparse-ink.txt",
+      "submitted_prompt_sha256": "2169cac891a01bdfa264b0ac9765fcbdd7261e8bfbc2d9d19d163b8920b5eb7d",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Approved current EMPTY room geometry only"
+        },
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/original-pen-LEFT-approved-P7W1-RIGHT-native-board01.png",
+          "sha256": "9690e8b1ab203ac40c1e28b764592ea4a442f02cc5c4a9d3bb32a0fb5d46efaf",
+          "native_size": [
+            2830,
+            1216
+          ],
+          "role": "Original actual tent_ink and approved P7W1 pen/clothing only"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "Own current three identities WHOLE/SAME heads, Adela unused"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+          "native_size": [
+            1296,
+            1536
+          ],
+          "role": "Own approved nurse15 WHOLE/SAME head, no rejected16"
+        },
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-shirt-help-joint-guide-LOCAL02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-shirt-help-joint-guide-LOCAL02.png",
+          "sha256": "c369300cbaeddb27a6ab9ec0f3b970b52110612b0224d143214ff7d32625d84d",
+          "native_size": [
+            1294,
+            1216
+          ],
+          "role": "New abstract two-Daniel-arm/two-Spike-arm shirt-contact geometry only"
+        }
+      ],
+      "earlier_P7W2_or_photo_inputs": false,
+      "native_output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-helps-shirt-ink-native03.png",
+      "native_sha256": "16d1a722510d0b0de68b273a1c8bd9e9ea09a5cb362d5b6c0aabee037710b3ac",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-54144f65-abdd-4b28-b2cb-6c147105d28d.png",
+      "native_pixel_alpha_operations": 0,
+      "qa": "New shirt-help blocking and sparse ink; Daniel square glasses omitted, assistant correction required, not author-rejected"
+    },
+    {
+      "attempt": 4,
+      "status": "successful-final-unplaced-preview",
+      "prompt": "prompts/P7W2-new-tent-Spike-outside-2026-12-10/04-own-Daniel-square-glasses-sparse-ink.txt",
+      "submitted_prompt_sha256": "e54a2e58eabee7a0363c6ed56952fd76bed30fa0d59e15f717d4f74f3d4d4b8c",
+      "direct_inputs": [
+        {
+          "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-helps-shirt-ink-native03.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-helps-shirt-ink-native03.png",
+          "sha256": "16d1a722510d0b0de68b273a1c8bd9e9ea09a5cb362d5b6c0aabee037710b3ac",
+          "native_size": [
+            1293,
+            1216
+          ],
+          "role": "EDIT target, complete current shirt-help scene"
+        },
+        {
+          "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+          "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Daniel FAR LEFT own whole-member body only; other members not transferred"
+        },
+        {
+          "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+          "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+          "native_size": [
+            155,
+            183
+          ],
+          "role": "SAME own Daniel head: exact square glasses/face/hair identity"
+        },
+        {
+          "path": "03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+          "sha256": "60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b",
+          "native_size": [
+            1294,
+            1216
+          ],
+          "role": "Approved previous window PEN only"
+        }
+      ],
+      "native_output": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-shirt-help-own-Daniel-glasses-native04.png",
+      "native_sha256": "48d3ca2f97f6e26254d53c1424a9de2f577368c207199b3fdd758c623717f63a",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "mode": "RGB",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-1598cf0b-b148-498b-ba92-e3a74f1a905e.png",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Own Daniel square glasses/looser own waves restored; soft abdomen; four-adult shirt-help action retained qualitatively, other regenerated pixels not claimed identical. Pending author review."
+    }
+  ],
+  "actual_calls": 4,
+  "actual_direct_image_uses": 18,
+  "successful_outputs": 4,
+  "LOCAL_pen_board_model_calls": 0,
+  "LOCAL_layout_guide_model_calls": 0,
+  "initial_intent": "Fresh P7W2 whole current tent scene, same exact approved three-sentence pen definition, original editable balloons preserved, Spike outside on bench",
+  "author_steering": [
+    {
+      "instruction": "Nechal bych tady Spike pomahat jeste Danielovi z kosile, ale zase to podle me jde do nejakeho fotorealizmu misto ink stylu?",
+      "scope": "Supersedes earlier outside-waiting blocking only for P7W2; no prior proposal activated."
+    }
+  ],
+  "final_preview": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-shirt-help-with-original-balloons.png",
+  "activation": false,
+  "native_pixel_alpha_operations": 0,
+  "LOCAL_tail_geometry_model_calls": 0,
+  "author_feedback": [
+    {
+      "instruction": "kosile ma dva rukavy na jedne ruce",
+      "scope": "Native04 garment construction changes requested; correct single short sleeve, retain other scene/identity/pen directions.",
+      "correction_task": "P7W2-single-shirt-sleeve-correction-2026-12-10"
+    }
+  ]
+}

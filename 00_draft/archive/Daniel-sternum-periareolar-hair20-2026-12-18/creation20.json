@@ -1,0 +1,61 @@
+{
+  "task": "Daniel-sternum-periareolar-hair20-2026-12-18",
+  "variant": "sternum-periareolar-sparser-hair20",
+  "author_exact": "Hele, já, já bych ještě pracoval na tom kánonu, kde mi přijde moc ty chlupy jsou přesně jakoby naopak podle mě, jak by měly být, že víc by měly být ve prostřed a kolem těch bradavek, ne tolik na těch prsou. Je to až moc, jo. Je to, je tam jak jako opice, ale na špatných místech",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/daniel-shirtless.png",
+  "actual_parent_sha256": "b964bf6ef199e59ac87e4653512e8a94a5fe22f4269f967509618c8eef269bf4",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-sternum-periareolar-hair20-2026-12-18/inputs/01-daniel-shirtless.png",
+      "role": "ACTUAL author-approved OWN19 whole avatar EDIT TARGET and own identity/pose/wardrobe/ink authority; change only chest-hair distribution and excessive density",
+      "sha256": "b964bf6ef199e59ac87e4653512e8a94a5fe22f4269f967509618c8eef269bf4",
+      "bytes": 1470055,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-sternum-periareolar-hair20-2026-12-18/inputs/02-tent_ink.png",
+      "role": "FULL original tent_ink: pen technique ONLY, no identity, scene, clothing or paper-tint borrowing",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: identity-preserve / local-feature edit. Edit image1 into ONE further OWN Daniel avatar proposal, a fictional ADULT male aged18. SAME full standing figure from hair to both canvas shoes on plain WHITE background. Image1 is the actual OWN approved19 whole avatar edit TARGET and sole identity/face/body/pose/wardrobe source. Image2 is FULL original tent_ink, drawing technique ONLY; never copy its people or paper tint.\nONLY REQUESTED CHANGE: CORRECT THE CHEST HAIR'S LOCATION AND MAKE IT MUCH LESS HEAVY. The current two broad dark furry wings across/below the pectorals are excessive and in the wrong places. Remove those large BLACK patches and most of the hair spread over the broad left/right pectoral surfaces and outer chest. Those skin planes should become mostly clean white again, with only a few scattered fine hairs. Do not retain dark hair bands under the breasts or extend fur toward the armpits.\nRedistribute a MODEST amount of clearly BLACK, fine, short irregular curved individual hairs to the CENTRE over the sternum, and close around BOTH nipples. The centre is the primary naturally denser region: a small loose central patch with irregular white gaps, softly tapering into the adjacent skin. Each nipple has a small soft broken concentration of hairs nearby, lighter than a solid mass. Keep the TOTAL chest hair visibly lighter and less extensive than image1; relocating a few hairs does NOT mean adding a new heavy central black tuft. Lightness must come from fewer separate BLACK strokes and generous white spaces, not faded gray ink. Natural asymmetry/irregular spacing and varied direction; no arranged rows or repeated C/U glyphs, honeycomb, scales, rings, scalloped tiling, symmetric furry breast-shaped blocks or black fur mat. No circular bald halos, thick rings around nipples or sharp new boundaries. Small unobtrusive flat nipple marks stay natural, no protruding knobs or bright outlines.\nOtherwise keep the same drawing: OWN19 face and eyes, intact thick black rectangular glasses, dark loose head waves, ordinary slim soft-bodied adult18 natural proportions, head size and calm front standing pose. Both complete own arms/hands/legs/feet unchanged in pose, same BLACK belted shorts/buckle/pockets/hem, SAME directional fabric hatching with white fold planes and black shadow valleys, SAME canvas shoes. SAME old dry scuffs only on anatomical RIGHT shoulder/arm/outer side/right front knee-shin; LEFT clean. Body contours and existing sparse pen shadow hatches are not chest hair: preserve their structural role and don't add muscles. Keep the original tent_ink's economical variable pen contours, broad white planes and selective directional hatching. No photorealism, airbrush, new exposure, other people, props, labels, comparison panels or frame. One coherent whole native drawing, no pasted body parts. Neutral BLACK/WHITE: R=G=B, white planes #FFFFFF, no cream/sepia/paper tint. This is an UNPLACED review proposal, not activation of a new canon.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "new_pixels_author_approved": false,
+  "status": "generated-unplaced-review-proposal",
+  "output": "04_objects/daniel/_proposals/foglar/daniel-shirtless-hair20.png",
+  "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-0ebfbc8b-91a2-4a25-8fae-1b79301ab9d2.png",
+  "direct_input_files": 2,
+  "native_components": 2,
+  "native_bytes_alpha_immutable": true,
+  "resampling_pixel_alpha_edit_headpaste": false,
+  "qualitative_QA": "The two broad dense BLACK pectoral hair patches are removed. Hair is finer and substantially sparser overall, with short dark strokes concentrated toward sternum and close to both nipples, broad white pectoral planes and no dark furry wings. Natural irregularity, own face/glasses/waves/ordinary adult body, both complete hands/feet, garment shading and old RIGHT scuffs retained qualitatively; no exact pixel-identity or calibrated density/physiology claim.",
+  "native_color_observations": {
+    "strict_rgb_neutral": false,
+    "corner_rgb": [
+      254,
+      254,
+      254
+    ],
+    "native_not_normalized": true
+  }
+}

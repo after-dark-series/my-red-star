@@ -1,0 +1,7 @@
+$kind: http-request
+name: 118 foglar-preview-stack
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/foglar/preview-stack'
+method: GET
+order: 118000
+description: Vrstvy foglar. Revizi a klíče načti ze stejné cesty stylu; upravují se
+  pouze její vrstvy.

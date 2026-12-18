@@ -1,0 +1,47 @@
+{
+  "task": "p18w2-shirt-length-2026-12-18",
+  "stage": "final",
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku daniel (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2508 × 2508 px (šířka × výška). Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nDaniel18 sedí v rozepnuté kostkované košili půjčené od Spika. Vlastní tvář20, hranaté brýle, volné tmavé vlny, přirozeně měkčí dospělé tělo, jemné černé ochlupení hrudi. Mluví doleva k Petře, pravá dlaň nízko vzhůru; levá ruka leží přes neprůhledný klín téže košile. Krátký přirozený lem končí těsně pod rukou v horní části stehen, nevisí mezi holeněmi. Obě bosé nohy na podlaze. Staré suché oděrky jen na pravém předloktí, koleni a holeni.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-daniel-shirtless.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nUse case: sketch-to-render. Reproduce this corrected actual illustrated storyboard as ONE independent complete adult18 Daniel. The only requested visual change from the preceding scene is already drawn in the storyboard: a naturally SHORT plaid shirt hem over the upper thighs, immediately below the hand resting on the covered lap. Do not lengthen it again into an apron or hanging triangular tail. Its lowest point is around 69% canvas height, never near the shins. Same connected open plaid shirt, full opaque lap coverage with no anatomy underneath depicted, bare lower legs and feet. Keep EXACT same native canvas registration, pose, face20/glasses/loosewaves, speaking mouth, both own hands, chesthair and rightoldscuffs from the storyboard. No moving, enlarging or reposing the person; exact alignment is critical to the existing speech-tail mouth anchor and floor. Own canonical avatar controls only identity, never its standing pose or dark shorts. Full tent_ink controls black pen style. No extra people, scene, furniture, text, balloons, white matte or floor shadow. Genuine transparent surroundings and gaps, opaque neutral white interiors. Requested native square PNG2508x2508px,600PPI, preserve1:1 full canvas; logical storyboard canvas is not actual output size. No source resizing/cropping/resampling/alpha edits or headpaste.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-20.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/541c3cca1888-p18w2-daniel-20.png",
+      "role": "real-illustrated-storyboard",
+      "sha256": "541c3cca18883d4f6afe3d17ed37a4dac6dc92319e09dc854febe8c12b1b10c1",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1716740
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-shirt-length-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "own-canon",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "actual_model_calls": 0
+}

@@ -1,0 +1,23 @@
+{
+  "status": "MODERATION_BLOCKED",
+  "tool": "built-in image_gen",
+  "stage": "author-requested-medical-context-clarification",
+  "page": 16,
+  "window": 2,
+  "http_status": 400,
+  "code": "moderation_blocked",
+  "moderation_stage": "output",
+  "categories": [
+    "sexual"
+  ],
+  "request_id": "3cd0c61f-4622-4504-99d8-4d74bd63a4b7",
+  "error_message": "Your request was rejected by the safety system.",
+  "actual_new_model_calls": 1,
+  "direct_native_file_uses": 3,
+  "returned_images": 0,
+  "new_local_art_operations": 0,
+  "no_new_artwork_or_storyboard_published": true,
+  "actual_request": "request-medical-context.json",
+  "medical_adult_age_no_genital_context_explicit_in_actual_prompt": true,
+  "previous_attempt_not_recounted": true
+}

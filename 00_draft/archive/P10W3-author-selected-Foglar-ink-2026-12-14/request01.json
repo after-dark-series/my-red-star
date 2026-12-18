@@ -1,0 +1,58 @@
+{
+  "task": "P10W3-author-selected-Foglar-ink-2026-12-14",
+  "attempt": 1,
+  "author_request": "Použij klidně tuhle jen pozor aby to nebylo fotorealistické ale foglar",
+  "interpretation": "Use exact new author-selected scene as pose/contact basis; simplify to original economical Foglar ink. This is a new explicit author selection, not an unauthorized retry of an old trial.",
+  "mode": "RGBA",
+  "prompt": "prompts/P10W3-author-selected-Foglar-ink-2026-12-14/01-author-selected-scene-Foglar-ink.txt",
+  "prompt_sha256": "a27192cd76eaee66b0c2e4789d3c5256846c4a739d074312c42ad91755d0c7ac",
+  "direct_inputs": [
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "PRIMARY original pen technique only"
+    },
+    {
+      "actual_path": "/tmp/codex-remote-attachments/01a2743e-788b-7181-8806-b695036eff78/73DD6874-2EC9-4ABD-873B-DBD9002F638F/1-Vložený-obrázek-1.jpg",
+      "sha256": "39ac01dbb7d357728b5196bb2ee9e7b9b8a1f8e579dad92c177677dc1f615e05",
+      "role": "exact CURRENT AUTHOR SELECTED JPEG pose/contact edit target; new explicit selection overrides earlier internal contact QA preference"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "role": "DIRECT current whole own Petra; own Daniel leg build only"
+    },
+    {
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "role": "SAME own approved Petra head"
+    }
+  ],
+  "transparent_background": true,
+  "status": "successful ACTIVE author-requested working style fix; exact new pixels pending author review",
+  "created_at_utc": "2026-12-14T12:25:19.235852+00:00",
+  "actual_builtin_requests": 1,
+  "actual_direct_file_uses": 4,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2743e-788b-7181-8806-b695036eff78/exec-ff77d88f-2e2e-4c1a-a029-9cdaa0d515f4.png",
+  "project_native": "04_objects/petra/foglar/P10W3-Petra-author-selected-Foglar-two-gloves-native01.png",
+  "native_export": "exports/P10W3-author-selected-Foglar-ink-2026-12-14/P10W3-author-selected-Foglar-native01.png",
+  "native_sha256": "785811eaa10910e4696b825e2e1734c99d812039d52144d5cc5a328f4f43ff02",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "native_byteexact": true,
+  "visual_review": {
+    "bold_variable_contour_sparse_directional_hatching_flat_black_shapes": true,
+    "skin_gloves_shirt_quiet_white_interiors": true,
+    "dense_gray_texture_reduced_qualitatively": true,
+    "author_selected_pose_and_near_leg_support_glove_preserved": true,
+    "both_hands_gloved_no_visible_fingernails": true,
+    "own_Petra_face_hair_clothing_preserved_qualitatively": true,
+    "no_exact_pixel_likeness_or_calibrated_anatomy_claim": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": "P7W3-tent-ink-new-canon-continuation-2026-12-11",
+  "mode": "built-in image_gen",
+  "intent": "Next original two-reply scene in new tent/own current cast, simple ink: nurse asks at basin, Daniel seated points with free LEFT hand at Petra exiting, relaxed Spike holds detached empty shirt. Preview only.",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "successful-final-unplaced-preview",
+      "prompt": "prompts/P7W3-tent-ink-new-canon-continuation-2026-12-11/01-next-scene-original-dialogue-action.txt",
+      "submitted_prompt_sha256": "7fc375816cf32589f8672a2238c284808208facbfc0c7be1244ebba86677ba52",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "role": "Actual original pen authority only"
+        },
+        {
+          "path": "03_composition/foglar/004_005/P7W2-Spike-relaxed-shirt-help-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W2-Spike-relaxed-shirt-help-native01.png",
+          "sha256": "7cffcee0c7b340f108d15178467f99f31d289f9247c4fea01cb1d1240746b79b",
+          "native_size": [
+            1295,
+            1215
+          ],
+          "role": "Exact approved ACTIVE previous scene/content/pen continuity, advance action"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+          "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+          "native_size": [
+            1536,
+            1249
+          ],
+          "role": "Current own D/P/Spike whole members + SAME heads, Adela unused"
+        },
+        {
+          "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-nurse15-whole-and-SAME-head-native-board.png",
+          "sha256": "10b42da114db55bc217126fa241302a44e03d24fd80c06c2f0658a29ce7b3f85",
+          "native_size": [
+            1296,
+            1536
+          ],
+          "role": "Approved own nurse15 whole/SAME head, bare washing hands are scene state"
+        },
+        {
+          "path": "cache/codex/P7W3-tent-ink-new-canon-continuation-2026-12-11/LOCAL-room-LEFT-next-scene-guide-RIGHT-board01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W3-tent-ink-new-canon-continuation-2026-12-11/LOCAL-room-LEFT-next-scene-guide-RIGHT-board01.png",
+          "sha256": "12d9a5135ac66cb6cedca8fbf6188164978e387b816ba22c9d153891917dd841",
+          "native_size": [
+            2830,
+            1216
+          ],
+          "role": "LEFT current empty room; RIGHT new next-scene two-arm/depth guide"
+        }
+      ],
+      "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-1df118fb-fa5b-4527-88b2-c3761223c372.png",
+      "native_output": "cache/codex/P7W3-tent-ink-new-canon-continuation-2026-12-11/P7W3-original-replies-new-tent-native01.png",
+      "native_sha256": "7ba6030efe4f0bf9316e9dddb040ba426715a884d4681712e5f5d83f3804891b",
+      "native_size": [
+        1295,
+        1214
+      ],
+      "mode": "RGB",
+      "native_pixel_alpha_operations": 0,
+      "qa": "Nurse15 left speaks with two bare hands in single basin, seated Daniel speaks/LEFT points while RIGHT rests thigh; Petra exits actual left doorway/short skirt, relaxed Spike holds detached empty shirt. Correct right injury map/no cot. Qualitative own identities/style, other regenerated pixels NOT identical."
+    }
+  ],
+  "actual_calls": 1,
+  "actual_direct_image_uses": 5,
+  "LOCAL_guide_and_board_model_calls": 0,
+  "activation": false,
+  "successful_outputs": 1,
+  "actual_failures": 0,
+  "final_preview": "cache/codex/P7W3-tent-ink-new-canon-continuation-2026-12-11/P7W3-original-balloons-new-tent-preview.png",
+  "author_feedback": [
+    {
+      "instruction": "sestra uplne mimo kanon? co ten orli nos?",
+      "scope": "P7W3 nurse likeness changes requested. Current approved whole15/head15 remain authority; no new global nose/canon approval. Prior actual creation/inputs preserved.",
+      "next_task": "P7W3-own-nurse15-likeness-correction-2026-12-11"
+    }
+  ]
+}

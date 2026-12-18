@@ -1,0 +1,200 @@
+schema_version: 1
+project: my-red-star
+authority:
+  geometry: authored SVG and shared metric model from this user request
+  appearance: current W1 noncharacter material crops and new empty-room drawing; book unavailable
+sources:
+- id: new-plan
+  kind: svg
+  path: 04_objects/hospoda/source/hospoda-room-plan-v01.svg
+  sha256: 77c05e8cfdec99aec3e26df271037076b8e4fcbf4d8f7a678d3f20038945a5b4
+- id: metric-model
+  kind: yaml
+  path: 04_objects/hospoda/source/hospoda-room-v01.yaml
+  sha256: 498d346d4769c7d214b4b5caac27fbf0f69256b0db84b1f7ab9ca2e09e2f603d
+- id: current-W1-materials
+  kind: raster
+  path: 03_composition/foglar/020_021/P21W1-approved-regulars-white-LOCAL04.png
+  status: appearance only, earlier extra foreground table intentionally excluded
+- id: book
+  kind: book
+  path: null
+  edition: null
+  status: unavailable; no chapter prose exists, visual canon explicitly requested
+coordinate_systems:
+- id: room-v01
+  units: m
+  origin: south-west interior floor corner
+  axes:
+    x: east/right on plan
+    y: north/back on plan
+    z: up
+  SVG_units_per_meter: 100
+style:
+  specification: 04_objects/hospoda/source/style.yaml
+rooms:
+- id: pub-main
+  name: Hlavní výčepní místnost
+  aliases:
+  - hospoda
+  - P18–P20 / historicalP21–P23
+  presence: svg_only
+  geometry:
+    source: new-plan
+    model: metric-model
+    dimensions:
+      width: 6.8
+      depth: 6.0
+      height: 2.8
+      status: chosen visual design, not measured from prose or old raster
+    openings:
+    - id: D-WC
+      type: door
+      wall: north
+      span:
+      - 1.15
+      - 2.05
+      sill: 0
+      height: 2.05
+      leaf: closed flat rectangular wooden door; small WC plaque; opens AWAY from pub into unseen toilets
+      plane: y=6.0 exactly, same as wall behind bar shelves
+    - id: D-ENTRY
+      type: door
+      wall: east
+      span:
+      - 4.15
+      - 5.15
+      sill: 0
+      height: 2.2
+      leaf: ordinary wooden glazed entrance door, opens outwards to exterior
+    - id: W-WEST-1
+      type: window
+      wall: west
+      span:
+      - 1.05
+      - 2.35
+      sill: 0.9
+      height: 1.5
+    - id: W-WEST-2
+      type: window
+      wall: west
+      span:
+      - 2.6
+      - 3.9
+      sill: 0.9
+      height: 1.5
+    - id: W-EAST-1
+      type: window
+      wall: east
+      span:
+      - 1.0
+      - 2.4
+      sill: 0.9
+      height: 1.5
+    outline: single rectangle6.8×6.0m, no WC recess
+    occurrences:
+    - id: pub-main-plan
+      source: new-plan
+      selector: room
+      view_type: plan
+      coordinate_system: room-v01
+  appearance:
+    status: book_unavailable
+    facts: {}
+    furnishing_context:
+    - id: T-GIRLS
+      type: table
+      box:
+      - 0.95
+      - 1.55
+      - 1.05
+      - 1.75
+      height: 0.76
+      shape: single straight rectangle, four straight square wooden legs
+    - id: T-LOCALS
+      type: table
+      box:
+      - 3.65
+      - 2.25
+      - 1.65
+      - 0.95
+      height: 0.76
+      shape: single straight rectangle, four straight square wooden legs
+    - id: BENCH-GIRLS
+      type: bench
+      box:
+      - 0.15
+      - 1.2
+      - 0.43
+      - 2.55
+      height: 0.46
+      back_height: 0.9
+    - id: CHAIR-A
+      type: chair
+      box:
+      - 2.95
+      - 2.48
+      - 0.5
+      - 0.5
+      height: 0.46
+      back_height: 0.95
+      movable: true
+      story_destination: north/open end of T-GIRLS; movement must be described, no table motion
+    - id: CHAIR-B
+      type: chair
+      box:
+      - 4.2
+      - 3.38
+      - 0.5
+      - 0.5
+      height: 0.46
+      back_height: 0.95
+      movable: true
+    - id: CHAIR-C
+      type: chair
+      box:
+      - 5.55
+      - 2.48
+      - 0.5
+      - 0.5
+      height: 0.46
+      back_height: 0.95
+      movable: true
+    - id: BAR
+      type: counter
+      box:
+      - 2.7
+      - 4.65
+      - 3.0
+      - 0.65
+      height: 1.05
+      not_a_third_table: true
+    - id: BAR-SHELVES
+      type: wall_shelves
+      wall: north
+      span:
+      - 2.7
+      - 5.7
+      z:
+      - 1.15
+      - 2.5
+      plane: y=5.94; back wall behind is y=6.0
+  rendering:
+    status: author-requested-working-environment-reference
+    asset: 04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png
+    prompt: prompts/Hospoda-environment-canon-2026-12-08/hospoda-empty-canonical-room01.md
+    placements: []
+  discrepancies:
+  - property: older scenes architecture
+    resolution: new authored plan governs future generations; old source art and frozen evidence immutable
+    affects_rendering: true
+  - property: initial empty01 east openings
+    resolution: corrected by actual edit03;01 retained solely as actual edit parent
+    affects_rendering: false
+visual_decisions:
+- scope: pub-main
+  value: chosen dimensions/openings/furniture in shared model, not recovered book facts
+  reason: User explicitly requested one fixed two-table pub canon for all prompts
+- scope: furnishing
+  value: two tables, bench,3 chairs, fixed bar retained intentionally
+  reason: Requested canon explicitly includes two dining tables and scene layout; exception to bare-shell default

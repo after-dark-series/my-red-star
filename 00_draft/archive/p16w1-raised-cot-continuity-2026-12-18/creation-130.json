@@ -1,0 +1,60 @@
+{
+  "task": "p16w1-raised-cot-continuity-2026-12-18",
+  "stage": "selected-higher-empty-cot",
+  "tool": "built-in image_gen",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 2,
+  "actual_MODEL_parent": "04_objects/backgrounds/storyboard/p16w1-backgrounds-120.png",
+  "actual_input_files": [
+    {
+      "source": "04_objects/backgrounds/storyboard/p16w1-backgrounds-120.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/backgrounds/storyboard/p16w1-backgrounds-120.png",
+      "sha256": "d3abfc89030b12b84196678c621adc20b7ef6d97fa35946fccf0da92839ec227",
+      "bytes": 1839703,
+      "native_size": [
+        1294,
+        1216
+      ],
+      "role": "EDIT TARGET: actual NEW EMPTY environment120; camera/room/legs floor contact unchanged; upper bed still too low"
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original tent_ink; sparse black pen style only"
+    }
+  ],
+  "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-4dbd89c0-4b3b-48a5-a99d-132877a1c7b6.png",
+  "sha256": "229a5fcd5d81df8f0db3de5854f7465e6618712f9ff246b27fb8e5c89870313b",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "native_bytes_immutable": true,
+  "native_edit_resample_headpaste": false,
+  "outputs": {
+    "storyboard": "04_objects/backgrounds/storyboard/p16w1-backgrounds-130.png",
+    "foglar": "04_objects/backgrounds/foglar/p16w1-backgrounds-130.png"
+  },
+  "same_native_two_roles_not_two_calls": true,
+  "qualitative_QA": "Rear mattress edge near y587; front wood rail around y690–735, wooden legs remain planted around y1140; actual higher examination cot with no people.",
+  "requested_resolution": {
+    "page_dpi": 300.0,
+    "target_ppi": 600.0,
+    "achieved_ppi": 600.0,
+    "factor": 2,
+    "output_px": [
+      2372,
+      2232
+    ],
+    "style": "foglar"
+  },
+  "new_pixels_author_approved": false,
+  "actual_prior_initial_call_NOT_recounted": true
+}

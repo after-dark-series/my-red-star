@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-15",
+  "instruction": "Zapnout",
+  "scope": "Exactly both last-shown complete P11W1 and P11W2 Daniel canon A scenes, same native sources and reviewed whole-source placement. Original lettering/frames and P11W3/W4 retained; page use approval only.",
+  "approved_proof": "exports/P11-Daniel-canonA-W1-W2-20261215/proposal/page11.png",
+  "approved_proof_sha256": "994b02dbb5b16993fa837a7ddb2fde7878c873a4ad5aec367b6440c74eb52ca1",
+  "candidate_sha256": {
+    "04_objects/daniel/foglar/P11W1-daniel-02.png": "96ad662fe10ba1058566b76894353cd0678168cb5de2f9071065c2fc6c25bf2d",
+    "04_objects/daniel/foglar/P11W2-daniel-02.png": "4a33cfe3f3261f8432358baca9a206a5d2e2ba997ad89ed86d1b860c8911a799"
+  },
+  "page_before_sha256": "8ecaa7f3e336bcae5c9955085a1540591a3b67a4b89e3acdcd6468f2595e0262",
+  "page_after_sha256": "ddd5361e810fe63b4cc8c6990406df24631404c372f362e216d635a0852d81a7",
+  "replacements": [
+    {
+      "key": "P11W1-Daniel-canonA-whole-proposal02",
+      "old_key": "P8W1-restored-P7W5-extracted-tent",
+      "extra_old_keys": [
+        "P10W6-Daniel-Spike-check-shirt-edit01",
+        "P11W1-canon-20261215-petra-proposal01",
+        "P8W1-restored-P7W5-nurse14-review"
+      ],
+      "window": "P11W1",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W1-daniel-02.png",
+      "sha256": "96ad662fe10ba1058566b76894353cd0678168cb5de2f9071065c2fc6c25bf2d",
+      "effective_ppi": 496.30606860158315,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "creation_record": "00_draft/archive/P11-Daniel-canonA-W1-W2-20261215/01-P11W1/creation.json",
+      "prompt": "prompts/P11-Daniel-canonA-W1-W2-20261215/01-P11W1.txt"
+    },
+    {
+      "key": "P11W2-Daniel-canonA-whole-proposal02",
+      "old_key": "P11W1-extracted-paper",
+      "extra_old_keys": [
+        "P11W1-extracted-tent",
+        "P11W1-extracted-pripravny-stolek",
+        "P11W1-Daniel11-brief-lines-erased-PythonLOCAL18",
+        "P11W1-dense-irregular-short-hairs-root02",
+        "P11W1-nurse14-review",
+        "P11W2-canon-20261215-petra-proposal01",
+        "P11W1-Petra-old-source-right-alpha-support01"
+      ],
+      "window": "P11W2",
+      "subject": "daniel",
+      "image": "04_objects/daniel/foglar/P11W2-daniel-02.png",
+      "sha256": "4a33cfe3f3261f8432358baca9a206a5d2e2ba997ad89ed86d1b860c8911a799",
+      "effective_ppi": 511.64095371669003,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "creation_record": "00_draft/archive/P11-Daniel-canonA-W1-W2-20261215/02-P11W2/creation.json",
+      "prompt": "prompts/P11-Daniel-canonA-W1-W2-20261215/02-P11W2.txt"
+    }
+  ],
+  "global_canon_changed": false,
+  "production_print_approved": false,
+  "native_bytes_unchanged": true,
+  "scoped_catalog_changes": {
+    "daniel": [
+      "P11W1-daniel-02",
+      "P11W2-daniel-02"
+    ],
+    "petra": [
+      "P11W1-petra",
+      "P11W2-petra"
+    ]
+  },
+  "old_Petra_approvals_preserved_page_use_inactive": true,
+  "all_other_render_layers_and_windows_unchanged": true,
+  "rejected_and_alternate_choices_retained": true,
+  "activation_verification": {
+    "rendered_proof": "06_print/page11.png",
+    "RGBA_exact_approved_proof": true,
+    "native_candidates_unchanged": true,
+    "both_selected_scenes_enabled_in_both_modes": true,
+    "all_replaced_components_disabled_in_both_modes": true,
+    "P11W3_W4_RGBA_unchanged": true
+  }
+}

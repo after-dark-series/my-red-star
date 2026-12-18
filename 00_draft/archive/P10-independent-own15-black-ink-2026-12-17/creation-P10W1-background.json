@@ -1,0 +1,79 @@
+{
+  "key": "P10W1-background",
+  "window": "P10W1",
+  "page": 10,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "Empty SAME tent interior, original tent poles/folds, hanging lamp, medicine table/containers/medical box, basin, folded towels/chests, bench and floor. Remove ALL three people and their personally held clothes. Reconstruct only obscured surroundings simply. Do not retain shadow/person-shaped silhouettes.",
+  "old_layer_key": "P10W1-Daniel-approved15-active",
+  "old_layer": {
+    "key": "P10W1-Daniel-approved15-active",
+    "id": "P10W1-Daniel-approved15-active",
+    "window": "P10W1",
+    "image": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+    "x": "17.0285714285714",
+    "y": "181.511836734694",
+    "scale": "0.618775510204082",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Daniel — schválený vlastní avatar15",
+    "layersDisabled": "false",
+    "group": "Kánon 2026-12-15 · schváleno",
+    "notes": "Pracovní migrace podle autorem schváleného celého avatara15; nové scénické pixely jsou generated, nikoli nově vizuálně schválené."
+  },
+  "actual_MODEL_parent": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+  "parent_sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+  "parent_native_size": [
+    1536,
+    1024
+  ],
+  "output": "04_objects/backgrounds/foglar/P10W1-background-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W1-background-EDIT01.txt",
+  "prompt_sha256": "968effdf0ed636d1786914c041c7eb711aeae4b5c5c04dda8e70c7d64e12c1c3",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/010_011/P10W1-Daniel-approved15-migration-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-background-1-P10W1-Daniel-approved15-migration-native01.png",
+      "sha256": "8917fdc794226e01b62e5d1e305c05894e814cacf999b746d033cafb763ff519",
+      "bytes": 2484006,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W1-background-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false,
+  "sha256": "6b33864f058ac82fbebb6c8809c934a9bed8fcd98c22c396049f99cd053923d6",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-77db6cc9-0b9e-4326-9eb1-394468863af1.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

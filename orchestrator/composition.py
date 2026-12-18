@@ -141,7 +141,7 @@ def integrate(root, path, identifier, output, *, before=None, audit=None, genera
         from render.composition_snapshot import record
         record(root, page, identifier, output, generation_inputs['Entry'],
                derived_from=generation_inputs.get('DerivedFrom'))
-    proposed = xml.serialize(page).encode() if binding or generation_inputs is not None else before
+    proposed = xml.serialize_preserving_snapshots(page,before,allow_new=True).encode() if binding or generation_inputs is not None else before
     from render.edit import validate_page_change
     validate_page_change(root,path,proposed,before=before)
     printed = root/'06_print'/f'{page.get("id")}.png'
@@ -315,7 +315,8 @@ def _composition_state(root, page, window, style=None):
             candidate = xml.confined(root, image)
             if candidate not in candidates:
                 candidates.append(candidate)
-    physical = [candidate for candidate in candidates if candidate.exists() or candidate.is_symlink()]
+    from render.assets import resolve
+    physical = [candidate for candidate in candidates if resolve(root,candidate).exists() or candidate.is_symlink()]
     logical = bool(layers or generated_marker)
     return {
         'root': root, 'path': path, 'before': before, 'document': document,
@@ -330,6 +331,16 @@ def check_creation(root, page, window, style=None):
     """HTTP create-only preflight using both raster and XML state."""
     from .planning import ResourceConflict
     state = _composition_state(root, page, window, style)
+    if not state['exists']:
+        from render.composition import STYLES
+        existing=None
+        for other in STYLES:
+            if other==state['style']:continue
+            candidate=_composition_state(root,page,window,other)
+            if candidate['exists']:existing=candidate;break
+        if existing is not None:
+            raise ResourceConflict('composition_exists',
+                f"Kompozice {state['identifier']} už existuje. Okno má jednu kompozici; výtvarný styl vybírá vrstvy.",[page])
     if state['exists']:
         sources = []
         if state['physical']:
@@ -426,6 +437,8 @@ def _restore_description_slot(document, identifier, target_image, target_style):
 def _backup_paths(output):
     """Return the next immutable PnWm_VNN PNG/XML pair; V01 is the live asset."""
     parent = output.parent
+    from render.assets import occupied, DIRECTORIES
+    root = next((p.parent for p in output.parents if p.name in DIRECTORIES),None)
     stem = output.stem
     pattern = re.compile(re.escape(stem) + r'_V([0-9]+)\.(?:png|xml)$', re.IGNORECASE)
     versions = [1]
@@ -439,7 +452,7 @@ def _backup_paths(output):
         label = f'V{version:02d}'
         png = parent/f'{stem}_{label}.png'
         snapshot = parent/f'{stem}_{label}.xml'
-        if not (png.exists() or png.is_symlink() or snapshot.exists() or snapshot.is_symlink()):
+        if not ((occupied(root,png) if root else png.exists()) or png.is_symlink() or snapshot.exists() or snapshot.is_symlink()):
             return version, png, snapshot
         version += 1
 
@@ -580,10 +593,12 @@ def _generate(args, *, generator):
     if path.suffix == '.xml':
         from render import composition_snapshot
         document = xml.parse(before)
+        from render.protection import assert_unlocked
+        assert_unlocked(document, identifier)
         frozen = composition_snapshot.capture(gen.ROOT, document, identifier, entry.raw, entry.output_path)
         if context_path:
             inherited = (composition_snapshot.find(document.find(f"windows/window[@id='{identifier}']"),
-                         context.manifest_path, context.sha256)
+                         context.manifest_path, context.sha256, root=gen.ROOT)
                          if context.manifest_path.startswith('/my-red-star/03_composition/') else None)
             frozen = (composition_snapshot.capture(gen.ROOT, document, identifier, inherited['Entry'], entry.output_path)
                       if inherited and inherited['Entry'] is not None else None)

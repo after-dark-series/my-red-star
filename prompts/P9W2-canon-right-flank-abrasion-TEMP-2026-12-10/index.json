@@ -1,0 +1,36 @@
+{
+  "task": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10",
+  "tool_mode": "builtin-imagegen",
+  "actual_builtin_calls": 2,
+  "actual_direct_input_file_uses": 10,
+  "failed_calls": 0,
+  "counts_once": true,
+  "token_usage_available": false,
+  "calls": [
+    {
+      "call_id": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10-call01",
+      "prompt": "prompts/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/01-original-canon-right-flank-location-extent.txt",
+      "creation": "00_draft/archive/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/creation01.json",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 5,
+      "native_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-original-canon-right-flank-native01.png",
+      "native_sha256": "8200fffcaecc67b276184db6c0d40e93beee054e33d25156aff61988f06ef68b",
+      "status": "retained true edit parent; finishing QA required one-line rim/speaking mouth"
+    },
+    {
+      "call_id": "P9W2-canon-right-flank-abrasion-TEMP-2026-12-10-call02",
+      "prompt": "prompts/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/02-keep-canon-flank-single-rim-speaking-mouth.txt",
+      "creation": "00_draft/archive/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/creation02.json",
+      "actual_builtin_calls": 1,
+      "actual_direct_input_file_uses": 5,
+      "native_output": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+      "native_sha256": "caae60c954dcb3d611aa4dcb641cd3822d668838d5aedd0cd7dad002e8ed2171",
+      "status": "current unplaced proposal"
+    }
+  ],
+  "final_prompt": "prompts/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/02-keep-canon-flank-single-rim-speaking-mouth.txt",
+  "final_native": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-single-rim-speaking-native02.png",
+  "final_preview": "cache/codex/P9W2-canon-right-flank-abrasion-TEMP-2026-12-10/P9W2-canon-flank-preview.png",
+  "page_activation": false,
+  "global_canon_promotion": false
+}

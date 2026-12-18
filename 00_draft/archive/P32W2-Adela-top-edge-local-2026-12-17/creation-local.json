@@ -1,0 +1,80 @@
+{
+  "task": "P32W2-Adela-top-edge-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Teď ještě odmáš ten horní díl plavek opatrně palcem",
+  "interpretation": "Continue same careful local Python erasure of visible Adela bikini-top straps/cloth edges only. Protect D foreground arm, A inner upper-arm silhouette, original collarbone fragments and ponytail. Existing body overlap naturally covers chest; no hidden anatomy or sensitive detail reconstructed. Neutral source19/no new color normalization or imagegen. New20 UNPLACED/current06 exact; no invented author pixel approval.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py, white255 thin continuous strokes, protected original contours",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-Adela-brief-edge-clean-LOCAL19.png",
+  "actual_LOCAL_parent_sha256": "87fb436a3241ef75a81ff72ce447f738411578a4ef6b0ab8314b6f66e69aec24",
+  "output": "03_composition/foglar/032_033/P32W2-next-Adela-top-edge-clean-LOCAL20.png",
+  "sha256": "fd9b53b9edcd2e59e5f2f86a0e046a6d48b75d9913a79a4bde075f3a8fd0a37c",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-Adela-top-edge-local-2026-12-17/output-LOCAL20-01.png",
+  "recipe": "00_draft/archive/P32W2-Adela-top-edge-local-2026-12-17/recipe01.json",
+  "effective_mask": "00_draft/archive/P32W2-Adela-top-edge-local-2026-12-17/effective01-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-Adela-brief-edge-clean-LOCAL19.png",
+      "sha256": "87fb436a3241ef75a81ff72ce447f738411578a4ef6b0ab8314b6f66e69aec24",
+      "role": "actual LOCAL parent/render view: one immutable neutral-white whole LOCAL19, native1:1, no other figure/style boards used by erasure"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-Adela-top-edge-local-2026-12-17/target01-L.png",
+      "sha256": "3531f589c37999e3fb0da07a524b8e9e7cd18bb92e5414ad58078683974fbba0",
+      "role": "native continuous thin white-stroke target geometry"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-Adela-top-edge-local-2026-12-17/protect-L.png",
+      "sha256": "abc272e955b78c520d3ec38820b5c625989801a7ebfcee98ca0ed39fe5f92802",
+      "role": "native body-contour/contact-shadow protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-Adela-brief-edge-clean-LOCAL19.png",
+      "sha256": "87fb436a3241ef75a81ff72ce447f738411578a4ef6b0ab8314b6f66e69aec24",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 1,
+  "internal_QA_outputs": [],
+  "selected_final_operation": "recipe01.json from immutable LOCAL19, one local erasure",
+  "changed_pixels": 458,
+  "changed_bbox": [
+    873,
+    276,
+    923,
+    360
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_already_neutral_white": true,
+  "new_global_color_operation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "visual_QA": "Native enlarged chest/shoulder detail viewed: two visible strap/cup-edge strokes erased, existing D arm outline and A inner upper-arm/collarbone fragments/ponytail protected. Collarbone segment originally occluded by white strap not reconstructed. Natural body overlap retains modest coverage, no nipple/hidden anatomy drawing. All RGBA outside effective mask exact to19/alpha exact/protected original pixels exact. Neutral white remains; no new tone/LUT/imagegen.458changedpixelsbbox873,276–923,360."
+}

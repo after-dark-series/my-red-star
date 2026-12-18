@@ -1,0 +1,82 @@
+{
+  "status": "PASS_WITH_CONCURRENT_CHANGES",
+  "task": "Daniel-tent-ink-canon-states-2026-12-17",
+  "actual_builtin_calls": 3,
+  "direct_input_files": 13,
+  "native_components": 16,
+  "new_MODEL_reference_artworks": 3,
+  "new_scene_MODEL_snapshots": 0,
+  "new_LOCAL_compositions": 0,
+  "preprocess_MODEL_calls": 0,
+  "prior_calls_NOT_recounted": true,
+  "all_native_outputs_byteexact": true,
+  "all_preexisting_page_XML_exact": false,
+  "all_preexisting_object_catalogs_lineages_and_identity_fields_exact": false,
+  "all_input_native_bytes_exact": true,
+  "changed_protected_files": [
+    "02_pages/page32.xml",
+    "04_objects/backgrounds/backgrounds.yaml",
+    "04_objects/backgrounds/lineage.xml",
+    "orchestrator/raster_provenance.xml"
+  ],
+  "protected_files": 84,
+  "page_activation": false,
+  "global_canon_promoted": false,
+  "author_approval_pending": true,
+  "exact_new_pixels_author_reviewed": false,
+  "prior_clean_proposal_NOT_retroactively_approved": true,
+  "production_print_approved": false,
+  "print_PPI_claim": null,
+  "review": "exports/Daniel-tent-ink-canon-states-2026-12-17/index.html",
+  "candidates": [
+    {
+      "variant": "01-shorts",
+      "logical_path": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-shorts-proposal-native02.png",
+      "review_copy": "exports/Daniel-tent-ink-canon-states-2026-12-17/daniel-tent-ink-scuffs-shorts-proposal-native02.png",
+      "sha256": "20c0a7661c4439dfa7618d049ce64f1bbc46b5650598de0b1529eb7b6c3ffdd1",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "variant": "02-briefs",
+      "logical_path": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-briefs-proposal-native03.png",
+      "review_copy": "exports/Daniel-tent-ink-canon-states-2026-12-17/daniel-tent-ink-scuffs-briefs-proposal-native03.png",
+      "sha256": "6c0d2de4d3f5de7bad12e337d48c623ed708fbdd4d7ad26e060bcba9e8b27bf0",
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "variant": "03-shirt",
+      "logical_path": "04_objects/daniel/foglar/daniel-tent-ink-scuffs-shirt-proposal-native04.png",
+      "review_copy": "exports/Daniel-tent-ink-canon-states-2026-12-17/daniel-tent-ink-scuffs-shirt-proposal-native04.png",
+      "sha256": "9ced39d1eb3feec026d1d548abf99f123ac1a1d0baea2aad2021e1b7ae869d3e",
+      "native_size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "review_links_valid": true,
+  "missing_review_links": [],
+  "concurrent_changes_observed": {
+    "files": [
+      "02_pages/page32.xml",
+      "04_objects/backgrounds/backgrounds.yaml",
+      "04_objects/backgrounds/lineage.xml",
+      "orchestrator/raster_provenance.xml"
+    ],
+    "observed_other_proposals": [
+      "00_draft/archive/P32W2-profile-kiss-no-tub-2026-12-17/creation01.json",
+      "00_draft/archive/P32W2-shared-bath-sheet-kiss-2026-12-17/creation01.json"
+    ],
+    "scope": "Separate P32W2 proposals modified page32/Backgrounds/registry during this task. This task did not write those files and did not roll them back. Global before/after exactness assertions remain false."
+  },
+  "all_pages_except_concurrently_changed_P32_XML_exact": true,
+  "Daniel_catalog_and_legacy_lineage_exact": true,
+  "new_proposal_active_references": [],
+  "new_proposals_not_installed": true
+}

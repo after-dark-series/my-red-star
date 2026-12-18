@@ -1,0 +1,59 @@
+{
+  "task": "Daniel-avatar-soften-center-only-2026-12-17",
+  "author_exact": "Mírně ten střed, jenom ještě, tohle už je docela dobrý, jenom ještě trošku zmírnit ten střed",
+  "operation": "builtin Imagegen whole EDIT actual14; slight central sternum hair-density reduction ONLY",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own-avatar-darker-nipple-sternum-hair-eye-balance-native14.png",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/Daniel-own-avatar-darker-nipple-sternum-hair-eye-balance-native14.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-soften-center-only-2026-12-17/inputs/01-Daniel-own-avatar-darker-nipple-sternum-hair-eye-balance-native14.png",
+      "sha256": "fc0ca5081c88f8acac487ff6ae3209396e460e3a19030f647f5aa86e7d476ba6",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1946766,
+      "role": "ACTUAL MODEL EDIT PARENT whole own avatar14 incl current face/eyes/body;1 component"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-soften-center-only-2026-12-17/inputs/02-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN technique only;1 component"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 2,
+  "prompt": "prompts/Daniel-avatar-soften-center-only-2026-12-17/01-slight-sternum-density-reduction-only.txt",
+  "prompt_sha256": "c44f973bd28eb79fcfd8e1ac99aa2b47e66350dab167a90be7a4b0378824ee28",
+  "before_comparison": "04_objects/daniel/foglar/Daniel-own-avatar-darker-nipple-sternum-hair-eye-balance-native14.png",
+  "author_review_of14": "positive except central density; no global adoption or unseen15 pixel approval inferred",
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "new_pixels_author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "scope": "one avatar review, preserve nipple-region hair and current face/eyes; no page/canon replacement",
+  "output": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+  "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-5d4a4066-c598-4b98-8b71-0c84864bcad3.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "slightly-softened-sternum-only-avatar-proposal",
+    "qualitative": "Central sternum cluster slightly thinned with more small white gaps; strong dark nipple-region concentrations retained qualitatively. Current own face/eyes/body/pose/glasses/head hair/clothes/shoes/right dry abrasions preserved qualitatively, not exact pixels or measured hair density.",
+    "limits": "Entire MODEL image edit, not pixel-exact outside-patch retention. Small center-density review refinement only; no master/page/print approval inferred."
+  }
+}

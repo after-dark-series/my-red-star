@@ -1,0 +1,506 @@
+version: 1
+name: Táborová dívka v zadním oblouku
+kind: character
+path_base: repository
+identity_reference: 04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png
+identity_notes: Nový autorem vyžádaný pracovní kánon zadní posluchačky z P8W4, přesně18letá
+  dospělá. Vlastní krátké tmavé vlnité mikádo bez culíku, měkce kulatá přátelská tvář,
+  tmavé tričko, volnější tmavá sukně ke kolenům a plátěnky. Vychází pouze z jejího
+  malého vlastního výřezu z původní neupravované06; plné stojící tělo/oděv jsou nová
+  střídmá výtvarná konkretizace. Není Petra, Adéla ani zdravotnice. Přesné nové pixely
+  zatím autor samostatně neodsouhlasil; nemění hlavní globální kánony.
+face_identity:
+  image: 04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png
+  sha256: cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311
+  age_years: 18
+  status: author-requested-working-camp-girl-canon
+  record: 00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-creation01.json
+  whole_native_canonical_reference: true
+  production_print_approved: false
+styles:
+  foglar:
+    camp-girl-canon-white-LOCAL02:
+      image: 04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png
+      sha256: cd289e2ddb5a5b75e99238e3cda7e34aeb7d521c5d31e0906f069fc1d4e80311
+      native_size:
+      - 1024
+      - 1536
+      canonical: true
+      status: author-requested-working-canon
+      referenced_in: []
+      provenance:
+        type: LOCAL once-only96/240, native grid/alpha/dark support unchanged
+        record: 00_draft/archive/P8W4-fresh-composition-2026-12-08/girl-white-creation02.json
+        shared_creation_id: P8W4-fresh-composition-2026-12-08-girl-white-creation02
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 04_objects/camp-girl/foglar/camp-girl-canon-native01.png
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_main_character_canon_changed: false
+        production_print_approved: false
+    P8W4-fresh-original-canons-night-campfire-white-LOCAL02:
+      image: 03_composition/foglar/008_009/p21w1-daniel-petra-adela-spike-camp-girl.png
+      sha256: 5555ac7ff02896c3d8edb68443ca50fff50a4c9317472cdffdcc462b2b63497e
+      native_size:
+      - 1867
+      - 842
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page21.xml
+        window: P21W1
+        active: false
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only shared96/240 white-base; same whole native grid/alpha/dark
+          support, no cutouts/masks/assembly/retouch or new MODEL
+        record: 00_draft/archive/P8W4-fresh-composition-2026-12-08/scene-white-creation02.json
+        shared_creation_id: P8W4-fresh-composition-2026-12-08-scene-white-creation02
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/008_009/P8W4-fresh-original-canons-night-campfire-native01.png
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_main_character_canon_changed: false
+        production_print_approved: false
+      historical_reviews:
+      - author_requested: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_main_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P8W4-author-approved-2026-12-08/approval.json
+        evidence_sha256: b870c3d84e9d8673c10d392d3e80b5c8174323e652bc980ae13d3e70f2c39b28
+        page: 02_pages/page8.xml
+        window: P8W4
+        preview_sha256: bbeac8c4b0cd57e4e57c01fc0f48a005010761bf983a66bf71292f05ab8096c7
+        global_canon_promoted: false
+    P9W1-fresh-original-canons-shared-guitar-white-LOCAL02:
+      image: 03_composition/foglar/009_010/p21w2-daniel-petra-adela-spike-camp-girl.png
+      sha256: 1f8c79e206ddfdf4e9eb40cc8db6d443a288807378251c9fad359edd888fcc39
+      native_size:
+      - 1847
+      - 852
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page21.xml
+        window: P21W2
+        active: false
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only shared96/240 white-base, same native whole drawing/alpha/dark
+          support; no cutouts/retouch or resampling
+        record: 00_draft/archive/P9W1-fresh-campfire-2026-12-08/white-creation02.json
+        shared_creation_id: P9W1-fresh-campfire-2026-12-08-white-creation02
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/009_010/P9W1-fresh-original-canons-shared-guitar-native01.png
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_main_character_canon_changed: false
+        production_print_approved: false
+      historical_reviews:
+      - author_requested: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_main_character_canon_changed: false
+        production_print_approved: false
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P9W1-author-approved-2026-12-08/approval.json
+        evidence_sha256: 866b34096c8b290ac82712e980ec84dbc3f62e2003fdc42135b5d0a5f8a7161b
+        page: 02_pages/page9.xml
+        window: P9W1
+        preview_sha256: 69453618fd6ffd04cc976b33e647d8b547e547ff54edfef29d1a0ae0e3568a9f
+        global_canon_promoted: false
+    P9W2-fresh-original-canons-close-guitar-white-LOCAL02:
+      image: 03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl.png
+      sha256: 98947b081ad75eed6c549e6d68c541c85a0c567bf61fda23da720be5b35143b4
+      native_size:
+      - 1292
+      - 1217
+      canonical: false
+      status: changes-requested
+      referenced_in:
+      - page: 02_pages/page9.xml
+        window: P9W2
+        active: false
+        role: actual-source-history
+      provenance:
+        type: LOCAL once-only shared96/240 white-base, same whole native grid/alpha/dark
+          support; no actor cutouts/retouch or resampling
+        record: 00_draft/archive/P9W2-fresh-campfire-2026-12-08/white-creation02.json
+        shared_creation_id: P9W2-fresh-campfire-2026-12-08-white-creation02
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/009_010/P9W2-fresh-original-canons-close-guitar-native01.png
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_main_character_canon_changed: false
+        production_print_approved: false
+        feedback_record: 00_draft/archive/P9W2-fresh-campfire-2026-12-08/author-feedback01.json
+    P9W2-fresh-own-faces-front-Spike-white-LOCAL06:
+      image: 03_composition/foglar/009_010/p22w1-daniel-petra-adela-spike-camp-girl-02.png
+      sha256: bdc164ed46e49d1cb0df831fb887352e166f8dd2a7db1aebec5697af6d56a1a9
+      native_size:
+      - 1293
+      - 1216
+      canonical: false
+      status: approved
+      referenced_in:
+      - page: 02_pages/page22.xml
+        window: P22W1
+        active: false
+        role: active-whole-scene
+      provenance:
+        type: LOCAL once-only shared96/240 white-base from final native05, same whole
+          grid/alpha/dark support; no actor cutout/head paste/resampling
+        record: 00_draft/archive/P9W2-fresh-campfire-2026-12-08/white-creation06.json
+        shared_creation_id: P9W2-fresh-campfire-2026-12-08-white-creation06
+        actual_model_calls: 0
+        actual_direct_image_uses: 0
+        parent_images:
+        - 03_composition/foglar/009_010/P9W2-fresh-own-faces-front-Spike-native05.png
+      review:
+        author_requested: true
+        exact_new_pixels_author_reviewed: true
+        activated: true
+        global_main_character_canon_changed: false
+        production_print_approved: false
+        feedback_record: null
+      historical_reviews:
+      - author_requested: true
+        exact_new_pixels_author_reviewed: false
+        activated: false
+        global_main_character_canon_changed: false
+        production_print_approved: false
+        feedback_record: null
+      author_approval:
+        status: approved-for-current-page-use
+        evidence: 00_draft/archive/P9W2-author-approved-2026-12-09/approval.json
+        evidence_sha256: 5ff5e740f68be8c3188d14ffed07f548e243028fed8fa1e4ec3284239039c93f
+        page: 02_pages/page9.xml
+        window: P9W2
+        preview_sha256: 26ed3c745f5d3ae87b96c976eda0b31cd0c7953369f39b47892d16898a3342f6
+        global_canon_promoted: false
+    P12W1-current-own-canonA-night-campfire-native02:
+      image: 03_composition/foglar/012_013/p21w1-daniel-petra-adela-spike-camp-girl-02.png
+      sha256: 66f896bc78d5a3ba257fc3a5e512cc29c3cf1c3b39f36558a42f576d048e4a1b
+      native_size:
+      - 1866
+      - 843
+      mode: RGB
+      generated: true
+      canonical: false
+      members:
+      - daniel
+      - petra
+      - spike
+      - adela
+      - camp-girl
+      - camp-listener-left
+      - camp-listener-right
+      status: author-approved-exact-P12W1-current-own-A-native02-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W1
+        object: P12W1-current-own-canonA-night-campfire-proposal02
+        active: false
+        role: whole-native-scene-proposal
+      provenance:
+        record: 00_draft/archive/P12W1-canonA-night-campfire-2026-12-15/creation02.json
+        request: 00_draft/archive/P12W1-canonA-night-campfire-2026-12-15/request02.json
+        prompt: prompts/P12W1-canonA-night-campfire-2026-12-15/P12W1-current-own-A-faces-refinement-native02.md
+        actual_edit_parent: 03_composition/foglar/012_013/P12W1-canonA-night-campfire-identity-QA-native01.png
+        parent_sha256: b5ef1d8df9ba571d74da1448db210a326ce41b62fdf18d74ff485721e5e20d69
+        actual_MODEL_calls: 1
+        actual_input_files: 5
+        native_component_sources: 10
+        MODEL_preprocessing_calls: 0
+        new_reference_boards: 0
+        existing_boards_reused: true
+        same_one_returned_image_shared_NOT_per_catalog: true
+        task_submitted_calls: 2
+        task_direct_file_uses: 10
+        task_returned_images: 2
+        native_bytes_alpha_unchanged: true
+        resampling_headpaste: false
+        shared_lineage: 04_objects/daniel/lineage.xml
+      review:
+        exact_new_pixels_author_reviewed: true
+        activation: true
+        global_canon_promoted: false
+        production_print_approved: false
+        visual_QA: Whole seven-adult night scene; four own A main identities refined
+          relative to near-parent internal01, still a qualitative likeness/style proposal
+          rather than calibrated exact-match claim. Spike left guitar owner with both
+          own playing hands, Daniel beside him with checked buttoned shirt/dark shorts/bare
+          feet/hands low/no instrument contact/visible right-side dry scuffs; Petra
+          left of Adela on right log, skirt versus Adela dark shorts and anklet/star,
+          background own camp girl and two rear/side foreground listeners retained
+          qualitatively. One guitar, one small fire, same logs/forest/night geography.
+          Native retains fine grey hatch/grain in light planes; no exact original-PEN
+          or other-person pixel identity claim. No new source pixel/alpha editing/resampling/headpaste.
+          Internal01 unplaced and not author rejected; final02 OFF BOTH for review,
+          source approved old scene stays active.
+        internal_QA: false
+        author_rejected: false
+        author_approved: true
+        author_approval_record: 00_draft/archive/P12W1-approved-P12W2-canonA-shared-guitar-2026-12-15/author-approval-P12W1.json
+        author_exact: OK, ja poďme na.
+    P12W2-current-own-A-shared-guitar-sparse-pen-native02:
+      image: 03_composition/foglar/012_013/p21w2-daniel-petra-adela-spike-camp-girl-02.png
+      sha256: 1530b46a20d605f50520de6de4bf7425ae0c215649892b358faf464dfef3a918
+      native_size:
+      - 1868
+      - 842
+      mode: RGB
+      generated: true
+      canonical: false
+      members:
+      - daniel
+      - petra
+      - spike
+      - adela
+      - camp-girl
+      - camp-listener-left
+      - camp-listener-right
+      status: author-approved-exact-P12W2-current-own-A-native02-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W2
+        object: P12W2-current-own-A-shared-guitar-sparse-pen-proposal02
+        active: false
+        role: whole-native-scene-proposal
+      provenance:
+        record: 00_draft/archive/P12W1-approved-P12W2-canonA-shared-guitar-2026-12-15/creation02.json
+        request: 00_draft/archive/P12W1-approved-P12W2-canonA-shared-guitar-2026-12-15/request02.json
+        prompt: prompts/P12W1-approved-P12W2-canonA-shared-guitar-2026-12-15/P12W2-shared-guitar-original-sparse-pen-native02.md
+        actual_edit_parent: 03_composition/foglar/012_013/P12W2-fresh-current-own-A-shared-guitar-dense-QA-native01.png
+        parent_sha256: 2cae1ceef9629c3f67b3b9fb28991eed8a4c19f6b62df56fb43d266c562adcb8
+        actual_MODEL_calls: 1
+        actual_input_files: 5
+        native_component_sources: 10
+        MODEL_preprocessing_calls: 0
+        new_reference_boards: 0
+        existing_boards_reused: true
+        same_one_returned_image_shared_NOT_per_catalog: true
+        task_submitted_calls: 2
+        task_direct_file_uses: 10
+        task_returned_images: 2
+        native_bytes_alpha_unchanged: true
+        resampling_headpaste: false
+        shared_lineage: 04_objects/daniel/lineage.xml
+      review:
+        exact_new_pixels_author_reviewed: true
+        activation: true
+        global_canon_promoted: false
+        production_print_approved: false
+        visual_QA: Whole fresh seven-adult night shared-guitar scene from own current
+          references and original abstract hand geometry, followed by style edit of
+          actual new01. No old P9W1/P8W4 whole scene input in either call. Current
+          own A main identities, less dense hatch/grey grain and quiet white skin/cloth
+          planes against black night; stronger white light on ground remains a qualitative
+          pen/light treatment, not exact calibrated original-PEN match. One guitar
+          on Spike thighs; bare Spike RIGHT strums at soundhole, bare LEFT supports
+          neck near body without chord; Daniel clean LEFT in checked cuff visibly
+          attaches to his own image-RIGHT shoulder and presses frets, wounded RIGHT
+          rests on own lap. Four own arms/hands, three at instrument. Spike speaks,
+          Daniel watches own fretting fingers; original separate words/font/balloon
+          retained, tail points toward Spike head side rather than a claimed exact
+          lip endpoint. Petra left of Adela on right log, skirt versus dark shorts,
+          star/anklet; own camp girl and two rear-side listeners, one small fire/night
+          geography. Whole MODEL qualitative likeness/poses/other-person pixels, not
+          calibrated identity/anatomy or pixel-preservation claim. Native source bytes/alpha
+          unchanged, no local pixel edit/resampling/headpaste. Internal01 dense-style
+          QA unplaced/not author rejected;02 OFF BOTH. Approved W1 exact ACTIVE, old
+          W2 stays active.
+        internal_QA: false
+        author_rejected: false
+        author_approved: true
+        author_approval_record: 00_draft/archive/P12W2-approved-P12W3-canonA-close-guitar-2026-12-15/author-approval-P12W2.json
+        author_exact: Pokračuj
+    P12W3-current-own-A-front-Spike-guitar-reactions-native02:
+      image: 03_composition/foglar/012_013/p22w1-daniel-petra-adela-spike-camp-girl-02.png
+      sha256: f74a07eaf380852de97b19923fdb66f84a65428b101eb9ab188a371b7c64a160
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      members:
+      - daniel
+      - petra
+      - spike
+      - adela
+      - camp-girl
+      status: author-approved-exact-P12W3-current-own-A-native02-ACTIVE-BOTH
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W3
+        object: P12W3-current-own-A-front-Spike-guitar-reactions-proposal02
+        active: false
+        role: whole-native-scene-proposal
+      provenance:
+        record: 00_draft/archive/P12W2-approved-P12W3-canonA-close-guitar-2026-12-15/creation02.json
+        request: 00_draft/archive/P12W2-approved-P12W3-canonA-close-guitar-2026-12-15/request02.json
+        prompt: prompts/P12W2-approved-P12W3-canonA-close-guitar-2026-12-15/P12W3-fresh-current-own-A-front-Spike-reactions-native02.md
+        actual_edit_parent: null
+        parent_sha256: null
+        actual_MODEL_calls: 1
+        actual_input_files: 5
+        native_component_sources: 11
+        native_raster_components: 10
+        original_geometry_diagrams: 1
+        MODEL_preprocessing_calls: 0
+        new_reference_boards: 0
+        existing_boards_reused: true
+        same_one_returned_image_shared_NOT_per_catalog: true
+        task_submitted_calls: 2
+        task_direct_file_uses: 10
+        task_returned_images: 2
+        both_calls_FRESH_no_previous_scene_attempt_input: true
+        native_bytes_alpha_unchanged: true
+        resampling_headpaste: false
+        shared_lineage: 04_objects/daniel/lineage.xml
+      review:
+        exact_new_pixels_author_reviewed: true
+        activation: true
+        global_canon_promoted: false
+        production_print_approved: false
+        visual_QA: Whole fresh five-adult night close-guitar scene from own current
+          WHOLE/SAME-head references, original abstract geometry and full original
+          PEN. Spike now front-three-quarter with both eyes readable, fine dotted
+          stubble, partly cropped near-left foreground, body holding one guitar. Daniel
+          glances left to Spike while checked-cuff clean anatomical LEFT fingers fret
+          farther along neck. Bare Spike RIGHT plays at soundhole; his LEFT support
+          is partly occluded near neck/body joint; Daniel wounded RIGHT/lap is substantially
+          occluded by instrument/foreground, not claimed fully visible. No invented
+          extra hands. Petra left of Adela, dark skirt versus shorts, open speaking
+          mouths, own bob-haired rear listener. Both girls have empty own hands and
+          natural speaking responses, no clapping; exact gesture geometry is qualitative.
+          Right-knee scuffs and Adela sleeve star/left anklet visible where exposed.
+          One fire edge at lower right, black forest and small distant tents. Sparse
+          white light planes and selective black with native fine hatch/grain retained;
+          qualitative own likeness/technique/choreography, no calibrated exact PEN
+          match, anatomy/hidden anatomy or other-person pixel identity. Native source
+          bytes/alpha unchanged; no pixel cleanup, resampling, headpaste or decomposition.
+          Original separate two balloons/text must be checked at actual window size.
+          Internal01 profile QA unplaced/not author rejected and never used as MODEL
+          parent/input. New02 proposal OFF BOTH, approved W1/W2 exact ACTIVE.
+        internal_QA: false
+        author_rejected: false
+        author_approved: true
+        author_approval_record: 00_draft/archive/P12W3-approved-P12W4-canonA-night-agreement-2026-12-15/author-approval-P12W3.json
+        author_exact: Ani a pojďme dál
+    P12W4-current-own-A-night-agreement-native02:
+      image: 03_composition/foglar/012_013/p22w2-daniel-petra-adela-spike-02.png
+      sha256: 03e9f59257c69a0796e4172c47d367ad6778ac94257bdb1cf2dfdc2a1a9b369e
+      native_size:
+      - 1293
+      - 1216
+      mode: RGB
+      generated: true
+      canonical: false
+      members:
+      - daniel
+      - petra
+      - spike
+      - adela
+      - camp-girl
+      - camp-listener-left
+      - camp-listener-right
+      status: P12W4-current-own-A-seven-adult-night-agreement-whole-proposal-OFF-BOTH
+      referenced_in:
+      - page: 02_pages/page13.xml
+        window: P13W4
+        object: P12W4-current-own-A-night-agreement-proposal02
+        active: false
+        role: whole-native-scene-proposal
+      - page: 02_pages/page13.xml
+        window: P13W4
+        object: P13W4-story-canon-fix-reuse02
+        active: false
+        role: existing-own-A02-working-reuse-0MODEL
+      provenance:
+        record: 00_draft/archive/P12W3-approved-P12W4-canonA-night-agreement-2026-12-15/creation02.json
+        request: 00_draft/archive/P12W3-approved-P12W4-canonA-night-agreement-2026-12-15/request02.json
+        prompt: prompts/P12W3-approved-P12W4-canonA-night-agreement-2026-12-15/P12W4-current-own-A-Petra-deeper-night-agreement-fresh-native02.md
+        actual_edit_parent: null
+        parent_sha256: null
+        actual_MODEL_calls: 1
+        actual_input_files: 5
+        native_component_sources: 10
+        native_raster_components: 9
+        original_geometry_diagrams: 1
+        MODEL_preprocessing_calls: 0
+        new_reference_boards: 0
+        new_identity_boards: 0
+        new_abstract_geometry_boards: 0
+        task_new_original_geometry_boards_total: 1
+        existing_boards_reused: true
+        same_one_returned_image_shared_NOT_per_catalog: true
+        task_submitted_calls: 2
+        task_direct_file_uses: 10
+        task_returned_images: 2
+        FRESH_no_previous_scene_attempt_input: true
+        native_bytes_alpha_unchanged: true
+        resampling_headpaste: false
+        shared_lineage: 04_objects/daniel/lineage.xml
+      review:
+        exact_new_pixels_author_reviewed: false
+        activation: false
+        global_canon_promoted: false
+        production_print_approved: false
+        visual_QA: Whole fresh seven-adult night agreement from ONLY the same own
+          current WHOLE/SAME-head boards, task-original numeric layout and FULL original
+          PEN; no old whole/cropped scene or prior attempt input/parent. Spike stands
+          left with own front-three-quarter face/short curls/dotted stubble, normal
+          bare torso/light opaque drawstring shorts/canvas shoes, clean uninjured
+          limbs, speaking down-right to seated Daniel. His own LEFT hand holds one
+          complete vertical guitar by neck beside own leg; own RIGHT hangs free low.
+          Daniel sits on log looking up-left, own strong square black glasses/loose
+          waves/buttoned large-check two-pocket shirt/dark shorts/barefeet. Own anatomical
+          RIGHT forearm and hand low on lap, RIGHT knee/shin dry scuffs; clean anatomical
+          LEFT hand rests on log at own image-right. Petra current own A light low
+          ponytail/full dark A-line skirt/white shirt/scarf/belt/canvas shoes now
+          farther behind Daniel, smaller whole figure, head roughly at his eye level
+          rather than in upper balloon-tail path; she waves with own empty raised
+          hand. Adela current own A turns head toward Petra while walking away in
+          dark shorts with ponytail/left sleeve star; own bob girl dark tee/skirt
+          plus TWO male back-view listeners give FOUR departing adults, SEVEN people
+          total. No invented front faces on backs of heads. Small low dying fire/embers
+          lower right and black forest/distant tents; some native grey hatch/grain
+          remains in ground/shadows. Selective black and quiet light planes; own likeness/style/choreography
+          qualitative, no calibrated exact PEN/likeness/hidden anatomy/other-person
+          pixel preservation claim. Native source bytes/alpha unchanged; no pixel
+          cleanup, resampling, headpaste or decomposition. Original three separate
+          balloon/text pairs retained; no spacák depicted. Internal01 lettering collision
+          retained only as private QA, not author rejected and never a model input.
+          New02 proposal OFF BOTH, approved W1-W3 exact ACTIVE.
+        internal_QA: false
+        author_rejected: false
+        chapter_story_canon_fix_current_use:
+          window: P13W4
+          active_both: true
+          author_instruction: Oprav to
+          exact_new_pixels_author_reviewed: false
+          MODEL_calls: 0
+          record: 00_draft/archive/Chapter-story-canon-fix-2026-12-16/placement-P13W4.json

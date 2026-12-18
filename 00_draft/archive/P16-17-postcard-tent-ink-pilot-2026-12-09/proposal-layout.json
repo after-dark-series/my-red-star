@@ -1,0 +1,744 @@
+{
+  "status": "unplaced-review-only",
+  "four_postcards_per_spread": true,
+  "native_apertures": [
+    1500,
+    1000
+  ],
+  "positions": [
+    [
+      124,
+      150
+    ],
+    [
+      124,
+      1330
+    ]
+  ],
+  "new_drawings": 3,
+  "retained_original_drawings": 1,
+  "blocked_call02_retried": false,
+  "items": [
+    {
+      "id": "P16W1",
+      "image": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+      "label": "Nový návrh — čerstvé napouštění podle původního tent_ink",
+      "description": "Adéla11 u pumpy vlevo a Daniel15 s vědrem vpravo společně plní vanu uvnitř stodoly. Oba přesně18letí dospělí. Nová celá pracovní kresba podle původního tent_ink; bez dialogu.",
+      "crop": [
+        18,
+        12,
+        1518,
+        1012
+      ],
+      "call": 4,
+      "status": "new-unapproved"
+    },
+    {
+      "id": "P16W2",
+      "image": "03_composition/foglar/018_019/Barn-tub-interior-right-black-arc-cleaned-LOCAL13.png",
+      "label": "Původní kresba — nová generace byla zablokována",
+      "description": "Původní nezměněný vstup Adély do vany a Danielovo dolévání vody, pouze celý jednotně umístěný do pohlednicového formátu. Překreslení v tomto úkolu bylo zablokováno; neoznačovat za nový výstup.",
+      "crop": null,
+      "call": null,
+      "status": "retained-original-after-block"
+    },
+    {
+      "id": "P17W1",
+      "image": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+      "label": "Nový návrh — voda na záda podle původního tent_ink",
+      "description": "Adéla11 sedí vlevo ve vaně, Daniel15 vpravo z levého profilu drží zdravou levou rukou malý plechový hrnek a lije vodu na horní část jejích zad. Oba přesně18letí dospělí. Nová celá pracovní kresba; bez dialogu.",
+      "crop": [
+        18,
+        12,
+        1518,
+        1012
+      ],
+      "call": 6,
+      "status": "new-unapproved"
+    },
+    {
+      "id": "P17W2",
+      "image": "03_composition/foglar/016_017/P17W2-postcard-quiet-reaction-tent-ink-white-LOCAL02.png",
+      "label": "Nový návrh — tichá vzájemná reakce",
+      "description": "Bližší dvojzáběr po opláchnutí. Adéla11 sedí vlevo ve vaně a pootočí tvář k Danielovi15 vpravo; vymění si malý klidný úsměv. Daniel drží prázdný hrnek zdravou levou rukou nízko u okraje. Oba přesně18letí dospělí. Hrudník a spodní část Adélina těla zakrývá okraj a výřez. Návrh čtvrtého obrazu, bez dialogu.",
+      "crop": null,
+      "call": 5,
+      "status": "new-unapproved"
+    }
+  ],
+  "page_quality": {
+    "16": {
+      "page": "page16",
+      "source": "exports/P16-17-postcard-tent-ink-pilot-2026-12-09/staged-xml/page16.xml",
+      "canvas_px": [
+        1748,
+        2480
+      ],
+      "physical_mm": [
+        147.99733333333333,
+        209.97333333333333
+      ],
+      "output_ppi": 300.0,
+      "minimum_ppi": 300.0,
+      "target_ppi": 600.0,
+      "source_xml_sha256": "7777d3dc8055f4a785353c33f2fe9d2f11c0d9e08cd192f8b8a25c09c29d99ed",
+      "layers": [
+        {
+          "path": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+          "sha256": "e16fa72740aa734280a66b247e924108d09d19fab93cb55fb26fc579b28998e6",
+          "native_px": [
+            1536,
+            1024
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": false,
+          "ppi_interpretation": "upper-bound-from-current-file-grid",
+          "evidence": {
+            "path": "03_composition/foglar/016_017/P16W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+            "operation": "observed",
+            "evidence": "00_draft/archive/P16-17-postcard-tent-ink-pilot-2026-12-09/white04.json",
+            "parent_sha256": "c0d89d744893c33bad6a4babf87118dad9bd46e0c9715611eb19a9a03a6a8afd",
+            "output_px": [
+              1536,
+              1024
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P16W1-postcard-pilot",
+          "object": "P16W1-postcard-pilot",
+          "window": "P16W1",
+          "visible_bounds_px": [
+            124,
+            150,
+            1624,
+            1150
+          ],
+          "visible_alpha_sha256": "8d274c9e3d60b0d05cdae6f03e4e5ecc78ad8f45ddc346ca6f2be21d9186757f",
+          "effective_ppi": [
+            300.0,
+            300.0
+          ],
+          "minimum_effective_ppi": 300.0,
+          "enlargement_headroom_at_300": 1.0,
+          "required_native_px_at_minimum": [
+            1536,
+            1024
+          ],
+          "required_native_px_at_target": [
+            3072,
+            2048
+          ]
+        },
+        {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+          "native_px": [
+            3232,
+            1490
+          ],
+          "alpha_bounds": [
+            8,
+            8,
+            3224,
+            1482
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/frames/storyboard/rectangle-04.png",
+            "operation": "fit",
+            "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+            "output_px": [
+              3232,
+              1490
+            ],
+            "returned_px": [
+              3232,
+              1490
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P16W1-postcard-frame",
+          "object": "P16W1-postcard-frame",
+          "window": "P16W1",
+          "visible_bounds_px": [
+            109,
+            135,
+            1639,
+            1165
+          ],
+          "visible_alpha_sha256": "0aaccef75860886595cbf65d93b7b6fccf3254f40e89316c049d6202a1763758",
+          "effective_ppi": [
+            600.0,
+            427.8
+          ],
+          "minimum_effective_ppi": 427.8,
+          "enlargement_headroom_at_300": 1.426,
+          "required_native_px_at_minimum": [
+            1616,
+            1045
+          ],
+          "required_native_px_at_target": [
+            3232,
+            2090
+          ]
+        },
+        {
+          "path": "03_composition/foglar/018_019/Barn-tub-interior-right-black-arc-cleaned-LOCAL13.png",
+          "sha256": "9cbdd24928d3be35a58b45989633df875a3b92cc9037d540e19aebc9fb411f6a",
+          "native_px": [
+            1536,
+            1024
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": false,
+          "ppi_interpretation": "upper-bound-from-current-file-grid",
+          "evidence": {
+            "path": "03_composition/foglar/018_019/Barn-tub-interior-right-black-arc-cleaned-LOCAL13.png",
+            "operation": "observed",
+            "evidence": "00_draft/archive/Barn-tub-right-black-arc-2026-12-06/LOCAL13-creation.json",
+            "output_px": [
+              1536,
+              1024
+            ],
+            "returned_px": [
+              1536,
+              1024
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P16W2-postcard-pilot",
+          "object": "P16W2-postcard-pilot",
+          "window": "P16W2",
+          "visible_bounds_px": [
+            124,
+            1330,
+            1624,
+            2330
+          ],
+          "visible_alpha_sha256": "f9bf067c7e207e55673152eccd342fddd20e85b585e0e03daec0e5e95a0b3895",
+          "effective_ppi": [
+            307.2,
+            307.2
+          ],
+          "minimum_effective_ppi": 307.2,
+          "enlargement_headroom_at_300": 1.024,
+          "required_native_px_at_minimum": [
+            1500,
+            1000
+          ],
+          "required_native_px_at_target": [
+            3000,
+            2000
+          ]
+        },
+        {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+          "native_px": [
+            3232,
+            1490
+          ],
+          "alpha_bounds": [
+            8,
+            8,
+            3224,
+            1482
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/frames/storyboard/rectangle-04.png",
+            "operation": "fit",
+            "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+            "output_px": [
+              3232,
+              1490
+            ],
+            "returned_px": [
+              3232,
+              1490
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P16W2-postcard-frame",
+          "object": "P16W2-postcard-frame",
+          "window": "P16W2",
+          "visible_bounds_px": [
+            109,
+            1315,
+            1639,
+            2345
+          ],
+          "visible_alpha_sha256": "ee80b4155a1ebacdf7e4ddead8bf7538a3833687ee0daebcd2bb268270d36d48",
+          "effective_ppi": [
+            600.0,
+            427.8
+          ],
+          "minimum_effective_ppi": 427.8,
+          "enlargement_headroom_at_300": 1.426,
+          "required_native_px_at_minimum": [
+            1616,
+            1045
+          ],
+          "required_native_px_at_target": [
+            3232,
+            2090
+          ]
+        },
+        {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+          "native_px": [
+            3496,
+            4960
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            3496,
+            4960
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/backgrounds/foglar/paper-warm.png",
+            "operation": "fit",
+            "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+            "output_px": [
+              3496,
+              4960
+            ],
+            "returned_px": [
+              3496,
+              4960
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "page16-pilot-paper",
+          "object": "page16-pilot-paper",
+          "window": null,
+          "visible_bounds_px": [
+            0,
+            0,
+            1748,
+            2480
+          ],
+          "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+          "effective_ppi": [
+            600.0,
+            600.0
+          ],
+          "minimum_effective_ppi": 600.0,
+          "enlargement_headroom_at_300": 2.0,
+          "required_native_px_at_minimum": [
+            1748,
+            2480
+          ],
+          "required_native_px_at_target": [
+            3496,
+            4960
+          ]
+        }
+      ],
+      "failures": [],
+      "metadata_failures": [],
+      "unverified": [
+        "P16W2-postcard-pilot",
+        "P16W1-postcard-pilot"
+      ],
+      "reserve_shortfalls": [
+        "P16W2-postcard-frame",
+        "P16W2-postcard-pilot",
+        "P16W1-postcard-frame",
+        "P16W1-postcard-pilot"
+      ],
+      "has_artwork": true,
+      "sampling_minimum_pass": true,
+      "print_quality_pass": true,
+      "source_sampling_verified": false,
+      "reserve_pass": false
+    },
+    "17": {
+      "page": "page17",
+      "source": "exports/P16-17-postcard-tent-ink-pilot-2026-12-09/staged-xml/page17.xml",
+      "canvas_px": [
+        1748,
+        2480
+      ],
+      "physical_mm": [
+        147.99733333333333,
+        209.97333333333333
+      ],
+      "output_ppi": 300.0,
+      "minimum_ppi": 300.0,
+      "target_ppi": 600.0,
+      "source_xml_sha256": "746f9c0e71165cda7053b40a3ffa22900da0083c717f803b37e2a664c45c67c4",
+      "layers": [
+        {
+          "path": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+          "sha256": "831cc1fad23438e9b7f2324f6d787b2a70d29a1cc7e46f8c24be531cf5765e4a",
+          "native_px": [
+            1536,
+            1024
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": false,
+          "ppi_interpretation": "upper-bound-from-current-file-grid",
+          "evidence": {
+            "path": "03_composition/foglar/016_017/P17W1-postcard-full-tent-ink-fresh-white-LOCAL03.png",
+            "operation": "observed",
+            "evidence": "00_draft/archive/P16-17-postcard-tent-ink-pilot-2026-12-09/white06.json",
+            "parent_sha256": "39fbaa8b650429a3b910ea8071c8c63717a1bd5356f61f0dbb05461f6b1eebf8",
+            "output_px": [
+              1536,
+              1024
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P17W1-postcard-pilot",
+          "object": "P17W1-postcard-pilot",
+          "window": "P17W1",
+          "visible_bounds_px": [
+            124,
+            150,
+            1624,
+            1150
+          ],
+          "visible_alpha_sha256": "8d274c9e3d60b0d05cdae6f03e4e5ecc78ad8f45ddc346ca6f2be21d9186757f",
+          "effective_ppi": [
+            300.0,
+            300.0
+          ],
+          "minimum_effective_ppi": 300.0,
+          "enlargement_headroom_at_300": 1.0,
+          "required_native_px_at_minimum": [
+            1536,
+            1024
+          ],
+          "required_native_px_at_target": [
+            3072,
+            2048
+          ]
+        },
+        {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+          "native_px": [
+            3232,
+            1490
+          ],
+          "alpha_bounds": [
+            8,
+            8,
+            3224,
+            1482
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/frames/storyboard/rectangle-04.png",
+            "operation": "fit",
+            "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+            "output_px": [
+              3232,
+              1490
+            ],
+            "returned_px": [
+              3232,
+              1490
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P17W1-postcard-frame",
+          "object": "P17W1-postcard-frame",
+          "window": "P17W1",
+          "visible_bounds_px": [
+            109,
+            135,
+            1639,
+            1165
+          ],
+          "visible_alpha_sha256": "0aaccef75860886595cbf65d93b7b6fccf3254f40e89316c049d6202a1763758",
+          "effective_ppi": [
+            600.0,
+            427.8
+          ],
+          "minimum_effective_ppi": 427.8,
+          "enlargement_headroom_at_300": 1.426,
+          "required_native_px_at_minimum": [
+            1616,
+            1045
+          ],
+          "required_native_px_at_target": [
+            3232,
+            2090
+          ]
+        },
+        {
+          "path": "03_composition/foglar/016_017/P17W2-postcard-quiet-reaction-tent-ink-white-LOCAL02.png",
+          "sha256": "5091945a617a25c0679727434e36e851daa4d9cc1d1f76bca23f21bd250b1c0e",
+          "native_px": [
+            1536,
+            1024
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": false,
+          "ppi_interpretation": "upper-bound-from-current-file-grid",
+          "evidence": {
+            "path": "03_composition/foglar/016_017/P17W2-postcard-quiet-reaction-tent-ink-white-LOCAL02.png",
+            "operation": "observed",
+            "evidence": "00_draft/archive/P16-17-postcard-tent-ink-pilot-2026-12-09/white05.json",
+            "parent_sha256": "0fa42270afe400141451e33c3e455cd7051631b3ecf28bb24b6bb8d36ddbd87c",
+            "output_px": [
+              1536,
+              1024
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P17W2-postcard-pilot",
+          "object": "P17W2-postcard-pilot",
+          "window": "P17W2",
+          "visible_bounds_px": [
+            124,
+            1330,
+            1624,
+            2330
+          ],
+          "visible_alpha_sha256": "f9bf067c7e207e55673152eccd342fddd20e85b585e0e03daec0e5e95a0b3895",
+          "effective_ppi": [
+            307.2,
+            307.2
+          ],
+          "minimum_effective_ppi": 307.2,
+          "enlargement_headroom_at_300": 1.024,
+          "required_native_px_at_minimum": [
+            1500,
+            1000
+          ],
+          "required_native_px_at_target": [
+            3000,
+            2000
+          ]
+        },
+        {
+          "path": "04_objects/frames/storyboard/rectangle-04.png",
+          "sha256": "d695a36b08b8fe2fe43e22ab8c7d932794e2c977fc41ca818edeac83cc7cdcb9",
+          "native_px": [
+            3232,
+            1490
+          ],
+          "alpha_bounds": [
+            8,
+            8,
+            3224,
+            1482
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/frames/storyboard/rectangle-04.png",
+            "operation": "fit",
+            "evidence": "native-geometric-rasterization; integer-coordinate rectangular outline; no API, resize or interpolation",
+            "output_px": [
+              3232,
+              1490
+            ],
+            "returned_px": [
+              3232,
+              1490
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "P17W2-postcard-frame",
+          "object": "P17W2-postcard-frame",
+          "window": "P17W2",
+          "visible_bounds_px": [
+            109,
+            1315,
+            1639,
+            2345
+          ],
+          "visible_alpha_sha256": "ee80b4155a1ebacdf7e4ddead8bf7538a3833687ee0daebcd2bb268270d36d48",
+          "effective_ppi": [
+            600.0,
+            427.8
+          ],
+          "minimum_effective_ppi": 427.8,
+          "enlargement_headroom_at_300": 1.426,
+          "required_native_px_at_minimum": [
+            1616,
+            1045
+          ],
+          "required_native_px_at_target": [
+            3232,
+            2090
+          ]
+        },
+        {
+          "path": "04_objects/backgrounds/foglar/paper-warm.png",
+          "sha256": "e39b0febae46e48f10b310704990898eef8710d50547b70eb9f78f777e505169",
+          "native_px": [
+            3496,
+            4960
+          ],
+          "alpha_bounds": [
+            0,
+            0,
+            3496,
+            4960
+          ],
+          "samples_per_pixel": [
+            1.0,
+            1.0
+          ],
+          "sampling_verified": true,
+          "ppi_interpretation": "verified-pipeline-sampling",
+          "evidence": {
+            "path": "04_objects/backgrounds/foglar/paper-warm.png",
+            "operation": "fit",
+            "evidence": "procedural-constant-paper-tone-native-grid; no-interpolation; not-illustration-detail",
+            "output_px": [
+              3496,
+              4960
+            ],
+            "returned_px": [
+              3496,
+              4960
+            ],
+            "samples_per_output_pixel": [
+              1.0,
+              1.0
+            ]
+          },
+          "layer": "page17-pilot-paper",
+          "object": "page17-pilot-paper",
+          "window": null,
+          "visible_bounds_px": [
+            0,
+            0,
+            1748,
+            2480
+          ],
+          "visible_alpha_sha256": "c981e20a3c74fe2714ccfa35a13d22053fe256d97076f3ef553d2e2fe625ae8f",
+          "effective_ppi": [
+            600.0,
+            600.0
+          ],
+          "minimum_effective_ppi": 600.0,
+          "enlargement_headroom_at_300": 2.0,
+          "required_native_px_at_minimum": [
+            1748,
+            2480
+          ],
+          "required_native_px_at_target": [
+            3496,
+            4960
+          ]
+        }
+      ],
+      "failures": [],
+      "metadata_failures": [],
+      "unverified": [
+        "P17W2-postcard-pilot",
+        "P17W1-postcard-pilot"
+      ],
+      "reserve_shortfalls": [
+        "P17W2-postcard-frame",
+        "P17W2-postcard-pilot",
+        "P17W1-postcard-frame",
+        "P17W1-postcard-pilot"
+      ],
+      "has_artwork": true,
+      "sampling_minimum_pass": true,
+      "print_quality_pass": true,
+      "source_sampling_verified": false,
+      "reserve_pass": false
+    }
+  },
+  "global_master_changes": false,
+  "canonical_page_changes": false
+}

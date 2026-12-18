@@ -1,0 +1,84 @@
+{
+  "task": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10",
+  "status": "OUTPUT_BLOCKED_NO_IMAGE",
+  "call_id": "P9W2-knee-to-chest-undressing-TEMP-2026-12-10-call01",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "inputs": [
+    {
+      "path": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-face-nurse-two-arms-raised-calf-native03.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/P9W2-face-nurse-two-arms-raised-calf-native03.png",
+      "sha256": "d845972dc9889f2c30023bfbbbe365c38e3113324168ae4d69dd838116620f9d",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 3706680,
+      "role": "EDIT TARGET exact latest native03; correct high-knee pose and remove duplicate worn briefs"
+    },
+    {
+      "path": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-knee-to-chest-two-arm-pose.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/LOCAL-knee-to-chest-two-arm-pose.png",
+      "sha256": "3838c20f904358b0498b908616dd4a08e3c258a2610e569c8f0d61562ee8ce6b",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 48390,
+      "role": "LOCAL pure abstract new knee-forward/up topology; TWO arms/TWO legs"
+    },
+    {
+      "path": "cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-turn-back-Petra-hands-natural-nurse-TEMP-2026-12-10/own-Daniel-intact-Petra-approved-nurse15-lossless-board.png",
+      "sha256": "e14b4c301bd01660821fb94555e86315fe53dcdf2f349f23e07c06a2841d8f5b",
+      "native_size": [
+        2877,
+        1536
+      ],
+      "mode": "RGB",
+      "bytes": 2936049,
+      "role": "OWN character identities/whole+SAME heads; old intact-state briefs not clothing authority after latest clarification"
+    },
+    {
+      "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+      "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3005358,
+      "role": "Current required empty tent environment authority"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704,
+      "role": "Actual original pen only"
+    }
+  ],
+  "prompt": "prompts/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/01-knee-forward-to-chest-after-briefs-removal.txt",
+  "prompt_file_sha256": "22c769c0f70c81b2021b70c83316a93345b9c4ca84cbc4bc9fdf4722f918824d",
+  "submitted_prompt_sha256": "44df1438d1fd252b39ae01d4227695e06702080b810a097c96f14cce31e15119",
+  "transparent_background": false,
+  "temp_only": true,
+  "page_activation": false,
+  "expected_output": "cache/codex/P9W2-knee-to-chest-undressing-TEMP-2026-12-10/P9W2-knee-to-chest-native01.png",
+  "http_status": 400,
+  "code": "moderation_blocked",
+  "category": "sexual",
+  "moderation_stage": "output",
+  "request_id": "74b116b6-1a07-46d8-a4b0-700849001e77",
+  "returned_images": 0,
+  "retry_same_content": false,
+  "cli_or_backend_switch": false
+}

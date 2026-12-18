@@ -1,0 +1,107 @@
+{
+  "task": "P32W2-confirmed-lines-and-elbow-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": [
+    "Ano tam a pak se podívej napravo pod jeho loktem a zakroužkuj dalsi",
+    "Ano"
+  ],
+  "interpretation": "Erase confirmed short straight remnants1/2 and dangling garment contours3 under right elbow. Preserve original breast curve/shading, elbow and torso outlines. Confirmation covers target regions, not unseen final pixels, placement or global canon.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py; continuous white255 source-width strokes with body protection",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-Adela-under-arm-two-lines-LOCAL21.png",
+  "actual_LOCAL_parent_sha256": "11de2e6518ecdb38926918a87f8262fad048a1e378fd4a9454dbea6a29aab9b0",
+  "output": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+  "sha256": "91c60caa71d83bc986d9a1bf432ee56b2dcf41f3e8b14bcb321c353b79305ae5",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-confirmed-lines-and-elbow-local-2026-12-17/output-LOCAL22-final03.png",
+  "recipe": "00_draft/archive/P32W2-confirmed-lines-and-elbow-local-2026-12-17/recipe03.json",
+  "effective_mask": "00_draft/archive/P32W2-confirmed-lines-and-elbow-local-2026-12-17/effective03-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-Adela-under-arm-two-lines-LOCAL21.png",
+      "sha256": "11de2e6518ecdb38926918a87f8262fad048a1e378fd4a9454dbea6a29aab9b0",
+      "role": "actual LOCAL parent/render view: neutral native whole LOCAL21 at1:1; no new model references"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-confirmed-lines-and-elbow-local-2026-12-17/target03-L.png",
+      "sha256": "b5394541b786dc622f300a649cb6a2343c37ad3ea2009ad470347e2d1d08b3d6",
+      "role": "continuous native source-width target stroke geometry, author-confirmed regions1/2/3"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-confirmed-lines-and-elbow-local-2026-12-17/protect03-L.png",
+      "sha256": "eb41b22e6504770a9962f50bc3f81a33c3d21e711eec1b581adc38611cbaeeaa",
+      "role": "original breast curve/shading, elbow, outer torso and background protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-Adela-under-arm-two-lines-LOCAL21.png",
+      "sha256": "11de2e6518ecdb38926918a87f8262fad048a1e378fd4a9454dbea6a29aab9b0",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 3,
+  "internal_QA_outputs": [
+    "output-LOCAL22-01.png: remaining stroke AA",
+    "output-LOCAL22-final02.png: one lower-edge AA pixel235"
+  ],
+  "selected_final_operation": "recipe03 from pristine LOCAL21, not prior QA outputs",
+  "changed_pixels": 537,
+  "changed_bbox": [
+    771,
+    414,
+    953,
+    503
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_already_neutral_white": true,
+  "new_global_color_operation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "original_breast_curve_and_shading_exact": true,
+  "curve_preservation_native_ROIs": [
+    [
+      775,
+      422,
+      805,
+      450
+    ],
+    [
+      805,
+      420,
+      837,
+      445
+    ],
+    [
+      900,
+      430,
+      982,
+      461
+    ]
+  ],
+  "visual_QA": "Native enlarged regions1/2 and3 inspected. Straight short remnants gone including AA; hanging loop contours gone. Original breast curve/shading, arm and torso contact shadows retained. Final03 additionally removes one verified AA235 corner pixel931,499 of the same lower outline; no anatomy reconstructed.537changedpixelsbbox771,414–953,503.0MODEL. All prior source bytes, creation and globalcanon retained."
+}

@@ -1,0 +1,108 @@
+{
+  "task": "Restore retained P16W2 whole variant with readable torso and abdomen after author reports hairy version distorted",
+  "author_instruction": "tady ta verze s chlupama je divna, v predchozich layers je vlastne videt trup a bricho",
+  "before_page_sha256": "a01ac6433cd01905cf9347a12c98146e0eb8d8c41e4c5a72af209187dfc476b2",
+  "after_page_sha256": "bfa6d6f9843e2af336dcb7398132c2638db30c022a2ac3d50e965ae56ee1834a",
+  "active_existing_layer": "P10W2-current-canonA-nape-care-scene-proposal01",
+  "disabled_existing_layer": "P11W2-Daniel-approved15-active",
+  "active_native": "03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png",
+  "active_native_sha256": "bfdfd2eb0caba975f0bdbe817cbb380f130766ffab7092372fb820ef0baec423",
+  "changes": "Only two existing layer disabled/layersDisabled flags; no source/placement/creation/order or semantic changes",
+  "changed_fullpage_bbox": [
+    281,
+    1282,
+    1467,
+    2398
+  ],
+  "outside_window_fullRGBA_exact": true,
+  "W1_fullRGBA_exact": true,
+  "other_page_XML_exact": 65,
+  "native_hashes_exact": 36,
+  "protected_catalog_policy_registry_usage_files_exact": 37,
+  "page_guard": "PASS",
+  "snapshots": 0,
+  "new_model_calls": 0,
+  "new_artwork": 0,
+  "new_canon_or_print_approval": false,
+  "quality_failures": [],
+  "existing_quality_metadata_error_count": 34,
+  "active_sampling": [
+    {
+      "path": "03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png",
+      "sha256": "bfdfd2eb0caba975f0bdbe817cbb380f130766ffab7092372fb820ef0baec423",
+      "native_px": [
+        1293,
+        1216
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1293,
+        1216
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "03_composition/foglar/010_011/P10W2-current-canonA-nape-care-scene-native01.png",
+        "operation": "observed",
+        "evidence": "00_draft/archive/P10W1-approved-P10W2-canonA-2026-12-15/creation01.json",
+        "output_px": [
+          1293,
+          1216
+        ],
+        "returned_px": [
+          1293,
+          1216
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P10W2-current-canonA-nape-care-scene-proposal01",
+      "object": "P10W2-current-canonA-nape-care-scene-proposal01",
+      "window": "P16W2",
+      "visible_bounds_px": [
+        281,
+        1282,
+        1467,
+        2398
+      ],
+      "visible_alpha_sha256": "19933d2f5270e9909100ded9a0d1b2c781b4450c0028a4d89a0502928ac3a07a",
+      "effective_ppi": [
+        326.7902274641955,
+        326.8817204301075
+      ],
+      "minimum_effective_ppi": 326.7902274641955,
+      "enlargement_headroom_at_300": 1.0893007582139849,
+      "required_native_px_at_minimum": [
+        1187,
+        1116
+      ],
+      "required_native_px_at_target": [
+        2374,
+        2232
+      ]
+    }
+  ],
+  "review_window": "exports/reviews/p16w2-readable-torso-restore-2026-12-18/window.png",
+  "make_render": "PASS",
+  "frame_check": "PASS",
+  "live_browser": "PASS; previous variant visibly selected and rendered",
+  "print_check": "FAIL: 34 existing XML metadata failures; 0 resolution/layout failures",
+  "fresh_current_page_sha256": "1fea2035082da09b9e8683fa543b729bc01c4da6abc625635971673fd992b95d",
+  "concurrent_other_work_preserved": {
+    "post_publication_page_changed": true,
+    "RGBA_delta_bbox": [
+      291,
+      488,
+      1026,
+      993
+    ],
+    "P16W2_review_RGBA_still_exact": true
+  }
+}

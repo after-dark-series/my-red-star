@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-15",
+  "instruction": "Zapni a pojďme dál",
+  "scope": "Exactly both last-shown Petra P10W1 and P10W2 candidates at unchanged whole-source placement; page use approval only.",
+  "approved_proof": "exports/P10-canon-correction-20261215/proposal/page10.png",
+  "approved_proof_sha256": "f91158863a7b94b3caacbabeb2bdbafc640bc9ace4e2c5b8502ae5be304ff9f3",
+  "candidate_sha256": {
+    "04_objects/petra/foglar/P10W1-petra.png": "7fa907d8e910e037955b9de14ade3721654b0db493d38c930ce484e251c93042",
+    "04_objects/petra/foglar/P10W2-petra.png": "872f9e5add3a88f1a9614865084fd17acdc3379984c6e4e721259fba5534579c"
+  },
+  "page_before_sha256": "82760980144648b1847e0904862bb82792a8c5d7da78568f54fe47e5bfa4fde3",
+  "page_after_sha256": "ff29d239b323c6e5e21b6435f20ab7cc047785641ea64d25f29402de5e5d4636",
+  "replacements": [
+    {
+      "key": "P10W1-canon-20261215-petra-proposal01",
+      "old_key": "P7W1-shared01-petra-layer",
+      "window": "P10W1",
+      "image": "04_objects/petra/foglar/P10W1-petra.png",
+      "sha256": "7fa907d8e910e037955b9de14ade3721654b0db493d38c930ce484e251c93042",
+      "effective_ppi": 636.3131073103638,
+      "native_size": [
+        1085,
+        1449
+      ],
+      "registration": {
+        "type": "whole-figure-uniform-registration",
+        "source_transform": {
+          "x": "256.65748355263145",
+          "y": "96.277138157894797",
+          "scale": "0.4983963815789474"
+        },
+        "no_resampling_or_local_pixel_edits": true,
+        "reason": "Model returned1085x1449 instead of original1151x1367; align entire figure height/top/right edge without stretching or modifying pixels.",
+        "alpha_threshold": 128,
+        "old_bounds": [
+          820,
+          61,
+          1151,
+          1339
+        ],
+        "new_bounds": [
+          731,
+          65,
+          1085,
+          1416
+        ]
+      }
+    },
+    {
+      "key": "P10W2-canon-20261215-petra-proposal01",
+      "old_key": "P7W2-Petra03-leaning-behind-native02",
+      "window": "P10W2",
+      "image": "04_objects/petra/foglar/P10W2-petra.png",
+      "sha256": "872f9e5add3a88f1a9614865084fd17acdc3379984c6e4e721259fba5534579c",
+      "effective_ppi": 545.4545454545454,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "registration": {
+        "type": "same-whole-canvas-and-transform",
+        "source_transform": {
+          "x": "1190",
+          "y": "155",
+          "scale": "0.55"
+        },
+        "no_resampling_or_local_pixel_edits": true
+      }
+    }
+  ],
+  "global_canon_changed": false,
+  "production_print_approved": false,
+  "native_bytes_unchanged": true,
+  "blocked_Daniel_and_joined_scene_retained_original": true,
+  "activation_verification": {
+    "rendered_proof": "06_print/page10.png",
+    "exact_approved_proof_RGBA_at_initial_activation_verification": true,
+    "later_concurrent_page10_changes_observed": [
+      "P10W3-current-canonA-whole-proposal01 and associated W3 visibility changes"
+    ],
+    "our_two_approved_Petra_layers_still_enabled": true,
+    "concurrent_changes_preserved": true,
+    "native_candidates_unchanged": true
+  }
+}

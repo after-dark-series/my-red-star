@@ -1,0 +1,126 @@
+{
+  "task": "P9W5-Daniel04-with-foreground-nurse-2026-12-14",
+  "operation": "LOCAL05 whole nurse translation LEFT80px only, right anatomical flank remains visible",
+  "created_at_utc": "2026-12-14T09:30:43.539431+00:00",
+  "author_request": "jeho pravýho boku, tím pádem jako boku zleva. Takže posuň ji teďka trochu víc doleva.",
+  "interpretation": "Explicit anatomical RIGHT flank, image LEFT; move whole nurse slightly left from current04",
+  "parent_placement": "00_draft/archive/P9W5-Daniel04-with-foreground-nurse-2026-12-14/placement-LOCAL04.json",
+  "parent_ORA": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-flank-visible-nurse-right-two-art-layers-LOCAL04.ora",
+  "parent_ORA_sha256": "c6323aa2fd209e5a985b57c46a4583fa7c7e967abaa2619b5a761a2b58fa8770",
+  "canvas": [
+    1400,
+    1479
+  ],
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+    "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+    "whole_position": [
+      0,
+      0
+    ],
+    "whole_scale": 1,
+    "rotation_degrees": 0,
+    "full_native_PNG_member_byteexact": true,
+    "all_source_rows_and_canvas_retained": true
+  },
+  "nurse": {
+    "source": "cache/codex/P9W5-same-axis-upright-nurse-2026-12-13/P9W5-own-nurse15-SAME-AXIS-white-LOCAL02.png",
+    "sha256": "cfa726e5ef528f00d2f89d560ba5e6a5c0cd64f9e517abd039a7cc76da0692d8",
+    "whole_uniform_scale": 1.25,
+    "whole_position": [
+      120,
+      7
+    ],
+    "rotation_degrees": 0,
+    "rendering_size": [
+      1568,
+      1568
+    ],
+    "rendering": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-nurse-equal-height-whole-RENDERING-LOCAL02.png",
+    "rendering_sha256": "3c5f9b9fee66b80a0310c52fc43f56dad6d94c2d204e425ca24e7fc9502e9049",
+    "native_pixels_alpha_hiddenRGB_unchanged": true,
+    "sampling": "Existing shared renderer whole-layer LANCZOS only; no source pixel/alpha edits"
+  },
+  "nurse_from": [
+    200,
+    7
+  ],
+  "nurse_to": [
+    120,
+    7
+  ],
+  "delta": [
+    -80,
+    0
+  ],
+  "both_original_art_PNG_and_paper_members_byteexact": true,
+  "Daniel_and_paper_XML_subtrees_byteexact": true,
+  "nurse_XML_changes_only_x": true,
+  "nurse_uniform_scale_Y_rotation_and_canvas_unchanged": true,
+  "height_placement_QA": {
+    "goal": "Comparable head size, same crown level and similar shoulder level; nurse laterally offset to keep Daniel face readable",
+    "Daniel_dark_head_top_y": 12,
+    "nurse_owned_alpha32_crown_top_y": 16,
+    "nurse_rendered_full_owned_alpha32_bbox": [
+      454,
+      9,
+      1148,
+      1568
+    ],
+    "manual_approximate_head_landmarks": {
+      "Daniel_head_ROI": [
+        440,
+        0,
+        850,
+        430
+      ],
+      "nurse_original_head_ROI": [
+        470,
+        0,
+        790,
+        330
+      ]
+    },
+    "physical_height_not_calibrated": "No shared visible footline/full figures; equal apparent height is a 2D qualitative correction, not a stature measurement"
+  },
+  "manual_visibility_QA": {
+    "anatomical_RIGHT_flank_image_LEFT_manual": {
+      "ROI": [
+        330,
+        720,
+        515,
+        980
+      ],
+      "foreground_alpha_extrema": [
+        0,
+        0
+      ],
+      "pixels_exact_to_Daniel": true,
+      "changed_pixels": 0
+    },
+    "Daniel_face_glasses_manual": {
+      "ROI": [
+        565,
+        230,
+        800,
+        430
+      ],
+      "foreground_alpha_extrema": [
+        0,
+        255
+      ],
+      "pixels_exact_to_Daniel": false,
+      "changed_pixels": 5600
+    }
+  },
+  "actual_MODEL_calls": 0,
+  "actual_direct_model_file_uses": 0,
+  "new_whitebases_erases_native_edits_or_resampling": 0,
+  "ORA_art_layers": 2,
+  "ORA_background_layers": 1,
+  "ORA_merged_reconstructed_RGBA_exact": true,
+  "activation": false,
+  "review": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-right-flank-visible-nurse-left-review-LOCAL05.png",
+  "ORA": "exports/P9W5-Daniel04-with-foreground-nurse-2026-12-14/P9W5-Daniel04-right-flank-visible-nurse-left-two-art-layers-LOCAL05.ora",
+  "status": "UNPLACED LOCAL05 slight left shift with anatomical RIGHT flank visible, exact author review pending"
+}

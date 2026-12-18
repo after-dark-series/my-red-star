@@ -1,0 +1,217 @@
+{
+  "type": "LOCAL",
+  "tool": "Python/Pillow",
+  "operation": "remove remaining visible waistband/leg trim and inner cloth hatch marks in bounded existing covered region",
+  "author_request": "Ty slipy nejsou odmazane1; prior explicit Python request",
+  "source": "04_objects/daniel/storyboard/p16w1-daniel-40.png",
+  "source_sha256": "b954423a5e9a070c2fe218a0adc2b94481cd299266025faa30c2184640343539",
+  "output": "04_objects/daniel/storyboard/p16w1-daniel-50.png",
+  "sha256": "d9ed6a67919982af548d1d864a0254c7d3512141837a0a21ac17f6e23430d3c5",
+  "native_size": [
+    1409,
+    1117
+  ],
+  "mode": "RGB",
+  "source_alpha_exact": true,
+  "native_grid_exact": true,
+  "changed_RGB_pixels": 3877,
+  "changed_RGB_bbox": [
+    537,
+    721,
+    738,
+    961
+  ],
+  "RGB_outside_explicit_garment_mask_exact": true,
+  "full_opaque_coverage_preserved": true,
+  "anatomy_drawn": false,
+  "thigh_and_outer_body_contours_protected": true,
+  "headpaste_resample_crop": false,
+  "method": "Remove dark garment trim/folds inside explicit polygon only; subtract9px protection around existing thigh/outerbody contour. Fill original17px median white texture with250whitefloor. Native6px alpha-interior guard and storyboard connected-background6px guard protect exact outer silhouette; all original alpha preserved. No new anatomy, line drawing, resize or MODEL.",
+  "erase_polygon": [
+    [
+      534,
+      922
+    ],
+    [
+      541,
+      899
+    ],
+    [
+      553,
+      876
+    ],
+    [
+      574,
+      852
+    ],
+    [
+      602,
+      829
+    ],
+    [
+      632,
+      808
+    ],
+    [
+      662,
+      786
+    ],
+    [
+      691,
+      763
+    ],
+    [
+      718,
+      739
+    ],
+    [
+      737,
+      720
+    ],
+    [
+      733,
+      754
+    ],
+    [
+      720,
+      792
+    ],
+    [
+      702,
+      835
+    ],
+    [
+      682,
+      881
+    ],
+    [
+      672,
+      916
+    ],
+    [
+      677,
+      950
+    ],
+    [
+      694,
+      977
+    ],
+    [
+      713,
+      993
+    ],
+    [
+      672,
+      985
+    ],
+    [
+      631,
+      974
+    ],
+    [
+      591,
+      958
+    ],
+    [
+      556,
+      943
+    ]
+  ],
+  "protect_thigh": [
+    [
+      746,
+      700
+    ],
+    [
+      744,
+      720
+    ],
+    [
+      739,
+      735
+    ],
+    [
+      733,
+      750
+    ],
+    [
+      728,
+      765
+    ],
+    [
+      722,
+      780
+    ],
+    [
+      717,
+      795
+    ],
+    [
+      711,
+      810
+    ],
+    [
+      706,
+      825
+    ],
+    [
+      701,
+      840
+    ],
+    [
+      694,
+      855
+    ],
+    [
+      690,
+      870
+    ],
+    [
+      686,
+      885
+    ],
+    [
+      684,
+      900
+    ],
+    [
+      685,
+      915
+    ],
+    [
+      690,
+      930
+    ],
+    [
+      698,
+      945
+    ],
+    [
+      711,
+      960
+    ],
+    [
+      740,
+      970
+    ],
+    [
+      765,
+      975
+    ]
+  ],
+  "protect_outer": [],
+  "mask_sha256": "744837016b7e2e10bcffc1586705fe0430feaec80b0eb6b83a417dc0ec92e454",
+  "native_before_RGBA_sha256": "1e2584286d957739eb3ac3603a47a74320e5c86f8ffd1629ff9fafdf5112cd7f",
+  "native_after_RGBA_sha256": "0a096446b42a4ffa8b8260adddfd68ebfb8d2c7aefa3ea1966bac160b71c8fa5",
+  "actual_model_calls": 0,
+  "actual_LOCAL_art_operations": 1,
+  "new_pixels_author_approved": false,
+  "edited_cache_path": "cache/codex/p16w1-brief-trim-local-2026-12-18/storyboard-edited.png",
+  "operation_code": "00_draft/archive/p16w1-brief-trim-local-2026-12-18/operation.py",
+  "operation_code_sha256": "761621cae374fd75bd2d9308ff8c8ac752c856f529b13592d06bf12c075161c0",
+  "applied_skill": "docs/skills/my-red-star-generation/SKILL.md",
+  "explicit_author_override": "Requested local Python seam editing instead of MODEL regeneration; selected derivatives preserve source native grid/alpha.",
+  "selected_LOCAL_derivative_count": 2,
+  "internal_QA_mask_recipes_tested": 2,
+  "MODEL_calls_this_task": 0
+}

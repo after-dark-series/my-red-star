@@ -1,0 +1,53 @@
+{
+  "task": "p13w2-daniel20-2026-12-18",
+  "stage": "illustrated-storyboard-preparation",
+  "draft": "Daniel, dospělý18, uprostřed stojí bosý zády k divákovi, hlavu otáčí doprava ke zdravotnici, ústa zavřená. Bez oděvu; přední intimní partie nejsou vidět. Dvě celé vlastní paže, oba lokty lehce pokrčené a prázdné ruce nízko před břichem, levá dlaň částečně zakrytá vlastním trupem. Uvolněná přirozená dospělá postava, obě celé nohy. Staré suché oděrky jen na pravém rameni, paži, boku a vnější straně pravé nohy. Záda bez ochlupení hrudi. Brýle a tmavé vlny podle vlastního kánonu20; střídmý tent_ink.",
+  "page": 13,
+  "window": 2,
+  "layer_key": "P10W2-Daniel-approved15-active",
+  "actual_MODEL_parent": "04_objects/daniel/storyboard/p12w2-daniel.png",
+  "actual_parent_sha256": "b212577a8a5cf2d8e90f9b8aeb9a07d8afc7acd0bb294b30165c4f61996b4e7f",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p12w2-daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w2-daniel20-2026-12-18/inputs/board-01-p12w2-daniel.png",
+      "role": "EDIT TARGET: actual CURRENT own illustrated standing storyboard from P12W2. Edit pose, gaze and canvas layout for P13W2. Current finished Foglar and all old history are comparison only and are NOT attached",
+      "sha256": "b212577a8a5cf2d8e90f9b8aeb9a07d8afc7acd0bb294b30165c4f61996b4e7f",
+      "bytes": 1057186,
+      "native_size": [
+        1055,
+        1491
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w2-daniel20-2026-12-18/inputs/board-02-canon-daniel-shirtless.png",
+      "role": "OWN exact approved20 adult likeness and natural proportions only, do not copy standing pose",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p13w2-daniel20-2026-12-18/inputs/board-03-tent_ink.png",
+      "role": "FULL original tent_ink pen family only; this output is a simplified illustrated storyboard, no foreign identity/scene/tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "prompt": "Use case: style-transfer and pose edit of a CURRENT actual illustrated storyboard. Image1 is Daniel's own complete simplified standing storyboard from current P12W2, the drawing EDIT TARGET. Image2 is his OWN exact approved20 whole avatar for identity, hair, glasses and ordinary natural ADULT18 proportions only. Image3 is FULL original tent_ink, drawing style only. One independent person, no other person or environment.\nEdit image1 into a full standing REAR THREE-QUARTER view for P13W2 on a 1050x1498 portrait white canvas. One coherent natural slim soft adult body, realistic head/body ratio and natural long thighs/shins, two bare feet, complete hair all INSIDE the canvas. Figure roughly fills x300..700 and y15..1480 with empty white surrounding margins. Feet share the same ground level. No giant head, muscular idealization, long torso/short legs, part stretch or pasted parts.\nHe stands with BACK TO VIEWER, head turned to imageRIGHT toward the offscreen nurse. Show only the genuine small right facial profile with own20 rectangular BLACK glasses, dark loose waves and closed mouth. Do not invent a full frontal face on the rear head. Both shoulders relaxed, weight balanced, right foot a little angled right.\nExactly TWO own arms: left upper arm descends on imageLEFT with left elbow gently bent; left forearm goes forward and is naturally partly occluded by his OWN trunk. His own empty LEFT hand stays in front of lower abdomen, mostly hidden. RIGHT upper arm on imageRIGHT descends, elbow bent near waist, RIGHT forearm passes forward; his empty RIGHT hand is glimpsed just beyond the right waist silhouette. Both hands low IN FRONT of his body, relaxed, no self-touching, no hand on buttock and no objects. No missing or extra limb or borrowed nurse arm. Anatomical occlusion is intentional, do not draw invisible arms over the back.\nWARDROBE AND CAMERA: unclothed adult already standing for first-aid examination, neutral rear view only. Bare back and buttocks, front intimate anatomy completely OUT OF VIEW by rear camera angle. No front reveal, garment removal action, erotic pose or added detail. No briefs, shorts, shoes, towel or held clothing. Petra carries the removed clothing in her separate asset, not here.\nOld dry scuffs only on anatomical RIGHT shoulder/upper arm/flank/outer right thigh/knee/shin, RIGHT side of image. Left side clean. Back is quiet white skin; chest hair is on the hidden front and does not migrate onto the back. Hair on head uses solid irregular BLACK ink with white cuts.\nRecognizable illustrated Graphic Novel storyboard: complete precise contours, concrete adult anatomy and pose; very sparse short directional hatches at overlapping joints, broad quiet WHITE back and leg planes. Simplify strongly compared to finished Foglar; never a stick figure, skeleton, joint diagram or bounding box. No dense engraving, honeycomb, regular mesh, photorealism, lettering, signatures, watermarks, construction marks, paper tint, frame, floor shadow or scene.",
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "output": "04_objects/daniel/storyboard/p13w2-daniel.png",
+  "final_generation_must_NOT_attach_old_finished_person": true
+}

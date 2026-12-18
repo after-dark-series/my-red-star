@@ -44,6 +44,41 @@ def serialize(element):
     return ET.tostring(element, encoding='unicode', xml_declaration=True) + '\n'
 
 
+def serialize_preserving_snapshots(element, before, *, allow_new=False):
+    """Edit live authoring data without reformatting immutable creation records."""
+    raw = before.decode('utf-8') if isinstance(before, bytes) else before
+    pattern = r'<snapshot\b[^>]*?(?:/>|>.*?</snapshot>)'
+    originals = re.findall(pattern, raw, re.S)
+    current = list(element.iter('snapshot'))
+    if not allow_new and len(originals) != len(current):
+        raise ValueError('Authoring metadata cannot add or remove creation snapshots.')
+    if allow_new:
+        from .edit import signature
+        remaining = list(zip([signature(parse(raw)) for raw in originals], originals))
+        replacements = []
+        for node in current:
+            key = signature(node)
+            if remaining and remaining[0][0] == key:
+                replacements.append(remaining.pop(0)[1])
+            else:
+                replacements.append(None)
+        if remaining:
+            raise ValueError('Existing creation snapshots cannot be removed or changed.')
+        rendered = serialize(element)
+        values = iter(replacements)
+        def replace_new(match):
+            original = next(values)
+            return match.group(0) if original is None else original
+        return re.sub(pattern, replace_new, rendered, flags=re.S)
+    for original, node in zip(originals, current):
+        from .edit import signature
+        if signature(parse(original)) != signature(node):
+            raise ValueError('Authoring metadata cannot alter a creation snapshot.')
+    rendered = serialize(element)
+    replacements = iter(originals)
+    return re.sub(pattern, lambda _: next(replacements), rendered, flags=re.S)
+
+
 def confined(root, value):
     root = Path(root).resolve()
     p = Path(value)
@@ -144,16 +179,23 @@ def write_geometry(parent, values):
 
 
 def window_manifest(node):
-    check(node,['id','version','renderMode'],['geometry','description','camera','scene','generation','render','notes'])
+    check(node,['id','version','renderMode','protected'],['geometry','description','camera','scene','generation','render','notes','creation','protection'])
+    from .protection import manifest as protection_manifest
+    protection_manifest(node)
     if node.tag != 'window' or node.get('version') != '1': raise ValueError('Expected window XML version 1')
     if node.get('renderMode') not in (None, 'composition', 'layers'):
         raise ValueError('Window renderMode must be composition or layers')
     result={}
+    from .creation import read as read_creation
+    creation=read_creation(node)
+    if creation is not None:
+        result['Creation']=creation
+        result['Description']=creation['draft']
     description=unique(node,'description')
     if description is not None:
         check(description)
         if not (description.text or '').strip():raise ValueError('Popis okna nesmí být prázdný.')
-        result['Description']=description.text
+        if creation is None:result['Description']=description.text
     geo=unique(node,'geometry')
     if geo is not None: result['Window']=read_geometry(geo)
     camera=unique(node,'camera')
@@ -196,7 +238,7 @@ def window_manifest(node):
                 check(ref, ['source'])
                 source = ref.get('source', '')
                 path = Path(source.removeprefix('/my-red-star/'))
-                if (not source.startswith('/my-red-star/04_objects/') or path.suffix.lower() != '.png'
+                if (not source.startswith(('/my-red-star/04_objects/', '/my-red-star/cache/creation-inputs/')) or path.suffix.lower() != '.png'
                         or '..' in path.parts or source in references):
                     raise ValueError('Reference kompozice musí být jedinečný PNG v Objects.')
                 references.append(source)
@@ -249,7 +291,7 @@ def window_manifest(node):
     if 'Description' in result:
         if (camera is not None or node.find('notes') is not None
                 or any(len(obj) for obj in node.findall('scene/object'))
-                or node.find('generation/composition/instruction') is not None):
+                or node.find('generation/composition/instruction') is not None) and creation is None:
             raise ValueError('Okno s jediným description nesmí obsahovat oddělené pokyny kamery, objektů ani composition/instruction. Uprav celý popis okna.')
         result['Composition']=[result['Description']]
         result.setdefault('Objects',[])
@@ -259,7 +301,10 @@ def window_manifest(node):
 def write_window(identifier, entry):
     node=ET.Element('window',id=identifier,version='1')
     if 'Window' in entry: write_geometry(node,entry['Window'])
-    if 'Description' in entry:ET.SubElement(node,'description').text=entry['Description']
+    if 'Creation' in entry:
+        from .creation import write as write_creation
+        write_creation(node,entry['Creation'])
+    elif 'Description' in entry:ET.SubElement(node,'description').text=entry['Description']
     if 'Camera' in entry and 'Description' not in entry:add_attributes(node,'camera',entry['Camera'],CAMERA)
     if 'Objects' in entry:
         scene=ET.SubElement(node,'scene')
@@ -277,7 +322,7 @@ def write_window(identifier, entry):
                 else:raise ValueError(f'Unknown object field {k}')
     generation=ET.SubElement(node,'generation')
     for k,v in entry.items():
-        if k in ('Window','Camera','Objects','Description'):continue
+        if k in ('Window','Camera','Objects','Description','Creation'):continue
         if k=='Output':generation.set('output',v)
         elif k=='Composition':
             if 'Description' in entry:continue
@@ -384,6 +429,10 @@ def write_layer(parent, snapshot):
     if native is not None:ET.SubElement(node,'nativeSize',width=text(native[0]),height=text(native[1]))
     nine=m.pop('nine_slice',None)
     if nine is not None:ET.SubElement(node,'nineSlice',dict(zip(['width','height','left','top','right','bottom'],map(text,[*nine['size'],*nine['borders']]))))
+    creation=m.pop('creation',None)
+    if creation is not None:
+        from .creation import write as write_creation
+        write_creation(node,creation)
     if m:
         effects=ET.SubElement(node,'effects')
         for k,v in m.items():write_value(effects,k,v)
@@ -393,7 +442,7 @@ def write_layer(parent, snapshot):
 def layer_object(node):
     from importlib import import_module
     RenderObject=import_module('render.object').RenderObject
-    check(node,{'key','id','window','image','disabled','layersDisabled','group','label','compositionRole','compositionJob','compositionSource','compositionSourceHash','lazuraSourceMode','lazuraSourceHash','lazuraAcceptedSourceHash','lazuraType','x','y','anchor','anchorX','anchorY','scale','scaleX','scaleY',*RENDER_SCALARS},['clip','clipRegions','clipPolygon','nativeSize','nineSlice','effects','text','rule'])
+    check(node,{'key','id','window','image','disabled','layersDisabled','group','label','compositionRole','compositionJob','compositionSource','compositionSourceHash','lazuraSourceMode','lazuraSourceHash','lazuraAcceptedSourceHash','lazuraType','x','y','anchor','anchorX','anchorY','scale','scaleX','scaleY',*RENDER_SCALARS},['clip','clipRegions','clipPolygon','nativeSize','nineSlice','effects','text','rule','creation'])
     for name in ('group', 'label'):
         if name in node.attrib and (not node.get(name).strip() or len(node.get(name)) > 120):
             raise ValueError(f'Layer {name} must contain 1–120 characters.')
@@ -430,6 +479,9 @@ def layer_object(node):
     if 'layersDisabled' in node.attrib:
         boolean(node.get('layersDisabled'))
     obj=RenderObject(node.attrib['id'])
+    from .creation import read as read_creation
+    creation=read_creation(node)
+    if creation is not None:obj.set_creation(creation)
     lettering=unique(node,'text')
     if lettering is not None:
         mapping={'font':'font','fontSize':'font_size','fill':'fill','align':'align',
@@ -646,6 +698,7 @@ def page_documents(root, path, overrides=None):
 
 def page_namespace(root,path):
     page,_,snapshots=page_documents(root,path)
+    from .filmstrip import windows
     def draw():
         for item in snapshots:item['object'].render()
-    return {'PAGE_SIZE':(number(page.attrib['width']),number(page.attrib['height'])),'DPI':number(page.get('dpi','300')),'draw':draw}
+    return {'PAGE_SIZE':(number(page.attrib['width']),number(page.attrib['height'])),'DPI':number(page.get('dpi','300')),'FRAME_WINDOWS':windows(page,path),'draw':draw}

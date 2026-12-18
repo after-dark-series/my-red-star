@@ -1,0 +1,37 @@
+{
+  "author_instruction": "Nechybí odřeniny Danielovi ?",
+  "window": "P22W1",
+  "operation": "builtin whole-scene EDIT to restore existing dry anatomical-RIGHT abrasions continuity",
+  "prompt": "prompts/P22W1-Daniel-RIGHT-abrasions-correction-2026-12-14/01-existing-dry-right-abrasions.md",
+  "prompt_sha256": "cacc56c651cb190234344adde5639144879f5ec9f1875753e96283bbdccde7a2",
+  "prompt_text": "EDITUJ první přiloženou celou komiksovou scénu P22W1. Jediná věcná oprava: Danielovi chybějí jeho už existující, starší SUCHÉ POVRCHOVÉ ODŘENINY na anatomicky PRAVÉ straně. Doplň kontinuitu těchto drobných hojících se oděrek na VIDITELNOU odkrytou kůži, podle druhé vlastní kanonické reference. Žádné čerstvé zranění, krev, rána nebo červená barva; černobílá úsporná perokresba.\n\nTŘI přímé obrazové vstupy:\n1. Současný celý wordless P22W1-Tak-jdeme-fixed-seats-whole-native02 je skutečný EDIT TARGET a parent. Zachovej tento přesný záběr, celé postavy, jejich vlastní tváře/vlasy/pózy/oblečení, stůl, židli, lavici, dvě okna a perspektivu. Nejde o nový návrh prostorového uspořádání. Šest postav zůstává na stejných místech: Daniel vlevo, Petra světlovlasá vlevo na lavici, Adéla tmavovlasá vpravo u otevřeného konce, A sedící u Adély vpravo v kostkované košili, ježatý B za židlí a kníratý C ve vestě vzadu. Není dovoleno znovu prohodit dívky nebo je přesazovat.\n2. Danielova PŮVODNÍ vlastní celá kanonická postava a její STEJNÁ hlava vpravo. Podklad pro anatomickou PRAVOU stranu a pozorovaný vzor suchých odřenin; žádná nová postava. Tato reference je v prádle, ale OBLEČENÍ V PRVNÍ SCÉNĚ SE NESMÍ MĚNIT. Daniel zůstává plně oblečený v zapnuté světlé košili s krátkými rukávy, tmavých kraťasech a světlých plátěnkách. Daniel má PŘESNĚ18let a zachovává vlastní hladkou mladou dospělou tvář, silné hranaté brýle a tmavé vlasy.\n3. Původní společná prázdná HOSPODA a půdorys s pravým skutečným NONCHARACTER vzorkem pera: pouze závazná reference prostoru a techniky. Nic z diagramů, popisků ani případných okolních značek nekresli do výsledku; neobnovuj jinou kameru z této tabule. Geometrie prvního obrazu zůstává beze změny.\n\nKAM ODŘENINY PATŘÍ:\nV cílovém záběru je Danielova anatomicky PRAVÁ paže blíže ke čtenáři, na levé/vnější straně jeho kreslené siluety. Její odkryté předloktí pod krátkým rukávem teď chybně zůstalo hladké. Doplň na vnější stranu této paže několik drobných nepravidelných suchých odřených skvrn a krátkých škrábanců v úsporné černé kresbě, s návazností na kanonický vzor. Zachovej obrys lokte, zápěstí a dlaně i všechny původní prsty, nic neprotahuj ani neotáčej. Druhá, vzdálenější LEVÁ paže s dlaní otevřenou k dívkám zůstává čistá.\nStejná anatomicky PRAVÁ noha blíže čtenáři, tedy levá/vnější noha na kresbě, má odkryté KOLENO a BÉREC/LÝTKO mezi lemem kraťasů a botou. Doplň na jejich vnější stranu stejné starší suché povrchové stopy: menší nepravidelná skupinka na koleni, několik drobných úsporných stop níže na vnějším bérci. Ostatní kůže a druhá LEVÁ noha zůstávají čisté. Nesmí to být nové šrafování jako objem celých nohou nebo velká souvislá černá skvrna.\nPůvodní odřeniny na PRAVÉM BOKU a horní části ramene zakrývá košile. Nekresli odřeniny přes látku, nezvedej košili a neodhaluj tělo. Část stehna zakrývají kraťasy, také je nevyhrnuj. Žádná nová poranění na obličeji, ostatních postavách, levých končetinách nebo na oblečení.\n\nVšechno ostatní ponech podle prvního cílového obrazu: čistě bílý podklad, černá kresba, stejné měřítko a přibližně stejný nativní poměr stran1293:1217, žádné přerámování nebo ořez. Žádné dialogy, bubliny, rámeček nebo písmo; původní „Tak jdeme.“ zůstane v samostatných editovatelných vrstvách mimo generátor. Civilní okamžik před odchodem, bez nového násilí. Úsporné suché odřeniny jsou oprava kontinuity existujícího Daniela, nikoli nový dějový úraz.\n",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/022_023/P22W1-Tak-jdeme-fixed-seats-whole-native02.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/022_023/P22W1-Tak-jdeme-fixed-seats-whole-native02.png",
+      "role": "actual whole current wordless EDIT TARGET/model parent; current scene authority",
+      "sha256": "8a8465aa66ec2cf42452a2593ee5a7628957be5a1bc5806e22ec3f005aea8662"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/P21W1-Daniel15-whole-and-own-head-NATIVE-board01.png",
+      "role": "DIRECT own Daniel15 WHOLE plus SAME own head; existing RIGHT dry-abrasion map, not clothing authority",
+      "sha256": "bde54ae6236626831b9b71e8d2a8fc9928b18e3a3c23b0bc784348499fa6878c"
+    },
+    {
+      "path": "04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/04_objects/hospoda/foglar/hospoda-room-canon-reference-LOCAL05.png",
+      "role": "own ROOM architecture and actual NONCHARACTER pen context",
+      "sha256": "11c0746ea3875eec70f29359e8b180b492b07424642e3b6d39db6698cdde29c9"
+    }
+  ],
+  "actual_input_files": 3,
+  "previous_native02_IS_actual_MODEL_parent": true,
+  "previous_QA01_NOT_used": true,
+  "prior_family2calls_NOT_recounted": true,
+  "author_requested_working_correction": true,
+  "new_exact_pixels_author_reviewed": false,
+  "activation": false,
+  "global_canon_promotion": false,
+  "production_print_approval": false
+}

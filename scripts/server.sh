@@ -23,4 +23,4 @@ for ((i=0; i<${#saved_keys[@]}; i++)); do
   export "${saved_keys[$i]}=${saved_values[$i]}"
 done
 cd "$ROOT"
-exec "$PY" -m server.launch "$@"
+exec "$PY" "$ROOT/../organizer/scripts/local_proxy.py" my-red-star.localhost "127.0.0.1:${SERVER_PORT:-8770}" -- "$PY" -m server.launch "$@"

@@ -10,7 +10,7 @@ from .layer_editor import load, revision
 from .window_render import mode, remember_layers
 
 
-def save(root, page, window, body):
+def save(root, page, window, body, *, style=None):
     if not isinstance(body, dict) or set(body) != {'revision', 'source_mode', 'visibility'}:
         raise ValueError('Zadej revizi, režim a viditelnost vrstev.')
     flags = body['visibility']
@@ -20,12 +20,17 @@ def save(root, page, window, body):
     identifier = f'P{page}W{window}'
     selected_mode = body['source_mode']
     with planning.locked(root):
-        state = visibility_preview.state(root, page, window, selected_mode)
+        state = visibility_preview.state(root, page, window, selected_mode,style)
         if body['revision'] != state['revision']:
             raise planning.ResourceConflict('page_changed', 'Stránka nebo obrázek se změnily. Obnov vrstvy.', [page])
         path, before, doc = load(root, page, window)
         if mode(doc, identifier) != selected_mode:
-            raise planning.ResourceConflict('page_changed', 'Změnil se režim okna. Obnov vrstvy.', [page])
+            if style is None:
+                raise planning.ResourceConflict('page_changed', 'Změnil se režim okna. Obnov vrstvy.', [page])
+            from .window_render import managed
+            from .window_styles import accepts
+            for node in managed(doc,identifier):
+                if accepts(node,style):node.set('disabled',node.get('layersDisabled','true'))
         allowed = {p['key'] for p in state['passes'] if p['controlled'] and p['available']}
         if set(flags) - allowed or any(type(value) is not bool for value in flags.values()):
             raise ValueError('Vyber dostupné vrstvy tohoto okna a režimu.')
@@ -36,7 +41,12 @@ def save(root, page, window, body):
         for key, enabled in flags.items():
             nodes[key].set('disabled', str(not enabled).lower())
         if selected_mode == 'layers':
-            remember_layers(doc, identifier)
+            if style is None:remember_layers(doc, identifier)
+            else:
+                from .window_styles import accepts
+                from .window_render import managed
+                for node in managed(doc,identifier):
+                    if accepts(node,style):node.set('layersDisabled',node.get('disabled','false'))
         for key, enabled in flags.items():
             node = nodes[key]
             if enabled and node.get('lazuraSourceMode'):
@@ -53,10 +63,10 @@ def save(root, page, window, body):
             for node in nodes.values():
                 if node.get('image') == source and not is_wash(node):
                     node.set('blendMode', 'multiply')
-        proposed = xml.serialize(doc).encode()
+        proposed = xml.serialize_preserving_snapshots(doc,before).encode()
         png = render_preview(root, path, proposed)
         # Detect external PNG edits while rendering, as well as XML edits.
-        if visibility_preview.state(root, page, window, selected_mode)['revision'] != state['revision']:
+        if visibility_preview.state(root, page, window, selected_mode,style)['revision'] != state['revision']:
             raise planning.ResourceConflict('page_changed', 'Podklad se během ukládání změnil. Obnov vrstvy.', [page])
         output = root/'06_print'/f'page{page}.png'
         if output.parent.is_symlink() or output.is_symlink():
@@ -68,6 +78,6 @@ def save(root, page, window, body):
             if path.read_bytes() == proposed:
                 atomic_bytes(path, before)
             raise
-        result = visibility_preview.state(root, page, window, selected_mode)
+        result = visibility_preview.state(root, page, window, selected_mode,style)
         result['page_revision'] = revision(proposed)
         return result

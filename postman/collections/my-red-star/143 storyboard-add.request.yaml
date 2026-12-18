@@ -1,0 +1,11 @@
+$kind: http-request
+name: 143 storyboard-add
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard'
+method: POST
+order: 143000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"image\": \"04_objects/eli/storyboard/P12W1-eli.png\"\
+    \n}"
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.

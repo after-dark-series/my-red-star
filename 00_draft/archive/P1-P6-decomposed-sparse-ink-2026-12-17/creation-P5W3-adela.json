@@ -1,0 +1,131 @@
+{
+  "key": "P5W3-adela",
+  "window": "P5W3",
+  "page": 5,
+  "unit": {
+    "id": "adela",
+    "owner": "adela",
+    "members": [
+      "adela"
+    ],
+    "instruction": "Vlastní Adéla s TMAVÝM nízkým culíkem, vlastní blůzou/šátkem/tmavou neprůhlednou ÁČKOVOU SUKNÍ. Jen tato jedna celá skutečně viditelná postava v PŘESNÉ PŮVODNÍ PÓZE, včetně VŠECH vlastních připojených rukou a právě držených/nošených osobních předmětů. Uprostřed vlevo se sklání a pokládá JEDEN vlastní zavřený batoh. Zahrň tento JEDEN batoh i její vlastní DVĚ připojené paže/ruce držící jej, vlastní sukni/celé skutečné nohy/plátěnky, přesná původní póza. Žádný stan nebo Danielovo kolo.",
+    "transparent": true
+  },
+  "z": 1,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png",
+  "parent_sha256": "d6d092f3d3f10789ce73a07967c5919dcb7e4ad943dda8a6dd7169c4f5b9f9ac",
+  "parent_native_size": [
+    1881,
+    836
+  ],
+  "old_layer": {
+    "key": "P5W3-economical-Daniel-active",
+    "id": "P5W3-economical-Daniel-active",
+    "window": "P5W3",
+    "image": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png",
+    "x": "61.4356617646825",
+    "y": "1684.36029412",
+    "scale": "0.863970588235",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/adela/foglar/P5W3-adela-sparse-decomposed-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W3-1-P5W3-economical-own-Daniel-native01.png",
+      "sha256": "d6d092f3d3f10789ce73a07967c5919dcb7e4ad943dda8a6dd7169c4f5b9f9ac",
+      "bytes": 3318557,
+      "native_size": [
+        1881,
+        836
+      ],
+      "role": "SKUTEČNÝ celý aktuální MODEL rodič: absolutní plátno, pózy, polohy a skutečně viditelné části",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W3-2-daniel-tent-ink-economical-canon-proposal-native01.png",
+      "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+      "bytes": 1509789,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "Přijatý nový vlastní zdravý Daniel: celá postava/tvář/brýle/tělesnost, ne stojící póza",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W3-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W3-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P5W3-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-adela.txt",
+  "prompt_sha256": "c6d21de9a42f604640bc15d619071d463b0c060ada4ae41dadf936a4c49fb312",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "sha256": "1233b68c808ca9d0501f5f364721d4b2025d47f60e3c997117cf7be07c4f0c9a",
+  "native_size": [
+    1881,
+    836
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-8c0a64c0-37bd-4dc6-98a6-535ec072ac33.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "exact_pixel_extraction_claim": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

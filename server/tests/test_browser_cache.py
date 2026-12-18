@@ -56,6 +56,20 @@ class BrowserCacheTests(unittest.TestCase):
         self.assertEqual(draft.status_code,200,draft.text if draft.status_code!=200 else '')
         self.assertEqual(draft.headers['cache-control'],'no-store')
 
+    def test_mobile_html_versions_the_actual_workspace_script_and_styles(self):
+        import hashlib,re
+        from pathlib import Path
+        response=self.client.get('/iphone/page/1/window/1/layers')
+        self.assertEqual(response.status_code,200,response.text)
+        for name in ('workspace.js','workspace.css'):
+            data=(Path(__file__).parents[1]/'static'/name).read_bytes()
+            version=hashlib.sha256(data).hexdigest()[:12]
+            url=f'/assets/{name}?v={version}'
+            self.assertIn(url,response.text)
+            result=self.client.get(url)
+            self.assertEqual(result.status_code,200,result.text)
+            self.assertEqual(result.content,data)
+
     body = LayerEditorTests.body
 
 

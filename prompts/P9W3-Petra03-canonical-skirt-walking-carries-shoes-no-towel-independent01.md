@@ -1,0 +1,12 @@
+Use case: illustration-story.
+Asset: ONE independent fully clothed adult Petra03 character with her own carried pair of shoes, for a black-and-white graphic novel. Genuine transparent exterior, opaque white skin and shirt.
+Four actual reference files and roles:
+1. WHOLE approved Petra03 is the ONLY face, slim adult body, hair, uniform and line-style authority.
+2. SAME Petra03 native head crop, only to clarify the same face; draw a coherent new pose, no head pasting.
+3. Actual NONCHARACTER pen-detail crop, technique only: economical neutral black pen, selective solid blacks, sparse short hatching, no gray modeling.
+4. EMPTY camp landscape, perspective/context only. OMIT the background from the output.
+Primary request: this SAME exactly 18-year-old adult woman walks naturally toward the camera, slightly toward IMAGE LEFT, turning her head toward her companions OFFSCREEN IMAGE LEFT, with a small friendly speaking smile. A gentle ordinary walking stride, complete own feet on the same invisible ground, body front three-quarter left. No other person.
+Canonical wardrobe from reference1 is binding: white collared shirt, TWO chest pockets, sleeves rolled to elbows, tucked at natural waist; dark triangular Pioneer neckerchief with visible knot and two ends; belt with rectangular buckle; solid dark short A-line SKIRT, continuous hem above knees and lower thighs visible; own TWO low light canvas lace-up shoes ON HER FEET. Slim body and own light wavy hair in low ponytail.
+Her anatomical RIGHT bare hand, hanging low on IMAGE LEFT, carries ONE EXTRA PAIR of another adult's light canvas shoes, two entire shoes hanging together by their laces from her own fingers, toes pointing down, the two shoes visible separately. Draw the hand, grip, laces and both carried shoes coherently together with the whole person. Her anatomical LEFT bare hand is EMPTY, relaxed low beside her hip in a small walking arm swing. No missing-object grip.
+Portrait full-body framing from complete head/ponytail through both own shoes, all carried shoes visible and clear of her feet. Transparent margins. Natural proportions, preserve her young canonical face, slim torso, belt waist and neckerchief. Economical neutral black ink, white interior planes, dark scarf/skirt; no paper tint.
+Avoid: towel, cloth, laundry, bundle, apron, gloves, shorts, trousers, bare torso, separate body parts, collage, other people, text, frame, background, ground shadow, sepia wash, heavy gray shading.

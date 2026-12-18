@@ -1,0 +1,44 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "explicit own-avatar edit",
+  "prompt": "01-original-tent-ink19.txt",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/01-Daniel-own15-mid-ink-solid-black-cloth-proposal-native18.png",
+      "role": "ACTUAL OWN18 whole avatar edit target: sole Daniel, pose/wardrobe/scuffs and irregular black chest hair",
+      "sha256": "7f6a5e4116a65f0fbbce32e9f7f501cc757f05b18a721887899458d3a6b184ab",
+      "bytes": 1095715,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/02-tent_ink.png",
+      "role": "FULL ORIGINAL tent_ink: primary authority for actual pen contour, directional hatch bundles, contact shadows and cloth shading ONLY; never its characters, poses or paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-original-tent-ink-shading-2026-12-17/inputs/03-Daniel-own-avatar-softened-sternum-only-native15.png",
+      "role": "OWN approved15 identity/face/glasses/body proportions ONLY; do not restore its older chest-hair or fabric texture",
+      "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+      "bytes": 1532201,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    }
+  ],
+  "output": "04_objects/daniel/foglar/Daniel-own15-original-tent-ink-shading-proposal-native19.png"
+}

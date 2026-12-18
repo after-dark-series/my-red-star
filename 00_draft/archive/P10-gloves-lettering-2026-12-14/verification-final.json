@@ -1,0 +1,47 @@
+{
+  "task": "P10-gloves-lettering-2026-12-14",
+  "status": "ACTIVE author-requested lettering changes; glove consistency checked",
+  "MODEL_calls": 0,
+  "new_character_artwork": false,
+  "guard": "render.edit.save_page under orchestrator.planning.locked",
+  "full_revision_before": "before-page10.xml",
+  "full_revision_after": "after-page10.xml",
+  "changed_layers": [
+    "P7W2-nurse-cleaning-practice-text",
+    "P10W2-glove-snap-prask-text01"
+  ],
+  "changed_controlled_files": [
+    "02_pages/page10.xml",
+    "00_draft/plot.md"
+  ],
+  "all_existing_render_source_count": 72,
+  "all_existing_render_source_hashes_exact": true,
+  "raw_frozen_snapshots_exact": true,
+  "same_bubble_shape_tail_font_size": true,
+  "dialogue_glyphs_inside_unchanged_balloon_with_3px_page_margin": true,
+  "sound_editable_separate_TTF_without_balloon": true,
+  "original_P10W2_thought_preserved": true,
+  "render_matches_reviewed_stage_RGBA": true,
+  "render_diff_bbox": [
+    140,
+    157,
+    1576,
+    662
+  ],
+  "outside_two_lettering_rects_RGBA_exact": true,
+  "P10W3_W6_RGBA_exact": true,
+  "print_check": "PASS — 0 resolution/layout failures, 0 metadata failures; 30 existing history warnings",
+  "frame_check": "PASS",
+  "glove_review_record": "plan.json",
+  "bare_hand_continuity_mismatches": [
+    "P10W3",
+    "P10W4"
+  ],
+  "production_print_approval": false,
+  "server_make_issue": "make server proxy helper cannot parse installed Tailscale LocalAPI; no shared proxy changed. Direct server.launch check confirms existing owned PID 47945.",
+  "HTTP_verification": {
+    "page10_PNG_RGBA_exact_print": true,
+    "P10W1_workspace_HTML_reachable": true,
+    "existing_owned_server_PID": 47945
+  }
+}

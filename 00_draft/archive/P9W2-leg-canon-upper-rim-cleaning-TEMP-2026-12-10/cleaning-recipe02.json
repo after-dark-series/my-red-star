@@ -1,0 +1,47 @@
+{
+  "operation": "erase",
+  "source": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-canon-right-leg-abrasions-TEMP-2026-12-10/P9W2-canon-right-thigh-knee-calf-native01.png",
+  "source_sha256": "433186a84841a5638c7fefbb602492c1c9d67f53d9c9751c952f85456a540fec",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "source_resampled": false,
+  "new_MODEL_calls": 0,
+  "fill_RGB": [
+    252,
+    237,
+    220
+  ],
+  "mask_input": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-ink-target-native02.png",
+  "mask_input_sha256": "53baeffff57becc7edcab8d791ee524ef5df0e01cc66d70234a7daf4039c9a8b",
+  "threshold": 128,
+  "protections": [
+    {
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-protect-native01.png",
+      "sha256": "59723eb1a5861c61c5d42c84b6195d95c98cef581f2de5ba760c9366ab43f311"
+    }
+  ],
+  "min_alpha": 1,
+  "alpha_margin": 0,
+  "outside_effective_mask_exact": true,
+  "alpha_exact": true,
+  "changed_bbox": [
+    539,
+    664,
+    702,
+    685
+  ],
+  "changed_pixels": 808,
+  "output": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-leg-canon-upper-rim-erased-PythonLOCAL02.png",
+  "output_sha256": "a44d897d2f3b4eb14ef9d78fb8f104b8c93c223355b1bb42413b5797125411f6",
+  "effective_mask": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W2-leg-canon-upper-rim-cleaning-TEMP-2026-12-10/P9W2-single-upper-rim-effective-native02.png",
+  "effective_mask_sha256": "cc9640c694da06f67c52452fb7a89c041d86a2ce1a4f7839792daa0d9125b32f",
+  "effective_mask_bbox": [
+    539,
+    664,
+    702,
+    685
+  ]
+}

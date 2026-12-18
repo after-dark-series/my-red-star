@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-09",
+  "status": "succeeded",
+  "call_id": "Daniel-P8-face-tent-ink-new-canon-2026-12-09-call02",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "inputs": [
+    {
+      "path": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "role": "NEW portrait01 explicit hair-only EDIT TARGET; preserve new face/glasses",
+      "sha256": "0fbb8456acc9ca1419c25f7e509c00ac7518ced5df63928edf8346e07a2fa3ec",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1486527
+    },
+    {
+      "path": "04_objects/daniel/foglar/P8W2-daniel-canon-05-02.png",
+      "role": "author-requested P8 face identity anchor",
+      "sha256": "effe2512c4b30cca9ea88a9275c9b603657a54eeaf8a2fa694d43da6a745a3cb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "bytes": 1773523
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original tent_ink drawing-hand only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-new-canon-actual-tent-ink-HAIR-INK-ONLY-native02.png",
+      "role": "native crop from SAME original tent_ink hair ink-mass only",
+      "sha256": "eb84b5c5918c22c4b9fbc7126deace9aeae4171304e45f6d3e98a33b1aa51d3e",
+      "size": [
+        210,
+        151
+      ],
+      "mode": "RGB",
+      "bytes": 73200
+    }
+  ],
+  "prompt": "prompts/Daniel-P8-face-tent-ink-new-canon-2026-12-09/02-head-compact-broken-hair.txt",
+  "prompt_file_sha256": "10a877221399b82fce8f15d1b4791a3bb28879bd030b41f84cc1ca75556a4be0",
+  "submitted_prompt_sha256": "3212e8906833eb2967fb6e6708cbe63f6ffa558b1c402bd3f19e09b93d89c444",
+  "expected_output": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-compact-canon-proposal-native02.png",
+  "transparent_background": true,
+  "author_approved_new_pixels": false,
+  "unplaced": true,
+  "global_master_changed": false,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-e83c9028-94c9-4df2-9cc4-168e511e9958.png",
+  "native_output": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-compact-canon-proposal-native02.png",
+  "native_sha256": "e064308f640410b5ee9e118bba6087ffdd5d9781b1192ffa481850c631c4fa70",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "native_byteexact_copy": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "native_pixel_edits": false,
+  "token_usage_unavailable": true,
+  "assistant_review": "Current head proposal: compact darker hair, fewer disconnected white cuts, requested P8 face and glasses retained qualitatively; author review pending, no pixel-identity claim."
+}

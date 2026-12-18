@@ -48,14 +48,15 @@ def record_generated(root, path, raw_size, *, operation='fit'):
     A pending/orphan record is harmless: it cannot validate different output bytes.
     """
     root, path = Path(root), Path(path)
-    with Image.open(path) as im:
+    from .assets import resolve, logical
+    with Image.open(resolve(root, path)) as im:
         size = im.size
     ratios = [size[i] / raw_size[i] for i in range(2)]
     factor = max(ratios) if operation == 'fit' else min(ratios)
     if operation not in ('fit', 'pad'):
         raise ValueError('Unsupported sampling operation')
     density = min(1.0, 1.0 / factor)
-    record = {'path': path.relative_to(root).as_posix(), 'output_px': list(size),
+    record = {'path': logical(root, path).as_posix(), 'output_px': list(size),
               'returned_px': list(raw_size), 'operation': operation,
               'samples_per_output_pixel': [density, density],
               'evidence': 'decoded-api-response-and-pipeline-transform'}
@@ -63,7 +64,8 @@ def record_generated(root, path, raw_size, *, operation='fit'):
 
 
 def _store_record(root, path, record):
-    return _store_digest(root, sha256(path), record)
+    from .assets import resolve
+    return _store_digest(root, sha256(resolve(root, path)), record)
 
 
 def _store_digest(root, digest, record):
@@ -146,7 +148,8 @@ def record_extraction(root, path, parent_sha, api_canvas, box, returned_size):
 
 
 def sampling(root, path, registry):
-    path = Path(path)
+    from .assets import resolve
+    path = resolve(root, path)
     if not path.is_file() and path.is_relative_to(Path(root)/'05_masks'):
         from .masks import ensure
         ensure(root, path)
@@ -163,7 +166,8 @@ def sampling(root, path, registry):
         density = evidence['samples_per_output_pixel']
         if len(density) != 2 or any(not math.isfinite(v) or not 0 < v <= 1 for v in density):
             raise ValueError(f'Invalid sample density: {path}')
-    return {'path': path.relative_to(root).as_posix(), 'sha256': digest,
+    from .assets import logical
+    return {'path': logical(root, path).as_posix(), 'sha256': digest,
             'native_px': list(size), 'alpha_bounds': bounds,
             'samples_per_pixel': density, 'sampling_verified': bool(evidence and evidence.get('operation') != 'observed'),
             'ppi_interpretation': 'verified-pipeline-sampling' if evidence and evidence.get('operation') != 'observed' else 'upper-bound-from-current-file-grid',
@@ -270,7 +274,8 @@ def audit_page(root, path, *, minimum=None, target=None, registry=None, document
             if obj.description_enabled:
                 result['failures'].append(f'{obj.id}: description placeholder is still active')
                 continue
-            source = (root / obj.png_path).resolve()
+            from .assets import resolve
+            source = resolve(root, obj.png_path)
             declared = policy['assets'].get(obj.png_path)
             evidence = dict(registry)
             if declared:

@@ -1,0 +1,85 @@
+{
+  "task": "P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13",
+  "attempt": 2,
+  "date": "2026-12-13",
+  "status": "succeeded",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 5,
+  "cumulative_task_builtin_calls": 2,
+  "cumulative_direct_input_uses": 10,
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "role": "Actual whole original pen only"
+    },
+    {
+      "path": "cache/codex/P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13/P9W1-Daniel-pulling-briefs-up-native01.png",
+      "sha256": "34f4eaa0940cd41492f3a618bfd5b25ac991f4fbbfe549bc884a6d480d6b741e",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "role": "Exact last native01 EDIT TARGET; author requests briefs-cut correction, previous whole pose retained"
+    },
+    {
+      "path": "cache/codex/P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13/LOCAL-approved-live-P9W1-briefs-CUT-ONLY-native02.png",
+      "sha256": "1db6491a11b6fabe49e789e0c38606ef2b2ca31c4d66d3c0c2295b7bc5ba82d9",
+      "native_size": [
+        295,
+        205
+      ],
+      "mode": "RGB",
+      "role": "ONE true LOCAL headless actual approved live P9W1 garment CUT reference only"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "mode": "RGB",
+      "role": "Existing own whole/SAME-head cast board; only Daniel/Petra used"
+    },
+    {
+      "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+      "native_size": [
+        1272,
+        1536
+      ],
+      "mode": "RGB",
+      "role": "Own nurse15 whole/original SAMEhead/mirrored SAMEhead identity only"
+    }
+  ],
+  "prompt": "prompts/P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13/02-canon-briefs-cut.txt",
+  "prompt_file_sha256": "6691b88b17f883108733eb170946f9bc58531638f8a5b0a327eafed79b62343a",
+  "actual_submitted_prompt_sha256": "9216221f058af26a7c3a985011c7018e416fc94809712e2aea42346c3682d267",
+  "new_reference_preparation_model_calls": 0,
+  "local_reference_crop_record": "00_draft/archive/P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13/LOCAL-crop02.json",
+  "activation": false,
+  "global_canon_changes": false,
+  "native_original": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-d70fb29f-6445-48b7-a4d4-230cbe127130.png",
+  "native_output": "cache/codex/P9W1-Daniel-pulling-briefs-up-thighs-2026-12-13/P9W1-Daniel-pulling-up-canon-briefs-native02.png",
+  "native_sha256": "3f79cab964c70ff2c95b057117184d39b8a63abc1a6870400ccfaf975041a14d",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "native_bytes_unchanged": true,
+  "native_pixel_alpha_operations": 0,
+  "source_resampled": false,
+  "assistant_qualitative_review": {
+    "garment": "Defined curved thigh openings, narrow waistband/side panels and sewn shaped opaque front panel restored from exact current approved garment crop; original right outer torn patch retained. No broad loose hanging sheet.",
+    "pose": "Prior forward incline/downward head/soft knees retained; both hands grip closer to own hips, upward dressing gesture.",
+    "limits": "Whole native regenerated; other generated pixels NOT identical, exact likeness/anatomy not certified; not active/new canon."
+  }
+}

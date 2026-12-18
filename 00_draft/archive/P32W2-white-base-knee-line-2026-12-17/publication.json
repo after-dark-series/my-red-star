@@ -1,0 +1,57 @@
+{
+  "status": "DISABLED_REVIEW_SAVED",
+  "candidate": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+  "layer_key": "P32W2-next-white-base-brief-edge-clean-review-LOCAL17",
+  "actual_MODEL_calls": 0,
+  "whole_RGB_neutralization": true,
+  "profile96_240": true,
+  "new_MODEL_snapshots": 0,
+  "new_LOCAL_snapshots": 2,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-fresh15-neutral-white-base-LOCAL01.png",
+      "sha256": "0a12ee39e1001805f8fef221ec2df0d9adbe8fb365abaf1f542c841809db5c16",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "RGBA_outside_effective_mask_exact_to_white_base_only": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "live_selection_unchanged": true,
+  "new_native_resampling_or_anatomy": false,
+  "changed_pixels": 2122,
+  "changed_bbox": [
+    562,
+    527,
+    788,
+    655
+  ],
+  "changes": {
+    "orchestrator/raster_provenance.xml": {
+      "before_sha256": "d1f32ec64c5a9062007b0e393aaa97effee78710c27a8916a2eb8918e6cb4393",
+      "after_sha256": "314a83d386d8cc2bdb47ec0618269c113923e84d7e2f18a73bc78bd021b31a75"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before_sha256": "9f99add092bd211915b0d798f50c43bae304f7da6ef27e7c2554d465eab9b3ee",
+      "after_sha256": "888df5cf484d519154a1c97f88b531f35d9a23391dbf9888d312ce5baefa36eb"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before_sha256": "3b4ad597080bccec7facd18f060a8796401ba9509439351877efbe4267d07cc2",
+      "after_sha256": "8bece712b8ada68b85d730450de196e7574d471568e2a90c4fb8ab179968fed6"
+    },
+    "02_pages/page32.xml": {
+      "before_sha256": "05772a1e64166c85a1438570b4909dbcac4c643f0a92da1c08330fb52f5d2220",
+      "after_sha256": "8a63b06adb3b4cb1c46f888ab0879f98aa634df62014e47f27af82353dee207f"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "tool": "builtin image_gen",
+  "actual_request_number": 3,
+  "cumulative_actual_requests": 3,
+  "successful_native_outputs": 2,
+  "output_moderation_blocks": 1,
+  "cumulative_direct_file_uses": 9,
+  "direct_original_inputs_this_call": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "role": "PEN technique ONLY, no scene or people identity",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "role": "CURRENT own Adela WHOLE visual canon ONLY, third figure from left, ignore other three people",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+      "role": "SAME own Adela HEAD/FACE/HAIR native crop",
+      "sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+      "size": [
+        192,
+        182
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "upstream_original": "/Users/landrisek/.codex/generated_images/01a27058-6b83-7893-8bce-23223679b83e/exec-cc6e3bd6-140b-458c-a7ca-0a1b3b1b6ff9.png",
+  "project_source": "03_composition/foglar/020_021/P20W2-Adela-active-back-drying-covered-native03.png",
+  "sha256": "bf45a0e637144f51ed577afd90662da5051c1363314526e500791bd19b7b15df",
+  "size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_bytes_exact": true,
+  "prompt": "prompts/P20W2-Adela-towel-drying-2026-12-13/03-Adela-sports-swimwear-active-drying.txt",
+  "resampling": false,
+  "native_pixel_edit": false,
+  "author_exact_output_approved": false,
+  "production_print_approved": false,
+  "safe_alternative_clothing": "Opaque black sports top and white full-coverage shorts; actual back-drying gesture; different from naked study blocked02",
+  "unrequested_generated_details": "Far right bucket/jug/stool/towel added by model, not requested; kept honestly in native output."
+}

@@ -1,0 +1,113 @@
+{
+  "operation": "two explicit OWN avatar/style proposals, not scene generation",
+  "calls": [
+    {
+      "variant": "foglar16-connected-black-hair-proposal",
+      "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+      "parent_sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+      "actual_input_files": [
+        {
+          "source": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/01-Daniel-own-avatar-softened-sternum-only-native15.png",
+          "role": "ACTUAL OWN Daniel15 whole edit target: sole identity, adult body, pose, glasses, costume and old right scuffs",
+          "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+          "bytes": 1532201,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/02-adela-avatar-fuller-leg-contours-hatching-11.png",
+          "role": "STYLE ONLY: her scalp hair shows irregular solid BLACK ink masses and white cuts; do not copy this woman, her face, anatomy, clothes or pose",
+          "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+          "bytes": 1498719,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/03-tent_ink.png",
+          "role": "FULL original tent_ink pen technique only, not subject/scene/paper tint",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "output": "04_objects/daniel/foglar/Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+      "sha256": "5863e1f7d5e20d860219d03579bfd1963d3faf392d56e72f33a9f07adc759797"
+    },
+    {
+      "variant": "storyboard17-true-contour-proposal",
+      "actual_MODEL_parent": "04_objects/daniel/foglar/Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+      "parent_sha256": "5863e1f7d5e20d860219d03579bfd1963d3faf392d56e72f33a9f07adc759797",
+      "actual_input_files": [
+        {
+          "source": "04_objects/daniel/foglar/Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/storyboard17-01-Daniel-own15-connected-black-chest-hair-proposal-native16.png",
+          "role": "ACTUAL new own Foglar16 MODEL parent: complete figure, pose, new nonperiodic BLACK hair method",
+          "sha256": "5863e1f7d5e20d860219d03579bfd1963d3faf392d56e72f33a9f07adc759797",
+          "bytes": 1498744,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/daniel/foglar/Daniel-own-avatar-softened-sternum-only-native15.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/storyboard17-02-Daniel-own-avatar-softened-sternum-only-native15.png",
+          "role": "OWN approved15 identity/body/face/glasses authority only; do not bring back its repeated chest hair arches",
+          "sha256": "c8afaccf702392d15af8a933f9d45e4b8189bf800842406e4d72069aa82d1fa5",
+          "bytes": 1532201,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/adela/foglar/adela-avatar-fuller-leg-contours-hatching-11.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/storyboard17-03-adela-avatar-fuller-leg-contours-hatching-11.png",
+          "role": "STYLE ONLY selected simpler outlined figure level: quiet white body/face, simple solid black garment masses; never copy this woman or her identity/clothes/anatomy",
+          "sha256": "5fc414b41f41c264f8dfc8a7880273b5f1ede1b01b4a71ae5f492daff8429005",
+          "bytes": 1498719,
+          "native_size": [
+            1024,
+            1536
+          ],
+          "native_components": 1
+        },
+        {
+          "source": "04_objects/tent/ink/tent_ink.png",
+          "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-black-ink-no-honeycomb-storyboard-2026-12-17/inputs/storyboard17-04-tent_ink.png",
+          "role": "FULL original pen technique only, not scene or paper tint",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "bytes": 3391704,
+          "native_size": [
+            1536,
+            1024
+          ],
+          "native_components": 1
+        }
+      ],
+      "output": "04_objects/daniel/storyboard/Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "sha256": "8d1e66b93ddd5dca35e412da598ab45f52302b05ec8c01f0e1e3a9e44f02aa84"
+    }
+  ],
+  "global_graphs_untouched": true,
+  "new_model_calls": 2,
+  "direct_input_files_total": 7,
+  "native_components_total": 7,
+  "prior_NOT_recounted": true,
+  "identity_preprocess_model_calls": 0
+}

@@ -1,0 +1,99 @@
+{
+  "key": "P29W1",
+  "window": "P29W1",
+  "page": 29,
+  "parent": "03_composition/foglar/028_029/P29W1-chapter-completion-native01.png",
+  "parent_sha256": "81ac6f37978b7c7d7035e471ce8cba27a5a099ca3d4a6eec7ccbba17296ff90e",
+  "native_size": [
+    1642,
+    958
+  ],
+  "mode": "RGB",
+  "transparent": false,
+  "bbox": [
+    0,
+    0,
+    1642,
+    958
+  ],
+  "old_layer": {
+    "key": "P29W1-chapter-completion-native01",
+    "id": "P29W1-chapter-completion-native01",
+    "window": "P29W1",
+    "image": "03_composition/foglar/028_029/P29W1-chapter-completion-native01.png",
+    "x": "274.0",
+    "y": "159.93909866017054",
+    "scale": "0.730816077953715",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Dokončená kapitola — pracovní celá kresba"
+  },
+  "layer_XML": "<layer key=\"P29W1-chapter-completion-native01\" id=\"P29W1-chapter-completion-native01\" window=\"P29W1\" image=\"03_composition/foglar/028_029/P29W1-chapter-completion-native01.png\" x=\"274.0\" y=\"159.93909866017054\" scale=\"0.730816077953715\" anchor=\"top_left\" kind=\"panel\" disabled=\"false\" layersDisabled=\"false\" label=\"Dokončená kapitola — pracovní celá kresba\"><nativeSize width=\"1642\" height=\"958\" /><clip x0=\"274\" y0=\"160\" x1=\"1474\" y1=\"860\" />\n      </layer>\n",
+  "geometry_XML": "<geometry type=\"rectangle\" anchor=\"top_left\">\n        <position x=\"274\" y=\"160\" />\n        <size width=\"1200\" height=\"700\" />\n        <clip x0=\"274\" y0=\"160\" x1=\"1474\" y1=\"860\" />\n      </geometry>\n      ",
+  "description": "Daniel sám u kůlny maluje vlastní čistou levou rukou číslo7 na horní dřevěnou bedýnku, spodní již nese8. Vlastní pravá ruka se starými oděrkami drží nízko malou plechovku černé smývatelné barvy. Staré pravé koleno a holeň, levá strana čistá; tmavé kraťasy, bosý, obyčejná měkká štíhlá postava.\n\nCelá pracovní kresba podle současných vlastních referencí; kvalitativní podoba, pero, choreografie a prostředí. Nativní PNG a alfa beze změny, bez čištění/převzorkování/lepení hlav. Nové pixely jsou pracovní nasazení dle zadání dokončit kapitolu, nikoli nové přesné autorské nebo tiskové schválení.",
+  "whole": true,
+  "owners": [
+    {
+      "owner": "backgrounds",
+      "key": "P29W1-chapter-completion-native01",
+      "members": []
+    }
+  ],
+  "members": [
+    "daniel"
+  ],
+  "status": "PENDING",
+  "operation": "builtin whole native unit EDIT to exact author-approved own Daniel15",
+  "actual_MODEL_parent": "03_composition/foglar/028_029/P29W1-chapter-completion-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/028_029/P29W1-chapter-completion-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P29W1-1-P29W1-chapter-completion-native01.png",
+      "sha256": "81ac6f37978b7c7d7035e471ce8cba27a5a099ca3d4a6eec7ccbba17296ff90e",
+      "native_size": [
+        1642,
+        958
+      ],
+      "bytes": 3425536,
+      "role": "ACTUAL WHOLE TARGET / immutable current native object or fused scene; source pose, crop, contacts and wardrobe",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/workday-refs/foglar/Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P29W1-2-Daniel-approved15-own-WHOLE-SAME-native-board01.png",
+      "sha256": "d50c69295b07a28be30c911bb6090c5f8c4f8ba08cca044a50d18a0c51430249",
+      "native_size": [
+        1344,
+        1536
+      ],
+      "bytes": 1405290,
+      "role": "EXACT author-approved15 own Daniel WHOLE+SAME HEAD, two unscaled native views; identity/proportions/chest-hair only, NOT standing pose or injuries/outfit",
+      "native_components": 2
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-approved15-all-depictions-2026-12-17/inputs/P29W1-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, medium only; never its characters, poses or tent scene",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 3,
+  "native_components": 4,
+  "prompt": "prompts/Daniel-approved15-all-depictions-2026-12-17/P29W1-EDIT-whole-specific.txt",
+  "prompt_sha256": "554158a1b0d995c1248035b7fd20fdeb965ccbdb2a1f190c0e89dcac1e8b4a73",
+  "new_pixels_author_approved": false,
+  "working_activation_authorized": true,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "scene_context_policy": "actual visible whole target only, historical descriptions excluded to avoid scene transfer"
+}

@@ -14,6 +14,23 @@ OBJECT_STYLES = (*STYLES, 'realistic')
 PREFIX = '/my-red-star/'
 
 
+def scene_basename(identifier, entry):
+    """Page, window and depicted people; style is already in the directory."""
+    if not re.fullmatch(r'P[0-9]+W[0-9]+', identifier):
+        raise ValueError('Neplatná adresa okna.')
+    entities = entry.get('Creation', {}).get('storyboard', {}).get('entities', [])
+    names = [e['id'] for e in entities if e.get('kind') == 'character']
+    if not names:
+        names = [o['Name'] for o in entry.get('Objects', []) if o.get('Type') == 'character']
+    normalized = []
+    for name in names:
+        value = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
+        value = re.sub(r'[^a-z0-9]+', '-', value).strip('-')
+        if value and value not in normalized:
+            normalized.append(value)
+    return identifier.lower() + '-' + '-'.join(normalized or ['pozadi'])
+
+
 def validate_style(style):
     if style == 'corbusier':
         style = 'foglar'

@@ -27,6 +27,7 @@ PROJECT_PREFIX = "/my-red-star/"
 ENTRY_RE = re.compile(r"^P(?P<page>\d+)W(?P<window>\d+)$")
 
 TOP_LEVEL_KEYS = {
+    "Creation",
     "Description",
     "Camera",
     "Decomposition",
@@ -163,6 +164,7 @@ class ValidatedEntry:
     scene_context: ReferenceImage | None = None
     composition_inputs: dict[str, Any] | None = None
     source_sha256: str | None = None
+    creation: dict[str, Any] | None = None
 
 
 def fail(message: str) -> None:
@@ -254,6 +256,9 @@ def resolve_project_path(raw_path: str, where: str, *, root: Path | None = None)
 
 
 def sha256_file(path: Path) -> str:
+    from render.assets import resolve
+    if path.is_relative_to(Path(ROOT)):
+        path = resolve(ROOT, path)
     digest = hashlib.sha256()
     with path.open("rb") as handle:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
@@ -263,6 +268,8 @@ def sha256_file(path: Path) -> str:
 
 def inspect_reference(raw_path: str, object_name: str, where: str, *, root: Path | None = None) -> ReferenceImage:
     local_path = resolve_project_path(raw_path, where, root=root)
+    from render.assets import resolve
+    local_path = resolve(ROOT if root is None else root, local_path)
     if not local_path.is_file():
         fail(
             f"Missing required image for {where}\n"
@@ -632,10 +639,15 @@ def validate_decomposition(name: str, entry: dict[str, Any], *, root: Path | Non
             parts = path.relative_to((root / "04_objects").resolve()).parts
         except ValueError:
             fail(f"{at}.Output must be in 04_objects/<subject>/<style>/")
+        address = re.fullmatch(r'P([0-9]+)W([0-9]+)', name)
+        valid_name = False
+        if len(parts) == 3 and address:
+            semantic = f'p{int(address[1])}w{int(address[2])}-{parts[0]}'
+            legacy = f'{parts[0]}-p{int(address[1])}w{int(address[2])}'
+            valid_name = bool(re.fullmatch('(?:'+re.escape(semantic)+'|'+re.escape(legacy)+'|'+re.escape(name+'-'+parts[0])+r')(?:-\d{2,})?\.png', parts[2]))
         if (len(parts) != 3 or not re.fullmatch(r"[a-z][a-z0-9-]*", parts[0])
-                or parts[1] not in OBJECT_STYLES
-                or not re.fullmatch(re.escape(name + "-" + parts[0]) + r"(?:-\d{2,})?\.png", parts[2])):
-            fail(f"{at}.Output must use 04_objects/<subject>/<style>/{name}-<subject>[-02].png")
+                or parts[1] not in OBJECT_STYLES or not valid_name):
+            fail(f"{at}.Output must use 04_objects/<subject>/<style>/p<page>w<window>-<subject>[-02].png (legacy filenames also accepted)")
         if path in paths or path in inputs or path == source:
             fail(f"{at}.Output collides with another output or an input reference")
         paths.add(path)
@@ -717,6 +729,14 @@ def validate_entry(
 
     entry = expect_mapping(raw_value, entry_name)
     reject_unknown_keys(entry, TOP_LEVEL_KEYS, entry_name)
+    if 'Creation' in entry:
+        from orchestrator.creation_inputs import manifest
+        if 'Output' not in entry:
+            # A layer-only window can own a fresh recipe without selecting old art.
+            page_number = int(ENTRY_RE.match(entry_name).group('page'))
+            first = page_number // 2 * 2
+            entry = {**entry, 'Output':f'/my-red-star/03_composition/foglar/{first:03d}_{first+1:03d}/{entry_name}.png'}
+        entry = manifest(ROOT if root is None else root, entry)
     require_keys(entry, {"Output", "Window", "Objects"}, entry_name)
     single_description = "Description" in entry
     if single_description:
@@ -860,9 +880,13 @@ def validate_entry(
         references=references,
         composition=composition,
     )
-    if resolve_sources:
+    if resolve_sources and 'Creation' not in entry:
         from orchestrator.foglar import attach_style_references
         validated = attach_style_references(validated, inspect_reference, root or ROOT)
+    elif resolve_sources:
+        # Storyboard first, style second, each person's own identity last.
+        order = entry['References'] + [o['Source'] for o in entry['Objects'] if o.get('Source')]
+        validated.references.sort(key=lambda r: order.index(r.manifest_path))
     return validated
 
 
@@ -950,6 +974,11 @@ def prompt_contract(entry: ValidatedEntry, *, reference_names: dict[str, str] | 
 
 
 def build_prompt(entry: ValidatedEntry, *, reference_names: dict[str, str] | None = None, resolution=None) -> str:
+    if entry.raw.get('Creation'):
+        from orchestrator.creation_inputs import prompt
+        from orchestrator.image_resolution import asset_plan
+        return prompt(entry.raw['Creation'], entry.references, entry.raw['Output'], reference_names,
+                      resolution=resolution or asset_plan(entry))
     attachment_lines: list[str] = []
     for index, ref in enumerate(entry.references, start=1):
         if ref.object_name.startswith(('style-primary:', 'style-interior:')):
@@ -1126,6 +1155,9 @@ def write_json_atomic(path: Path, data: Any) -> None:
 
 
 def copy_atomic(source: Path, destination: Path) -> None:
+    from render.assets import resolve
+    if source.is_relative_to(Path(ROOT)):
+        source = resolve(ROOT, source)
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
         mode="wb",
@@ -1180,6 +1212,8 @@ def prepare_audit(
                 "index": index,
                 "object": ref.object_name,
                 "role": (ref.object_name.split(':', 1)[0] if ref.object_name.startswith(('style-primary:', 'style-interior:'))
+                         else "storyboard" if entry.raw.get('Creation') and ref.manifest_path.endswith('/storyboard.png')
+                         else "style-primary" if entry.raw.get('Creation') and '/ink/' in ref.manifest_path
                          else "scene-context" if ref is entry.scene_context else "object-identity"),
                 "yaml_path": ref.manifest_path,
                 "source_path": str(ref.local_path.relative_to(ROOT)),
@@ -1413,6 +1447,9 @@ def main(argv: list[str] | None = None, *, prepared_entry: ValidatedEntry | None
     # Full YAML and Source preflight before OpenAI client construction.
     entry = prepared_entry or validate_entry(manifest_path, entry_name, manifest[entry_name],
                                             composition_style=os.getenv('OPENAI_COMPOSITION_STYLE') or None)
+    from orchestrator.creation_inputs import enabled
+    if enabled(ROOT) and 'Creation' not in entry.raw:
+        fail('Nová kresba vyžaduje XML draft a storyboard; starou hotovou kresbu nelze použít jako zadání.')
     creation = None
     if prepared_entry is None and manifest_path.suffix == '.xml' and entry.output_path.is_relative_to(ROOT/'03_composition'):
         from render import xml, composition_snapshot
@@ -1433,7 +1470,9 @@ def main(argv: list[str] | None = None, *, prepared_entry: ValidatedEntry | None
     api_size = api_size_for_entry(entry)
     overwrite = args.overwrite or env_bool("OPENAI_OVERWRITE", False)
 
-    if entry.output_path.exists() and not overwrite and not args.dry_run:
+    from render.assets import resolve as asset_path
+    from render.assets import occupied
+    if occupied(ROOT, entry.output_path) and not overwrite and not args.dry_run:
         fail(
             "Refusing to overwrite existing output:\n"
             f"  {entry.output_path}\n"
@@ -1550,6 +1589,11 @@ def main(argv: list[str] | None = None, *, prepared_entry: ValidatedEntry | None
     print(f"[{entry.name}] raw response: {raw_path.relative_to(ROOT)}")
     print(f"[{entry.name}] PNG: {entry.output_path.relative_to(ROOT)}")
     print(f"[{entry.name}] audit: {audit_directory.relative_to(ROOT)}")
+    if prepared_entry is None:
+        from orchestrator.asset_storage import synchronize
+        from orchestrator.planning import locked
+        with locked(ROOT):
+            synchronize(ROOT)
 
 
 if __name__ == "__main__":

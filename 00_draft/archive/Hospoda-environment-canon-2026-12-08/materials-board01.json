@@ -1,0 +1,70 @@
+{
+  "operation": "LOCAL native noncharacter crops from existing W1, no resampling; appearance only, not room geometry authority",
+  "output": "04_objects/hospoda/foglar/hospoda-W1-noncharacter-materials-native-board01.png",
+  "sha256": "af8795b4b63434a0cc9188040967754eb6fff580698a50b25c7a20701739c9c0",
+  "native_size": [
+    1150,
+    550
+  ],
+  "parent": "03_composition/foglar/020_021/P21W1-approved-regulars-white-LOCAL04.png",
+  "parent_sha256": "e328b1dbdede639b7dfa3413e068e24e7300185cb1dd6826813c470baecbf003",
+  "crops": [
+    {
+      "box": [
+        0,
+        0,
+        550,
+        165
+      ],
+      "label": "window/curtain",
+      "xy": [
+        20,
+        45
+      ],
+      "native_RGBA_exact": true
+    },
+    {
+      "box": [
+        603,
+        74,
+        709,
+        388
+      ],
+      "label": "WC door detail",
+      "xy": [
+        600,
+        45
+      ],
+      "native_RGBA_exact": true
+    },
+    {
+      "box": [
+        920,
+        365,
+        1110,
+        470
+      ],
+      "label": "bar wood",
+      "xy": [
+        20,
+        280
+      ],
+      "native_RGBA_exact": true
+    },
+    {
+      "box": [
+        1720,
+        100,
+        1840,
+        385
+      ],
+      "label": "entry wood/glazing",
+      "xy": [
+        800,
+        45
+      ],
+      "native_RGBA_exact": true
+    }
+  ],
+  "actual_model_calls": 0
+}

@@ -1,0 +1,388 @@
+{
+  "method": "builtin image_gen",
+  "actual_calls": 54,
+  "direct_input_files": 270,
+  "native_components": 486,
+  "selected_units": 52,
+  "windows": 12,
+  "prompts": [
+    {
+      "key": "P1W2-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W2-adela.txt",
+      "sha256": "26d88fd13936f353c247a3eada8881851f9d80e4c11a143eae44d012896b2be7",
+      "output": "04_objects/adela/foglar/P1W2-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W2-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W2-background.txt",
+      "sha256": "1d3d66008c79688d77fde52378178fedb88c44ef35b25927f57650b37fe53386",
+      "output": "04_objects/backgrounds/foglar/P1W2-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W2-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W2-daniel.txt",
+      "sha256": "409cac538c890b18ccd869c9b07879038dd7756167bdff1a27955149f8202cef",
+      "output": "04_objects/daniel/foglar/P1W2-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W2-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W2-petra.txt",
+      "sha256": "b21a73f445d4f66305cab88a005394cb0ab0efcd53b114095d495b5477ae72d8",
+      "output": "04_objects/petra/foglar/P1W2-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W2-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W2-spike.txt",
+      "sha256": "ebd1e446343fefbd8f1565a4816b5c3374f2fb8b7101b6939cfd8bbde866b02e",
+      "output": "04_objects/spike/foglar/P1W2-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W3-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W3-adela.txt",
+      "sha256": "14faff2f497166480a12412581fe6f0b2c507cbb153bbf8f94b60485029402ce",
+      "output": "04_objects/adela/foglar/P1W3-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W3-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W3-background.txt",
+      "sha256": "e463c6c2a9bc781089a52d2eddd78af35f652899648b73b89dd685f6107e9172",
+      "output": "04_objects/backgrounds/foglar/P1W3-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W3-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W3-daniel.txt",
+      "sha256": "3e7642e7af5b5b80c4d134c0855779588131ed8219bd52c5a426c4b4012ebdd4",
+      "output": "04_objects/daniel/foglar/P1W3-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W3-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W3-petra.txt",
+      "sha256": "ba684dc6c3815b9ea0277ad2b377dc45f06606f0da7416e5f424add61753baa5",
+      "output": "04_objects/petra/foglar/P1W3-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P1W3-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P1W3-spike.txt",
+      "sha256": "3533d2d3fbd45436ce4ca2663547c57ab4147942bcddae93c1330ada6bc87af5",
+      "output": "04_objects/spike/foglar/P1W3-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/000_001/P1W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W1-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W1-adela.txt",
+      "sha256": "f393fc0d80bc7f433283c49bf015ab9b44e4241d977002ee5c990218766daf37",
+      "output": "04_objects/adela/foglar/P2W1-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W1-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W1-background.txt",
+      "sha256": "be63d112e862d2fe8656a6123f8b679af3ab917e636f75f805f0ce2a686f7392",
+      "output": "04_objects/backgrounds/foglar/P2W1-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W1-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W1-daniel.txt",
+      "sha256": "ebd22d1c6f678db9d126ede55f5c512ded0daf7f28ee37eda24a88e993b3e2dc",
+      "output": "04_objects/daniel/foglar/P2W1-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W1-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W1-petra.txt",
+      "sha256": "41e6a7077900a3b61db12019188493905514fea036b584f5dd4e34edbeb4bd6d",
+      "output": "04_objects/petra/foglar/P2W1-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W1-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W1-spike.txt",
+      "sha256": "9a1cee887eee9e35a8a3408df124a79229435fc098459e55f8baecb76ddd7ec4",
+      "output": "04_objects/spike/foglar/P2W1-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W2-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W2-background.txt",
+      "sha256": "87857cd35589041366f466b96808833722945e186a8c7c99e26c364f529ed43d",
+      "output": "04_objects/backgrounds/foglar/P2W2-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W2-daniel-adela-book",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W2-daniel-adela-book.txt",
+      "sha256": "97968501e61c5c4293c9a808a584761a917ef34ea2df8470b17ab80121e88939",
+      "output": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P2W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P3W1-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W1-adela.txt",
+      "sha256": "81896e8b2f46edbdb1f787036ab8f0b8b92ed02be8a1a41d5c7230709370708d",
+      "output": "04_objects/adela/foglar/P3W1-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P3W1-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W1-background.txt",
+      "sha256": "a61005bf57ff728cf4d587d6169d284c024ac9af9d870b343dd7d97b2899e9a9",
+      "output": "04_objects/backgrounds/foglar/P3W1-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P3W1-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W1-daniel.txt",
+      "sha256": "d1ca6fdfb22148367960e1c6936dbf46f6fe43689fab14320e7e0cc70c1e29b0",
+      "output": "04_objects/daniel/foglar/P3W1-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P3W3-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W3-adela.txt",
+      "sha256": "c86ae95e88390bd2241450d6338ccaaaca76f826007907682034d24059fd42cf",
+      "output": "04_objects/adela/foglar/P3W3-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P3W3-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W3-background.txt",
+      "sha256": "3003c1f322a13dddfed51ec00a93ea3915af92f3c3f6e9cb98882eb37cdb0d4d",
+      "output": "04_objects/backgrounds/foglar/P3W3-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P3W3-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W3-daniel.txt",
+      "sha256": "c6e0430a1aeeb0b4a10930f362cb5f851c4c8f4b1cf6e0a0102966767001cbe7",
+      "output": "04_objects/daniel/foglar/P3W3-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P3W3-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W3-petra.txt",
+      "sha256": "5b1a1f50e29b41f2a2737dcedecc8e6e2e7c730c617df7a61a7d5a4547659f1c",
+      "output": "04_objects/petra/foglar/P3W3-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P3W3-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W3-spike.txt",
+      "sha256": "31c2feabb95b22c2fa3e6780c2aae33afb8926b642f3e9cb2ae407a8188eb612",
+      "output": "04_objects/spike/foglar/P3W3-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/002_003/P3W3-economical-own-Daniel-native02.png"
+    },
+    {
+      "key": "P4W1-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W1-adela.txt",
+      "sha256": "f60a86c2a3f2caad278ab3f12f49b1081c65444a25a685a76cfbc5aa996cbf6b",
+      "output": "04_objects/adela/foglar/P4W1-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W1-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W1-background.txt",
+      "sha256": "a643a235aff231d2614a70cd8eff0b437a7687c200ae02a0265a2cfa1c4a4bc9",
+      "output": "04_objects/backgrounds/foglar/P4W1-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W1-daniel-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W1-daniel-bike.txt",
+      "sha256": "03656ec1a57df84cc26f5d587015b72a50731516410f4ec74723140e29e73b82",
+      "output": "04_objects/daniel/foglar/P4W1-daniel-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W1-spike-petra-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W1-spike-petra-bike.txt",
+      "sha256": "a1818ef7f6946b9a7c198838e91eed5c1343477ad81436c58ad248b8b04b0756",
+      "output": "04_objects/spike/foglar/P4W1-spike-petra-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W2-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W2-background.txt",
+      "sha256": "5947ba33245943a805c3f470b8a72cd0629c4f0a486c0305e75fb374ee7f74c2",
+      "output": "04_objects/backgrounds/foglar/P4W2-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W2-daniel-adela-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W2-daniel-adela-bike.txt",
+      "sha256": "e3af2a9974f8efa67b0fd0f6d31af796c87167bbbd67db443bb51e6eec51b0de",
+      "output": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P4W2-spike-petra-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P4W2-spike-petra-bike.txt",
+      "sha256": "5a87f4aedb9c8fc80e69e58ace1e0d7cdb54c2236630021d3889908853e033f5",
+      "output": "04_objects/spike/foglar/P4W2-spike-petra-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P4W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-adela.txt",
+      "sha256": "6163465df3a55ee8d29a0fa63f827c42383b323606355d02f7dc3231066b6ded",
+      "output": "04_objects/adela/foglar/P5W1-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-background.txt",
+      "sha256": "4c8f3d0c0dd804c4aca3f36bb09223c25ff7050f15a4035713d7463f5fcd66ee",
+      "output": "04_objects/backgrounds/foglar/P5W1-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-daniel-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-daniel-bike.txt",
+      "sha256": "1ff214d6192980c38f4645a9ed4df9f8ec8ad3c6eeaa6bf24264f9529a620f62",
+      "output": "04_objects/daniel/foglar/P5W1-daniel-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-distant-workers",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-distant-workers.txt",
+      "sha256": "6831b5c4be5bed6d7b7c2fe83a8cada274f1fea74f4ec3a5c087fdf48b30321d",
+      "output": "04_objects/workday-refs/foglar/P5W1-distant-workers-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-petra.txt",
+      "sha256": "8d3b76083dcbf69ee05ab2abd2befcac2f6a1bbeab53f63373bf333682d97d9f",
+      "output": "04_objects/petra/foglar/P5W1-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W1-spike-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W1-spike-bike.txt",
+      "sha256": "e1f069924ad99c138da60e784e3c87ff189c6885cc36c17ebe8fa5422e8e57c9",
+      "output": "04_objects/spike/foglar/P5W1-spike-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-adela.txt",
+      "sha256": "03328fdd5e78446ab1956c9a69993366ba27c4343f04dda7ac1cd5fb34a542d1",
+      "output": "04_objects/adela/foglar/P5W2-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-background.txt",
+      "sha256": "74185733befa3b396c0e5d77c4f0b80ffe11a9064745d1b6978b29023e8b49e5",
+      "output": "04_objects/backgrounds/foglar/P5W2-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-daniel.txt",
+      "sha256": "5cacdcc886d159507823a7d086f6f6be525b0a00d41e9fdb5b37fc87496f76a7",
+      "output": "04_objects/daniel/foglar/P5W2-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-leader",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-leader.txt",
+      "sha256": "30037413718bfc4630bd8f8da8dc06fb9795d20b92e298c2a95aac9ee093f4be",
+      "output": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-petra.txt",
+      "sha256": "8d24118a4228d9125eb9281beccc2aaf193e0f896d62736a45b4093f15d75528",
+      "output": "04_objects/petra/foglar/P5W2-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W2-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-spike.txt",
+      "sha256": "f27c2b8a75c59959361d787c3ba2cacd738331068446896cfb812c982b7bc449",
+      "output": "04_objects/spike/foglar/P5W2-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W2-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W3-adela",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-adela.txt",
+      "sha256": "c6d21de9a42f604640bc15d619071d463b0c060ada4ae41dadf936a4c49fb312",
+      "output": "04_objects/adela/foglar/P5W3-adela-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W3-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-background.txt",
+      "sha256": "7ce34981bae55a7bc658a51720bd915b40a5fcc53622fcbc1d690f941274969e",
+      "output": "04_objects/backgrounds/foglar/P5W3-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W3-daniel-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-daniel-bike.txt",
+      "sha256": "032fbcbb1e8d507753b65c55dfa7cdb26955450a4e928c58ab3fb79534ac4f77",
+      "output": "04_objects/daniel/foglar/P5W3-daniel-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W3-petra",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-petra.txt",
+      "sha256": "3ad20ab839c33d5cc4c9990e5ee477c353575ee8d7a2777c6cca76b8a583cff9",
+      "output": "04_objects/petra/foglar/P5W3-petra-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P5W3-spike-bike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W3-spike-bike.txt",
+      "sha256": "d43783481067186306c75eda7cb663e7b7e9d923e1720a2032f47f2c56ed8378",
+      "output": "04_objects/spike/foglar/P5W3-spike-bike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/004_005/P5W3-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P6W1-background",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P6W1-background.txt",
+      "sha256": "e6f299933f9f1653988f156079ac6148e7bc86956f83fd759d6d56f2196d83c6",
+      "output": "04_objects/backgrounds/foglar/P6W1-background-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/006_007/P6W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P6W1-daniel",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P6W1-daniel.txt",
+      "sha256": "421f90ba0d951071241a0d60fa5ba5df191299b6822b22bf85123e3a802b3b72",
+      "output": "04_objects/daniel/foglar/P6W1-daniel-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/006_007/P6W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P6W1-spike",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P6W1-spike.txt",
+      "sha256": "9c01e41520e5832ff5c769945d42e4ce3967c7b71d95caaedd90f1b73c3646a8",
+      "output": "04_objects/spike/foglar/P6W1-spike-sparse-decomposed-native01.png",
+      "actual_parent": "03_composition/foglar/006_007/P6W1-economical-own-Daniel-native01.png"
+    },
+    {
+      "key": "P2W2-daniel-adela-book-QA02",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P2W2-daniel-adela-book-QA02.txt",
+      "sha256": "4ea6482d45f421a680cdde00ff99d5a285cfa8c618413c09237628b1b9e25790",
+      "output": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native02.png",
+      "actual_parent": "04_objects/daniel/foglar/P2W2-daniel-adela-book-sparse-decomposed-native01.png"
+    },
+    {
+      "key": "P5W2-leader-QA02",
+      "path": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P5W2-leader-QA02.txt",
+      "sha256": "b4c03924562d201e2c5c0f21bd6a9ecec8465c430c5c65cde476303898e5e338",
+      "output": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native02.png",
+      "actual_parent": "04_objects/vedouci/foglar/P5W2-leader-sparse-decomposed-native01.png"
+    }
+  ]
+}

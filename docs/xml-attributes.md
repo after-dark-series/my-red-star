@@ -9,7 +9,8 @@ konečné; boolean je přesně `true` nebo `false`.
 | `page` | `id`, `version="2"`, `width`, `height`, `dpi`, volitelně `throughPage`, `status`; děti `story`, `windows`, `render`, `notes`, `printCover`, `printQuality` |
 | `story` | `format="markdown"`; text. Evidenční `status`, `source`, `sourceHash`, `batch`, `part`, `parts`, `startPage` spravuje aplikace. |
 | `windows` | Děti `window`; evidenční `status`, `sourceHash` spravuje aplikace. |
-| `window` | `id="PnWn"`, `version="1"`, volitelné `renderMode` (`composition` nebo `layers`, lokální volba zdroje na stránce); děti `geometry`, `description`, `scene`, `generation`; starší `camera`, `notes` jsou kompatibilní |
+| `window` | `id="PnWn"`, `version="1"`, volitelné `renderMode` (`composition` nebo `layers`, lokální volba zdroje na stránce), `protected="true"` (výslovný zámek kresby); děti `geometry`, `description`, `scene`, `generation`, `creation`, `protection`; starší `camera`, `notes` jsou kompatibilní |
+| `window/protection` | `version="1"`, děti `asset` s `image` a `sha256`; otisky současných nativních podkladů. Zapnutí a výslovné odemčení přes UI/API, viz [Protected](artwork-protection.md). |
 | `geometry` | `type`, `part`, `anchor`, `clipFeatherPx`; děti `position`, `size`, `clip`, `clipPolygon` |
 | `position` | `x`, `y` (pixely stránky) |
 | `size` | `width`, `height` |
@@ -25,10 +26,10 @@ konečné; boolean je přesně `true` nebo `false`.
 | `gaze` | `target`, `targetPart`, `direction` |
 | `contacts` | Děti `contact` s `part`, `target`, `targetPart`, `type` |
 | `generation` | `output`; děti `composition`, `decomposition`, `bubbles`, `labels`, `sound` |
-| `composition` | Volitelné `status`; děti `selected`, `reference` a `snapshot`; starší `instruction` nahrazuje jediný `window/description` |
+| `composition` | Volitelné `status`; děti `selected` a `reference`; starší `instruction` nahrazuje jediný `window/description`. Historické `snapshot` je v tomto projektu vypnuté. |
 | `composition/reference` | `source` (jedinečný `/my-red-star/04_objects/...png`); dodatečný obrazový podklad, bez nové instance objektu scény. |
 | `composition/selected` | `style` (`storyboard`, `watercolor`, `foglar`), `source` (kanonická PNG cesta stejného stylu); nejvýše jeden výběr pro styl. Pamatuje zvolenou verzi, neřídí viditelnost vrstev. |
-| `composition/snapshot` | `source` konkrétního kanonického PNG, `sha256` jeho souboru; volitelné `derivedFrom` při převodu. Uchovává tehdejší `geometry`, `description` (nebo starší `camera`), `scene` a `generation` s instrukcemi a samostatnými cíli objektů. `unknown="true"` bez dětí výslovně označuje převod staršího obrazu bez doložených vstupů. |
+| `composition/snapshot` | Pouze zpětně čitelný starší formát. Od 2026-12-18 se historie odstraňuje a `retain_composition_snapshots: false` brání novému ukládání. |
 | `decomposition` | `canvas="composition"`, `background="#00FF00"`, volitelné `status`; děti `layer`, volitelně `comparison` |
 | `decomposition/layer` | `id`, `output`, volitelné `allowEmpty`; děti `member` s `ref` a jedna `instruction` |
 | `comparison` | Číselné `blurRadius`, `pixelTolerance`, `warnAboveFraction` |
@@ -40,12 +41,10 @@ Všechny nově psané popisy a pokyny jsou česky; dialogy zachovávají přesn�
 `source` používá existující referenci z dodaného katalogu. `disabled` není stav
 schválení. `planned|generated|approved|not-needed` jsou povolené workflow stavy.
 
-Snapshot zapisuje aplikace po úspěšném generování ze vstupů zachycených před voláním.
-Je vázaný na konkrétní cestu a SHA-256 PNG, nikoli na nynější `scene/object`.
-Přidání, změna, odstranění nebo vypnutí objektu živé scény staré snapshoty nepřepisuje.
-Každý původní objekt má vlastní cílovou knihovnu v `04_objects`; dekompozice podle
-zadaných ID používá výhradně snapshot. Chybějící nebo neznámé vstupy a nesouhlasný
-hash jsou chyba před OpenAI, ne oprávnění domyslet historické členství.
+Nový Foglar vzniká z aktuálního `creation`: upravená obrazová kresba ve složce
+`storyboard`, stručný draft, vlastní aktuální kánon postavy a původní `tent_ink`.
+Samostatné postavy a prostředí mají vlastní podklady a výstupy. Historické
+snapshoty ani předchozí Foglar nejsou zdrojem pro nový obrazový požadavek.
 
 ## Renderové vrstvy
 
@@ -150,3 +149,9 @@ kontrakty v `render/cover_spec.py` a `render/quality.py`, ne výstup modelu oken
 Dodatečné podklady kompozice: `generation/composition/reference@source` je jedinečná
 kanonická cesta `/my-red-star/04_objects/...png`. Rozšiřuje obrazové reference,
 nepřidává `scene/object` ani renderovou vrstvu. XML adapter ji přenáší jako `References`.
+
+## Podklady nové kresby
+
+`window/creation` a `render/layer/creation`: `version="1"`, `kind="composition|character|background|prop|group|lettering|layout"`, `subject`, `state="derived|authored"`. Právě dva potomci: `draft` (1–600 znaků) a `storyboard width height`. Ten má 1–64 `entity` s jedinečným `id`, `kind="character|background|prop|layout"`, konečnými `x/y/width/height` uvnitř plátna, volitelnou `pose` a `facing`. Pózy: `none|standing|seated|walking|bending|kneeling|raised-arm|arms-crossed|waistband|detail`; směry: `front|left|right|rear`. Metadata se nemalují. Podrobnosti viz [xml-format.md](xml-format.md).
+
+`storyboard@image` je relativní cesta existující obrazové kresby PNG. Skutečný storyboard má čitelné kontury, tělo, ruce, oděv a pózu s omezeným stínováním; tvář může být prázdná. Entity a klouby samy o sobě jsou jen pomocná geometrie a nejsou platnou obrazovou přílohou pro nové generování. Bez `image` se metadata zachovají a lze je upravovat, ale generování vyžaduje doplnění skutečné kresby.

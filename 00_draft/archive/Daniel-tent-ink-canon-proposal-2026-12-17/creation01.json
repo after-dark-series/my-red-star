@@ -1,0 +1,56 @@
+{
+  "task": "Daniel-tent-ink-canon-proposal-2026-12-17",
+  "author_exact": "Tak uprav Danielův kánon blíž k tent_ink. Zachovej jeho podobu, brýle a přirozenou postavu, ale zjednoduš kresbu. Nejdřív mi ukaž návrh ke schválení.",
+  "operation": "builtin whole-figure identity-preserve/style-transfer EDIT of existing own WHOLE-SAME reference board",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+  "actual_inputs": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "role": "ACTUAL EDIT TARGET: current own Daniel WHOLE + SAME head, two existing native components; sole own face/body identity",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL ACTUAL ORIGINAL PEN: technique only; no character/setting/pose borrowing",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 3,
+  "prompt": "prompts/Daniel-tent-ink-canon-proposal-2026-12-17/01-economical-own-Daniel.txt",
+  "prompt_sha256": "7af96ac1f582557183bf343e92b03c6d884ff9aeb0dab0e3439781cab90b2330",
+  "preview_only_pending_author_approval": true,
+  "global_canon_promoted": false,
+  "page_activation": false,
+  "production_print_approved": false,
+  "submitted_utc": "2026-12-17T06:39:11.985719+00:00",
+  "output": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-84f46c03-4cb4-402e-9855-a786a131d035.png",
+  "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "alpha_extrema": null,
+  "actual_model_calls": 1,
+  "new_MODEL_reference_artworks": 1,
+  "new_scene_MODEL_snapshots": 0,
+  "new_LOCAL_compositions": 0,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "native_bytes_immutable": true,
+  "exact_new_pixels_author_reviewed": false,
+  "status": "generated-proposal-pending-author-approval",
+  "installed_as_current_canon": false,
+  "visual_QA": {
+    "status": "candidate-for-author-review",
+    "qualitative": "Single own adult Daniel; same square black glasses, recognizable compact face and loose wavy silhouette; simpler grouped dark hair with fewer white ribbons, varied pen contours, sparse grouped hatching, broad white torso, ordinary relaxed abdomen without six-pack; full figure, two own connected arms/hands, two complete legs/shoes; same dark belted shorts.",
+    "limits": "Visual qualitative likeness/anatomy/style assessment. New drawing may vary features and proportions; author review is pending. No measured identity, 3D anatomy, print PPI or exact-pixel likeness claim."
+  }
+}

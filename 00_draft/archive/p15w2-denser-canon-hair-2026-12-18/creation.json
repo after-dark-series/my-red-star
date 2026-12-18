@@ -1,0 +1,81 @@
+{
+  "task": "p15w2-denser-canon-hair-2026-12-18",
+  "tool": "built-in image_gen",
+  "actual_new_model_calls": 1,
+  "direct_model_file_uses": 3,
+  "actual_inputs": [
+    {
+      "source": "cache/codex/p15w2-denser-canon-hair-2026-12-18/current-hair-layout-on-white.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p15w2-denser-canon-hair-2026-12-18/current-hair-layout-on-white.png",
+      "role": "current-sparse-hair-only-position-guide",
+      "sha256": "e8c0c85f44bfc99e648a007b4c9ee8cb2c13bf0a46fd965394185699ca4d6867",
+      "bytes": 28048,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "preprocessing": "Existing generated hair native rendered at current whole-source transforms on white1536x1024 technical guide; no body pixels, no new MODEL, no production artwork changed",
+      "actual_hair_native": "05_masks/daniel/foglar/p16w2-chest-hair-generated.png",
+      "actual_hair_native_sha256": "63f7a07ce843aaa721fd09518151bad32df398e85872402368a3e0cbf41ba384"
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "role": "current-own-canon-fuller-hair-reference",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full-original-pen-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "prompt": "prompts/p15w2-denser-canon-hair-2026-12-18/hair-only.txt",
+  "hair_only": true,
+  "whole_body_or_scene_attached": false,
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288fc-fafe-7df0-9758-919a9bd66e89/exec-0dfb62c8-4fc5-4238-93bd-0bf6c0672333.png",
+  "native_output": "05_masks/daniel/foglar/p15w2-chest-hair-generated.png",
+  "sha256": "7eb8fd148d942a26f857db2565ee5ce127e3bc48f4400417c4e0f8a5e8de9a0d",
+  "actual_native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    201
+  ],
+  "alpha_bounds": [
+    257,
+    80,
+    1402,
+    864
+  ],
+  "alpha_nonzero_pixels": 46894,
+  "requested_native_size": [
+    3072,
+    2048
+  ],
+  "requested_print_ppi": 600,
+  "native_bytes_alpha_immutable": true,
+  "native_pixel_edit_resample": false,
+  "exact_new_pixels_author_approved": false,
+  "placement_record": "00_draft/archive/p15w2-denser-canon-hair-2026-12-18/placement.json",
+  "registered_source_views": 7,
+  "render_only_ink": {
+    "silhouetteFill": "#000000",
+    "silhouetteAlphaGain": 1.6
+  },
+  "publication": "working-not-author-approved"
+}

@@ -1,0 +1,52 @@
+{
+  "task": "p18w2-briefs-matching-shading-2026-12-18",
+  "prompt": "Use case: identity-preserve / sketch-to-render. Re-render ONE complete independent illustrated adult DANIEL, exactly18 years old, from the explicitly selected own full-figure illustrated storyboard in image1. Restore clearly readable OPAQUE WHITE COTTON BRIEFS and give them a little more short pen-hatching consistent with the abdomen, arm underside and thighs. Image2 is the FULL ORIGINAL tent_ink for BLACK PEN STYLE ONLY. Image3 is his OWN ORIGINAL20 canonical avatar for face, hair and natural adult proportions ONLY.\nKeep image1's complete seated pose, proportions, square full-figure framing and registration: three-quarter torso toward LEFT, rectangular glasses, loose dark waves, fine narrow original nose, youthful clean-shaven face, ordinary slim soft build, eyes LEFT toward offscreen Petra, speaking mouth. Own RIGHT arm extends low LEFT with open upward palm. Own LEFT arm leads naturally to a relaxed hand hanging freely IN FRONT of the central lap, soft wrist and close gently curved fingers pointing down between the knees. Keep that hand in the same position, fully covering the central front of the briefs. Both bent knees and both complete BARE feet at the same floor level. Old dry scuffs only on his RIGHT forearm/knee/shin.\nSame LONG oversized open black/white large-check shirt borrowed from Spike, TWO flap chest pockets, rolled sleeves, TWO independent long outer front halves at the sides of hips and thighs. In the lower torso/lap depict intact plain WHITE opaque briefs, with a simple readable low waistband and natural leg openings. The waistband sits below the lower-abdomen hair: keep individual short black body hairs on the visible SKIN above it, no body hair on the fabric. The relaxed hand remains in front of this opaque garment. The white briefs cover the front naturally with a smooth ordinary fabric plane.\nRequested shading change: add moderate small groups of fine BLACK parallel directional hatch strokes along the lower abdomen's side, the briefs at the arm's cast shadow and fabric/leg-opening edges, and the neighboring upper thighs. Use the SAME varied thin pen weight, hatch direction, spacing and restrained shadow density as the existing neck/arms/knees and FULL tent_ink reference. Maintain broad white planes. No artificial gray gradient, dark crotch patch, anatomical modeling beneath the opaque fabric, exaggerated pouch, added shirt bib or joined central shirt panel. Distinguish the few garment edges from the soft hatch shadows.\nCLEAN deliberate ink, white figure interiors. The back of his hand stays clean with knuckle contours and only a few separate shadow strokes. No honeycomb, hexagonal/cellular mesh, mottled islands, lacy pores, stippling, dithering, crossed microscopic mesh, watercolor or photoreal texture. Retain the shirt's deliberately LARGE checks.\nOne person ONLY. No other people, hands, props, cot/chair, floor, cast-ground shadow, lettering, frame or paper tint. Genuine transparent background and gaps, opaque WHITE skin/fabric interiors. Preserve image1's full square canvas, figure size, relative placement and complete hand/foot boundaries, no crop, zoom, recentering or standing-avatar pose. Source logical1254square; request actual native PNG2508x2508px/square1:1/600PPI, actual returned dimensions and effectivePPI measured separately. Native bytes and alpha will remain immutable, no local bitmap retouching or head paste.\n",
+  "draft": "Daniel18 sedí v dlouhé rozepnuté Spikeově kostkované košili a hladkých bílých neprůhledných slipech s jednoduchým pasem a okraji nohaviček. Pod pasem na látce i na podbřišku a stehnech je stejné jemné směrové šrafování. Chloupky patří k odhalené kůži nad pasem. Vlastní levá ruka volně visí před klínem a zakrývá přední střed; pravá dlaň nízko vzhůru doleva. Vlastní tvář20, brýle, volné tmavé vlny, obě bosé nohy na podlaze. Staré oděrky jen vpravo.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-190-LOCAL.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-briefs-matching-shading-2026-12-18/inputs/60f9abe6ac37-p18w2-daniel-190-LOCAL.png",
+      "role": "actual-selected-OWN-illustrated-storyboard-current-seated-pose",
+      "sha256": "60f9abe6ac371bbe5a5a7949a6ffa13db323fb1d01819965267162b8d1079fb6",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 895570
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-briefs-matching-shading-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "FULL-original-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-briefs-matching-shading-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "OWN-original20-canonical-identity-only",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": true,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "protected_checked_false": true,
+  "page_before_generation_sha256": "9e6a519586ba8411b81465bb703ae7894d02f1a11c9823e3372fbd87ab80c84f",
+  "author_exact_query": "Zkus přegenerovat to se slipy, ať tam mám víc stínování stejné",
+  "actual_current_storyboard_parent_is_LOCAL": true,
+  "no_old_whole_scene_inputs": true,
+  "previous_calls_NOT_recounted": true
+}

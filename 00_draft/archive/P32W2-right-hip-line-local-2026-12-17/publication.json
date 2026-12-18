@@ -1,0 +1,59 @@
+{
+  "status": "DISABLED_REVIEW_SAVED",
+  "candidate": "03_composition/foglar/032_033/P32W2-next-white-base-right-hip-clean-LOCAL18.png",
+  "layer_key": "P32W2-next-white-base-right-hip-clean-review-LOCAL18",
+  "actual_MODEL_calls": 0,
+  "new_MODEL_snapshots": 0,
+  "new_LOCAL_snapshots": 1,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-white-base-brief-edge-clean-LOCAL17.png",
+      "sha256": "8774070f13ba826450638039af25716689e0ce4f66a5a5ebc836737669a1c72b",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "live_selection_unchanged": true,
+  "new_native_resampling_or_anatomy": false,
+  "changed_pixels": 162,
+  "changed_bbox": [
+    748,
+    540,
+    780,
+    563
+  ],
+  "changes": {
+    "orchestrator/raster_provenance.xml": {
+      "before_sha256": "3e44d805054ea599a35059c09d647dfbe930a62e1490c877fc5fc59f2986dd00",
+      "after_sha256": "b8a3010fc8e632efc879a66299854482a192168ed7e8b80c49425417153889b4"
+    },
+    "04_objects/backgrounds/backgrounds.yaml": {
+      "before_sha256": "888df5cf484d519154a1c97f88b531f35d9a23391dbf9888d312ce5baefa36eb",
+      "after_sha256": "9c2f2e73b1a468a5f00a0994760535a7e1eb200a270a24c7b71c0ba025105ef0"
+    },
+    "04_objects/backgrounds/lineage.xml": {
+      "before_sha256": "8bece712b8ada68b85d730450de196e7574d471568e2a90c4fb8ab179968fed6",
+      "after_sha256": "c0a77b674a0c8e7faf64ae43bc7787e6b6c79012633c268e4201a577c07b1edf"
+    },
+    "02_pages/page32.xml": {
+      "before_sha256": "8a63b06adb3b4cb1c46f888ab0879f98aa634df62014e47f27af82353dee207f",
+      "after_sha256": "dbae69941154e3a054ef3210f56b5df0880d13b83fc346f39c75b0a27041b2f2"
+    }
+  }
+}

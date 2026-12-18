@@ -1,0 +1,75 @@
+{
+  "task": "Retained-styles-and-storyboard-canon-2026-12-18",
+  "tool": "built-in image_gen",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18 let, stojí čelně v klidné přirozené póze, obě vlastní paže volně podél těla a obě ruce prázdné. Bez košile, tmavé kraťasy s páskem a plátěnky. Vlastní aktuální tvář, hranaté černé brýle, volné vlny a přirozené měkké tělo podle schváleného20. Jemné krátké černé chlupy hlavně u hrudní kosti a kolem obou bradavek; široké prsní plochy světlé. Staré suché odřeniny jen anatomicky vpravo. Celá postava včetně chodidel, jednoduchá obrysová kresba s minimem šraf.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "image": "04_objects/daniel/storyboard/Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 230,
+          "y": 20,
+          "width": 510,
+          "height": 1500,
+          "pose": "standing",
+          "facing": "front"
+        }
+      ]
+    }
+  },
+  "prompt": "Use case: identity-preserve / simplified illustrated storyboard update.\nMake ONE complete character reference drawing of fictional ADULT Daniel, aged18. Image1 is the selected existing ILLUSTRATED STORYBOARD: use its relaxed front standing pose, framing, complete visible own limbs, opaque belted black shorts/canvas shoes and deliberately simple outlined drawing level. Its old face/body/hair details are superseded by Image2. Image2 is Daniel's exact current author-approved OWN20 whole avatar: sole authority for own face/eyes, strong intact black rectangular glasses, dark loose head waves, ordinary adult natural proportions with soft abdomen/thighs, and fine chest-hair distribution. Image3 is FULL original tent_ink: economical living black pen technique ONLY, no scene, other people, poses or paper tint.\nUpdate this storyboard so it depicts the SAME current OWN20 Daniel. Keep the simplified complete contours and broad quiet white planes of Image1. Very few short structural hatches; solid black shorts with a few clean white folds. Natural adult head/body ratio; no enlarged cartoon head, idealized musculature, photorealism, airbrush, cellular mesh or honeycomb. Chest hair consists of sparse fine short BLACK individual curved strokes, concentrated modestly near sternum and BOTH nipples, generous white broad pectoral planes; no heavy black pectoral wings or repeated tiled marks. Keep own20 old dry scuffs only on anatomical RIGHT shoulder/forearm/flank/knee/shin where visible; LEFT clean, no new injuries. Both complete own arms, empty hands, legs and canvas-shod feet, same relaxed stance. Hair to both shoes fully in frame, one coherent whole figure, no pasted parts. One person only; no scene, props, panels, labels, frame or text.\nDraw on plain opaque WHITE #FFFFFF background, neutral BLACK/WHITE R=G=B. No cream paper, sepia, grain or baked tint. This must remain a real recognizable simplified human drawing suitable as an illustrated storyboard, never a stick figure or joint diagram.\nDRAFT:\nDaniel, dospělý18 let, stojí čelně v klidné přirozené póze, obě vlastní paže volně podél těla a obě ruce prázdné. Bez košile, tmavé kraťasy s páskem a plátěnky. Vlastní aktuální tvář, hranaté černé brýle, volné vlny a přirozené měkké tělo podle schváleného20. Jemné krátké černé chlupy hlavně u hrudní kosti a kolem obou bradavek; široké prsní plochy světlé. Staré suché odřeniny jen anatomicky vpravo. Celá postava včetně chodidel, jednoduchá obrysová kresba s minimem šraf.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Retained-styles-and-storyboard-canon-2026-12-18/inputs/01-Daniel-own15-connected-black-hair-outline-proposal-native17.png",
+      "role": "ACTUAL selected illustrated storyboard: stance, full figure, simplified outline drawing level ONLY; outdated identity/chest-hair details must follow current own20",
+      "sha256": "8d1e66b93ddd5dca35e412da598ab45f52302b05ec8c01f0e1e3a9e44f02aa84",
+      "bytes": 1006022,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Retained-styles-and-storyboard-canon-2026-12-18/inputs/02-Canon-Daniel-shirtless.png",
+      "role": "OWN exact author-approved20 identity/body/face/glasses/headwaves/chest-hair authority",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Retained-styles-and-storyboard-canon-2026-12-18/inputs/03-tent_ink.png",
+      "role": "FULL original pen technique STYLE ONLY; do not borrow its characters, poses, scene, wardrobe or paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "direct_input_files": 3,
+  "native_components": 3,
+  "output": "04_objects/daniel/storyboard/Canon-Daniel-shirtless.png",
+  "identity_master": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+  "identity_master_sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+  "exact_new_pixels_author_approved": false
+}

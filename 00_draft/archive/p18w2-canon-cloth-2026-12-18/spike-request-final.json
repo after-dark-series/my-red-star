@@ -1,0 +1,79 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "spike",
+  "stage": "final",
+  "page": 18,
+  "window": 2,
+  "owner": "spike",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "spike",
+    "state": "authored",
+    "draft": "Spike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.",
+    "storyboard": {
+      "width": 1254,
+      "height": 1254,
+      "image": "04_objects/spike/storyboard/p18w2-spike-10.png",
+      "entities": [
+        {
+          "id": "spike",
+          "kind": "character",
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254,
+          "pose": "standing",
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku spike (character); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nSpike18 stojí za Danielem, bez košile, ve světlých krátkých kalhotách se šňůrkou a plátěnkách. Vlastní krátké husté kadeře, tvář a jemné tečkované strniště; bez brýlí, obyčejné dospělé tělo. Hledí dolů doprava na Daniela a mluví. Obě vlastní ruce dopředu spočívají na ramenou půjčené košile patřící Danielovi; další osoba ani košile se do této vrstvy nekreslí.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\n3. canon-spike.png: VLASTNÍ KANONICKÝ AVATAR — pouze identita/proporce této postavy, ne jeho póza nebo oblečení.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT SPIKE: ONE adult18 Spike standing behind/LEFT of an offscreen seated man; OWN exact canonical face, SHORT tight dense curls, distinctive nose/jaw and fine dark-dot stubble, NO glasses, ordinary lean natural adult torso. Shirtless because his ONE plaid shirt is already worn by the offscreen man; retain light drawstring short trousers and white canvas shoes. Both complete own arms reach gently FORWARD-RIGHT, each own hand rests on an imaginary shoulder at the stated positions. No shirt or partner is drawn in Spike layer. Small open speaking mouth, eyes DOWN-RIGHT attentive. Logical1254 square: hair top(490,110), chin(490,300), shoulders roughly(390,330) and(620,330), waist y600, shorts hem y790, shoes(430,1205) and(565,1205). Own RIGHT palm on imageLEFT reaches(605,515); own LEFT palm on imageRIGHT reaches(840,515). Fingers gently curved over unseen shoulder edges, not clenched fists. Preserve complete own arms and both five-finger hands, natural shoulder/elbow/wrist construction. No muscle exaggeration, no Daniel waves or glasses, no new wounds.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Genuine TRANSPARENT surroundings and gaps, opaque neutral white/black interiors, no matte or halo, floor shadow, unrelated body, scene or extra prop. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/46d21bb36f9a54005ec4a6898f0c8319c29c91372c297347fc0f6f24b222e8ca/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/ffe1b5c9786e-storyboard.png",
+      "role": "storyboard",
+      "sha256": "ffe1b5c9786e4da99563f75e208a2e225597adc10cbc622584b321ed7c997770",
+      "bytes": 1402474,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/spike/foglar/canon-spike.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/8dd49ab1b8fb-canon-spike.png",
+      "role": "avatar:spike",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": true,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false
+}

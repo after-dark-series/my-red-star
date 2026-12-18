@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 
 from PIL import Image
 from render import xml
+from render import assets
 from render.composition import STYLES, select_path
 
 
@@ -20,15 +21,15 @@ def catalog(root, doc, identifier):
         paths = set()
         if preferred:
             directory = xml.confined(root, preferred).parent
-            paths.update(p for p in directory.glob('*.png')
-                         if re.fullmatch(re.escape(identifier) + r'(?:[-_].*)?\.png', p.name))
+            paths.update(p for p in assets.paths(root, directory.relative_to(root).as_posix()+'/*.png')
+                         if re.fullmatch(re.escape(identifier) + r'(?:[-_].*)?\.png', p.name, re.IGNORECASE))
         for layer in layers:
             source = layer.get('image', '')
             if source.startswith(f'03_composition/{style}/'):
                 paths.add(xml.confined(root, source))
         items = []
         for path in sorted(paths):
-            if not path.is_file() or path.is_symlink() or path.resolve() != path:
+            if not assets.resolve(root, path).is_file() or path.is_symlink() or path.resolve() != path:
                 continue
             source = path.relative_to(root).as_posix()
             matches = [n for n in layers if n.get('image') == source and n.get('description') != 'true']
@@ -92,7 +93,7 @@ def select(root, doc, identifier, source):
     if target is None:
         geometry = panel.find('geometry')
         size, position = geometry.find('size'), geometry.find('position')
-        with Image.open(xml.confined(root, item['image'])) as source_image:
+        with Image.open(assets.resolve(root, item['image'])) as source_image:
             width, height = source_image.size
         scale = max(float(size.get('width')) / width, float(size.get('height')) / height)
         key = Path(item['image']).stem + '-composition'

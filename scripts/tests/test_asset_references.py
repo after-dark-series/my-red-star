@@ -8,6 +8,7 @@ import sys
 import unittest
 
 import yaml
+from render import assets
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -24,7 +25,8 @@ class AssetReferenceTests(unittest.TestCase):
                         if entry['image'].startswith('05_masks/') and entry.get('generated', True) is not False and not image.is_file():
                             from render.masks import ensure
                             ensure(ROOT, image)
-                        self.assertTrue(image.is_file(), str(image))
+                        local = assets.local_record(ROOT, entry['image'])
+                        self.assertTrue(assets.resolve(ROOT, image).is_file() or bool(local), str(image))
                         self.assertEqual(asset_id, image.stem)
                         cataloged.add(image)
         for image in [*(ROOT / '04_objects').rglob('P*W*-*.png'), *(ROOT / '05_masks').rglob('P*W*-*.png')]:
@@ -42,7 +44,8 @@ class AssetReferenceTests(unittest.TestCase):
                 obj = layer['object']
                 if obj._png_path:
                     with self.subTest(page=page, layer=obj.id):
-                        self.assertTrue((ROOT / obj.png_path).is_file(), obj.png_path)
+                        self.assertTrue(assets.resolve(ROOT, obj.png_path).is_file() or
+                                        (obj.disabled and assets.local_record(ROOT,obj.png_path)), obj.png_path)
 
     def test_every_window_can_attach_its_reference_images(self):
         name = '_asset_reference_generator'

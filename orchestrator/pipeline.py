@@ -180,8 +180,12 @@ def catalog_updates(entry, staged, run):
                       'alpha_extrema': list(alpha.getextrema()), 'sha256': gen.sha256_file(clean),
                       'provenance': {'type': 'composition-decomposition',
                                      'source_image': entry.output_path.relative_to(gen.ROOT).as_posix(),
-                                     'source_sha256': gen.sha256_file(run / 'composition.png'),
+                                     'source_sha256': gen.sha256_file(run / 'composition.png') if (run/'composition.png').exists() else None,
                                      'audit': run.relative_to(gen.ROOT).as_posix()}}
+        if entry.creation:
+            request = json.loads((run/'request.json').read_text())
+            record['provenance'] = {'type':'draft-storyboard-generation','creation':entry.creation[layer['Members'][0]],
+                                    'actual_inputs':request['actual_inputs'][layer['Id']], 'audit':run.relative_to(gen.ROOT).as_posix()}
         updates[catalog].setdefault('styles', {}).setdefault(style, {})[output.stem] = record
     return {path: yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=110)
             for path, data in updates.items()}
@@ -201,6 +205,10 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
                                   os.getenv('OPENAI_DECOMPOSITION_IMAGE') or None)
     else:
         entry = prepared_entry
+    from orchestrator.creation_inputs import enabled, bundle as creation_bundle
+    fresh = enabled(gen.ROOT)
+    if fresh and not entry.creation:
+        gen.fail('Dekompozice vyžaduje samostatný draft/storyboard pro každou jednotku; starý PNG nelze odeslat.')
     plan = gen.validate_decomposition(entry.name, entry.raw)
     layers = plan['Layers']
     selected_layer = (os.getenv('OPENAI_DECOMPOSITION_LAYER', '').strip()
@@ -209,21 +217,23 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
         layers = [layer for layer in layers if layer['Id'] == selected_layer]
         if len(layers) != 1:
             gen.fail('OPENAI_DECOMPOSITION_LAYER must match exactly one XML decomposition layer Id')
+    from render.assets import resolve as asset_path
     outputs = [gen.resolve_project_path(layer['Output'], 'Output') for layer in layers]
-    output_versions = {path: gen.sha256_file(path) if path.exists() else None for path in outputs}
+    output_versions = {path: gen.sha256_file(asset_path(gen.ROOT,path)) if asset_path(gen.ROOT,path).exists() else None for path in outputs}
     overwrite = args.overwrite or gen.env_bool('OPENAI_OVERWRITE')
     if not args.dry_run:
         for path in outputs:
-            if path.exists() and not overwrite:
+            if asset_path(gen.ROOT,path).exists() and not overwrite:
                 gen.fail(f'Refusing to overwrite {path}; use --overwrite explicitly')
-        if not entry.output_path.is_file():
+        if not fresh and not asset_path(gen.ROOT,entry.output_path).is_file():
             gen.fail(f'Missing composition: {entry.output_path}. Run make composition first.')
         if not os.getenv('OPENAI_API_KEY', '').strip():
             gen.fail('OPENAI_API_KEY is missing; no request sent')
     size = (entry.width, entry.height)
     source = None
-    if entry.output_path.is_file():
-        source_bytes = entry.output_path.read_bytes()
+    source_checksum = None
+    if asset_path(gen.ROOT,entry.output_path).is_file():
+        source_bytes = asset_path(gen.ROOT,entry.output_path).read_bytes()
         import hashlib
         source_checksum = hashlib.sha256(source_bytes).hexdigest()
         if entry.source_sha256 and source_checksum != entry.source_sha256:
@@ -241,36 +251,59 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
     audit_root.mkdir(parents=True, exist_ok=True)
     run = Path(tempfile.mkdtemp(prefix=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S-'), dir=audit_root))
     gen.copy_atomic(entry.manifest_path, run / ('manifest' + entry.manifest_path.suffix))
-    if source is not None:
+    if source is not None and not fresh:
         # Immutable source and the exact single attachment used by every layer.
         (run / 'composition.png').write_bytes(source_bytes)
         prepare_canvas(source, api_size, box).save(run / 'attachment.png')
-    background_prompt = (gen.ROOT / 'prompts/background.md').read_text()
+    background_prompt = '' if fresh else (gen.ROOT / 'prompts/background.md').read_text()
     prompts = []
+    input_bundles = {}
+    frozen_attachments = {}
     for layer in layers:
-        prompt = extraction_prompt(entry, layer, api_size, box, background_prompt)
+        if fresh:
+            inputs = creation_bundle(gen.ROOT, entry.creation[layer['Members'][0]],
+                                     resolution={'output_px':[box[2]-box[0],box[3]-box[1]]})
+            input_bundles[layer['Id']] = inputs
+            frozen_attachments[layer['Id']] = []
+            for index, ref in enumerate(inputs['references'],1):
+                data = ref.local_path.read_bytes()
+                import hashlib
+                if hashlib.sha256(data).hexdigest() != ref.sha256:
+                    gen.fail('Podklad se změnil před zmrazením příloh; žádné volání nebylo odesláno.')
+                target = run / f"{layer['Id']}-input-{index:02d}.png"
+                target.write_bytes(data)
+                frozen_attachments[layer['Id']].append(target)
+            prompt = inputs['prompt'] + f'\nVÝSTUP: plátno {api_size}, kresba podle storyboardu v obdélníku {box}; mimo obdélník a kolem samostatné jednotky plná RGB #00FF00, bílé vnitřní plochy ponech neprůhledné.'
+        else:
+            prompt = extraction_prompt(entry, layer, api_size, box, background_prompt)
         prompts.append(prompt)
         gen.write_text_atomic(run / f"{layer['Id']}.prompt.txt", prompt)
     request = {'stage': 'decomposition', 'entry': entry.name, 'model': model, 'quality': quality,
                'canvas': list(size), 'api_canvas': list(api_size), 'composition_rect': box,
                'composition': entry.raw['Output'], 'composition_present': source is not None,
                'composition_sha256': gen.sha256_file(entry.output_path) if source is not None else None,
-               'attachment_sha256': gen.sha256_file(run / 'attachment.png') if source is not None else None,
+               'attachment_sha256': gen.sha256_file(run / 'attachment.png') if source is not None and not fresh else None,
                'layers': layers, 'selected_layer': selected_layer or None, 'dry_run': args.dry_run}
+    if fresh:
+        request['recipe'] = 'draft-storyboard-v1'
+        request['actual_inputs'] = {key:[{'path':r.manifest_path,'sha256':r.sha256} for r in b['references']] for key,b in input_bundles.items()}
+        request['creations'] = entry.creation
     gen.write_json_atomic(run / 'request.json', request)
     print(f"[{entry.name}] {len(layers)} layers; audit: {run}")
     if args.dry_run:
         print('DRY RUN: plan validated; no API, cleanup or canon writes. ' +
-              ('Composition is available.' if source is not None else 'Composition must be generated before execution.'))
+              ('Draft/storyboard inputs only; a finished composition is not required.' if fresh else 'Composition is available.' if source is not None else 'Composition must be generated before execution.'))
         return run
     staged = []
     client = gen.import_openai_client()(api_key=os.environ['OPENAI_API_KEY'], max_retries=0)
     try:
         for layer, prompt in zip(layers, prompts):
             print(f"Extracting {layer['Id']}…", flush=True)
-            with (run / 'attachment.png').open('rb') as attachment:
+            with ExitStack() as stack:
+                attachments = ([stack.enter_context(path.open('rb')) for path in frozen_attachments[layer['Id']]] if fresh
+                               else [stack.enter_context((run/'attachment.png').open('rb'))])
                 try:
-                    response = gen.openai_request(client.images.edit, image=[attachment], model=model, prompt=prompt, n=1,
+                    response = gen.openai_request(client.images.edit, image=attachments, model=model, prompt=prompt, n=1,
                                                    quality=quality, size=f'{api_size[0]}x{api_size[1]}', output_format='png')
                 except Exception as exc:
                     raise gen.ImageAPIError(exc) from None
@@ -302,7 +335,11 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
         with Image.open(clean) as image:
             composed.alpha_composite(image.convert('RGBA'))
     composed.save(run / 'recomposed.png')
-    report, difference = compare_images(source, composed, entry, plan.get('Comparison', {}))
+    if source is not None:
+        report, difference = compare_images(source, composed, entry, plan.get('Comparison', {}))
+    else:
+        report = {'advisory_only':True,'comparison_available':False,'changed_fraction':None,'warning':False}
+        difference = Image.new('RGB',composed.size,'white')
     if selected_layer:
         report['scope'] = 'selected-layer-only'
         report['note'] = 'Partial extraction; missing scene content is intentional, not a reconstruction failure.'
@@ -316,6 +353,7 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
         for index, layer in enumerate(layers):
             obj = import_module('render').RenderObject(f"{entry.name}-{layer['Id']}")
             obj.set_png(layer['Output'].removeprefix(gen.PROJECT_PREFIX)).set_position(*entry.position).set_clip(entry.clip)
+            if fresh: obj.set_creation(entry.creation[layer['Members'][0]])
             if abs(size[0]/entry.width - size[1]/entry.height) < 1e-9:
                 obj.set_scale(entry.width/size[0])
             if entry.clip_polygon: obj.set_clip_polygon(entry.clip_polygon)
@@ -361,10 +399,15 @@ def decompose(args, *, before_publish=None, selected_layer=None, prepared_entry=
     from render.resolution import record_extraction
     for output, layer in zip(outputs, layers):
         with Image.open(run / f"{layer['Id']}.raw.png") as returned:
-            record_extraction(gen.ROOT, output, source_checksum, api_size, box, returned.size)
+            if fresh:
+                from render.resolution import record_generated
+                record_generated(gen.ROOT, output, returned.size, operation='fit')
+            else:
+                record_extraction(gen.ROOT, output, source_checksum, api_size, box, returned.size)
     gen.write_json_atomic(run / 'result.json', {'outputs': [str(p) for p in outputs],
                           'comparison': report, 'status': 'generated-needs-visual-review'})
-    print(f"Layers saved. Advisory changed fraction: {report['changed_fraction']:.1%}" +
+    comparison_message = (f"Layers saved. Advisory changed fraction: {report['changed_fraction']:.1%}" if report['changed_fraction'] is not None else 'Layers saved. No previous composition was compared.')
+    print(comparison_message +
           (' — WARNING: inspect comparison.' if report['warning'] else ' — inspect before integration.'))
     print(f'Preview, difference, report and layer proposal: {run}')
     print('Original composition and active page sources retained.')
@@ -380,6 +423,23 @@ def selected_object_entry():
     selected = os.getenv('OPENAI_OBJECT', '').strip()
     if not selected:
         gen.fail('OPENAI_OBJECT is required: use an exact Objects.Name from the window manifest')
+    from orchestrator.creation_inputs import enabled
+    if enabled(gen.ROOT):
+        from render import xml, creation
+        doc = xml.read(manifest)
+        candidates = [n for n in doc.findall('render/layer')
+                      if n.get('window') == name and n.get('disabled') != 'true'
+                      and creation.read(n) is not None
+                      and (n.get('key') == selected or creation.read(n)['subject'] == selected)]
+        if len(candidates) != 1:
+            gen.fail('OPENAI_OBJECT musí určit právě jednu samostatnou XML vrstvu s draftem/storyboardem (použij její key).')
+        recipe = creation.read(candidates[0])
+        if recipe['kind'] not in ('character','prop','background'):
+            gen.fail('Vybraná jednotka není samostatná postava, rekvizita ani pozadí.')
+        selected = recipe['subject']
+        raw['Objects'] = [{'Name': selected}]
+    else:
+        recipe = None
     objects = gen.expect_list(raw.get('Objects'), f'{name}.Objects')
     matches = [obj for obj in objects if isinstance(obj, dict) and obj.get('Name') == selected]
     if len(matches) != 1:
@@ -399,8 +459,8 @@ def selected_object_entry():
     subject, style, filename = parts
     if not all(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', part) for part in (subject, style)):
         gen.fail('Object subject and style must use lowercase names separated by hyphens')
-    if not re.fullmatch(rf'{name}-{re.escape(subject)}(?:-\d{{2,}})?\.png', filename):
-        gen.fail(f'Object filename must be {name}-{subject}.png or a numbered alternative')
+    if not re.fullmatch(rf'(?:{name}|{name.lower()})-{re.escape(subject)}(?:-\d{{2,}})?\.png', filename):
+        gen.fail(f'Object filename must be {name.lower()}-{subject}.png or a numbered alternative')
     obj = copy.deepcopy(matches[0])
     if not gen.env_bool('OPENAI_OBJECT_USE_SOURCE', True):
         obj.pop('Source', None)
@@ -417,6 +477,12 @@ def selected_object_entry():
         projected['Description'] = raw['Description']
     elif 'Camera' in raw:
         projected['Camera'] = copy.deepcopy(raw['Camera'])
+    if recipe is not None:
+        projected['Creation'] = recipe
+        board = recipe['storyboard']
+        projected['Window'] = {'Type':'rectangle','Position':{'X':0,'Y':0},
+                               'Size':{'Width':board['width'],'Height':board['height']},
+                               'Anchor':'top_left','Clip':[0,0,board['width'],board['height']]}
     # Targets remain scene names, but only the selected object's reference is loaded.
     names = {member['Name'] for member in objects
              if isinstance(member, dict) and isinstance(member.get('Name'), str)}
@@ -433,13 +499,14 @@ def fit_object_canvas(raw, size):
 
 
 def generate_object(args):
+    from render.assets import resolve as asset_path
     entry = selected_object_entry()
     output = entry.output_path
     overwrite = args.overwrite or gen.env_bool('OPENAI_OVERWRITE')
     subject, style = output.parts[-3:-1]
     catalog = output.parent.parent / f'{subject}.yaml'
     before = {path: path.read_bytes() if path.exists() else None for path in (output, catalog)}
-    if output.exists() and not overwrite and not args.dry_run:
+    if asset_path(gen.ROOT,output).exists() and not overwrite and not args.dry_run:
         gen.fail(f'Refusing to overwrite {output}; set OPENAI_OVERWRITE=true')
     model = os.getenv('OPENAI_IMAGE_MODEL', 'gpt-image-2.5-sunburst').strip()
     quality = os.getenv('OPENAI_IMAGE_QUALITY', 'high').strip().lower()
@@ -451,9 +518,13 @@ def generate_object(args):
     resolution = asset_plan(entry)
     output_size = tuple(resolution['output_px'])
     api_size = gen.api_size_for_entry(entry)
-    prompt = gen.build_prompt(entry) + '\n' + (gen.ROOT / 'prompts/background.md').read_text()
+    background_contract = ('Samostatný objekt: okolí a mezery plné RGB #00FF00 pro následný výřez; bílé vnitřní plochy ponech neprůhledné.'
+                           if entry.raw.get('Creation') else (gen.ROOT / 'prompts/background.md').read_text())
+    prompt = gen.build_prompt(entry) + '\n' + background_contract
     references = [(ref, 'object-identity') for ref in entry.references]
     context_value = os.getenv('OPENAI_OBJECT_CONTEXT_IMAGE', '').strip()
+    if context_value and 'Creation' in entry.raw:
+        gen.fail('Hotový obraz nelze připojit jako generační kontext. Uprav storyboard a draft vrstvy.')
     if context_value:
         if not Path(context_value).is_absolute():
             context_value = gen.PROJECT_PREFIX + context_value
@@ -582,6 +653,11 @@ def main(argv=None):
         generate_object(args)
     else:
         decompose(args)
+    if not args.dry_run:
+        from orchestrator.asset_storage import synchronize
+        from orchestrator.planning import locked
+        with locked(gen.ROOT):
+            synchronize(gen.ROOT)
 
 
 if __name__ == '__main__':

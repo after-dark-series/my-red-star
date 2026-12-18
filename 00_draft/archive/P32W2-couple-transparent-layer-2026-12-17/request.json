@@ -1,0 +1,26 @@
+{
+  "author_exact": "Dej mi jich jen v samostatne vrstve",
+  "author_scope_reply_exact": "Ano, oba společně bez pozadí",
+  "mode": "builtin background extraction edit; one shared two-person unit authorized explicitly",
+  "new_objective": "Transparent cutout only; no regeneration or garment removal request, no hidden anatomy reconstruction",
+  "prompt": "Extract only the two people together from this existing illustration into one transparent layer. Keep their existing pose, relative placement, faces, bodies, hands, feet and ink style. Keep white areas inside the figures opaque. Remove the room, stool, towel and all other objects. Transparent outside and in gaps. Do not reveal or invent any body areas that are hidden in the source.",
+  "prompt_path": "prompts/P32W2-couple-transparent-layer-2026-12-17/EDIT01.txt",
+  "prompt_sha256": "d892cf53de609aa090efedc3590f56827c43f58d584ee878efbc26843eb3cd88",
+  "transparent_background": true,
+  "inputs": [
+    {
+      "role": "actual extraction target",
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+      "stable_direct_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-couple-transparent-layer-2026-12-17/input-LOCAL23.png",
+      "sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "direct_input_files": 1,
+  "native_components": 1,
+  "placement_authorized": false,
+  "MODEL_calls_submitted_yet": 0
+}

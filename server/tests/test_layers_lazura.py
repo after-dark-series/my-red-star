@@ -282,7 +282,7 @@ class LayersLazuraTests(unittest.TestCase):
     def test_both_device_views_have_the_same_local_control_and_reads_do_not_write(self):
         before=self.page.read_bytes()
         for profile in ('mac','iphone'):
-            html=self.client.get(f'/{profile}/page/1/window/1/layers').text
+            html=self.client.get(f'/{profile}/page/1/window/1/foglar').text
             self.assertIn('data-layers-lazura-url=',html)
             self.assertIn('data-layers-lazura-generate',html)
             self.assertNotIn('data-layers-lazura-python-generate',html)
@@ -291,6 +291,8 @@ class LayersLazuraTests(unittest.TestCase):
             self.assertLess(html.index('data-lazura-card="lazura-ai"'),html.index('class="window-stage"'))
             self.assertLess(html.index('data-lazura-card="lazura-python"'),html.index('class="window-stage"'))
             self.assertNotIn('data-layers-lazura-proof',html)
+            other=self.client.get(f'/{profile}/page/1/window/1/storyboard').text
+            self.assertNotIn('data-layers-lazura-generate',other)
         self.assertEqual(self.client.get('/assets/layers-lazura.js').status_code,200)
         self.assertTrue(self.state()['source_available'])
         self.assertEqual(before,self.page.read_bytes())

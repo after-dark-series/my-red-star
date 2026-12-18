@@ -1,0 +1,38 @@
+{
+  "attempt": 1,
+  "status": "successful-unplaced-preview",
+  "prompt": "prompts/P7W2-single-shirt-sleeve-correction-2026-12-10/01-remove-duplicate-short-sleeve.txt",
+  "submitted_prompt_sha256": "f85b554ad97d301c047908d38bf9e03d8e83f403f2448e21708a211bd81ee157",
+  "direct_inputs": [
+    {
+      "path": "cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-shirt-help-own-Daniel-glasses-native04.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P7W2-new-tent-Spike-outside-2026-12-10/P7W2-Spike-shirt-help-own-Daniel-glasses-native04.png",
+      "sha256": "48d3ca2f97f6e26254d53c1424a9de2f577368c207199b3fdd758c623717f63a",
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "EDIT target exact previous own scene, identities/action"
+    },
+    {
+      "path": "03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/004_005/P7W1-exterior-entry-tent-ink-definition-native01.png",
+      "sha256": "60af5fc92bc627d74135ea9538e54871b71d89f4420f1ec73884867cad82254b",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "role": "Approved previous-window PEN and same short-sleeved garment construction ONLY"
+    }
+  ],
+  "source_file": "/Users/landrisek/.codex/generated_images/01a242a6-e24b-7e90-bb8d-6817ddbd0149/exec-2ed18ecb-f08f-46c0-9902-3f836c616e4d.png",
+  "native_output": "cache/codex/P7W2-single-shirt-sleeve-correction-2026-12-10/P7W2-single-short-sleeve-native01.png",
+  "native_sha256": "ed3d37549ad3084888b421768da1b59b991424b466b4ddaecea22a4b0a9a4393",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "One short sleeve/cuff on Daniel left upper arm; bare elbow/forearm/hand, Spike lower hand grips the same cuff. Other regenerated pixels not claimed identical."
+}

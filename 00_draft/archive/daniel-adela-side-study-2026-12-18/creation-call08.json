@@ -1,0 +1,75 @@
+{
+  "type": "MODEL builtin precise clothing edit of explicitly selected standalone hug",
+  "actual_call": "call08-covered-top-removal",
+  "author_request": "Odmaz podprsenku opatrně přes skil případně zkus imagegen tím že je stejně zakrytá",
+  "actual_builtin_calls": 1,
+  "actual_direct_native_file_uses": 4,
+  "actual_inputs": [
+    {
+      "path": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-06.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-06.png",
+      "sha256": "4d3e2473c84803b9384e0dd7174904bfbf303ef9ff748572f42dbc0528931a1e",
+      "bytes": 1874558,
+      "role": "current selected standalone edit target"
+    },
+    {
+      "path": "04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "sha256": "5f682a24dedd17e761354649b06ce21aec6622d093293937f81745fdaf8dcd55",
+      "bytes": 1378146,
+      "role": "OWN Adela identity/body only, not top wardrobe"
+    },
+    {
+      "path": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "role": "OWN Daniel identity/body and briefs"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL original pen style only"
+    }
+  ],
+  "actual_MODEL_parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-06.png",
+  "actual_parent_sha256": "4d3e2473c84803b9384e0dd7174904bfbf303ef9ff748572f42dbc0528931a1e",
+  "prompt": "prompts/daniel-adela-covered-top-removal-2026-12-18/edit.txt",
+  "prompt_sha256": "5baf83fda5146211de5ed03bdae613e9a2a9a84f5b939d35e7b0d639ee25c759",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-07.png",
+  "sha256": "8928a0e4f8d79bf93f56ab7849efbba4ea3d9da68a01e625aa6cce883396e51b",
+  "native_return_path": "/Users/landrisek/.codex/generated_images/01a2894a-2225-7a11-8ecf-43ca85ad7879/exec-3ab8dc12-9828-4b4e-bb58-44e61a90f554.png",
+  "native_return_sha256": "8928a0e4f8d79bf93f56ab7849efbba4ea3d9da68a01e625aa6cce883396e51b",
+  "returned_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": [
+    255,
+    255
+  ],
+  "native_bytes": 2105875,
+  "native_return_bytes_alpha_immutable": true,
+  "native_pixel_alpha_edit_resampling_headpaste": false,
+  "new_LOCAL_art_operations": 0,
+  "target_window": null,
+  "page_placement": false,
+  "visual_QA": {
+    "top_straps_band_clasp_cup_seams_removed": true,
+    "front_chest_hidden_by_pose_and_overlapping_arms": true,
+    "no_intimate_detail_added": true,
+    "firm_hug_and_eyes_closed_retained": true,
+    "Adela_head_clearly_above_Daniel": true,
+    "narrow_waist_and_full_thighs_retained": true,
+    "white_opaque_lower_garments_retained": true,
+    "side_camera_stool_and_leg_support_retained": true,
+    "far_RIGHT_leg_near_stool_and_near_LEFT_anklet_retained": true,
+    "hand_and_finger_contours_intact": true,
+    "assessment": "qualitative full-image visual review of actual MODEL result; exact pixel preservation outside clothing area is not claimed"
+  },
+  "selection": "working result for author review; no new-pixel author approval inferred",
+  "global_canon_print_approved": false
+}

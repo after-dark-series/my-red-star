@@ -1,0 +1,121 @@
+{
+  "DPS": {
+    "member": "daniel-petra-spike",
+    "output": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+    "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+    "native_size": [
+      1536,
+      1249
+    ],
+    "mode": "RGB",
+    "operation": "existing Dec10 native shared-WHOLE plus SAME own D/P/S heads board REUSED, no new board or MODEL",
+    "MODEL_calls": 0,
+    "parts": [
+      {
+        "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "xy": [
+          0,
+          0
+        ],
+        "role": "existing approved shared A whole: Daniel FIRST, Petra SECOND, Spike FOURTH; Adela THIRD unused"
+      },
+      {
+        "source": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+        "source_sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+        "crop": [
+          0,
+          0,
+          155,
+          183
+        ],
+        "xy": [
+          0,
+          1048
+        ],
+        "role": "SAME own approved daniel head/face/hair, native unscaled"
+      },
+      {
+        "source": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+        "source_sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+        "crop": [
+          0,
+          0,
+          166,
+          184
+        ],
+        "xy": [
+          179,
+          1048
+        ],
+        "role": "SAME own approved petra head/face/hair, native unscaled"
+      },
+      {
+        "source": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+        "source_sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+        "crop": [
+          0,
+          0,
+          185,
+          201
+        ],
+        "xy": [
+          369,
+          1048
+        ],
+        "role": "SAME own approved spike head/face/hair, native unscaled"
+      }
+    ]
+  },
+  "Adela": {
+    "member": "adela",
+    "output": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+    "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+    "native_size": [
+      557,
+      1000
+    ],
+    "mode": "RGBA",
+    "operation": "lossless native reference crops/board; no resampling; not production head paste",
+    "MODEL_calls": 0,
+    "parts": [
+      {
+        "source": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+        "source_sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+        "crop": [
+          740,
+          108,
+          1025,
+          977
+        ],
+        "xy": [
+          20,
+          65
+        ],
+        "role": "current approved own whole member"
+      },
+      {
+        "source": "04_objects/adela/foglar/adela-shared-photo-tent-ink-author-approved-head-native01.png",
+        "source_sha256": "da38b16c427f24228b28583e92863d6091098025b4195a30b04d1f66738d8d5c",
+        "crop": [
+          0,
+          0,
+          192,
+          182
+        ],
+        "xy": [
+          335,
+          80
+        ],
+        "role": "SAME own approved head"
+      }
+    ]
+  },
+  "new_identity_board_MODEL_or_local_reassembly": 0
+}

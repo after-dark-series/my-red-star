@@ -1,0 +1,23 @@
+{
+  "reason": "Concurrent authorized nurse active-only cleanup deleted an older native at the same logical name while output allocation was in progress. New native renamed to a fresh unused name, never alias old historical SHA to new pixels.",
+  "former_deleted_native": {
+    "path": "04_objects/nurse/foglar/p16w1-nurse-03.png",
+    "sha256": "cdf9857fd82afd699d5ffcbd7df28ac415358d0aa7104be1363d6ce981bc4b09",
+    "bytes": 428590,
+    "native_size": [
+      1409,
+      1116
+    ],
+    "mode": "RGBA"
+  },
+  "actual_new_native_sha256": "f19f8fe3c7ee75df7a479441aca239368273684dc93b5398da57b55170c6f106",
+  "requested_output_name_at_generation": "04_objects/nurse/foglar/p16w1-nurse-03.png",
+  "current_new_native": "04_objects/nurse/foglar/p16w1-nurse-10.png",
+  "old_logical_path_remains_missing": true,
+  "original_MODEL_prompt_request_and_input_bytes_unchanged": true,
+  "only_current_file_locator_catalog_registry_and_render_image_changed": true,
+  "whole_page16_RGBA_exact": true,
+  "new_MODEL_or_LOCAL_art_calls": 0,
+  "no_new_registry_row": true,
+  "no_PNG_XML_history_backup": true
+}

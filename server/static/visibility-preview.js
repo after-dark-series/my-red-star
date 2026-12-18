@@ -63,7 +63,8 @@ function visibilityPreview(workspace,base,mode) {
     enabled(key,fallback=false) { return flags.get(key) ?? state?.passes.find(pass=>pass.key===key)?.enabled ?? fallback; },
     snapshot() {
       if (!ready) throw new Error('Počkej na načtení náhledu.');
-      return {source_mode:mode,visibility:Object.fromEntries(flags)};
+      return {source_mode:mode,visibility:Object.fromEntries(flags),
+        ...(mode==='layers' && workspace.dataset.windowStyle ? {style:workspace.dataset.windowStyle} : {})};
     },
     async load(force=false,recover=false) {
       if (saving && !recover) return pending;

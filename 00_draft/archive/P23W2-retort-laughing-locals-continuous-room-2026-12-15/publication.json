@@ -1,0 +1,34 @@
+{
+  "status": "P23W2 wider corrected03 OFF BOTH, old isolated01 retained framing-changes-requested; P23W1 active exact",
+  "guarded_locked_save": "PASS",
+  "changed_controlled_paths": [
+    "02_pages/page23.xml",
+    "orchestrator/usage.json",
+    "04_objects/hospoda/hospoda.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/hospoda/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "AGENTS.md"
+  ],
+  "new_catalog_entries": {
+    "hospoda": [
+      "P23W2-retort-laughing-locals-continuous-room-native02",
+      "P23W2-retort-laughing-locals-standing-C-continuous-room-native03"
+    ],
+    "bublina": [
+      "P23W2-Daniel-retort-ensemble-connected-600-native02"
+    ]
+  },
+  "old_scoped_entry_review_updated": "P23W2-Daniel-paid-for-them-calm-retort-native01",
+  "graph_append": {
+    "new_evidence": 3,
+    "new_nodes": 5,
+    "new_edges": 11,
+    "old_scope_policy_references_construction_children_exact": true,
+    "valid": true,
+    "warnings": []
+  },
+  "MODEL_calls_this_install": 0,
+  "activation": false
+}

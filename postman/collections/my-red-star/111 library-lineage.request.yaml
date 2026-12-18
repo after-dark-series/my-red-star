@@ -1,0 +1,8 @@
+$kind: http-request
+queryParams:
+- key: subject
+  value: daniel
+name: 111 library-lineage
+url: '{{baseUrl}}/objects/lineage'
+method: GET
+order: 111000

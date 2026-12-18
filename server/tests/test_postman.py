@@ -56,6 +56,11 @@ class PostmanTests(unittest.TestCase):
             # Static /git takes precedence over the /{profile} route, as in OpenAPI.
             exact = [(method, path) for method, path in hits if path == url]
             hits = exact or hits
+            if hits:
+                # Specific paths win over the generic artwork variant route.
+                score = lambda item: sum('{' not in part for part in item[1].split('/'))
+                best = max(map(score, hits))
+                hits = [item for item in hits if score(item) == best]
             self.assertEqual(len(hits), 1, request)
             matched.add(hits[0])
         self.assertEqual(matched, expected)

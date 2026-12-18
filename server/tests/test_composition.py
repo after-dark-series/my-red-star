@@ -286,17 +286,20 @@ class CompositionApiTests(unittest.TestCase):
             self.assertEqual(response.status_code, 422, response.text)
         self.factory.assert_not_called()
 
-    def test_style_preview_reports_missing_then_reads_specific_saved_version(self):
+    def test_current_preview_ignores_style_and_explicit_history_reads_saved_version(self):
         self.seed_composition()
         before = self.path.read_bytes()
         state = self.client.get(self.url+'?format=json&style=watercolor').json()
         group = next(g for g in state['variants'] if g['style'] == 'watercolor')
         self.assertIsNone(group['current'])
-        self.assertEqual(self.client.get(self.url+'?style=watercolor').status_code, 404)
+        current=self.client.get(self.url)
+        self.assertEqual(current.status_code,200)
+        self.assertEqual(self.client.get(self.url+'?style=watercolor').content,current.content)
         self.assertEqual(state['references'], [])
         target = self.root/'03_composition/watercolor/001/P1W1-07.png'
         target.parent.mkdir(parents=True); Image.new('RGB', (128,96), 'blue').save(target)
-        response = self.client.get(self.url+'?style=watercolor')
+        self.assertEqual(self.client.get(self.url+'?style=watercolor').content,current.content)
+        response = self.client.get(self.url,params={'style':'watercolor','image':target.relative_to(self.root).as_posix()})
         self.assertEqual(response.status_code, 200, response.text if response.status_code != 200 else '')
         self.assertEqual(Image.open(io.BytesIO(response.content)).getpixel((10,10)), (0,0,255,255))
         for source in ('../../secret.png', '03_composition/watercolor/001/P9W1.png', target.relative_to(self.root).as_posix()):
@@ -438,18 +441,18 @@ class CompositionApiTests(unittest.TestCase):
         self.assertEqual(self.output.read_bytes(), original)
         self.assertEqual(self.sdk.images.edit.call_count, 3)
 
-    def test_style_read_never_falls_back_and_prompt_matches_generation(self):
+    def test_current_composition_is_one_and_prompt_can_describe_generation_style(self):
         self.output.parent.mkdir(parents=True)
         Image.new('RGB', (20, 20), 'red').save(self.output)
-        self.assertEqual(self.client.get(self.url+'?style=watercolor').status_code, 404)
+        self.assertEqual(self.client.get(self.url+'?style=watercolor').status_code, 200)
         water = self.root/'03_composition/watercolor/001/P1W1.png'
         water.parent.mkdir(parents=True)
         Image.new('RGB', (20, 20), 'blue').save(water)
         before = self.path.read_bytes()
-        for style, color in [('storyboard', (255, 0, 0)), ('watercolor', (0, 0, 255))]:
+        for style in ('storyboard','watercolor'):
             response = self.client.get(self.url+'?style='+style)
             self.assertEqual(response.status_code, 200)
-            self.assertEqual(Image.open(io.BytesIO(response.content)).getpixel((0, 0))[:3], color)
+            self.assertEqual(Image.open(io.BytesIO(response.content)).getpixel((0, 0))[:3], (255,0,0))
             prompt = self.client.get(self.url+'/prompt?style='+style)
             self.assertEqual(prompt.status_code, 200, prompt.text)
             self.assertIn('Cílový styl kompozice je '+style, prompt.text)

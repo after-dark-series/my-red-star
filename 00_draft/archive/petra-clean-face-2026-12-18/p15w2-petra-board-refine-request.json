@@ -1,0 +1,52 @@
+{
+  "task": "petra-clean-face-2026-12-18",
+  "unit": "p15w2-petra",
+  "stage": "board-refine",
+  "prompt": "Use case: precise-object-edit. Correct the actual illustrated storyboard in image1, a drawing of ONE fictional adult18 Petra. Turn ONLY her head and both open eyes to imageLEFT. Her NOSE must clearly point LEFT, away from her raised hand at imageRIGHT. Keep whole body, standing feet, both original empty hands and gesture, skirt/wardrobe and small LEFT-side canvas occupancy. This replaces the wrong RIGHT-facing head in the current illustrated storyboard.\nPreserve OWN clean-face identity from image3: light waves/low ponytail/front curl, ordinary natural adult18 body/head proportions. Keep the entire cheek and upper-lip area WHITE except a delicate nose outline, tiny nostril curve and normal thin lip contour. NO facial-hair-like hatching, beard/moustache/stubble, dark nose-side wedge or upper-lip shading. Full original image2 is sparse black pen style ONLY; no people copied. Real complete contours and anatomy, broad white planes, very little interior hatching. Plain WHITE background, no diagram, joint skeleton, other people, text, frame or environment. Native output requested 3072x2048 px at requested600 PPI, exact canvas aspect 1536:1024, same whole layout and intentional crop. No crop, stretch, upscale/resampling, limb or head paste. Return one coherent native illustrated drawing.",
+  "output": "04_objects/petra/storyboard/p15w2-petra-02.png",
+  "requested_native_px": [
+    3072,
+    2048
+  ],
+  "requested_ppi": 600,
+  "inputs": [
+    {
+      "source": "/Users/landrisek/workspace/my-red-star/cache/codex/petra-clean-face-2026-12-18/native/p15w2-petra-board.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/petra-clean-face-2026-12-18/native/p15w2-petra-board.png",
+      "role": "actual own illustrated storyboard edit target",
+      "sha256": "b37ca9f6b9b0937b99b935ddae8972da0f3454185ac88b159abc9c51e322e8be",
+      "bytes": 917988,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full original sparse pen style only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "source": "04_objects/petra/foglar/canon-petra.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/canon-petra.png",
+      "role": "OWN clean-face adult18 identity only",
+      "sha256": "f22f27a0007df67c3c276fdf11698b25e4b325c972670db1fd796e4653fc8625",
+      "bytes": 1702107,
+      "native_size": [
+        728,
+        2159
+      ]
+    }
+  ],
+  "actual_model_calls": 1,
+  "transparent_background": false,
+  "finished_scene_attached": false,
+  "exact_new_pixels_author_approved": false,
+  "quality_reason": "Turn ONLY her head and both open eyes to imageLEFT. Her NOSE must clearly point LEFT, away from her raised hand at imageRIGHT. Keep whole body, standing feet, both original empty hands and gesture, skirt/wardrobe and small LEFT-side canvas occupancy. This replaces the wrong RIGHT-facing head in the current illustrated storyboard."
+}

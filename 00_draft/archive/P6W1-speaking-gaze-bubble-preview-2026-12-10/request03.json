@@ -1,0 +1,41 @@
+{
+  "task": "P6W1-speaking-gaze-bubble-preview-2026-12-10",
+  "date": "2026-12-10",
+  "subject": "nurse",
+  "phase": "transparent-surround-repair",
+  "status": "returned",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 1,
+  "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call03",
+  "inputs": [
+    {
+      "path": "04_objects/nurse/foglar/P6W1-own-nurse14-speaking-mouth-edit-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/nurse/foglar/P6W1-own-nurse14-speaking-mouth-edit-native02.png",
+      "role": "Exact complete expression/gaze-edited actor; repair unwanted semitransparent dark surround only",
+      "sha256": "4d0d35cef3209f0384cdf28bd4e2959e7b4b7a60d21ca3851c093f1f66be3976",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 2296199
+    }
+  ],
+  "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/03-nurse-transparent-surround.txt",
+  "prompt_file_sha256": "2fd011ab83e763bf6691b96a1338f10037b30edd91f71d6f8e48adaa799d2481",
+  "submitted_prompt_sha256": "439b8c48b537dc15e37ab8465f1cdf3d415edc52d4194ab7af6f3fd2bb3c15a4",
+  "expected_output": "04_objects/nurse/foglar/P6W1-own-nurse-speaking-gaze-transparent-edit-native03.png",
+  "transparent_background": true,
+  "scope": "Technical transparency repair of local facial edit, unplaced preview only. Original failed-surround02 retained as QA, not author-rejected.",
+  "author_approved_new_pixels": false,
+  "page_activation": false,
+  "external_output": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-7b5c34a5-739a-46e2-9bf6-59853254335a.png",
+  "output_sha256": "5c5c99192cb5b277395c528d2aabf4251ac58378ddd0535391393eb19b07b9ed",
+  "output_bytes": 1762280,
+  "output_size": [
+    1024,
+    1536
+  ],
+  "output_mode": "RGBA",
+  "post_tool_pixel_edits": 0
+}

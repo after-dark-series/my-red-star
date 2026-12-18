@@ -1,0 +1,44 @@
+{
+  "scope": "Standard SQLite maintenance only after official Codex thread deletion; no manual table or row deletion; retain active sessions and settings.",
+  "databases": [
+    {
+      "path": "/Users/landrisek/.codex/thread_history_1.sqlite",
+      "before_bytes": 5494157312,
+      "checkpoint_before": [
+        0,
+        632,
+        632
+      ],
+      "checkpoint_after": [
+        1,
+        -1,
+        -1
+      ],
+      "quick_check": [
+        "ok"
+      ],
+      "after_bytes": 5494157312,
+      "seconds": 5.35
+    },
+    {
+      "path": "/Users/landrisek/.codex/state_5.sqlite",
+      "before_bytes": 55132160,
+      "checkpoint_before": [
+        0,
+        373,
+        373
+      ],
+      "checkpoint_after": [
+        0,
+        0,
+        0
+      ],
+      "quick_check": [
+        "ok"
+      ],
+      "after_bytes": 5287936,
+      "seconds": 0.31
+    }
+  ],
+  "after_free_bytes": 62323863552
+}

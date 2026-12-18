@@ -1,0 +1,109 @@
+{
+  "key": "P8W5-spike-medical-independent01",
+  "window": "P8W5",
+  "page": 8,
+  "owner": "spike",
+  "subject": "spike",
+  "unit": "spike",
+  "instruction": "ÚPLNĚ VZADU VLEVO při vchodu malá stojící postava Spikea, celá původní vlastní kostkovaná košile/krátké kalhoty/plátěnky a vlastní viditelné paže/ruce, žádná jiná postava nebo košile navíc.",
+  "sourcekey": "P8W5",
+  "old_layer_key": "P8W5-economical-Daniel-active",
+  "old_layer": {
+    "key": "P8W5-economical-Daniel-active",
+    "id": "P8W5-economical-Daniel-active",
+    "window": "P8W5",
+    "image": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+    "x": "84.4999999999999",
+    "y": "1642.09386869235",
+    "scale": "0.856755290287575",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+  "parent_sha256": "23b2688df3d2b3abc9aba7fa79fe493d34eec4cafc4527ab827c1b88b8960065",
+  "parent_native_size": [
+    1843,
+    853
+  ],
+  "output": "04_objects/spike/foglar/P8W5-spike-medical-independent-native01.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P8W5-spike-medical-independent01.txt",
+  "prompt_sha256": "a12cb5ea4963e8788ea74e88c944159bc0a378ef4b2e1ed1260c9a595f97d966",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P8W5-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-spike-medical-independent01-1-P8W5-economical-own-Daniel-native01.png",
+      "sha256": "23b2688df3d2b3abc9aba7fa79fe493d34eec4cafc4527ab827c1b88b8960065",
+      "bytes": 2313577,
+      "native_size": [
+        1843,
+        853
+      ],
+      "role": "Actual immutable whole scene parent ONLY for extraction geometry, owned visible parts/pose/clothing; faces here are NOT own canon",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/Spike-own-approved-WHOLE-native-crop.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-spike-medical-independent01-2-Spike-own-approved-WHOLE-native-crop.png",
+      "sha256": "8dd49ab1b8fb9ca4c9447b4652a95b92d0a90be8c02924ec56994d5e73f8b29a",
+      "bytes": 474834,
+      "native_size": [
+        345,
+        977
+      ],
+      "role": "OWN canonical whole+SAME identity/body, never other people or standing pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-spike-medical-independent01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P8W5-spike-medical-independent01-4-spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "bytes": 54263,
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "OWN approved native head: facial identity, not a head paste or pose",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false,
+  "sha256": "72bd59573d5f6f3ea6a0e05b12e93a266d351292c6372b05339f520d039a9104",
+  "native_size": [
+    1843,
+    853
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-c9258050-e9d9-4357-9c90-b1b384e366bd.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

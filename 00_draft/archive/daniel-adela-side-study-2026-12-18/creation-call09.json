@@ -1,0 +1,78 @@
+{
+  "type": "MODEL builtin style-transfer of explicitly selected standalone illustrated hug",
+  "actual_call": "call09-tent-ink-restyle",
+  "author_request": "Jsou mimo ink tent styl",
+  "actual_builtin_calls": 1,
+  "actual_direct_native_file_uses": 4,
+  "actual_inputs": [
+    {
+      "path": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-07.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-07.png",
+      "sha256": "8928a0e4f8d79bf93f56ab7849efbba4ea3d9da68a01e625aa6cce883396e51b",
+      "bytes": 2105875,
+      "role": "explicit current standalone pose/composition edit target; surface style rejected"
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL ORIGINAL SOLE ink-style authority, not people/scene identity"
+    },
+    {
+      "path": "04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-underwear.png",
+      "sha256": "b8e2f4736969a562fde388a694b1d311767fe33b597342d9958a0fa2e2612e64",
+      "bytes": 1001730,
+      "role": "OWN Daniel canonical identity/body/glasses"
+    },
+    {
+      "path": "04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/04_objects/adela/foglar/canon-adela-swimwear-white.png",
+      "sha256": "5f682a24dedd17e761354649b06ce21aec6622d093293937f81745fdaf8dcd55",
+      "bytes": 1378146,
+      "role": "OWN Adela canonical identity/body only, not top wardrobe"
+    }
+  ],
+  "actual_MODEL_parent": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-07.png",
+  "actual_parent_sha256": "8928a0e4f8d79bf93f56ab7849efbba4ea3d9da68a01e625aa6cce883396e51b",
+  "prompt": "prompts/daniel-adela-tent-ink-restyle-2026-12-18/edit.txt",
+  "prompt_sha256": "b586959b006729fb11c974cf20edb08d7cea457f4086f4fc411fbfefef11bf9e",
+  "output": "00_draft/storyplot/daniel-adela-side-study-2026-12-18/daniel-adela-side-hug-08-tent-ink.png",
+  "sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+  "native_return_path": "/Users/landrisek/.codex/generated_images/01a2894a-2225-7a11-8ecf-43ca85ad7879/exec-a0c1adc0-2b0b-4053-ae7b-ecde62a2aa53.png",
+  "native_return_sha256": "6e52d667e53a5ab35f36a53b88b6a9b9f29f5691e98abbc9cae2f916f804adef",
+  "returned_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alpha_extrema": [
+    255,
+    255
+  ],
+  "native_bytes": 1632985,
+  "native_return_bytes_alpha_immutable": true,
+  "native_pixel_alpha_edit_resampling_headpaste": false,
+  "new_LOCAL_art_operations": 0,
+  "target_window": null,
+  "page_placement": false,
+  "visual_QA": {
+    "actual_full_original_tent_ink_visually_compared": true,
+    "dense_uniform_microhatching_replaced_by_short_sparse_ink_groups": true,
+    "broad_white_skin_planes": true,
+    "variable_weight_black_pen_contours_and_compact_black_overlap_shadows": true,
+    "hair_simplified_into_black_masses_and_white_gaps": true,
+    "plain_white_background_without_reference_paper_tint": true,
+    "firm_hug_and_eyes_closed_retained": true,
+    "Adela_head_clearly_above_Daniel": true,
+    "narrow_waist_and_full_thighs_retained": true,
+    "front_chest_hidden_by_pose_and_overlapping_arms": true,
+    "no_top_restored_and_no_intimate_detail_added": true,
+    "white_opaque_lower_garments_retained": true,
+    "side_camera_stool_leg_support_and_single_LEFT_anklet_retained": true,
+    "assessment": "qualitative full-image comparison with actual tent_ink; closer ink rendering, not exact stroke/identity/pixel equivalence or author approval"
+  },
+  "selection": "working restyle for author review; no new-pixel author approval inferred",
+  "global_canon_print_approved": false
+}

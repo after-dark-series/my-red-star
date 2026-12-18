@@ -1,0 +1,112 @@
+{
+  "result": "PASS",
+  "scope": "Adela working Foglar library and standalone source folder",
+  "removed_files": [
+    {
+      "path": "04_objects/adela/foglar/P16-17-postcard-geometry01.png",
+      "bytes": 26458,
+      "sha256": "cbb20628687ca3d75822aa5364dacdb128846d1fa38eb6018969626d7f1318a1",
+      "reason": "Obsolete unplaced abstract postcard geometry; no current/deferred XML or mask dependency."
+    },
+    {
+      "path": "04_objects/adela/foglar/P16-17-postcard-geometry03.png",
+      "bytes": 24413,
+      "sha256": "c5577d8f07d79ac28a3af2d71f1306a445b1d9f2607d3b4d1bed8ad83cfea99a",
+      "reason": "Obsolete unplaced abstract postcard geometry; no current/deferred XML or mask dependency."
+    },
+    {
+      "path": "04_objects/adela/foglar/P16-17-postcard-geometry04.png",
+      "bytes": 23560,
+      "sha256": "e5b2d8d8ee241aa06c7aa1835ab0f54c29c88571a96db3bada4ae7b1f6dfa507",
+      "reason": "Obsolete unplaced abstract postcard geometry; no current/deferred XML or mask dependency."
+    },
+    {
+      "path": "04_objects/adela/foglar/Cast-four-original-pen-Petra03-Adela11-Daniel-HEADLESS-clothes-native-board01.png",
+      "bytes": 8047004,
+      "sha256": "f67cef01f03b2a0476046ca3a11f8dc558d6d1b23535c414ebef59e3786fa6db",
+      "reason": "Obsolete multi-character reference packaging; future generation uses each own current canon."
+    },
+    {
+      "path": "04_objects/adela/foglar/Adela-braided-leather-anklet-detail-native-01.png",
+      "bytes": 1209502,
+      "sha256": "0a4e84aeb2fef2cce19c53dd32a2a6e5061aa281f760c16d51fbd81de0e191a8",
+      "reason": "Retired accessory detail from former07/08 avatar; no current use or canonical dependency."
+    },
+    {
+      "path": "04_objects/adela/source/P17W2-five-point-star-geometric01.svg",
+      "bytes": 385,
+      "sha256": "eb05624e494f6b53acda6663ba3501035414fc0ff6d28ea66c0d8ddd453a7544",
+      "reason": "Exact small editable SVG is retained inline in the current star catalog; standalone file is redundant."
+    }
+  ],
+  "removed_png_count": 5,
+  "removed_svg_count": 1,
+  "removed_logical_bytes": 9331322,
+  "source_folder_removed": true,
+  "exact_editable_star_svg_retained_inline": true,
+  "star_raster_and_both_existing_scene_versions_preserved": true,
+  "catalog_support_entries_removed": 4,
+  "lineage_nodes_marked_removed": {
+    "04_objects/daniel/lineage.xml": 4,
+    "04_objects/adela/lineage.xml": 5
+  },
+  "actual_lineage_edges_and_frozen_evidence_exact": true,
+  "all_page_xml_byteexact_count": 66,
+  "retained_native_files_byteexact_count": 46,
+  "other_catalogs_config_usage_registry_exact": true,
+  "working_foglar_png_count": 39,
+  "working_filenames_only_canon_and_short_scene_names": true,
+  "historical_native_references_from_previous_task_untouched": true,
+  "current_canon": "04_objects/adela/foglar/Canon-Adela.png",
+  "MODEL_calls": 0,
+  "raster_edits": 0,
+  "new_native_backups_or_archives": 0,
+  "working_files": [
+    "Canon-Adela.png",
+    "p11w2-adela-02.png",
+    "p11w2-adela.png",
+    "p16w1-adela.png",
+    "p17w3-adela.png",
+    "p1w2-adela-02.png",
+    "p1w2-adela-03.png",
+    "p1w2-adela.png",
+    "p1w3-adela-02.png",
+    "p1w3-adela-03.png",
+    "p1w3-adela.png",
+    "p21w1-adela-02.png",
+    "p21w1-adela.png",
+    "p2w1-adela-02.png",
+    "p2w1-adela.png",
+    "p2w2-adela-02.png",
+    "p2w2-adela.png",
+    "p3w1-adela-02.png",
+    "p3w1-adela.png",
+    "p3w3-adela-02.png",
+    "p3w3-adela.png",
+    "p49w1-adela.png",
+    "p4w1-adela-02.png",
+    "p4w1-adela.png",
+    "p4w2-adela-02.png",
+    "p4w2-adela.png",
+    "p52w1-adela-02.png",
+    "p52w1-adela.png",
+    "p53w1-adela.png",
+    "p56w2-daniel-adela.png",
+    "p5w1-adela-02.png",
+    "p5w1-adela.png",
+    "p5w2-adela-02.png",
+    "p5w2-adela.png",
+    "p5w3-adela-02.png",
+    "p5w3-adela.png",
+    "p6w2-adela.png",
+    "p7w1-adela-02.png",
+    "p7w1-adela.png"
+  ],
+  "folder_api_png_count": 43,
+  "retained_existing_local_store_png_count": 4,
+  "folder_api_all_short_scene_names_or_canon": true,
+  "current_canon_reader_native_bytes_verified": true,
+  "deleted_png_aliases_return_no_file": true,
+  "inline_svg_hash_verified": true,
+  "temporary_cleanup_helper_removed": true
+}

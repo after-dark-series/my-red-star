@@ -1,0 +1,8 @@
+$kind: http-request
+queryParams:
+- key: subject
+  value: daniel
+name: 110 web-genealogy
+url: '{{baseUrl}}/objects/genealogy'
+method: GET
+order: 110000

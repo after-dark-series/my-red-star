@@ -1,0 +1,260 @@
+{
+  "task": "P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14",
+  "status": "Two actual JOINT drafts available; requested full foreground occlusion/LEFT-care correction UNDELIVERED after attempt03 output block",
+  "actual_builtin_requests": 3,
+  "actual_direct_tool_file_uses": 15,
+  "actual_returned_native_outputs": 2,
+  "blocked_requests": 1,
+  "current_available_native_attempt": 2,
+  "current_requested_correction_attempt": 3,
+  "no_fabricated_attempt03_output": true,
+  "moderation": {
+    "http_status": 400,
+    "type": "image_generation_user_error",
+    "code": "moderation_blocked",
+    "moderation_stage": "output",
+    "categories": [
+      "sexual"
+    ],
+    "request_id": "d4c5b662-71f0-4ba9-9eec-648af4510e1e",
+    "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID d4c5b662-71f0-4ba9-9eec-648af4510e1e. safety_violations=[sexual].",
+    "returned_image": false,
+    "returned_native": false
+  },
+  "input_checks": [
+    {
+      "attempt": 1,
+      "files": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original PEN technique only",
+          "exact": true
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "author-selected Daniel04 pose/identity reference, not a background edit target",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+          "role": "direct WHOLE canonical board: first two shared cast figures Daniel/Petra + own nurse15 whole",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+          "role": "SAME own approved heads Daniel/Petra/nurse15, native-grid technical board",
+          "exact": true
+        },
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "role": "own empty medical-tent environment architecture/layout reference",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "files": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original PEN technique only",
+          "exact": true
+        },
+        {
+          "path": "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-internal-layout-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-internal-layout-native01.png",
+          "sha256": "1189845ca04e12ae2ab303435fd752c7c020f2f6e74bf58973258df17919564b",
+          "role": "actual successful JOINT scene01 edit target; foreground blocking/relative-height correction",
+          "exact": true
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "author-selected Daniel04 pose/identity reference, not a background edit target",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+          "role": "direct WHOLE canonical board: first two shared cast figures Daniel/Petra + own nurse15 whole",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+          "role": "SAME own approved heads Daniel/Petra/nurse15, native-grid technical board",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "files": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original PEN technique only",
+          "exact": true
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "author-selected Daniel04 pose/identity reference, not a background edit target",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+          "role": "direct WHOLE canonical board: first two shared cast figures Daniel/Petra + own nurse15 whole",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+          "role": "SAME own approved heads Daniel/Petra/nurse15, native-grid technical board",
+          "exact": true
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/layout-occlusion-guide-GEOMETRY-ONLY.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/layout-occlusion-guide-GEOMETRY-ONLY.png",
+          "sha256": "192f15fec0f8809f8018d6281d1e2933cbf350da03b596f15cfb282fbb8fd4fb",
+          "role": "Pure GEOMETRY ONLY occlusion/staging guide, not identities/anatomy or final colors/labels",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "technical_reference_board_checks": [
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+      "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+      "components_exact": true,
+      "native_RGB_panels_unchanged_no_resampling": true
+    },
+    {
+      "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+      "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+      "components_exact": true,
+      "native_RGB_panels_unchanged_no_resampling": true
+    }
+  ],
+  "technical_reference_board_preprocessing_MODEL_calls": 0,
+  "technical_reference_board_native_component_sources": 5,
+  "distinct_original_native_sources_in_initial_five_files": 8,
+  "pure_geometry_guide_zero_people_pixels_and_zero_MODEL_preprocessing": true,
+  "native_outputs": [
+    {
+      "attempt": 1,
+      "native": "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-internal-layout-native01.png",
+      "sha256": "1189845ca04e12ae2ab303435fd752c7c020f2f6e74bf58973258df17919564b",
+      "native_exact": true,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "attempt": 2,
+      "native": "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-internal-blocking-native02.png",
+      "sha256": "9ff76206b22f1dee07ed3395f0f98091e24134c77bb678c1d1ce8538aff0dff9",
+      "native_exact": true,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "current_ORA": "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-ONE-layer-review02.ora",
+  "current_ORA_art_layers": 1,
+  "current_ORA_layer_and_merged_PNG_byteexact_native": true,
+  "joint_scene_was_generated_together_not_locally_pasted_characters": true,
+  "whole_scene_all_figure_pixels_are_new_generated": "No exact prior Daniel/nurse/Petra pixel identity claimed",
+  "last_available02_actual_visual_review": {
+    "review_actually_inspected": true,
+    "one_three_person_tent_scene": true,
+    "Petra_LEFT_listens_to_nurse": true,
+    "nurse_speaking_to_Petra_and_sponge_contact_on_Daniel_RIGHT_flank": true,
+    "nurse_does_NOT_fully_hide_groin": true,
+    "anatomical_LEFT_working_chain_not_certified": true,
+    "comparable_physical_height_not_certified": true,
+    "not_author_approved_final_art": true,
+    "generated_outer_ink_border_present": true
+  },
+  "no_native_pixel_alpha_edits_resampling_whitebase_crop_or_head_body_paste": true,
+  "native_RGB_not_claimed_perfectly_neutral": true,
+  "no_local_character_composition_after_generation": true,
+  "prior_rejected_separate_nurse_or_composite_not_used_in_any_joint_call": true,
+  "actual_joint01_parent_only_used_in_joint02": true,
+  "joint03_fresh_direct_identity_inputs_and_geometry_guide_no_trial_people_input": true,
+  "baseline_checks": [
+    {
+      "file": "baseline.json",
+      "counts": {
+        "controlled": 64,
+        "available_render_sources": 586
+      },
+      "external_drift_preserved": {
+        "controlled": [],
+        "available_render_sources": []
+      },
+      "live_P9_exact": true
+    },
+    {
+      "file": "baseline02.json",
+      "counts": {
+        "controlled": 64,
+        "available_render_sources": 586
+      },
+      "external_drift_preserved": {
+        "controlled": [],
+        "available_render_sources": []
+      },
+      "live_P9_exact": true
+    },
+    {
+      "file": "baseline03.json",
+      "counts": {
+        "controlled": 64,
+        "available_render_sources": 586
+      },
+      "external_drift_preserved": {
+        "controlled": [],
+        "available_render_sources": []
+      },
+      "live_P9_exact": true
+    }
+  ],
+  "no_page_activation_new_frozen_snapshots_catalog_lineage_globalcanon_plot_usage_or_print_writes": true,
+  "no_cleanup_removed_rasters_restored": true,
+  "no_retry_or_fallback_after_attempt03_block": true,
+  "no_billing_internal_output_or_model_name_claim": true,
+  "specific_tool_behavior_not_general_policy_claim": true,
+  "prior_tasks_not_recounted": true,
+  "exports": {
+    "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-internal-blocking-native02.png": "9ff76206b22f1dee07ed3395f0f98091e24134c77bb678c1d1ce8538aff0dff9",
+    "exports/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/P9W5-joint-Daniel-nurse-Petra-ONE-layer-review02.ora": "be60921a26bcdfc5d3ce691c5d937076583a9cb5b68400b936b16ccd5f78050a"
+  },
+  "author_pixel_approval": false,
+  "production_print_approval": false
+}

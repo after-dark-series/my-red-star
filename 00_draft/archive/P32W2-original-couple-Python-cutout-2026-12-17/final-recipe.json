@@ -1,0 +1,90 @@
+{
+  "operation": "LOCAL native-grid alpha-only extraction explicitly requested in Python",
+  "source": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+  "source_sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+  "source_native_size": [
+    1536,
+    1024
+  ],
+  "source_mode": "RGB",
+  "output_mode": "RGBA",
+  "source_RGB_bytes_exact_everywhere": true,
+  "alpha_changes_intentional_background_removal": true,
+  "alpha_mask": "00_draft/archive/P32W2-original-couple-Python-cutout-2026-12-17/alpha-mask-LOCAL26.png",
+  "alpha_mask_sha256": "600e2d5326fb3fd9984d3a65c50dcf35eb34efe164bc5080c6aac29295f8aebc",
+  "source_resampling": false,
+  "color_normalization": false,
+  "repainted_or_invented_body_pixels": false,
+  "base_mask_recipe": "00_draft/archive/P32W2-original-couple-Python-cutout-2026-12-17/mask-recipe-QA01.json",
+  "source_component_labels": {
+    "path": "cache/codex/P32W2-original-couple-Python-cutout-2026-12-17/component-labels.bin",
+    "sha256": "19f66eab3a577bcb658db061053e1fa0696bb658312dbec089be899c225c6f4e"
+  },
+  "source_gap_profiles": {
+    "path": "cache/codex/P32W2-original-couple-Python-cutout-2026-12-17/gap-profiles-QA04.json",
+    "sha256": "4c3f27852ea2157c534981d061e3cd243fc0648660623aac0c506e6e88b2da7e"
+  },
+  "mask_chain": "01 component interiors/hair-source ink ->03 source contour row envelopes ->04 source leg-gap interpolation ->07 inner-gap/foot/background cleanup ->08 outer-right cloth cleanup ->09 restore3 protected original interior alpha pixels;02/05/06 retained internal QA branches",
+  "candidate_RGBA_files": 9,
+  "protected_body_white_component_ids": [
+    79,
+    111,
+    149,
+    154,
+    205,
+    210,
+    217,
+    237,
+    250,
+    253,
+    490
+  ],
+  "restored_protected_alpha_coordinates": [
+    [
+      795,
+      724
+    ],
+    [
+      796,
+      724
+    ],
+    [
+      797,
+      724
+    ]
+  ],
+  "fully_opaque_source_face_body_ROIs": [
+    [
+      746,
+      120,
+      777,
+      164
+    ],
+    [
+      827,
+      175,
+      884,
+      231
+    ],
+    [
+      610,
+      280,
+      680,
+      360
+    ],
+    [
+      520,
+      785,
+      543,
+      840
+    ],
+    [
+      721,
+      791,
+      752,
+      839
+    ]
+  ],
+  "mask_edge_scope": "Native alpha matte boundaries manually/source-component inferred; no anatomical recalibration or hidden-body reconstruction",
+  "MODEL_calls": 0
+}

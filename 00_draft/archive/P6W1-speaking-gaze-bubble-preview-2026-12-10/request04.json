@@ -1,0 +1,41 @@
+{
+  "task": "P6W1-speaking-gaze-bubble-preview-2026-12-10",
+  "date": "2026-12-10",
+  "subject": "petra",
+  "phase": "transparent-surround-repair",
+  "status": "returned",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 1,
+  "call_id": "P6W1-speaking-gaze-bubble-preview-2026-12-10-call04",
+  "inputs": [
+    {
+      "path": "04_objects/petra/foglar/P6W1-own-Petra-unified-right-down-gaze-edit-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/_local_assets/04_objects/petra/foglar/P6W1-own-Petra-unified-right-down-gaze-edit-native02.png",
+      "role": "Exact complete expression/gaze-edited actor; repair unwanted semitransparent dark surround only",
+      "sha256": "83bed5133afaa94641e6bb1c0f86e3b3ae2a026094d9922dd1d2944e28c6cb8e",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "bytes": 2162035
+    }
+  ],
+  "prompt": "prompts/P6W1-speaking-gaze-bubble-preview-2026-12-10/04-petra-transparent-surround.txt",
+  "prompt_file_sha256": "5fdcf343c658e77dfe22e1c8d85b30e9a38fc16ff1be46a61d8737dc6d441fa9",
+  "submitted_prompt_sha256": "e6113a4a1f762316b865001375345f0e224e0365f8211b3588f4e7a4d0f96f33",
+  "expected_output": "04_objects/petra/foglar/P6W1-own-petra-speaking-gaze-transparent-edit-native03.png",
+  "transparent_background": true,
+  "scope": "Technical transparency repair of local facial edit, unplaced preview only. Original failed-surround02 retained as QA, not author-rejected.",
+  "author_approved_new_pixels": false,
+  "page_activation": false,
+  "external_output": "/Users/landrisek/.codex/generated_images/01a25c62-f3f2-78e2-a0e0-736d14deeba8/exec-c3e21fdf-7cf7-4611-9958-bf9e8a2f3728.png",
+  "output_sha256": "22584f2f755ad05045503e65ea8f7822eabd6f22435aab96a5461fb55328058f",
+  "output_bytes": 1699368,
+  "output_size": [
+    1024,
+    1536
+  ],
+  "output_mode": "RGBA",
+  "post_tool_pixel_edits": 0
+}

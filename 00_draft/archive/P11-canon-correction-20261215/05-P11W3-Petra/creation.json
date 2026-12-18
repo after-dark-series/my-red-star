@@ -1,0 +1,95 @@
+{
+  "id": "05-P11W3-Petra",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T12:13:56.160159+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná identity-preserve editace prvního obrázku pro My Red Star, P11W3. Všechny postavy jsou fiktivní dospělí ve věku18 let. Druhý obrázek je platný společný kánon: Daniel první zleva, Petra druhá zleva; vlastní hlavová reference má přednost pro tvář a vlasy. Přiložený tent_ink určuje pouze techniku pera. Poslední obrázek je současný náhled okna pro registraci a kontakty.\n\nPetra stojí v mírném kontrapostu, hlavu a pohled má doprava a vzhůru ke zdravotnici. Její levá ruka je v bok vpravo v obraze, pravá paže volně dolů vlevo; obě ruce prázdné. Oprav vlastní obličej a světlé volné vlny s nízkým ohonem podle aktuální Petry. Zachovej stejný výraz, obrysy, polohy všech prstů a celého těla, košili se dvěma kapsami, vyhrnuté rukávy, šátek, pásek, tmavou sukni a boty. Nikdo jiný ani žádná výbava se nepřidává.\n\nTechnicky: zachovej poměr stran a úplný canvas prvního obrázku 1024×1536 px, včetně původních prázdných okrajů; žádný těsný ořez, posun nebo změna měřítka uvnitř canvasu, kopírování hlav ani natažení částí. Požadovaná nativní detailnost nejméně600 PPI při plánované vrstvě, ideálně 2048×3072 px, bez dopočítaného zvětšení. Pravá průhlednost výhradně mimo objekt nebo v původním průhledném otvoru, uvnitř kůže a bílého oblečení neprůhledná bílá; plná černá kresba, žádné šedé halo ani průsvitné tělo. TECHNICKÁ PODMÍNKA VÝSTUPU: postava musí být plně bíle vyplněná a NEPRŮHLEDNÁ, bílá pokožka a bílé oblečení RGB255,255,255 s alpha255, na nich zřetelné čistě černé perokresbové čáry; výhradně okolí má alpha0. Žádná černá výplň postavy, žádný matný šedý nebo černý závoj, žádná skrytá kresba v téměř průhledných pixelech. Všechna věcná zadání, póza, kontaktní obrys a přesný aktuální vlastní kánon zůstávají. Použij původní přiložený editovaný cíl, nikoli nevyhovující nový pokus.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P9W2-Petra03-canonical-skirt-right-gaze-empty-hands-no-towel-independent-white-LOCAL01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "/Users/landrisek/workspace/my-red-star/exports/P11-canon-correction-20261215/P11W3-before.png"
+    ],
+    "transparent_background": true
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/petra/foglar/P9W2-Petra03-canonical-skirt-right-gaze-empty-hands-no-towel-independent-white-LOCAL01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/P9W2-Petra03-canonical-skirt-right-gaze-empty-hands-no-towel-independent-white-LOCAL01.png",
+      "sha256": "d055dd1e9fe942591447610adf07c427dcd563c9646a1fc20a2fc747f62f9497",
+      "bytes": 683714,
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "EDIT TARGET: exact existing whole native PNG, geometry and registration"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "bytes": 2122848,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "DIRECT current whole own visual canon: Daniel FIRST LEFT, Petra SECOND LEFT; other members not added"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "bytes": 47032,
+      "size": [
+        166,
+        184
+      ],
+      "role": "DIRECT own canonical face/head/hair"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Actual pen TECHNIQUE ONLY: no copying faces, arrangement or paper tint"
+    },
+    {
+      "index": 5,
+      "logical_path": "exports/P11-canon-correction-20261215/P11W3-before.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P11-canon-correction-20261215/P11W3-before.png",
+      "sha256": "9e71420d360a83f7a62272fc51585c4669ef09d350fa52b2c761626fe039d916",
+      "bytes": 511045,
+      "size": [
+        758,
+        713
+      ],
+      "role": "Current window ONLY for placement/contact/occlusion context; other layers are not newly depicted"
+    }
+  ],
+  "prompt_file": "prompts/P11-canon-correction-20261215/05-P11W3-Petra.txt",
+  "prompt_sha256": "1d1df68dd2f8f8dae6cc07be12bc016a245c1477c118e6c08ba515a3619ec8cd",
+  "source_page_before_sha256": "248c05fd868e7dd725aea3260f9395b97e3d3ad317d9fcea827dd36145839b0f",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "returned-native-candidate",
+  "original_external_png": "/Users/landrisek/.codex/generated_images/01a25666-47f7-7d00-84bb-71f2bb7832ae/exec-7683bf03-353c-4d6e-bb95-c29225c3b9ba.png",
+  "output": "04_objects/petra/foglar/P11W3-petra.png",
+  "sha256": "e2e89273069c1a468be31d0f2728ea90225853e4234831fe313c0ea21753f454",
+  "native_size": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "native_bytes_unchanged": true,
+  "post_generation_resampling": false,
+  "author_approved": false
+}

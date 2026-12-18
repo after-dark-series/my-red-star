@@ -40,6 +40,11 @@ def main():
     if 'error' in result:
         result['error']['audit'] = str(args.result.parent.relative_to(args.root))
     args.result.write_text(json.dumps(result, ensure_ascii=False))
+    if not args.dry_run and 'error' not in result:
+        from .asset_storage import synchronize
+        from .planning import locked
+        with locked(args.root):
+            synchronize(args.root)
 
 
 if __name__ == '__main__':

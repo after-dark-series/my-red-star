@@ -1,0 +1,65 @@
+{
+  "key": "P10W5-background",
+  "window": "P10W5",
+  "page": 10,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "ONLY empty SAME source interior background: tent fabric/entry pole and tied canvas, original right-side chests/towels, wooden floor and distant exterior trees/tent. Remove ONLY Petra visible cropped skirt/legs/shoes on LEFT and reconstruct the former leg area from surrounding floor/entry. Do not add a basin (it has its own independent unit), other person, nurse or Daniel. Preserve original entrance geometry and crop.",
+  "old_layer_key": "P9W3-Petra-crossed-legs-turned-left-background01",
+  "old_layer": {
+    "key": "P9W3-Petra-crossed-legs-turned-left-background01",
+    "id": "P9W3-Petra-crossed-legs-turned-left-background01",
+    "window": "P10W5",
+    "anchor": "top_left",
+    "image": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+    "x": "80.7872",
+    "y": "1627.2872",
+    "scale": "0.6064",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pozadí — Petra opřená, noha přes nohu, pootočená doleva"
+  },
+  "actual_MODEL_parent": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+  "parent_sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+  "parent_native_size": [
+    1254,
+    1254
+  ],
+  "output": "04_objects/backgrounds/foglar/P10W5-background-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W5-background-EDIT01.txt",
+  "prompt_sha256": "7c75fa0e9f040f686530fccc4505d88c7f90bfce508eba2960b456ca80647b5a",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/tent/foglar/P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-background-1-P9W3-Petra-crossed-legs-turned-left-background-native01.png",
+      "sha256": "6be76a94a39a5eb4f685906126fbf2b966ad4239294e80d7db8f62a72082fe20",
+      "bytes": 2215353,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W5-background-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false
+}

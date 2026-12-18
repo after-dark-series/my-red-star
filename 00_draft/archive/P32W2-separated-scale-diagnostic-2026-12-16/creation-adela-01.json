@@ -1,0 +1,69 @@
+{
+  "task": "P32W2-separated-scale-diagnostic-2026-12-16",
+  "subject": "adela",
+  "operation": "MODEL isolated whole-person diagnostic reconstruction including source-occluded lower legs; not pixel-exact extraction",
+  "actual_MODEL_parent": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+  "prompt": "prompts/P32W2-separated-scale-diagnostic-2026-12-16/01-adela-full-legs-diagnostic.txt",
+  "prompt_sha256": "34cc492917a29b0ad9769b899e166f8eedc6f0958ca85dbeb7d4d97416d21ed6",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/032_033/P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/adela-1-P32W2-Daniel-Adela-anatomy-own-canons-native01.png",
+      "sha256": "dc87e6f918f092b7856972dc3295e6b38fe5f36a652131e2ffd0637bf394a32f",
+      "bytes": 2829197,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "EDIT TARGET: actual whole01 scene; own visible pose/placement/wardrobe, old incorrect tub relation NOT a constraint on reconstructed legs"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/adela-2-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "DIRECT current OWN whole canon and SAME head; two native components, identity and full body proportions"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-separated-scale-diagnostic-2026-12-16/inputs/adela-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original PEN technique only"
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 4,
+  "author_scope": "separate layers to inspect tub scale and complete leg proportions before approval",
+  "hidden_parts_reconstructed": true,
+  "production_activation": false,
+  "author_approved": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "output": "04_objects/adela/foglar/P32W2-separated-scale-adela-native01.png",
+  "sha256": "4fc80ea65fbac490917a3c587be1c575e3a72bac29e934040dc10ed78252bdcc",
+  "native_size": [
+    973,
+    1616
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-033950f3-cba9-4902-b528-953b4d44b4d2.png",
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "actual_MODEL_calls_this_native": 1
+}

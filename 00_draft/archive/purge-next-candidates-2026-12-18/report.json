@@ -1,0 +1,530 @@
+{
+  "mode": "read-only proposal; no production images, XML, catalogs or current canon choices modified",
+  "date": "2026-12-18",
+  "method": "Bundled purge auditor over both stores, all current/deferred XML, active/remembered/selected/storyboard/mask uses; declared current canons and policy avatars preserved. Additional nested authority/master/selected-transition references held for review. Counts remain proposals pending visual/current-input review at actual cleanup.",
+  "libraries": [
+    {
+      "subject": "tent",
+      "kind": "prop",
+      "total_PNG": 76,
+      "candidate_PNG": 54,
+      "candidate_logical_bytes": 106781883,
+      "preserve_PNG": 22,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 32,
+      "additional_noncard_reference_count": 24,
+      "current_protected_references": {
+        "04_objects/tent/foglar/p9w1-tent-02.png": "currently declared canonical entry; confirm author state"
+      },
+      "already_missing_XML_paths": 1,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 51,
+      "candidate_bytes_after_current_reference_review": 97388868,
+      "additional_reference_holds": [
+        {
+          "path": "04_objects/tent/foglar/p10w5-tent-02.png",
+          "sha256": "992d04f4072775f9153558f2930c65b8005bcc6f9d8475d98261d4e0518dc504",
+          "bytes": 2305307,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/tent/tent.yaml",
+              "keys": [
+                "styles",
+                "master_references",
+                "exterior"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/tent/foglar/p9w1-tent-03.png",
+          "sha256": "14f71b9a2dc671e3e99fa52bc71f4ef46c0bd000ac6c3c4304b774ab6750e80f",
+          "bytes": 3571544,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/tent/tent.yaml",
+              "keys": [
+                "environment_canon",
+                "exterior_image"
+              ]
+            },
+            {
+              "catalog": "04_objects/tent/tent.yaml",
+              "keys": [
+                "canonical_input_contract",
+                "exterior_reference"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/tent/foglar/tent-interior-03.png",
+          "sha256": "8232828bf6e93eeefdc63632bd4018d787368c72fc26fb9812bf0805d4531ccf",
+          "bytes": 3516164,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/tent/tent.yaml",
+              "keys": [
+                "styles",
+                "camera_strategy",
+                "reference"
+              ]
+            },
+            {
+              "catalog": "04_objects/tent/tent.yaml",
+              "keys": [
+                "styles",
+                "master_references",
+                "interior"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "mistni-b",
+      "kind": "character",
+      "total_PNG": 8,
+      "candidate_PNG": 7,
+      "candidate_logical_bytes": 13261247,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/mistni-b/foglar/mistni-b-distinct-head-proposal-white-local08.png": "current creation-policy own avatar"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 7,
+      "candidate_bytes_after_current_reference_review": 13261247,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "hospoda",
+      "kind": "object",
+      "total_PNG": 8,
+      "candidate_PNG": 7,
+      "candidate_logical_bytes": 10930700,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/hospoda/foglar/hospoda-room-canon-reference-local05.png": "currently declared canonical entry; confirm author state"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 7,
+      "candidate_bytes_after_current_reference_review": 10930700,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "pripravny-stolek",
+      "kind": "prop",
+      "total_PNG": 15,
+      "candidate_PNG": 11,
+      "candidate_logical_bytes": 10929689,
+      "preserve_PNG": 4,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 14,
+      "additional_noncard_reference_count": 5,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 6,
+      "candidate_bytes_after_current_reference_review": 3574776,
+      "additional_reference_holds": [
+        {
+          "path": "04_objects/pripravny-stolek/foglar/p11w1-pripravny-stolek-02.png",
+          "sha256": "527e0c44f2d63621763be3e0fe8ccabc31ab2c611a110775c3e87d9ba0023468",
+          "bytes": 1467718,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+              "keys": [
+                "style_transition",
+                "selected_variants",
+                "2",
+                "candidate"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/pripravny-stolek/foglar/p8w1-pripravny-stolek-02.png",
+          "sha256": "8724e6679d6eb3f0366ffe76074fdb31030a53fd9770a2111446dd8e6f722361",
+          "bytes": 1235227,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+              "keys": [
+                "style_transition",
+                "selected_variants",
+                "0",
+                "original"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/pripravny-stolek/foglar/p8w1-pripravny-stolek.png",
+          "sha256": "bdb774ddbd89581a4443f5c71c8995110654697566c559e625d7c9703df1faa3",
+          "bytes": 1056552,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+              "keys": [
+                "style_transition",
+                "selected_variants",
+                "0",
+                "candidate"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/pripravny-stolek/foglar/p9w1-pripravny-stolek-02.png",
+          "sha256": "3c02d547dd48780b5dacf44a9da49a3261a5dce714518b7da0fe4582b082b7ad",
+          "bytes": 2158821,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+              "keys": [
+                "style_transition",
+                "selected_variants",
+                "1",
+                "original"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "04_objects/pripravny-stolek/foglar/p9w1-pripravny-stolek.png",
+          "sha256": "4e730da6d0901437d3875057ce5e53b1470297f8407a2356518fcf9779323752",
+          "bytes": 1436595,
+          "current_reference_review": [
+            {
+              "catalog": "04_objects/pripravny-stolek/pripravny-stolek.yaml",
+              "keys": [
+                "style_transition",
+                "selected_variants",
+                "1",
+                "candidate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "mistni-c",
+      "kind": "character",
+      "total_PNG": 6,
+      "candidate_PNG": 5,
+      "candidate_logical_bytes": 10409641,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-white-local06.png": "current creation-policy own avatar"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 5,
+      "candidate_bytes_after_current_reference_review": 10409641,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "mistni-a",
+      "kind": "character",
+      "total_PNG": 6,
+      "candidate_PNG": 5,
+      "candidate_logical_bytes": 10176525,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/mistni-a/foglar/mistni-a-young-adult-canon-proposal-white-local06.png": "current creation-policy own avatar"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 5,
+      "candidate_bytes_after_current_reference_review": 10176525,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "umyvarka",
+      "kind": "environment",
+      "total_PNG": 4,
+      "candidate_PNG": 4,
+      "candidate_logical_bytes": 6039910,
+      "preserve_PNG": 0,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 4,
+      "additional_noncard_reference_count": 4,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 4,
+      "candidate_bytes_after_current_reference_review": 6039910,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "vana",
+      "kind": "object",
+      "total_PNG": 3,
+      "candidate_PNG": 3,
+      "candidate_logical_bytes": 3423358,
+      "preserve_PNG": 0,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 2,
+      "additional_noncard_reference_count": 3,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 3,
+      "candidate_bytes_after_current_reference_review": 3423358,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "zidle",
+      "kind": "prop",
+      "total_PNG": 11,
+      "candidate_PNG": 7,
+      "candidate_logical_bytes": 2841125,
+      "preserve_PNG": 4,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 6,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 1,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 7,
+      "candidate_bytes_after_current_reference_review": 2841125,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "camp-girl",
+      "kind": "character",
+      "total_PNG": 5,
+      "candidate_PNG": 4,
+      "candidate_logical_bytes": 2637008,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/camp-girl/foglar/camp-girl-canon-white-local02.png": "current creation-policy own avatar"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 4,
+      "candidate_bytes_after_current_reference_review": 2637008,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "lehatko",
+      "kind": "prop",
+      "total_PNG": 4,
+      "candidate_PNG": 2,
+      "candidate_logical_bytes": 2317294,
+      "preserve_PNG": 2,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 1,
+      "additional_noncard_reference_count": 2,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 2,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 2,
+      "candidate_bytes_after_current_reference_review": 2317294,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "campers",
+      "kind": "object",
+      "total_PNG": 8,
+      "candidate_PNG": 6,
+      "candidate_logical_bytes": 1260932,
+      "preserve_PNG": 2,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 1,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 6,
+      "candidate_bytes_after_current_reference_review": 1260932,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "plachta",
+      "kind": "prop",
+      "total_PNG": 5,
+      "candidate_PNG": 2,
+      "candidate_logical_bytes": 1044426,
+      "preserve_PNG": 3,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 6,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 2,
+      "candidate_bytes_after_current_reference_review": 1044426,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "body-hair",
+      "kind": "object",
+      "total_PNG": 1,
+      "candidate_PNG": 1,
+      "candidate_logical_bytes": 1032047,
+      "preserve_PNG": 0,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 1,
+      "additional_noncard_reference_count": 2,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 1,
+      "candidate_bytes_after_current_reference_review": 1032047,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "bublina",
+      "kind": "graphic",
+      "total_PNG": 276,
+      "candidate_PNG": 111,
+      "candidate_logical_bytes": 848740,
+      "preserve_PNG": 165,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 64,
+      "additional_noncard_reference_count": 2,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 5,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 111,
+      "candidate_bytes_after_current_reference_review": 848740,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "vedouci",
+      "kind": "character",
+      "total_PNG": 3,
+      "candidate_PNG": 2,
+      "candidate_logical_bytes": 748091,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 2,
+      "candidate_bytes_after_current_reference_review": 748091,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "vlak",
+      "kind": "prop",
+      "total_PNG": 1,
+      "candidate_PNG": 1,
+      "candidate_logical_bytes": 256563,
+      "preserve_PNG": 0,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 2,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 1,
+      "candidate_bytes_after_current_reference_review": 256563,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "rucnik",
+      "kind": "prop",
+      "total_PNG": 1,
+      "candidate_PNG": 1,
+      "candidate_logical_bytes": 152840,
+      "preserve_PNG": 0,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 2,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 1,
+      "candidate_bytes_after_current_reference_review": 152840,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "fire",
+      "kind": "prop",
+      "total_PNG": 1,
+      "candidate_PNG": 0,
+      "candidate_logical_bytes": 0,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {},
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 0,
+      "candidate_bytes_after_current_reference_review": 0,
+      "additional_reference_holds": []
+    },
+    {
+      "subject": "tabor",
+      "kind": "object",
+      "total_PNG": 1,
+      "candidate_PNG": 0,
+      "candidate_logical_bytes": 0,
+      "preserve_PNG": 1,
+      "needs_review_PNG": 0,
+      "history_PNG": 0,
+      "disabled_layer_references": 0,
+      "additional_noncard_reference_count": 0,
+      "current_protected_references": {
+        "04_objects/tabor/foglar/mixed-brigade-base-full-native-and-plan-local01.png": "environment_reference"
+      },
+      "already_missing_XML_paths": 0,
+      "audit_issues": [],
+      "candidates_after_current_reference_review": 0,
+      "candidate_bytes_after_current_reference_review": 0,
+      "additional_reference_holds": []
+    }
+  ],
+  "excluded_previously_cleaned_libraries": [
+    "adela",
+    "backgrounds",
+    "daniel",
+    "nurse",
+    "petra",
+    "spike"
+  ]
+}

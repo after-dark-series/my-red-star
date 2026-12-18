@@ -319,6 +319,39 @@ class LayerEditorTests(unittest.TestCase):
                 self.assertIn(method(self.url+suffix, json=body).status_code, (400,422))
                 self.assertEqual(self.path.read_bytes(), before)
 
+    def test_move_across_retired_variant_preserves_it_other_window_and_raw_history(self):
+        import xml.etree.ElementTree as ET
+        import re
+        from render.edit import signature
+        self.add_front_layer()
+        doc=xml.read(self.path)
+        retired=ET.Element('layer',key='retired',id='retired',window='P1W1',
+                           image=self.other,disabled='true',layersDisabled='true')
+        doc.find('render').insert(2,retired)
+        self.path.write_text(xml.serialize(doc))
+        snapshot='<snapshot source="/my-red-star/03_composition/foglar/001/P1W1-history.png" sha256="'+('a'*64)+'" unknown="true" />'
+        raw=self.path.read_text().replace('</composition>',snapshot+'</composition>')
+        if '<snapshot ' not in raw:raw=raw.replace('<composition />','<composition>'+snapshot+'</composition>')
+        self.path.write_text(raw);before=self.path.read_bytes()
+        response=self.client.get(self.url);self.assertEqual(response.status_code,200,response.text)
+        state=response.json()
+        retired_state=next(n for n in state['layers'] if n['key']=='retired')
+        self.assertTrue(retired_state['disabled']);self.assertTrue(retired_state['layers_disabled'])
+        body={'revision':state['revision'],'changes':[],'order':['front','retired','eli']}
+        preview=self.client.post(self.url+'/preview',json=body)
+        self.assertEqual(preview.status_code,200,preview.text if preview.status_code!=200 else '')
+        self.assertEqual(before,self.path.read_bytes())
+        saved=self.client.patch(self.url,json=body);self.assertEqual(saved.status_code,200,saved.text)
+        after=xml.read(self.path)
+        self.assertEqual([n.get('key') for n in after.findall('render/layer')],['front','other','retired','eli'])
+        self.assertEqual(signature(retired),signature(after.find("render/layer[@key='retired']")))
+        self.assertEqual(signature(doc.find("render/layer[@key='other']")),signature(after.find("render/layer[@key='other']")))
+        pattern=rb'<snapshot\b[^>]*?(?:/>|>.*?</snapshot>)'
+        self.assertTrue(re.findall(pattern,before,re.S))
+        self.assertEqual(re.findall(pattern,before,re.S),re.findall(pattern,self.path.read_bytes(),re.S))
+        with Image.open(self.root/'06_print/page1.png') as image:self.assertEqual(image.getpixel((5,5))[:3],(255,0,0))
+        self.factory.assert_not_called()
+
     def test_reorder_exposing_legacy_low_resolution_is_rejected(self):
         self.add_front_layer()
         doc = xml.read(self.path)

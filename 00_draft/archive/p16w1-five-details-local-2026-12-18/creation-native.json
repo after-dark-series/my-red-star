@@ -1,0 +1,173 @@
+{
+  "type": "LOCAL",
+  "tool": "Python/Pillow",
+  "operation": "remove marked isolated trim burrs and independent internal C-shaped trim arc",
+  "author_request": "Teď všech pět zakroužkovaných zbytků jemně odmaž Pythonem, zachovej obrys těla a ukaž mi celé upravené okno. Pak se podivej jeste na oblouk nad stehnem ktery je taky zbytek slipu",
+  "source": "04_objects/daniel/foglar/p16w1-daniel-50.png",
+  "source_sha256": "3f468e2205ff48765146419a1b122ebcb4d205975e45d7b9ccb549bab7820d4a",
+  "output": "04_objects/daniel/foglar/p16w1-daniel-60.png",
+  "sha256": "9d4898f71c9eabca9aabeb9084372b8d4835d668a0a798a5938e5825f244650e",
+  "native_size": [
+    1471,
+    1069
+  ],
+  "mode": "RGBA",
+  "source_alpha_exact": true,
+  "native_grid_exact": true,
+  "changed_RGB_pixels": 892,
+  "changed_RGB_bbox": [
+    565,
+    668,
+    738,
+    872
+  ],
+  "RGB_outside_explicit_garment_mask_exact": true,
+  "existing_opaque_coverage_preserved": true,
+  "anatomy_drawn": false,
+  "thigh_and_outer_body_contours_protected": true,
+  "headpaste_resample_crop": false,
+  "method": "Inside five ellipses retain original main contour core measured from nearest dark right/bottom boundary and local median stroke width; erase only protrusions to left/above it with native17px median white fill. User confirmed arc A: erase independent C-shaped internal trim inside explicit polygon with4px alpha-interior guard and9px long-thigh-contour protection. Storyboard has no detached matching arc. Keep ALLalpha, native grids and pixels outside masks.",
+  "marked_boxes": [
+    [
+      731,
+      662,
+      750,
+      681
+    ],
+    [
+      722,
+      685,
+      742,
+      705
+    ],
+    [
+      711,
+      724,
+      733,
+      745
+    ],
+    [
+      701,
+      742,
+      730,
+      780
+    ],
+    [
+      557,
+      814,
+      618,
+      859
+    ]
+  ],
+  "internal_arc_path": [
+    [
+      704,
+      779
+    ],
+    [
+      695,
+      787
+    ],
+    [
+      686,
+      800
+    ],
+    [
+      681,
+      813
+    ],
+    [
+      681,
+      828
+    ],
+    [
+      685,
+      841
+    ],
+    [
+      693,
+      854
+    ],
+    [
+      709,
+      866
+    ],
+    [
+      726,
+      874
+    ]
+  ],
+  "internal_arc_polygon": [
+    [
+      674,
+      778
+    ],
+    [
+      703,
+      767
+    ],
+    [
+      707,
+      780
+    ],
+    [
+      701,
+      793
+    ],
+    [
+      693,
+      811
+    ],
+    [
+      690,
+      826
+    ],
+    [
+      695,
+      842
+    ],
+    [
+      710,
+      857
+    ],
+    [
+      735,
+      872
+    ],
+    [
+      716,
+      876
+    ],
+    [
+      690,
+      868
+    ],
+    [
+      673,
+      851
+    ],
+    [
+      668,
+      830
+    ],
+    [
+      668,
+      804
+    ]
+  ],
+  "author_confirmed_arc": "A - small internal hip arc",
+  "mask_sha256": "a9dc89ba95eabad1c4f9435f6cceb20da9ba60842207a23aa9bcd5b8df57640f",
+  "native_before_RGBA_sha256": "408c0e8996cfb001008065d9cf5f806ca99f3cd1c56d9846e0335560bc216d41",
+  "native_after_RGBA_sha256": "a7ee8ba9128ec006aebc1c863e93204fd4e0fc83498e3a09c9909e224fe301cb",
+  "actual_model_calls": 0,
+  "actual_LOCAL_art_operations": 1,
+  "new_pixels_author_approved": false,
+  "edited_cache_path": "cache/codex/p16w1-five-details-local-2026-12-18/native-edited.png",
+  "operation_code": "00_draft/archive/p16w1-five-details-local-2026-12-18/operation.py",
+  "operation_code_sha256": "eafd3bfd96d725b6f7c88172f88c28f4036da8f1998401477e283e512dc19875",
+  "applied_skill": "docs/skills/my-red-star-generation/SKILL.md",
+  "explicit_author_override": "Requested local Python seam editing instead of MODEL regeneration; selected derivatives preserve source native grid/alpha.",
+  "selected_LOCAL_derivative_count": 1,
+  "internal_QA_mask_recipes_tested": 2,
+  "MODEL_calls_this_task": 0
+}

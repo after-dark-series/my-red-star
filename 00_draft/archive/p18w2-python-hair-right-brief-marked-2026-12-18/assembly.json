@@ -1,0 +1,307 @@
+{
+  "outputs": [
+    "03_composition/storyboard/018/p18w2-daniel-spike-shirt-230-LOCAL.png",
+    "03_composition/foglar/018/p18w2-daniel-spike-shirt-230-LOCAL.png"
+  ],
+  "sha256": "ee740b0db3ffb468dac1b54b66bc0e85f9346298e96855adfbd7480234d12419",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "inputs": [
+    {
+      "key": "P18W2-environment-long-shirt-100",
+      "image": "04_objects/backgrounds/foglar/p18w2-pozadi-100.png",
+      "sha256": "6e037e022b46b23d30e2d53fb75db6cd4c1bb1c3c091ed6b9b505d9e864264d8",
+      "metadata": {
+        "version": 1,
+        "kind": "panel",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "anchor": "top_left",
+        "scale": 1.0,
+        "rotation_deg": 0.0,
+        "opacity": 1.0,
+        "flip_x": false,
+        "flip_y": false,
+        "blend_mode": "normal",
+        "clip": [
+          0.0,
+          0.0,
+          1253.9999999999654,
+          1253.9999999999652
+        ],
+        "clip_polygon": null,
+        "clip_feather_px": 0.0,
+        "gaussian_blur_px": 0.0,
+        "blur_under_px": 0.0,
+        "creation": {
+          "version": 1,
+          "kind": "background",
+          "subject": "backgrounds",
+          "state": "authored",
+          "draft": "Prázdná stanová ošetřovna ve stejném čtvercovém pohledu: plátno, středový sloup, vodorovná tyč a zavěšená petrolejka vpravo nahoře. Vlevo truhly se složenými ručníky, za pacientovou pozicí nízké polní lehátko jako sedadlo, vpravo nízký stolek a dřevěná podlaha. Správná perspektiva a opory nábytku. Bez jakékoli osoby, částí těla, oděvu, stínů lidí, pinzety či misky v rukou, bez písma, bublin a rámů.",
+          "storyboard": {
+            "width": 1254.0,
+            "height": 1254.0,
+            "entities": [
+              {
+                "id": "environment",
+                "kind": "background",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1254.0,
+                "height": 1254.0,
+                "pose": "none",
+                "facing": "right"
+              }
+            ],
+            "image": "04_objects/backgrounds/storyboard/p18w2-pozadi-100.png"
+          }
+        },
+        "native_size": [
+          1254,
+          1254
+        ]
+      }
+    },
+    {
+      "key": "P18W2-petra-long-shirt-100",
+      "image": "04_objects/petra/foglar/p18w2-petra-100.png",
+      "sha256": "ad1dfd8a2eb361c16d1f2c5127a83df24bd19f9b21989bd9477fa394c75282f3",
+      "metadata": {
+        "version": 1,
+        "kind": "object",
+        "position": [
+          14.999999999994905,
+          75.00000000002628
+        ],
+        "anchor": "top_left",
+        "scale": 0.9399999999999996,
+        "rotation_deg": 0.0,
+        "opacity": 1.0,
+        "flip_x": false,
+        "flip_y": false,
+        "blend_mode": "normal",
+        "clip": [
+          0.0,
+          0.0,
+          1253.9999999999654,
+          1253.9999999999652
+        ],
+        "clip_polygon": null,
+        "clip_feather_px": 0.0,
+        "gaussian_blur_px": 0.0,
+        "blur_under_px": 0.0,
+        "creation": {
+          "version": 1,
+          "kind": "character",
+          "subject": "petra",
+          "state": "authored",
+          "draft": "Petra18 stojí vlevo, hlavu a otevřené oči obrací doprava na Danielovu tvář. Vlastní čistá pravá tvář, vlnité světlé vlasy v nízkém ohonu, světlá košile se šátkem, tmavá kánonická sukně a plátěnky. Obě vlastní celé paže volně dolů, obě prázdné holé ruce přirozeně vedle boků. Obě celé nohy stojí na podlaze. Přirozené dospělé proporce, tiché naslouchání.",
+          "storyboard": {
+            "width": 1254.0,
+            "height": 1254.0,
+            "entities": [
+              {
+                "id": "petra",
+                "kind": "character",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1254.0,
+                "height": 1254.0,
+                "pose": "standing",
+                "facing": "right"
+              }
+            ],
+            "image": "04_objects/petra/storyboard/p18w2-petra-100.png"
+          }
+        },
+        "native_size": [
+          1254,
+          1254
+        ]
+      }
+    },
+    {
+      "key": "P18W2-spike-long-shirt-100",
+      "image": "04_objects/spike/foglar/p18w2-spike-100.png",
+      "sha256": "1d385dd6722276fb09a0a1dc5508fc4b555be6633d912f15bb6805057b676ccc",
+      "metadata": {
+        "version": 1,
+        "kind": "object",
+        "position": [
+          100.0000000000041,
+          110.00000000003857
+        ],
+        "anchor": "top_left",
+        "scale": 0.8199999999999987,
+        "rotation_deg": 0.0,
+        "opacity": 1.0,
+        "flip_x": false,
+        "flip_y": false,
+        "blend_mode": "normal",
+        "clip": [
+          0.0,
+          0.0,
+          1253.9999999999654,
+          1253.9999999999652
+        ],
+        "clip_polygon": null,
+        "clip_feather_px": 0.0,
+        "gaussian_blur_px": 0.0,
+        "blur_under_px": 0.0,
+        "creation": {
+          "version": 1,
+          "kind": "character",
+          "subject": "spike",
+          "state": "authored",
+          "draft": "Spike18 stojí za sedícím Danielem, hlavu a oči sklání doprava k němu. Vlastní krátké těsné kadeře a tečkové strniště, žádné brýle. Je bez košile, protože svou kostkovanou půjčil Danielovi; vlastní světlé kraťasy a plátěnky. Obě vlastní paže vedou dopředu, obě ruce lehce upravují košili na Danielových ramenou. Každá celá ruka patří Spikeovi; žádná část Daniela se nekreslí. Přirozené dospělé proporce a obě nohy na podlaze.",
+          "storyboard": {
+            "width": 1254.0,
+            "height": 1254.0,
+            "entities": [
+              {
+                "id": "spike",
+                "kind": "character",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1254.0,
+                "height": 1254.0,
+                "pose": "standing",
+                "facing": "right"
+              }
+            ],
+            "image": "04_objects/spike/storyboard/p18w2-spike-100.png"
+          }
+        },
+        "native_size": [
+          1254,
+          1254
+        ]
+      }
+    },
+    {
+      "key": "P18W2-daniel-hair-python-230",
+      "image": "04_objects/daniel/foglar/p18w2-daniel-230-LOCAL.png",
+      "sha256": "31228ce96b9c7350efccd2ee66fc522f3d989aaa9823f29cb152f27455ce424a",
+      "metadata": {
+        "version": 1,
+        "kind": "object",
+        "position": [
+          248.36378149918548,
+          237.60048763392498
+        ],
+        "anchor": "top_left",
+        "scale": 0.7599999999999983,
+        "rotation_deg": 0.0,
+        "opacity": 1.0,
+        "flip_x": false,
+        "flip_y": false,
+        "blend_mode": "normal",
+        "clip": [
+          0.0,
+          0.0,
+          1253.9999999999654,
+          1253.9999999999652
+        ],
+        "clip_polygon": null,
+        "clip_feather_px": 0.0,
+        "gaussian_blur_px": 0.0,
+        "blur_under_px": 0.0,
+        "creation": {
+          "version": 1,
+          "kind": "character",
+          "subject": "daniel",
+          "state": "authored",
+          "draft": "Daniel18 sedí v dlouhé rozepnuté Spikeově kostkované košili. Bílé hladké krytí klína nemá pasové linky ani levý lem nohavičky; původní jemné šrafování navazuje na stehna. Pod pupíkem nad vlastní levou rukou jsou krátké nepravidelné chloupky sledující tříčtvrteční perspektivu trupu. Vlastní chloupky na hrudi zůstávají. Levá ruka volně visí před klínem a zakrývá přední střed; pravá dlaň nízko vzhůru doleva. Vlastní tvář20, brýle, volné tmavé vlny, obě bosé nohy na podlaze. Staré oděrky jen vpravo.",
+          "storyboard": {
+            "width": 1254.0,
+            "height": 1254.0,
+            "entities": [
+              {
+                "id": "daniel",
+                "kind": "character",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1254.0,
+                "height": 1254.0,
+                "pose": "seated",
+                "facing": "left"
+              }
+            ],
+            "image": "04_objects/daniel/storyboard/p18w2-daniel-230-LOCAL.png"
+          }
+        },
+        "native_size": [
+          1254,
+          1254
+        ]
+      }
+    },
+    {
+      "key": "P18W2-nurse-long-shirt-100",
+      "image": "04_objects/nurse/foglar/p18w2-nurse-100.png",
+      "sha256": "b8500d57a917ba10050c9b6b31721a01bbca2903faf241bc6cd39fcd49617daa",
+      "metadata": {
+        "version": 1,
+        "kind": "object",
+        "position": [
+          365.00000000000426,
+          352.0000000000409
+        ],
+        "anchor": "top_left",
+        "scale": 0.7200000000000051,
+        "rotation_deg": 0.0,
+        "opacity": 1.0,
+        "flip_x": false,
+        "flip_y": false,
+        "blend_mode": "normal",
+        "clip": [
+          0.0,
+          0.0,
+          1253.9999999999654,
+          1253.9999999999652
+        ],
+        "clip_polygon": null,
+        "clip_feather_px": 0.0,
+        "gaussian_blur_px": 0.0,
+        "blur_under_px": 0.0,
+        "creation": {
+          "version": 1,
+          "kind": "character",
+          "subject": "nurse",
+          "state": "authored",
+          "draft": "Zdravotnice18 vpravo v bližším popředí, celé vlastní hlavy a rukou v záběru. Vlastní pevný profil a nízký tmavý drdol; světlé košilové šaty s křížem, pásek a vyhrnuté rukávy. Hlava a oči skloněné k vlastní misce. Pravá vlastní rukavice drží jednu pinzetu nad miskou, levá vlastní rukavice drží jednu kovovou misku. Obě úplná předloktí a celé ruce přirozeně navazují na vlastní tělo. Ostatní osoby ani jejich části nepatří do této vrstvy.",
+          "storyboard": {
+            "width": 1254.0,
+            "height": 1254.0,
+            "entities": [
+              {
+                "id": "nurse",
+                "kind": "character",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1254.0,
+                "height": 1254.0,
+                "pose": "none",
+                "facing": "right"
+              }
+            ],
+            "image": "04_objects/nurse/storyboard/p18w2-nurse-100.png"
+          }
+        },
+        "native_size": [
+          1254,
+          1254
+        ]
+      }
+    }
+  ],
+  "operation": "LOCAL scene render from five true complete units",
+  "MODEL_calls": 0,
+  "native_sources_unchanged": true
+}

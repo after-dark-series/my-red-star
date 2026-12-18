@@ -782,10 +782,15 @@ def render_object(canvas: Image.Image, obj) -> None:
         source, metadata = description_source(obj, ROOT)
         _render_source(canvas, source, metadata)
         return
-    png_path = (ROOT / obj.png_path).resolve()
-    if not any(png_path.is_relative_to((ROOT / directory).resolve())
+    from .paper import SOURCE as paper_source, enabled as paper_enabled
+    if obj.png_path == paper_source and not paper_enabled(ROOT):
+        return
+    logical_path = (ROOT / obj.png_path).resolve()
+    if not any(logical_path.is_relative_to((ROOT / directory).resolve())
                for directory in ("03_composition", "04_objects", "05_masks")):
         raise RuntimeError(f"Object {obj.id}: PNG must be inside 03_composition/, 04_objects/ or 05_masks/: {obj.png_path}")
+    from .assets import resolve
+    png_path = resolve(ROOT, obj.png_path)
     if not png_path.is_file():
         if obj.png_path.startswith('05_masks/'):
             from .masks import ensure
@@ -898,6 +903,7 @@ def render_page(*, name=None, source_dir=None, output_dir=None, preflight=None) 
         render_page_name,
         size=source.get("PAGE_SIZE", DEFAULT_PAGE_SIZE),
         dpi=source.get("DPI", 300),
+        frame_windows=source.get('FRAME_WINDOWS'),
     )
     with page:
         source["draw"]()

@@ -1,0 +1,33 @@
+{
+  "status": "P22W2 proposal saved OFF BOTH; P22W1 approved remains active",
+  "guarded_locked_save": "PASS",
+  "changed_controlled_paths": [
+    "02_pages/page22.xml",
+    "orchestrator/usage.json",
+    "04_objects/hospoda/hospoda.yaml",
+    "04_objects/bublina/bublina.yaml",
+    "04_objects/hospoda/lineage.xml",
+    "orchestrator/raster_provenance.xml",
+    "00_draft/plot.md",
+    "AGENTS.md"
+  ],
+  "new_catalog_entries": {
+    "hospoda": [
+      "P22W2-seated-A-threat-over-Daniel-left-shoulder-native01"
+    ],
+    "bublina": [
+      "P22W2-A-threat-connected-600-native01"
+    ]
+  },
+  "all_old_catalog_entries_global_identity_exact": true,
+  "graph_append": {
+    "new_evidence": 2,
+    "new_nodes": 3,
+    "new_edges": 4,
+    "old_scope_policy_references_construction_and_every_old_child_exact": true,
+    "valid": true,
+    "warnings": []
+  },
+  "MODEL_calls_this_install": 0,
+  "P22W2_activation": false
+}

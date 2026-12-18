@@ -1,0 +1,92 @@
+{
+  "window": "P9W5",
+  "author_exact": "http://my-red-star.localhost/mac/page/9 na tehle strance nema roztrzene slipy tak jak na nasledujici",
+  "operation": "builtin EDIT actual approved whole parent to match next-page right-outer-brief tear",
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P8W5-engineer-dialogue-new-tent-native01.png",
+  "old_layer": {
+    "key": "P8W5-approved-engineer-dialogue-whole01",
+    "id": "P8W5-approved-engineer-dialogue-whole01",
+    "window": "P9W5",
+    "image": "03_composition/foglar/008_009/P8W5-engineer-dialogue-new-tent-native01.png",
+    "x": "906.1063478977742",
+    "y": "1651.0",
+    "scale": "0.5877988458367683",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Schváleno — původní tři repliky o titulu, nový stan a kánon postav",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "prompt": "prompts/P9-torn-briefs-continuity-2026-12-16/P9W5-right-outer-brief-tear-EDIT01.md",
+  "prompt_sha256": "2710cbf0a924e006f97e2976af14c8dac4fbbe395d11521225142c8f9bdf0d9c",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/008_009/P8W5-engineer-dialogue-new-tent-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-torn-briefs-continuity-2026-12-16/inputs/W5-1-P8W5-engineer-dialogue-new-tent-native01.png",
+      "sha256": "a1e934ccdfea29ea5dabe1d0e6808ac13b9fa45a225c13ec229cfbd340ae4263",
+      "native_size": [
+        1296,
+        1213
+      ],
+      "bytes": 2759012,
+      "role": "ACTUAL WHOLE EDIT TARGET parent,1 native component; only right OUTER brief tear changes",
+      "native_components": 1
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/P9-P10-right-torn-briefs-garment-only-LOCAL01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-torn-briefs-continuity-2026-12-16/inputs/W5-2-P9-P10-right-torn-briefs-garment-only-LOCAL01.png",
+      "sha256": "994a141c4485ba331a2b0d711f107b485d34a446e7253eb11cf0a2cbe336695d",
+      "native_size": [
+        370,
+        250
+      ],
+      "bytes": 121382,
+      "role": "Headless actual live P10W1 GARMENT tear reference ONLY,1 native crop; do not transfer pose or anatomy",
+      "native_components": 1
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-torn-briefs-continuity-2026-12-16/inputs/W5-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "bytes": 1962154,
+      "role": "Existing CURRENT OWN D/P WHOLE+SAME heads ONLY,4 native raster components; other two people unused",
+      "native_components": 4
+    },
+    {
+      "path": "cache/codex/P8W1-new-tent-preparation-and-waist-check-2026-12-12/LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-torn-briefs-continuity-2026-12-16/inputs/W5-4-LOCAL-own-nurse15-WHOLE-original-head-and-SAME-RIGHT-head-board.png",
+      "sha256": "a7e2798447328f784fd56ac1f7cfa1ce4374f518979ee7a1e501e37df2a5763e",
+      "native_size": [
+        1272,
+        1536
+      ],
+      "bytes": 1514952,
+      "role": "Existing OWN nurse15 WHOLE/original SAMEhead/mirrored SAMEhead,3 native components; identity only, target acting remains",
+      "native_components": 3
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P9-torn-briefs-continuity-2026-12-16/inputs/W5-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN PRIMARY technique only,1 component; no new medical action/cast/layout",
+      "native_components": 1
+    }
+  ],
+  "actual_input_files": 5,
+  "component_sources": 10,
+  "new_identity_art_or_preprocess_MODEL": 0,
+  "new_exact_pixels_author_reviewed": false,
+  "working_correction_authorized": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

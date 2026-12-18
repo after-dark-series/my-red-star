@@ -1,0 +1,10 @@
+$kind: http-request
+body:
+  type: json
+  content: '{{creation}}'
+description: Do proměnné creation vlož JSON objekt z GET creation; pouze náhled, bez
+  uložení.
+name: 140 layers-creation-preview
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/creation/preview'
+method: POST
+order: 140000

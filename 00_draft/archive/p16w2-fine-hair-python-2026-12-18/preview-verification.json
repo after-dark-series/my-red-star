@@ -1,0 +1,76 @@
+{
+  "preview_before_page_sha256": "a92ae815ed0a093b1851de72068b07470905669f14d0a00253418925878be47a",
+  "changed_fullpage_bbox": [
+    421,
+    1875,
+    813,
+    1971
+  ],
+  "changed_page_pixels": 1128,
+  "preexisting_ink_pixels_changed": 1,
+  "overlay_sampling": [
+    {
+      "path": "05_masks/daniel/foglar/p16w2-chest-hair-python.png",
+      "sha256": "aaa651554e426066df62774ad058c02edf9f5bd742bf86a1b62aa21520a5bba4",
+      "native_px": [
+        2586,
+        2432
+      ],
+      "alpha_bounds": [
+        309,
+        1297,
+        1154,
+        1497
+      ],
+      "samples_per_pixel": [
+        1.0,
+        1.0
+      ],
+      "sampling_verified": false,
+      "ppi_interpretation": "upper-bound-from-current-file-grid",
+      "evidence": {
+        "path": "05_masks/daniel/foglar/p16w2-chest-hair-python.png",
+        "operation": "observed",
+        "evidence": "direct-native-analytic-parametric-ink; no bitmap enlargement; 00_draft/archive/p16w2-fine-hair-python-2026-12-18/hair-strokes.json",
+        "output_px": [
+          2586,
+          2432
+        ],
+        "samples_per_output_pixel": [
+          1.0,
+          1.0
+        ]
+      },
+      "layer": "P16W2-daniel-fine-hair-python",
+      "object": "P16W2-daniel-fine-hair-python",
+      "window": "P16W2",
+      "visible_bounds_px": [
+        421,
+        1875,
+        813,
+        1971
+      ],
+      "visible_alpha_sha256": "b7fc51f49841ad3b97e0783532b8c3911a33da66ab6a3b32e7dfeea9940e13b9",
+      "effective_ppi": [
+        653.580454928391,
+        653.763440860215
+      ],
+      "minimum_effective_ppi": 653.580454928391,
+      "enlargement_headroom_at_300": 2.1786015164279697,
+      "required_native_px_at_minimum": [
+        1187,
+        1116
+      ],
+      "required_native_px_at_target": [
+        2374,
+        2232
+      ]
+    }
+  ],
+  "quality_errors": 0,
+  "quality_metadata_errors": 34,
+  "changed_page_pixels_neutral": 1128,
+  "neutral_paper_filter_detection": "id=paper-filter",
+  "status": "internal31-stroke-trial-superseded-by-final30-stroke-proof",
+  "final_proof": "verification-final.json"
+}

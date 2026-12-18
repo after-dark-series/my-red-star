@@ -1,0 +1,36 @@
+{
+  "operation_id": "adela-swimwear-canon-2026-12-18-call01",
+  "operation": "one actual guided MODEL wardrobe generation",
+  "output": {
+    "path": "04_objects/adela/foglar/canon-adela-swimwear.png",
+    "sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb"
+  },
+  "edges": [
+    {
+      "source": "04_objects/adela/foglar/canon-adela.png",
+      "source_sha256": "66cfbeb4518d633a799eaecde0ec379dc2cd2ef74e80806bd450e715bcdc7b3f",
+      "role": "own sole identity and whole-figure wardrobe edit source",
+      "target_sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb",
+      "actual_model_input": true
+    },
+    {
+      "source": "04_objects/adela/storyboard/canon-adela.png",
+      "source_sha256": "f82120ad1b4bbb345cae3f46f6b89e724b2c45ee3a44f92271eba55091bd3fab",
+      "role": "own actual illustrated frontal standing pose storyboard",
+      "target_sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb",
+      "actual_model_input": true
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "source_sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "role": "full original pen style only",
+      "target_sha256": "fdca443b8bb3ea2c8aa4018077e03478eddc1a2ee967805b517f946237d10bbb",
+      "actual_model_input": true
+    }
+  ],
+  "actual_calls": 1,
+  "native_file_uses": 3,
+  "global_graphs_rewritten": false,
+  "source_creation_records_rewritten": false,
+  "full_native_return_preserved": true
+}

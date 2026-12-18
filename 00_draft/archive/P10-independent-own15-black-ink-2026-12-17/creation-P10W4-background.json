@@ -1,0 +1,78 @@
+{
+  "key": "P10W4-background",
+  "window": "P10W4",
+  "page": 10,
+  "owner": "backgrounds",
+  "subject": "background",
+  "unit": "background",
+  "instruction": "Empty SAME exterior tent, cross/roof/entrance pole on LEFT, same visible interior chest/towels, original TWO-PLANK bench on RIGHT, grass/earth/trees. ONE original laundry sack on the ground at original centre-bottom with existing THREE empty torn garments inside stays a stationary background prop. Remove BOTH people and ONLY the hanging curtain section physically HELD by Petra at LEFT; that held section will belong to her independent unit. Retain fixed roof/other tent walls. Do not add people, a second sack or extra door.",
+  "old_layer_key": "P9W4-approved-own-Petra-held-curtain-whole05",
+  "old_layer": {
+    "key": "P9W4-approved-own-Petra-held-curtain-whole05",
+    "id": "P9W4-approved-own-Petra-held-curtain-whole05",
+    "window": "P10W4",
+    "image": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+    "x": "907.925575657894797",
+    "y": "871",
+    "scale": "0.5863486842105263",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "label": "Schváleno — vlastní Petra drží závěs u vstupu, Spike sedí vpravo, pytel u nohou",
+    "layersDisabled": "false",
+    "compositionRole": "foglar"
+  },
+  "actual_MODEL_parent": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+  "parent_sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+  "parent_native_size": [
+    1293,
+    1216
+  ],
+  "output": "04_objects/backgrounds/foglar/P10W4-background-own-canon-sparse-independent-native01.png",
+  "prompt": "prompts/P10-independent-own15-black-ink-2026-12-17/P10W4-background-EDIT01.txt",
+  "prompt_sha256": "32e1ecad35d020f8d66751974aae568ed4cb92259ff721f4c3be13f3b6277852",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/008_009/P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-background-1-P9W4-Petra-own-canon-three-quarter-held-curtain-native05.png",
+      "sha256": "35e5d2887ea0a2da42f8837013d57a69a6c38a2231ffa89b59327ba76a1e565d",
+      "bytes": 2657377,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "Actual CURRENT immutable native EDIT parent; target geometry, scene-specific owned visible body/props, camera/wardrobe/canvas, NOT substitute identity",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10-independent-own15-black-ink-2026-12-17/inputs/P10W4-background-2-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN technique only",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 2,
+  "native_components": 2,
+  "transparent_background": false,
+  "new_global_master": false,
+  "sha256": "f0fa82cc6852fd42bd44c567d970a89a6c9c67feca4d47ce71aa1ca5f9e99a4f",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-f4ee6f7d-0f0b-4c62-a884-fb90c4fd8700.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

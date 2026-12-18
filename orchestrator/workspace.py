@@ -107,7 +107,7 @@ def page(root, number, *, page_items=None):
 
 
 def reader(root, number, *, spread=False):
-    """Facing even/odd pages for the desktop reader; authored spreads stay whole."""
+    """Pair live pages from the authored start; keep authored spreads whole."""
     if not spread:
         return page(root, number)
     if type(number) is not int or not 0 <= number <= 100000:
@@ -116,20 +116,32 @@ def reader(root, number, *, spread=False):
     owner = next((p for p in items if p['number'] <= number <= p['through']), None)
     if owner is None:
         raise FileNotFoundError('Stránka neexistuje.')
+    start = 2
+    layout_path = Path(root) / '02_pages/layout.xml'
+    if layout_path.is_file():
+        layout = xml.read(layout_path)
+        xml.check(layout, ['version', 'firstSpread', 'targetWindowsPerPage', 'frame', 'approvedThroughPage'])
+        if layout.tag != 'layout' or layout.get('version') != '1':
+            raise ValueError('Neplatná pravidla rozvržení stránek.')
+        value = layout.get('firstSpread', '2')
+        if not re.fullmatch(r'[1-9][0-9]*', value):
+            raise ValueError('První dvojstrana musí začínat kladným číslem stránky.')
+        start = int(value)
     groups = {}
     for item in items:
         n = item['number']
-        first = n if n < 2 or item['through'] != n else n - n % 2
+        paired = n >= start and item['through'] == n
+        first = n - (n - start) % 2 if paired else n
         group = groups.setdefault(first, {'number': n, 'first': first,
-            'through': item['through'] if first < 2 or item['through'] != n else first + 1,
+            'through': first + 1 if paired else item['through'], 'paired': paired,
             'items': []})
         group['items'].append(item)
     navigation = list(groups.values())
     position = next(i for i, g in enumerate(navigation) if owner in g['items'])
     current = navigation[position]
     sheets = [page(root, p['number'], page_items=items) for p in current['items']]
-    if current['first'] >= 2 and len(sheets) == 1 and sheets[0]['through'] == sheets[0]['number']:
-        sheets.insert(0 if sheets[0]['number'] % 2 else 1, None)
+    if current['paired'] and len(sheets) == 1 and sheets[0]['through'] == sheets[0]['number']:
+        sheets.insert(0 if sheets[0]['number'] != current['first'] else 1, None)
     info = next(p for p in sheets if p is not None and p['number'] == owner['number'])
     return {**info, 'reader_sheets': sheets, 'reader_first': current['first'],
             'reader_through': current['through'], 'reader_position': position,

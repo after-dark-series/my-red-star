@@ -1,0 +1,171 @@
+{
+  "task": "P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14",
+  "created_at_utc": "2026-12-14T09:58:15.580881+00:00",
+  "status": "UNPLACED active LEFT-hand treatment and conversation proposal, exact author review pending",
+  "canvas": [
+    1400,
+    1479
+  ],
+  "Daniel": {
+    "source": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+    "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+    "whole_position": [
+      0,
+      0
+    ],
+    "whole_scale": 1,
+    "rotation_degrees": 0,
+    "full_native_PNG_member_byteexact": true,
+    "all_source_rows_and_canvas_retained": true,
+    "all_source_rows_retained": true
+  },
+  "nurse": {
+    "native": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-LEFT-treatment-speaks-Petra-native04.png",
+    "native_sha256": "6e019354b3c8bb9fa39a63cc7962948c7709234c2fbb3314b2451cc04a26cab0",
+    "whole_uniform_scale": 1.15,
+    "whole_rotation_degrees": -23,
+    "whole_rotation_direction": "clockwise23deg in scene, combines with source shoulder lean to yield modest image-RIGHT inclination",
+    "native_anchor": [
+      204,
+      852
+    ],
+    "scene_anchor": [
+      380,
+      805
+    ],
+    "rendering": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-nurse15-LEFT-care-whole-RENDERING-LOCAL01.png",
+    "rendering_sha256": "07c60b349c6201e6398c839740054a15fe2bc9fc6427a94f5384629577b22ca9",
+    "rendering_size": [
+      1493,
+      1757
+    ],
+    "rendering_position": [
+      -11,
+      38
+    ],
+    "transformed_anchor": [
+      391,
+      767
+    ],
+    "scene_owned_alpha32_bbox": [
+      222,
+      41,
+      1178,
+      1788
+    ],
+    "whole_figure_only": "Shared renderer uniform LANCZOS and BICUBIC rotation; no part moves/native pixel or alpha edits",
+    "source_native_aux_member_byteexact": true
+  },
+  "pose_visual_requirements": {
+    "working_arm": "Anatomical LEFT starts at image-right medical-cross shoulder and crosses front to sponge at injured flank",
+    "other_arm": "Anatomical RIGHT hangs relaxed down",
+    "speaking_target": "Petra OFFSCREEN IMAGE LEFT at actual current tent entrance",
+    "mouth": "Slightly open speaking expression, no invented dialogue",
+    "view": "Turned front/side three-quarter interaction, not certified strict orthographic profile"
+  },
+  "manual_QA": {
+    "central_groin_cover_polygon": [
+      [
+        462,
+        1230
+      ],
+      [
+        587,
+        1230
+      ],
+      [
+        591,
+        1280
+      ],
+      [
+        565,
+        1318
+      ],
+      [
+        521,
+        1340
+      ],
+      [
+        480,
+        1318
+      ],
+      [
+        448,
+        1270
+      ]
+    ],
+    "groin_QA_ROI": [
+      435,
+      1215,
+      605,
+      1350
+    ],
+    "margin_px": 4,
+    "minimum_foreground_alpha": 250,
+    "zero_below245_on_target": true,
+    "manual_flank_ROI": [
+      330,
+      720,
+      515,
+      980
+    ],
+    "flank_ROI_fraction_visible_at_alpha32": 0.6062993762993762,
+    "manual_face_ROI": [
+      565,
+      230,
+      800,
+      430
+    ],
+    "face_ROI_fraction_occluded_at_alpha32": 0.11663829787234042,
+    "sponge_contact_samples": [
+      {
+        "native_sponge_sample": [
+          188,
+          855
+        ],
+        "scene_sample": [
+          362,
+          801
+        ],
+        "foreground_alpha": 253,
+        "inside_manual_Daniel_RIGHT_injury_ROI": [
+          350,
+          750,
+          500,
+          960
+        ]
+      },
+      {
+        "native_sponge_sample": [
+          202,
+          876
+        ],
+        "scene_sample": [
+          367,
+          830
+        ],
+        "foreground_alpha": 253,
+        "inside_manual_Daniel_RIGHT_injury_ROI": [
+          350,
+          750,
+          500,
+          960
+        ]
+      }
+    ],
+    "crown_top_nurse_owned_alpha32": 41,
+    "crown_top_Daniel_dark_head": 12,
+    "scope": "2D manual staging checks, not medical segmentation, calibrated contact, biometric likeness or physical stature"
+  },
+  "two_editable_art_layers_plus_one_paper": true,
+  "merged_reconstructed_RGBA_exact": true,
+  "outside_nurse_actual_alpha_original_Daniel_area_exact": true,
+  "source_natives_unmodified": true,
+  "actual_new_MODEL_calls_for_LOCAL_composition": 0,
+  "actual_new_whitebases_erases_or_body_head_paste": 0,
+  "activation": false,
+  "review": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-Daniel04-nurse-LEFT-care-speaks-Petra-review-LOCAL01.png",
+  "ORA": "exports/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/P9W5-Daniel04-nurse-LEFT-care-speaks-Petra-two-art-layers-LOCAL01.ora",
+  "final_review_actually_inspected": true,
+  "verification": "00_draft/archive/P9W5-profile-nurse-occludes-Daniel04-center-2026-12-14/verification-final.json"
+}

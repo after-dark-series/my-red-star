@@ -1,0 +1,11 @@
+$kind: http-request
+name: 141 foglar-add
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/foglar'
+method: POST
+order: 141000
+body:
+  type: json
+  content: "{\n  \"revision\": \"{{revision}}\",\n  \"image\": \"04_objects/eli/foglar/P12W1-eli.png\"\
+    \n}"
+description: Vrstvy foglar. Revizi a klíče načti ze stejné cesty stylu; upravují se
+  pouze její vrstvy.

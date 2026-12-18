@@ -1,0 +1,62 @@
+{
+  "task": "P32W2-fresh-own-avatars-sparse-pen-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Už je to takový šíleně vyhlazený. Je tam vidět prostě příliš moc, bych řekl asi přidávaných úprav. Je tam prostě zjevný takový, už se tam začíná objevovat takový honík unicorn prvek, takže bych znovu vzal jejich avatary. Ukaž mi jejich avatary a jenom bych převzal draft, nebo prompt a vystavil bych to znovu",
+  "interpretation": "User requests show own avatars and restart whole scene from avatars plus distilled text; previous scene14 style is overpolished after edits. Avatars shown before call. FRESH new scene, no old scene image as parent/context/style input. Same seated mutual hug/white swimwear/fallen towel/room text; sparse original PEN. Current06 ACTIVE/bookending unchanged, new15 UNPLACED/unapproved.",
+  "operation": "builtin FRESH whole-scene generation from current own D/A WHOLE-SAME identity boards and FULL original PEN only, text-derived scene geometry",
+  "actual_MODEL_parent": null,
+  "prior_scene_image_inputs": 0,
+  "textual_continuity_source": "prompts/P32W2-rear-form-shading-swimbriefs-2026-12-17/01-rear-rounded-form-shading-smooth-swimbriefs-edit.txt",
+  "prompt": "prompts/P32W2-fresh-own-avatars-sparse-pen-2026-12-17/01-fresh-scene-own-avatars-original-pen.txt",
+  "prompt_sha256": "7f42e00ec91d5b4c8ff033c84f7be7b07ac77bd18cd1973d3b15c6e7d43c69eb",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-fresh-own-avatars-sparse-pen-2026-12-17/inputs/01-1-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Daniel A WHOLE plus SAME native head;2components identity/build only, ONE person twice, not reference clothing/standing pose",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ]
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-fresh-own-avatars-sparse-pen-2026-12-17/inputs/01-2-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "role": "CURRENT own Adela A WHOLE plus SAME native head;2components identity/build only, ONE person twice, not reference clothing/standing pose",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ]
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "canonical_physical_source": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-fresh-own-avatars-sparse-pen-2026-12-17/inputs/01-3-tent_ink.png",
+      "role": "FULL ACTUAL ORIGINAL PEN, PRIMARY technique authority including figure/cloth strokes; no copying its cast/action/tent/paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_direct_input_files": 3,
+  "native_components": 5,
+  "new_reference_board_or_preprocess_MODEL_calls": 0,
+  "prior_calls_NOT_recounted": true,
+  "fresh_whole_scene_not_hidden_pixel_recovery_or_old_background_pixel_identity": true,
+  "additional_variant_not_live_replacement": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

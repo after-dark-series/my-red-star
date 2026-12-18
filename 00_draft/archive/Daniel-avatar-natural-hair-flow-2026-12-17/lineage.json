@@ -1,0 +1,83 @@
+{
+  "operation": "two actual Imagegen avatar edits; independent original-clean-avatar parents",
+  "calls": [
+    {
+      "creation": "creation01.json",
+      "parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "inputs": [
+        {
+          "index": 1,
+          "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/01-1-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+          "native_size": [
+            517,
+            1000
+          ],
+          "bytes": 435510,
+          "role": "ACTUAL EDIT PARENT original clean own avatar sheet; own identity/body/layout,2 existing native components; start new hair pattern on clean chest"
+        },
+        {
+          "index": 2,
+          "logical_path": "04_objects/daniel/foglar/Daniel-own-avatar-moderate-natural-chest-hair-native04.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/01-2-Daniel-own-avatar-moderate-natural-chest-hair-native04.png",
+          "sha256": "65ce5997683a0389e8d64c8cd76580824711c153ae65958454cac098961fdbb2",
+          "native_size": [
+            901,
+            1746
+          ],
+          "bytes": 1664859,
+          "role": "Lastshown04: author accepts hair EXTENT/DENSITY only, rejects unnaturally radial circular stroke pattern; context NOT actual parent"
+        },
+        {
+          "index": 3,
+          "logical_path": "04_objects/tent/ink/tent_ink.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/01-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "bytes": 3391704,
+          "role": "FULL ACTUAL ORIGINAL PEN, technique only"
+        }
+      ],
+      "status": "05 internal pattern QA, not author rejected and NOT final parent"
+    },
+    {
+      "creation": "creation02.json",
+      "parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "inputs": [
+        {
+          "index": 1,
+          "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/02-1-01-1-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+          "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+          "native_size": [
+            517,
+            1000
+          ],
+          "bytes": 435510,
+          "role": "ACTUAL EDIT PARENT original clean own avatar sheet; own identity/body/layout,2 existing native components; start new hair pattern on clean chest"
+        },
+        {
+          "index": 2,
+          "logical_path": "04_objects/tent/ink/tent_ink.png",
+          "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/02-2-01-3-tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "native_size": [
+            1536,
+            1024
+          ],
+          "bytes": 3391704,
+          "role": "FULL ACTUAL ORIGINAL PEN, technique only"
+        }
+      ],
+      "status": "06 selected independent clean-avatar edit,04 extent textual scope only"
+    }
+  ],
+  "author_accepts_extent04_only": true,
+  "accepted_extent_context": "04_objects/daniel/foglar/Daniel-own-avatar-moderate-natural-chest-hair-native04.png",
+  "global_graphs_untouched": true,
+  "prior_NOT_recounted": true
+}

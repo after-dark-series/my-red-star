@@ -1,0 +1,79 @@
+{
+  "key": "P4W2-daniel-own-canon02",
+  "window": "P4W2",
+  "page": 4,
+  "owner": "daniel",
+  "subject": "daniel",
+  "unit": "daniel-bike",
+  "sourcekey": "P4W2-daniel-adela-bike",
+  "source": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png",
+  "instruction": "JEN Daniel, celé jeho vlastní skutečně viditelné tělo/oděv/hlava/brýle a obě vlastní připojené paže/ruce a viditelné nohy podle původního výřezu. Zachovej vlastní batoh A JEDNO JEHO CELÉ KOLO ve stejném úhlu/jízdě. Vynech celou Adélu, její oděvy/vlastní končetiny a její batoh. Jeho dvě vlastní ruce zachovávají kontakt se dvěma rukojeťmi jednoho řídítka, vlastní nohy/plátěnky původní kontakt s pedály. Kolo má všechny skutečné viditelné součásti a průhledné otvory ve výpletech. Nejedná se o jiné kolo nebo novou pózu.",
+  "old_layer_key": "P4W2-daniel-adela-bike-decomposed",
+  "actual_MODEL_parent": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png",
+  "parent_sha256": "5fd42a4f802cdc6746ad177d24fe2239dbfd49f0cda2ca5fcdf97cc86e0eec91",
+  "parent_native_size": [
+    1552,
+    1013
+  ],
+  "output": "04_objects/daniel/foglar/P4W2-daniel-bike-own-canon-independent-native02.png",
+  "prompt": "prompts/Independent-person-layers-and-Petra-canon-2026-12-17/P4W2-daniel-own-canon02.txt",
+  "prompt_sha256": "1acf3c38143fb33894fca1a40b064720884c79417da918ad8ad230503714ad2c",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "04_objects/daniel/foglar/P4W2-daniel-adela-bike-sparse-decomposed-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-daniel-own-canon02-1-P4W2-daniel-adela-bike-sparse-decomposed-native01.png",
+      "sha256": "5fd42a4f802cdc6746ad177d24fe2239dbfd49f0cda2ca5fcdf97cc86e0eec91",
+      "bytes": 601982,
+      "native_size": [
+        1552,
+        1013
+      ],
+      "role": "Actual EDIT parent: isolated one-person or explicitly split connected group, pose/grid/contacts ONLY",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-daniel-own-canon02-2-daniel-tent-ink-economical-canon-proposal-native01.png",
+      "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+      "bytes": 1509789,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "OWN approved whole reference: own identity/proportions/hairstyle, not pose",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-daniel-own-canon02-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL actual original PEN only, no its people or setting",
+      "native_components": 1
+    },
+    {
+      "index": 4,
+      "path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/Independent-person-layers-and-Petra-canon-2026-12-17/inputs/P4W2-daniel-own-canon02-4-daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "bytes": 44080,
+      "native_size": [
+        155,
+        183
+      ],
+      "role": "OWN exact approved native HEAD emphasis only, not a head-paste insert",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 4,
+  "native_components": 4,
+  "transparent_background": true,
+  "new_global_master": false
+}

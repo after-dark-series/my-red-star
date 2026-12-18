@@ -1,0 +1,15 @@
+{
+  "documented_API": "PUT /page/16/window/1/protection",
+  "scope": "ONLY P16W1, after the authorized separate unlock and artwork update",
+  "before": {
+    "revision": "2212e44fb278fa2cb6dc08ab34058f6d8cc5f0c6599ba434807e08517ffdec8c",
+    "protected": false,
+    "protected_assets": 0
+  },
+  "after": {
+    "revision": "f9f8de95ec4732a788223b7689beb7d3951edf8dc59816edb3cef5077b851a41",
+    "protected": true,
+    "protected_assets": 9
+  },
+  "author_relock_authorized": true
+}

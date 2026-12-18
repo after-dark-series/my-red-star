@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "actual_OFF_autosave_tested": true,
+  "ON_restored_byte_exact": true,
+  "all_raw_page_and_frozen_restored": true,
+  "visibility_deltas": [
+    {
+      "key": "P9W5-petra-medical-independent01-layer",
+      "flag": "disabled",
+      "before": "false",
+      "after": "true"
+    },
+    {
+      "key": "P9W5-petra-medical-independent01-layer",
+      "flag": "layersDisabled",
+      "before": "false",
+      "after": "true"
+    }
+  ],
+  "browser_wait_after_OFF_timed_out": true,
+  "reason": "Browser checkbox remained disabled awaiting preview after successful OFF response; restore exact pretest XML, then retest after final art integration. No test claim of ON UI yet."
+}

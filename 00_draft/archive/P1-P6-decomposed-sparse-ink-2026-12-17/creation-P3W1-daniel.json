@@ -1,0 +1,131 @@
+{
+  "key": "P3W1-daniel",
+  "window": "P3W1",
+  "page": 3,
+  "unit": {
+    "id": "daniel",
+    "owner": "daniel",
+    "members": [
+      "daniel"
+    ],
+    "instruction": "Vlastní Daniel s hranatými černými brýlemi, vlastními novými volně zvlněnými vlasy, světlou krátkorukávovou košilí a tmavými kraťasy, zdravý/bez odřenin. Jen tato jedna celá skutečně viditelná postava v PŘESNÉ PŮVODNÍ PÓZE, včetně VŠECH vlastních připojených rukou a právě držených/nošených osobních předmětů. VPRAVO sedí a mluví/přirozeně poslouchá Adélu, skutečný původní obličej/ústa/paže, nikoli nová stojící póza.",
+    "transparent": true
+  },
+  "z": 2,
+  "author_exact": "Udělej dekompozici a oslab fotorealismu abychom udrželi konzistenci s ink tent stylem",
+  "actual_MODEL_parent": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png",
+  "parent_sha256": "bb580e892932964f92e3c29953e4ead1e00bad0c5bb26e9cef40985c130c71f7",
+  "parent_native_size": [
+    1441,
+    1091
+  ],
+  "old_layer": {
+    "key": "P3W1-economical-Daniel-active",
+    "id": "P3W1-economical-Daniel-active",
+    "window": "P3W1",
+    "image": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png",
+    "x": "153.5",
+    "y": "136.5",
+    "scale": "1",
+    "anchor": "top_left",
+    "kind": "panel",
+    "disabled": "false",
+    "layersDisabled": "false",
+    "label": "Pracovní výměna — úsporný Daniel, dospělé proporce",
+    "compositionRole": "foglar"
+  },
+  "output": "04_objects/daniel/foglar/P3W1-daniel-sparse-decomposed-native01.png",
+  "direct_inputs": [
+    {
+      "index": 1,
+      "path": "03_composition/foglar/002_003/P3W1-economical-own-Daniel-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P3W1-1-P3W1-economical-own-Daniel-native01.png",
+      "sha256": "bb580e892932964f92e3c29953e4ead1e00bad0c5bb26e9cef40985c130c71f7",
+      "bytes": 2851021,
+      "native_size": [
+        1441,
+        1091
+      ],
+      "role": "SKUTEČNÝ celý aktuální MODEL rodič: absolutní plátno, pózy, polohy a skutečně viditelné části",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "path": "04_objects/daniel/foglar/daniel-tent-ink-economical-canon-proposal-native01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P3W1-2-daniel-tent-ink-economical-canon-proposal-native01.png",
+      "sha256": "472c86704838dfa4a073ef4256679deb92e4b962446d085f2a6541dbe09b8b6a",
+      "bytes": 1509789,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "role": "Přijatý nový vlastní zdravý Daniel: celá postava/tvář/brýle/tělesnost, ne stojící póza",
+      "native_components": 1
+    },
+    {
+      "index": 3,
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P3W1-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "native_size": [
+        1536,
+        1249
+      ],
+      "role": "Vlastní D/P/S WHOLE+SAME4části, vlastní totožnosti; Adéla v této tabuli není náhradou jejího vlastního vzoru",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P3W1-4-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ],
+      "role": "Vlastní Adéla WHOLE+SAME2části, vlastní totožnost/tělesnost, ne póza",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P1-P6-decomposed-sparse-ink-2026-12-17/inputs/P3W1-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "PLNÝ SKUTEČNÝ původní PEN: jen kreslířský rukopis",
+      "native_components": 1
+    }
+  ],
+  "direct_input_files": 5,
+  "native_components": 9,
+  "prompt": "prompts/P1-P6-decomposed-sparse-ink-2026-12-17/P3W1-daniel.txt",
+  "prompt_sha256": "d1ca6fdfb22148367960e1c6936dbf46f6fe43689fab14320e7e0cc70c1e29b0",
+  "transparent_background": true,
+  "plan_evidence": "00_draft/archive/P1-P6-decomposed-sparse-ink-2026-12-17/author-decomposition-plan.json",
+  "historical_creation_snapshot_membership_NOT_invented": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "sha256": "b14f37a2aef0ce4b7fc322d5098092dada395fc5a27cd7451f34032d43fc4a45",
+  "native_size": [
+    1441,
+    1091
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-e2c5a018-164e-4f7a-a080-d7c2204b82ac.png",
+  "actual_MODEL_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "exact_pixel_extraction_claim": false,
+  "new_pixels_author_approved": false,
+  "status": "generated-for-visual-QA"
+}

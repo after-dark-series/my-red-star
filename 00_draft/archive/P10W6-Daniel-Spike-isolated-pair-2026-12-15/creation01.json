@@ -1,0 +1,60 @@
+{
+  "tool": "builtin image_gen",
+  "operation": "builtin EDIT whole LOCAL07 -> independently regenerated transparent complete Daniel+Spike contact pair, no other person/environment",
+  "output": "04_objects/daniel/foglar/P10W6-Daniel-Spike-isolated-shirt-contact-native01.png",
+  "sha256": "7ec527c022b3e880fbf32538362d3c16f8bdd5703c6bae9c181d922958363e67",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "external_original": "/Users/landrisek/.codex/generated_images/01a27870-2646-7a31-be72-9554d5542a78/exec-8507a7b4-c345-4e99-8b56-0ada1f837a39.png",
+  "prompt": "prompts/P10W6-Daniel-Spike-isolated-pair-2026-12-15/P10W6-Daniel-Spike-isolated-pair-native01.md",
+  "prompt_sha256": "e543eb2448151cbc8abbd4d4927d168c3a51ae98e5fa3a3dbbe823d8b89b08b2",
+  "direct_inputs": [
+    {
+      "path": "03_composition/foglar/010_011/P10W6-current-canonA-python-waist-thigh-lines-removed-LOCAL07.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-isolated-pair-2026-12-15/inputs/01-P10W6-current-canonA-python-waist-thigh-lines-removed-LOCAL07.png",
+      "sha256": "d410304a1a876c89e229ef6f65ca9825eb75b5eae5211d825000a28bebff7d31",
+      "bytes": 2329066,
+      "role": "ACTUAL WHOLE LOCAL07 EDIT TARGET/parent: two men pose, their shirt contact and latest line-free swimwear; Petra/nurse/props/environment are excluded from OUTPUT"
+    },
+    {
+      "path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-isolated-pair-2026-12-15/inputs/02-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "bytes": 1962154,
+      "role": "CURRENT approved own identity WHOLE/SAME native D/P/S heads board REUSED: Daniel FIRST LEFT / Spike FOURTH RIGHT in WHOLE; head D below LEFT / Spike below RIGHT. Petra/Adela unused, not extra people."
+    },
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "physical": "/Users/landrisek/workspace/my-red-star/cache/codex/P10W6-Daniel-Spike-isolated-pair-2026-12-15/inputs/03-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN; primary technique authority, no people/poses copied"
+    }
+  ],
+  "actual_edit_parent": "03_composition/foglar/010_011/P10W6-current-canonA-python-waist-thigh-lines-removed-LOCAL07.png",
+  "parent_sha256": "d410304a1a876c89e229ef6f65ca9825eb75b5eae5211d825000a28bebff7d31",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 3,
+  "native_component_sources": 6,
+  "MODEL_preprocessing_calls": 0,
+  "unplaced": false,
+  "internal_QA": false,
+  "author_rejected": false,
+  "visual_QA": "ONE independent joined Daniel+Spike pair only on native true transparency, no women/environment/props. Four own arms/hands, shirt held at both shoulders, Daniel covering LEFT hand/front white swimwear and RIGHT arm/knee/shin scuffs retained qualitatively, Spike opaque drawstring shorts/shoes. Thin waist/leg-opening lines reintroduced by MODEL01 and remain in this available proposal; attempted targeted02 correction was OUTPUT-MODERATION-BLOCKED with no returned image, no retry. Feet tightly touch lower native canvas boundary. No calibrated identity/hidden anatomy/pixel likeness claim. Original alpha preserved including native partially transparent edge/low-alpha speckle, no threshold/retouch. This is a new independent group, not a whole-page composition or exact extraction.",
+  "native_bytes_exact_to_returned": true,
+  "native_alpha_pixel_edit_resampling_headpaste": false,
+  "setup_copy_retained": "04_objects/daniel/foglar/P10W6-Daniel-Spike-isolated-shirt-contact-QA-native01.png",
+  "setup_copy_sha256": "7ec527c022b3e880fbf32538362d3c16f8bdd5703c6bae9c181d922958363e67",
+  "proposal": true,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

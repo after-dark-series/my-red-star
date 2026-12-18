@@ -1,0 +1,103 @@
+{
+  "task": "P32W2-shoulder-bra-remnant-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Ještě tam je zbytek podprsenky těsně pod ramenem Daniela",
+  "interpretation": "Remove only the short angled bra remnant and short straight fringe directly below Daniel upper arm, above original breast curve. Original curve, shading, arm contours and right elbow exact to LOCAL22. This continues the last shown unplaced LOCAL22; latest own15 migrated current reader remains exact, with no new identity migration, activation or anatomy reconstruction.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py; continuous white255 source-width strokes with body protection",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+  "actual_LOCAL_parent_sha256": "91c60caa71d83bc986d9a1bf432ee56b2dcf41f3e8b14bcb321c353b79305ae5",
+  "output": "03_composition/foglar/032_033/P32W2-next-shoulder-bra-remnant-clean-LOCAL23.png",
+  "sha256": "27e30e7ff7cb5b184ed41a85654e01695f1adb641cdf8b54e4f4c843f082aaa4",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-shoulder-bra-remnant-local-2026-12-17/output-LOCAL23-final02.png",
+  "recipe": "00_draft/archive/P32W2-shoulder-bra-remnant-local-2026-12-17/recipe02.json",
+  "effective_mask": "00_draft/archive/P32W2-shoulder-bra-remnant-local-2026-12-17/effective02-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+      "sha256": "91c60caa71d83bc986d9a1bf432ee56b2dcf41f3e8b14bcb321c353b79305ae5",
+      "role": "actual LOCAL parent/render view: neutral native whole LOCAL22 at1:1; no new model references"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-shoulder-bra-remnant-local-2026-12-17/target02-L.png",
+      "sha256": "cb363b2a02f5a13660ff0fb1886df78670a0e1cd4bc4e685b7fa008557d6c9c8",
+      "role": "continuous native source-width target stroke geometry, small shoulder bra-remnant region"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-shoulder-bra-remnant-local-2026-12-17/protect02-L.png",
+      "sha256": "518b4830d531dea4d8f15f4e15de9fb7561ebb4e6f03db3f5a8e7ad3ae77adca",
+      "role": "original breast curve/shading, elbow, outer torso and background protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-confirmed-under-arm-lines-clean-LOCAL22.png",
+      "sha256": "91c60caa71d83bc986d9a1bf432ee56b2dcf41f3e8b14bcb321c353b79305ae5",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 2,
+  "internal_QA_outputs": [
+    "output-LOCAL23-01.png: part of short angled stroke remained; unpublished QA"
+  ],
+  "selected_final_operation": "recipe02 from pristine LOCAL22, not prior QA output",
+  "changed_pixels": 65,
+  "changed_bbox": [
+    805,
+    403,
+    819,
+    422
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "source_already_neutral_white": true,
+  "new_global_color_operation": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "original_breast_curve_and_shading_exact": true,
+  "curve_preservation_native_ROIs": [
+    [
+      775,
+      422,
+      850,
+      450
+    ],
+    [
+      814,
+      421,
+      850,
+      422
+    ],
+    [
+      900,
+      430,
+      982,
+      515
+    ]
+  ],
+  "visual_QA": "Native enlarged before/after inspected: short isolated angled garment stroke and exposed straight fringe above breast curve removed. Full original breast curve/shading, arm borders and prior right-elbow cleanup retained exactly to22.65 changed pixels bbox805,403–819,422. White255 neutral source, no global color operation or resampling.2actualLOCALerasures01internalQA02selected from pristine22;0MODEL."
+}

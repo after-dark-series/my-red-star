@@ -1,0 +1,66 @@
+{
+  "operation": "LOCAL current illustrated composition blueprint assembled through XML renderer from four explicitly selected independent drawings",
+  "new_MODEL_calls": 0,
+  "technical_XML_assembly_operations": 1,
+  "actual_inputs": [
+    {
+      "subject": "backgrounds",
+      "source": "04_objects/backgrounds/foglar/p16w1-backgrounds-130.png",
+      "sha256": "229a5fcd5d81df8f0db3de5854f7465e6618712f9ff246b27fb8e5c89870313b",
+      "whole_transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "native_source_pixels_unchanged": true
+    },
+    {
+      "subject": "petra",
+      "source": "04_objects/petra/foglar/p16w1-petra-100.png",
+      "sha256": "a063ea1663a2cdd0423ec80a447dfcffe61f840d835940e6bfaafebca603e132",
+      "whole_transform": {
+        "x": 870,
+        "y": 0,
+        "scale": 0.58,
+        "rotation": 0,
+        "clip_y1": 588
+      },
+      "native_source_pixels_unchanged": true
+    },
+    {
+      "subject": "daniel",
+      "source": "04_objects/daniel/foglar/p16w1-daniel-60.png",
+      "sha256": "9d4898f71c9eabca9aabeb9084372b8d4835d668a0a798a5938e5825f244650e",
+      "whole_transform": {
+        "x": -55,
+        "y": 145,
+        "scale": 0.84,
+        "rotation": 12
+      },
+      "native_source_pixels_unchanged": true
+    },
+    {
+      "subject": "nurse",
+      "source": "04_objects/nurse/foglar/p16w1-nurse-100.png",
+      "sha256": "c8abfac2ee392da709fec8e04f5b8192d4ea721499552db153aae56c546342b2",
+      "whole_transform": {
+        "x": 354,
+        "y": -60,
+        "scale": 0.9,
+        "rotation": -15
+      },
+      "native_source_pixels_unchanged": true
+    }
+  ],
+  "output": "03_composition/storyboard/016/p16w1-daniel-petra-nurse-130.png",
+  "sha256": "e32b9b94fea0c26db18cc7f42c201ee8abda0b622cf74ba81b21cf98e0b77cf7",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "no_new_person_drawing_or_native_pixel_edit": true,
+  "no_frame_lettering_or_paper_filter": true,
+  "no_fictitious_MODEL_ancestry": true,
+  "no_600PPI_reserve_claim": true
+}

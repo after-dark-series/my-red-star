@@ -1,0 +1,12 @@
+$kind: http-request
+name: 108 storyboard-delete
+description: Vrstvy storyboard. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/storyboard/image'
+method: DELETE
+order: 108000
+queryParams:
+- key: key
+  value: P12W3-composition
+- key: revision
+  value: '{{revision}}'

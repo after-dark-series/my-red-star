@@ -1,0 +1,103 @@
+{
+  "task": "P11W6-shirt-only-continuity-2026-12-17",
+  "window": "P11W6",
+  "author_exact": "lubomirs-macbook-air.tail9b53ab.ts.net:8770/mac/page/11/window/6 co se tady sakra stalo, Daniel byl pod košeli původně nahy",
+  "operation": "builtin whole-scene EDIT correct costume regression: no Daniel white undershirt/briefs, same open checked shirt and fully covered lap",
+  "actual_MODEL_parent": "03_composition/foglar/010_011/P11W6-story-canon-fix-native01.png",
+  "original_wardrobe_context": "03_composition/foglar/010_011/P10W6-pair05-approved-original-scene-five-view-LOCAL01.png",
+  "prompt": "prompts/P11W6-shirt-only-continuity-2026-12-17/01-restore-original-shirt-only-covered-lap.txt",
+  "prompt_sha256": "affc8608d705d0972480b92b736fac35ca5699352e23ce8d27d4849ec937c618",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/010_011/P11W6-story-canon-fix-native01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11W6-shirt-only-continuity-2026-12-17/inputs/01-1-P11W6-story-canon-fix-native01.png",
+      "sha256": "e3eaae19714e60b0c8bdeaacdc97afe6e9d8ec20d7c4c33d08b9ede659251ba3",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 2952427,
+      "role": "ACTUAL EDIT PARENT: current whole1254square panel, same people/heads/poses/room and framing; incorrect extra white Daniel undershirt/briefs must be corrected",
+      "native_components": 1
+    },
+    {
+      "index": 2,
+      "logical_path": "03_composition/foglar/010_011/P10W6-pair05-approved-original-scene-five-view-LOCAL01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11W6-shirt-only-continuity-2026-12-17/inputs/01-2-P10W6-pair05-approved-original-scene-five-view-LOCAL01.png",
+      "sha256": "3f0d0021e9bc9ba157bedb58db548a9ef28c40cf619518087a8605ea342d7e56",
+      "native_size": [
+        758,
+        758
+      ],
+      "bytes": 656177,
+      "role": "Historical author-used approved05 ORIGINAL WARDROBE AND LAP OCCLUSION context ONLY: bare under open checked shirt, cleanLEFT hand and opaque central shirt cloth cover lap; not a new identity/camera or actual parent",
+      "native_components": 5
+    },
+    {
+      "index": 3,
+      "logical_path": "cache/codex/P7W1-vs-tent-ink-study-2026-12-10/current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11W6-shirt-only-continuity-2026-12-17/inputs/01-3-current-Daniel-Petra-Spike-whole-and-SAME-heads-native-board.png",
+      "sha256": "57ff7e56a2c97f8d2ff3d1116b3409948ef2e874ec6940f9a61c137ae4778a20",
+      "native_size": [
+        1536,
+        1249
+      ],
+      "bytes": 1962154,
+      "role": "Existing FULL approved Cast-four image plus exact SAME D/P/S heads:4actual native raster components, six relevant D/P/S identity appearances; Adela unused/not cast",
+      "native_components": 4
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/workday-refs/foglar/Nurse15-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11W6-shirt-only-continuity-2026-12-17/inputs/01-4-Nurse15-own-whole-SAME-head-native-board01.png",
+      "sha256": "d4de1a7d67cd7acad53aa73cd11e354d31dbe45c4c3f214a78141b81a0a4021e",
+      "native_size": [
+        1352,
+        1616
+      ],
+      "bytes": 1566387,
+      "role": "Existing CURRENT OWN nurse15 WHOLE plus SAME head,2parts; identity only, not a new pose",
+      "native_components": 2
+    },
+    {
+      "index": 5,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P11W6-shirt-only-continuity-2026-12-17/inputs/01-5-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, PRIMARY technique only; no copying its people, action, furniture or tint",
+      "native_components": 1
+    }
+  ],
+  "actual_direct_input_files": 5,
+  "native_components": 13,
+  "working_correction_authorized": true,
+  "exact_new_pixels_author_reviewed": false,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "prior_calls_NOT_recounted": true,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "component_count_definition": "Actual native raster components and original LOCAL operand views: parent1 + original context5views + original shared-board4rasters + nurse2rasters + fullPEN1. Six relevant D/P/S identity appearances are not six raster operands. Prior historical component counts NOT edited or recounted.",
+  "shared_board_recipe": "00_draft/archive/P7W1-vs-tent-ink-study-2026-12-10/native-reference-boards.json",
+  "output": "03_composition/foglar/010_011/P11W6-shirt-only-no-added-underwear-native02.png",
+  "sha256": "4069471b548d75e9c264c3dfc5038cd0e2266c124fc4a53a4e50aa6333d5f374",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-3aa0c78c-0319-486b-bd60-a06353eb128f.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "working-costume-correction-checked-not-author-approved",
+    "observation": "Extra white inner shirt/collar/button placket and white briefs absent. One open large-checked two-pocket shirt, bare ordinary chest/abdomen/navel; own cleanLEFT hand and continuous opaque central checked shirt panel fully occlude lap. OldRIGHT forearm/frontknee/shin scuffs, LEFT/torso clean. Same4own adults/camera/gestures/feet/Spikewhite drawstringshorts/P skirt/N gloves and tools qualitatively retained, wordless native.",
+    "limits": "WholeMODEL edit, not pixel-exact retention of other people/background or calibrated anatomy/likeness. New exact pixels not author approved."
+  }
+}

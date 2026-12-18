@@ -1,0 +1,81 @@
+{
+  "task": "P32W2-brief-edges-local-2026-12-17",
+  "window": "P32W2",
+  "author_exact": "Python skillem Ted opatrně domaz horni a spodní linku slipů",
+  "interpretation": "Local erasure of waistband and leg-opening contour strokes. Optional clarification sent for waist-only vs waistband+leg hems, no reply before execution; stated assumption waistband+leg hems. True body silhouette/contact shadow junctions and internal non-target strokes prioritized/preserved. NewLOCAL16 UNPLACED, current approved06 ACTIVE exact. No invented visual acceptance.",
+  "operation": "LOCAL native RGB erase via cleaning pixel_clean.py, white255 thin continuous strokes, protected original contours",
+  "actual_MODEL_parent": null,
+  "actual_LOCAL_parent": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+  "actual_LOCAL_parent_sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+  "output": "03_composition/foglar/032_033/P32W2-next-brief-edge-clean-LOCAL16.png",
+  "sha256": "a0405d0da87486bb8b6eec2e1f8d3c35658a3ea42ed46083a148dff59af09ca3",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "local_output_file": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-brief-edges-local-2026-12-17/local16-final03.png",
+  "recipe": "00_draft/archive/P32W2-brief-edges-local-2026-12-17/recipe03.json",
+  "effective_mask": "00_draft/archive/P32W2-brief-edges-local-2026-12-17/effective-mask03-L.png",
+  "actual_local_raster_operands": [
+    {
+      "logical_path": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+      "sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+      "role": "actual LOCAL parent/render view: one immutable whole MODEL15, native1:1, no other figure/style boards used by erasure"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-brief-edges-local-2026-12-17/target-waist-and-leg-edges-L.png",
+      "sha256": "d8b7237c1efa6821b0cd27f4d5d4cfe61a8e06f328f1a0037e5e42f22796fa36",
+      "role": "native continuous thin white-stroke target geometry"
+    },
+    {
+      "logical_path": "00_draft/archive/P32W2-brief-edges-local-2026-12-17/protect-body-contours-L.png",
+      "sha256": "0c18a4eb66aca1ab1957272c7069778109faf2e0f87e93d12e6ccecc1a020426",
+      "role": "native body-contour/contact-shadow protection geometry"
+    }
+  ],
+  "actual_render_inventory": [
+    {
+      "source": "03_composition/foglar/032_033/P32W2-next-fresh-own-avatars-sparse-pen-native15.png",
+      "sha256": "29193d74da52af1a73bc6ce17fac934a5c0d1ebe87d88bf4d101947d8b6c9903",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "clip": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "native_grid": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_TTF_operations": [],
+  "actual_model_calls": 0,
+  "actual_LOCAL_erase_operations": 3,
+  "internal_QA_outputs": [
+    "local16-try01.png",
+    "local16-try02.png"
+  ],
+  "selected_final_operation": "recipe03.json from immutable MODEL15 again, not from already edited QA outputs",
+  "changed_pixels": 3138,
+  "changed_bbox": [
+    561,
+    527,
+    788,
+    645
+  ],
+  "RGBA_outside_effective_mask_exact": true,
+  "alpha_exact_everywhere": true,
+  "protected_pixels_exact": true,
+  "source_resampled": false,
+  "new_anatomy_or_headpaste": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "exact_new_pixels_author_reviewed": false,
+  "activation": false,
+  "visual_QA": "Full native and4x-nearest diagnostic inspected. Principal upper waistband/leg hems removed by thin white strokes, genuine body/contact boundary strokes and internal small fold/hatch marks retained. Native body/face/room beyond mask exactly unchanged. Small white erasure strokes on existing nearwhite native surface, no whole-scene recolor."
+}

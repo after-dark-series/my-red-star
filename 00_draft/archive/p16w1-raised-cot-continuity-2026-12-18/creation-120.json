@@ -1,0 +1,57 @@
+{
+  "task": "p16w1-raised-cot-continuity-2026-12-18",
+  "stage": "initial-raised-empty-environment",
+  "tool": "built-in image_gen",
+  "actual_MODEL_calls": 1,
+  "direct_file_uses": 2,
+  "actual_MODEL_parent": "04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+  "actual_input_files": [
+    {
+      "source": "04_objects/backgrounds/storyboard/p16w1-backgrounds-80.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-raised-cot-continuity-2026-12-18/inputs/01-p16w1-backgrounds-80.png",
+      "sha256": "9f13202c4bd98ed3a312f704ce1fae0f58562087e94eef0bd12281053e821b83",
+      "bytes": 1931441,
+      "native_size": [
+        1293,
+        1216
+      ],
+      "role": "OWN actual EMPTY illustrated environment storyboard; camera and room/furniture authority"
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-raised-cot-continuity-2026-12-18/inputs/02-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "FULL original tent_ink; sparse black pen style ONLY"
+    }
+  ],
+  "original_source_image": "/Users/landrisek/.codex/generated_images/01a280b5-b8a0-7573-ab40-d520cb0b29f5/exec-ee185d11-02ea-4d4e-8333-d594313e4d6a.png",
+  "sha256": "d3abfc89030b12b84196678c621adc20b7ef6d97fa35946fccf0da92839ec227",
+  "native_size": [
+    1294,
+    1216
+  ],
+  "mode": "RGB",
+  "native_bytes_immutable": true,
+  "native_edit_resample_headpaste": false,
+  "output": "04_objects/backgrounds/storyboard/p16w1-backgrounds-120.png",
+  "planned_ink_NOT_created": "04_objects/backgrounds/foglar/p16w1-backgrounds-120.png",
+  "working_ink_selected": false,
+  "qualitative_QA": "Legs taller and mattress raised, but observed rear edge aroundy707 rather than targety617; initial trial is actual illustrated input for targeted further raise, not the selected final environment.",
+  "requested_resolution": {
+    "page_dpi": 300.0,
+    "target_ppi": 600.0,
+    "achieved_ppi": 600.0,
+    "factor": 2,
+    "output_px": [
+      2372,
+      2232
+    ],
+    "style": "foglar"
+  },
+  "new_pixels_author_approved": false
+}

@@ -74,6 +74,16 @@ class CompositionTransformTests(TestCase):
         record=json.loads((self.root/new['provenance']['recipe']).read_text());self.assertEqual(record['raster_views'],1);self.assertEqual(record['TTF_operations'],0)
         self.assertEqual(record['source_hashes'][self.source],hashlib.sha256((self.root/self.source).read_bytes()).hexdigest())
 
+    def test_project_without_snapshot_history_can_save_transforms_without_recreating_it(self):
+        self.fixture()
+        self.path.write_bytes(self.path.read_bytes().replace(self.frozen,b''))
+        policy=self.root/'orchestrator/creation-policy.yaml';policy.parent.mkdir(exist_ok=True)
+        policy.write_text('retain_composition_snapshots: false\n')
+        response=self.client.patch(self.url,json=self.body(rotation=5))
+        self.assertEqual(response.status_code,200,response.text)
+        self.assertFalse(list(xml.read(self.path).iter('snapshot')))
+        self.assertEqual(xml.read(self.path).find("render/layer[@key='eli']").get('rotation'),'5')
+
     def test_layers_api_supports_rotation_with_actual_preview_and_persistence(self):
         doc=xml.read(self.path);doc.find('render/layer').set('x','30');doc.find('render/layer').set('y','30');self.path.write_text(xml.serialize(doc));url='/page/1/window/1/layers';before=self.path.read_bytes()
         state=self.client.get(url).json();self.assertEqual(state['layers'][0]['rotation'],0)

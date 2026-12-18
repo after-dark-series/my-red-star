@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "proposal": "03_composition/foglar/020_021/P20W2-Daniel-Adela-white-briefs-native01.png",
+  "sha256": "d5c849044454e3922a40d5cb4e1d94169fecc718814f26be167486a222a1128e",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "source_native_bytes_exact": true,
+  "old_live_page_RGBA_exact": true,
+  "old_render_layer_XML_exact": true,
+  "P20W1_XML_RGBA_exact": true,
+  "old_frozen_RAW_exact": true,
+  "new_MODEL_snapshots": 1,
+  "new_LOCAL_snapshots": 0,
+  "proposal_OFF_BOTH": true,
+  "old03_still_active": true,
+  "scoped_catalog_crossreferences": 2,
+  "global_identity_and_old_catalog_entries_exact": true,
+  "graph_old_nodes_edges_policies_exact": true,
+  "all_graphs_acyclic": true,
+  "full_lineage_validator": {
+    "daniel": {
+      "before": {
+        "valid": false,
+        "error": "Duplicitní note v image"
+      },
+      "now": {
+        "valid": false,
+        "error": "Duplicitní note v image"
+      }
+    },
+    "adela": {
+      "before": {
+        "valid": true,
+        "warnings": [
+          "image-143: obrázek není registrován v katalogu.",
+          "image-148: obrázek není registrován v katalogu.",
+          "image-196: obrázek není registrován v katalogu.",
+          "image-197: obrázek není registrován v katalogu."
+        ]
+      },
+      "now": {
+        "valid": true,
+        "warnings": [
+          "image-143: obrázek není registrován v katalogu.",
+          "image-148: obrázek není registrován v katalogu.",
+          "image-196: obrázek není registrován v katalogu.",
+          "image-197: obrázek není registrován v katalogu.",
+          "p20w2-daniel-adela-briefs-20261215-image2: obrázek není registrován v katalogu.",
+          "p20w2-daniel-adela-briefs-20261215-image3: obrázek není registrován v katalogu."
+        ]
+      }
+    }
+  },
+  "usage_once": {
+    "calls": 1,
+    "direct_file_uses": 5,
+    "token_or_billing_claim": false
+  },
+  "stage_minimum_effective_PPI": 300,
+  "minimum300": "PASS",
+  "reserve600_met": false,
+  "render": "PASS",
+  "print_check": "PASS: 0 failures, 3 existing history warnings",
+  "author_exact_new_pixels_approved": false,
+  "activation": false,
+  "production_print_approved": false,
+  "global_canon_promoted": false,
+  "other_page_external_drift_preserved": {
+    "/Users/landrisek/workspace/my-red-star/02_pages/page23.xml": "6ab74a9ece6e186b2aaa3ed5de54a2bebec5d521d7dd2d9d4f9414af722c18f2"
+  },
+  "proof": "exports/P20W2-Daniel-Adela-briefs-2026-12-15/P20W2-Daniel-Adela-briefs-proposal01.png",
+  "prompt": "prompts/P20W2-Daniel-Adela-briefs-2026-12-15/edit01.txt",
+  "frame_check": "PASS",
+  "browser_verified": "P20W2 Layers shows new candidate card OFF; open read-only enlarged native preview visibly shows Daniel left and Adela white briefs. No visibility toggle/mode mutation.",
+  "browser_deliverable_mark": "Automatic approval declined optional tab retention; omitted, project files remain saved."
+}

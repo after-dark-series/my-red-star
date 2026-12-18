@@ -1,0 +1,72 @@
+{
+  "task": "P9W5-tent-entry-background-2026-12-13",
+  "mode": "built-in image_gen",
+  "author_request": "A Ted pozadí vchodu stanu",
+  "calls": [
+    {
+      "attempt": 1,
+      "prompt": "prompts/P9W5-tent-entry-background-2026-12-13/01-current-tent-entry-background-only.txt",
+      "prompt_file_sha256": "76c37a16662edefddd4acaaaeea16373cfa4e9962143897a1c020b270d9994c4",
+      "submitted_prompt_sha256": "7b458afcc861d89f799ff7ccabc43b06b84e2725121520e99120fef0531caab5",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8"
+        },
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd"
+        },
+        {
+          "path": "cache/codex/P9W5-Daniel-threequarter-regenerated-2026-12-13/P9W5-new-Daniel-same-nurse-TWO-layers-white.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W5-Daniel-threequarter-regenerated-2026-12-13/P9W5-new-Daniel-same-nurse-TWO-layers-white.png",
+          "sha256": "7fdfb556f2da25a646ace345ac40ba1dada53294c08bea31fca91096b95323d6"
+        }
+      ],
+      "status": "successful-unplaced",
+      "native_output": "cache/codex/P9W5-tent-entry-background-2026-12-13/P9W5-current-tent-entry-background-ONLY-native01.png",
+      "native_sha256": "8bdf9b68d53e6e89e4ff715b1f355dc5e15d6b51176ed5c7cbcaff0697222a21",
+      "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-9f4ad172-7f84-4924-bb10-1502906e3a5c.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "native_pixel_operations": 0,
+      "qa": "Empty same canon tent entry from inside, tall partial canvas entrance left with tied wood/canvas structure and restrained distant camp/conifers. No foreground people/hands/sponge/nude-body silhouettes, no threshold at near waist height, no new furniture or second opening. Continuous quiet canvas behind action. New viewpoint qualitative, not calibrated floorplan projection; native original preserved byteexact."
+    }
+  ],
+  "foreground_task": "prompts/P9W5-Daniel-threequarter-regenerated-2026-12-13/index.json",
+  "fixed_foreground_ORA": "exports/P9W5-Daniel-threequarter-regenerated-2026-12-13/P9W5-new-Daniel-same-nurse-TWO-independent-layers.ora",
+  "foreground_redraw_requested": false,
+  "activation": false,
+  "author_art_approval": false,
+  "page_placement_selected": false,
+  "production_print_approval": false,
+  "actual_calls": 1,
+  "actual_direct_image_uses": 3,
+  "final_native": "cache/codex/P9W5-tent-entry-background-2026-12-13/P9W5-current-tent-entry-background-ONLY-native01.png",
+  "review_status": "UNPLACED new empty tent entry background behind exact two current actor layers; three editable layers pending review",
+  "native_export": "exports/P9W5-tent-entry-background-2026-12-13/P9W5-current-tent-entry-background-ONLY-native01.png",
+  "white_export": "exports/P9W5-tent-entry-background-2026-12-13/P9W5-tent-entry-background-white-PythonLOCAL01.png",
+  "final_preview": "cache/codex/P9W5-tent-entry-background-2026-12-13/P9W5-tent-entry-THREE-layers-full-preview.png",
+  "review_preview": "cache/codex/P9W5-tent-entry-background-2026-12-13/P9W5-tent-entry-THREE-layers-review.png",
+  "three_layer_ORA": "exports/P9W5-tent-entry-background-2026-12-13/P9W5-tent-entry-Daniel-nurse-THREE-editable-layers.ora",
+  "editor_layer_count": 3,
+  "foreground_model_calls_this_task": 0,
+  "foreground_source_bytes_alpha_transforms_and_order_unchanged": true,
+  "source_native_pixel_operations": 0,
+  "actual_local_white_base_operations": 1,
+  "actual_local_erase_operations": 0,
+  "whitebase_profile": "docs/ink-white-base-profile.json",
+  "whitebase_profile_sha256": "105c969ad8d625d33c5ef8eea31206986257648b3772b9463e52978d3f8be997",
+  "placement": "00_draft/archive/P9W5-tent-entry-background-2026-12-13/placement-final.json",
+  "new_snapshots": 0,
+  "global_canon_changed": false,
+  "effective_ppi": null,
+  "latest_independent_Petra_entry_task": "prompts/P9W5-Petra-entering-independent-2026-12-13/index.json",
+  "Petra_plus_tent_two_layer_ORA": "exports/P9W5-Petra-entering-independent-2026-12-13/P9W5-Petra-entering-and-tent-TWO-editable-layers.ora",
+  "latest_four_layer_ORA": "exports/P9W5-Petra-entering-independent-2026-12-13/P9W5-Petra-tent-Daniel-nurse-FOUR-editable-layers.ora"
+}

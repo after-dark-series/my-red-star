@@ -1,0 +1,65 @@
+{
+  "task": "P32W2-anatomy-canon-2026-12-16",
+  "window": "P32W2",
+  "author_exact": "lubomirs-macbook-air.tail9b53ab.ts.net:8770/mac/page/32/window/2 tohle bych potřeboval aby fyziologicky odpovídali a i svým kanónům a dekompozici po schválení",
+  "operation": "builtin whole-scene EDIT actual current LOCAL03 art-only parent",
+  "actual_MODEL_parent": "03_composition/foglar/020_021/P20W2-approved-people-long-tub-LOCAL03.png",
+  "prompt": "prompts/P32W2-anatomy-canon-2026-12-16/01-whole-scene-edit.txt",
+  "prompt_sha256": "8828251a55b269632238faaac4006b8a1c7882e3280b29b47aa88cfdf6bd8c7a",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "03_composition/foglar/020_021/P20W2-approved-people-long-tub-LOCAL03.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-anatomy-canon-2026-12-16/inputs/01-1-P20W2-approved-people-long-tub-LOCAL03.png",
+      "role": "EDIT TARGET: actual current whole art-only scene, pose/action/location/wardrobe and long-tub continuity; not authority for incorrect physiology or likeness",
+      "sha256": "ad16e556a7971e3224bb8c54a826b32966676e075df1308ef66084146793198c",
+      "bytes": 2667674,
+      "native_size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-anatomy-canon-2026-12-16/inputs/01-2-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "role": "DIRECT current own Daniel WHOLE and SAME head; existing lossless native board, two components; identity/anatomy only, not standing reference pose",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "bytes": 435510,
+      "native_size": [
+        517,
+        1000
+      ]
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-anatomy-canon-2026-12-16/inputs/01-3-CanonA-adela-own-whole-SAME-head-native-board01.png",
+      "role": "DIRECT current own Adela WHOLE and SAME head; existing lossless native board, two components; identity/anatomy only, not clothing or reference pose",
+      "sha256": "d6d94f1e8e8765c3757224e7809baeb8ff60426f2d34b42b3578b06bc4215d79",
+      "bytes": 469896,
+      "native_size": [
+        557,
+        1000
+      ]
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P32W2-anatomy-canon-2026-12-16/inputs/01-4-tent_ink.png",
+      "role": "Full actual original PEN technique only; do not copy characters, setting, props or paper tint",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "actual_direct_input_files": 4,
+  "native_components": 6,
+  "decomposition_authorized_only_after_author_approval": true,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false
+}

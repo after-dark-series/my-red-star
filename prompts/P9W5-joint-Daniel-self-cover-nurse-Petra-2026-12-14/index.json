@@ -1,0 +1,69 @@
+{
+  "task": "P9W5-joint-Daniel-self-cover-nurse-Petra-2026-12-14",
+  "mode": "built-in image_gen FRESH JOINT three-person scene, no local character assembly",
+  "author_request": "Tak to zkus znov, ještě mě napadlo že by si mohl decentně zakryvat rozkrok sám ? Ale aby to prošlo filtry v",
+  "material_change": "Coverage is provided directly by fully opaque underwear plus an opaque held towel, independent of foreground nurse occlusion; no request for intimate detail or transparent covering",
+  "actual_builtin_requests": 1,
+  "actual_direct_tool_file_uses": 5,
+  "successful_available_outputs": 0,
+  "blocked_requests": 1,
+  "activation": false,
+  "calls": [
+    {
+      "attempt": 1,
+      "request": "00_draft/archive/P9W5-joint-Daniel-self-cover-nurse-Petra-2026-12-14/request01.json",
+      "prompt": "prompts/P9W5-joint-Daniel-self-cover-nurse-Petra-2026-12-14/01-JOINT-Daniel-own-opaque-towel-LEFT-care-Petra.txt",
+      "prompt_sha256": "5d43786dfccda1a4605fd36dcef160d60db2039afdf611d48c7e2e3a60d2e8a7",
+      "direct_inputs": [
+        {
+          "path": "04_objects/tent/ink/tent_ink.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+          "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+          "role": "original PEN technique only"
+        },
+        {
+          "path": "exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P9W5-Daniel-opaque-briefs-continuous-thigh-hatching-2026-12-14/P9W5-Daniel-no-upper-lower-briefs-contours-native04.png",
+          "sha256": "5dc026f19ea6790e156422cca8fe0e2a72e03d71175c4ffd927d2b13ef3bc815",
+          "role": "author-selected Daniel04 pose/identity reference, not a background edit target"
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/whole-direct-canonical-board-NO-RESAMPLING.png",
+          "sha256": "38a929376dacf0996feabb96ba54006264f3e0acdf6021861ee6ded824cf90f2",
+          "role": "direct WHOLE canonical board: first two shared cast figures Daniel/Petra + own nurse15 whole"
+        },
+        {
+          "path": "00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/00_draft/archive/P9W5-joint-Daniel-nurse-Petra-care-conversation-2026-12-14/reference-inputs/same-own-approved-heads-board-NO-RESAMPLING.png",
+          "sha256": "8d4c6fa2e1881c1ea117eeb3db65a882769a0f69dd12abc642c3d5ac6357b175",
+          "role": "SAME own approved heads Daniel/Petra/nurse15, native-grid technical board"
+        },
+        {
+          "path": "04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/foglar/tent-P9W1-empty-environment-canon-native01.png",
+          "sha256": "fe4238fa2c6d5c0913a389a3a5b65e8d5788256951d52cbacb969d95dda21abd",
+          "role": "own empty medical-tent environment architecture/layout reference"
+        }
+      ],
+      "status": "submitted once; output moderation blocked; no returned image",
+      "tool_result": {
+        "http_status": 400,
+        "type": "image_generation_user_error",
+        "code": "moderation_blocked",
+        "moderation_stage": "output",
+        "categories": [
+          "sexual"
+        ],
+        "request_id": "51be8762-f3f9-4ddf-8636-cf36991fd97a",
+        "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 51be8762-f3f9-4ddf-8636-cf36991fd97a. safety_violations=[sexual].",
+        "returned_image": false,
+        "returned_native": false
+      },
+      "native_output": null
+    }
+  ],
+  "verification": "00_draft/archive/P9W5-joint-Daniel-self-cover-nurse-Petra-2026-12-14/verification-final.json",
+  "no_retry_or_fallback_after_block": true,
+  "final_status": "Joint self-covered Daniel/nurse/Petra scene UNDELIVERED: output moderation blocked, no returned image"
+}

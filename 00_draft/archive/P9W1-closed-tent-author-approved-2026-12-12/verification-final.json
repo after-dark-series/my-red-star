@@ -1,0 +1,126 @@
+{
+  "status": "author-approved-active",
+  "activation": {
+    "status": "author-approved-active",
+    "page_sha256": "3210897b1f6072e11fb397d71ab8d8d9c577c3db12ae4a257587c5b79eaa4f5f",
+    "source": "03_composition/foglar/008_009/P9W1-original-wide-closed-tent-native01.png",
+    "primary_mode": "layers",
+    "source_native_byteexact": true,
+    "approved_fullpage_RGBA_exact": true,
+    "approved_window_RGBA_exact": true,
+    "Layers_equals_actual_Composition": true,
+    "outside_P9W1_aperture_pixels_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "new_snapshots": 0,
+    "frame_and_both_saveguards": "PASS",
+    "art_effective_ppi": 484.8284960422164,
+    "global_character_canons_changed": false,
+    "production_print_approved": false
+  },
+  "registration": {
+    "status": "PASS",
+    "catalogs": [
+      {
+        "path": "04_objects/nurse/nurse.yaml",
+        "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P9W1-original-tent-three-cast-soft-abdomen-native01"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/daniel/daniel.yaml",
+        "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P9W1-original-tent-three-cast-soft-abdomen-native01"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/tent/tent.yaml",
+        "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P9W1-original-tent-three-cast-soft-abdomen-native01"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/petra/petra.yaml",
+        "added_shared_entry": "P9W1-original-wide-closed-tent-native01",
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P9W1-original-tent-three-cast-soft-abdomen-native01"
+          ]
+        ]
+      },
+      {
+        "path": "04_objects/bublina/bublina.yaml",
+        "added_shared_entry": null,
+        "retired_current_use_flags": [
+          [
+            "foglar",
+            "P9W1-original-tent-nurse-speech-geometric01"
+          ]
+        ]
+      }
+    ],
+    "new_lettering_sources": 0,
+    "original_speech_thought_sources_reused": true,
+    "global_catalog_fields_and_character_masters_exact": true,
+    "actual_upstream_calls_registered": 1,
+    "lineage_added": {
+      "evidence": 3,
+      "nodes": 4,
+      "edges": 8
+    },
+    "lineage_warnings": [],
+    "old_lineage_roots_and_policy_exact": true,
+    "new_model_calls": 0,
+    "new_image_input_uses": 0,
+    "global_usage_recounted": false,
+    "post_registration_main_layer_correction": {
+      "from_layer": "P9W1-approved-white-lettering-roof",
+      "to_layer": "P9W1-approved-original-wide-closed-tent-whole01",
+      "catalogs": [
+        "04_objects/daniel/daniel.yaml",
+        "04_objects/petra/petra.yaml",
+        "04_objects/nurse/nurse.yaml",
+        "04_objects/tent/tent.yaml"
+      ],
+      "approval_hash_bound_lineage_record": "P9W1-closed-tent-approved-20261212-approval"
+    }
+  },
+  "http_proof": [
+    {
+      "url": "http://127.0.0.1:8770/page/9?format=png&max_size=0",
+      "status": 200,
+      "content_type": "image/png",
+      "sha256": "8ff048a59bd76c60bfee3c59d4c1867c12868186f6184366a02873c7fecb8ee0",
+      "print_RGBA_exact": true
+    },
+    {
+      "url": "http://127.0.0.1:8770/mac/page/9/window/1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "825b7a4aa17c5f1c2013352b6a827c7553fb9056e36e6dd6b36e95b4ace0147f"
+    }
+  ],
+  "post_save_main_layer_metadata_correction": "00_draft/archive/P9W1-closed-tent-author-approved-2026-12-12/activation-metadata-correction.json",
+  "new_model_calls": 0,
+  "new_image_input_uses": 0,
+  "usage_recounted": false,
+  "other_windows_pages_layout_and_old_frozen_sources_preserved": true,
+  "pending_Film_C7_8_not_activated": true,
+  "original_speech_thought_three_circle_sources_preserved": true,
+  "new_lettering_sources": 0,
+  "new_snapshots": 0,
+  "global_character_canons_changed": false,
+  "production_print_approved": false
+}

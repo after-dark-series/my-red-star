@@ -1,0 +1,18 @@
+{
+  "status": "local-tool-argument-validation-no-API-call",
+  "error": "referenced_image_paths must contain at most 5 paths",
+  "actual_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná identity-preserve editace prvního obrázku pro My Red Star, P10W6. Všechny postavy jsou fiktivní dospělí ve věku18 let; jde o nesexualizovanou scénu běžného ošetřování. Druhý obrázek je platný společný kánon: Daniel první zleva, Petra druhá zleva; vlastní hlavové reference mají přednost pro tvář a účes. Přiložený tent_ink určuje pouze techniku pera. Poslední obrázek je současný náhled okna pro registraci a kontakty.\n\nCelá spojená trojice zůstane jediným transparentním objektem. Petra stojí vlevo, Daniel sedí vpravo vpředu v rozepnuté kostkované košili, Spike stojí za ním a oběma rukama mu drží ramena a košili. Uprav jen Petřinu a Danielovu vlastní tvář a vlasy podle jejich samostatných hlav a vlastních členů společného kánonu. Spikeho stávající obličej, krátký účes, strniště, tělo a oblečení zachovej. Všichni mají stejné výrazy, směry pohledů a vzájemné polohy. Zachovej kontakty Spikeho rukou s rameny, Danielovu volnou dolní ruku na stehně, chodidla a všechny oděrky. Poslední aktuální náhled ukazuje platné gesto Petřiny a Danielovy předpažené ruky BEZ ručníku; zachovej současné polohy rukou z tohoto náhledu, nevkládej mezi ně ručník ze starší první předlohy. Žádná sestra, stůl, rám, bublina ani další nábytek v tomto samostatném objektu.\n\nTechnicky: zachovej poměr stran a úplný canvas prvního obrázku 1024×1536 px, včetně původních prázdných okrajů; žádný těsný ořez, posun, změna měřítka uvnitř canvasu, kopírování hlav nebo natažení částí. Požadovaná nativní detailnost nejméně600 PPI při plánované vrstvě, ideálně 2048×3072 px, bez dopočítaného zvětšení. Pravá průhlednost výhradně mimo objekt, uvnitř kůže a bílého oblečení neprůhledná bílá; plná černá kresba, žádné šedé halo, černá výplň kůže ani průsvitné tělo.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W4-approved05-lower-brief-hems-PythonLOCAL12-white-LOCAL01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "/Users/landrisek/workspace/my-red-star/exports/P10-canon-correction-20261215/P10W6-before.png"
+    ],
+    "transparent_background": true
+  },
+  "counted_before_submission_but_reversed_because_no_request_sent": true,
+  "image_returned": false
+}

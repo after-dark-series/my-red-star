@@ -1,0 +1,89 @@
+{
+  "task": "Daniel-storyboard-three-wardrobes-2026-12-18",
+  "variant": "clothed",
+  "key": "default",
+  "tool": "built-in image_gen",
+  "creation": {
+    "version": 1,
+    "kind": "character",
+    "subject": "daniel",
+    "state": "authored",
+    "draft": "Daniel, dospělý18 let, stojí čelně v klidné přirozené póze, obě vlastní paže volně podél těla a obě ruce prázdné. Světlá zapnutá košile s jednou anatomicky levou náprsní kapsou, dlouhé rukávy vyhrnuté k loktům; tmavé kraťasy, pásek a plátěnky. Vlastní tvář, hranaté černé brýle, volné vlny a přirozené měkké tělo podle schváleného20. Staré suché odřeniny jen na viditelné pravé kůži; pod košilí zakryté. Celá postava včetně bot, jednoduchá obrysová kresba s minimem šraf.",
+    "storyboard": {
+      "width": 1024,
+      "height": 1536,
+      "image": "04_objects/daniel/storyboard/Canon-Daniel-shirtless.png",
+      "entities": [
+        {
+          "id": "daniel",
+          "kind": "character",
+          "x": 230,
+          "y": 20,
+          "width": 510,
+          "height": 1500,
+          "pose": "standing",
+          "facing": "front"
+        }
+      ]
+    }
+  },
+  "prompt": "Use case: identity-preserve / simplified illustrated storyboard wardrobe variant.\nMake ONE complete figure of the SAME fictional ADULT male Daniel aged18. Image1 is the selected CURRENT ILLUSTRATED STORYBOARD: preserve its relaxed front standing pose, full-figure framing, complete own limbs and simplified outline drawing level. Image2 is Daniel's exact author-approved OWN20 whole avatar: SOLE face/eyes/glasses/headwaves/ordinary adult body proportions and chest-hair authority. Image3 is his OWN matching canonical wardrobe reference ONLY: use its clothes/footwear, not its heavier interior hatching. Image4 is FULL original tent_ink for economical black pen technique ONLY, no copying other people, poses, scene or paper tint.\nKeep the same OWN20 likeness, intact strong black rectangular glasses, dark loose waves, natural adult head/body ratio and ordinary slim soft-bodied build with soft abdomen and thighs. Both complete own arms down, empty hands, both legs/feet fully visible, same relaxed stance. One coherent whole figure, no pasted parts. Real simplified human contours, broad quiet WHITE body/cloth planes, very few short structural hatches; same clean restrained storyboard level as Image1. No cartoon head, idealized muscles, photorealism, airbrush, cellular mesh or tiled/honeycomb marks. Keep old dry scuffs only on anatomically RIGHT exposed skin, LEFT clean; naturally hide marks beneath opaque clothing, no skin wounds/hair/nipples drawn onto or through fabric. No new injuries or blood. Plain opaque WHITE #FFFFFF background, neutral BLACK/WHITE R=G=B; no cream, sepia, grain or baked paper tint. No other people, scene, props, panels, labels, frame or text. Whole hair-to-both-feet figure with natural margins.\nWARDROBE: same normal outfit as Image3: opaque LIGHT solid cotton button-front collared shirt, buttons closed, exactly ONE pocket on his anatomical LEFT chest, sleeves rolled to elbows. Shirt tucked into same BLACK shorts with belt/buckle, same canvas shoes. Quiet white shirt planes with only a few real fold lines; flat coherent black shorts with a few clean white folds as Image1. Naturally cover chest hair/nipples, RIGHT shoulder and flank scuffs with opaque shirt. Exposed old RIGHT forearm and knee/shin scuffs remain. No wound marks on shirt, extra pocket, pattern, tie, scarf, hat or jacket.\nDRAFT:\nDaniel, dospělý18 let, stojí čelně v klidné přirozené póze, obě vlastní paže volně podél těla a obě ruce prázdné. Světlá zapnutá košile s jednou anatomicky levou náprsní kapsou, dlouhé rukávy vyhrnuté k loktům; tmavé kraťasy, pásek a plátěnky. Vlastní tvář, hranaté černé brýle, volné vlny a přirozené měkké tělo podle schváleného20. Staré suché odřeniny jen na viditelné pravé kůži; pod košilí zakryté. Celá postava včetně bot, jednoduchá obrysová kresba s minimem šraf.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-storyboard-three-wardrobes-2026-12-18/inputs/01-storyboard-Canon-Daniel-shirtless.png",
+      "role": "SELECTED actual simplified illustrated storyboard; full own stance, complete contours, framing and simple drawing level",
+      "sha256": "9cac2136a5781a6dc40df56261078a8a3309a760f60eb0c4a611587d40805c4d",
+      "bytes": 960053,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-storyboard-three-wardrobes-2026-12-18/inputs/02-foglar-Canon-Daniel-shirtless.png",
+      "role": "SOLE exact author-approved OWN20 identity/body/face/hair authority",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/daniel/foglar/Canon-Daniel.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-storyboard-three-wardrobes-2026-12-18/inputs/03-foglar-Canon-Daniel.png",
+      "role": "OWN normal clothing reference ONLY; not the desired interior-hatching density",
+      "sha256": "c13d95666e9974cd8022cc55e07d4a8d7619929b9674c6fa758c2a3522b691ed",
+      "bytes": 1454287,
+      "native_size": [
+        1024,
+        1536
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-storyboard-three-wardrobes-2026-12-18/inputs/05-ink-tent_ink.png",
+      "role": "FULL original pen technique STYLE ONLY, no scene/people/clothes or paper tint borrowing",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "direct_input_files": 4,
+  "native_components": 4,
+  "output": "04_objects/daniel/storyboard/Canon-Daniel.png",
+  "identity_master": "04_objects/daniel/foglar/Canon-Daniel-shirtless.png",
+  "identity_master_sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+  "exact_new_pixels_author_approved": false
+}

@@ -1,3 +1,5 @@
+> Aktuální knihovna a úklid 2026-12-18: viz [Tent — current Foglar library](tent-canon.md). Následující text popisuje dřívější vývoj a původní stránkování. Dříve smazané varianty ani XML snapshoty se z těchto historických odkazů neobnovují.
+
 # Vrstvená ošetřovna
 
 [Otevřít interiér ve frontendu](http://my-red-star.localhost/mac/page/2/window/1/layers?style=foglar).
@@ -12,8 +14,8 @@ stolkem a blízkou plachtou je doplněný prostor.
 |---|---|---|
 | Interiér | Prostor stanu | [P2W1-tent-02](../04_objects/tent/foglar/P2W1-tent-02.png) |
 | Interiér | Židle | [P2W1-zidle-03](../04_objects/zidle/foglar/P2W1-zidle-03.png) |
-| Interiér | Stolek s vybavením | [P2W1-pripravny-stolek](../04_objects/pripravny-stolek/foglar/P2W1-pripravny-stolek.png) |
-| Interiér | Plachta v popředí | [P2W1-plachta](../04_objects/plachta/foglar/P2W1-plachta.png) |
+| Interiér | Stolek s vybavením | [P2W1-pripravny-stolek](../04_objects/tabel/foglar/p8w1-tabel-02.png) |
+| Interiér | Plachta v popředí | [P2W1-plachta](../04_objects/plachta/foglar/p8w1-plachta-02.png) |
 | Exteriér | Prostor stanu | [P1W1-tent](../04_objects/tent/foglar/P1W1-tent.png) |
 | Exteriér | Židle uvnitř | [P1W1-zidle](../04_objects/zidle/foglar/P1W1-zidle.png) |
 | Exteriér | Stolek s vybavením | [P1W1-pripravny-stolek](../04_objects/pripravny-stolek/foglar/P1W1-pripravny-stolek.png) |
@@ -91,7 +93,7 @@ kontakty postav s těmito rekvizitami patří do společného objektu Daniel.
 Původní stan s lehátkem, židle a přední plachta používají přesně transformy
 P2W4 posunuté o jeden sloupec doleva. Nábytek se znovu negeneroval.
 [Nový závěs](../04_objects/tent/foglar/P3W2-tent-03.png) je samostatný průhledný
-překryv; [varianta stolku](../04_objects/pripravny-stolek/foglar/P3W2-pripravny-stolek-03.png)
+překryv; [varianta stolku](../04_objects/tabel/foglar/p11w1-tabel.png)
 má odebraný džbán a zůstává na původním místě. [Figurální objekt Daniel](../04_objects/daniel/foglar/P3W2-daniel-03.png)
 zachovává všechny čtyři postavy a jejich kontaktní rekvizity pohromadě, bez
 stanové kulisy a nábytku. Nativní plátno 1294 × 1216 px je převzaté bez

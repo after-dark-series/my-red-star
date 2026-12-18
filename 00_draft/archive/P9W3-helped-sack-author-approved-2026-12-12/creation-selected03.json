@@ -1,0 +1,69 @@
+{
+  "attempt": 3,
+  "status": "successful-unplaced",
+  "prompt": "prompts/P9W3-outside-tent-ink-2026-12-12/03-right-bench-Spike-helps-hold-soft-sack.txt",
+  "submitted_prompt_sha256": "079cede885367c3c812c56167cb32d5e44e5ff51594f94713fb84b088eabe230",
+  "direct_inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Actual original PRIMARY PEN only"
+    },
+    {
+      "path": "cache/codex/P9W3-outside-tent-ink-2026-12-12/P9W3-right-bench-bin-new-dialogue-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/cache/codex/P9W3-outside-tent-ink-2026-12-12/P9W3-right-bench-bin-new-dialogue-native02.png",
+      "sha256": "31710d3f13651999cbb7bcd2d5de4dd216590b9dcfd63db630838c01a836f719",
+      "native_size": [
+        1294,
+        1216
+      ],
+      "role": "Exact latest native02 whole EDIT TARGET: preserve corrected right bench, tent/camera, whole own cast and head placement; replace pointing/bin action only with helped open soft sack"
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "role": "Own current WHOLE Petra and Spike only; Daniel and Adela offstage"
+    },
+    {
+      "path": "04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/petra/foglar/petra-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "25bd268556f320c48cd369669fb6f4d53360103b1c59145d7b81132121e253b2",
+      "native_size": [
+        166,
+        184
+      ],
+      "role": "DIRECT exact SAME own Petra head"
+    },
+    {
+      "path": "04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/spike/foglar/spike-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "0ef12bb6b6a477e18b97c97ccaba40e878e0cb5b0ba40d439c53b157d924658d",
+      "native_size": [
+        185,
+        201
+      ],
+      "role": "DIRECT exact SAME own Spike head"
+    }
+  ],
+  "intent": "Restore original helped soft sack interaction while preserving latest corrected RIGHT bench/camera and last new dialogue. Petra holds/places all three empty ruined garments with both hands, Spike holds two different upper sack rim edges with both hands. No rigid bin or pointing/dumping gesture.",
+  "native_output": "cache/codex/P9W3-outside-tent-ink-2026-12-12/P9W3-right-bench-Spike-helps-hold-soft-sack-native03.png",
+  "source_file": "/Users/landrisek/.codex/generated_images/01a26bec-1de9-7391-9dd1-8d7f90f8cac9/exec-d16ef17b-6b44-47a5-8699-3686e55a6915.png",
+  "native_sha256": "8dc5f75397926b839fdb10b9aa1b6175b60212cbe73ce23f7374e5122d64ae28",
+  "native_size": [
+    1293,
+    1216
+  ],
+  "mode": "RGB",
+  "native_pixel_alpha_operations": 0,
+  "qa": "Own Petra LEFT leans naturally forward, both own bare hands hold different portions of the three empty torn garments into sack; own Spike RIGHT seated on retained right bench, both bare hands visibly grip different folded-rim edges of ONE soft canvas sack, grounded folded bottom. No metal bin, pointing or dumping from Spike. All four shoes visible. Heads and other regenerated pixels vary, no pixelidentity or calibrated geometry/likeness claim. No baked lettering/frame."
+}

@@ -1,0 +1,72 @@
+{
+  "task": "Daniel-observed-ink-frontal-2026-12-09",
+  "date": "2026-12-09",
+  "status": "requested",
+  "actual_builtin_calls": 1,
+  "actual_direct_input_uses": 4,
+  "call_id": "Daniel-observed-ink-frontal-2026-12-09-call01",
+  "inputs": [
+    {
+      "path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "FULL original pen/observed light-and-anatomy authority only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3391704
+    },
+    {
+      "path": "04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-P8face-glasses-tent-ink-head-canon-proposal-native01.png",
+      "role": "EXACT selected HEAD01 likeness and hair volume; rendering translation, not master change",
+      "sha256": "0fbb8456acc9ca1419c25f7e509c00ac7518ced5df63928edf8346e07a2fa3ec",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "bytes": 1486527
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-approved-head01-old15-HEADLESS-body-native01.png",
+      "role": "native HEADLESS approved BODY15 only",
+      "sha256": "d9f701e1bf2905ce9f54c61cba0bb5937c9d269d10a0fb9fe47e8bd94c6e30b9",
+      "native_size": [
+        1024,
+        1236
+      ],
+      "mode": "RGBA",
+      "bytes": 1028836
+    },
+    {
+      "path": "04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Daniel-P8-new-canon-old15-HEADLESS-wardrobe-body-native01.png",
+      "role": "native HEADLESS approved CLOTHED15 wardrobe only",
+      "sha256": "add918ae3be349e14a7bfaf0b62101b30b9ebc740a171475e7a09898aba41af4",
+      "native_size": [
+        1024,
+        1206
+      ],
+      "mode": "RGBA",
+      "bytes": 1147679
+    }
+  ],
+  "prompt": "prompts/Daniel-observed-ink-frontal-2026-12-09/01-observed-ink-frontal.txt",
+  "prompt_file_sha256": "e579b047c0a60f1ef9c809df69fe8b096cd27c3394541d37a09840396e493cec",
+  "submitted_prompt_sha256": "f50cd989d933a2eadb1714797795da6424bad5407af278027ed9f507b7d7d298",
+  "expected_output": "04_objects/daniel/foglar/daniel-head01-observed-ink-frontal-proposal-native01.png",
+  "transparent_background": false,
+  "author_feedback": {
+    "prior_frontal_proposal": "Generic cartoon-like figure; target feels like a black-and-white photograph interpreted by an imperfect steel-nib hand, variable pressure and small incidental drawing accidents.",
+    "interpretation": "Observed human anatomy/light/weight and irregular specific ink rendering; selected HEAD01 stays likeness authority. New rendering is unplaced, no current canon promotion.",
+    "source": "current user message 2026-12-09"
+  },
+  "no_prior_scene_or_avatar_output_input": true,
+  "master_changes": false,
+  "author_approved_new_pixels": false,
+  "unplaced": true
+}

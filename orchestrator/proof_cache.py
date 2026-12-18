@@ -32,9 +32,14 @@ def _dependencies(root, page):
     names = {node.get(attr) for node in page.iter()
              for attr in ('image', 'compositionSource') if node.get(attr)}
     fonts = {node.get('font') for node in page.iter() if node.get('font')}
+    from render.paper import CONFIG
+    names.add(CONFIG)
+    from render.filmstrip import CONFIG as FRAME_CONFIG
+    names.add(FRAME_CONFIG)
     result = []
     for name in sorted(names | fonts):
-        path = Path(name) if name in fonts and Path(name).is_absolute() else xml.confined(root, name)
+        from render.assets import resolve
+        path = Path(name) if name in fonts and Path(name).is_absolute() else resolve(root, name)
         try:
             stat = path.stat()
             stamp = stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size, stat.st_ino
@@ -65,7 +70,9 @@ def page_proof(root, path, document):
         try:
             renderer.ROOT = root
             dpi = float(page.get('dpi', '300'))
-            with api.Page(size=(int(page.get('width')), int(page.get('height'))), dpi=dpi) as canvas:
+            from render.filmstrip import windows
+            with api.Page(size=(int(page.get('width')), int(page.get('height'))), dpi=dpi,
+                          frame_windows=windows(page,path)) as canvas:
                 for item in snapshots:
                     canvas.draw(item['object'])
             image = canvas.canvas

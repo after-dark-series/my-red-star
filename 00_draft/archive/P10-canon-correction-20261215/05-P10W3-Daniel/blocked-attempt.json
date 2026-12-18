@@ -1,0 +1,86 @@
+{
+  "id": "05-P10W3-Daniel",
+  "tool": "built-in image_gen",
+  "completed_utc": "2026-12-15T11:50:41.746104+00:00",
+  "exact_submitted_arguments": {
+    "prompt": "Kresli fotograficky věrohodného člověka přímo podle rukopisu `tent_ink.png`, jemnou, nepravidelnou a místy přerušenou konturou. Objem vytvářej hrubšími, nestejnoměrně seskupenými šrafami a několika výraznými černými stíny, s velkými bílými plochami a minimem drobných detailů. Zachovej přirozené asymetrie, proměnlivý přítlak a drobná zaváhání pera.\n\nPřesná identity-preserve editace prvního obrázku pro My Red Star, P10W3. Všechny postavy jsou fiktivní dospělí ve věku18 let; jde o nesexualizovanou scénu běžného ošetřování. Druhý obrázek je platný společný kánon: Daniel první zleva, Petra druhá zleva; vlastní hlavové reference mají přednost pro tvář a účes. Přiložený tent_ink určuje pouze techniku pera. Poslední obrázek je současný náhled okna pro registraci a kontakty.\n\nPřesná editace celého stávajícího pohledu přímo shora. Daniel leží vodorovně přes obraz, hlava na polštáři vlevo a nohy vpravo, obě kolena pokrčená. Dívá se přímo vzhůru ke stropu; neměň úhel hlavy ani výraz. Oprav pouze jeho vlastní tvář, obdélníkové černé brýle a nepravidelné volné tmavé vlasy podle aktuálního Daniela; několik větších černých hmot místo lesklých opakovaných loken. Zachovej celý současný canvas, lehátko, polštář, truhlu, podlahu, stěnu stanu, všechny polohy těla a oděrky. Nepřidávej nové postavy ani žádné anatomické podrobnosti.\n\nTechnicky: zachovej poměr stran a úplný canvas prvního obrázku 1536×1024 px, včetně původních prázdných okrajů; žádný těsný ořez, posun, změna měřítka uvnitř canvasu, kopírování hlav nebo natažení částí. Požadovaná nativní detailnost nejméně600 PPI při plánované vrstvě, ideálně 3072×2048 px, bez dopočítaného zvětšení. Neprůhledné bílé pozadí a černá kresba jako v prvním obrázku.",
+    "referenced_image_paths": [
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W3-Daniel-overhead-cleaned04-byteexact-Layers-alias01-white-base-LOCAL01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "/Users/landrisek/workspace/my-red-star/exports/P10-canon-correction-20261215/P10W3-before.png"
+    ],
+    "transparent_background": false
+  },
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/daniel/foglar/P7W3-Daniel-overhead-cleaned04-byteexact-Layers-alias01-white-base-LOCAL01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/P7W3-Daniel-overhead-cleaned04-byteexact-Layers-alias01-white-base-LOCAL01.png",
+      "sha256": "1ce39defa7a1d0b49dde5bb01083411f619735dd1fffbe17623dc7dbfed4a6dd",
+      "bytes": 1094243,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "EDIT TARGET: exact existing whole native PNG, geometry and registration"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/workday-refs/foglar/Cast-four-Daniel-shirtless-tent-ink-proposal-native02.png",
+      "sha256": "27a680c295e63747d35f0e3d5fb1941f112e2d33b5e47fb70f00cd5916d3336f",
+      "bytes": 2122848,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "DIRECT current whole own visual canon: Daniel FIRST LEFT, Petra SECOND LEFT; other members not added"
+    },
+    {
+      "index": 3,
+      "logical_path": "04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/daniel-shared-photo-tent-ink-author-approved-head-native01.png",
+      "sha256": "97687916c4c3dcdf57bd25f115c3e8dabe5efd37c70455b9606b22d04fab998e",
+      "bytes": 44080,
+      "size": [
+        155,
+        183
+      ],
+      "role": "DIRECT own canonical face/head/hair"
+    },
+    {
+      "index": 4,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "size": [
+        1536,
+        1024
+      ],
+      "role": "Actual pen TECHNIQUE ONLY: no copying faces, arrangement or paper tint"
+    },
+    {
+      "index": 5,
+      "logical_path": "exports/P10-canon-correction-20261215/P10W3-before.png",
+      "actual_path": "/Users/landrisek/workspace/my-red-star/exports/P10-canon-correction-20261215/P10W3-before.png",
+      "sha256": "9290d2fe279452fed540a926ee5e57bcaf7dff8bc71619a9972d97218055643f",
+      "bytes": 679865,
+      "size": [
+        758,
+        713
+      ],
+      "role": "Current page window ONLY for placement/contact/occlusion context; other layers are not newly depicted"
+    }
+  ],
+  "prompt_file": "prompts/P10-canon-correction-20261215/05-P10W3-Daniel.txt",
+  "prompt_sha256": "72ae5ce9e08d56cd2050e84fcc8e63f54fb9f7800fc2ec8fb049d809ef09fb6d",
+  "source_page_before_sha256": "4d5622904ce822ce599451782ae7dab8cd5a2001aeb00481d5f838ba210d9887",
+  "image_usage_counted_before_request": true,
+  "billing_and_tokens": "not returned; no invented totals",
+  "status": "moderation-blocked-no-output",
+  "request_id": "fdd275ac-3c44-4b0a-a257-6879ef52b21c",
+  "error": "Tool output moderation: sexual; no returned image, no altered-prompt retry."
+}

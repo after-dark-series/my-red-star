@@ -1,0 +1,62 @@
+{
+  "task": "p18w2-marked-tip-remove-2026-12-18",
+  "prompt": "Use case: precise-object-edit. Image1 is the actual current illustrated Daniel storyboard, the EDIT TARGET. Image2 is full original tent_ink black-pen style only. Image3 is his OWN adult18 canonical identity only, not a wardrobe or standing pose reference.\nONE TINY GARMENT CORRECTION: remove ONLY the unwanted dangling pointed extension of the IMAGE-LEFT lower shirt front next to the visible knee, below the left hand resting on the clothed lap. The author has circled exactly this extra point. In the logical1254x1254 reference, it is the triangular button-placket extension with tip at approximately(558,826), within x520..650/y740..855. It is the SMALL POINT ON THE IMAGE-LEFT OF THE LAP, not the opposite overlapping front under the hand. Shorten this little dangling corner: the ordinary local shirt edge should end smoothly and shortly around y775..790, blending into the existing folded overlap, rather than forming a long downward pointed bib beside the knee. Remove the free-hanging surplus tip and its extra enclosing hem/placket lines. Do not shift the correction to the rest of the lap or another shirt corner.\nKeep the rest of the shirt exactly as drawn: all upper plaid pattern/pockets/sleeves, two real front plackets, and the other existing front overlap UNDER the same resting left hand. RETAIN THE EXISTING OPAQUE LAP COVERAGE; this request does not remove that covering. No undressing, no added body detail, no anatomy under clothing shown. Where the small free-hanging tip is removed, only the existing empty surroundings/seat gap beside the knee remains; do not invent skin or redraw a thigh. Same exact seated adult face20/glasses/waves, gaze/mouth, chest, abdomen, BOTH owned hands/arms, legs and bare feet. Same scuffs, natural proportions and exact canvas registration. NO body/hand/face changes, no new garment, scene, furniture, text, markers, arrows or red circle.\nSparse BLACK tent_ink pen, opaque white figure interiors and WHITE surroundings. PIXEL CONTRACT: logical reference grid1254x1254px. Requested actual native PNG2508x2508px/square1:1/600PPI in the planned placement. Preserve full canvas, no crop, zoom, normalization or new margins. Required native details generated directly, never upscale or resample a smaller raster. Actual returned dimensions and effectivePPI measured separately.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-40.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-marked-tip-remove-2026-12-18/inputs/c888194736dc-p18w2-daniel-40.png",
+      "role": "actual-own-real-storyboard-edit-target",
+      "sha256": "c888194736dccf1773ea55be870126eed314ed2a5d185c58a3f1cf400d7beee9",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1683193
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-marked-tip-remove-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-pen-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-marked-tip-remove-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "own-current-adult20-canon",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": false,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "approved_target_marker": "exports/reviews/p18w2-circle-shirt-tip-2026-12-18/annotation.json",
+  "marker_native_bounds": [
+    517.3333333333,
+    737.3333333333,
+    653.3333333333,
+    857.3333333333
+  ],
+  "actual_model_calls": 1,
+  "actual_native_file_uses": 3,
+  "returned_native_px": [
+    1254,
+    1254
+  ],
+  "native_sha256": "858916a274b20135cc2f4716cdcf167d3db0bd6ae63da4fec972f151d6f672ca",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a288db-cafd-75f0-8cfa-f8437e63668b/exec-9dc47514-41d9-4c8a-96b7-5bb602ef205e.png",
+  "selected": false,
+  "quality_reason": "The image-left narrow placket tip at558,826 remains; opposite lower front was shortened. No page or native-library publication."
+}

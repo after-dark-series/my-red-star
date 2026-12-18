@@ -1,0 +1,119 @@
+{
+  "status": "active",
+  "page": "02_pages/page9.xml",
+  "window": "P9W2",
+  "canonical_identity": "Petra03",
+  "resolves_prior_finding": "exports/Petra-canon-audit-2026-12-08/findings.json: P9W2",
+  "changes": [
+    "dark A-line skirt",
+    "Pioneer neckerchief",
+    "no towel",
+    "both own hands empty, right down/left near hip"
+  ],
+  "generation": {
+    "actual_builtin_calls": 1,
+    "actual_image_inputs": 4,
+    "old_people_scene_inputs": 0,
+    "native_raw_immutable": true,
+    "once_only_white_base": true,
+    "alpha_exact": true,
+    "master_sha256_exact": true
+  },
+  "retained_original_art": {
+    "native_RGB_exact": true,
+    "native_grid_exact": true,
+    "source": "03_composition/foglar/006_007/P6W2-02.png",
+    "registered_view": "04_objects/backgrounds/foglar/P9W2-retained-room-cast-without-old-Petra-towel-native-view-LOCAL02.png",
+    "mask": "05_masks/petra/foglar/P9W2-old-Petra-towel-aperture-LOCAL02.png",
+    "recipe": "00_draft/archive/P9W2-Petra-canon-skirt-no-towel-2026-12-08/retained-native-view02.json",
+    "nurse_byteidentical_native_alias": "04_objects/nurse/foglar/P9W2-approved-nurse14-native-grid-alias-LOCAL01.png",
+    "nurse_alias_record": "00_draft/archive/P9W2-Petra-canon-skirt-no-towel-2026-12-08/nurse-native-alias01.json"
+  },
+  "placement": "00_draft/archive/P9W2-Petra-canon-skirt-no-towel-2026-12-08/placement01.json",
+  "activation": {
+    "page": "02_pages/page9.xml",
+    "before_sha256": "a4c3bc1179ffa7126e0006feddf551574bc5089d50ca5606235bc3809f4ec284",
+    "after_sha256": "101317e0893c400573a6886e421c00350d605d74c03764823087dd2669143ad6",
+    "selected": "03_composition/foglar/008_009/P9W2-Petra03-canon-skirt-no-towel-LOCAL01.png",
+    "active_mode": "layers",
+    "native_layers_primary": true,
+    "actualComposition_equals_Layers_fullRGBA": true,
+    "composition_saveguard": "PASS",
+    "native_saveguard": "PASS",
+    "all_other_live_render_nodes_RAW_exact": true,
+    "nurse_only_image_path_changed_to_byteidentical_alias": true,
+    "nurse_remaining_RAW_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "old_frozen_count": 26,
+    "new_frozen_count": 27,
+    "page_change_bbox": [
+      907,
+      293,
+      1148,
+      805
+    ],
+    "all_pixels_outside_Petra_region_RGBA_exact": true,
+    "Daniel_nurse_all_lettering_RGBA_exact": true,
+    "Spike_original_pixels_retained_outside_new_Petra_occlusion": true,
+    "all_other_windows_RAW_RGBA_exact": true,
+    "master_sha256": "1788b70c3eb56ad2217f82a5bf04fbdd675806a7b3ab104a43e8da3efdadbcdd"
+  },
+  "assembly": "00_draft/archive/P9W2-Petra-canon-skirt-no-towel-2026-12-08/assembly01.json",
+  "catalog_lineage": {
+    "catalogs": [
+      "04_objects/petra/petra.yaml",
+      "04_objects/nurse/nurse.yaml",
+      "04_objects/backgrounds/backgrounds.yaml",
+      "04_objects/daniel/daniel.yaml",
+      "04_objects/spike/spike.yaml",
+      "04_objects/tent/tent.yaml"
+    ],
+    "new_graph_evidence": 6,
+    "new_graph_nodes": 10,
+    "new_graph_edges": 15,
+    "old_graph_nodes_edges_policy_reference_RAW_exact": true,
+    "new_endpoints_unique_and_valid": true,
+    "new_image_hashes_exact": true,
+    "canon_master_entry_and_root_exact": true,
+    "actual_model_calls_counted_once_in_Petra_only": 1,
+    "shared_context_actual_model_calls": 0,
+    "nurse_alias_identical_native_bytes": true,
+    "local_asset_storage_reconciled": true
+  },
+  "checks": {
+    "render": "PASS",
+    "strict_print": "PASS; 0 resolution/layout and XML metadata failures; 14 history warnings",
+    "frame": "PASS",
+    "native_saveguard": "PASS",
+    "Composition_saveguard": "PASS",
+    "Layers_equals_actualComposition_fullRGBA": true,
+    "HTTP": {
+      "/mac/page/9/window/2": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1789
+      },
+      "/page/9?format=png&max_size=0": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 4756506,
+        "fullRGBA_equals_current_page": true,
+        "P9W2_preview_equals_HTTP": true
+      }
+    },
+    "source_hashes_exact": true,
+    "nurse_transform_polygon_original_bytes_exact": true,
+    "all_lettering_RAW_RGBA_exact": true,
+    "all_old_frozen_RAW_exact": true,
+    "all_other_windows_RAW_RGBA_exact": true
+  },
+  "native_Petra_PPI": 545.4545454545454,
+  "whole600reserve_certified": false,
+  "exact_new_pixels_author_reviewed": false,
+  "global_canon_promoted": false,
+  "production_print_approved": false,
+  "preview": "exports/P9W2-Petra-canon-skirt-no-towel-2026-12-08/P9W2-Petra-canon-skirt-no-towel-active.png",
+  "Petra_detail": "exports/P9W2-Petra-canon-skirt-no-towel-2026-12-08/P9W2-Petra-detail-active.png",
+  "final_layer": "04_objects/petra/foglar/P9W2-Petra03-canonical-skirt-right-gaze-empty-hands-no-towel-independent-white-LOCAL01.png",
+  "prompt": "prompts/P9W2-Petra03-canonical-skirt-right-gaze-empty-hands-no-towel-independent01.md"
+}

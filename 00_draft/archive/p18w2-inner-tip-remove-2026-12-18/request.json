@@ -1,0 +1,58 @@
+{
+  "task": "p18w2-inner-tip-remove-2026-12-18",
+  "prompt": "Use case: precise-object-edit. Image1 is the ACTUAL current OWN illustrated storyboard edit target. Image2 is the SAME own storyboard with a red circle and arrow indicating ONLY the remaining INNER SHIRT TIP. Image3 is full original tent_ink black-pen STYLE only. Image4 is OWN adult18 Daniel canonical identity only, not a wardrobe or standing pose reference.\nREMOVE THE REMAINING INNER TRIANGULAR SHIRT FLAP BELOW THE RESTING LEFT HAND, at the arrow. This is the IMAGE-RIGHT/INNER front panel whose corner extends toward logical(668,875), not the separate image-left button placket. The left vertical placket is already short and rounded near(566,785); LEAVE THAT PLACKET EXACTLY ALONE.\nRemove the entire extra pointed projection of the inner overlapping panel below/alongside the resting hand, not merely rounding its tip by a few pixels. Pull that small lower edge naturally back up underneath the resting palm and fingers, so NO separate PLAID TRIANGULAR TAIL hangs down below the hand or projects left from its lower fingertips. Keep the existing opaque shirt coverage ABOVE AND BEHIND that hand unchanged; this is a protruding cloth-hem correction, not removal of lap covering. The empty space released below the short hem is only the ordinary existing upper-thigh/seat region beside the knees. No anatomy beneath clothing is exposed or added, no extra garment or patch introduced.\nPreserve the complete original hand and every finger, left forearm, bare thighs/knees/legs/feet, body, face20/glasses/waves/chesthair, right old dry scuffs, upper plaid shirt/sleeves/pockets/button edges and all outside the marked cloth projection. Same seated adult pose, natural proportions and exact whole-canvas registration. Do not move or enlarge anything. No red marks/arrows in output, no scene, furniture, labels or balloons. Sparse BLACK pen, opaque white figure interiors and WHITE background.\nPIXEL CONTRACT: current logical storyboard1254x1254px. Requested actual native PNG2508x2508px/square1:1/600PPI in planned placement; actual returned dimensions and effectivePPI measured separately. Full canvas, no crop, zoom, normalization, new margins, upscaling or resampling.",
+  "inputs": [
+    {
+      "source": "04_objects/daniel/storyboard/p18w2-daniel-70.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-inner-tip-remove-2026-12-18/inputs/6d7f16b2d676-p18w2-daniel-70.png",
+      "role": "actual-own-illustrated-storyboard-edit-target",
+      "sha256": "6d7f16b2d676838afa3fcc1c639b012334307fada8ab62736ecbe8978cf25eb5",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1639015
+    },
+    {
+      "source": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-inner-tip-remove-2026-12-18/inputs/technical-markup-inner-tip.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-inner-tip-remove-2026-12-18/inputs/458746c92c57-technical-markup-inner-tip.png",
+      "role": "technical-marker-on-SAME-own-storyboard-NOT-new-art",
+      "sha256": "458746c92c57f2b25ac05cd57a759ed00c86f4eda0d367a1519feb42b366954a",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "bytes": 1349209
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-inner-tip-remove-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "full-original-pen-style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-inner-tip-remove-2026-12-18/inputs/fedb918da82c-canon-daniel-shirtless.png",
+      "role": "own-current-adult20-canon",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "native_size": [
+        1024,
+        1536
+      ],
+      "bytes": 1427347
+    }
+  ],
+  "transparent_background": false,
+  "requested_native_px": [
+    2508,
+    2508
+  ],
+  "requested_ppi": 600,
+  "approved_marker": "exports/reviews/p18w2-circle-inner-tip-2026-12-18/annotation-xxl.json",
+  "actual_model_calls": 0
+}

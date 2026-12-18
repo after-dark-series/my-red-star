@@ -1,0 +1,77 @@
+{
+  "focused_unittests": {
+    "passed": 19,
+    "failed": 0
+  },
+  "broader_legacy_reference_test": {
+    "passed": false,
+    "baseline_confirmation": [
+      {
+        "page": "02_pages/page1.xml",
+        "same_before_and_after": true,
+        "pre_existing_failures": [
+          [
+            "P1W1",
+            "Missing required field(s) in P1W1: Output"
+          ]
+        ]
+      },
+      {
+        "page": "02_pages/page10.xml",
+        "same_before_and_after": true,
+        "pre_existing_failures": [
+          [
+            "P10W2",
+            "P10W2.Decomposition.Layers[0]: unknown or repeated member 'tent'"
+          ],
+          [
+            "P10W4",
+            "P10W4.Decomposition.Layers[0]: unknown or repeated member 'tent'"
+          ],
+          [
+            "P10W5",
+            "P10W5.Decomposition requires Canvas: composition and Background: \"#00FF00\""
+          ],
+          [
+            "P10W6",
+            "Výstup dekompozice musí být 04_objects/<subject>/<style>/<id>.png."
+          ]
+        ]
+      },
+      {
+        "page": "02_pages/page12.xml",
+        "same_before_and_after": true,
+        "pre_existing_failures": [
+          [
+            "P12W2",
+            "disabled-source expectation differs",
+            [
+              "tent",
+              "pripravny-stolek",
+              "daniel",
+              "petra",
+              "nurse",
+              "P9W1-dense-irregular-short-hairs-root02",
+              "daniel-approved15-reference",
+              "podklad-1",
+              "podklad-2"
+            ],
+            [
+              "tent",
+              "pripravny-stolek",
+              "daniel",
+              "spike",
+              "petra",
+              "nurse",
+              "P9W1-dense-irregular-short-hairs-root02",
+              "daniel-approved15-reference",
+              "podklad-1",
+              "podklad-2"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "library_workday_absent": true
+}

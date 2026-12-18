@@ -1,0 +1,60 @@
+{
+  "task": "Daniel-avatar-natural-hair-flow-2026-12-17",
+  "author_exact": "Nepůsobí na mě moc prirozene ty chloupky ale rozsah je odpovídající",
+  "operation": "builtin Imagegen independent EDIT original CLEAN own avatar + fullPEN; natural fine mostly downward irregular strands, accepted04 extent described text only",
+  "actual_MODEL_parent": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+  "accepted_extent_context": "04_objects/daniel/foglar/Daniel-own-avatar-moderate-natural-chest-hair-native04.png",
+  "accepted_extent_image_NOT_submitted": true,
+  "QA05_NOT_parent_or_input": true,
+  "author_accepts_extent04_only": true,
+  "prompt": "prompts/Daniel-avatar-natural-hair-flow-2026-12-17/02-independent-clean-avatar-fine-natural-strands.txt",
+  "prompt_sha256": "a54ec352b8fcba2006ab1ee8a10e716701a779d737700620f27a7983b44840b6",
+  "actual_input_images": [
+    {
+      "index": 1,
+      "logical_path": "04_objects/workday-refs/foglar/CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/02-1-01-1-CanonA-daniel-own-whole-SAME-head-native-board01.png",
+      "sha256": "cb20f7aa9795a86b94b13eb06371ac830fcb1750a64a3d324c30f9ddbb041859",
+      "native_size": [
+        517,
+        1000
+      ],
+      "bytes": 435510,
+      "role": "ACTUAL EDIT PARENT original clean own avatar sheet; own identity/body/layout,2 existing native components; start new hair pattern on clean chest"
+    },
+    {
+      "index": 2,
+      "logical_path": "04_objects/tent/ink/tent_ink.png",
+      "physical_path": "/Users/landrisek/workspace/my-red-star/cache/codex/Daniel-avatar-natural-hair-flow-2026-12-17/inputs/02-2-01-3-tent_ink.png",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3391704,
+      "role": "FULL ACTUAL ORIGINAL PEN, technique only"
+    }
+  ],
+  "actual_direct_input_files": 2,
+  "native_components": 3,
+  "new_reference_board_preprocess_MODEL_calls": 0,
+  "global_canon_promoted": false,
+  "author_exact_new_pixels_approved": false,
+  "production_print_approved": false,
+  "output": "04_objects/daniel/foglar/Daniel-own-avatar-natural-growth-chest-hair-native06.png",
+  "sha256": "cca2f86518ee16e76904fc9c5f79fa806f715acf2ffa2280fa635eda3e049814",
+  "native_size": [
+    901,
+    1744
+  ],
+  "mode": "RGB",
+  "external_original": "/Users/landrisek/.codex/generated_images/01a2809f-ccb0-7342-a762-e3dd65b278ef/exec-96373550-00f5-4720-8b25-d8dbf56a4670.png",
+  "actual_model_calls": 1,
+  "native_bytes_alpha_immutable": true,
+  "production_pixel_alpha_cleanup_resampling_headpaste": false,
+  "visual_QA": {
+    "status": "natural-growth-chest-hair-avatar-proposal",
+    "qualitative": "Shorter fine irregular individual strands scattered across chest with less radial ornament; accepted04 extent retained qualitatively, not measured pixel/area identity. Whole own avatar/duplicate head view/pose/glasses/hair/clothes/shoes retained qualitatively.",
+    "limits": "Entire MODEL image edit, not pixel-exact outside-patch retention or a new lossless SAME-head board. No master/page/print approval inferred."
+  }
+}

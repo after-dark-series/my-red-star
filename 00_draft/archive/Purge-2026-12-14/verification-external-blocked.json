@@ -1,0 +1,11 @@
+{
+  "status": "blocked-by-automatic-approval-review; zero external deletions",
+  "candidate_count": 248,
+  "candidate_bytes": 597610208,
+  "reviewer_reason": "This irreversibly deletes 248 external PNG files from ~/.codex/generated_images; although byte-identical project copies are verified, the user did not explicitly authorize deleting this external artifact set.",
+  "required_next_step": "Explicit user approval of these exact 248 external paths before any retry.",
+  "plan": "00_draft/archive/Purge-2026-12-14/external-cleanup-plan.json",
+  "all_project_copies_sha256_reverified": true,
+  "all_external_candidates_still_present_and_sha256_exact": true,
+  "external_files_removed": 0
+}

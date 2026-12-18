@@ -1,0 +1,24 @@
+{
+  "tool": "builtin image_gen",
+  "actual_requests": [
+    {
+      "number": 1,
+      "prompt": "01-Adela-towel-drying.txt",
+      "result": "success, native01 not selected after author feedback"
+    },
+    {
+      "number": 2,
+      "prompt": "02-Adela-active-back-drying-own-face.txt",
+      "result": "output moderation blocked, no returned image",
+      "request_id": "aa5fe6a9-41b9-4006-b102-2b51a78f67a0"
+    },
+    {
+      "number": 3,
+      "prompt": "03-Adela-sports-swimwear-active-drying.txt",
+      "result": "success, more-covered native03 working new window"
+    }
+  ],
+  "direct_inputs_per_request": 3,
+  "total_direct_file_uses": 9,
+  "evidence": "00_draft/archive/P20W2-Adela-towel-drying-2026-12-13/verification-final.json"
+}

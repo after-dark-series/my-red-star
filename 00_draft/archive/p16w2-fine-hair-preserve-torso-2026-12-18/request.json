@@ -1,0 +1,51 @@
+{
+  "task": "p16w2-fine-hair-preserve-torso-2026-12-18",
+  "stage": "local-hair-edit",
+  "prompt": "Use case: precise-object-edit. This is a VERY SMALL LOCAL EDIT of Image1, the exact whole comic panel selected by the author. Do not redesign or regenerate its anatomy or composition.\nINPUT ROLES: Image1 p16w2-daniel-petra-nurse-02.png is the SOLE EDIT TARGET and strict geometry/linework authority. Image2 canon-daniel-shirtless.png is ONLY the current own adult Daniel chest-hair reference: fine BLACK individual curved hairs near sternum and both nipples; do NOT import its standing pose, muscles, clothes, face, hairline or body outline. Image3 FULL original tent_ink.png is PEN TECHNIQUE ONLY; do not import people, objects or paper color.\nREQUEST: Add ONLY subtle sparse black chest hairs to the reclining adult man's existing visible chest in Image1. Use a few short irregular thin curved strokes with generous white spaces, mainly around the two EXISTING nipples and the small visible sternum area that is not hidden by his head. Around 25-40 delicate isolated hairs total across the visible chest, lighter and sparser than the reference because of perspective. Leave the broad belly plane and navel clear; at most a very sparse short central taper, no blanket of hair. No gray wash, regular rows, dotted stubble, dark solid patches or extra shading.\nCRITICAL INVARIANTS: The author specifically approved the visible trunk AND abdomen in Image1. Preserve their exact existing silhouette, length, belly fullness, navel location, existing abdominal crease/arc, chest shape, nipple positions, shoulders, body perspective and foreshortening. Preserve the SAME interval from head to abdomen and raised knees. Do not turn the abdomen into an inflated chest, shorten/compress it, flatten it or move its contours. Add hair marks ON TOP of existing skin planes; do not erase or redraw any original body contour. Keep both existing bent legs, feet, own arms/hands, head seen from behind and glasses exactly where they are. Preserve original modest clothing/occlusion without changes.\nKeep both women, their faces/expressions/poses/clothes, all owned hands, cotton forceps and metal bowl, bottle, cot, pillow, tent, lamp, background and all existing hatching unchanged. No added person/object, no text, balloon, border or watermark. Preserve neutral white paper and BLACK ink only, no tint. This is the existing whole panel; do not decompose or invent separate people.\nPIXEL AND PRINT CONTRACT: source geometry canvas is 1293 x 1216 px (width x height). Requested native PNG output is 2586 x 2432 px, same exact 1293:1216 aspect, for target600 effective PPI at the retained page placement. Same entire composition and canvas extent, no new margins, crop or reframing. Draw true native requested detail; do not upscale or interpolate a smaller returned bitmap. Actual returned dimensions will be measured and are not proven by this request or PNG DPI metadata. Prefer faithful registration of the unchanged original forms over stylistic reinterpretation. Output opaque neutral white background.\n",
+  "inputs": [
+    {
+      "source": "03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png",
+      "path": "/Users/landrisek/workspace/my-red-star/03_composition/foglar/010_011/p16w2-daniel-petra-nurse-02.png",
+      "role": "explicit-author-selected-edit-target",
+      "sha256": "bfdfd2eb0caba975f0bdbe817cbb380f130766ffab7092372fb820ef0baec423",
+      "bytes": 2956283,
+      "native_size": [
+        1293,
+        1216
+      ]
+    },
+    {
+      "source": "04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/daniel/foglar/canon-daniel-shirtless.png",
+      "role": "current-own-Daniel-hair-only-reference",
+      "sha256": "fedb918da82c8313b84a063f61f28cd750bd06b4675d9609e290344bf7e1a237",
+      "bytes": 1427347,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/04_objects/tent/ink/tent_ink.png",
+      "role": "full-original-pen-style-only",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "requested_native_px": [
+    2586,
+    2432
+  ],
+  "requested_print_ppi": 600,
+  "transparent_background": false,
+  "author_explicitly_selects_finished_scene_as_edit_parent": true,
+  "storyboard_final_regeneration": false,
+  "source_page_sha256": "1fea2035082da09b9e8683fa543b729bc01c4da6abc625635971673fd992b95d",
+  "W2_render_signature": "d211ba69da6a0d204f85fa513de2a158dbcccfabef33b8cd3c5bd1edd544f35c",
+  "W2_before_RGBA_sha256": "5273ef135546851b48595d4d4d8c4f490b5837115450095f369fc7c7ce3b24c6"
+}

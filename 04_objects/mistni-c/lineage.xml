@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objectLineage version="1" subject="mistni-c" catalog="04_objects/mistni-c/mistni-c.yaml">
+  <scope chapter="00_draft/plot.md" firstPage="21" lastPage="23">
+    <page source="02_pages/page21.xml" />
+    <page source="02_pages/page22.xml" />
+    <page source="02_pages/page23.xml" />
+    <note>Pouze rozpracované návrhy kánonu pro hospodskou sekvenci. Žádné schválení, globální identitní reference ani aktivace ve stránkách.</note>
+  </scope>
+  <evidence>
+    <record id="model" source="00_draft/archive/Stamgasti-canon-proposals-2026-12-07/mistni-c-creation01.json" sha256="0be69bc5701c2772e64b28926f8d13dfcddd331c6d3c6caf7be9f7c889af223e" locator="whole-file">
+      <excerpt>One actual builtin generation / three actual input files: own native body crop, own native head crop, NONCHARACTER pen. Crops are exact native samples from the observed P21W1 source. Full standing lower body is a new proposal, not recovered source pixels. Author approval pending.</excerpt>
+    </record>
+    <record id="white" source="00_draft/archive/Stamgasti-canon-proposals-2026-12-07/mistni-c-white-creation02.json" sha256="1b28656c6bba9e5d105cbdb41fd045a3b1a886fb42a8eb078ff2d5b441e7a6f2" locator="whole-file">
+      <excerpt>One deterministic color-only same-grid96/240 white-base operation. No new MODEL generation. Original native output remains byte exact; alpha and dark ink support retained. Approval and activation pending.</excerpt>
+    </record>
+    <record id="younger-model03" source="00_draft/archive/Stamgasti-younger-proposals-2026-12-07/mistni-c-creation03.json" sha256="0d943096f8119b60a2521454d8bb513ab914e11fbc8ebcaf9638c5c3e52db596" locator="whole-file">
+      <excerpt>One builtin edit of OWN unapproved card, with original own head detail and NONCHARACTER pen as three actual direct inputs. Intentional younger age/build proposal, not a new approved identity. Existing source pixels remain unchanged.</excerpt>
+    </record>
+    <record id="younger-white04" source="00_draft/archive/Stamgasti-younger-proposals-2026-12-07/mistni-c-white-creation04.json" sha256="e0ad6d01f5fb3312513d0bf814656ec2c29aedbddeec23c11d3f2b3e953cdee9" locator="whole-file">
+      <excerpt>LOCAL same-grid color-only white-base from new native03, no MODEL call; original output and earlier proposals retained, no canonical activation.</excerpt>
+    </record>
+    <record id="young-adult-model05" source="00_draft/archive/Stamgasti-young-adults-2026-12-07/mistni-c-creation05.json" sha256="9ce0d50f93014d00a44cf5072a4c291cd21fefdc1f4a419a97f7183fddc519d7" locator="whole-file">
+      <excerpt>One builtin edit of OWN unapproved card, with NONCHARACTER pen as the second actual direct input. Two files, no original-head or previous-scene attachment. Intentional young-adult age/build proposal, author approval pending.</excerpt>
+    </record>
+    <record id="young-adult-white06" source="00_draft/archive/Stamgasti-young-adults-2026-12-07/mistni-c-white-creation06.json" sha256="fb74fa7e14cdad005fa4f6a19f41b237f4ad0b477c1c05e04302c7d058d84d92" locator="whole-file">
+      <excerpt>LOCAL same-grid color-only white-base from new native05, no MODEL call; original output and earlier proposals retained, no canonical activation.</excerpt>
+    </record>
+    <record id="author-approved-current-20261207" source="00_draft/archive/Stamgasti-approved-production-2026-12-07/approval.json" sha256="31c66b2a82f5c12a7fc4bef99098a638cc6ca31c0ee2eb33e9e1a55882acfcc9" locator="whole-file">
+      <excerpt>Autor schválil přesné poslední A06, B08 a C06, požádal vyřadit předchozí návrhy a používat aktuální podoby. Tvorbové historie a potřebné předchůdce zachovány.</excerpt>
+    </record>
+    <record id="ev-contiguous-pages-20261208-mistni-c" source="00_draft/archive/P8-gap-close-P9W1-standard-2026-12-08/mapping-plan.json" sha256="129089893e45db047508a5537391df31e495d878fc7c5aace24c22083299e1e3" locator="whole-file">
+      <excerpt>Current page routing compacted to1–20. Only live scope paths/range and current catalog locations migrate; image sources/hashes, actual creation evidence/nodes/edges/reference policy immutable. All moved pageRGBA exact; no MODEL.</excerpt>
+    </record>
+  </evidence>
+  <nodes>
+    <image id="scene-source" source="03_composition/foglar/020_021/P21W1-pub-Adela11-Daniel15-Petra03-white-LOCAL02.png" sha256="2bb0d6513f6a81c1244a1181ad51414b77957252771904c2430422f7860999d4" width="1866" height="843" style="foglar" scope="support" evidence="model">
+      <label>Pozorovaný rodič vlastních nativních výřezů, P21W1</label>
+    </image>
+    <image id="own-body" source="04_objects/mistni-c/foglar/P21W1-mistni-c-own-native-body-reference01.png" sha256="63f2c6999761f309ae436c3dbc0684ca42610ee51ac8ace6d4a6e6902c41e06d" width="172" height="447" style="foglar" scope="archive" evidence="model" removed="true">
+      <label>own native body crop only</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka P21W1-mistni-c-own-native-body-reference01 a scope reference zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <image id="own-head" source="04_objects/mistni-c/foglar/P21W1-mistni-c-own-native-head-reference01.png" sha256="4cad0704a1a8d3f2a0e266411a5ff04d0be8480e2b18335658035f19121ac031" width="105" height="113" style="foglar" scope="archive" evidence="model" removed="true">
+      <label>own native head crop only</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka P21W1-mistni-c-own-native-head-reference01 a scope reference zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <image id="pen" source="04_objects/workday-refs/foglar/actual-NONCHARACTER-pen-LEFT-native.png" sha256="daeb8fc434ebc152d5986ffde7e34272ce318c26b87774062c9effceddfa3f41" width="120" height="245" style="foglar" scope="archive" evidence="model" removed="true">
+      <label>Skutečné NEPOSTAVOVÉ pero</label>
+    </image>
+    <image id="native01" source="04_objects/mistni-c/foglar/mistni-c-canon-proposal-native01.png" sha256="df80538110327f19086faf88a5adce7e6d143489fc4791248b639a8035bd6c78" width="1024" height="1536" style="foglar" scope="archive" evidence="model" removed="true">
+      <label>Štamgast C — nativní návrh01</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka mistni-c-canon-proposal-native01 a scope support zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <image id="white02" source="04_objects/mistni-c/foglar/mistni-c-canon-proposal-white-LOCAL02.png" sha256="7b62978874099f0cb5a3bd4259e8589b2253b404747dae698d966c6cf3092f66" width="1024" height="1536" style="foglar" scope="archive" evidence="white" removed="true">
+      <label>Štamgast C — bílý LOCAL02</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka mistni-c-canon-proposal-white-LOCAL02 a scope support zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <prompt id="actual-prompt" origin="recorded" source="prompts/P21W1-mistni-c-canon-proposal01.md" sha256="2c96845dccbfe7797ab5789a4c5a9c0e94921363e50240ed6154b5cf1fa94fc5" evidence="model">
+      <label>Skutečně odeslané zadání</label>
+      <text>Použití: ilustrace-příběh. Vytvoř JEDNU samostatnou portrétní referenční kartu dospělého štamgasta venkovské československé hospody, léto 1964, pro následné autorské posouzení jeho kánonu.
+
+SKUTEČNÉ OBRAZOVÉ VSTUPY: 1 je nativní výřez tohoto muže z P21W1 se skutečně viditelnou částí jeho postavy a oděvu. 2 je nativní detail JEHO VLASTNÍ tváře z téže kresby. 3 je skutečný NEPOSTAVOVÝ vzorek pera, jen pro rukopis čáry. Zachovej jeho rozpoznatelnou tvář, věk, proporce a oblečení. Případné okraje stolu, židle nebo cizí rukávy z referenčního výřezu nejsou součástí postavy. V kartě nebude další osoba ani nábytek. Nezaváděj novou generickou hospodskou tvář.
+
+POSTAVA:
+Štíhlejší muž přibližně 45–50 let. Tmavé uhlazené vlasy s výraznou boční pěšinkou a sčesanými prameny dozadu, zřetelný tmavý hustší knír, užší protáhlá tvář, výrazný delší nos a lehce špičatější brada. Zachovej přesný charakter jeho vlastního profilu a obočí z výřezu; nedělej z něj mladého Spikea ani elegantního mladíka. Štíhlejší pracovní trup, přirozená dospělá ramena, běžné nohy a předloktí; žádné dětské proporce ani extrémně hubené končetiny. Obyčejná světlá pracovní košile s rukávy vyhrnutými pod lokty, přes ni stejná tmavá jednoduchá pracovní vesta jako v P21W1, tmavě šedé kalhoty s páskem a běžné tmavé nízké pracovní boty. Nenahradit vestu sakem nebo kovbojským oděvem.
+
+ROZLOŽENÍ KARTY: Vlevo přibližně dvě třetiny plátna zabere jedna CELÁ stojící postava od vlasů po obě celé boty, v přirozeném téměř čelním tříčtvrtečním postoji. Obě vlastní ruce uvolněně dole, prázdné dlaně, váha vyvážená, dospělé proporce, hlava přiměřeně malá k celé postavě. Vpravo nahoře samostatný větší detail téže hlavy a krku ve stejném tříčtvrtečním směru jako původní vlastní tvář. Vpravo dole druhý detail téže hlavy v čistém profilu. Tyto dva portréty jsou alternativní pohledy na TUTÉŽ JEDNU osobu, ne další lidé. Výraz civilní, klidný, lehce ostražitý, zavřená ústa; žádný široký úsměv, zlostná grimasa nebo vyceněné zuby. Stejné vlasy, nos, brada, obočí, případný knír a košile ve všech pohledech. Celá postava musí být propojená a nově organicky nakreslená; nevkládej fotografii hlavy do těla a nevytvářej koláž. Skryté části těla jen střídmě přirozeně doplň pro účel pracovní karty. Udržuj stejné měřítko celé postavy a stejné rozložení referenční karty pro tuto sadu, s dostatečným odstupem samostatných portrétů od ramen celé postavy.
+
+RUKOPIS: černá ruční perokresba s proměnlivou konturou, úsporné směrové šrafování a vybrané plné černé plochy, podle přiloženého nepostavového pera. Neutrální černá a šedá, klidné čistě bílé RGB255 plochy látky, pokožky i okolí. Bez barvy, sépie, žlutého nebo krémového papíru, papírové textury, špinavého šedého podkladu, gradientů nebo viněty. Papírový tón se přidává až společným filtrem stránky. Neprůhledné bílé pozadí. Žádné texty, jména, písmena A/B/C, popisky, čísla, měřítkové značky, bubliny, rám, mřížka, zbraň, půllitr nebo vodoznak. Portrétní formát přibližně 2:3, dost místa kolem vlasů, loktů, portrétů a bot.
+</text>
+    </prompt>
+    <image id="younger-native03" source="04_objects/mistni-c/foglar/mistni-c-younger-canon-proposal-native03.png" sha256="b31a250393cf0b11b9533c6b4261b1fe2e59b2ce20c18586733d31e89661dc3c" width="1024" height="1536" style="foglar" scope="archive" evidence="younger-model03" removed="true">
+      <label>Mladší návrh03 — původní MODEL</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka mistni-c-younger-canon-proposal-native03 a scope support zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <image id="younger-white04" source="04_objects/mistni-c/foglar/mistni-c-younger-canon-proposal-white-LOCAL04.png" sha256="e4094bb51146390e16d8daec3898d148ebcd460bf853487b0172db77766845c1" width="1024" height="1536" style="foglar" scope="archive" evidence="younger-white04" removed="true">
+      <label>Mladší návrh04 — bílý LOCAL</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka mistni-c-younger-canon-proposal-white-LOCAL04 a scope support zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <prompt id="younger-prompt03" origin="recorded" source="prompts/mistni-c-younger-canon-proposal03.md" sha256="a46e8f5f0e5111d45683e68d76321e69ad7310e7d073207533911e4d4e89dcbb" evidence="younger-model03">
+      <label>Skutečné zadání mladší varianty03</label>
+      <text>Použití: ilustrace-příběh. Uprav přiloženou SAMOSTATNOU návrhovou kartu jednoho štamgasta na mladší a fyzicky sebejistější variantu, pořád stejná rozeznatelná osoba. Původní návrh nebyl schválen: autorovi všichni připadali příliš staří a unavení.
+
+SKUTEČNÉ VSTUPY: 1 = dosavadní celá karta tohoto muže, cíl této věkové a tělesné revize; NENÍ to schválený globální kánon. 2 = JEHO VLASTNÍ původní nativní detail tváře z P21W1, pouze pro rozpoznatelné rysy nosu, čelisti, vlasů a případného kníru. Věkové známky z tohoto detailu jsou záměrně změněné podle zadání. 3 = skutečný NEPOSTAVOVÝ vzorek pera, jen pro rukopis, bez převzetí teplé barvy podkladu.
+
+KONKRÉTNÍ ZMĚNA:
+C má působit přibližně na 33 let, v rozmezí 30–35. Zachovej jeho vlastní výrazný delší nos, užší hranatou tvář a bradu, tmavý hustší knír, uhlazené tmavé vlasy s boční pěšinkou a rozeznatelnou siluetu profilu. Omlazení je patrné ve všech třech pohledech: téměř bez hlubokých vrásek, pevná hladší kůže dospělého třicátníka, nezapadlé oči a plnější svěží líce; knír z něj nesmí dělat starého strejce. Zůstává štíhlejší než A a B, ale má pevnou šlachovitou pracovní postavu, přiměřeně silné předloktí a ramena a zdravé propojené dospělé nohy. Působí pohotově a fyzicky sebejistě. Zachovej tmavou prostou pracovní vestu, světlou košili s vyhrnutými rukávy, tmavě šedé kalhoty, jednoduchý pásek a tmavé nízké pracovní boty. Žádný kovboj, gentleman v obleku nebo mladistvý komiksový školák.
+
+Výraz všech tří pohledů je civilní a klidně sebejistý, ústa zavřená, pohled soustředěný, lehká samozřejmost a tělesná převaha. Žádné zlověstné škleby, široký úsměv, zuby, hysterický vztek nebo filmový zločinec. Nebezpečnost vyplývá z pevné dospělé pracovní postavy a držení těla.
+
+ZACHOVEJ FORMÁT: jedna karta jediné osoby. Vlevo CELÁ stojící postava od vlasů po obě celé boty, téměř čelní tříčtvrteční postoj, obě ruce přirozeně nízko a prázdné, bez deformací nebo různých délek končetin. Vpravo nahoře samostatný větší tříčtvrteční portrét téže mladší tváře, vpravo dole její čistý profil. Stejná identita, cílový věk, vlasy a oděv ve všech pohledech. Zachovej směry hlav a rozložení původní karty. Přirozená dospělá velikost hlavy vůči celému tělu, dost místa kolem vlasů, ramen, prstů a bot. Celá postava i oba portréty musí být důsledně omlazené, ne jen jeden z nich. Původní garderoba a rozlišující znaky zůstávají stejné. Nezaváděj další lidi nebo jinou identitu.
+
+ČERNÁ RUČNÍ PEROKRESBA: proměnlivá kontura, vybrané plné černé plochy, úsporné směrové šrafování, neutrální černá a šedá. Čistě bílé RGB255 pozadí a světlé plochy. Bez sépie, žluté, krémového papíru, papírové textury, špinavého šedého podkladu, gradientu a viněty; papírový tón se přidává až společným filtrem. Neprůhledné bílé pozadí. Žádné jméno, písmeno, text, značka věku, číslo, měřítko, bublina, rám, zbraň, půllitr, další rekvizita nebo vodoznak. Portrétní plátno přibližně 2:3 jako původní karta, co nejvyšší praktický nativní detail.
+</text>
+    </prompt>
+    <image id="young-adult-native05" source="04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-native05.png" sha256="702d058e69b82e380c6db34d9c684fd9de9e5995fe4a1104ab299fcb22fdc233" width="1024" height="1536" style="foglar" scope="archive" evidence="young-adult-model05" removed="true">
+      <label>Mladý dospělý — nativní návrh05</label>
+      <note> 2026-12-07: starší varianta vyřazena z živého kánonu; původní položka mistni-c-young-adult-canon-proposal-native05 a scope support zachované v archived_styles. PNG zůstává skutečným potřebným zdrojem v existujícím řetězci vzniku.</note>
+    </image>
+    <image id="young-adult-white06" source="04_objects/mistni-c/foglar/mistni-c-young-adult-canon-proposal-white-LOCAL06.png" sha256="bde971f37d6d6f03b0617dd846193b1b4dcb2caa571d93cf7549b57dc46b5500" width="1024" height="1536" style="foglar" scope="reference" evidence="young-adult-white06" entry="mistni-c-young-adult-canon-proposal-white-LOCAL06">
+      <label>Mladý dospělý — bílý LOCAL06</label>
+    </image>
+    <prompt id="young-adult-prompt05" origin="recorded" source="prompts/mistni-c-young-adult-canon-proposal05.md" sha256="bda942ed4d8685c2dc6aeed338783ecad998b8ce44fff32e407ad596f95f1768" evidence="young-adult-model05">
+      <label>Skutečné zadání mladší varianty05</label>
+      <text>Použití: ilustrace-příběh. Revize SAMOSTATNÉ návrhové karty jednoho venkovského štamgasta, Československo léto 1964. Autor chce výrazně MLADŠÍ DOSPĚLÉ muže kolem25–32let s fyzickou energií a drzou samozřejmostí. Není žádán vykreslený násilný čin nebo karikatura zločince.
+
+SKUTEČNÉ OBRAZOVÉ VSTUPY: 1 = předchozí vlastní karta tohoto muže, cíl této věkové a tělesné revize; dosud NENÍ schválený kánon. Zachovej jeho rozpoznatelný typ tváře, nosu a čelisti a odlišující oblečení, ale věk záměrně výrazně sniž. 2 = skutečný NEPOSTAVOVÝ vzorek pera, jen pro rukopis čáry, nikoli teplou barvu podkladu.
+
+KONKRÉTNÍ ZMĚNA:
+C má jasně působit na 25 let, mladý dospělý s lehčí šlachovitou stavbou. Zachovej jeho vlastní delší výrazný nos, užší hranatou bradu, tmavé vlasy uhlazené s boční pěšinkou a rozeznatelný tmavý knír. Knír bude úhledný a o něco lehčí než v předloze, aby z něj nedělal muže středního věku. Pleť a tváře mladého dospělého, téměř bez věkových vrásek, plnější mladé okolí očí, pevné líce a čelist. Nesmí to být dětská tvář, dospívající student nebo vyhublý stařík. Štíhlejší než A a B, ale pevná pracovní ramena, šlachovitá předloktí a přirozené propojené dospělé končetiny, pohotové sebejisté držení těla. Zachovej tmavou prostou pracovní vestu, světlou košili s vyhrnutými rukávy, tmavě šedé kalhoty, jednoduchý pásek a tmavé nízké pracovní boty. Žádné sako, kovbojský klobouk ani další rekvizity.
+
+DŮLEŽITÉ: Věk se mění důsledně v celé postavě i v OBOU samostatných portrétech. Klidný sebejistý lehce drzý výraz, zavřená ústa bez úsměvu a bez vyceněných zubů, pevný přímý pohled; hlava v přirozeném dospělém držení a ramena uvolněně otevřená, ne strnulá figurína. Postava vyvolává dojem mladého silného venkovského dělníka zvyklého prosadit svou. Žádná jizva, tetování, zbraň, prsten nebo gangsterský kostým. Žádné rozzuřené grimasy, pěstní gesto, hrdinská póza, moderní účes nebo fotomodel.
+
+ROZLOŽENÍ: Jedna karta JEDINÉ osoby na portrétním plátně2:3 jako původní karta. Vlevo jedna CELÁ stojící postava od vlasů po obě celé boty, téměř čelní tříčtvrteční postoj, vlastní ruce volně nízko a prázdné, vyvážený pevný postoj, dospělé realistické proporce a přiměřeně malá hlava. Vpravo nahoře samostatný větší tříčtvrteční portrét téže mladé hlavy a krku, vpravo dole její čistý profil. Zachovej směry hlav a rozložení původní karty. Oba portréty jsou alternativní pohledy na stejnou osobu, nikoli další lidé. Stejný cílový věk, vlasy, případný knír a oblečení ve všech třech pohledech. Mezi portréty a celou postavou čisté bílé mezery, žádné prolnutí hlav, dost místa kolem vlasů, ramen, prstů a bot.
+
+ČERNÁ RUČNÍ PEROKRESBA: proměnlivá kontura, vybrané plné černé plochy, úsporné směrové šrafování, neutrální černá a šedá, čistě bílé RGB255 okolí a světlé plochy. Bez sépie, žluté a krémového papíru, papírové textury, špinavého šedého podkladu, gradientu a viněty; papírový tón se přidává až společným filtrem. Neprůhledné bílé pozadí. Žádné jméno, písmeno, text, značka věku, číslo, měřítko, bublina, rám, půllitr, další rekvizita nebo vodoznak. Jedna přehledná karta, nejvyšší praktický nativní detail.
+</text>
+    </prompt>
+  </nodes>
+  <edges>
+    <edge id="edge-1" from="scene-source" to="own-body" role="source" certainty="documented" evidence="model">
+      <note>Přesný vlastní tělesný/oděvní nativní výřez v doloženém obdélníku, žádné převzorkování.</note>
+    </edge>
+    <edge id="edge-2" from="scene-source" to="own-head" role="source" certainty="documented" evidence="model">
+      <note>Přesný vlastní obličejový nativní výřez v doloženém obdélníku, žádné převzorkování.</note>
+    </edge>
+    <edge id="edge-3" from="own-body" to="native01" role="identity" certainty="documented" evidence="model">
+      <note>Skutečný přímý obrazový vstup1 pouze vlastní části původní postavy.</note>
+    </edge>
+    <edge id="edge-4" from="own-head" to="native01" role="face" certainty="documented" evidence="model">
+      <note>Skutečný přímý obrazový vstup2 vlastní tváře.</note>
+    </edge>
+    <edge id="edge-5" from="pen" to="native01" role="style" certainty="documented" evidence="model">
+      <note>Skutečný přímý obrazový vstup3, výhradně technika pera.</note>
+    </edge>
+    <edge id="edge-6" from="actual-prompt" to="native01" role="prompt" certainty="documented" evidence="model">
+      <note>Přesné skutečně odeslané zadání, nikoli nová schválená identitní zásada.</note>
+    </edge>
+    <edge id="edge-7" from="native01" to="white02" role="parent" certainty="documented" evidence="white">
+      <note>Jednorázový barevný převod celé nativní karty; zachování rastru a alphy.</note>
+    </edge>
+    <edge id="younger-edge-1" from="white02" to="younger-native03" role="context" certainty="documented" evidence="younger-model03">
+      <note>Actual direct input1, own prior unapproved card as EDIT TARGET; never relabeled an approved canon.</note>
+    </edge>
+    <edge id="younger-edge-2" from="own-head" to="younger-native03" role="face" certainty="documented" evidence="younger-model03">
+      <note>Actual direct input2, original own native face detail, age intentionally revised.</note>
+    </edge>
+    <edge id="younger-edge-3" from="pen" to="younger-native03" role="style" certainty="documented" evidence="younger-model03">
+      <note>Actual direct input3, NONCHARACTER pen only.</note>
+    </edge>
+    <edge id="younger-edge-4" from="younger-prompt03" to="younger-native03" role="prompt" certainty="documented" evidence="younger-model03">
+      <note>Exact submitted age/build revision prompt.</note>
+    </edge>
+    <edge id="younger-edge-5" from="younger-native03" to="younger-white04" role="parent" certainty="documented" evidence="younger-white04">
+      <note>Same native grid, color-only white-base normalization, no MODEL.</note>
+    </edge>
+    <edge id="young-adult-edge-1" from="younger-white04" to="young-adult-native05" role="context" certainty="documented" evidence="young-adult-model05">
+      <note>Actual direct input1, own prior unapproved card as EDIT TARGET. Intentional younger-age revision, not an approved-canon input.</note>
+    </edge>
+    <edge id="young-adult-edge-2" from="pen" to="young-adult-native05" role="style" certainty="documented" evidence="young-adult-model05">
+      <note>Actual direct input2, NONCHARACTER pen only.</note>
+    </edge>
+    <edge id="young-adult-edge-3" from="young-adult-prompt05" to="young-adult-native05" role="prompt" certainty="documented" evidence="young-adult-model05">
+      <note>Exact submitted young-adult revision prompt.</note>
+    </edge>
+    <edge id="young-adult-edge-4" from="young-adult-native05" to="young-adult-white06" role="parent" certainty="documented" evidence="young-adult-white06">
+      <note>Same native grid, color-only white-base normalization, no MODEL.</note>
+    </edge>
+  </edges>
+  <references>
+    <reference node="young-adult-white06" role="body-master" evidence="author-approved-current-20261207">Author-approved exact own full reference card, including own face views.</reference>
+  </references>
+</objectLineage>

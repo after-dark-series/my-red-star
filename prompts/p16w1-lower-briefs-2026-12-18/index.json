@@ -1,0 +1,39 @@
+{
+  "mode": "built-in image_gen",
+  "actual_calls": 2,
+  "actual_file_uses": 6,
+  "prompts": [
+    "daniel-01-storyboard.txt",
+    "daniel-02-final.txt"
+  ],
+  "outputs": {
+    "storyboard": {
+      "image": "04_objects/daniel/storyboard/p16w1-daniel-30.png",
+      "actual_native_px": [
+        1409,
+        1117
+      ],
+      "requested": {
+        "output_px": [
+          1409,
+          1116
+        ],
+        "achieved_ppi": 600
+      }
+    },
+    "final": {
+      "image": "04_objects/daniel/foglar/p16w1-daniel-30.png",
+      "actual_native_px": [
+        1471,
+        1069
+      ],
+      "requested": {
+        "output_px": [
+          1409,
+          1116
+        ],
+        "achieved_ppi": 600
+      }
+    }
+  }
+}

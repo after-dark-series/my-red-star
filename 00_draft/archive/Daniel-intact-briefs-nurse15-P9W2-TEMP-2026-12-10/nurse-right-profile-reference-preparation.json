@@ -1,0 +1,33 @@
+{
+  "type": "LOCAL native reference preparation only, no model/no production scene pixel edit/no resampling",
+  "source": "04_objects/nurse/foglar/nurse-shared-ink-author-approved-head-native15.png",
+  "source_sha256": "9e9acd9b54aba8275a2a50316eb9a859229b314bb520a8be45331358a714de15",
+  "operations": [
+    {
+      "operation": "exact horizontal pixel reversal",
+      "output": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-head-right-facing-lossless-reference.png",
+      "sha256": "2f1387b398c74ffd26b406ad57bc070212b0daa99b70c3272f57bdf82a4f0676",
+      "native_size": [
+        248,
+        260
+      ]
+    },
+    {
+      "operation": "native crop of same right-facing reference",
+      "crop": [
+        160,
+        104,
+        237,
+        221
+      ],
+      "output": "cache/codex/Daniel-intact-briefs-nurse15-P9W2-TEMP-2026-12-10/nurse15-own-nose-right-facing-lossless-crop.png",
+      "sha256": "4c819017b167968a575651d0bcccda68ab49807265bcd3d129cc118ad4220210",
+      "native_size": [
+        77,
+        117
+      ]
+    }
+  ],
+  "canonical_source_unchanged": true,
+  "reference_only_no_head_paste": true
+}

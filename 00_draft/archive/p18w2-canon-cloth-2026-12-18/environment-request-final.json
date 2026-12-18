@@ -1,0 +1,67 @@
+{
+  "task": "p18w2-canon-cloth-2026-12-18",
+  "unit": "environment",
+  "stage": "final",
+  "page": 18,
+  "window": 2,
+  "owner": "backgrounds",
+  "creation": {
+    "version": 1,
+    "kind": "background",
+    "subject": "backgrounds",
+    "state": "authored",
+    "draft": "Prázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.",
+    "storyboard": {
+      "width": 1254,
+      "height": 1254,
+      "image": "04_objects/backgrounds/storyboard/p18w2-pozadi-10.png",
+      "entities": [
+        {
+          "id": "environment",
+          "kind": "background",
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254,
+          "pose": "none",
+          "facing": "front"
+        }
+      ]
+    }
+  },
+  "prompt": "NOVÁ KRESBA Z PODKLADŮ\nNakresli pouze jednotku backgrounds (background); další osoby ani okolní prostředí se do ní nepřidávají.\nPIXELY A TISK:\nSouřadnice storyboardu: 1254 × 1254 px (šířka × výška); nejsou automaticky nativním rozlišením výsledku. Požadovaný nativní výstup PNG: 2428 × 2428 px (šířka × výška). Požadované vzorkování v plánované tiskové velikosti: 600 PPI. Zachovej tento poměr stran; nepřidávej rám ani okraje. Požadované detaily musí vzniknout při generování, nikoli zvětšením menšího rastru. Skutečné vrácené rozměry se ověřují; samotný údaj DPI v PNG nestačí.\nDRAFT:\nPrázdná ošetřovna: plátěný stan, dřevěná podlaha, trámy a lana, lucerna, bedny s bílými ručníky vlevo vzadu, nízké lehátko uprostřed a stolek vpravo vpředu s jedním srolovaným ručníkem. Bez osob, oděvů postav a bez misek či nástrojů držených zdravotnicí.\nPŘÍLOHY:\n1. storyboard.png: STORYBOARD — zjednodušená obrazová kresba: skutečné obrysy, anatomie, póza, oděv a zákryty; tvář může být prázdná, stínování omezené.\n2. tent_ink.png: STYL — pouze výtvarný rukopis, nepřebírat osoby ani děj.\nStoryboard je konkrétní kresba téměř na úrovni Foglaru, s jednoduššími obrysy a minimem šraf, případně bez rysů tváře. Určuje obrazovou konstrukci; draft upřesňuje děj, oděv, pohledy, vlastní ruce a držené věci. Vlastní avatary určují podobu postav, styl určuje techniku. Čárový panáček ani kloubové schéma nejsou storyboard.\nÚsporný tent_ink: přirozené realistické dospělé proporce, živá černá linka, velké bílé plochy, řídké krátké šrafy. Ne zvětšené hlavy, fotorealistická modelace nebo šedý airbrush. Danielovy skutečně viditelné chlupy jsou černé jednotlivé tenké prohnuté tahy; jemnost vzniká bílými mezerami a řidším středem, ne šedým inkoustem.\nPózu, výraz, konkrétní oděv a zákryt převezmi z draftu/storyboardu, nikoli z pózy avatara. Bez nepožadovaných postav, nových zranění, písma, bublin a rámů.\nSamostatná postava/rekvizita má průhledné okolí a neprůhledné bílé vnitřní plochy; kompozice a prázdné prostředí mají bílý podklad. Společný papír se přidává až při sestavení stránky.\nBarevný základ je neutrální černobílý: R=G=B, světlé plochy RGB255,255,255. Nepřebírat krémový papír, sépii ani žlutý nádech ze stylové reference. Jednotný vypínatelný žlutý filtr patří pouze nad hotovou sestavenou stránku.\nFINAL INDEPENDENT ENVIRONMENT: EMPTY infirmary tent interior, eye-level square camera. Close tent canvas walls, wood plank floor, roof poles/ropes and one hanging lamp. Stacked wooden crates and folded white towels in LEFT middle distance around x80..600,y430..880; low simple examination cot/bench seat for a seated person centered around x570..900,y890..950 with legs reaching floor y1220; empty work table in RIGHT foreground x900..1254,y1030..1254, one rolled white towel on its far-right edge. Empty LEFT area remains floor and canvas. No people, silhouettes, body parts, clothing, bowls, forceps or held props. Canonical EMPTY tent is architecture/style guidance; preserve this requested square camera, no outdoor view.\nUse the actual illustrated storyboard as the concrete drawing target. Match its visible pose, complete owned hands and held props, while own canonical identity reference controls likeness. Broad white planes and sparse true BLACK pen, no photographic shading. Opaque WHITE background; EMPTY room only. Square canvas1:1, requested native PNG2428x2428px /600PPI. The logical1254-square coordinate guide is NOT the actual returned size; preserve the relative scene registration. No upscaling, bitmap crop, alpha edit, head paste or part stretching. Actual native and effective print PPI verified separately.\n",
+  "inputs": [
+    {
+      "source": "cache/creation-inputs/bd888c1dfb2c5fd7d755095a293a03405cb2ee9e3331135c3c4705ccbee085f3/storyboard.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/2c9fab52dc12-storyboard.png",
+      "role": "storyboard",
+      "sha256": "2c9fab52dc121d7676e2285657e2d845f95f88571f25b91578de6d5a820a2ed6",
+      "bytes": 2219300,
+      "native_size": [
+        1254,
+        1254
+      ],
+      "native_components": 1
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p18w2-canon-cloth-2026-12-18/inputs/5e726b146f6c-tent_ink.png",
+      "role": "style",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ],
+      "native_components": 1
+    }
+  ],
+  "transparent_background": false,
+  "actual_model_calls": 1,
+  "requested_native_px": [
+    2428,
+    2428
+  ],
+  "requested_ppi": 600,
+  "finished_scene_attached": false
+}

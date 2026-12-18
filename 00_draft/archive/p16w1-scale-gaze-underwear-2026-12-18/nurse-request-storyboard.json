@@ -1,0 +1,56 @@
+{
+  "task": "p16w1-scale-gaze-underwear-2026-12-18",
+  "subject": "nurse",
+  "stage": "storyboard",
+  "page": 16,
+  "window": 1,
+  "output": "04_objects/nurse/storyboard/p16w1-nurse-20.png",
+  "draft": "Zdravotnice (18 let) klečí u lehátka, trup doleva. Hlava mírně zvednutá, oči téměř vodorovně doleva k Danielovým očím, ne na kleštičky. Vlastní pravá rukavice drží kleštičky s vatou proti jeho pravému boku; levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty pod kolena, vyhrnuté rukávy, kapsy, zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní tvář a hladké tmavé vlasy v nízkém drdolu podle kánonu. Bez pacienta a prostředí ve vrstvě.",
+  "prompt": "Use case: identity-preserve / illustrated storyboard edit. ONE independent adult character only.\nPIXEL AND PRINT CONTRACT: requested native PNG 1035x973px WIDTHxHEIGHT, requested600PPI at planned physical placement. Keep aspect 1035:973, no added margins/border, no upscaling smaller output. Storyboard planning coordinates 1293x1216px are NOT proof of actual returned resolution; actual returned dimensions will be measured.\nImage1 is actual OWN simplified illustrated kneeling storyboard EDIT TARGET; Image2 OWN current nurse canon IDENTITY ONLY; Image3 FULL original tent_ink STYLE ONLY. Keep the whole kneeling pose/body/garment/both shoes and all existing hand/prop landmarks and relative framing. Change ONLY head/eyes: raise chin slightly about10degrees, eyes open looking SCREEN-LEFT almost horizontally, just2degrees DOWN toward the offscreen lying patient eyes, not down to forceps. Do not turn face toward viewer. The offscreen eye target is approx850planning pixels LEFT and40planning pixels BELOW the nurse eye. Preserve her own aquiline face and smooth low bun. RIGHT glove keeps ONE forceps/cotton tip at current leftmost point, LEFT glove keeps shallow metal bowl at current lower left point. Both arms complete; no borrowed limbs, no patient/cot/environment. Opaque below-knee shirt dress/rolled sleeves/cross/belt/socks/canvas shoes. Real simplified illustrated board with sparse black contours/short hatches and broad white planes, not geometric diagram.\nCONCISE DRAFT: Zdravotnice (18 let) klečí u lehátka, trup doleva. Hlava mírně zvednutá, oči téměř vodorovně doleva k Danielovým očím, ne na kleštičky. Vlastní pravá rukavice drží kleštičky s vatou proti jeho pravému boku; levá drží malou kovovou misku níž u trupu. Dvě celé vlastní paže a ruce. Světlé košilové šaty pod kolena, vyhrnuté rukávy, kapsy, zdravotnický kříž, tmavý pásek, ponožky a plátěnky. Vlastní tvář a hladké tmavé vlasy v nízkém drdolu podle kánonu. Bez pacienta a prostředí ve vrstvě.\nNeutral WHITE background for the storyboard, black ink/white opaque interiors, no sepia/paper tint, text, frame or watermark. Preserve natural adult realistic proportions and recognizable complete anatomy. No photographic modeling, dense engraving, honeycomb or regular mesh.",
+  "inputs": [
+    {
+      "source": "04_objects/nurse/storyboard/p16w1-nurse.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-board-01-p16w1-nurse.png",
+      "role": "actual illustrated storyboard EDIT TARGET",
+      "sha256": "9cf2a9fb21f0f6d62d6589bd1920a8fb763dadbba46642e87a716f5bad3b6ff8",
+      "bytes": 1789686,
+      "native_size": [
+        1293,
+        1216
+      ]
+    },
+    {
+      "source": "04_objects/nurse/foglar/canon-nurse.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-board-02-canon-nurse.png",
+      "role": "OWN current canonical identity",
+      "sha256": "d79b0a01049d16750dea5e335bd7403619fe710e64bcbaa694cec5721661dc68",
+      "bytes": 1531714,
+      "native_size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "source": "04_objects/tent/ink/tent_ink.png",
+      "path": "/Users/landrisek/workspace/my-red-star/cache/codex/p16w1-scale-gaze-underwear-2026-12-18/inputs/nurse-board-03-tent_ink.png",
+      "role": "FULL original tent_ink STYLE ONLY",
+      "sha256": "5e726b146f6c9ef44a35bc84c1154452dd0c50126e09221e583b4a6bd327efb8",
+      "bytes": 3391704,
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "requested_resolution": {
+    "output_px": [
+      1035,
+      973
+    ],
+    "achieved_ppi": 600
+  },
+  "actual_model_calls": 1,
+  "actual_MODEL_parent": "04_objects/nurse/storyboard/p16w1-nurse.png",
+  "transparent_background": false,
+  "old_finished_scene_attached": false
+}

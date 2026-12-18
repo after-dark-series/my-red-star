@@ -1,0 +1,10 @@
+$kind: http-request
+name: 125 watercolor-image
+url: '{{baseUrl}}/page/{{page}}/window/{{window}}/watercolor/image'
+method: GET
+order: 125000
+queryParams:
+- key: key
+  value: P12W2-eli
+description: Vrstvy watercolor. Revizi a klíče načti ze stejné cesty stylu; upravují
+  se pouze její vrstvy.
